@@ -1,17 +1,17 @@
-import feedparser
+from collections import defaultdict
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
 import re
 import time
-from collections import defaultdict
-from datetime import datetime, timezone
 from bs4 import BeautifulSoup
+import feedparser
 import requests
 
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
-API_KEY = os.environ.get("GROQ_API_KEY", "")
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.1-8b-instant").strip()
 CONFIG_PATH = os.environ.get("FEEDS_CONFIG_PATH", "config/feeds.json")
 
 # Sesuai dengan AppLanguage.java
@@ -234,7 +234,9 @@ def fetch_base_articles():
 
 
 def translate_batch_with_groq(articles, source_lang_code, target_lang_code):
-    if not API_KEY or not articles:
+    if not API_KEY:
+        raise RuntimeError("GROQ_API_KEY kosong atau tidak terbaca")
+    if not articles:
         return {}
 
     source_lang_name = LANG_NAMES.get(source_lang_code, source_lang_code)
@@ -277,7 +279,8 @@ def translate_batch_with_groq(articles, source_lang_code, target_lang_code):
     }
 
     response = requests.post(API_URL, headers=headers, json=body, timeout=60)
-    response.raise_for_status()
+    if not response.ok:
+        raise RuntimeError(f"HTTP {response.status_code} ({GROQ_MODEL}): {response.text[:300]}")
     data = response.json()
 
     content = data["choices"][0]["message"]["content"]
