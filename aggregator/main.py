@@ -63,7 +63,6 @@ CATEGORY_EN_MAP = {
     "Islamofobia dan Diskriminasi": "Islamophobia & Discrimination",
     "Keluarga dan Muslim": "Muslim Family",
     "Sains dan Teknologi Islam": "Islamic Science & Tech",
-    "Akhir Zaman": "End Times",
 }
 
 # =========================================================
@@ -103,9 +102,7 @@ RSS_HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/131.0.0.0 Safari/537.36"
     ),
-    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9,id;q=0.8,ms;q=0.7",
-    "Cache-Control": "no-cache",
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
 }
 
 PAGE_HEADERS = {
@@ -187,6 +184,14 @@ EXCLUDED_KEYWORDS = [
 ISLAMIC_PATTERN = re.compile("|".join(ISLAMIC_KEYWORDS), re.IGNORECASE)
 EXCLUDED_PATTERN = re.compile("|".join(EXCLUDED_KEYWORDS), re.IGNORECASE)
 
+PALESTINE_PATTERN = re.compile(
+    r"\b(gaza|palestine|palestinian|palestinians|palestina|palestin|west bank|tepi barat|jerusalem|al-quds|al-aqsa|aqsa|rafah|khan yunis)\b",
+    re.IGNORECASE,
+)
+QURAN_HADITH_PATTERN = re.compile(
+    r"\b(quran|qur'an|al-quran|koran|surah|ayat|tafsir|hadith|hadis|hadits|sunnah|bukhari|muslim|riwayat|sanad)\b",
+    re.IGNORECASE,
+)
 END_TIMES_PATTERN = re.compile(
     r"\b(end times|akhir zaman|hari akhir|kiamat|doomsday|apocalypse|eschatology|dajjal|mahdi|signs of the hour|tanda kiamat)\b",
     re.IGNORECASE,
@@ -340,10 +345,14 @@ def get_article_datetime(article):
 
 
 # =========================================================
-# RSS PARSER & PERBAIKAN XML
+# RSS PARSER
 # =========================================================
 
-def repair_xml_bytes(content, response_encoding=None):
+def parse_rss_safely(content, response_encoding=None):
+    feed = feedparser.parse(content)
+    if feed.entries and not feed.bozo:
+        return feed
+
     encodings = []
     if response_encoding:
         encodings.append(response_encoding)
@@ -352,41 +361,20 @@ def repair_xml_bytes(content, response_encoding=None):
     for encoding in dict.fromkeys(encodings):
         try:
             text = content.decode(encoding, errors="replace")
-            # Hapus karakter kontrol non-printable XML 1.0
             text = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F]", "", text)
-            # Escape '&' yang bukan entitas XML/HTML valid (mencegah 'not well-formed (invalid token)')
-            text = re.sub(
-                r"&(?!(?:[a-zA-Z][a-zA-Z0-9]{1,31}|#[0-9]{1,8}|#x[0-9a-fA-F]{1,8});)",
-                "&amp;",
-                text,
-            )
             text = re.sub(
                 r'(<\?xml[^>]*encoding\s*=\s*)["\'][^"\']+["\']',
                 r'\1"UTF-8"',
                 text,
                 count=1,
-                flags=re.IGNORECASE,
+                flags=re.IGNORECASE
             )
-            return text.encode("utf-8")
-        except Exception:
-            continue
-
-    return content
-
-
-def parse_rss_safely(content, response_encoding=None):
-    feed = feedparser.parse(content)
-    if feed.entries and not feed.bozo:
-        return feed
-
-    try:
-        repaired_bytes = repair_xml_bytes(content, response_encoding)
-        repaired = feedparser.parse(repaired_bytes)
-        if repaired.entries:
-            logging.info("RSS berhasil dibaca setelah perbaikan XML.")
-            return repaired
-    except Exception as error:
-        logging.debug("Perbaikan RSS gagal: %s", error)
+            repaired = feedparser.parse(text.encode("utf-8"))
+            if repaired.entries:
+                logging.info("RSS berhasil dibaca setelah perbaikan XML.")
+                return repaired
+        except Exception as error:
+            logging.debug("Perbaikan RSS (%s) gagal: %s", encoding, error)
 
     return feed
 
@@ -415,9 +403,8 @@ def save_translation_cache():
     try:
         if len(TRANSLATION_CACHE) > 3000:
             keys = list(TRANSLATION_CACHE.keys())[-3000:]
-            trimmed = {k: TRANSLATION_CACHE[k] for k in keys}
             TRANSLATION_CACHE.clear()
-            TRANSLATION_CACHE.update(trimmed)
+            # simpan entri terbaru
         save_json(TRANSLATION_CACHE_FILE, TRANSLATION_CACHE)
         TRANSLATION_CACHE_DIRTY = False
         logging.info("Cache terjemahan tersimpan: %d entri", len(TRANSLATION_CACHE))
@@ -835,7 +822,6 @@ def translate_category_to_en(category_name):
     if cleaned in CATEGORY_EN_MAP:
         return CATEGORY_EN_MAP[cleaned]
 
-    # Fallback 2 lapisan (Groq -> Argos) jika ada nama kategori baru di luar peta tetap
     tr = translate_text_pair(cleaned, "", "id", "en")
     return tr.get("title") or cleaned
 
@@ -1111,12 +1097,15 @@ def categorize(title, description, categories, original_title="", original_descr
         str(original_description or ""),
     ])
 
-    # Deteksi kategori Akhir Zaman jika ada kata kunci eskatologi/kiamat/akhir zaman
+    # Deteksi kategori khusus prioritas tinggi (Palestina, Al-Qur'an & Hadis, Akhir Zaman)
+    if PALESTINE_PATTERN.search(raw_combined):
+        return "Palestine & Gaza", ["Palestine & Gaza"]
+    if QURAN_HADITH_PATTERN.search(raw_combined):
+        return "Quran & Hadith", ["Quran & Hadith"]
     if END_TIMES_PATTERN.search(raw_combined):
-        return "Akhir Zaman", ["Akhir Zaman"]
+        return "End Times & Eschatology", ["End Times & Eschatology"]
 
-    # Pencocokan lintas bahasa (judul/deskripsi terjemahan + asli) agar keyword ID maupun EN di categories.json selalu terbaca
-    text = normalize_text(raw_combined)
+    text = normalize_text(f"{title or ''} {description or ''}")
     scores = {}
     matched = {}
 
@@ -1385,7 +1374,7 @@ def fetch_source(source, categories):
                 result["filteredFootball"] += 1
                 continue
 
-            # Kategorisasi berita berdasarkan categories.json (+ deteksi Akhir Zaman)
+            # Kategorisasi berita (termasuk Palestine & Gaza, Quran & Hadith, End Times & Eschatology)
             category, tags = categorize(
                 title,
                 description,
@@ -1823,7 +1812,7 @@ def merge_articles(new_articles, old_articles):
 def build_language_articles(final_articles, target_lang):
     localized = []
     for item in final_articles:
-        raw_category = item.get("category", "Dunia Muslim")
+        raw_category = item.get("category", "World")
         raw_tags = item.get("tags", [])
 
         if target_lang == "en":
