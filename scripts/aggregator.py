@@ -10,9 +10,16 @@ import feedparser
 import requests
 
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
+MODELS_URL = "https://api.groq.com/openai/v1/models"
 API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.1-8b-instant").strip()
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile").strip()
 CONFIG_PATH = os.environ.get("FEEDS_CONFIG_PATH", "config/feeds.json")
+
+PREFERRED_MODELS = [
+    GROQ_MODEL,
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
+]
 
 # Sesuai dengan AppLanguage.java
 SUPPORTED_LANGS = ["id", "ms", "en", "ja", "ko", "zh", "fr", "de", "it"]
@@ -122,6 +129,41 @@ def normalize_lang_code(lang_code):
     if code == "in":
         return "id"
     return code
+
+
+def resolve_active_groq_model():
+    fallback_model = next((m for m in PREFERRED_MODELS if m), "llama-3.3-70b-versatile")
+    if not API_KEY:
+        return fallback_model
+
+    headers = {
+        "Authorization": f"Bearer {API_KEY}",
+        "Content-Type": "application/json",
+    }
+
+    try:
+        resp = requests.get(MODELS_URL, headers=headers, timeout=30)
+        if resp.ok:
+            models_data = resp.json().get("data", [])
+            available_ids = [m.get("id") for m in models_data if m.get("id")]
+            print(f"[INFO] Model aktif di Groq: {', '.join(available_ids)}")
+
+            for candidate in PREFERRED_MODELS:
+                if candidate and candidate in available_ids:
+                    print(f"[INFO] Menggunakan model: {candidate}")
+                    return candidate
+
+            for mid in available_ids:
+                lower = mid.lower()
+                if "whisper" not in lower and "guard" not in lower and "tts" not in lower:
+                    print(f"[INFO] Otomatis memilih model aktif: {mid}")
+                    return mid
+        else:
+            print(f"[WARN] Gagal cek /models ({resp.status_code}): {resp.text[:200]}")
+    except Exception as e:
+        print(f"[WARN] Gagal mengambil daftar model Groq: {e}")
+
+    return fallback_model
 
 
 def load_config_data(config_path=CONFIG_PATH):
@@ -341,7 +383,9 @@ def build_articles_for_language(base_articles, target_lang):
 
 
 def generate_localized_files():
+    global GROQ_MODEL
     os.makedirs("data", exist_ok=True)
+    GROQ_MODEL = resolve_active_groq_model()
     base_articles = fetch_base_articles()
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
