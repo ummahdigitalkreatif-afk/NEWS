@@ -18,7 +18,7 @@ CONFIG_PATH = os.environ.get("FEEDS_CONFIG_PATH", "config/feeds.json")
 CACHE_PATH = os.environ.get("TRANSLATION_CACHE_PATH", "data/translation_cache.json")
 
 MAX_TOTAL_ARTICLES = 500
-MAX_ENTRIES_PER_FEED = 40
+MAX_ENTRIES_PER_FEED = 80
 BATCH_SIZE = 10
 SLEEP_BETWEEN_REQUESTS = 5
 RSS_USER_AGENT = "Mozilla/5.0 (compatible; UmmahNewsAggregator/1.0; +https://github.com)"
@@ -50,7 +50,9 @@ ISLAMIC_KEYWORDS = [
     r"\biftar\b", r"\bbuka puasa\b", r"\bsahur\b", r"\bsuhoor\b",
     r"\bmosque\b", r"\bmosques\b", r"\bmasjid\b", r"\bsurau\b", r"\bmushola\b", r"\bmusholla\b",
     r"\bprayer\b", r"\bprayers\b", r"\bsalat\b", r"\bsholat\b", r"\bshalat\b", r"\bsolat\b", r"\bsembahyang\b",
-    r"\bquran\b", r"\bqur'an\b", r"\bal-quran\b", r"\bkoran\b", r"\bhadith\b", r"\bhadis\b", r"\bsunnah\b",
+    r"\bquran\b", r"\bqur'an\b", r"\bal-quran\b", r"\bkoran\b", r"\bsurah\b", r"\bayat\b", r"\btafsir\b",
+    r"\bhadith\b", r"\bhadis\b", r"\bhadits\b", r"\bsunnah\b", r"\bbukhari\b", r"\briwayat\b",
+    r"\bend times\b", r"\bakhir zaman\b", r"\bhari akhir\b", r"\bkiamat\b", r"\beschatology\b",
     r"\bhalal\b", r"\bharam\b", r"\bzakat\b", r"\binfaq\b", r"\bsedekah\b", r"\bwaqf\b", r"\bwakaf\b", r"\bsadaqah\b",
     r"\bsharia\b", r"\bshariah\b", r"\bsyariah\b", r"\bfiqh\b", r"\bfikih\b", r"\bfatwa\b",
     r"\bimam\b", r"\bmufti\b", r"\bshaykh\b", r"\bsheikh\b", r"\bulama\b", r"\bkyai\b", r"\bkiai\b", r"\bustadz\b", r"\bustaz\b",
@@ -98,6 +100,14 @@ ISLAMIC_PATTERN = re.compile("|".join(ISLAMIC_KEYWORDS), re.IGNORECASE)
 EXCLUDED_PATTERN = re.compile("|".join(EXCLUDED_KEYWORDS), re.IGNORECASE)
 PALESTINE_PATTERN = re.compile(
     r"\b(gaza|palestine|palestinian|palestinians|palestina|palestin|west bank|tepi barat|jerusalem|al-quds|al-aqsa|aqsa|rafah|khan yunis)\b",
+    re.IGNORECASE,
+)
+QURAN_HADITH_PATTERN = re.compile(
+    r"\b(quran|qur'an|al-quran|koran|surah|ayat|tafsir|hadith|hadis|hadits|sunnah|bukhari|muslim|riwayat|sanad)\b",
+    re.IGNORECASE,
+)
+END_TIMES_PATTERN = re.compile(
+    r"\b(end times|akhir zaman|hari akhir|kiamat|doomsday|apocalypse|eschatology|dajjal|mahdi|signs of the hour|tanda kiamat)\b",
     re.IGNORECASE,
 )
 IMAGE_EXT_PATTERN = re.compile(r"\.(jpg|jpeg|png|webp|gif)(\?.*)?$", re.IGNORECASE)
@@ -321,6 +331,10 @@ def resolve_category(title, summary, default_category, allowed_categories):
     combined_text = f"{title} {summary}"
     if "Palestine & Gaza" in allowed_categories and PALESTINE_PATTERN.search(combined_text):
         return "Palestine & Gaza"
+    if "Quran & Hadith" in allowed_categories and QURAN_HADITH_PATTERN.search(combined_text):
+        return "Quran & Hadith"
+    if "End Times & Eschatology" in allowed_categories and END_TIMES_PATTERN.search(combined_text):
+        return "End Times & Eschatology"
     return default_category
 
 
@@ -432,7 +446,6 @@ def build_prompt_texts(chunk, source_lang_code, target_lang_code):
     return system_prompt, json.dumps(payload_items, ensure_ascii=False)
 
 
-# --- LAPISAN 1: GROQ ---
 def layer1_groq_chunk(chunk, source_lang_code, target_lang_code):
     global GROQ_LIMIT_HIT
     if GROQ_LIMIT_HIT or not GROQ_API_KEY:
@@ -467,7 +480,6 @@ def layer1_groq_chunk(chunk, source_lang_code, target_lang_code):
     return {item["id"]: item for item in items if isinstance(item, dict) and "id" in item}
 
 
-# --- LAPISAN 2: ARGOS TRANSLATE (LOKAL / TANPA KUOTA API) ---
 def ensure_argos_pair(from_code, to_code):
     global ARGOS_INDEX_UPDATED, ARGOS_INSTALLED_PAIRS
     argos_from = "id" if from_code in ("id", "ms") else "en"
@@ -539,7 +551,6 @@ def translate_chunk_two_layers(chunk, source_lang_code, target_lang_code):
     if not chunk:
         return {}
 
-    # Lapisan 1: Groq
     if not GROQ_LIMIT_HIT and GROQ_API_KEY:
         try:
             res = layer1_groq_chunk(chunk, source_lang_code, target_lang_code)
@@ -548,7 +559,6 @@ def translate_chunk_two_layers(chunk, source_lang_code, target_lang_code):
         except Exception as e:
             print(f"[WARN] Lapisan 1 (Groq) error ({source_lang_code}->{target_lang_code}): {e}")
 
-    # Lapisan 2: Argos Translate
     return layer2_argos_chunk(chunk, source_lang_code, target_lang_code)
 
 
