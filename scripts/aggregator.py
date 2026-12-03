@@ -12,14 +12,22 @@ import requests
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
 MODELS_URL = "https://api.groq.com/openai/v1/models"
 API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile").strip()
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip()
 CONFIG_PATH = os.environ.get("FEEDS_CONFIG_PATH", "config/feeds.json")
+
+BATCH_SIZE = 6
+SLEEP_BETWEEN_REQUESTS = 15
+RSS_USER_AGENT = "Mozilla/5.0 (compatible; UmmahNewsAggregator/1.0; +https://github.com)"
 
 PREFERRED_MODELS = [
     GROQ_MODEL,
-    "llama-3.3-70b-versatile",
-    "llama-3.1-8b-instant",
+    "qwen/qwen3.8-27b",
+    "allam-2-7b",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
 ]
+
+EXCLUDED_MODEL_KEYWORDS = ("whisper", "guard", "tts", "orpheus", "safeguard")
 
 # Sesuai dengan AppLanguage.java
 SUPPORTED_LANGS = ["id", "ms", "en", "ja", "ko", "zh", "fr", "de", "it"]
@@ -108,19 +116,100 @@ PALESTINE_PATTERN = re.compile(
     r"\b(gaza|palestine|palestinian|palestinians|palestina|palestin|west bank|tepi barat|jerusalem|al-quds|al-aqsa|aqsa|rafah|khan yunis)\b",
     re.IGNORECASE,
 )
+IMAGE_EXT_PATTERN = re.compile(r"\.(jpg|jpeg|png|webp|gif)(\?.*)?$", re.IGNORECASE)
 
 
 def clean_html(raw_html):
     return BeautifulSoup(raw_html or "", "html.parser").get_text(" ", strip=True)
 
 
+def normalize_image_url(url):
+    u = (url or "").strip()
+    if not u:
+        return ""
+    if u.startswith("//"):
+        return "https:" + u
+    return u
+
+
 def extract_image(entry):
-    if "media_content" in entry and len(entry.media_content) > 0:
-        return entry.media_content[0].get("url", "")
-    if "links" in entry:
-        for link in entry.links:
-            if link.get("type", "").startswith("image/"):
-                return link.get("href", "")
+    # 1. Cek media_thumbnail
+    thumbnails = entry.get("media_thumbnail")
+    if isinstance(thumbnails, list) and thumbnails:
+        for item in thumbnails:
+            raw_url = item.get("url") if isinstance(item, dict) else getattr(item, "url", "")
+            url = normalize_image_url(raw_url)
+            if url:
+                return url
+
+    # 2. Cek media_content
+    media_contents = entry.get("media_content")
+    if isinstance(media_contents, list) and media_contents:
+        for item in media_contents:
+            raw_url = item.get("url") if isinstance(item, dict) else getattr(item, "url", "")
+            url = normalize_image_url(raw_url)
+            if url:
+                return url
+
+    # 3. Cek enclosures
+    enclosures = entry.get("enclosures")
+    if isinstance(enclosures, list) and enclosures:
+        for item in enclosures:
+            if isinstance(item, dict):
+                enc_type = (item.get("type") or "").lower()
+                raw_url = item.get("href") or item.get("url") or ""
+            else:
+                enc_type = (getattr(item, "type", "") or "").lower()
+                raw_url = getattr(item, "href", "") or getattr(item, "url", "") or ""
+            url = normalize_image_url(raw_url)
+            if url and ("image" in enc_type or IMAGE_EXT_PATTERN.search(url)):
+                return url
+
+    # 4. Cek links
+    links = entry.get("links")
+    if isinstance(links, list) and links:
+        for link in links:
+            if isinstance(link, dict):
+                l_type = (link.get("type") or "").lower()
+                rel = (link.get("rel") or "").lower()
+                raw_url = link.get("href") or ""
+            else:
+                l_type = (getattr(link, "type", "") or "").lower()
+                rel = (getattr(link, "rel", "") or "").lower()
+                raw_url = getattr(link, "href", "") or ""
+            url = normalize_image_url(raw_url)
+            if url and ("image" in l_type or rel == "enclosure" or IMAGE_EXT_PATTERN.search(url)):
+                return url
+
+    # 5. Ekstrak tag <img src="..."> dari summary / description / content HTML
+    html_candidates = []
+    if entry.get("summary"):
+        html_candidates.append(entry.get("summary"))
+    if entry.get("description"):
+        html_candidates.append(entry.get("description"))
+    contents = entry.get("content")
+    if isinstance(contents, list):
+        for c in contents:
+            val = c.get("value") if isinstance(c, dict) else getattr(c, "value", "")
+            if val:
+                html_candidates.append(val)
+
+    for raw_html in html_candidates:
+        if not raw_html or "<img" not in raw_html.lower():
+            continue
+        soup = BeautifulSoup(raw_html, "html.parser")
+        img_tag = soup.find("img")
+        if img_tag:
+            src = (
+                img_tag.get("src")
+                or img_tag.get("data-src")
+                or img_tag.get("data-lazy-src")
+                or ""
+            )
+            url = normalize_image_url(src)
+            if url:
+                return url
+
     return ""
 
 
@@ -131,8 +220,13 @@ def normalize_lang_code(lang_code):
     return code
 
 
+def is_chat_capable_model(model_id):
+    lower = (model_id or "").lower()
+    return bool(lower) and not any(kw in lower for kw in EXCLUDED_MODEL_KEYWORDS)
+
+
 def resolve_active_groq_model():
-    fallback_model = next((m for m in PREFERRED_MODELS if m), "llama-3.3-70b-versatile")
+    fallback_model = next((m for m in PREFERRED_MODELS if m and is_chat_capable_model(m)), "allam-2-7b")
     if not API_KEY:
         return fallback_model
 
@@ -149,13 +243,12 @@ def resolve_active_groq_model():
             print(f"[INFO] Model aktif di Groq: {', '.join(available_ids)}")
 
             for candidate in PREFERRED_MODELS:
-                if candidate and candidate in available_ids:
+                if candidate and candidate in available_ids and is_chat_capable_model(candidate):
                     print(f"[INFO] Menggunakan model: {candidate}")
                     return candidate
 
             for mid in available_ids:
-                lower = mid.lower()
-                if "whisper" not in lower and "guard" not in lower and "tts" not in lower:
+                if is_chat_capable_model(mid):
                     print(f"[INFO] Otomatis memilih model aktif: {mid}")
                     return mid
         else:
@@ -205,15 +298,12 @@ def load_config_data(config_path=CONFIG_PATH):
 def is_allowed_islamic_news(title, summary, feed_info):
     combined_text = f"{title} {summary}"
 
-    # 1. Tolak jika mengandung konten non-Muslim, gereja/agama lain, olahraga, atau eksklusi lain
     if EXCLUDED_PATTERN.search(combined_text):
         return False
 
-    # 2. Jika feed khusus Islami, lolos setelah lulus filter eksklusi
     if feed_info.get("islamic_only", False):
         return True
 
-    # 3. Untuk feed umum/lintas negara, wajib terindikasi topik Islami, Gaza/Palestina, atau dunia Islam
     return bool(ISLAMIC_PATTERN.search(combined_text))
 
 
@@ -230,7 +320,7 @@ def fetch_base_articles():
     allowed_categories, active_feeds = load_config_data()
 
     for feed_info in active_feeds:
-        feed = feedparser.parse(feed_info["url"])
+        feed = feedparser.parse(feed_info["url"], agent=RSS_USER_AGENT)
         matched_count = 0
 
         for entry in feed.entries[:25]:
@@ -239,7 +329,7 @@ def fetch_base_articles():
 
             title = clean_html(entry.get("title", ""))
             summary_raw = clean_html(entry.get("summary", ""))
-            summary = (summary_raw[:220] + "...") if len(summary_raw) > 220 else summary_raw
+            summary = (summary_raw[:200] + "...") if len(summary_raw) > 200 else summary_raw
             link = entry.get("link", "")
             if not title or not link:
                 continue
@@ -275,44 +365,79 @@ def fetch_base_articles():
     return articles
 
 
-def translate_batch_with_groq(articles, source_lang_code, target_lang_code):
+def parse_translated_items(raw_content):
+    if not raw_content:
+        return []
+    cleaned = re.sub(r"<think>.*?</think>", "", raw_content, flags=re.DOTALL).strip()
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.MULTILINE).strip()
+
+    try:
+        parsed = json.loads(cleaned)
+        if isinstance(parsed, dict) and isinstance(parsed.get("articles"), list):
+            return parsed["articles"]
+        if isinstance(parsed, list):
+            return parsed
+    except Exception:
+        pass
+
+    start_arr = cleaned.find("[")
+    end_arr = cleaned.rfind("]")
+    if start_arr != -1 and end_arr != -1 and end_arr > start_arr:
+        try:
+            arr = json.loads(cleaned[start_arr:end_arr + 1])
+            if isinstance(arr, list):
+                return arr
+        except Exception:
+            pass
+
+    start_obj = cleaned.find("{")
+    end_obj = cleaned.rfind("}")
+    if start_obj != -1 and end_obj != -1 and end_obj > start_obj:
+        try:
+            obj = json.loads(cleaned[start_obj:end_obj + 1])
+            if isinstance(obj, dict) and isinstance(obj.get("articles"), list):
+                return obj["articles"]
+        except Exception:
+            pass
+
+    return []
+
+
+def translate_chunk_with_groq(chunk, source_lang_code, target_lang_code):
     if not API_KEY:
         raise RuntimeError("GROQ_API_KEY kosong atau tidak terbaca")
-    if not articles:
+    if not chunk:
         return {}
 
     source_lang_name = LANG_NAMES.get(source_lang_code, source_lang_code)
     target_lang_name = LANG_NAMES.get(target_lang_code, target_lang_code)
 
-    payload_wrapper = {
-        "articles": [
-            {
-                "id": a["id"],
-                "title": a["title"],
-                "summary": a["summary"],
-                "category": a["category"],
-                "country": a["country"],
-            }
-            for a in articles
-        ]
-    }
+    payload_items = [
+        {
+            "id": a["id"],
+            "title": a["title"],
+            "summary": a["summary"],
+            "category": a["category"],
+            "country": a["country"],
+        }
+        for a in chunk
+    ]
 
     system_prompt = (
         "You are a professional news translator for an Islamic mobile app called Ummah. "
         f"Translate from {source_lang_name} ({source_lang_code}) into {target_lang_name} ({target_lang_code}). "
         "Translate 'title', 'summary', 'category', and 'country' naturally while preserving Islamic terms accurately and respectfully. "
         "Do not modify 'id'. "
-        "Output MUST be a valid JSON object with a single root key 'articles' containing the translated list."
+        "Return ONLY a JSON array of objects with keys: id, title, summary, category, country. Do not wrap in markdown."
     )
 
     body = {
         "model": GROQ_MODEL,
         "messages": [
             {"role": "system", "content": system_prompt},
-            {"role": "user", "content": json.dumps(payload_wrapper, ensure_ascii=False)},
+            {"role": "user", "content": json.dumps(payload_items, ensure_ascii=False)},
         ],
         "temperature": 0.2,
-        "response_format": {"type": "json_object"},
     }
 
     headers = {
@@ -320,15 +445,34 @@ def translate_batch_with_groq(articles, source_lang_code, target_lang_code):
         "Content-Type": "application/json",
     }
 
-    response = requests.post(API_URL, headers=headers, json=body, timeout=60)
-    if not response.ok:
-        raise RuntimeError(f"HTTP {response.status_code} ({GROQ_MODEL}): {response.text[:300]}")
-    data = response.json()
+    for attempt in range(2):
+        response = requests.post(API_URL, headers=headers, json=body, timeout=60)
+        if response.status_code == 429 and attempt == 0:
+            wait_sec = 25
+            print(f"[INFO] Rate limit (429) pada {source_lang_code}->{target_lang_code}, tunggu {wait_sec}s lalu coba ulang...")
+            time.sleep(wait_sec)
+            continue
+        if not response.ok:
+            raise RuntimeError(f"HTTP {response.status_code} ({GROQ_MODEL}): {response.text[:300]}")
+        data = response.json()
+        content = data.get("choices", [{}])[0].get("message", {}).get("content", "")
+        translated_list = parse_translated_items(content)
+        return {item["id"]: item for item in translated_list if isinstance(item, dict) and "id" in item}
 
-    content = data["choices"][0]["message"]["content"]
-    parsed = json.loads(content)
-    translated_list = parsed.get("articles", [])
-    return {item["id"]: item for item in translated_list if "id" in item}
+    return {}
+
+
+def translate_articles_batched(src_articles, source_lang_code, target_lang_code):
+    translated_map = {}
+    for i in range(0, len(src_articles), BATCH_SIZE):
+        chunk = src_articles[i:i + BATCH_SIZE]
+        try:
+            part_map = translate_chunk_with_groq(chunk, source_lang_code, target_lang_code)
+            translated_map.update(part_map)
+        except Exception as e:
+            print(f"[WARN] Gagal menerjemahkan chunk ({source_lang_code} -> {target_lang_code}): {e}")
+        time.sleep(SLEEP_BETWEEN_REQUESTS)
+    return translated_map
 
 
 def build_articles_for_language(base_articles, target_lang):
@@ -348,13 +492,7 @@ def build_articles_for_language(base_articles, target_lang):
                     "country": art["country"],
                 }
         else:
-            try:
-                translated_map = translate_batch_with_groq(src_articles, src_lang, target_lang)
-                time.sleep(2)
-            except Exception as e:
-                print(f"[WARN] Gagal menerjemahkan ({src_lang} -> {target_lang}): {e}")
-                translated_map = {}
-
+            translated_map = translate_articles_batched(src_articles, src_lang, target_lang)
             for art in src_articles:
                 t = translated_map.get(art["id"], {})
                 translations_by_id[art["id"]] = {
