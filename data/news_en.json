@@ -1,21 +1,21 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-03T15:46:57.668599+00:00",
-  "total": 64,
-  "newArticles": 54,
+  "lastUpdated": "2026-12-03T18:14:11.540825+00:00",
+  "total": 73,
+  "newArticles": 80,
   "sourcesChecked": 19,
-  "sourcesSucceeded": 12,
-  "sourcesFailed": 7,
+  "sourcesSucceeded": 13,
+  "sourcesFailed": 6,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 7,
+      "filtered": 18,
       "filteredFootball": 0,
-      "translated": 5,
+      "translated": 8,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -84,10 +84,10 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 7,
-      "filtered": 13,
+      "accepted": 10,
+      "filtered": 10,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -118,22 +118,22 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 18,
+      "filtered": 32,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -144,10 +144,10 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 16,
-      "filtered": 34,
+      "accepted": 17,
+      "filtered": 33,
       "filteredFootball": 1,
-      "translated": 17,
+      "translated": 18,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -210,7 +210,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7b268d6bef00>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "404 Client Error: Not Found for url: https://www.bernama.com/en/rss/"
     },
     {
       "name": "Sinar Harian",
@@ -242,20 +242,222 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 0,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 24,
+    "groqSuccessCalls": 46,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 19,
+    "translatedArticles": 3,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 328
+    "cacheEntries": 349
   },
   "images": {
-    "found": 64,
+    "found": 73,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "8f7c20b0f1ea8e4e",
+      "title": "Inside the Israeli settler siege of a Palestinian family in Umm Safa",
+      "description": "Inside the Israeli settler siege of a Palestinian family in Umm Safa For members of the Abiyat family in the occupied West Bank village of Umm Safa, north of Ramallah, leaving their home has become a perilous undertaking. Israeli settlers are besieging the family’s house in the hope of replicating what happened to the Toubasi family in the neighbouring village of Jalud, who were forced to abandon their home months earlier after enduring a similar brutal siege. The siege began gradually after the war on Gaza broke out in October 2023, with settlers repeatedly assaulting the family’s members. The pressure intensified in September 2024, following the establishment of an outpost on the summit of Jabal al-Ras, near the Abiyat home. Read more: Inside the Israeli settler siege of a Palestinian family in Umm Safa Israeli soldiers take position during an army raid in the village of Umm Safa, northwest of Ramallah in the Israeli-occupied West Bank, on 27 October 2026, following a reported attack by Israeli settlers (AFP)",
+      "originalTitle": "Inside the Israeli settler siege of a Palestinian family in Umm Safa",
+      "originalDescription": "Inside the Israeli settler siege of a Palestinian family in Umm Safa For members of the Abiyat family in the occupied West Bank village of Umm Safa, north of Ramallah, leaving their home has become a perilous undertaking. Israeli settlers are besieging the family’s house in the hope of replicating what happened to the Toubasi family in the neighbouring village of Jalud, who were forced to abandon their home months earlier after enduring a similar brutal siege. The siege began gradually after the war on Gaza broke out in October 2023, with settlers repeatedly assaulting the family’s members. The pressure intensified in September 2024, following the establishment of an outpost on the summit of Jabal al-Ras, near the Abiyat home. Read more: Inside the Israeli settler siege of a Palestinian family in Umm Safa Israeli soldiers take position during an army raid in the village of Umm Safa, northwest of Ramallah in the Israeli-occupied West Bank, on 27 October 2026, following a reported attack by Israeli settlers (AFP)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/west-bank-umm-safa-israeli-settlement-2026-10-27-afp.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T17:50:21+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/inside-israeli-settler-siege-palestinian-family-umm-safa"
+    },
+    {
+      "id": "0a1d91358f67bc40",
+      "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
+      "description": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
+      "originalTitle": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
+      "originalDescription": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=1920%2C1440",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T17:33:05+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected"
+    },
+    {
+      "id": "74c495b879e690f6",
+      "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
+      "description": "The UN-mandated 'stabilisation' force will include troops from several countries.",
+      "originalTitle": "Five hundred international troops to deploy to Gaza ‘within two months’",
+      "originalDescription": "The UN-mandated 'stabilisation' force will include troops from several countries.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119d7e5db4-1796316542.jpg?resize=1920%2C1440",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T17:25:16+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+    },
+    {
+      "id": "00ade1f5fb863bf5",
+      "title": "Evening update",
+      "description": "Evening update Good evening, Middle East Eye readers. Here are some of the major developments from across the region and beyond on Thursday: Yemen's Houthis said they had targeted Saudi Arabia's King Khalid International Airport and what they called a sensitive target in Riyadh. A Houthi strike on a Saudi naval base on Thursday killed the commander of Syria's naval forces and several senior Syrian military officers who had been deployed as part of a mission to Saudi Arabia, four Syrian officials told Reuters. Pakistani Prime Minister Shehbaz Sharif will visit Iran on 4 December to attend the summit of the Economic Cooperation Organisation, Pakistan's foreign ministry said on Thursday. The US general heading a multinational peacekeeping mission backed by President Donald Trump's Board of Peace said on Thursday the force would deploy up to 500 personnel to an Israeli military-controlled area in Gaza within 60 days. Seven-time Formula One world champion Lewis Hamilton called for action to tackle a humanitarian crisis in Gaza on Thursday, and said children were starving while the world had more billionaires than ever and money \"in all the wrong places\". Nabil Shamsan, governor of Yemen’s Taiz, demanded the Houthis end the siege on the city, open roads and establish a corridor to save residents who have suffered under the consequences of the blockade, according to local news sources. The transport of medical equipment and staff has stopped as a result of the ongoing fuel crisis, Al Jazeera reported, citing Gaza’s health ministry. Donald Trump said he is “very happy” with Pete Hegseth and is not seeking to replace him, after the Washington Post reported that Trump had spoken with allies about other potential candidates for defence secretary.",
+      "originalTitle": "Evening update",
+      "originalDescription": "Evening update Good evening, Middle East Eye readers. Here are some of the major developments from across the region and beyond on Thursday: Yemen's Houthis said they had targeted Saudi Arabia's King Khalid International Airport and what they called a sensitive target in Riyadh. A Houthi strike on a Saudi naval base on Thursday killed the commander of Syria's naval forces and several senior Syrian military officers who had been deployed as part of a mission to Saudi Arabia, four Syrian officials told Reuters. Pakistani Prime Minister Shehbaz Sharif will visit Iran on 4 December to attend the summit of the Economic Cooperation Organisation, Pakistan's foreign ministry said on Thursday. The US general heading a multinational peacekeeping mission backed by President Donald Trump's Board of Peace said on Thursday the force would deploy up to 500 personnel to an Israeli military-controlled area in Gaza within 60 days. Seven-time Formula One world champion Lewis Hamilton called for action to tackle a humanitarian crisis in Gaza on Thursday, and said children were starving while the world had more billionaires than ever and money \"in all the wrong places\". Nabil Shamsan, governor of Yemen’s Taiz, demanded the Houthis end the siege on the city, open roads and establish a corridor to save residents who have suffered under the consequences of the blockade, according to local news sources. The transport of medical equipment and staff has stopped as a result of the ongoing fuel crisis, Al Jazeera reported, citing Gaza’s health ministry. Donald Trump said he is “very happy” with Pete Hegseth and is not seeking to replace him, after the Washington Post reported that Trump had spoken with allies about other potential candidates for defence secretary.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T17:08:44+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35"
+    },
+    {
+      "id": "1cd5444efad2a822",
+      "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+      "description": "ISF commander says troops are 'ready' to 'demilitarise' Gaza more than three years after Israel’s genocidal war began.",
+      "originalTitle": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+      "originalDescription": "ISF commander says troops are 'ready' to 'demilitarise' Gaza more than three years after Israel’s genocidal war began.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796317342.jpg?resize=1620%2C1080&quality=80",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T17:02:45+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas"
+    },
+    {
+      "id": "1300f03f2e2fac88",
+      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+      "description": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
+      "originalTitle": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+      "originalDescription": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796314723.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-03T16:18:50+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza"
+    },
+    {
+      "id": "e6656adffc97259c",
+      "title": "Saudi Prosecution and Ministry of Hajj Sign MoU to Protect the Rights of Hajj and Umrah Pilgrims",
+      "description": "The Saudi Arabian Prosecution Authority and the Ministry of Hajj have signed a memorandum of understanding to strengthen the protection of the rights of Hajj and Umrah pilgrims and to develop preventive measures.",
+      "originalTitle": "Kejaksaan dan Kementerian Haji Teken MoU Lindungi Hak Jamaah Haji dan Umrah",
+      "originalDescription": "Kejaksaan Arab Saudi dan Kementerian Haji menandatangani nota kesepahaman untuk memperkuat perlindungan hak jamaah haji dan umrah serta mengembangkan langkah pencegahan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/ingested/2026-12/source-iMFUcJI5.jpg",
+      "category": "Hajj & Umrah",
+      "tags": [
+        "Hajj & Umrah",
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-03T15:59:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hdgp6azzt"
+    },
+    {
+      "id": "217f24d24e65c657",
+      "title": "12 arrested as Saudi Arabia foils smuggling of 1.8 million amphetamine pills at Jeddah port",
+      "description": "RIYADH — The Saudi security authorities have foiled an attempt to smuggle 1,826,361 amphetamine pills concealed in a shipment of mangoes at Jeddah Islamic Port. They arrested 12 people, who were to receive the shipment, from Tabuk region and Jeddah governorate, and they include two border security violators, four Yemeni residents, four Egyptian residents, and two Saudi citizens. The huge cache of drugs was seized in an operation carried out by the General Directorate of Narcotics Control (GDNC), in coordination with the Zakat, Tax and Customs Authority. The operation was part of the Ministry of Interior's efforts to combat narcotics and track smuggling and distribution activities that threaten the security of the Kingdom and its youth. Security authorities urged citizens and residents to report any information on narcotics smuggling or distribution by calling 911 in the regions of Makkah, Madinah, Riyadh, and the Eastern Province or 999 in the Kingdom's other regions. Reports may also be submitted through the GDNC hotline at 995 or by email at 995@gdnc.gov.sa. All reports will be treated confidentially, and whistleblowers face no legal liability.",
+      "originalTitle": "12 arrested as Saudi Arabia foils smuggling of 1.8 million amphetamine pills at Jeddah port",
+      "originalDescription": "RIYADH — The Saudi security authorities have foiled an attempt to smuggle 1,826,361 amphetamine pills concealed in a shipment of mangoes at Jeddah Islamic Port. They arrested 12 people, who were to receive the shipment, from Tabuk region and Jeddah governorate, and they include two border security violators, four Yemeni residents, four Egyptian residents, and two Saudi citizens. The huge cache of drugs was seized in an operation carried out by the General Directorate of Narcotics Control (GDNC), in coordination with the Zakat, Tax and Customs Authority. The operation was part of the Ministry of Interior's efforts to combat narcotics and track smuggling and distribution activities that threaten the security of the Kingdom and its youth. Security authorities urged citizens and residents to report any information on narcotics smuggling or distribution by calling 911 in the regions of Makkah, Madinah, Riyadh, and the Eastern Province or 999 in the Kingdom's other regions. Reports may also be submitted through the GDNC hotline at 995 or by email at 995@gdnc.gov.sa. All reports will be treated confidentially, and whistleblowers face no legal liability.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803800.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Islamic Economy"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-03T15:52:47+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666715/saudi-arabia/12-arrested-as-saudi-arabia-foils-smuggling-of-18-million-amphetamine-pills-at-jeddah-port"
+    },
     {
       "id": "5fe0308006bda2cc",
       "title": "'Men of fajr': The controversy over a social media trend asking youths to pray in mosques",
@@ -309,14 +511,14 @@
     {
       "id": "6bc7ed206d00bf9b",
       "title": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-      "description": "Motion also calls for sanctions on every Israeli official responsible for blocking humanitarian deliveries.",
+      "description": "MP Richard Burgon, who tabled the motion, tells Al Jazeera UK sanctions 'should be extended to the Israeli government'.",
       "originalTitle": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-      "originalDescription": "Motion also calls for sanctions on every Israeli official responsible for blocking humanitarian deliveries.",
+      "originalDescription": "MP Richard Burgon, who tabled the motion, tells Al Jazeera UK sanctions 'should be extended to the Israeli government'.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b117ce0b9b5-1796308192.jpg?resize=1920%2C1440",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261202__D99R6JY__v1__HighRes__PalestinianIsraelGazaConflictWeatherRain-1796315685.jpg?resize=1920%2C1440",
       "category": "Palestine & Gaza",
       "tags": [
         "Palestine & Gaza"
@@ -332,13 +534,38 @@
       "originalUrl": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza"
     },
     {
+      "id": "0e14ff3d3eb991b1",
+      "title": "Kiai Said Calls for Peace in Kendari and Papua: Uphold Brotherhood, Stop Violence",
+      "description": "Kiai Said urges religious leaders, traditional elders, community figures, youth, and all elements of society to actively play a role in easing tensions.",
+      "originalTitle": "Kiai Said Serukan Perdamaian di Kendari dan Papua: Jaga Ukhuwah, Hentikan Kekerasan",
+      "originalDescription": "Kiai Said mengajak para tokoh agama, tokoh adat, tokoh masyarakat, pemuda, serta seluruh elemen masyarakat untuk berperan aktif meredakan ketegangan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kiai-said-2_1796307924.webp",
+      "category": "Dawah & Scholars",
+      "tags": [
+        "Dawah & Scholars"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-03T14:00:50+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/kiai-said-serukan-perdamaian-di-kendari-dan-papua-jaga-ukhuwah-hentikan-kekerasan-WJAfC"
+    },
+    {
       "id": "2627913fa5085f66",
       "title": "Commander of the Environmental Security Relations Unit in Medina",
       "description": "Commander of the Environmental Security Unit, Major General Sahir al-Harbi, reviewed the execution of duties in Medina and convey regards to the Home Minister.",
       "originalTitle": "Panglima Satuan Keamanan Lingkungan Tinjau Kinerja di Madinah",
       "originalDescription": "Panglima Satuan Keamanan Lingkungan, Mayor Jenderal Sahir al-Harbi, meninjau pelaksanaan tugas di Madinah dan menyampaikan salam Menteri Dalam Negeri.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/ingested/2026-12/source-isAa_XtF.jpg",
@@ -488,8 +715,8 @@
       "description": "The PTPA survey reveals the problem of toilets, privacy, and the minimum of female officers as an evaluation of hajama service 2027.",
       "originalTitle": "Pengalaman Jamaah Perempuan Jadi Evaluasi Layanan Haji 2027",
       "originalDescription": "Survei Kemen PPPA mengungkap persoalan toilet, privasi, dan minimnya petugas perempuan sebagai bahan evaluasi pelayanan haji 2027.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002776469_1796293858.webp",
@@ -518,7 +745,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -563,8 +790,8 @@
       "description": "UNESCO recognizes Ka'ak Al-Quds, Palestinian sesame bread, as a cultural legacy of nothing that reflects the identity and tradition of the people of Jerusalem.",
       "originalTitle": "Ka’ak Al-Quds, Roti Wijen Khas Palestina Diakui UNESCO sebagai Warisan Budaya Takbenda",
       "originalDescription": "UNESCO akui Ka’ak Al-Quds, roti wijen khas Palestina, sebagai warisan budaya takbenda yang mencerminkan identitas dan tradisi masyarakat Yerusalem.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002776228_1796288618.webp",
@@ -643,7 +870,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/044593500-1773156200-830-556.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -743,7 +970,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -763,8 +990,8 @@
       "description": "Commissioner Haji supports the formation of Daker Special Armuzna on pilgrimage 2027 to strengthen the service and protection of the Indonesian court.",
       "originalTitle": "Komnas Haji Sambut Positif Rencana Pembentukan Daker Khusus Armuzna pada Haji 2027",
       "originalDescription": "Komnas Haji mendukung pembentukan Daker khusus Armuzna pada haji 2027 untuk memperkuat pelayanan dan perlindungan jamaah Indonesia.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002775943_1796281509.webp",
@@ -793,7 +1020,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Dadan-Kahmad.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -863,8 +1090,8 @@
       "description": "Kiai Said Aqil Siroj request PWNU DKI Jakarta urban welfare program at the opening of the 21st Conference.",
       "originalTitle": "Kiai Said Minta NU DKI Jakarta Prioritaskan Kesejahteraan Masyarakat Miskin Perkotaan",
       "originalDescription": "Kiai Said Aqil Siroj minta PWNU DKI Jakarta prioritaskan program kesejahteraan masyarakat miskin perkotaan di pembukaan Konferwil ke-21.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/24468_1796270984.webp",
@@ -888,8 +1115,8 @@
       "description": "Prof Noah invites all NU chairmen to strengthen the foundation of the organization in entering the second century Nahdlatul Ulama.",
       "originalTitle": "Buka Konferwil Ke-21 NU Jakarta, Katib Aam PBNU: Perkuat Fondasi Organisasi untuk Abad Kedua NU",
       "originalDescription": "Prof Nuh mengajak seluruh jajaran pengurus NU untuk memperkuat fondasi organisasi dalam memasuki abad kedua Nahdlatul Ulama.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/whatsapp-image-2026-12-03-at-113705_1796273101.webp",
@@ -939,8 +1166,8 @@
       "description": "The Indonesian cultural and cultural diplomacy ensures the quality of the sacred land service.",
       "originalTitle": "Petugas Haji Diminta Jadi Duta Ekosistem Ekonomi dan Diplomasi Budaya",
       "originalDescription": "Dirjen PE2HU Kemenhaj meminta petugas haji menjadi duta ekonomi dan diplomasi budaya Indonesia serta memastikan kualitas layanan jamaah di Tanah Suci.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/petugas-haji-diminta_1796274942.webp",
@@ -964,12 +1191,12 @@
       "description": "When is the time of prayer fixed?",
       "originalTitle": "Menjaga Shalat di Tengah Godaan Tidur, Ini Pesan Al-Qur’an dalam Surat Al-Baqarah Ayat 238",
       "originalDescription": "Kapan tertidur hingga melewatkan waktu shalat dianggap sebagai uzur dan kapan termasuk kelalaian yang berdosa?",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-55_1796189657.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1014,8 +1241,8 @@
       "description": "The culinary bazaar at the opening of the 21th PWNU DKI Jakarta becomes the vessel of the UMKM offenders to market products and add income.",
       "originalTitle": "Bazar UMKM Meriahkan Pembukaan Konferwil Ke-21 PWNU Jakarta di Pesantren Al-Tsaqafah Ciganjur",
       "originalDescription": "Bazar kuliner di pembukaan Konferwil Ke-21 PWNU DKI Jakarta menjadi wadah pelaku UMKM memasarkan produk dan menambah pendapatan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002185003_1796265270.webp",
@@ -1069,7 +1296,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/082046000-1689493744-830-556.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1089,12 +1316,12 @@
       "description": "Why does Islam prohibit tattoos and how to repent? Tattoos don't mean tattooed people have to be shunned and excommunicated.",
       "originalTitle": "Membaca Kembali Dua Hadits yang Melarang Tato",
       "originalDescription": "Mengapa Islam melarang bertato dan bagaimana cara bertobat dari dosanya? Keharaman tato bukan berarti orang yang bertato harus dijauhi dan dikucilkan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-02t120251372_1796188606.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1189,8 +1416,8 @@
       "description": "Minister Haji prepare the payment mechanism and use the rupiah in Indonesia. Jamaah still has the option of payment and slaughter.",
       "originalTitle": "Menhaj: Jamaah Haji Indonesia Bisa Bayar Dam dengan Rupiah di Tanah Air",
       "originalDescription": "Menteri Haji siiapkan mekanisme pembayaran dam gunakan rupiah di Indonesia. Jamaah tetap memiliki pilihan lokasi pembayaran dan penyembelihan hewan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/haji-gus-irfan-news-naufa-03122026-kemenhaj_1796272204.webp",
@@ -1269,7 +1496,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/042303200-1796237238-21467jpg.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1289,8 +1516,8 @@
       "description": "The idea of renewal of curriculum combines Turats and modern science. Check terms, book references, and encyclopedia outlines before being published again.",
       "originalTitle": "Syekh Ali Al-Qaradaghi Dorong Pembaruan Kurikulum Madrasah, Padukan Turats dan Ilmu Modern",
       "originalDescription": "Gagasan pembaruan kurikulum memadukan turats dan ilmu modern. Periksa istilah, rujukan kitab, serta uraian ensiklopedia sebelum diterbitkan lagi.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1001002585_1796225426.webp",
@@ -1314,8 +1541,8 @@
       "description": "The sheikh Ali mapped out the four challenges of today's scholars. Verify a number of claims, data and quotes to keep the exposure context intact.",
       "originalTitle": "Presiden IUMS Syekh Ali Al-Qaradaghi Paparkan Empat Tantangan Ulama Masa Kini",
       "originalDescription": "Syekh Ali memetakan empat tantangan ulama masa kini. Verifikasi sejumlah klaim, data, dan kutipan agar konteks pemaparannya tetap utuh.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1001002576_1796224693.webp",
@@ -1364,8 +1591,8 @@
       "description": "One of the preparations that concerns the boarding party is the provision and setting up the parking lot.",
       "originalTitle": "Pesantren Al-Tsaqafah Ciganjur Siap Sambut 500 Peserta Konferwil Ke-21 PWNU DKI Jakarta",
       "originalDescription": "Salah satu persiapan yang menjadi perhatian pihak pesantren adalah penyediaan dan pengaturan area parkir.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pp-al-tsaqafah-ciganjur_1796219841.webp",
@@ -1389,8 +1616,8 @@
       "description": "PWNU DKI Jakarta released a schedule for the NU-21 Conference on 3-4 December 2026 at Pesantrin Al-Tsaqafah, Cigandaya, complete from opening to election.",
       "originalTitle": "PWNU DKI Rilis Jadwal Lengkap Konferwil Ke-21 di Pesantren Al-Tsaqafah Ciganjur",
       "originalDescription": "PWNU DKI Jakarta merilis jadwal Konferwil Ke-21 NU pada 3-4 Desember 2026 di Pesantren Al-Tsaqafah, Ciganjur, lengkap dari pembukaan hingga pemilihan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002182166_1796134252.webp",
@@ -1414,8 +1641,8 @@
       "description": "The script confirms IPPNU commitment to safe education spaces. Clear out the agenda, the basis of the law, and the plan of a peer counselor. Check the data and quotes.",
       "originalTitle": "Ketua Umum PP IPPNU Terpilih Tegaskan Sekolah dan Pesantren Harus Jadi Ruang Aman",
       "originalDescription": "Naskah menegaskan komitmen IPPNU terhadap ruang pendidikan aman. Perjelas agenda, dasar hukum, dan rencana konselor sebaya. Cek data dan kutipan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/alfika-ippnu_1796218363.webp",
@@ -1439,12 +1666,12 @@
       "description": "Two mosques in Texas, U.S., burned in 40 minutes. CAL is offering a US $10,000 reward for information leading to the arrest of the perpetrator.",
       "originalTitle": "Dua Masjid di Texas Dibakar, Komunitas Muslim Tawarkan Imbalan Rp184 Juta untuk Tangkap Pelaku",
       "originalDescription": "Dua masjid di Texas, AS, dibakar dalam waktu 40 menit. CAIR menawarkan hadiah US$10 ribu untuk informasi yang mengarah pada penangkapan pelaku.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masjid-di-texas-dibakar_1796205265.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1464,8 +1691,8 @@
       "description": "MSF warns aid restrictions on Gaza increase the risk of winter sickness. Children are threatened with infection and hypothermia repeating.",
       "originalTitle": "Laporan MSF: Israel Batasi Bantuan Masuk, Warga Gaza Hadapi Ancaman Penyakit pada Musim Dingin",
       "originalDescription": "MSF memperingatkan pembatasan bantuan ke Gaza meningkatkan risiko penyakit saat musim dingin. Anak-anak terancam infeksi dan hipotermia berulang.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gaza-wafa_1796192727.webp",
@@ -1545,7 +1772,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1723,7 +1950,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/now_im_hui_shahadah_scene-1024x683.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
