@@ -21,7 +21,10 @@ MAX_TOTAL_ARTICLES = 500
 MAX_ENTRIES_PER_FEED = 80
 BATCH_SIZE = 10
 SLEEP_BETWEEN_REQUESTS = 5
-RSS_USER_AGENT = "Mozilla/5.0 (compatible; UmmahNewsAggregator/1.0; +https://github.com)"
+RSS_USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+)
 
 PREFERRED_GROQ_MODELS = [
     GROQ_MODEL,
@@ -88,7 +91,7 @@ EXCLUDED_KEYWORDS = [
     r"\bmotogp\b", r"\bformula 1\b", r"\bf1\b", r"\brally\b", r"\bbalap\b",
     r"\bolympic\b", r"\bolympics\b", r"\bolimpiade\b", r"\bworld cup\b", r"\bpiala dunia\b",
     r"\bleague\b", r"\bliga\b", r"\btournament\b", r"\bturnamen\b", r"\bkejohanan\b", r"\bchampionship\b",
-    r"\bmatch\b", r"\bmatches\b", r"\bpertandingan\b", r"\bperlawanan\b", r"\bstadium\b", r"\bstadion\b",
+    r"\bmatch\b", r"\bmatches\b", r"\bpertandingan\b", r"\bstadium\b", r"\bstadion\b",
     r"\bcoach\b", r"\bpelatih\b", r"\bgoal\b", r"\bgoals\b", r"\bscore\b", r"\bskor\b",
     r"\bhoroscope\b", r"\bzodiac\b", r"\bzodiak\b", r"\bramalan\b",
     r"\bcasino\b", r"\bgambling\b", r"\bjudi\b", r"\bperjudian\b",
@@ -343,11 +346,27 @@ def fetch_base_articles():
     seen_ids = set()
     allowed_categories, active_feeds = load_config_data()
 
+    headers = {
+        "User-Agent": RSS_USER_AGENT,
+        "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+    }
+
     for feed_info in active_feeds:
         if len(articles) >= MAX_TOTAL_ARTICLES:
             break
 
-        feed = feedparser.parse(feed_info["url"], agent=RSS_USER_AGENT)
+        try:
+            resp = requests.get(feed_info["url"], headers=headers, timeout=25)
+            if resp.ok and resp.content:
+                feed = feedparser.parse(resp.content)
+            else:
+                print(f"[WARN] Feed '{feed_info['source']}' gagal diakses (HTTP {resp.status_code}): {feed_info['url']}")
+                feed = feedparser.parse(feed_info["url"], agent=RSS_USER_AGENT)
+        except Exception as e:
+            print(f"[WARN] Error mengambil feed '{feed_info['source']}': {e}")
+            feed = feedparser.parse(feed_info["url"], agent=RSS_USER_AGENT)
+
+        total_entries = len(feed.entries)
         matched_count = 0
 
         for entry in feed.entries[:MAX_ENTRIES_PER_FEED]:
@@ -390,6 +409,8 @@ def fetch_base_articles():
                 "url": link,
                 "image_url": extract_image(entry),
             })
+
+        print(f"[INFO] {feed_info['source']} ({feed_info['country']}): {matched_count}/{total_entries} entri lolos")
 
     print(f"[INFO] Total artikel terkumpul (maks {MAX_TOTAL_ARTICLES}): {len(articles)}")
     return articles
