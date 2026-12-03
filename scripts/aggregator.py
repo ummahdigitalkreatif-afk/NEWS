@@ -16,7 +16,7 @@ GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip()
 CONFIG_PATH = os.environ.get("FEEDS_CONFIG_PATH", "config/feeds.json")
 
 BATCH_SIZE = 6
-SLEEP_BETWEEN_REQUESTS = 15
+SLEEP_BETWEEN_REQUESTS = 10
 RSS_USER_AGENT = "Mozilla/5.0 (compatible; UmmahNewsAggregator/1.0; +https://github.com)"
 
 PREFERRED_MODELS = [
@@ -29,19 +29,13 @@ PREFERRED_MODELS = [
 
 EXCLUDED_MODEL_KEYWORDS = ("whisper", "guard", "tts", "orpheus", "safeguard")
 
-# Sesuai dengan AppLanguage.java
-SUPPORTED_LANGS = ["id", "ms", "en", "ja", "ko", "zh", "fr", "de", "it"]
+# Hanya 2 bahasa: Indonesia ("id") dan Inggris ("en")
+SUPPORTED_LANGS = ["id", "en"]
 
 LANG_NAMES = {
     "id": "Indonesian",
     "ms": "Malay",
     "en": "English",
-    "ja": "Japanese",
-    "ko": "Korean",
-    "zh": "Simplified Chinese",
-    "fr": "French",
-    "de": "German",
-    "it": "Italian",
 }
 
 # Kata kunci luas (EN, ID, MS) untuk menjaring topik Islami, Gaza/Palestina, dan dunia Islam
@@ -217,7 +211,15 @@ def normalize_lang_code(lang_code):
     code = (lang_code or "en").strip().lower()
     if code == "in":
         return "id"
-    return code
+    if code in ("id", "ms", "en"):
+        return code
+    return "en"
+
+
+def is_malaysia_article(article):
+    country = (article.get("country") or "").strip().lower()
+    src_lang = (article.get("source_lang") or "").strip().lower()
+    return country == "malaysia" or src_lang == "ms"
 
 
 def is_chat_capable_model(model_id):
@@ -448,7 +450,7 @@ def translate_chunk_with_groq(chunk, source_lang_code, target_lang_code):
     for attempt in range(2):
         response = requests.post(API_URL, headers=headers, json=body, timeout=60)
         if response.status_code == 429 and attempt == 0:
-            wait_sec = 25
+            wait_sec = 20
             print(f"[INFO] Rate limit (429) pada {source_lang_code}->{target_lang_code}, tunggu {wait_sec}s lalu coba ulang...")
             time.sleep(wait_sec)
             continue
@@ -476,31 +478,48 @@ def translate_articles_batched(src_articles, source_lang_code, target_lang_code)
 
 
 def build_articles_for_language(base_articles, target_lang):
-    grouped_by_source_lang = defaultdict(list)
-    for art in base_articles:
-        grouped_by_source_lang[art["source_lang"]].append(art)
-
+    to_translate_groups = defaultdict(list)
     translations_by_id = {}
 
-    for src_lang, src_articles in grouped_by_source_lang.items():
-        if src_lang == target_lang:
-            for art in src_articles:
+    for art in base_articles:
+        src_lang = art["source_lang"]
+        if target_lang == "id":
+            # Untuk news_id.json:
+            # - Artikel sudah berbahasa "id" langsung dipakai
+            # - Artikel Malaysia ("Malaysia" atau "ms") tidak diterjemahkan ke ID, langsung dicampurkan
+            if src_lang == "id" or is_malaysia_article(art):
                 translations_by_id[art["id"]] = {
                     "title": art["title"],
                     "summary": art["summary"],
                     "category": art["category"],
                     "country": art["country"],
                 }
+            else:
+                to_translate_groups[src_lang].append(art)
         else:
-            translated_map = translate_articles_batched(src_articles, src_lang, target_lang)
-            for art in src_articles:
-                t = translated_map.get(art["id"], {})
+            # Untuk news_en.json:
+            # - Artikel sudah berbahasa "en" langsung dipakai
+            # - Artikel "id" maupun Malaysia ("ms") diterjemahkan ke bahasa Inggris ("en")
+            if src_lang == "en":
                 translations_by_id[art["id"]] = {
-                    "title": t.get("title") or art["title"],
-                    "summary": t.get("summary") or art["summary"],
-                    "category": t.get("category") or art["category"],
-                    "country": t.get("country") or art["country"],
+                    "title": art["title"],
+                    "summary": art["summary"],
+                    "category": art["category"],
+                    "country": art["country"],
                 }
+            else:
+                to_translate_groups[src_lang].append(art)
+
+    for src_lang, src_articles in to_translate_groups.items():
+        translated_map = translate_articles_batched(src_articles, src_lang, target_lang)
+        for art in src_articles:
+            t = translated_map.get(art["id"], {})
+            translations_by_id[art["id"]] = {
+                "title": t.get("title") or art["title"],
+                "summary": t.get("summary") or art["summary"],
+                "category": t.get("category") or art["category"],
+                "country": t.get("country") or art["country"],
+            }
 
     localized_articles = []
     for art in base_articles:
