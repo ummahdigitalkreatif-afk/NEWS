@@ -4,6 +4,7 @@ import json
 import os
 import re
 import time
+from collections import defaultdict
 from datetime import datetime, timezone
 from bs4 import BeautifulSoup
 import requests
@@ -28,55 +29,63 @@ LANG_NAMES = {
     "it": "Italian",
 }
 
-# Kata kunci luas untuk menjaring topik Islami, Gaza/Palestina, dan dunia Islam
+# Kata kunci luas (EN, ID, MS) untuk menjaring topik Islami, Gaza/Palestina, dan dunia Islam
 ISLAMIC_KEYWORDS = [
-    # Keislaman, ibadah & istilah syariat
-    r"\bislam\b", r"\bislamic\b", r"\bmuslim\b", r"\bmuslims\b", r"\bummah\b",
-    r"\bhajj\b", r"\bumrah\b", r"\bramadan\b", r"\bramadhan\b",
-    r"\beid\b", r"\biftar\b", r"\bsahur\b", r"\bsuhoor\b",
-    r"\bmosque\b", r"\bmosques\b", r"\bmasjid\b", r"\bprayer\b", r"\bprayers\b",
-    r"\bquran\b", r"\bqur'an\b", r"\bkoran\b", r"\bhadith\b", r"\bsunnah\b",
-    r"\bhalal\b", r"\bharam\b", r"\bzakat\b", r"\bwaqf\b", r"\bsadaqah\b",
-    r"\bsharia\b", r"\bshariah\b", r"\bfiqh\b", r"\bfatwa\b",
-    r"\bimam\b", r"\bmufti\b", r"\bshaykh\b", r"\bsheikh\b", r"\bulama\b",
-    r"\bpesantren\b", r"\bmadrasa\b", r"\bmadrasah\b", r"\bhijab\b", r"\bniqab\b",
-    r"\bislamic banking\b", r"\bsukuk\b", r"\btakaful\b",
+    # Keislaman, ibadah & istilah syariat (EN, ID, MS)
+    r"\bislam\b", r"\bislamic\b", r"\bkeislaman\b",
+    r"\bmuslim\b", r"\bmuslims\b", r"\bmuslimin\b", r"\bmuslimah\b",
+    r"\bummah\b", r"\bumat islam\b",
+    r"\bhajj\b", r"\bhaji\b", r"\bumrah\b", r"\bumroh\b", r"\btabung haji\b",
+    r"\bramadan\b", r"\bramadhan\b", r"\bramadhani\b", r"\bpuasa\b",
+    r"\beid\b", r"\bidul fitri\b", r"\bidul adha\b", r"\blebaran\b", r"\baidilfitri\b", r"\baidiladha\b",
+    r"\biftar\b", r"\bbuka puasa\b", r"\bsahur\b", r"\bsuhoor\b",
+    r"\bmosque\b", r"\bmosques\b", r"\bmasjid\b", r"\bsurau\b", r"\bmushola\b", r"\bmusholla\b",
+    r"\bprayer\b", r"\bprayers\b", r"\bsalat\b", r"\bsholat\b", r"\bshalat\b", r"\bsolat\b", r"\bsembahyang\b",
+    r"\bquran\b", r"\bqur'an\b", r"\bal-quran\b", r"\bkoran\b", r"\bhadith\b", r"\bhadis\b", r"\bsunnah\b",
+    r"\bhalal\b", r"\bharam\b", r"\bzakat\b", r"\binfaq\b", r"\bsedekah\b", r"\bwaqf\b", r"\bwakaf\b", r"\bsadaqah\b",
+    r"\bsharia\b", r"\bshariah\b", r"\bsyariah\b", r"\bfiqh\b", r"\bfikih\b", r"\bfatwa\b",
+    r"\bimam\b", r"\bmufti\b", r"\bshaykh\b", r"\bsheikh\b", r"\bulama\b", r"\bkyai\b", r"\bkiai\b", r"\bustadz\b", r"\bustaz\b",
+    r"\bpesantren\b", r"\bpondok pesantren\b", r"\bmadrasa\b", r"\bmadrasah\b",
+    r"\bhijab\b", r"\bjilbab\b", r"\bniqab\b",
+    r"\bislamic banking\b", r"\bbank syariah\b", r"\bekonomi syariah\b", r"\bsukuk\b", r"\btakaful\b",
+    r"\bmuhammadiyah\b", r"\bnahdlatul ulama\b", r"\bnu\b", r"\bmui\b", r"\bjakim\b",
 
     # Gaza, Palestina, Al-Quds & tempat suci
-    r"\bgaza\b", r"\bpalestine\b", r"\bpalestinian\b", r"\bpalestinians\b",
-    r"\bpalestina\b", r"\bwest bank\b", r"\brafah\b", r"\bkhan yunis\b",
+    r"\bgaza\b", r"\bpalestine\b", r"\bpalestinian\b", r"\bpalestinians\b", r"\bpalestina\b", r"\bpalestin\b",
+    r"\bwest bank\b", r"\btepi barat\b", r"\brafah\b", r"\bkhan yunis\b",
     r"\bjerusalem\b", r"\bal-quds\b", r"\bal-aqsa\b", r"\baqsa\b",
-    r"\bmecca\b", r"\bmakkah\b", r"\bmedina\b", r"\bmadinah\b", r"\bkaaba\b",
+    r"\bmecca\b", r"\bmekah\b", r"\bmekkah\b", r"\bmakkah\b",
+    r"\bmedina\b", r"\bmadinah\b", r"\bkaaba\b", r"\bkabah\b", r"\bka'bah\b",
 
     # Organisasi & kawasan dunia Islam
-    r"\boic\b", r"\borganisation of islamic cooperation\b",
-    r"\bmiddle east\b", r"\bgulf\b", r"\barab league\b",
+    r"\boic\b", r"\boki\b", r"\borganisation of islamic cooperation\b",
+    r"\bmiddle east\b", r"\btimur tengah\b", r"\bgulf\b", r"\bteluk\b", r"\barab league\b", r"\bliga arab\b",
 ]
 
 # Pengecualian tegas: non-Muslim, gereja/agama lain, semua olahraga, & potensi penyimpangan
 EXCLUDED_KEYWORDS = [
-    # Non-Muslim, tempat ibadah & tokoh agama lain
+    # Non-Muslim, tempat ibadah & tokoh agama lain (EN, ID, MS)
     r"\bchurch\b", r"\bchurches\b", r"\bgereja\b",
     r"\bcathedral\b", r"\bkatedral\b", r"\bchapel\b", r"\bkapel\b",
-    r"\bvatican\b", r"\bpope\b", r"\bpaus\b", r"\bbishop\b", r"\buskup\b",
+    r"\bvatican\b", r"\bvatikan\b", r"\bpope\b", r"\bpaus\b", r"\bbishop\b", r"\buskup\b",
     r"\bchristian\b", r"\bchristians\b", r"\bchristianity\b", r"\bkristen\b", r"\bnasrani\b",
     r"\bcatholic\b", r"\bkatolik\b", r"\bprotestant\b", r"\bprotestan\b",
     r"\bjewish\b", r"\bjudaism\b", r"\bsynagogue\b", r"\bsinagoge\b", r"\brabbi\b",
-    r"\bhindu\b", r"\bhinduism\b", r"\btemple\b", r"\btemples\b", r"\bkuil\b", r"\bpura\b",
+    r"\bhindu\b", r"\bhinduism\b", r"\btemple\b", r"\btemples\b", r"\bkuil\b", r"\bpura\b", r"\btokong\b",
     r"\bbuddhist\b", r"\bbuddhism\b", r"\bmonastery\b", r"\bwihara\b", r"\bmonk\b", r"\bbiksu\b",
-    r"\bchristmas\b", r"\bnatal\b", r"\beaster\b", r"\bpaskah\b",
+    r"\bchristmas\b", r"\bnatal\b", r"\bkrismas\b", r"\beaster\b", r"\bpaskah\b",
     r"\bnon-muslim\b", r"\bnon muslim\b", r"\bnon-islamic\b", r"\bnon islamic\b",
 
-    # Semua jenis olahraga & kompetisi olahraga
-    r"\bsport\b", r"\bsports\b", r"\bolahraga\b",
-    r"\bfootball\b", r"\bsoccer\b", r"\bsepakbola\b", r"\bsepak bola\b",
+    # Semua jenis olahraga & kompetisi olahraga (EN, ID, MS)
+    r"\bsport\b", r"\bsports\b", r"\bolahraga\b", r"\bsukan\b",
+    r"\bfootball\b", r"\bsoccer\b", r"\bsepakbola\b", r"\bsepak bola\b", r"\bbola sepak\b",
     r"\bbasketball\b", r"\bbasket\b", r"\bbadminton\b", r"\bbulu tangkis\b", r"\bbulutangkis\b",
     r"\btennis\b", r"\btenis\b", r"\bvolleyball\b", r"\bvoli\b", r"\bgolf\b", r"\bcricket\b",
     r"\bboxing\b", r"\btinju\b", r"\bufc\b", r"\bmma\b", r"\bwrestling\b", r"\bgulat\b",
     r"\bmotogp\b", r"\bformula 1\b", r"\bf1\b", r"\brally\b", r"\bbalap\b",
     r"\bolympic\b", r"\bolympics\b", r"\bolimpiade\b", r"\bworld cup\b", r"\bpiala dunia\b",
-    r"\bleague\b", r"\bliga\b", r"\btournament\b", r"\bturnamen\b", r"\bchampionship\b",
-    r"\bmatch\b", r"\bmatches\b", r"\bpertandingan\b", r"\bstadium\b", r"\bstadion\b",
+    r"\bleague\b", r"\bliga\b", r"\btournament\b", r"\bturnamen\b", r"\bkejohanan\b", r"\bchampionship\b",
+    r"\bmatch\b", r"\bmatches\b", r"\bpertandingan\b", r"\bperlawanan\b", r"\bstadium\b", r"\bstadion\b",
     r"\bcoach\b", r"\bpelatih\b", r"\bgoal\b", r"\bgoals\b", r"\bscore\b", r"\bskor\b",
 
     # Hal berpotensi menyimpang / hiburan & larangan umum
@@ -89,7 +98,7 @@ EXCLUDED_KEYWORDS = [
 ISLAMIC_PATTERN = re.compile("|".join(ISLAMIC_KEYWORDS), re.IGNORECASE)
 EXCLUDED_PATTERN = re.compile("|".join(EXCLUDED_KEYWORDS), re.IGNORECASE)
 PALESTINE_PATTERN = re.compile(
-    r"\b(gaza|palestine|palestinian|palestinians|palestina|west bank|jerusalem|al-quds|al-aqsa|aqsa|rafah|khan yunis)\b",
+    r"\b(gaza|palestine|palestinian|palestinians|palestina|palestin|west bank|tepi barat|jerusalem|al-quds|al-aqsa|aqsa|rafah|khan yunis)\b",
     re.IGNORECASE,
 )
 
@@ -108,6 +117,13 @@ def extract_image(entry):
     return ""
 
 
+def normalize_lang_code(lang_code):
+    code = (lang_code or "en").strip().lower()
+    if code == "in":
+        return "id"
+    return code
+
+
 def load_config_data(config_path=CONFIG_PATH):
     with open(config_path, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -119,9 +135,10 @@ def load_config_data(config_path=CONFIG_PATH):
         if not feed.get("enabled", True):
             continue
         url = (feed.get("url") or "").strip()
-        source = (feed.get("source") or "Islamic News").strip()
+        source = (feed.get("source") or feed.get("name") or "Islamic News").strip()
+        source_lang = normalize_lang_code(feed.get("language") or "en")
+        country = (feed.get("country") or feed.get("region") or "International").strip()
         category = (feed.get("category") or "World").strip()
-        region = (feed.get("region") or "Global").strip()
         islamic_only = bool(feed.get("islamic_only", False))
         limit = int(feed.get("limit", 4))
 
@@ -133,8 +150,9 @@ def load_config_data(config_path=CONFIG_PATH):
         active_feeds.append({
             "url": url,
             "source": source,
+            "source_lang": source_lang,
+            "country": country,
             "category": category,
-            "region": region,
             "islamic_only": islamic_only,
             "limit": max(1, limit),
         })
@@ -202,8 +220,9 @@ def fetch_base_articles():
                 "title": title,
                 "summary": summary,
                 "category": resolved_category,
-                "region": feed_info["region"],
+                "country": feed_info["country"],
                 "source": feed_info["source"],
+                "source_lang": feed_info["source_lang"],
                 "published_at": entry.get(
                     "published", datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
                 ),
@@ -214,11 +233,13 @@ def fetch_base_articles():
     return articles
 
 
-def translate_batch_with_groq(articles, target_lang_code):
+def translate_batch_with_groq(articles, source_lang_code, target_lang_code):
     if not API_KEY or not articles:
         return {}
 
+    source_lang_name = LANG_NAMES.get(source_lang_code, source_lang_code)
     target_lang_name = LANG_NAMES.get(target_lang_code, target_lang_code)
+
     payload_wrapper = {
         "articles": [
             {
@@ -226,7 +247,7 @@ def translate_batch_with_groq(articles, target_lang_code):
                 "title": a["title"],
                 "summary": a["summary"],
                 "category": a["category"],
-                "region": a["region"],
+                "country": a["country"],
             }
             for a in articles
         ]
@@ -234,8 +255,9 @@ def translate_batch_with_groq(articles, target_lang_code):
 
     system_prompt = (
         "You are a professional news translator for an Islamic mobile app called Ummah. "
-        f"Translate 'title', 'summary', 'category', and 'region' naturally into {target_lang_name} ({target_lang_code}). "
-        "Preserve Islamic terminology accurately and respectfully. Do not modify 'id'. "
+        f"Translate from {source_lang_name} ({source_lang_code}) into {target_lang_name} ({target_lang_code}). "
+        "Translate 'title', 'summary', 'category', and 'country' naturally while preserving Islamic terms accurately and respectfully. "
+        "Do not modify 'id'. "
         "Output MUST be a valid JSON object with a single root key 'articles' containing the translated list."
     )
 
@@ -264,32 +286,64 @@ def translate_batch_with_groq(articles, target_lang_code):
     return {item["id"]: item for item in translated_list if "id" in item}
 
 
+def build_articles_for_language(base_articles, target_lang):
+    grouped_by_source_lang = defaultdict(list)
+    for art in base_articles:
+        grouped_by_source_lang[art["source_lang"]].append(art)
+
+    translations_by_id = {}
+
+    for src_lang, src_articles in grouped_by_source_lang.items():
+        if src_lang == target_lang:
+            for art in src_articles:
+                translations_by_id[art["id"]] = {
+                    "title": art["title"],
+                    "summary": art["summary"],
+                    "category": art["category"],
+                    "country": art["country"],
+                }
+        else:
+            try:
+                translated_map = translate_batch_with_groq(src_articles, src_lang, target_lang)
+                time.sleep(2)
+            except Exception as e:
+                print(f"[WARN] Gagal menerjemahkan ({src_lang} -> {target_lang}): {e}")
+                translated_map = {}
+
+            for art in src_articles:
+                t = translated_map.get(art["id"], {})
+                translations_by_id[art["id"]] = {
+                    "title": t.get("title") or art["title"],
+                    "summary": t.get("summary") or art["summary"],
+                    "category": t.get("category") or art["category"],
+                    "country": t.get("country") or art["country"],
+                }
+
+    localized_articles = []
+    for art in base_articles:
+        t = translations_by_id.get(art["id"], {})
+        localized_articles.append({
+            "id": art["id"],
+            "title": t.get("title") or art["title"],
+            "summary": t.get("summary") or art["summary"],
+            "category": t.get("category") or art["category"],
+            "country": t.get("country") or art["country"],
+            "source": art["source"],
+            "published_at": art["published_at"],
+            "url": art["url"],
+            "image_url": art["image_url"],
+        })
+
+    return localized_articles
+
+
 def generate_localized_files():
     os.makedirs("data", exist_ok=True)
     base_articles = fetch_base_articles()
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     for lang in SUPPORTED_LANGS:
-        if lang == "en":
-            localized_articles = base_articles
-        else:
-            try:
-                translated_map = translate_batch_with_groq(base_articles, lang)
-                time.sleep(3)
-            except Exception as e:
-                print(f"[WARN] Gagal menerjemahkan ke '{lang}' via Groq: {e}")
-                translated_map = {}
-
-            localized_articles = []
-            for art in base_articles:
-                item = art.copy()
-                t = translated_map.get(art["id"])
-                if t:
-                    item["title"] = t.get("title") or art["title"]
-                    item["summary"] = t.get("summary") or art["summary"]
-                    item["category"] = t.get("category") or art["category"]
-                    item["region"] = t.get("region") or art["region"]
-                localized_articles.append(item)
+        localized_articles = build_articles_for_language(base_articles, lang)
 
         output = {
             "last_updated": now_iso,
