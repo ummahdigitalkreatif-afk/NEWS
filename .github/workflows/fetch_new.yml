@@ -2,7 +2,7 @@ name: Update Islamic News Feed with Groq & Argos
 
 on:
   schedule:
-    - cron: '0 */3 * * *' # Jalan otomatis setiap 3 jam (menit ke-0 UTC)
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,6 +19,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Cache Argos Translate Packages
         uses: actions/cache@v4
@@ -27,7 +28,7 @@ jobs:
           key: argos-translate-packages-v1
 
       - name: Install Dependencies
-        run: pip install feedparser beautifulsoup4 requests argostranslate
+        run: pip install -r requirements.txt
 
       - name: Run Islamic News Aggregator
         env:
