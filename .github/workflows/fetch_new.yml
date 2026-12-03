@@ -1,24 +1,25 @@
-name: Update Islamic News Feed with Groq & Argos
+name: Update Kabar Ummah
 
 on:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  update-news:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout Repo
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
           cache: 'pip'
 
       - name: Cache Argos Translate Packages
@@ -27,18 +28,19 @@ jobs:
           path: ~/.local/share/argos-translate
           key: argos-translate-packages-v1
 
-      - name: Install Dependencies
+      - name: Install Requirements
         run: pip install -r requirements.txt
 
-      - name: Run Islamic News Aggregator
+      - name: Fetch Islamic News
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python scripts/aggregator.py
+        run: python aggregator/main.py
 
-      - name: Commit and Push JSON
+      - name: Commit Updated News
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
+          git config user.name "Kabar Ummah Bot"
+          git config user.email "bot@users.noreply.github.com"
           git add data/*.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update localized islamic news"
+          git add data/translation_cache.json
+          git diff --cached --quiet || git commit -m "Update Kabar Ummah news"
           git push
