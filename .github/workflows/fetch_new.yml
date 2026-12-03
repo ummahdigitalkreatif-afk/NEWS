@@ -1,8 +1,8 @@
-name: Update Islamic News Feed with Groq
+name: Update Islamic News Feed with Groq & Argos
 
 on:
   schedule:
-    - cron: '0 * * * *' # Jalan otomatis setiap 1 jam (menit ke-0 tiap jam UTC)
+    - cron: '0 */3 * * *' # Jalan otomatis setiap 3 jam (menit ke-0 UTC)
   workflow_dispatch:
 
 permissions:
@@ -20,10 +20,16 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install Dependencies
-        run: pip install feedparser beautifulsoup4 requests
+      - name: Cache Argos Translate Packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/argos-translate
+          key: argos-translate-packages-v1
 
-      - name: Run Groq Islamic News Aggregator
+      - name: Install Dependencies
+        run: pip install feedparser beautifulsoup4 requests argostranslate
+
+      - name: Run Islamic News Aggregator
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python scripts/aggregator.py
@@ -33,5 +39,5 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add data/*.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update localized islamic news via Groq"
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update localized islamic news"
           git push
