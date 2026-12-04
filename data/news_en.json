@@ -1,21 +1,21 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-04T14:34:15.976560+00:00",
-  "total": 146,
-  "newArticles": 79,
+  "lastUpdated": "2026-12-04T16:18:17.678625+00:00",
+  "total": 152,
+  "newArticles": 78,
   "sourcesChecked": 18,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 15,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 5,
+      "translated": 4,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -23,11 +23,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 37,
-      "accepted": 1,
-      "filtered": 36,
+      "raw": 33,
+      "accepted": 0,
+      "filtered": 33,
       "filteredFootball": 0,
-      "translated": 1,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -87,22 +87,22 @@
       "accepted": 6,
       "filtered": 14,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 9,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -168,10 +168,10 @@
       "name": "MuslimMatters",
       "status": "success",
       "raw": 10,
-      "accepted": 5,
-      "filtered": 5,
+      "accepted": 6,
+      "filtered": 4,
       "filteredFootball": 0,
-      "translated": 7,
+      "translated": 8,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -192,8 +192,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -230,17 +230,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 7,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 54,
+    "groqSuccessCalls": 84,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 48,
+    "translatedArticles": 45,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 577
+    "cacheEntries": 594
   },
   "images": {
-    "found": 146,
+    "found": 152,
     "missing": 0
   },
   "articles": [
@@ -250,8 +250,8 @@
       "description": "The KUALA LupurR: Abu Ubaiah Al-Jarrah in Sri Rampai Park, which is closed since 1 Ogos and then for higher jobs, is potentially opened earlier than the two-year contract period if the repair work can be prepared in ranks.",
       "originalTitle": "Masjid Abu Ubaidah Al-jarrah boleh dibuka lebih awal",
       "originalDescription": "KUALA LUMPUR: Masjid Abu Ubaidah Al-Jarrah di Taman Sri Rampai, di sini yang ditutup sejak 1 Ogos lalu bagi kerja menaik taraf, berpotensi dibuka lebih awal daripada tempoh kontrak dua tahun sekiranya kerja pembaikan dapat disiapkan secara berperingkat.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4BUKAA-O_BHfield_image_listing_featured_v2.var_1796390805.jpg",
@@ -280,7 +280,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BHAIRPASAM_BHfield_image_listing_featured_v2.var_1796374151.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -305,7 +305,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4SBPPERLIS-O_BHfield_image_listing_featured_v2.var_1796373727.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -318,6 +318,81 @@
       "region": "",
       "publishedAt": "2026-12-04T16:42:08+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1743683/raja-muda-perlis-saran-sbp-tahfiz-model-ulul-albab-ditubuhkan-di"
+    },
+    {
+      "id": "221a4ef3af38f5f8",
+      "title": "Afternoon recap",
+      "description": "Afternoon recap Good afternoon, Middle East Eye readers, Here's a rundown of the day's key events from the region. Bahrain has once again blocked the publication of a United Nations Panel of Experts report on Sudan, which names the United Arab Emirates as a belligerent in the country’s war, multiple UN and diplomatic sources have told Middle East Eye. US President Donald Trump has said that further strikes on Iran would “make sense” amid rising tensions over attacks on shipping in the Strait of Hormuz. Israel opened fire on what it described as \"armed suspects\" in southern Syria on Friday morning, a spokesperson from its military announced. Nabih Berri, Lebanon's speaker of parliament, was threatened with US sanctions this week in a bid to force him to distance himself from Hezbollah and spur the group's disarmament, Reuters is reporting. An air strike on Yemen's Taiz governorate has killed an unspecified number of people, the Houthi-aligned Saba news agency is reporting. Beirut braced itself for further unrest on Friday as Hezbollah called for a \"Day of Rage\" in response to a legal case brought by the Lebanese state against the group. Israeli prison authorities have been accused of distributing shampoo suspected of being intended for dogs to Palestinian prisoners amid a widespread scabies outbreak, according to a prisoners’ advocacy group. A shipping tanker has caught fire nine nautical miles east of the port of Fujairah in the UAE, injuring several crew members, the United Kingdom Maritime Trade Operations said on Friday.",
+      "originalTitle": "Afternoon recap",
+      "originalDescription": "Afternoon recap Good afternoon, Middle East Eye readers, Here's a rundown of the day's key events from the region. Bahrain has once again blocked the publication of a United Nations Panel of Experts report on Sudan, which names the United Arab Emirates as a belligerent in the country’s war, multiple UN and diplomatic sources have told Middle East Eye. US President Donald Trump has said that further strikes on Iran would “make sense” amid rising tensions over attacks on shipping in the Strait of Hormuz. Israel opened fire on what it described as \"armed suspects\" in southern Syria on Friday morning, a spokesperson from its military announced. Nabih Berri, Lebanon's speaker of parliament, was threatened with US sanctions this week in a bid to force him to distance himself from Hezbollah and spur the group's disarmament, Reuters is reporting. An air strike on Yemen's Taiz governorate has killed an unspecified number of people, the Houthi-aligned Saba news agency is reporting. Beirut braced itself for further unrest on Friday as Hezbollah called for a \"Day of Rage\" in response to a legal case brought by the Lebanese state against the group. Israeli prison authorities have been accused of distributing shampoo suspected of being intended for dogs to Palestinian prisoners amid a widespread scabies outbreak, according to a prisoners’ advocacy group. A shipping tanker has caught fire nine nautical miles east of the port of Fujairah in the UAE, injuring several crew members, the United Kingdom Maritime Trade Operations said on Friday.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T15:53:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/afternoon-recap-7"
+    },
+    {
+      "id": "449dfb27ab6a684b",
+      "title": "Tens of thousands in Gaza suffer life-altering severe injuries",
+      "description": "More than 43,000 people in the Gaza Strip have sustained injuries that may result in permanent disability or require ...",
+      "originalTitle": "Puluhan ribu orang di Gaza alami cedera berat yang mengubah hidup",
+      "originalDescription": "Lebih dari 43.000 orang di Jalur Gaza mengalami cedera yang dapat mengakibatkan kecacatan permanen atau memerlukan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/CjkinzN000011_20261204_CBMFN0A001.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T15:52:35+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5899963/puluhan-ribu-orang-di-gaza-alami-cedera-berat-yang-mengubah-hidup"
+    },
+    {
+      "id": "dcb013c5d90f7171",
+      "title": "Three weeks after Eid, what’s left of your teenager’s Ramadan?",
+      "description": "If you have a teenager at home, you’ve probably watched it happen. A Ramadan that genuinely changed them, and a Shawwal that undid most of it. In Ramadan they surprise you. They’re up for suhoor without being dragged, they pray taraweeh, they read Quran after Fajr, and at some point they tell you, quite seriously, […] The post Three weeks after Eid, what’s left of your teenager’s Ramadan? appeared first on MuslimMatters.org . The post Three weeks after Eid, what’s left of your teenager’s Ramadan? appeared first on MuslimMatters.org .",
+      "originalTitle": "Three weeks after Eid, what’s left of your teenager’s Ramadan?",
+      "originalDescription": "If you have a teenager at home, you’ve probably watched it happen. A Ramadan that genuinely changed them, and a Shawwal that undid most of it. In Ramadan they surprise you. They’re up for suhoor without being dragged, they pray taraweeh, they read Quran after Fajr, and at some point they tell you, quite seriously, […] The post Three weeks after Eid, what’s left of your teenager’s Ramadan? appeared first on MuslimMatters.org . The post Three weeks after Eid, what’s left of your teenager’s Ramadan? appeared first on MuslimMatters.org .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://muslimmatters.org/wp-content/uploads/Ramadan-Article-Images-16-300x180.png",
+      "category": "Quran & Hadith",
+      "tags": [
+        "Quran & Hadith"
+      ],
+      "source": "MuslimMatters",
+      "sources": [
+        "MuslimMatters"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T15:51:08+00:00",
+      "originalUrl": "https://muslimmatters.org/2026/12/04/three-weeks-after-eid-whats-left-of-your-teenagers-ramadan"
     },
     {
       "id": "515c9f512e5e137d",
@@ -343,6 +418,56 @@
       "region": "",
       "publishedAt": "2026-12-04T15:42:14+00:00",
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1743576/pasukan-pengaman-disokong-masuk-ke-gaza-dalam-tempoh-60-hari"
+    },
+    {
+      "id": "733b071aadb9b525",
+      "title": "Ministry of Cooperatives to Develop Mosque-Based Cooperative Concept",
+      "description": "The Ministry of Cooperatives (Kemenkop) will develop cooperatives at the mosque level to strengthen the economic ecosystem...",
+      "originalTitle": "Kemenkop akan kembangkan konsep koperasi masjid",
+      "originalDescription": "Kementerian Koperasi (Kemenkop) akan mengembangkan koperasi di tingkat masjid untuk memperkuat ekosistem ekonomi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/271256.jpg",
+      "category": "Mosques & Civilization",
+      "tags": [
+        "Mosques & Civilization"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T14:47:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5899811/kemenkop-akan-kembangkan-konsep-koperasi-masjid"
+    },
+    {
+      "id": "35530d4b48da11fc",
+      "title": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak",
+      "description": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak Submitted by Fayha Shalash on Fri, 12/04/2026 - 14:07 Prisoners’ advocacy group says detainees were given unlabelled products suspected of being intended for dogs, as concerns mount over deteriorating prison conditions The Ofer military prison between Ramallah and Baytunia in the occupied West Bank on 25 November 2023 (AFP) Off Israeli prison authorities have distributed shampoo suspected of being intended for dogs to Palestinian prisoners amid a widespread scabies outbreak, according to a prisoners’ advocacy group. The Palestinian Prisoners Society (PPS) said on Thursday that testimonies from Palestinian detainees indicated that the Israeli prison administration had distributed the products for personal hygiene. Prisoners began questioning the shampoo’s suitability after developing skin problems, including severe itching and irritation, prompting them to stop using it. Amjad al-Najjar, the PPS director-general, said the Israeli prison administration supplied the products in transparent containers without labels identifying their ingredients or manufacturers. These included shampoo and soap. He said suspicions grew among prisoners in the Nafha and Naqab prisons over the nature of the shampoo. One prisoner reportedly noticed an image of a dog on a container among the supplies. Fluent in Hebrew, he read the label and discovered that the product appeared to be intended for dogs, prompting prisoners to stop using it. \"The prisoners noticed that the itching subsided after they stopped using the shampoo, which reinforced their suspicions that it was the cause of the skin irritation they had been experiencing,” al-Najjar said. Al-Najjar said the concerns extended beyond cleaning products to the medication provided to prisoners. “These medications are not distributed according to medical protocols that would ensure the prisoners know what they are receiving or the details of the treatment,” he ",
+      "originalTitle": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak",
+      "originalDescription": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak Submitted by Fayha Shalash on Fri, 12/04/2026 - 14:07 Prisoners’ advocacy group says detainees were given unlabelled products suspected of being intended for dogs, as concerns mount over deteriorating prison conditions The Ofer military prison between Ramallah and Baytunia in the occupied West Bank on 25 November 2023 (AFP) Off Israeli prison authorities have distributed shampoo suspected of being intended for dogs to Palestinian prisoners amid a widespread scabies outbreak, according to a prisoners’ advocacy group. The Palestinian Prisoners Society (PPS) said on Thursday that testimonies from Palestinian detainees indicated that the Israeli prison administration had distributed the products for personal hygiene. Prisoners began questioning the shampoo’s suitability after developing skin problems, including severe itching and irritation, prompting them to stop using it. Amjad al-Najjar, the PPS director-general, said the Israeli prison administration supplied the products in transparent containers without labels identifying their ingredients or manufacturers. These included shampoo and soap. He said suspicions grew among prisoners in the Nafha and Naqab prisons over the nature of the shampoo. One prisoner reportedly noticed an image of a dog on a container among the supplies. Fluent in Hebrew, he read the label and discovered that the product appeared to be intended for dogs, prompting prisoners to stop using it. \"The prisoners noticed that the itching subsided after they stopped using the shampoo, which reinforced their suspicions that it was the cause of the skin irritation they had been experiencing,” al-Najjar said. Al-Najjar said the concerns extended beyond cleaning products to the medication provided to prisoners. “These medications are not distributed according to medical protocols that would ensure the prisoners know what they are receiving or the details of the treatment,” he ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/ofer-prison-afp_0.jpg.jpg?itok=LmaSx1Sp",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T14:36:27+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israel-accused-giving-palestinian-prisoners-dog-shampoo-amid-scabies-outbreak"
     },
     {
       "id": "d4e1871bd0bd9ccb",
@@ -396,9 +521,9 @@
     },
     {
       "id": "500128e480d96b27",
-      "title": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+      "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
       "description": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
-      "originalTitle": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+      "originalTitle": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
       "originalDescription": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
       "translated": false,
       "translationStatus": "not_required",
@@ -418,6 +543,32 @@
       "region": "",
       "publishedAt": "2026-12-04T14:06:02+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks"
+    },
+    {
+      "id": "cb0c07b4c193fbea",
+      "title": "ZATCA foils attempt to smuggle 15.8 kg of methamphetamine at Empty Quarter border crossing",
+      "description": "RIYADH — Saudi customs authorities at the Empty Quarter border crossing have foiled an attempt to smuggle 15.870 kilograms of methamphetamine, commonly known as shabu, concealed in a truck entering the Kingdom.Zakat, Tax and Customs Authority (ZATCA) spokesperson Hamoud Al-Harbi said the drugs were discovered hidden inside the truck’s air filter compartment during customs inspection using security technologies and detection dogs.Al-Harbi stressed that ZATCA continues to tighten controls on the Kingdom’s imports and exports across all customs ports and remains vigilant against smuggling attempts.He said the efforts reflect one of the authority’s key strategic objectives of enhancing community security and protecting society by combating the smuggling of narcotics and other prohibited substances, in coordination with the Ministry of Interior and the General Directorate of Narcotics Control.Al-Harbi urged the public to contribute to combating smuggling and protecting society and the national economy by reporting suspicious activities through the designated security hotline (1910), email or the international number (+9661910).He emphasized that reports concerning smuggling crimes and violations of the Common Customs Law are handled with complete confidentiality, with financial rewards granted to informants whose reports are verified.",
+      "originalTitle": "ZATCA foils attempt to smuggle 15.8 kg of methamphetamine at Empty Quarter border crossing",
+      "originalDescription": "RIYADH — Saudi customs authorities at the Empty Quarter border crossing have foiled an attempt to smuggle 15.870 kilograms of methamphetamine, commonly known as shabu, concealed in a truck entering the Kingdom.Zakat, Tax and Customs Authority (ZATCA) spokesperson Hamoud Al-Harbi said the drugs were discovered hidden inside the truck’s air filter compartment during customs inspection using security technologies and detection dogs.Al-Harbi stressed that ZATCA continues to tighten controls on the Kingdom’s imports and exports across all customs ports and remains vigilant against smuggling attempts.He said the efforts reflect one of the authority’s key strategic objectives of enhancing community security and protecting society by combating the smuggling of narcotics and other prohibited substances, in coordination with the Ministry of Interior and the General Directorate of Narcotics Control.Al-Harbi urged the public to contribute to combating smuggling and protecting society and the national economy by reporting suspicious activities through the designated security hotline (1910), email or the international number (+9661910).He emphasized that reports concerning smuggling crimes and violations of the Common Customs Law are handled with complete confidentiality, with financial rewards granted to informants whose reports are verified.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/04/2804099.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Islamic Economy"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-04T13:39:48+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666739/saudi-arabia/saudi-customs-foils-attempt-to-smuggle-1587-kg-of-methamphetamine"
     },
     {
       "id": "513090ddec6a4762",
@@ -476,12 +627,12 @@
       "description": "AMBON — Over 1,000 Muslim intellectuals from various regional organizations (orwil) and local organizations (orda) across Indonesia, along with international representatives, filled the Auditorium of Pattimura University (Unpatti) in Ambon City, Maluku...",
       "originalTitle": "Muktamar VIII ICMI di Ambon Jadi Ruang Gagasan Strategis Cendekiawan Muslim untuk Indonesia",
       "originalDescription": "AMBON — Lebih dari 1.000 cendekiawan Muslim dari berbagai organisasi wilayah (orwil) dan organisasi daerah (orda) se-Indonesia hingga perwakilan luar negeri memadati Auditorium Universitas Pattimura (Unpatti), Kota Ambon, Maluku...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/_261204201408-279.png",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -501,12 +652,12 @@
       "description": "Indeed, those who disbelieve are in a state of sanctity.",
       "originalTitle": "Benarkah Keutamaan Zikir Setelah Shalat Subuh Setara Pahala Haji dan Umrah?",
       "originalDescription": "Mengulas keutamaan zikir setelah shalat Subuh yang disebut berpahala setara haji dan umrah berdasarkan hadis dan penjelasan ulama.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2693_1796342908.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -526,12 +677,12 @@
       "description": "The National Library of King Fahd in Riyadh keeps a rare script of Al-Madkhal ila Ma'rifat Book of Al-Iklil who is over 800 years old and talks about the true piety of the Prophet.",
       "originalTitle": "Hanya 10 Lembar: Detail Naskah Langka 'Al-Madkhal ila Ma'rifat Kitab Al-Iklil' di Perpustakaan Raja Fahd",
       "originalDescription": "Perpustakaan Nasional Raja Fahd di Riyadh menyimpan naskah langka 'Al-Madkhal ila Ma'rifat Kitab Al-Iklil' yang berusia lebih dari 800 tahun dan membahas penilaian hadis Nabi.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796388801751-tVvRtRgI.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -602,8 +753,8 @@
       "description": "JAKARTA – The Regional Conference (Konferwil) of Nahdlatul Ulama (NU) in DKI Jakarta has appointed K.H. Muhyidin Ishaq as Rais Syuriyah and H. Sulton Mu’minah as Chairman of the Tanfidziyah of the Regional Executive Board of Nahdlatul Ulama (PWNU)...",
       "originalTitle": "NU DKI Tetapkan KH Muhyidin Ishaq Jadi Rais Syuriyah dan H Sulton Mu’minah sebagai Ketua Tanfidziyah",
       "originalDescription": "JAKARTA – Konferensi Wilayah (Konferwil) Nahdlatul Ulama (NU) DKI Jakarta menetapkan K.H. Muhyidin Ishaq sebagai Rais Syuriyah dan H. Sulton Mu’minah sebagai Ketua Tanfidziyah Pengurus Wilayah Nahdlatul Ulama (PWNU)...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/konferensi-wilayah-konferwil-nahdlatul-ulama-nu-dki-jakarta-menetapkan_261204192301-874.jpg",
@@ -632,7 +783,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -657,7 +808,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_1779.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -860,7 +1011,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1337,7 +1488,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1513,7 +1664,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/ulama-hadits-ilustrasi-_140219113532-356.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1714,7 +1865,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/08/28/shalat-jumat-di-masjid-darurat-pascagempa-ntt-2851949.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1765,7 +1916,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/9902_1796339887.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1790,7 +1941,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2569,7 +2720,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2694,7 +2845,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/044593500-1773156200-830-556.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2794,7 +2945,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2844,7 +2995,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Dadan-Kahmad.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3020,7 +3171,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-55_1796189657.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3120,7 +3271,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/082046000-1689493744-830-556.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3145,7 +3296,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-02t120251372_1796188606.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3320,7 +3471,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/042303200-1796237238-21467jpg.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3495,7 +3646,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masjid-di-texas-dibakar_1796205265.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3596,7 +3747,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3774,7 +3925,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/now_im_hui_shahadah_scene-1024x683.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
