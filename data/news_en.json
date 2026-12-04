@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-04T21:03:55.832621+00:00",
-  "total": 168,
-  "newArticles": 85,
+  "lastUpdated": "2026-12-04T22:04:57.168348+00:00",
+  "total": 170,
+  "newArticles": 72,
   "sourcesChecked": 18,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 15,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -23,9 +23,9 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 36,
+      "raw": 37,
       "accepted": 0,
-      "filtered": 36,
+      "filtered": 37,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -36,8 +36,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 12,
-      "filtered": 3,
+      "accepted": 11,
+      "filtered": 4,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,25 +84,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 0,
-      "translated": 14,
+      "translated": 13,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -156,8 +156,8 @@
       "name": "About Islam",
       "status": "success",
       "raw": 10,
-      "accepted": 6,
-      "filtered": 4,
+      "accepted": 4,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -178,15 +178,15 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 1,
-      "translated": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     },
     {
       "name": "Bernama",
@@ -230,20 +230,70 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 13,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 59,
+    "groqSuccessCalls": 91,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 48,
+    "translatedArticles": 49,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 639
+    "cacheEntries": 646
   },
   "images": {
-    "found": 168,
+    "found": 170,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "cc60a288deb5d998",
+      "title": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
+      "description": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza Qatar's Emir Sheikh Tamim bin Hamad Al Thani and the US President Donald Trump discussed diplomatic efforts to reduce regional tensions, ensure freedom of maritime navigation and strengthen security and stability in the region during a phone call on Friday, Sheikh Tamim's office said. Qatar has played a key mediating role in efforts to resolve the conflict between the United States and Iran since the war erupted in February, leveraging its ties with both sides and working alongside regional partners to facilitate diplomacy. The two sides also discussed developments in Gaza, efforts to protect civilians and ensure humanitarian aid reaches them, while Sheikh Tamim reaffirmed Qatar's support for dialogue and peaceful resolution of disputes.",
+      "originalTitle": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
+      "originalDescription": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza Qatar's Emir Sheikh Tamim bin Hamad Al Thani and the US President Donald Trump discussed diplomatic efforts to reduce regional tensions, ensure freedom of maritime navigation and strengthen security and stability in the region during a phone call on Friday, Sheikh Tamim's office said. Qatar has played a key mediating role in efforts to resolve the conflict between the United States and Iran since the war erupted in February, leveraging its ties with both sides and working alongside regional partners to facilitate diplomacy. The two sides also discussed developments in Gaza, efforts to protect civilians and ensure humanitarian aid reaches them, while Sheikh Tamim reaffirmed Qatar's support for dialogue and peaceful resolution of disputes.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/beirut-hezbollah-protests.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T21:55:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and"
+    },
+    {
+      "id": "f3baed9c0c550b20",
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "description": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "originalTitle": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "originalDescription": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1330be-1796419774.jpg?resize=1920%2C1440",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T21:30:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza"
+    },
     {
       "id": "2e813428b7060a2a",
       "title": "Aljarrah Abu Mosque may be opened early",
@@ -300,8 +350,8 @@
       "description": "The Madinah Business Support Center is hosting consultation and mentoring sessions for entrepreneurs and business owners from December 6 to 10.",
       "originalTitle": "Pusat Dukungan Usaha di Madinah Gelar Sesi Konsultasi Pengembangan Proyek",
       "originalDescription": "Pusat Dukungan Usaha di Madinah mengadakan sesi konsultasi dan pendampingan bagi wirausaha dan pemilik usaha pada 6-10 Desember.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/template-logo-1-1796417361573-TWKjvTif.jpg",
@@ -530,7 +580,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261120/21386bf17de0-2026-11-20T045426Z_1775682050_RC2GROAV4LIZ_RTRMADP_3_MYANMAR-ROHINGYA-UNGA-PRESIDENT.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -580,7 +630,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BHAIRPASAM_BHfield_image_listing_featured_v2.var_1796374151.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -605,7 +655,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261204/2aa36e6197b1-2026-12-04T080412Z_1633812610_RC2Q0PAQ5E0F_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -630,7 +680,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4SBPPERLIS-O_BHfield_image_listing_featured_v2.var_1796373727.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -755,7 +805,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/Ramadan-Article-Images-16-300x180.png",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1003,8 +1053,8 @@
       "description": "PDIP Caption Selly Andriany Gantina soroti 1,499 PPPU problem from 3,634. Selly asked for the protection of the congregation and the firm action of deception.",
       "originalTitle": "PDIP Desak Travel Umrah Bermasalah Ditindak: Jangan Jadi Ladang Penipuan",
       "originalDescription": "Kapoksi PDIP Selly Andriany Gantina soroti 1.499 PPIU bermasalah dari 3.634. Selly minta perlindungan jemaah umrah dan tindakan tegas terhadap penipuan.",
-      "translated": false,
-      "translationStatus": "not_required",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://akcdn.detik.net.id/community/media/visual/2025/06/04/selly-andriany-gantina-1749016794439_169.jpeg?w=360&q=90",
@@ -1033,7 +1083,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/_261204201408-279.png",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1058,7 +1108,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2693_1796342908.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1083,7 +1133,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796388801751-tVvRtRgI.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1184,7 +1234,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1209,7 +1259,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_1779.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1412,7 +1462,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1889,7 +1939,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2065,7 +2115,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/ulama-hadits-ilustrasi-_140219113532-356.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2266,7 +2316,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/08/28/shalat-jumat-di-masjid-darurat-pascagempa-ntt-2851949.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2317,7 +2367,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/9902_1796339887.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2342,7 +2392,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3066,8 +3116,8 @@
       "description": "JAKARTA -- Indonesia's Ministry of Hajj and Umrah (Kemenhaj) is strengthening its health management policies for the 1448 AH/2027 season in response to a high number of critical and comatose cases and the significant financial burden of pilgrim medical care...",
       "originalTitle": "Perketat Istithaah dan Tekan Kasus Kritis, Kemenhaj Siapkan Kebijakan Kesehatan Haji 1448 H",
       "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI memperkuat kebijakan penyelenggaraan kesehatan haji untuk musim 1448 H/2027 menyusul tingginya angka kasus gawat dan koma serta beban biaya perawatan jemaah...",
-      "translated": false,
-      "translationStatus": "not_required",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/_261203175454-788.png",
@@ -3121,7 +3171,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3246,7 +3296,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/044593500-1773156200-830-556.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3346,7 +3396,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3396,7 +3446,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Dadan-Kahmad.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3572,7 +3622,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-55_1796189657.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3672,7 +3722,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/082046000-1689493744-830-556.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3697,7 +3747,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-02t120251372_1796188606.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3872,7 +3922,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/042303200-1796237238-21467jpg.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4047,7 +4097,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masjid-di-texas-dibakar_1796205265.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4148,7 +4198,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4326,7 +4376,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/now_im_hui_shahadah_scene-1024x683.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],

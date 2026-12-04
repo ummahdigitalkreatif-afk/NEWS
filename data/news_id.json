@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-04T21:03:55.832621+00:00",
-  "total": 168,
-  "newArticles": 85,
+  "lastUpdated": "2026-12-04T22:04:57.168348+00:00",
+  "total": 170,
+  "newArticles": 72,
   "sourcesChecked": 18,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 15,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -23,9 +23,9 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 36,
+      "raw": 37,
       "accepted": 0,
-      "filtered": 36,
+      "filtered": 37,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -36,8 +36,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 12,
-      "filtered": 3,
+      "accepted": 11,
+      "filtered": 4,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,25 +84,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 0,
-      "translated": 14,
+      "translated": 13,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -156,8 +156,8 @@
       "name": "About Islam",
       "status": "success",
       "raw": 10,
-      "accepted": 6,
-      "filtered": 4,
+      "accepted": 4,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -178,15 +178,15 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 1,
-      "translated": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     },
     {
       "name": "Bernama",
@@ -230,20 +230,70 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 13,
+    "groqSuccessCalls": 4,
     "groqLimitHit": false,
     "argosSuccessCalls": 0,
     "targetLanguage": "id",
-    "translatedArticles": 83,
+    "translatedArticles": 85,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 638
+    "cacheEntries": 646
   },
   "images": {
-    "found": 168,
+    "found": 170,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "cc60a288deb5d998",
+      "title": "Emir Qatar dan Trump Bahas Diplomasi Regional, Keamanan Maritim, dan Gaza",
+      "description": "Emir Qatar, Sheikh Tamim bin Hamad Al Thani, dan Presiden Amerika Serikat, Donald Trump, membahas upaya diplomatik untuk meredakan ketegangan regional, menjamin kebebasan navigasi maritim, serta memperkuat keamanan dan stabilitas di kawasan tersebut dalam sebuah panggilan telepon pada hari Jumat, menurut kantor Sheikh Tamim. Qatar telah memainkan peran mediasi utama dalam upaya penyelesaian konflik antara Amerika Serikat dan Iran sejak pecahnya perang pada Februari, dengan memanfaatkan hubungannya dengan kedua belah pihak dan bekerja sama dengan mitra regional untuk memfasilitasi diplomasi. Kedua belah pihak juga membahas perkembangan di Gaza, upaya untuk melindungi warga sipil, dan memastikan bantuan kemanusiaan sampai kepada mereka, sementara Sheikh Tamim menegaskan kembali dukungan Qatar terhadap dialog dan penyelesaian sengketa secara damai.",
+      "originalTitle": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
+      "originalDescription": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza Qatar's Emir Sheikh Tamim bin Hamad Al Thani and the US President Donald Trump discussed diplomatic efforts to reduce regional tensions, ensure freedom of maritime navigation and strengthen security and stability in the region during a phone call on Friday, Sheikh Tamim's office said. Qatar has played a key mediating role in efforts to resolve the conflict between the United States and Iran since the war erupted in February, leveraging its ties with both sides and working alongside regional partners to facilitate diplomacy. The two sides also discussed developments in Gaza, efforts to protect civilians and ensure humanitarian aid reaches them, while Sheikh Tamim reaffirmed Qatar's support for dialogue and peaceful resolution of disputes.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/beirut-hezbollah-protests.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T21:55:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and"
+    },
+    {
+      "id": "f3baed9c0c550b20",
+      "title": "Lewis Hamilton Desak Upaya Internasional Darurat untuk Bantuan Banjir di Gaza",
+      "description": "Juara Formula One, Lewis Hamilton, mendesak tindakan kemanusiaan segera di Gaza di tengah kondisi banjir dan cuaca musim dingin yang ekstrem.",
+      "originalTitle": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "originalDescription": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1330be-1796419774.jpg?resize=1920%2C1440",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T21:30:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza"
+    },
     {
       "id": "2e813428b7060a2a",
       "title": "Masjid Abu Ubaidah Al-jarrah boleh dibuka lebih awal",
