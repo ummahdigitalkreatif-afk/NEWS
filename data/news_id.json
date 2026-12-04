@@ -1,9 +1,9 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-04T09:29:11.131235+00:00",
-  "total": 125,
-  "newArticles": 80,
+  "lastUpdated": "2026-12-04T11:15:14.330602+00:00",
+  "total": 129,
+  "newArticles": 79,
   "sourcesChecked": 18,
   "sourcesSucceeded": 15,
   "sourcesFailed": 3,
@@ -12,10 +12,10 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 2,
+      "translated": 3,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,32 +84,32 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 0,
-      "translated": 12,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 100,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 100,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
       "status": "success",
       "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -119,9 +119,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 44,
+      "raw": 43,
       "accepted": 15,
-      "filtered": 29,
+      "filtered": 28,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -190,15 +190,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x741758e7a690>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Sinar Harian",
@@ -216,8 +216,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -230,17 +230,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 10,
+    "groqSuccessCalls": 9,
     "groqLimitHit": false,
     "argosSuccessCalls": 0,
     "targetLanguage": "id",
-    "translatedArticles": 58,
+    "translatedArticles": 59,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 510
+    "cacheEntries": 528
   },
   "images": {
-    "found": 125,
+    "found": 129,
     "missing": 0
   },
   "articles": [
@@ -345,6 +345,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1743130/masjid-dibina-guna-wang-peninggalan-almarhum-tunku-abdul-jalil-reka"
     },
     {
+      "id": "0eb77b05731a3c07",
+      "title": "Generator utama Stasiun Ambulans Gaza mati akibat krisis bahan bakar",
+      "description": "Generator listrik utama di Stasiun Ambulans Pusat di Kota Gaza, Palestina, berhenti beroperasi akibat kekurangan bahan ...",
+      "originalTitle": "Generator utama Stasiun Ambulans Gaza mati akibat krisis bahan bakar",
+      "originalDescription": "Generator listrik utama di Stasiun Ambulans Pusat di Kota Gaza, Palestina, berhenti beroperasi akibat kekurangan bahan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/05/20/CjkinzN000004_20260520_CBMFN0A001a.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T11:10:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5899147/generator-utama-stasiun-ambulans-gaza-mati-akibat-krisis-bahan-bakar"
+    },
+    {
       "id": "4189e838ab633776",
       "title": "Ulama terkemuka Pakistan antara pakar rujuk Majlis Penasihat Pondok dan Turath",
       "description": "KUALA LUMPUR: Datuk Seri Anwar Ibrahim menzahirkan penghargaan kepada ulama terkemuka Pakistan, Maulana Muhammad Taqi Usmani, atas kesudian beliau menjadi seorang daripada pakar rujuk Majlis Penasihat Pondok dan Turath yang ditubuhkan Kerajaan Malaysia.",
@@ -368,6 +393,57 @@
       "region": "",
       "publishedAt": "2026-12-04T11:04:40+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1743104/ulama-terkemuka-pakistan-antara-pakar-rujuk-majlis-penasihat-pondok"
+    },
+    {
+      "id": "ec7c06e2da206589",
+      "title": "Baznas RI bagikan praktik pengelolaan zakat modern dengan Arab Saudi",
+      "description": "Badan Amil Zakat Nasional (Baznas) RI menerima kunjungan delegasi peserta program Saudi Fellowship for Nonprofit ...",
+      "originalTitle": "Baznas RI bagikan praktik pengelolaan zakat modern dengan Arab Saudi",
+      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI menerima kunjungan delegasi peserta program Saudi Fellowship for Nonprofit ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_20261204_081503.jpg.jpeg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah",
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T10:29:08+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5899043/baznas-ri-bagikan-praktik-pengelolaan-zakat-modern-dengan-arab-saudi"
+    },
+    {
+      "id": "2e30153db57cc384",
+      "title": "Menteri India, ajudan Modi, gunakan kata-kata rasis anti-Islam di Parlemen",
+      "description": "Menteri Dalam Negeri Amit Shah mendapat kecaman keras karena menggunakan kata-kata rasis anti-Islam yang dianggap merendahkan umat Muslim.",
+      "originalTitle": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+      "originalDescription": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
+      "category": "Quran & Hadith",
+      "tags": [
+        "Quran & Hadith"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T10:11:57+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament"
     },
     {
       "id": "a504c03dc5325e2c",
@@ -518,6 +594,31 @@
       "region": "",
       "publishedAt": "2026-12-04T07:02:57+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-burn-vehicles-spray-paint-revenge-during-nablus-attack"
+    },
+    {
+      "id": "e40c2c785945d5a1",
+      "title": "Hujan dan Banjir Perparah Krisis Kemanusiaan di Gaza, WHO Laporkan 530 Kasus Meningitis",
+      "description": "Cuaca ekstrem memperburuk krisis kemanusiaan di Gaza. WHO melaporkan lebih dari 530 kasus meningitis dan empat kematian, terutama pada bayi.",
+      "originalTitle": "Hujan dan Banjir Perparah Krisis Kemanusiaan di Gaza, WHO Laporkan 530 Kasus Meningitis",
+      "originalDescription": "Cuaca ekstrem memperburuk krisis kemanusiaan di Gaza. WHO melaporkan lebih dari 530 kasus meningitis dan empat kematian, terutama pada bayi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002779812_1796381409.webp",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T07:00:34+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/hujan-dan-banjir-perparah-krisis-kemanusiaan-di-gaza-l-who-laporkan-530-kasus-meningitis-hZbTk"
     },
     {
       "id": "9faed731a23d8fdf",

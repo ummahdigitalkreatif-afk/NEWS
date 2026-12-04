@@ -1,9 +1,9 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-04T09:29:11.131235+00:00",
-  "total": 125,
-  "newArticles": 80,
+  "lastUpdated": "2026-12-04T11:15:14.330602+00:00",
+  "total": 129,
+  "newArticles": 79,
   "sourcesChecked": 18,
   "sourcesSucceeded": 15,
   "sourcesFailed": 3,
@@ -12,10 +12,10 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 2,
+      "translated": 3,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,32 +84,32 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 0,
-      "translated": 12,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 100,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 100,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
       "status": "success",
       "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -119,9 +119,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 44,
+      "raw": 43,
       "accepted": 15,
-      "filtered": 29,
+      "filtered": 28,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -190,15 +190,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x741758e7a690>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Sinar Harian",
@@ -216,8 +216,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -230,17 +230,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 70,
+    "groqSuccessCalls": 72,
     "groqLimitHit": false,
     "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 30,
+    "translatedArticles": 34,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 510
+    "cacheEntries": 528
   },
   "images": {
-    "found": 125,
+    "found": 129,
     "missing": 0
   },
   "articles": [
@@ -250,8 +250,8 @@
       "description": "JASIN: The king tide phenomenon is expected to occur twice in Melaka this month, from December 7 to 9 and December 22 to 27, said the Secretary of the Melaka State Disaster Management Committee (JPBN), Lieutenant Colonel (PA) Kamarulsyah Muslim.",
       "originalTitle": "Fenomena air pasang besar dijangka berlaku 2 kali di Melaka bulan ini",
       "originalDescription": "JASIN: Fenomena air pasang besar dijangka berlaku dua kali di Melaka bulan ini, iaitu dari 7 hingga 9 Disember dan 22 hingga 27 Disember, kata Sekretariat Jawatankuasa Pengurusan Bencana Negeri (JPBN) Melaka, Leftenan Kolonel (PA) Kamarulsyah Muslim.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BHAIRPASAM_BHfield_image_listing_featured_v2.var_1796374151.jpg",
@@ -275,8 +275,8 @@
       "description": "KANGAR: The Crown Prince of Perlis, Tuanku Syed Faizuddin Putra Jamalullail, has proposed the establishment of a Full-Boarding School (SBP) based on the Ulul Albab Model Tahfiz (TMUA) concept in Perlis. This initiative aims to expand access to quality education that integrates academic excellence, mastery of the Quran, and the character development of the younger generation.",
       "originalTitle": "Raja Muda Perlis saran SBP Tahfiz Model Ulul Albab ditubuhkan di Perlis",
       "originalDescription": "KANGAR: Raja Muda Perlis Tuanku Syed Faizuddin Putra Jamalullail menyarankan sebuah Sekolah Berasrama Penuh (SBP) berkonsepkan Tahfiz Model Ulul Albab (TMUA) ditubuhkan di Perlis dalam usaha memperluas akses pendidikan berkualiti, yang mengintegrasikan kecemerlangan akademik, penguasaan al-Quran dan pembangunan sahsiah generasi muda.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4SBPPERLIS-O_BHfield_image_listing_featured_v2.var_1796373727.jpg",
@@ -300,8 +300,8 @@
       "description": "The international safety mission at the National Presidential Security Institute (US), Donald Trump will be stationed in Gaza in 60 days.",
       "originalTitle": "Pasukan pengaman disokong AS masuk ke Gaza dalam tempoh 60 hari",
       "originalDescription": "KIRYAT GAT: Misi pengaman antarabangsa disokong Lembaga Keamanan pimpinan Presiden Amerika Syarikat (AS), Donald Trump akan ditempatkan di Gaza dalam tempoh 60 hari.",
-      "translated": false,
-      "translationStatus": "not_required",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/bh4back-o_BHfield_image_listing_featured_v2.var_1796370133.jpg",
@@ -345,6 +345,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1743130/masjid-dibina-guna-wang-peninggalan-almarhum-tunku-abdul-jalil-reka"
     },
     {
+      "id": "0eb77b05731a3c07",
+      "title": "Main generator at Gaza Ambulance Station shuts down due to fuel crisis",
+      "description": "The main power generator at the Central Ambulance Station in Gaza City, Palestine, has ceased operations due to a fuel shortage...",
+      "originalTitle": "Generator utama Stasiun Ambulans Gaza mati akibat krisis bahan bakar",
+      "originalDescription": "Generator listrik utama di Stasiun Ambulans Pusat di Kota Gaza, Palestina, berhenti beroperasi akibat kekurangan bahan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/05/20/CjkinzN000004_20260520_CBMFN0A001a.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T11:10:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5899147/generator-utama-stasiun-ambulans-gaza-mati-akibat-krisis-bahan-bakar"
+    },
+    {
       "id": "4189e838ab633776",
       "title": "Prominent Pakistani Scholar Among Advisors to the Pondok and Turath Advisory Council",
       "description": "KUALA LUMPUR: Datuk Seri Anwar Ibrahim expressed his appreciation to the prominent Pakistani scholar, Maulana Muhammad Taqi Usmani, for his willingness to serve as one of the advisors to the Pondok and Turath Advisory Council established by the Malaysian Government.",
@@ -368,6 +393,57 @@
       "region": "",
       "publishedAt": "2026-12-04T11:04:40+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1743104/ulama-terkemuka-pakistan-antara-pakar-rujuk-majlis-penasihat-pondok"
+    },
+    {
+      "id": "ec7c06e2da206589",
+      "title": "Baznas RI Shares Modern Zakat Management Practices with Saudi Arabia",
+      "description": "The National Zakat Collection Agency (Baznas) of Indonesia received a visit from a delegation of participants in the Saudi Fellowship for Nonprofit...",
+      "originalTitle": "Baznas RI bagikan praktik pengelolaan zakat modern dengan Arab Saudi",
+      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI menerima kunjungan delegasi peserta program Saudi Fellowship for Nonprofit ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_20261204_081503.jpg.jpeg",
+      "category": "Islamic Economy",
+      "tags": [
+        "Islamic Economy",
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T10:29:08+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5899043/baznas-ri-bagikan-praktik-pengelolaan-zakat-modern-dengan-arab-saudi"
+    },
+    {
+      "id": "2e30153db57cc384",
+      "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+      "description": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+      "originalTitle": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+      "originalDescription": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
+      "category": "Quran & Hadith",
+      "tags": [
+        "Quran & Hadith"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-04T10:11:57+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament"
     },
     {
       "id": "a504c03dc5325e2c",
@@ -518,6 +594,31 @@
       "region": "",
       "publishedAt": "2026-12-04T07:02:57+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-burn-vehicles-spray-paint-revenge-during-nablus-attack"
+    },
+    {
+      "id": "e40c2c785945d5a1",
+      "title": "Rain and Flooding Worsen Humanitarian Crisis in Gaza, WHO Reports 530 Meningitis Cases",
+      "description": "Extreme weather has exacerbated the humanitarian crisis in Gaza. The WHO has reported over 530 cases of meningitis and four deaths, primarily among infants.",
+      "originalTitle": "Hujan dan Banjir Perparah Krisis Kemanusiaan di Gaza, WHO Laporkan 530 Kasus Meningitis",
+      "originalDescription": "Cuaca ekstrem memperburuk krisis kemanusiaan di Gaza. WHO melaporkan lebih dari 530 kasus meningitis dan empat kematian, terutama pada bayi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002779812_1796381409.webp",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-04T07:00:34+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/hujan-dan-banjir-perparah-krisis-kemanusiaan-di-gaza-l-who-laporkan-530-kasus-meningitis-hZbTk"
     },
     {
       "id": "9faed731a23d8fdf",
@@ -2259,8 +2360,8 @@
       "description": "There's something special about dawn time. While some were still asleep, a voice began to be heard calling men to God. The air is still cold, the streets are still uncrowded, and most of the world's activity has not yet begun. Such is the time when a Muslim is tested to abandon his sleeping comfort and to fulfill the call of prayer. Get up before dawn does require effort. The sense of [...] The post of the early dawn: two more valuable Raakat than the world applied first on Mukmadiyah.",
       "originalTitle": "Menghidupkan Waktu Subuh: Dua Rakaat yang Lebih Berharga daripada Dunia",
       "originalDescription": "Ada sesuatu yang istimewa dari waktu Subuh. Ketika sebagian orang masih terlelap, azan mulai terdengar memanggil manusia untuk menghadap Allah. Udara masih dingin, jalanan belum ramai, dan sebagian besar aktivitas dunia belum dimulai. Pada waktu seperti inilah seorang Muslim diuji untuk meninggalkan kenyamanan tidurnya dan memenuhi panggilan salat. Bangun sebelum Subuh memang membutuhkan usaha. Rasa […] The post Menghidupkan Waktu Subuh: Dua Rakaat yang Lebih Berharga daripada Dunia appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
@@ -2535,8 +2636,8 @@
       "description": "The culinary bazaar at the opening of the 21th PWNU DKI Jakarta becomes the vessel of the UMKM offenders to market products and add income.",
       "originalTitle": "Bazar UMKM Meriahkan Pembukaan Konferwil Ke-21 PWNU Jakarta di Pesantren Al-Tsaqafah Ciganjur",
       "originalDescription": "Bazar kuliner di pembukaan Konferwil Ke-21 PWNU DKI Jakarta menjadi wadah pelaku UMKM memasarkan produk dan menambah pendapatan.",
-      "translated": false,
-      "translationStatus": "not_required",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002185003_1796265270.webp",
