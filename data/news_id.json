@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-05T09:07:52.844393+00:00",
-  "total": 195,
-  "newArticles": 99,
+  "lastUpdated": "2026-12-05T10:09:43.017011+00:00",
+  "total": 200,
+  "newArticles": 89,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -23,9 +23,9 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 32,
+      "raw": 28,
       "accepted": 0,
-      "filtered": 32,
+      "filtered": 28,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,8 +84,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 7,
-      "filtered": 13,
+      "accepted": 6,
+      "filtered": 14,
       "filteredFootball": 0,
       "translated": 8,
       "translationPartial": 0,
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 47,
-      "accepted": 13,
-      "filtered": 34,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Hidayatullah",
@@ -132,8 +132,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -214,15 +214,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7b1f8e3e9370>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -266,17 +266,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 7,
-    "groqLimitHit": false,
-    "argosSuccessCalls": 0,
+    "groqSuccessCalls": 0,
+    "groqLimitHit": true,
+    "argosSuccessCalls": 9,
     "targetLanguage": "id",
-    "translatedArticles": 100,
+    "translatedArticles": 101,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 881
+    "cacheEntries": 898
   },
   "images": {
-    "found": 195,
+    "found": 200,
     "missing": 0
   },
   "articles": [
@@ -330,6 +330,106 @@
       "region": "",
       "publishedAt": "2026-12-05T12:30:31+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/wilayah/2026/12/1744857/2000-asnaf-di-peringat-terima-zakat-rm200"
+    },
+    {
+      "id": "563fd2530ccc35ce",
+      "title": "570 lebih kasus suspek meningitis dan tiga kematian dilaporkan di Gaza",
+      "description": "Lebih dari 570 kasus suspek meningitis dan tiga kematian dilaporkan di Jalur Gaza sejak pertengahan Oktober, kata ...",
+      "originalTitle": "570 lebih kasus suspek meningitis dan tiga kematian dilaporkan di Gaza",
+      "originalDescription": "Lebih dari 570 kasus suspek meningitis dan tiga kematian dilaporkan di Jalur Gaza sejak pertengahan Oktober, kata ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/CmxztpE000004_20261203_PEPFN0A001.jpg",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T09:35:10+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5900883/570-lebih-kasus-suspek-meningitis-dan-tiga-kematian-dilaporkan-di-gaza"
+    },
+    {
+      "id": "9e40df26a0348088",
+      "title": "'Cukup dengan pengepungan': penduduk Gaza pertempuran banjir dan penyakit",
+      "description": "Dua belas kamp perpindahannya banjir dalam semalam saat badai melanda Gaza, dan WHO memperingatkan banjir menyebabkan wabah meningitis.",
+      "originalTitle": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+      "originalDescription": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b13ccc761419-1796459719.jpg?resize=1920%2C1440",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T09:27:29+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease"
+    },
+    {
+      "id": "3712aa6554d5f6bc",
+      "title": "Rektor UIN Jakarta ajak sikapi dinamika nasional secara bijaksana",
+      "description": "Rektor Universitas Islam Negeri (UIN) Jakarta Asep Saepudin Jahar mengajak seluruh elemen bangsa untuk menyikapi ...",
+      "originalTitle": "Rektor UIN Jakarta ajak sikapi dinamika nasional secara bijaksana",
+      "originalDescription": "Rektor Universitas Islam Negeri (UIN) Jakarta Asep Saepudin Jahar mengajak seluruh elemen bangsa untuk menyikapi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/05/21836.jpg",
+      "category": "Pendidikan Islam",
+      "tags": [
+        "Pendidikan Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T09:26:10+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5900871/rektor-uin-jakarta-ajak-sikapi-dinamika-nasional-secara-bijaksana"
+    },
+    {
+      "id": "a24d4419671d8afa",
+      "title": "PKB dorong peningkatan skill guru SLB dalam mengajarkan baca Al Quran",
+      "description": "Partai Kebangkitan Bangsa (PKB) mendorong peningkatan skill atau kemampuan guru sekolah luar biasa (SLB) dalam ...",
+      "originalTitle": "PKB dorong peningkatan skill guru SLB dalam mengajarkan baca Al Quran",
+      "originalDescription": "Partai Kebangkitan Bangsa (PKB) mendorong peningkatan skill atau kemampuan guru sekolah luar biasa (SLB) dalam ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/05/WhatsApp-Image-2026-12-05-at-15.35.21.jpeg",
+      "category": "Al-Qur'an & Hadis",
+      "tags": [
+        "Al-Qur'an & Hadis"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T09:24:58+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5900867/pkb-dorong-peningkatan-skill-guru-slb-dalam-mengajarkan-baca-al-quran"
     },
     {
       "id": "bb389e9e4e5531c3",
@@ -430,6 +530,31 @@
       "region": "",
       "publishedAt": "2026-12-05T07:55:22+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176"
+    },
+    {
+      "id": "bd6f9849fb81e4a9",
+      "title": "4 Fakta tentang Layanan 'Absher Safar untuk Pengunjung': Siapa Saja yang Bisa Mengakses dan Cara Mengajukannya",
+      "description": "Direktorat Jenderal Imigrasi Arab Saudi mengungkap detail pertanyaan umum tentang layanan Absher Safar untuk pengunjung yang akan segera diluncurkan bagi pelintas darat dari negara-negara Teluk dan pengunjung lainnya.",
+      "originalTitle": "4 Fakta tentang Layanan 'Absher Safar untuk Pengunjung': Siapa Saja yang Bisa Mengakses dan Cara Mengajukannya",
+      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengungkap detail pertanyaan umum tentang layanan Absher Safar untuk pengunjung yang akan segera diluncurkan bagi pelintas darat dari negara-negara Teluk dan pengunjung lainnya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796456240347-_Q7Gsx1w.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T07:51:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/rkhhes7y1"
     },
     {
       "id": "a08c58f2d5ee78b6",
