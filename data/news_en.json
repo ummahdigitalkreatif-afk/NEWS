@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-05T10:09:43.017011+00:00",
-  "total": 200,
-  "newArticles": 89,
+  "lastUpdated": "2026-12-05T11:09:12.122514+00:00",
+  "total": 203,
+  "newArticles": 103,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,10 +84,10 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 5,
+      "filtered": 15,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 7,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 48,
+      "accepted": 13,
+      "filtered": 35,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Hidayatullah",
@@ -214,15 +214,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7b1f8e3e9370>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -266,17 +266,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 0,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 74,
+    "groqSuccessCalls": 99,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 76,
+    "translatedArticles": 61,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 899
+    "cacheEntries": 908
   },
   "images": {
-    "found": 200,
+    "found": 203,
     "missing": 0
   },
   "articles": [
@@ -332,13 +332,88 @@
       "originalUrl": "https://www.bharian.com.my/berita/wilayah/2026/12/1744857/2000-asnaf-di-peringat-terima-zakat-rm200"
     },
     {
+      "id": "a48335b6de6e3a94",
+      "title": "UN: No peace in the Middle East without recognizing Palestine",
+      "description": "UN Secretary-General António Guterres stated that the establishment of peace in the Middle East depends on...",
+      "originalTitle": "PBB: Tidak ada perdamaian di Timur Tengah tanpa mengakui Palestina",
+      "originalDescription": "Sekretaris Jenderal PBB António Guterres mengatakan terciptanya perdamaian di Timur Tengah bergantung pada ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/02/Sekjen-PBB-Guterres.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T11:06:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901031/pbb-tidak-ada-perdamaian-di-timur-tengah-tanpa-mengakui-palestina"
+    },
+    {
+      "id": "98412fbfd8ce9cd1",
+      "title": "Gaza families face winter storms in fragile, flooded tents",
+      "description": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+      "originalTitle": "Gaza families face winter storms in fragile, flooded tents",
+      "originalDescription": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796467992.jpg?resize=1620%2C1080&quality=80",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T10:54:13+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents"
+    },
+    {
+      "id": "736eafee8ed9633c",
+      "title": "MPR RI Chair Says ICMI Muktamar in Ambon Strengthens National Unity",
+      "description": "ANTARA - MPR RI Chair Ahmad Muzani opened the Muktamar of the Indonesian Muslim Intellectual Association (ICMI) in Ambon, Maluku, on Saturday...",
+      "originalTitle": "Ketua MPR RI sebut muktamar ICMI di Ambon perkuat persatuan bangsa",
+      "originalDescription": "ANTARA - Ketua MPR RI Ahmad Muzani membuka Muktamar Ikatan Cedikiawan Muslim Indonesia (ICMI) di Ambon, Maluku, Sabtu ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-05-161110.jpg",
+      "category": "Quran & Hadith",
+      "tags": [
+        "Quran & Hadith"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T10:13:32+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5900863/ketua-mpr-ri-sebut-muktamar-icmi-di-ambon-perkuat-persatuan-bangsa"
+    },
+    {
       "id": "563fd2530ccc35ce",
       "title": "570 more cases of meningitis and three deaths reported in Gaza",
       "description": "Over 570 cases of meningitis and three deaths reported on Gaza Strip since mid October, said...",
       "originalTitle": "570 lebih kasus suspek meningitis dan tiga kematian dilaporkan di Gaza",
       "originalDescription": "Lebih dari 570 kasus suspek meningitis dan tiga kematian dilaporkan di Jalur Gaza sejak pertengahan Oktober, kata ...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/03/CmxztpE000004_20261203_PEPFN0A001.jpg",
@@ -387,8 +462,8 @@
       "description": "The representative of the Islamic University of State (UIN) Jakarta Acep Saepudin Jahar invites all elements of the nation to meet...",
       "originalTitle": "Rektor UIN Jakarta ajak sikapi dinamika nasional secara bijaksana",
       "originalDescription": "Rektor Universitas Islam Negeri (UIN) Jakarta Asep Saepudin Jahar mengajak seluruh elemen bangsa untuk menyikapi ...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/05/21836.jpg",
@@ -412,8 +487,8 @@
       "description": "The nation's Resurrection Party is encouraging increased skills or extraordinary school teachers in...",
       "originalTitle": "PKB dorong peningkatan skill guru SLB dalam mengajarkan baca Al Quran",
       "originalDescription": "Partai Kebangkitan Bangsa (PKB) mendorong peningkatan skill atau kemampuan guru sekolah luar biasa (SLB) dalam ...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/05/WhatsApp-Image-2026-12-05-at-15.35.21.jpeg",
@@ -537,8 +612,8 @@
       "description": "Saudi Immigration General Directorate revealed details of the general question about Absher Safar's service to visitors who are about to be launched for landers from the Gulf countries and other visitors.",
       "originalTitle": "4 Fakta tentang Layanan 'Absher Safar untuk Pengunjung': Siapa Saja yang Bisa Mengakses dan Cara Mengajukannya",
       "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengungkap detail pertanyaan umum tentang layanan Absher Safar untuk pengunjung yang akan segera diluncurkan bagi pelintas darat dari negara-negara Teluk dan pengunjung lainnya.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796456240347-_Q7Gsx1w.jpg",
@@ -643,7 +718,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2024/04/03/thumbs_b_c_84363e1217f54b3ec8a16677c18aaaf0.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -664,12 +739,12 @@
       "description": "The Prophet (SAW) said: \"Verily! What does that mean?",
       "originalTitle": "Dua Rakaat Sebelum Subuh, Lebih Baik daripada Dunia dan Seisinya",
       "originalDescription": "Rasulullah saw menyebut dua rakaat shalat sunnah sebelum Subuh lebih baik daripada dunia dan seisinya. Apa maksudnya?",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsul_1796345992.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -767,12 +842,12 @@
       "description": "Allah refers to the Fajr prayer as Qur'anal Fajr in Surah Al-Isra, verse 78. What is the meaning and significance behind this specific designation?",
       "originalTitle": "Mengungkap Makna Qur’anal Fajr dalam Surat Al-Isra’ Ayat 78",
       "originalDescription": "Allah menyebut shalat Subuh dengan istilah Qur’anal Fajr dalam Surat Al-Isra’ ayat 78. Apa makna dan keistimewaan di balik penyebutan tersebut?",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ilustrasi-nu-online1_1796345160.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1255,7 +1330,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261120/21386bf17de0-2026-11-20T045426Z_1775682050_RC2GROAV4LIZ_RTRMADP_3_MYANMAR-ROHINGYA-UNGA-PRESIDENT.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1305,7 +1380,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BHAIRPASAM_BHfield_image_listing_featured_v2.var_1796374151.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1330,7 +1405,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261204/2aa36e6197b1-2026-12-04T080412Z_1633812610_RC2Q0PAQ5E0F_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1355,7 +1430,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4SBPPERLIS-O_BHfield_image_listing_featured_v2.var_1796373727.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1455,7 +1530,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/Ramadan-Article-Images-16-300x180.png",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1736,7 +1811,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/_261204201408-279.png",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1757,12 +1832,12 @@
       "description": "Indeed, those who disbelieve are in a state of sanctity.",
       "originalTitle": "Benarkah Keutamaan Zikir Setelah Shalat Subuh Setara Pahala Haji dan Umrah?",
       "originalDescription": "Mengulas keutamaan zikir setelah shalat Subuh yang disebut berpahala setara haji dan umrah berdasarkan hadis dan penjelasan ulama.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2693_1796342908.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1788,7 +1863,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796388801751-tVvRtRgI.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1890,7 +1965,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1915,7 +1990,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_1779.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2118,7 +2193,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2288,8 +2363,8 @@
       "description": "Extreme weather has exacerbated the humanitarian crisis in Gaza. The WHO has reported over 530 cases of meningitis and four deaths, primarily among infants.",
       "originalTitle": "Hujan dan Banjir Perparah Krisis Kemanusiaan di Gaza, WHO Laporkan 530 Kasus Meningitis",
       "originalDescription": "Cuaca ekstrem memperburuk krisis kemanusiaan di Gaza. WHO melaporkan lebih dari 530 kasus meningitis dan empat kematian, terutama pada bayi.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002779812_1796381409.webp",
@@ -2596,7 +2671,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2772,7 +2847,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/ulama-hadits-ilustrasi-_140219113532-356.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2868,8 +2943,8 @@
       "description": "Kiai Aqsa is one of the fundamental goals of Islam.",
       "originalTitle": "Kerusuhan di Kendari dan Papua, Wakil Rais Aam PBNU: Diskriminasi dan Kekerasan Tidak Dapat Dibenarkan",
       "originalDescription": "Kiai Afif juga mengingatkan bahwa menjaga keselamatan jiwa (hifdzun nafs) merupakan salah satu tujuan fundamental syariat Islam.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kh-afifuddin-muhajir-witno-2_1796349669.webp",
@@ -2920,8 +2995,8 @@
       "description": "The Ministry has extended hajji prep 2027 with operations starting April 10th. The payment of the pilgrimage cost is 58 percent.",
       "originalTitle": "Kemenhaj Matangkan Persiapan Haji 2027, Operasional Dimulai 10 April",
       "originalDescription": "Kemenhaj matangkan persiapan haji 2027 dengan operasional dimulai 10 April. Pelunasan biaya haji mencapai 58 persen.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/menhaj-news-04122026_1796349074.webp",
@@ -2945,8 +3020,8 @@
       "description": "NU Muslim histeas and BPKH education management and Hajj financial supervision. This event encourages transparency and public participation.",
       "originalTitle": "Hidmat Muslimat NU Edukasi Masyarakat tentang Pengelolaan Dana Haji",
       "originalDescription": "Hidmat Muslimat NU dan BPKH edukasi pengelolaan serta pengawasan keuangan haji. Kegiatan ini mendorong transparansi dan partisipasi publik.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/hikmat-muslimat-bpkh_1796344264.webp",
@@ -2975,7 +3050,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/08/28/shalat-jumat-di-masjid-darurat-pascagempa-ntt-2851949.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3022,12 +3097,12 @@
       "description": "Identify the 3 signs of a sick heart in Islam, their causes, and how to cure them through the Quran, Hadith, and the advice of scholars in this Friday sermon.",
       "originalTitle": "Khutbah Jumat: 3 Tanda Hati Sedang Sakit dan Cara Mengobatinya",
       "originalDescription": "Kenali 3 tanda hati sedang sakit menurut Islam, penyebabnya, serta cara mengobatinya melalui Al-Qur'an, hadis, dan nasihat ulama dalam khutbah Jumat.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/9902_1796339887.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3053,7 +3128,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3199,8 +3274,8 @@
       "description": "KH Muhyiddin Isaac was chosen as the Thanksgiving Rais of Nahdlatul Ulama (PWNU) DKI Jakarta khidmah 2026-2031.",
       "originalTitle": "KH Muhyiddin Ishaq Terpilih Jadi Rais Syuriyah PWNU Jakarta Masa Khidmah 2026-2031",
       "originalDescription": "KH Muhyiddin Ishaq terpilih sebagai Rais Syuriah Pengurus Wilayah Nahdlatul Ulama (PWNU) DKI Jakarta masa khidmah 2026–2031.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/whatsapp-image-2026-12-03-at-235752_1796317147.webp",
@@ -3249,8 +3324,8 @@
       "description": "The seven members got a mandate to parley with Rais Thank God of the Nahdlatul Ulama (PWNU) DKI Jakarta palamat 2026-2031.",
       "originalTitle": "Konferwil Ke-21 NU Jakarta Tetapkan Tujuh Anggota AHWA, Inilah Daftarnya",
       "originalDescription": "Ketujuh anggota mendapat mandat untuk bermusyawarah memilih Rais Syuriyah Pengurus Wilayah Nahdlatul Ulama (PWNU) DKI Jakarta masa khidmat 2026–2031.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/80a81e28-5e94-4bdd-a770-2160e76003a4_1796318153.webp",
@@ -3652,8 +3727,8 @@
       "description": "Kiai Said urges religious leaders, traditional elders, community figures, youth, and all elements of society to actively play a role in easing tensions.",
       "originalTitle": "Kiai Said Serukan Perdamaian di Kendari dan Papua: Jaga Ukhuwah, Hentikan Kekerasan",
       "originalDescription": "Kiai Said mengajak para tokoh agama, tokoh adat, tokoh masyarakat, pemuda, serta seluruh elemen masyarakat untuk berperan aktif meredakan ketegangan.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kiai-said-2_1796307924.webp",
@@ -3829,8 +3904,8 @@
       "description": "The PTPA survey reveals the problem of toilets, privacy, and the minimum of female officers as an evaluation of hajama service 2027.",
       "originalTitle": "Pengalaman Jamaah Perempuan Jadi Evaluasi Layanan Haji 2027",
       "originalDescription": "Survei Kemen PPPA mengungkap persoalan toilet, privasi, dan minimnya petugas perempuan sebagai bahan evaluasi pelayanan haji 2027.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002776469_1796293858.webp",
@@ -3859,7 +3934,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3904,8 +3979,8 @@
       "description": "UNESCO recognizes Ka'ak Al-Quds, Palestinian sesame bread, as a cultural legacy of nothing that reflects the identity and tradition of the people of Jerusalem.",
       "originalTitle": "Ka’ak Al-Quds, Roti Wijen Khas Palestina Diakui UNESCO sebagai Warisan Budaya Takbenda",
       "originalDescription": "UNESCO akui Ka’ak Al-Quds, roti wijen khas Palestina, sebagai warisan budaya takbenda yang mencerminkan identitas dan tradisi masyarakat Yerusalem.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002776228_1796288618.webp",
@@ -3985,7 +4060,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/044593500-1773156200-830-556.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4136,7 +4211,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4186,7 +4261,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Dadan-Kahmad.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4362,7 +4437,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-55_1796189657.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4462,7 +4537,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/082046000-1689493744-830-556.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4487,7 +4562,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-02t120251372_1796188606.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4662,7 +4737,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/042303200-1796237238-21467jpg.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4862,7 +4937,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masjid-di-texas-dibakar_1796205265.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4988,7 +5063,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -5196,7 +5271,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/now_im_hui_shahadah_scene-1024x683.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"

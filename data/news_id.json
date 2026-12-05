@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-05T10:09:43.017011+00:00",
-  "total": 200,
-  "newArticles": 89,
+  "lastUpdated": "2026-12-05T11:09:12.122514+00:00",
+  "total": 203,
+  "newArticles": 103,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,10 +84,10 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 5,
+      "filtered": 15,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 7,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 48,
+      "accepted": 13,
+      "filtered": 35,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Hidayatullah",
@@ -214,15 +214,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7b1f8e3e9370>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -266,17 +266,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 0,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 9,
+    "groqSuccessCalls": 5,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "id",
-    "translatedArticles": 101,
+    "translatedArticles": 102,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 898
+    "cacheEntries": 908
   },
   "images": {
-    "found": 200,
+    "found": 203,
     "missing": 0
   },
   "articles": [
@@ -330,6 +330,81 @@
       "region": "",
       "publishedAt": "2026-12-05T12:30:31+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/wilayah/2026/12/1744857/2000-asnaf-di-peringat-terima-zakat-rm200"
+    },
+    {
+      "id": "a48335b6de6e3a94",
+      "title": "PBB: Tidak ada perdamaian di Timur Tengah tanpa mengakui Palestina",
+      "description": "Sekretaris Jenderal PBB António Guterres mengatakan terciptanya perdamaian di Timur Tengah bergantung pada ...",
+      "originalTitle": "PBB: Tidak ada perdamaian di Timur Tengah tanpa mengakui Palestina",
+      "originalDescription": "Sekretaris Jenderal PBB António Guterres mengatakan terciptanya perdamaian di Timur Tengah bergantung pada ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/02/Sekjen-PBB-Guterres.jpg",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T11:06:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901031/pbb-tidak-ada-perdamaian-di-timur-tengah-tanpa-mengakui-palestina"
+    },
+    {
+      "id": "98412fbfd8ce9cd1",
+      "title": "Keluarga di Gaza Hadapi Badai Musim Dingin di Tenda Rapuh yang Terendam Banjir",
+      "description": "Keluarga-keluarga yang mengungsi di Gaza berjuang untuk bertahan hidup di musim dingin di dalam tenda-tenda rapuh, dengan pasokan makanan yang sangat sedikit dan tanpa tempat berlindung yang layak.",
+      "originalTitle": "Gaza families face winter storms in fragile, flooded tents",
+      "originalDescription": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796467992.jpg?resize=1620%2C1080&quality=80",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T10:54:13+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents"
+    },
+    {
+      "id": "736eafee8ed9633c",
+      "title": "Ketua MPR RI sebut muktamar ICMI di Ambon perkuat persatuan bangsa",
+      "description": "ANTARA - Ketua MPR RI Ahmad Muzani membuka Muktamar Ikatan Cedikiawan Muslim Indonesia (ICMI) di Ambon, Maluku, Sabtu ...",
+      "originalTitle": "Ketua MPR RI sebut muktamar ICMI di Ambon perkuat persatuan bangsa",
+      "originalDescription": "ANTARA - Ketua MPR RI Ahmad Muzani membuka Muktamar Ikatan Cedikiawan Muslim Indonesia (ICMI) di Ambon, Maluku, Sabtu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-05-161110.jpg",
+      "category": "Al-Qur'an & Hadis",
+      "tags": [
+        "Al-Qur'an & Hadis"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T10:13:32+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5900863/ketua-mpr-ri-sebut-muktamar-icmi-di-ambon-perkuat-persatuan-bangsa"
     },
     {
       "id": "563fd2530ccc35ce",
