@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-05T19:09:28.646477+00:00",
-  "total": 224,
-  "newArticles": 103,
+  "lastUpdated": "2026-12-05T20:08:28.823185+00:00",
+  "total": 225,
+  "newArticles": 89,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 48,
-      "accepted": 14,
-      "filtered": 34,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Hidayatullah",
@@ -132,8 +132,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
+      "accepted": 8,
+      "filtered": 42,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -144,10 +144,10 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
+      "accepted": 17,
+      "filtered": 33,
       "filteredFootball": 0,
-      "translated": 18,
+      "translated": 17,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -222,7 +222,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "504 Server Error: Gateway Timeout for url: https://www.bernama.com/en/rssfeed.php"
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x793a9336d520>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -266,17 +266,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 6,
-    "groqLimitHit": false,
-    "argosSuccessCalls": 0,
+    "groqSuccessCalls": 0,
+    "groqLimitHit": true,
+    "argosSuccessCalls": 2,
     "targetLanguage": "id",
     "translatedArticles": 107,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 984
+    "cacheEntries": 988
   },
   "images": {
-    "found": 224,
+    "found": 225,
     "missing": 0
   },
   "articles": [
@@ -329,6 +329,33 @@
       "region": "",
       "publishedAt": "2026-12-05T23:46:23+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1745859/imam-ditumbuk-jemaah-dipercayai-tak-puas-hati-bacaan-solat"
+    },
+    {
+      "id": "47f7c68b81afe268",
+      "title": "Arab Saudi Pelopori Kerja Sukarela dan Penanaman Nilai Kepedulian",
+      "description": "Kepala Urusan Keagamaan Masjidil Haram dan Masjid Nabawi, Abdulrahman Al-Sudais, menegaskan Arab Saudi terdepan dalam kerja sukarela dan penanaman nilai kepedulian.",
+      "originalTitle": "Arab Saudi Pelopori Kerja Sukarela dan Penanaman Nilai Kepedulian",
+      "originalDescription": "Kepala Urusan Keagamaan Masjidil Haram dan Masjid Nabawi, Abdulrahman Al-Sudais, menegaskan Arab Saudi terdepan dalam kerja sukarela dan penanaman nilai kepedulian.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796494716904-canxgZB4.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-05T19:20:31+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/60i6vy8hn"
     },
     {
       "id": "60f95a1e2a4bc136",
