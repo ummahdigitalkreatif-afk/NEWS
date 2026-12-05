@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-05T16:00:25.572894+00:00",
-  "total": 216,
-  "newArticles": 101,
+  "lastUpdated": "2026-12-05T17:03:35.938398+00:00",
+  "total": 218,
+  "newArticles": 104,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -46,15 +46,15 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": null
     },
     {
       "name": "ANTARA Dunia",
@@ -87,7 +87,7 @@
       "accepted": 6,
       "filtered": 14,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 9,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -219,7 +219,7 @@
       "accepted": 0,
       "filtered": 10,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 1,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -266,17 +266,17 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 1,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 70,
+    "groqSuccessCalls": 97,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 75,
+    "translatedArticles": 74,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 964
+    "cacheEntries": 971
   },
   "images": {
-    "found": 216,
+    "found": 218,
     "missing": 0
   },
   "articles": [
@@ -286,8 +286,8 @@
       "description": "A mosque priest here was injured after being believed by a man, as soon as he saw the soup, today.",
       "originalTitle": "Imam ditumbuk jemaah dipercayai tak puas hati bacaan solat",
       "originalDescription": "MARANG: Seorang imam sebuah masjid di sini cedera selepas dipercayai ditumbuk oleh seorang lelaki, sejurus selesai mengimamkan solat asar, hari ini.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH5TUMBUKIMAM-O_BHfield_image_listing_featured_v2.var_1796486146.jpg",
@@ -304,6 +304,56 @@
       "region": "",
       "publishedAt": "2026-12-05T23:46:23+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1745859/imam-ditumbuk-jemaah-dipercayai-tak-puas-hati-bacaan-solat"
+    },
+    {
+      "id": "095daadadefc7947",
+      "title": "Five Palestinians, including children, injured by Israeli gunfire",
+      "description": "Five Palestinians, including children, were injured by gunfire from Israeli occupation forces in the city of Deir al-Balah in ...",
+      "originalTitle": "Lima warga Palestina, termasuk anak-anak, terluka ditembak Israel",
+      "originalDescription": "Lima warga Palestina, termasuk anak-anak, terluka akibat tembakan pasukan penjajah Israel di Kota Deir al-Balah di ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/07/09/thumbs_b_c_9bd75f126eb6aff7b2c6e4961f05d9c1.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T15:41:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901419/lima-warga-palestina-termasuk-anak-anak-terluka-ditembak-israel"
+    },
+    {
+      "id": "cf7a1e48b1833641",
+      "title": "Palestinian deaths due to Israeli aggression in Gaza reach 74,812",
+      "description": "The number of Palestinians killed in Israel's genocidal war in the Gaza Strip has risen to 74,812, while ...",
+      "originalTitle": "Warga Palestina yang tewas akibat agresi Israel di Gaza capai 74.812",
+      "originalDescription": "Jumlah warga Palestina yang tewas akibat perang genosida Israel di Jalur Gaza bertambah menjadi 74.812 orang, sementara ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/AA-20261202-43240410-43240383-WINTER_WEATHER_WORSENS_LIVING_CONDITIONS_FOR_DISPLACED_PALESTINIANS_IN_GAZA.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T15:28:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5901391/warga-palestina-yang-tewas-akibat-agresi-israel-di-gaza-capai-74812"
     },
     {
       "id": "1b2b89551366a0e2",
@@ -336,8 +386,8 @@
       "description": "The Yemeni Minister confirmed hajji prep 1448 H went as planned to improve service and coordination with Saudi Arabia.",
       "originalTitle": "Yaman Siapkan Musim Haji 1448 H dengan Peningkatan Layanan Jemaah",
       "originalDescription": "Menteri Agama Yaman menegaskan persiapan haji 1448 H berjalan sesuai rencana terpadu untuk meningkatkan layanan dan koordinasi dengan Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796482914844-2Bqm7Y5W.jpg",
@@ -438,8 +488,8 @@
       "description": "Rania Fallah Ahmad Yassin, a resident of Yasuf village east of Salfit in the occupied West Bank, passed away after...",
       "originalTitle": "Warga Palestina tewas akibat pendarahan otak usai penggerebekan Israel",
       "originalDescription": "Rania Fallah Ahmad Yassin, warga desa Yasuf di sebelah timur Salfit di Tepi Barat yang diduduki meninggal dunia setelah ...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/10/07/thumbs_b_350bf582e66a1e2c264837db917b3c22.jpg",
@@ -1072,7 +1122,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2024/04/03/thumbs_b_c_84363e1217f54b3ec8a16677c18aaaf0.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1098,7 +1148,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsul_1796345992.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1201,7 +1251,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ilustrasi-nu-online1_1796345160.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -1684,7 +1734,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261120/21386bf17de0-2026-11-20T045426Z_1775682050_RC2GROAV4LIZ_RTRMADP_3_MYANMAR-ROHINGYA-UNGA-PRESIDENT.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1734,7 +1784,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BHAIRPASAM_BHfield_image_listing_featured_v2.var_1796374151.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1759,7 +1809,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261204/2aa36e6197b1-2026-12-04T080412Z_1633812610_RC2Q0PAQ5E0F_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -1784,7 +1834,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4SBPPERLIS-O_BHfield_image_listing_featured_v2.var_1796373727.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2165,7 +2215,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/_261204201408-279.png",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2191,7 +2241,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2693_1796342908.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2217,7 +2267,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796388801751-tVvRtRgI.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2319,7 +2369,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2344,7 +2394,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_1779.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2547,7 +2597,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3025,7 +3075,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3201,7 +3251,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/ulama-hadits-ilustrasi-_140219113532-356.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3404,7 +3454,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/08/28/shalat-jumat-di-masjid-darurat-pascagempa-ntt-2851949.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3456,7 +3506,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/9902_1796339887.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3482,7 +3532,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4288,7 +4338,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4414,7 +4464,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/044593500-1773156200-830-556.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4565,7 +4615,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4615,7 +4665,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Dadan-Kahmad.jpeg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4791,7 +4841,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-55_1796189657.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4891,7 +4941,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/082046000-1689493744-830-556.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4916,7 +4966,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-02t120251372_1796188606.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5091,7 +5141,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/042303200-1796237238-21467jpg.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5291,7 +5341,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masjid-di-texas-dibakar_1796205265.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5417,7 +5467,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -5625,7 +5675,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/now_im_hui_shahadah_scene-1024x683.jpg",
-      "category": "Quran & Hailton",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
