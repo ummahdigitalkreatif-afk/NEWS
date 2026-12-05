@@ -50,9 +50,12 @@ CATEGORY_EN_MAP = {
     "Nasional Islam": "Indonesian Islam",
     "Internasional Islam": "International Islam",
     "Palestina": "Palestine",
+    "Palestina & Gaza": "Palestine & Gaza",
     "Dunia Muslim": "Muslim World",
     "Dakwah dan Ulama": "Dawah & Scholars",
     "Al-Qur'an dan Hadis": "Quran & Hadith",
+    "Al-Qur'an & Hadis": "Quran & Hadith",
+    "Akhir Zaman": "End Times & Eschatology",
     "Pendidikan Islam": "Islamic Education",
     "Pesantren dan Madrasah": "Islamic Boarding Schools",
     "Ekonomi Syariah": "Islamic Economy",
@@ -157,13 +160,18 @@ ISLAMIC_KEYWORDS = [
 EXCLUDED_KEYWORDS = [
     r"\bchurch\b", r"\bchurches\b", r"\bgereja\b",
     r"\bcathedral\b", r"\bkatedral\b", r"\bchapel\b", r"\bkapel\b",
-    r"\bvatican\b", r"\bvatikan\b", r"\bpope\b", r"\bpaus\b", r"\bbishop\b", r"\buskup\b",
-    r"\bchristian\b", r"\bchristians\b", r"\bchristianity\b", r"\bkristen\b", r"\bnasrani\b",
+    r"\bvatican\b", r"\bvatikan\b", r"\bpope\b", r"\bpaus\b", r"\bpaus katolik\b",
+    r"\bbishop\b", r"\buskup\b", r"\bpendeta\b", r"\bpastor\b", r"\bpastur\b",
+    r"\bchristian\b", r"\bchristians\b", r"\bchristianity\b", r"\bkristen\b", r"\bkristiani\b", r"\bnasrani\b",
     r"\bcatholic\b", r"\bkatolik\b", r"\bprotestant\b", r"\bprotestan\b",
+    r"\binjil\b", r"\balkitab\b", r"\bbible\b", r"\byesus\b", r"\bisa almasih\b",
+    r"\bbaptis\b", r"\bkebaktian\b", r"\bmisa\b", r"\bjemaat gereja\b", r"\bsinode gereja\b",
     r"\bjewish\b", r"\bjudaism\b", r"\bsynagogue\b", r"\bsinagoge\b", r"\brabbi\b",
     r"\bhindu\b", r"\bhinduism\b", r"\btemple\b", r"\btemples\b", r"\bkuil\b", r"\bpura\b", r"\btokong\b",
-    r"\bbuddhist\b", r"\bbuddhism\b", r"\bmonastery\b", r"\bwihara\b", r"\bmonk\b", r"\bbiksu\b",
-    r"\bchristmas\b", r"\bnatal\b", r"\bkrismas\b", r"\beaster\b", r"\bpaskah\b",
+    r"\bbuddhist\b", r"\bbuddhism\b", r"\bbuddha\b", r"\bbudha\b",
+    r"\bmonastery\b", r"\bwihara\b", r"\bvihara\b", r"\bmonk\b", r"\bbiksu\b", r"\bbhikkhu\b",
+    r"\bkonghucu\b", r"\bklenteng\b",
+    r"\bchristmas\b", r"\bnatal\b", r"\bperayaan natal\b", r"\bkrismas\b", r"\beaster\b", r"\bpaskah\b",
     r"\bnon-muslim\b", r"\bnon muslim\b", r"\bnon-islamic\b", r"\bnon islamic\b",
     r"\bsport\b", r"\bsports\b", r"\bolahraga\b", r"\bsukan\b",
     r"\bfootball\b", r"\bsoccer\b", r"\bsepakbola\b", r"\bsepak bola\b", r"\bbola sepak\b",
@@ -402,9 +410,9 @@ def save_translation_cache():
 
     try:
         if len(TRANSLATION_CACHE) > 3000:
-            keys = list(TRANSLATION_CACHE.keys())[-3000:]
+            latest_items = list(TRANSLATION_CACHE.items())[-3000:]
             TRANSLATION_CACHE.clear()
-            # simpan entri terbaru
+            TRANSLATION_CACHE.update(latest_items)
         save_json(TRANSLATION_CACHE_FILE, TRANSLATION_CACHE)
         TRANSLATION_CACHE_DIRTY = False
         logging.info("Cache terjemahan tersimpan: %d entri", len(TRANSLATION_CACHE))
@@ -1097,15 +1105,17 @@ def categorize(title, description, categories, original_title="", original_descr
         str(original_description or ""),
     ])
 
-    # Deteksi kategori khusus prioritas tinggi (Palestina, Al-Qur'an & Hadis, Akhir Zaman)
+    # Deteksi kategori khusus prioritas tinggi (konsisten dalam bahasa Indonesia untuk news_id.json)
     if PALESTINE_PATTERN.search(raw_combined):
-        return "Palestine & Gaza", ["Palestine & Gaza"]
+        return "Palestina & Gaza", ["Palestina & Gaza"]
     if QURAN_HADITH_PATTERN.search(raw_combined):
-        return "Quran & Hadith", ["Quran & Hadith"]
+        return "Al-Qur'an & Hadis", ["Al-Qur'an & Hadis"]
     if END_TIMES_PATTERN.search(raw_combined):
-        return "End Times & Eschatology", ["End Times & Eschatology"]
+        return "Akhir Zaman", ["Akhir Zaman"]
 
-    text = normalize_text(f"{title or ''} {description or ''}")
+    text = normalize_text(
+        f"{title or ''} {description or ''} {original_title or ''} {original_description or ''}"
+    )
     scores = {}
     matched = {}
 
@@ -1177,17 +1187,6 @@ FOOTBALL_TEAM_KEYWORDS = [
     "paris saint germain", "paris saint-germain", "psg", "juventus",
     "inter milan", "ac milan", "napoli", "ajax", "benfica", "porto",
     "sporting lisbon",
-    "gereja", "pendeta", "pastor", "pastur",
-    "uskup", "paus katolik", "vatikan",
-    "katedral", "kapel", "kristen", "kristiani",
-    "katolik", "protestan", "injil", "alkitab",
-    "bible", "yesus", "isa almasih",
-    "baptis", "kebaktian", "misa",
-    "jemaat gereja", "sinode gereja",
-    "perayaan natal", "paskah",
-    "wihara", "vihara", "biksu", "bhikkhu",
-    "buddha", "budha", "hindu", "pura",
-    "konghucu", "klenteng",
     "al nassr", "al hilal", "al ittihad", "al ahli",
     "al shabab", "al fateh", "al ettifaq",
     "persib bandung", "persija jakarta", "persebaya surabaya",
@@ -1197,7 +1196,7 @@ FOOTBALL_TEAM_KEYWORDS = [
 ]
 
 FOOTBALL_CONTEXT_KEYWORDS = [
-    "pemain", "pelatih", "klub", "tim", "liga", "pertandingan", "laga",
+    "pemain", "pelatih", "klub", "liga", "pertandingan", "laga",
     "kompetisi", "transfer", "mencetak gol", "cetak gol", "gol kemenangan",
     "menang", "kalah", "imbang", "imbang tanpa gol", "skor", "klasemen",
     "juara", "runner up", "top skor", "pencetak gol", "kapten", "debut",
@@ -1248,7 +1247,7 @@ def is_football_news(title, description, original_title="", original_description
             "liga inggris", "liga spanyol", "liga italia", "liga arab saudi",
             "saudi pro league", "premier league", "la liga", "bundesliga",
             "serie a", "liga 1 indonesia", "bri liga 1",
-            "afc champions league", "champions league", "timnas",
+            "afc champions league", "champions league",
             "tim nasional sepak bola"
         ]
     )
@@ -1363,7 +1362,12 @@ def fetch_source(source, categories):
                 description=description,
                 original_title=translation.get("originalTitle", ""),
                 original_description=translation.get("originalDescription", "")
-            ) or not is_allowed_islamic_content(
+            ):
+                result["filtered"] += 1
+                result["filteredFootball"] += 1
+                continue
+
+            if not is_allowed_islamic_content(
                 title,
                 description,
                 translation.get("originalTitle", ""),
@@ -1371,10 +1375,9 @@ def fetch_source(source, categories):
                 islamic_only=islamic_only
             ):
                 result["filtered"] += 1
-                result["filteredFootball"] += 1
                 continue
 
-            # Kategorisasi berita (termasuk Palestine & Gaza, Quran & Hadith, End Times & Eschatology)
+            # Kategorisasi berita
             category, tags = categorize(
                 title,
                 description,
@@ -1812,7 +1815,7 @@ def merge_articles(new_articles, old_articles):
 def build_language_articles(final_articles, target_lang):
     localized = []
     for item in final_articles:
-        raw_category = item.get("category", "World")
+        raw_category = item.get("category", "Dunia Muslim")
         raw_tags = item.get("tags", [])
 
         if target_lang == "en":
