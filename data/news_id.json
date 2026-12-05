@@ -1,21 +1,21 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-05T20:08:28.823185+00:00",
-  "total": 225,
-  "newArticles": 89,
+  "lastUpdated": "2026-12-05T21:02:14.150936+00:00",
+  "total": 226,
+  "newArticles": 103,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 0,
-      "translated": 2,
+      "translated": 3,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -23,9 +23,9 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
+      "raw": 24,
       "accepted": 0,
-      "filtered": 25,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 49,
+      "accepted": 14,
+      "filtered": 35,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Hidayatullah",
@@ -132,8 +132,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
+      "accepted": 7,
+      "filtered": 43,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -222,7 +222,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x793a9336d520>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "504 Server Error: Gateway Timeout for url: https://www.bernama.com/en/rssfeed.php"
     },
     {
       "name": "Berita Harian",
@@ -270,13 +270,13 @@
     "groqLimitHit": true,
     "argosSuccessCalls": 2,
     "targetLanguage": "id",
-    "translatedArticles": 107,
+    "translatedArticles": 108,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 988
+    "cacheEntries": 992
   },
   "images": {
-    "found": 225,
+    "found": 226,
     "missing": 0
   },
   "articles": [
@@ -329,6 +329,31 @@
       "region": "",
       "publishedAt": "2026-12-05T23:46:23+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1745859/imam-ditumbuk-jemaah-dipercayai-tak-puas-hati-bacaan-solat"
+    },
+    {
+      "id": "bcdae0f03e077c32",
+      "title": "Gov Serbia berikutnya tidak menghentikan ekspor senjata ke Israel, kata gerakan pelajar",
+      "description": "Anggota daftar mahasiswa mengatakan duta besar Palestina mereka akan menganjurkan kebijakan yang mengklasifikasikan perang Gaza Israel sebagai genosida.",
+      "originalTitle": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "originalDescription": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/923175320_122404567784000888_6654977959792866373_n-1796401832-1796492314.webp?resize=1200%2C675",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-05T19:56:43+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement"
     },
     {
       "id": "47f7c68b81afe268",
