@@ -1,22 +1,22 @@
 {
   "status": "partial",
   "outputLanguage": "id",
-  "lastUpdated": "2026-12-06T10:11:58.979672+00:00",
-  "total": 192,
-  "newArticles": 254,
-  "previousArticles": 189,
+  "lastUpdated": "2026-12-06T11:10:21.221866+00:00",
+  "total": 198,
+  "newArticles": 241,
+  "previousArticles": 192,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 1,
-      "translated": 6,
+      "translated": 5,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -24,9 +24,9 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 26,
+      "raw": 24,
       "accepted": 1,
-      "filtered": 25,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 1,
       "translationPartial": 0,
@@ -49,10 +49,10 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 0,
-      "translated": 4,
+      "translated": 5,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -95,15 +95,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
-      "filteredFootball": 1,
-      "translated": 7,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -133,10 +133,10 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 32,
-      "filtered": 18,
+      "accepted": 30,
+      "filtered": 20,
       "filteredFootball": 8,
-      "translated": 32,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -157,10 +157,10 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 3,
+      "translated": 1,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -169,10 +169,10 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
+      "accepted": 8,
+      "filtered": 42,
       "filteredFootball": 3,
-      "translated": 10,
+      "translated": 8,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -269,11 +269,11 @@
     ],
     "rateLimitedModels": [],
     "groqRateLimited": false,
-    "translatedArticles": 83,
-    "cacheEntries": 533
+    "translatedArticles": 85,
+    "cacheEntries": 550
   },
   "images": {
-    "found": 192,
+    "found": 198,
     "missing": 0
   },
   "articles": [
@@ -590,6 +590,110 @@
       "translated": false
     },
     {
+      "id": "d9b266a3d4e25b91",
+      "originalTitle": "World : Magnitude 6.0 Quake Hits Russiaâ€™s Irkutsk Region, No Casualties Reported",
+      "originalDescription": "ISTANBUL, Dec 6 (Bernama-Anadolu) -- A magnitude 6.0 earthquake struck Russia’s Irkutsk region Sunday, the Emergency Situations Ministry said, with no casualties or damage reported, Anadolu Ajansi reported.",
+      "originalLanguage": "en",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://www.bernama.com/storage/photos/66d99950b05fb8dfc758b2fe2ec8349b5e5dd1c02df15-medium",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T11:05:22.487884+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644588",
+      "title": "Dunia: Gempa Magnitudo 6.0 Guncang Wilayah Irkutsk Rusia, Tidak Ada Laporan Korban Jiwa",
+      "description": "ISTANBUL, 6 Des (Bernama-Anadolu) -- Gempa bumi berkekuatan magnitudo 6.0 mengguncang wilayah Irkutsk, Rusia, pada hari Minggu, menurut Kementerian Situas Darurat, tanpa ada laporan korban jiwa atau kerusakan, sebagaimana dilaporkan oleh Anadolu Ajansi.",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": true
+    },
+    {
+      "id": "41b1fd0a950bfb88",
+      "originalTitle": "Banjir bandang melanda Bener Meriah, Aceh",
+      "originalDescription": "Warga membersihkan kayu yang terbawa arus banjir bandang di kawasan masjid Al-Taqwa, Lampahan Timur, Bener Meriah, ...",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/Banjir-bandang-Lampahan-Bener-Meriah-061226-Irp-8A.jpg",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T11:01:17+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5902455/banjir-bandang-melanda-bener-meriah-aceh",
+      "title": "Banjir bandang melanda Bener Meriah, Aceh",
+      "description": "Warga membersihkan kayu yang terbawa arus banjir bandang di kawasan masjid Al-Taqwa, Lampahan Timur, Bener Meriah, ...",
+      "category": "Masjid dan Peradaban",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "391f43332be91ebf",
+      "originalTitle": "Arab Saudi Luncurkan Basis Data Genom Pertama untuk Dukung Riset",
+      "originalDescription": "Rumah Sakit Spesialis King Faisal meluncurkan basis data genom pertama di Arab Saudi untuk mendukung riset ilmiah dan meningkatkan layanan kesehatan.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796551430604-3iq56Cv3.jpg",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T10:49:44+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/y9g2ytcma",
+      "title": "Arab Saudi Luncurkan Basis Data Genom Pertama untuk Dukung Riset",
+      "description": "Rumah Sakit Spesialis King Faisal meluncurkan basis data genom pertama di Arab Saudi untuk mendukung riset ilmiah dan meningkatkan layanan kesehatan.",
+      "category": "Arab Saudi",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "ad6739d678d2029a",
+      "originalTitle": "Komnas HAM minta Pemprov Papua percepat pemulihan korban kerusuhan",
+      "originalDescription": "Komisi Nasional Hak Asasi Manusia (Komnas HAM) Republik Indonesia meminta Pemerintah Provinsi (Pemprov) Papua ...",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1002498412.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T10:16:10+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902419/komnas-ham-minta-pemprov-papua-percepat-pemulihan-korban-kerusuhan",
+      "title": "Komnas HAM minta Pemprov Papua percepat pemulihan korban kerusuhan",
+      "description": "Komisi Nasional Hak Asasi Manusia (Komnas HAM) Republik Indonesia meminta Pemerintah Provinsi (Pemprov) Papua ...",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
       "id": "b25115d397742502",
       "originalTitle": "General : 10 Companies Pay RM964,000 In Business Zakat Through PPZ-MAIWP",
       "originalDescription": "PUTRAJAYA, Dec 6 (Bernama) -- The Federal Territories Islamic Religious Council's Zakat Collection Centre (PPZ-MAIWP) received RM964,000 in business zakat contributions from 10 companies representing various sectors in conjunction with The Untold Story: Sempurna Bersama programme.",
@@ -691,6 +795,32 @@
       "title": "Umum: 20.000 Mahasiswa Asnaf Penang Dapat Bantuan Seragam Sekolah RM3 Juta",
       "description": "KEPALA BATAS, 6 Des (Bernama) -- Sebanyak 20.000 siswa dari keluarga asnaf di Penang akan menerima bantuan seragam sekolah senilai RM3 juta untuk sesi akademik 2027 melalui skema pembelian tanpa tunai yang diselenggarakan oleh Zakat Majlis Agama Islam Negeri Pulau Pinang (MAINPP).",
       "category": "Ekonomi Syariah",
+      "language": "id",
+      "translated": true
+    },
+    {
+      "id": "3109022820d6a5ce",
+      "originalTitle": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "originalDescription": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+      "originalLanguage": "en",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261206__D9M42ZY__v1__HighRes__MmaUfcSauMiddleweight-1796548561.jpg?resize=1920%2C1440",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T09:54:37+00:00",
+      "originalUrl": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night",
+      "title": "Israel Adesanya Kalah dari Roman Kopylov dalam Kembalinya ke UFC Fight Night",
+      "description": "Kopylov dari Rusia mengalahkan Adesanya asal Nigeria-Selandia Baru dengan skor 48-47, 49-46, 48-47 dalam acara utama di Riyadh.",
+      "category": "Arab Saudi",
       "language": "id",
       "translated": true
     },
@@ -1528,6 +1658,33 @@
       "category": "Palestina",
       "language": "id",
       "translated": true
+    },
+    {
+      "id": "df0972cbfe9ba06e",
+      "originalTitle": "Enam Peserta Gugur, Menhaj Tekankan Disiplin dan Integritas Petugas Haji 2027",
+      "originalDescription": "Enam peserta dinyatakan gugur dalam pelatihan PPIH Arab Saudi. Menhaj tegaskan kelulusan calon petugas haji bergantung kesungguhan ikuti pelatihan.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/menhaj-beri-keterangan-6-petugas-haji-gugur-news-06122026_1796549800.webp",
+      "tags": [
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T06:00:01+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/enam-peserta-gugur-menhaj-tekankan-disiplin-dan-integritas-petugas-haji-2027-SVvLw",
+      "title": "Enam Peserta Gugur, Menhaj Tekankan Disiplin dan Integritas Petugas Haji 2027",
+      "description": "Enam peserta dinyatakan gugur dalam pelatihan PPIH Arab Saudi. Menhaj tegaskan kelulusan calon petugas haji bergantung kesungguhan ikuti pelatihan.",
+      "category": "Arab Saudi",
+      "language": "id",
+      "translated": false
     },
     {
       "id": "911544005664603e",
