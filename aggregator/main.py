@@ -162,7 +162,6 @@ def get_groq_candidate_models():
     if not api_key or GROQ_DISABLED:
         return []
 
-    # Verifikasi daftar model aktif dari endpoint /models sekali di awal agar tidak kena 404 berulang
     if GROQ_ACTIVE_MODELS is None:
         try:
             resp = requests.get(
@@ -269,41 +268,10 @@ def generate_id(url):
 
 
 # =========================================================
-# TANGGAL
+# TANGGAL & PENGURUTAN
 # =========================================================
 
-def get_published_date(entry):
-    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
-
-    if parsed:
-        try:
-            return datetime.fromtimestamp(timegm(parsed), timezone.utc).isoformat()
-        except Exception:
-            pass
-
-    for field in ("published", "updated", "pubDate", "date"):
-        value = entry.get(field)
-        if not value:
-            continue
-        try:
-            date = parsedate_to_datetime(value)
-            if date.tzinfo is None:
-                date = date.replace(tzinfo=timezone.utc)
-            return date.astimezone(timezone.utc).isoformat()
-        except Exception:
-            try:
-                date = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
-                if date.tzinfo is None:
-                    date = date.replace(tzinfo=timezone.utc)
-                return date.astimezone(timezone.utc).isoformat()
-            except Exception:
-                continue
-
-    return datetime.now(timezone.utc).isoformat()
-
-
-def get_article_datetime(article):
-    value = article.get("publishedAt", "")
+def parse_iso_datetime(value):
     if not value:
         return None
     try:
@@ -313,6 +281,56 @@ def get_article_datetime(article):
         return date.astimezone(timezone.utc)
     except (ValueError, TypeError):
         return None
+
+
+def get_published_date(entry):
+    now_utc = datetime.now(timezone.utc)
+    parsed_date = None
+
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if parsed:
+        try:
+            parsed_date = datetime.fromtimestamp(timegm(parsed), timezone.utc)
+        except Exception:
+            parsed_date = None
+
+    if parsed_date is None:
+        for field in ("published", "updated", "pubDate", "date"):
+            value = entry.get(field)
+            if not value:
+                continue
+            try:
+                date = parsedate_to_datetime(str(value))
+                if date.tzinfo is None:
+                    date = date.replace(tzinfo=timezone.utc)
+                parsed_date = date.astimezone(timezone.utc)
+                break
+            except Exception:
+                date = parse_iso_datetime(value)
+                if date is not None:
+                    parsed_date = date
+                    break
+
+    if parsed_date is None:
+        parsed_date = now_utc
+
+    # Cegah tanggal masa depan (akibat zona waktu RSS salah) mengunci urutan paling atas
+    if parsed_date > now_utc:
+        parsed_date = now_utc
+
+    return parsed_date.isoformat()
+
+
+def get_article_datetime(article):
+    return parse_iso_datetime(article.get("publishedAt", ""))
+
+
+def article_sort_key(article):
+    pub_dt = get_article_datetime(article)
+    fetch_dt = parse_iso_datetime(article.get("fetchedAt", ""))
+    pub_ts = pub_dt.timestamp() if pub_dt else 0.0
+    fetch_ts = fetch_dt.timestamp() if fetch_dt else pub_ts
+    return (pub_ts, fetch_ts)
 
 
 # =========================================================
@@ -416,9 +434,7 @@ def lang_name(code):
 
 def strip_llm_artifacts(text):
     cleaned = str(text or "").strip()
-    # Hapus blok <think>...</think> jika model reasoning (seperti Qwen3) menyertakannya
     cleaned = re.sub(r"<think>.*?</think>", "", cleaned, flags=re.DOTALL | re.IGNORECASE).strip()
-    # Hapus code fence markdown jika ada
     cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE).strip()
     if len(cleaned) >= 2 and cleaned[0] == cleaned[-1] and cleaned[0] in ('"', "'"):
         cleaned = cleaned[1:-1].strip()
@@ -472,7 +488,6 @@ def groq_chat_completion(messages, json_mode=False):
                 except ValueError:
                     wait_sec = 0.0
 
-                # Jika jeda retry sangat singkat (<= 2 detik), tunggu sekali lalu ulangi model yang sama
                 if 0 < wait_sec <= 2.0:
                     time.sleep(wait_sec)
                     GROQ_LAST_CALL_TS = time.monotonic()
@@ -500,7 +515,6 @@ def groq_chat_completion(messages, json_mode=False):
                 return None, None
 
             if response.status_code in (400, 404):
-                # Jika error karena response_format json_object tidak didukung model, coba ulang tanpa json_mode
                 if json_mode and response.status_code == 400:
                     payload.pop("response_format", None)
                     response = requests.post(
@@ -548,7 +562,6 @@ def groq_chat_completion(messages, json_mode=False):
         except Exception as error:
             logging.warning("Gagal menghubungi Groq (model '%s'): %s", model_name, error)
 
-    # Jika tidak ada lagi model Groq yang tersisa
     if not get_groq_candidate_models():
         GROQ_RATE_LIMITED = True
         logging.warning("Seluruh model Groq sudah limit/tidak tersedia. Beralih ke Argos Translate.")
@@ -582,10 +595,6 @@ def translate_via_groq(text, src_lang, dst_lang):
 
 
 def translate_article_pair_via_groq(title, description, src_lang, dst_lang):
-    """
-    Menerjemahkan title + description dalam 1 request JSON ke Groq
-    agar menghemat kuota request per menit (RPM) secara signifikan.
-    """
     src_label = lang_name(src_lang)
     dst_label = lang_name(dst_lang)
 
@@ -714,12 +723,6 @@ def translate_via_argos(text, src_lang, dst_lang):
 
 
 def translate_text(text, src_lang, dst_lang):
-    """
-    Menerjemahkan teks tunggal dari src_lang ke dst_lang:
-1. Cek cache
-2. Coba Groq API (multi-model)
-3. Jika Groq terkena limit / gagal, gunakan Argos Translate
-    """
     global TRANSLATION_CACHE_DIRTY
 
     original = str(text or "").strip()
@@ -739,14 +742,12 @@ def translate_text(text, src_lang, dst_lang):
     if isinstance(cached, str) and cached.strip():
         return cached.strip(), "cached"
 
-    # Jalur 1: Groq
     groq_result, groq_engine = translate_via_groq(original, src, dst)
     if groq_result and groq_result != original:
         cache[key] = groq_result
         TRANSLATION_CACHE_DIRTY = True
         return groq_result, groq_engine
 
-    # Jalur 2: Argos Translate
     argos_result = translate_via_argos(original, src, dst)
     if argos_result and argos_result != original:
         cache[key] = argos_result
@@ -757,12 +758,6 @@ def translate_text(text, src_lang, dst_lang):
 
 
 def translate_article_fields(title, description, src_lang, dst_lang):
-    """
-    Mengoptimalkan penerjemahan judul + deskripsi sekaligus:
-1. Cek cache untuk masing-masing field terlebih dahulu
-2. Jika keduanya belum ada di cache dan Groq aktif, terjemahkan sekaligus dalam 1 request JSON
-3. Jika parsing JSON gagal atau hanya satu yang perlu diterjemahkan, gunakan translate_text()
-    """
     global TRANSLATION_CACHE_DIRTY
 
     orig_title = str(title or "").strip()
@@ -791,7 +786,6 @@ def translate_article_fields(title, description, src_lang, dst_lang):
             "cached" if orig_desc else "not_required"
         )
 
-    # Jika Groq masih tersedia dan kedua field belum di-cache, gabungkan 1 call JSON
     if not has_cached_title and orig_desc and not has_cached_desc:
         batch_res = translate_article_pair_via_groq(orig_title, orig_desc, src, dst)
         if batch_res is not None:
@@ -815,7 +809,6 @@ def translate_article_fields(title, description, src_lang, dst_lang):
 
             return t_title, t_desc, engine_label, desc_engine
 
-    # Terjemahkan per-field (memanfaatkan cache & fallback Groq -> Argos)
     final_title, title_engine = translate_text(orig_title, src, dst)
     if orig_desc:
         final_desc, desc_engine = translate_text(orig_desc, src, dst)
@@ -1082,6 +1075,30 @@ def refresh_missing_images(articles):
 
     logging.info("Pemulihan gambar: %d berhasil dari %d.", recovered, len(missing))
     return articles
+
+
+def sync_article_images(source_articles, target_articles):
+    image_by_id = {}
+    image_by_url = {}
+
+    for article in source_articles:
+        image = article.get("image")
+        if not image:
+            continue
+        if article.get("id"):
+            image_by_id[article["id"]] = image
+        if article.get("originalUrl"):
+            image_by_url[article["originalUrl"]] = image
+
+    for article in target_articles:
+        if article.get("image"):
+            continue
+        image = (
+            image_by_id.get(article.get("id", ""))
+            or image_by_url.get(article.get("originalUrl", ""))
+        )
+        if image:
+            article["image"] = image
 
 
 # =========================================================
@@ -1952,18 +1969,6 @@ def build_localized_versions(
     src_lang,
     category_id
 ):
-    """
-    Aturan:
-- src_lang == 'id':
-  - news_id: tetap Indonesia (title, description, category_id)
-  - news_en: diterjemahkan ke Inggris (title, description, category_en)
-- src_lang == 'ms':
-  - news_id: dibiarkan saja (title, description, category_id)
-  - news_en: diterjemahkan ke Inggris (title, description, category_en)
-- src_lang == 'en':
-  - news_id: diterjemahkan ke Indonesia (title, description, category_id)
-  - news_en: tetap Inggris (title, description, category_en)
-    """
     src = normalize_lang_code(src_lang)
     category_en = translate_category_to_en(category_id)
 
@@ -1978,7 +1983,6 @@ def build_localized_versions(
         ) else "en"
         id_translated = id_lang == "id"
     else:
-        # Untuk 'id' maupun 'ms': dibiarkan saja untuk news_id.json
         id_title = original_title
         id_desc = original_description
         id_title_engine = "unchanged"
@@ -1995,7 +1999,6 @@ def build_localized_versions(
         en_lang = "en"
         en_translated = False
     else:
-        # Untuk 'id' maupun 'ms': terjemahkan ke bahasa Inggris
         en_title, en_desc, en_title_engine, en_desc_engine = translate_article_fields(
             original_title, original_description, src, "en"
         )
@@ -2108,7 +2111,6 @@ def fetch_source(source, categories):
                 result["filtered"] += 1
                 continue
 
-            # Filter sepak bola & topik non-Muslim
             if is_football_news(
                 title=original_title,
                 description=original_description,
@@ -2130,7 +2132,6 @@ def fetch_source(source, categories):
                 logging.debug("TOPIK NON-MUSLIM DISARING: %s", original_title[:150])
                 continue
 
-            # Kategorisasi
             category_id, tags = categorize(
                 original_title,
                 original_description,
@@ -2143,7 +2144,6 @@ def fetch_source(source, categories):
                 result["filtered"] += 1
                 continue
 
-            # Terjemahan 2 jalur (Groq -> Argos Translate) untuk versi ID dan EN
             id_ver, en_ver, meta = build_localized_versions(
                 original_title=original_title,
                 original_description=original_description,
@@ -2161,6 +2161,7 @@ def fetch_source(source, categories):
 
             image_url = extract_image(entry, url)
             published_at = get_published_date(entry)
+            fetched_at = datetime.now(timezone.utc).isoformat()
             article_id = generate_id(url)
 
             base_article = {
@@ -2178,6 +2179,7 @@ def fetch_source(source, categories):
                 "sourceCountry": source_country,
                 "region": source_region,
                 "publishedAt": published_at,
+                "fetchedAt": fetched_at,
                 "originalUrl": url
             }
 
@@ -2365,6 +2367,19 @@ def merge_duplicate_metadata(preferred, other):
         if not result.get(field) and other.get(field):
             result[field] = other[field]
 
+    # Pertahankan publishedAt & fetchedAt paling baru agar update naik ke urutan teratas
+    pub_pref = get_article_datetime(preferred)
+    pub_other = get_article_datetime(other)
+    if pub_other and (not pub_pref or pub_other > pub_pref):
+        result["publishedAt"] = other["publishedAt"]
+
+    fetch_pref = parse_iso_datetime(preferred.get("fetchedAt", ""))
+    fetch_other = parse_iso_datetime(other.get("fetchedAt", ""))
+    if fetch_other and (not fetch_pref or fetch_other > fetch_pref):
+        result["fetchedAt"] = other["fetchedAt"]
+    elif not result.get("fetchedAt"):
+        result["fetchedAt"] = result.get("publishedAt", "")
+
     tags = []
     for tag in (result.get("tags") or []) + (other.get("tags") or []):
         if tag and tag not in tags:
@@ -2394,6 +2409,7 @@ def load_previous_articles(file_path):
 
 
 def merge_localized_articles(new_articles, old_articles, target_lang):
+    now_utc = datetime.now(timezone.utc)
     url_map = {}
 
     for article in old_articles + new_articles:
@@ -2408,6 +2424,14 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
         article["originalUrl"] = url
         article["id"] = generate_id(url)
 
+        # Normalisasi publishedAt lama jika masih ada tanggal masa depan
+        pub_dt = get_article_datetime(article)
+        if pub_dt and pub_dt > now_utc:
+            article["publishedAt"] = now_utc.isoformat()
+
+        if not article.get("fetchedAt"):
+            article["fetchedAt"] = article.get("publishedAt", now_utc.isoformat())
+
         existing = url_map.get(url)
         if existing:
             if article_quality(article) > article_quality(existing):
@@ -2417,7 +2441,7 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
 
         url_map[url] = article
 
-    cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
+    cutoff = now_utc - timedelta(days=MAX_AGE_DAYS)
     candidates = []
 
     for article in url_map.values():
@@ -2426,7 +2450,7 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
             continue
         candidates.append(article)
 
-    candidates.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
+    candidates.sort(key=article_sort_key, reverse=True)
 
     # Pastikan artikel lama yang belum sesuai aturan target_lang ikut diperbarui
     for article in candidates:
@@ -2477,7 +2501,7 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
 
     valid_articles = sorted(
         id_map.values(),
-        key=lambda x: x.get("publishedAt", ""),
+        key=article_sort_key,
         reverse=True
     )
 
@@ -2498,7 +2522,7 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
             else:
                 unique[match_index] = merge_duplicate_metadata(existing, article)
 
-    unique.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
+    unique.sort(key=article_sort_key, reverse=True)
     return unique[:MAX_ARTICLES]
 
 
@@ -2604,6 +2628,7 @@ def main():
     final_en = merge_localized_articles(all_new_en, previous_en, target_lang="en")
 
     final_id = refresh_missing_images(final_id)
+    sync_article_images(final_id, final_en)
     final_en = refresh_missing_images(final_en)
 
     save_translation_cache()
