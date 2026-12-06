@@ -2,6 +2,7 @@ import os
 import re
 import json
 import html
+import time
 import hashlib
 import logging
 
@@ -30,8 +31,21 @@ OUTPUT_EN_FILE = os.path.join(BASE_DIR, "data", "news_en.json")
 TRANSLATION_CACHE_FILE = os.path.join(BASE_DIR, "data", "translation_cache.json")
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip()
 GROQ_TIMEOUT = 30
+GROQ_MIN_INTERVAL_SEC = 0.35  # Jeda ringan antar request agar tidak memicu burst limit
+
+PREFERRED_GROQ_MODELS = [
+    GROQ_MODEL,
+    "llama-3.3-70b-versatile",
+    "qwen/qwen3-32b",
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "allam-2-7b",
+    "llama-3.1-8b-instant",
+]
 
 MAX_ARTICLES = 500
 MAX_AGE_DAYS = 7  # Hapus berita yang lebih lama dari 7 hari
@@ -65,6 +79,10 @@ logging.basicConfig(
 GROQ_API_KEY = None
 GROQ_RATE_LIMITED = False
 GROQ_DISABLED = False
+GROQ_LAST_CALL_TS = 0.0
+GROQ_ACTIVE_MODELS = None
+UNAVAILABLE_GROQ_MODELS = set()
+RATE_LIMITED_GROQ_MODELS = set()
 
 ARGOS_MODELS = {}
 ARGOS_FAILED_PAIRS = set()
@@ -122,7 +140,6 @@ def resolve_groq_api_key():
             try:
                 with open(path, "r", encoding="utf-8") as file:
                     content = file.read().strip()
-                    # Jika isi file berupa "GROQ_API_KEY=gsk_...", ambil nilainya saja
                     if "=" in content and not content.startswith("gsk_"):
                         content = content.split("=", 1)[1].strip().strip("\"'")
                     if content:
@@ -136,6 +153,52 @@ def resolve_groq_api_key():
     GROQ_DISABLED = True
     logging.warning("GROQ_API_KEY tidak ditemukan. Langsung menggunakan Argos Translate.")
     return ""
+
+
+def get_groq_candidate_models():
+    global GROQ_ACTIVE_MODELS
+
+    api_key = resolve_groq_api_key()
+    if not api_key or GROQ_DISABLED:
+        return []
+
+    # Verifikasi daftar model aktif dari endpoint /models sekali di awal agar tidak kena 404 berulang
+    if GROQ_ACTIVE_MODELS is None:
+        try:
+            resp = requests.get(
+                GROQ_MODELS_URL,
+                headers={"Authorization": f"Bearer {api_key}"},
+                timeout=15
+            )
+            if resp.status_code == 200:
+                data = resp.json().get("data") or []
+                GROQ_ACTIVE_MODELS = {
+                    str(item.get("id")).strip()
+                    for item in data
+                    if isinstance(item, dict) and item.get("id")
+                }
+                logging.info("Model Groq aktif terdeteksi: %d model", len(GROQ_ACTIVE_MODELS))
+            else:
+                GROQ_ACTIVE_MODELS = set()
+        except Exception as error:
+            logging.debug("Gagal mengambil daftar model Groq: %s", error)
+            GROQ_ACTIVE_MODELS = set()
+
+    seen = set()
+    models = []
+    for raw_name in PREFERRED_GROQ_MODELS:
+        name = str(raw_name or "").strip()
+        if not name or name in seen:
+            continue
+        if name in UNAVAILABLE_GROQ_MODELS or name in RATE_LIMITED_GROQ_MODELS:
+            continue
+        if GROQ_ACTIVE_MODELS and name not in GROQ_ACTIVE_MODELS:
+            UNAVAILABLE_GROQ_MODELS.add(name)
+            continue
+        seen.add(name)
+        models.append(name)
+
+    return models
 
 
 # =========================================================
@@ -351,78 +414,216 @@ def lang_name(code):
     return mapping.get(code, code)
 
 
-def translate_via_groq(text, src_lang, dst_lang):
-    global GROQ_RATE_LIMITED, GROQ_DISABLED
+def strip_llm_artifacts(text):
+    cleaned = str(text or "").strip()
+    # Hapus blok <think>...</think> jika model reasoning (seperti Qwen3) menyertakannya
+    cleaned = re.sub(r"<think>.*?</think>", "", cleaned, flags=re.DOTALL | re.IGNORECASE).strip()
+    # Hapus code fence markdown jika ada
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE).strip()
+    if len(cleaned) >= 2 and cleaned[0] == cleaned[-1] and cleaned[0] in ('"', "'"):
+        cleaned = cleaned[1:-1].strip()
+    return cleaned
+
+
+def groq_chat_completion(messages, json_mode=False):
+    global GROQ_RATE_LIMITED, GROQ_DISABLED, GROQ_LAST_CALL_TS
 
     api_key = resolve_groq_api_key()
     if not api_key or GROQ_DISABLED or GROQ_RATE_LIMITED:
-        return None
+        return None, None
 
-    src_label = lang_name(src_lang)
-    dst_label = lang_name(dst_lang)
-
-    system_prompt = (
-        f"You are a precise news translator. Translate from {src_label} to {dst_label}. "
-        "Preserve Islamic terms, proper names, and meaning accurately. "
-        "Return ONLY the translated text with no extra commentary or quotes."
-    )
-
-    payload = {
-        "model": GROQ_MODEL,
-        "temperature": 0.1,
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": text}
-        ]
-    }
+    candidate_models = get_groq_candidate_models()
+    if not candidate_models:
+        GROQ_RATE_LIMITED = True
+        logging.warning("Semua model Groq tidak tersedia atau terkena limit. Beralih ke Argos Translate.")
+        return None, None
 
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json"
     }
 
+    for model_name in candidate_models:
+        elapsed = time.monotonic() - GROQ_LAST_CALL_TS
+        if elapsed < GROQ_MIN_INTERVAL_SEC:
+            time.sleep(GROQ_MIN_INTERVAL_SEC - elapsed)
+
+        payload = {
+            "model": model_name,
+            "temperature": 0.1,
+            "messages": messages
+        }
+        if json_mode:
+            payload["response_format"] = {"type": "json_object"}
+
+        try:
+            GROQ_LAST_CALL_TS = time.monotonic()
+            response = requests.post(
+                GROQ_API_URL,
+                headers=headers,
+                json=payload,
+                timeout=GROQ_TIMEOUT
+            )
+
+            if response.status_code == 429:
+                retry_after = response.headers.get("Retry-After", "")
+                try:
+                    wait_sec = float(retry_after)
+                except ValueError:
+                    wait_sec = 0.0
+
+                # Jika jeda retry sangat singkat (<= 2 detik), tunggu sekali lalu ulangi model yang sama
+                if 0 < wait_sec <= 2.0:
+                    time.sleep(wait_sec)
+                    GROQ_LAST_CALL_TS = time.monotonic()
+                    response = requests.post(
+                        GROQ_API_URL,
+                        headers=headers,
+                        json=payload,
+                        timeout=GROQ_TIMEOUT
+                    )
+
+                if response.status_code == 429:
+                    RATE_LIMITED_GROQ_MODELS.add(model_name)
+                    logging.warning(
+                        "Model Groq '%s' terkena limit (429). Beralih ke model berikutnya...",
+                        model_name
+                    )
+                    continue
+
+            if response.status_code in (401, 403):
+                GROQ_DISABLED = True
+                logging.error(
+                    "GROQ_API_KEY ditolak (%d). Langsung beralih ke Argos Translate.",
+                    response.status_code
+                )
+                return None, None
+
+            if response.status_code in (400, 404):
+                # Jika error karena response_format json_object tidak didukung model, coba ulang tanpa json_mode
+                if json_mode and response.status_code == 400:
+                    payload.pop("response_format", None)
+                    response = requests.post(
+                        GROQ_API_URL,
+                        headers=headers,
+                        json=payload,
+                        timeout=GROQ_TIMEOUT
+                    )
+                    if response.status_code == 200:
+                        data = response.json()
+                        choices = data.get("choices") or []
+                        if choices:
+                            content = strip_llm_artifacts((choices[0].get("message") or {}).get("content"))
+                            if content:
+                                return content, model_name
+
+                UNAVAILABLE_GROQ_MODELS.add(model_name)
+                logging.warning(
+                    "Model Groq '%s' tidak tersedia (%d). Beralih ke model berikutnya...",
+                    model_name,
+                    response.status_code
+                )
+                continue
+
+            response.raise_for_status()
+            data = response.json()
+            choices = data.get("choices") or []
+            if not choices:
+                continue
+
+            content = strip_llm_artifacts((choices[0].get("message") or {}).get("content"))
+            if content:
+                return content, model_name
+
+        except requests.exceptions.HTTPError as error:
+            status_code = getattr(error.response, "status_code", None)
+            if status_code == 429:
+                RATE_LIMITED_GROQ_MODELS.add(model_name)
+                logging.warning("Model Groq '%s' terkena limit (429).", model_name)
+            elif status_code in (400, 404):
+                UNAVAILABLE_GROQ_MODELS.add(model_name)
+                logging.warning("Model Groq '%s' tidak tersedia (%s).", model_name, status_code)
+            else:
+                logging.warning("HTTP error dari Groq (%s) pada model '%s': %s", status_code, model_name, error)
+        except Exception as error:
+            logging.warning("Gagal menghubungi Groq (model '%s'): %s", model_name, error)
+
+    # Jika tidak ada lagi model Groq yang tersisa
+    if not get_groq_candidate_models():
+        GROQ_RATE_LIMITED = True
+        logging.warning("Seluruh model Groq sudah limit/tidak tersedia. Beralih ke Argos Translate.")
+
+    return None, None
+
+
+def translate_via_groq(text, src_lang, dst_lang):
+    src_label = lang_name(src_lang)
+    dst_label = lang_name(dst_lang)
+
+    messages = [
+        {
+            "role": "system",
+            "content": (
+                f"You are a precise Islamic news translator. Translate from {src_label} to {dst_label}. "
+                "Preserve Islamic terms, proper names, and journalistic tone accurately. "
+                "Return ONLY the translated text with no commentary or quotes."
+            )
+        },
+        {
+            "role": "user",
+            "content": text
+        }
+    ]
+
+    translated, model_used = groq_chat_completion(messages, json_mode=False)
+    if translated:
+        return translated, f"groq:{model_used}"
+    return None, None
+
+
+def translate_article_pair_via_groq(title, description, src_lang, dst_lang):
+    """
+    Menerjemahkan title + description dalam 1 request JSON ke Groq
+    agar menghemat kuota request per menit (RPM) secara signifikan.
+    """
+    src_label = lang_name(src_lang)
+    dst_label = lang_name(dst_lang)
+
+    user_payload = json.dumps(
+        {"title": title, "description": description},
+        ensure_ascii=False
+    )
+
+    messages = [
+        {
+            "role": "system",
+            "content": (
+                f"You are a precise Islamic news translator. Translate the JSON fields 'title' and 'description' "
+                f"from {src_label} to {dst_label}. Preserve Islamic terms, proper names, and meaning accurately. "
+                "Return ONLY a valid JSON object with keys 'title' and 'description'."
+            )
+        },
+        {
+            "role": "user",
+            "content": user_payload
+        }
+    ]
+
+    raw_response, model_used = groq_chat_completion(messages, json_mode=True)
+    if not raw_response:
+        return None
+
     try:
-        response = requests.post(
-            GROQ_API_URL,
-            headers=headers,
-            json=payload,
-            timeout=GROQ_TIMEOUT
-        )
+        parsed = json.loads(raw_response)
+        if isinstance(parsed, dict):
+            t_title = strip_llm_artifacts(parsed.get("title", ""))
+            t_desc = strip_llm_artifacts(parsed.get("description", ""))
+            if t_title:
+                return t_title, t_desc, f"groq:{model_used}"
+    except (ValueError, TypeError):
+        logging.debug("Gagal mem-parsing respons JSON Groq, fallback ke terjemahan terpisah.")
 
-        if response.status_code == 429:
-            GROQ_RATE_LIMITED = True
-            logging.warning("Groq API terkena batas limit (429). Beralih ke Argos Translate.")
-            return None
-
-        if response.status_code in (401, 403):
-            GROQ_DISABLED = True
-            logging.error("Groq API key tidak valid/ditolak (%d). Beralih ke Argos Translate.", response.status_code)
-            return None
-
-        response.raise_for_status()
-        data = response.json()
-        choices = data.get("choices") or []
-        if not choices:
-            return None
-
-        translated = str(((choices[0].get("message") or {}).get("content")) or "").strip()
-        # Hapus tanda kutip pembungkus jika model menambahkannya
-        if len(translated) >= 2 and translated[0] == translated[-1] and translated[0] in ('"', "'"):
-            translated = translated[1:-1].strip()
-
-        return translated if translated else None
-
-    except requests.exceptions.HTTPError as error:
-        status_code = getattr(error.response, "status_code", None)
-        if status_code == 429:
-            GROQ_RATE_LIMITED = True
-            logging.warning("Groq API rate limit tercapai. Beralih ke Argos Translate.")
-        else:
-            logging.warning("HTTP error dari Groq (%s): %s", status_code, error)
-        return None
-    except Exception as error:
-        logging.warning("Gagal menerjemahkan via Groq: %s", error)
-        return None
+    return None
 
 
 def get_argos_translator(from_code, to_code):
@@ -494,7 +695,6 @@ def get_argos_translator(from_code, to_code):
 
 
 def translate_via_argos(text, src_lang, dst_lang):
-    # Argos Translate standar umumnya mendukung 'en' <-> 'id'
     argos_src = "id" if src_lang == "ms" else src_lang
     argos_dst = "id" if dst_lang == "ms" else dst_lang
 
@@ -515,10 +715,10 @@ def translate_via_argos(text, src_lang, dst_lang):
 
 def translate_text(text, src_lang, dst_lang):
     """
-    Menerjemahkan teks dari src_lang ke dst_lang:
-    1. Cek cache
-    2. Coba Groq API
-    3. Jika Groq terkena limit / gagal, gunakan Argos Translate
+    Menerjemahkan teks tunggal dari src_lang ke dst_lang:
+1. Cek cache
+2. Coba Groq API (multi-model)
+3. Jika Groq terkena limit / gagal, gunakan Argos Translate
     """
     global TRANSLATION_CACHE_DIRTY
 
@@ -540,13 +740,13 @@ def translate_text(text, src_lang, dst_lang):
         return cached.strip(), "cached"
 
     # Jalur 1: Groq
-    groq_result = translate_via_groq(original, src, dst)
+    groq_result, groq_engine = translate_via_groq(original, src, dst)
     if groq_result and groq_result != original:
         cache[key] = groq_result
         TRANSLATION_CACHE_DIRTY = True
-        return groq_result, "groq"
+        return groq_result, groq_engine
 
-    # Jalur 2: Argos Translate (fallback jika Groq terkena limit atau error)
+    # Jalur 2: Argos Translate
     argos_result = translate_via_argos(original, src, dst)
     if argos_result and argos_result != original:
         cache[key] = argos_result
@@ -554,6 +754,75 @@ def translate_text(text, src_lang, dst_lang):
         return argos_result, "argos"
 
     return original, "failed"
+
+
+def translate_article_fields(title, description, src_lang, dst_lang):
+    """
+    Mengoptimalkan penerjemahan judul + deskripsi sekaligus:
+1. Cek cache untuk masing-masing field terlebih dahulu
+2. Jika keduanya belum ada di cache dan Groq aktif, terjemahkan sekaligus dalam 1 request JSON
+3. Jika parsing JSON gagal atau hanya satu yang perlu diterjemahkan, gunakan translate_text()
+    """
+    global TRANSLATION_CACHE_DIRTY
+
+    orig_title = str(title or "").strip()
+    orig_desc = str(description or "").strip()
+    src = normalize_lang_code(src_lang)
+    dst = normalize_lang_code(dst_lang)
+
+    if src == dst:
+        return orig_title, orig_desc, "not_required", "not_required"
+
+    cache = load_translation_cache()
+    title_key = get_translation_cache_key(orig_title, src, dst) if orig_title else ""
+    desc_key = get_translation_cache_key(orig_desc, src, dst) if orig_desc else ""
+
+    cached_title = cache.get(title_key) if title_key else ""
+    cached_desc = cache.get(desc_key) if desc_key else ""
+
+    has_cached_title = isinstance(cached_title, str) and bool(cached_title.strip())
+    has_cached_desc = (not orig_desc) or (isinstance(cached_desc, str) and bool(cached_desc.strip()))
+
+    if has_cached_title and has_cached_desc:
+        return (
+            cached_title.strip(),
+            cached_desc.strip() if orig_desc else "",
+            "cached",
+            "cached" if orig_desc else "not_required"
+        )
+
+    # Jika Groq masih tersedia dan kedua field belum di-cache, gabungkan 1 call JSON
+    if not has_cached_title and orig_desc and not has_cached_desc:
+        batch_res = translate_article_pair_via_groq(orig_title, orig_desc, src, dst)
+        if batch_res is not None:
+            t_title, t_desc, engine_label = batch_res
+            title_ok = bool(t_title) and t_title != orig_title
+            desc_ok = bool(t_desc) and t_desc != orig_desc
+
+            if title_ok:
+                cache[title_key] = t_title
+                TRANSLATION_CACHE_DIRTY = True
+            else:
+                t_title, t_eng = translate_text(orig_title, src, dst)
+                engine_label = t_eng
+
+            if desc_ok:
+                cache[desc_key] = t_desc
+                TRANSLATION_CACHE_DIRTY = True
+                desc_engine = engine_label
+            else:
+                t_desc, desc_engine = translate_text(orig_desc, src, dst)
+
+            return t_title, t_desc, engine_label, desc_engine
+
+    # Terjemahkan per-field (memanfaatkan cache & fallback Groq -> Argos)
+    final_title, title_engine = translate_text(orig_title, src, dst)
+    if orig_desc:
+        final_desc, desc_engine = translate_text(orig_desc, src, dst)
+    else:
+        final_desc, desc_engine = "", "not_required"
+
+    return final_title, final_desc, title_engine, desc_engine
 
 
 def translate_category_to_en(category_id):
@@ -564,7 +833,7 @@ def translate_category_to_en(category_id):
         return CATEGORY_EN_MAP[cat]
 
     translated, status = translate_text(cat, "id", "en")
-    if status in ("groq", "argos", "cached") and translated:
+    if status != "failed" and translated:
         CATEGORY_EN_MAP[cat] = translated
         return translated
     return cat
@@ -1685,29 +1954,27 @@ def build_localized_versions(
 ):
     """
     Aturan:
-    - src_lang == 'id':
-        * news_id: tetap Indonesia (title, description, category_id)
-        * news_en: diterjemahkan ke Inggris (title, description, category_en)
-    - src_lang == 'ms':
-        * news_id: dibiarkan saja (title, description, category_id)
-        * news_en: diterjemahkan ke Inggris (title, description, category_en)
-    - src_lang == 'en':
-        * news_id: diterjemahkan ke Indonesia (title, description, category_id)
-        * news_en: tetap Inggris (title, description, category_en)
+- src_lang == 'id':
+  - news_id: tetap Indonesia (title, description, category_id)
+  - news_en: diterjemahkan ke Inggris (title, description, category_en)
+- src_lang == 'ms':
+  - news_id: dibiarkan saja (title, description, category_id)
+  - news_en: diterjemahkan ke Inggris (title, description, category_en)
+- src_lang == 'en':
+  - news_id: diterjemahkan ke Indonesia (title, description, category_id)
+  - news_en: tetap Inggris (title, description, category_en)
     """
     src = normalize_lang_code(src_lang)
     category_en = translate_category_to_en(category_id)
 
     # Versi ID (untuk news_id.json)
     if src == "en":
-        id_title, id_title_engine = translate_text(original_title, "en", "id")
-        id_desc, id_desc_engine = (
-            translate_text(original_description, "en", "id")
-            if original_description else ("", "not_required")
+        id_title, id_desc, id_title_engine, id_desc_engine = translate_article_fields(
+            original_title, original_description, "en", "id"
         )
         id_lang = "id" if (
-            id_title_engine in ("groq", "argos", "cached")
-            and (not original_description or id_desc_engine in ("groq", "argos", "cached"))
+            id_title_engine != "failed"
+            and (not original_description or id_desc_engine != "failed")
         ) else "en"
         id_translated = id_lang == "id"
     else:
@@ -1729,20 +1996,18 @@ def build_localized_versions(
         en_translated = False
     else:
         # Untuk 'id' maupun 'ms': terjemahkan ke bahasa Inggris
-        en_title, en_title_engine = translate_text(original_title, src, "en")
-        en_desc, en_desc_engine = (
-            translate_text(original_description, src, "en")
-            if original_description else ("", "not_required")
+        en_title, en_desc, en_title_engine, en_desc_engine = translate_article_fields(
+            original_title, original_description, src, "en"
         )
         en_lang = "en" if (
-            en_title_engine in ("groq", "argos", "cached")
-            and (not original_description or en_desc_engine in ("groq", "argos", "cached"))
+            en_title_engine != "failed"
+            and (not original_description or en_desc_engine != "failed")
         ) else src
         en_translated = en_lang == "en"
 
     engines_used = {
         e for e in (id_title_engine, id_desc_engine, en_title_engine, en_desc_engine)
-        if e in ("groq", "argos", "cached")
+        if e not in ("unchanged", "not_required", "failed")
     }
     if not engines_used:
         summary_engine = "none"
@@ -2172,12 +2437,10 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
 
         if target_lang == "en":
             if orig_lang != "en" and not article.get("translated"):
-                t_title, t_eng = translate_text(orig_title, orig_lang, "en")
-                t_desc, d_eng = (
-                    translate_text(orig_desc, orig_lang, "en")
-                    if orig_desc else ("", "not_required")
+                t_title, t_desc, t_eng, d_eng = translate_article_fields(
+                    orig_title, orig_desc, orig_lang, "en"
                 )
-                if t_eng in ("groq", "argos", "cached"):
+                if t_eng != "failed":
                     article["title"] = t_title
                     article["description"] = (t_desc or orig_desc)[:2000]
                     article["language"] = "en"
@@ -2188,12 +2451,10 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
 
         elif target_lang == "id":
             if orig_lang == "en" and not article.get("translated"):
-                t_title, t_eng = translate_text(orig_title, "en", "id")
-                t_desc, d_eng = (
-                    translate_text(orig_desc, "en", "id")
-                    if orig_desc else ("", "not_required")
+                t_title, t_desc, t_eng, d_eng = translate_article_fields(
+                    orig_title, orig_desc, "en", "id"
                 )
-                if t_eng in ("groq", "argos", "cached"):
+                if t_eng != "failed":
                     article["title"] = t_title
                     article["description"] = (t_desc or orig_desc)[:2000]
                     article["language"] = "id"
@@ -2271,6 +2532,9 @@ def build_output_payload(
         "translation": {
             "primaryEngine": "Groq",
             "fallbackEngine": "Argos Translate",
+            "preferredModels": [m for m in PREFERRED_GROQ_MODELS if m],
+            "unavailableModels": sorted(UNAVAILABLE_GROQ_MODELS),
+            "rateLimitedModels": sorted(RATE_LIMITED_GROQ_MODELS),
             "groqRateLimited": GROQ_RATE_LIMITED,
             "translatedArticles": translated_count,
             "cacheEntries": len(load_translation_cache())
@@ -2290,6 +2554,8 @@ def build_output_payload(
 def main():
     logging.info("========== MEMULAI UPDATE KABAR UMMAH ==========")
     resolve_groq_api_key()
+    available_models = get_groq_candidate_models()
+    logging.info("Kandidat model Groq siap pakai: %s", available_models or "Tidak ada (pakai Argos)")
 
     sources = load_json(SOURCES_FILE, default=[])
     categories = load_json(CATEGORIES_FILE, default={})
