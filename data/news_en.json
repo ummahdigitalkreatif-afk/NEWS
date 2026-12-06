@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "language": "en",
-  "lastUpdated": "2026-12-06T07:29:53.650948+00:00",
-  "total": 260,
-  "newArticles": 93,
+  "lastUpdated": "2026-12-06T09:07:25.912839+00:00",
+  "total": 268,
+  "newArticles": 112,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -24,10 +24,10 @@
       "name": "BBC World",
       "status": "success",
       "raw": 25,
-      "accepted": 0,
-      "filtered": 25,
+      "accepted": 1,
+      "filtered": 24,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 1,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 14,
+      "filtered": 36,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Hidayatullah",
@@ -132,8 +132,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -168,8 +168,8 @@
       "name": "About Islam",
       "status": "success",
       "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -214,22 +214,22 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 3,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x799d134a1130>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -266,28 +266,103 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 1,
-    "groqLimitHit": true,
-    "argosSuccessCalls": 75,
+    "groqSuccessCalls": 109,
+    "groqLimitHit": false,
+    "argosSuccessCalls": 0,
     "targetLanguage": "en",
-    "translatedArticles": 115,
+    "translatedArticles": 103,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1091
+    "cacheEntries": 1120
   },
   "images": {
-    "found": 260,
+    "found": 268,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "24d39e040d560c19",
+      "title": "87 percent of waqf land in Penang has been developed",
+      "description": "KEPALA BATAS: A total of 87 percent of the 1,798 waqf land lots, covering an area of 656.796 hectares in Penang, have been developed and utilized for various purposes, including religious, educational, and residential uses.",
+      "originalTitle": "87 peratus tanah wakaf di Pulau Pinang sudah dibangunkan",
+      "originalDescription": "KEPALA BATAS: Sebanyak 87 peratus daripada keseluruhan 1,798 lot tanah wakaf berkeluasan 656.796 hektar di Pulau Pinang telah dibangunkan dan dimanfaatkan bagi pelbagai tujuan termasuk keagamaan, pendidikan serta perumahan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH06TANAHWAKAFPENANG-O_BHfield_image_listing_featured_v2.var_1796547619.jpg",
+      "category": "Islamic Economy",
+      "tags": [
+        "Islamic Economy"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T17:00:20+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746858/87-peratus-tanah-wakaf-di-pulau-pinang-sudah-dibangunkan"
+    },
+    {
+      "id": "5726afcb2f2c26ab",
+      "title": "Wakaf opens space to empower women, build resilient society – Wan Azizah",
+      "description": "PUTRAJAYA: The wakaf institution not only plays a role in assisting those in need but also serves as a platform to empower women through their involvement in wakaf management, said the Prime Minister's wife, Datuk Seri Dr Wan Azizah Wan Ismail.",
+      "originalTitle": "Wakaf buka ruang perkasa wanita, bina masyarakat berdaya tahan – Wan Azizah",
+      "originalDescription": "PUTRAJAYA: Institusi wakaf bukan sahaja berperanan membantu golongan memerlukan, malah mampu menjadi wadah memperkasakan wanita menerusi pembabitan mereka dalam pengurusan wakaf, kata isteri Perdana Menteri, Datuk Seri Dr Wan Azizah Wan Ismail.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHWAKAH_BHfield_image_listing_featured_v2.var_1796547040.jpg",
+      "category": "Islamic Economy",
+      "tags": [
+        "Islamic Economy"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T16:50:41+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746856/wakaf-buka-ruang-perkasa-wanita-bina-masyarakat-berdaya-tahan-%E2%80%93-wan"
+    },
+    {
+      "id": "1cd4d7fd4087f967",
+      "title": "Uji Rashid Grateful as Late Son Cico's Umrah Dream Set to Be Fulfilled",
+      "description": "KUALA LUMPUR: Singer and actor from the 1970s, Uji Rashid, 73, expressed deep gratitude that someone has agreed to fulfill the final dream of his late son, Allahyarham Cico Harahap, 48, to perform Umrah.",
+      "originalTitle": "Uji Rashid syukur impian umrah arwah Cico bakal terlaksana",
+      "originalDescription": "KUALA LUMPUR: Penyanyi dan pelakon era 1970-an, Uji Rashid, 73, amat bersyukur apabila ada pihak sudi merealisasikan impian terakhir anaknya, Allahyarham Cico Harahap, 48, untuk menunaikan umrah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/UjiRashidONL_BHfield_image_listing_featured_v2.var_1796543591.jpg",
+      "category": "Hajj & Umrah",
+      "tags": [
+        "Hajj & Umrah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T15:53:12+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1746746/uji-rashid-syukur-impian-umrah-arwah-cico-bakal-terlaksana"
+    },
     {
       "id": "9f3a80b6665ba4e1",
       "title": "Artificial intelligence technology is not a substitute for scholars.",
       "description": "The preacher needs to master the artificial intelligence technology and the media to bring you the message.",
       "originalTitle": "Teknologi kecerdasan buatan (AI) bukan pengganti ulama",
       "originalDescription": "BUKIT MERTAJAM: Pendakwah perlu menguasai teknologi kecerdasan buatan (AI) dan media digital sebagai medium memperkasakan dakwah, namun kemajuan teknologi itu tidak boleh menggantikan peranan ulama dalam membimbing masyarakat.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH06AIXGANTIULAMA-O_BHfield_image_listing_featured_v2.var_1796540578.jpg",
@@ -311,8 +386,8 @@
       "description": "The flood in Marang is fully recovered when the last temporary transfer center at the Sivik Wakif Council was closed at 9: 00 this morning.",
       "originalTitle": "Banjir di Marang pulih, PPS terakhir ditutup",
       "originalDescription": "KUALA TERENGGANU: Keadaan banjir di Marang pulih sepenuhnya apabila pusat pemindahan sementara (PPS) terakhir di Dewan Sivik Wakaf Tapai ditutup jam 9 pagi tadi.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH6PAPAS_BHfield_image_listing_featured_v2.var_1796538607.jpg",
@@ -381,6 +456,157 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746247/bimbang-banjir-berulang-dua-keluarga-kekal-di-pps"
     },
     {
+      "id": "e9ec845bfd41cdcf",
+      "title": "General : Madinah Charter Principles Key To Sarawak Unity, Development - Abang Johari",
+      "description": "LIMBANG, Dec 6 (Bernama) -- The spirit of mutual respect among races and religions, anchored in the principles of the Madinah Charter, serves as the foundation for strengthening unity and driving development in the state, said Sarawak Premier Tan Sri Abang Johari Tun Openg.",
+      "originalTitle": "General : Madinah Charter Principles Key To Sarawak Unity, Development - Abang Johari",
+      "originalDescription": "LIMBANG, Dec 6 (Bernama) -- The spirit of mutual respect among races and religions, anchored in the principles of the Madinah Charter, serves as the foundation for strengthening unity and driving development in the state, said Sarawak Premier Tan Sri Abang Johari Tun Openg.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/35f3dc55c851e31c6554b92410a441f86b1517f246378-medium",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T09:06:59.142511+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644513"
+    },
+    {
+      "id": "9243e9a63daffb97",
+      "title": "ICMI Strengthens Faith and Science Foundations to Face the AI Era",
+      "description": "The Association of Indonesian Muslim Scholars (ICMI) is strengthening the foundations of faith and piety (Imtak) as well as science and technology (Iptek) to navigate the era of artificial intelligence...",
+      "originalTitle": "ICMI perkuat landasan imtak dan iptek hadapi era AI",
+      "originalDescription": "Ikatan Cendekiawan Muslim se-Indonesia (ICMI) memperkuat landasan iman dan takwa (imtak) serta ilmu pengetahuan dan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/PHOTO-2026-12-05-18-11-08.jpg",
+      "category": "Quran & Hadith",
+      "tags": [
+        "Quran & Hadith"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T08:57:54+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902327/icmi-perkuat-landasan-imtak-dan-iptek-hadapi-era-ai"
+    },
+    {
+      "id": "9fd73dbe5d178aec",
+      "title": "Israeli Airstrike on Gaza Residents' Home Kills Four",
+      "description": "At least four Palestinians were killed in an Israeli airstrike targeting a residential building in the area...",
+      "originalTitle": "Serangan udara Israel ke rumah warga Gaza, empat tewas",
+      "originalDescription": "Sedikitnya empat warga Palestina tewas dalam serangan udara Israel yang menargetkan sebuah gedung perumahan di kawasan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/29/thumbs_b_0129c841d7f725ee0134a9b1d4e41b9f.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T08:51:30+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902323/serangan-udara-israel-ke-rumah-warga-gaza-empat-tewas"
+    },
+    {
+      "id": "f1b4169e263e133b",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "description": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "originalTitle": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "originalDescription": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T08:13:55+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "269fa21662ec1d65",
+      "title": "Morning recap",
+      "description": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Israel on Sunday said the army had killed head of Hamas's Al-Qassam Brigades, Nafez Sabih, in an overnight strike in Gaza. *The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. *Two Houthi drones fired towards Saudi Arabia's Riyadh region were intercepted and destroyed by Saudi-led coalition's air defences. *The foreign ministers of Iran, Saudi Arabia, Turkey and Pakistan, Egypt and the prime minister of Qatar, who met on the sidelines of Doha Forum, have emphasised the importance of strengthening dialogue to address regional tensions. *Yashar party chief Gadi Eisenkot has welcomed the six breakaway lawmakers from Naftali Bennett’s B’Yachad party to his ranks, making it the joint-largest party in the Israeli parliament, with 27 seats. The deadline for government formation expires today. *Iran's Revolutionary Guards said Saturday that five tankers were hit by explosions and caught fire while allegedly trying to transport crude through the Strait of Hormuz via a route Tehran considers to be off limits. *A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage sustained after Israeli forces raided her home in the village of Yasouf last Tuesday, the Palestinian news agency Wafa reported. *The US military is investigating whether friendly fire led to the downing of an F-16 fighter jet near the Strait of Hormuz, multiple media outlets reported Saturday. *US Democratic Senator Ruben Gallego has said that \"Trump’s illegal war in Iran\" is not in America’s national interest and Democrats will use their majority in Congress \"to put an end to it\". *Yemeni government forces claimed that eight airstrikes on Houthi positions in and around the city of Taiz inflicted casualties on the group, while government ",
+      "originalTitle": "Morning recap",
+      "originalDescription": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Israel on Sunday said the army had killed head of Hamas's Al-Qassam Brigades, Nafez Sabih, in an overnight strike in Gaza. *The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. *Two Houthi drones fired towards Saudi Arabia's Riyadh region were intercepted and destroyed by Saudi-led coalition's air defences. *The foreign ministers of Iran, Saudi Arabia, Turkey and Pakistan, Egypt and the prime minister of Qatar, who met on the sidelines of Doha Forum, have emphasised the importance of strengthening dialogue to address regional tensions. *Yashar party chief Gadi Eisenkot has welcomed the six breakaway lawmakers from Naftali Bennett’s B’Yachad party to his ranks, making it the joint-largest party in the Israeli parliament, with 27 seats. The deadline for government formation expires today. *Iran's Revolutionary Guards said Saturday that five tankers were hit by explosions and caught fire while allegedly trying to transport crude through the Strait of Hormuz via a route Tehran considers to be off limits. *A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage sustained after Israeli forces raided her home in the village of Yasouf last Tuesday, the Palestinian news agency Wafa reported. *The US military is investigating whether friendly fire led to the downing of an F-16 fighter jet near the Strait of Hormuz, multiple media outlets reported Saturday. *US Democratic Senator Ruben Gallego has said that \"Trump’s illegal war in Iran\" is not in America’s national interest and Democrats will use their majority in Congress \"to put an end to it\". *Yemeni government forces claimed that eight airstrikes on Houthi positions in and around the city of Taiz inflicted casualties on the group, while government ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg",
+      "category": "Palestine & Gaza",
+      "tags": [
+        "Palestine & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T07:53:19+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177"
+    },
+    {
+      "id": "ba031cb44d22aa20",
+      "title": "Zakat and Customs Authority Explains Duty-Free Exemptions for Saudi Nationals Abroad",
+      "description": "The Saudi Zakat and Customs Authority has clarified the groups of citizens eligible for import duty exemptions while residing outside the country.",
+      "originalTitle": "Penjelasan Otoritas Zakat dan Bea Cukai soal Penerima Bebas Bea bagi Warga Saudi di Luar Negeri",
+      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menjelaskan kelompok warga yang berhak atas pembebasan bea masuk bagi mereka yang berada di luar negeri.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796542217117-SBYDfR9Y.jpg",
+      "category": "Islamic Economy",
+      "tags": [
+        "Islamic Economy",
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-06T07:35:50+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/7du2n6yl6"
+    },
+    {
       "id": "01ceb4e87cc34841",
       "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
       "description": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
@@ -411,8 +637,8 @@
       "description": "The Ministry of Haji and Uroh are pushing local products into the supply chain of pilgrimage to...",
       "originalTitle": "Optimalkan manfaat haji, Kemenhaj minta syarikah pakai bumbu dari RI",
       "originalDescription": "Kementerian Haji dan Umroh (Kemenhaj) mendorong produk lokal masuk dalam rantai pasok penyelenggaraan ibadah haji agar ...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1001726945.jpg",
@@ -436,8 +662,8 @@
       "description": "JACARTA - the second being able to configure the Koran in a string of Utsman bin Affan is Tamim or -Of. According to Muhammad Ali Ibad's description of Haze with the title A'lam Your character of the Fang'atin Quran,",
       "originalTitle": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (2): Tamim Ad-Dari, Teladan dari Palestina",
       "originalDescription": "JAKARTA— Sosok kedua yang mampu mengkhatamkan Alquran dalam satu rakaat setela Utsman bin Affan adalah Tamim ad-Dari. Menurut penjelasan Muhammad Ali Ibad Hamisan dengan judul A’lam Khatamu Alquran fi Rak’atin,...",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/053537600-1732673447-830-556.jpg",
@@ -483,14 +709,14 @@
     {
       "id": "c54fa78d6e023cb5",
       "title": "Death toll from Israeli strike on Gaza apartment rises to four",
-      "description": "Death toll from Israeli strike on Gaza apartment rises to four The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. Several others were wounded in strike targeting a residential apartment in the al-Sahaba neighbourhood in central Gaza City, Wafa reported. Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafez Sabih, was targeted in the strike. But it is not clear whether he was killed in the strike.",
+      "description": "Death toll from Israeli strike on Gaza apartment rises to four The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. Several others, including a child, were wounded in strike targeting a residential apartment in the al-Sahaba neighbourhood in central Gaza City, Palestinian media reported. Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafez Sabih, was targeted in the strike. But it is not clear whether he was killed in the strike. A young boy was seriously injured this morning following a deadly Israeli airstrike on an apartment in the Al-Sahaba area in central Gaza City. The attack killed four Palestinians and injured others. https://t.co/8M2X9uyrWS — Quds News Network (@QudsNen) December 6, 2026",
       "originalTitle": "Death toll from Israeli strike on Gaza apartment rises to four",
-      "originalDescription": "Death toll from Israeli strike on Gaza apartment rises to four The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. Several others were wounded in strike targeting a residential apartment in the al-Sahaba neighbourhood in central Gaza City, Wafa reported. Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafez Sabih, was targeted in the strike. But it is not clear whether he was killed in the strike.",
+      "originalDescription": "Death toll from Israeli strike on Gaza apartment rises to four The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. Several others, including a child, were wounded in strike targeting a residential apartment in the al-Sahaba neighbourhood in central Gaza City, Palestinian media reported. Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafez Sabih, was targeted in the strike. But it is not clear whether he was killed in the strike. A young boy was seriously injured this morning following a deadly Israeli airstrike on an apartment in the Al-Sahaba area in central Gaza City. The attack killed four Palestinians and injured others. https://t.co/8M2X9uyrWS — Quds News Network (@QudsNen) December 6, 2026",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg",
       "category": "Palestine & Gaza",
       "tags": [
         "Palestine & Gaza"
@@ -507,15 +733,15 @@
     },
     {
       "id": "0a80a165cfb11f48",
-      "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-      "description": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
-      "originalTitle": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-      "originalDescription": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
+      "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+      "description": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+      "originalTitle": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+      "originalDescription": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T092617Z_533727480_RC2I1PAQ9BV2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796538116.jpg?resize=1920%2C1440",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T064928Z_479545373_RC252PAKT2JM_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796540123.jpg?resize=1920%2C1440",
       "category": "Palestine & Gaza",
       "tags": [
         "Palestine & Gaza"
@@ -838,8 +1064,8 @@
       "description": "The dawn of the traditional Amali program continues, strengthening the institutional National Santri Ambassador. He encouraged collaboration and sanitation service.",
       "originalTitle": "Pimpin Duta Santri Nasional 2026-2028, Fajar Amali Prioritaskan Program Berkelanjutan",
       "originalDescription": "Fajar Amali prioritaskan program berkelanjutan, memperkuat kelembagaan Duta Santri Nasional. Ia mendorong kolaborasi dan pengabdian santri.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/duta-santri-news-06122026_1796528585.webp",
@@ -939,8 +1165,8 @@
       "description": "Does the prayer remain valid if the awrah is exposed from under the sarong during prostration? Read the fiqh explanation and scholarly opinions.",
       "originalTitle": "Aurat Terlihat dari Bawah Sarung ketika Sujud, Sahkah Shalatnya?",
       "originalDescription": "Apakah shalat tetap sah jika aurat terlihat dari bawah sarung saat sujud? Simak penjelasan fikih dan pandangan ulama.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1628558470_1796384006.webp",
@@ -1622,8 +1848,8 @@
       "description": "There are fiqh consequences for hajj officers wearing uniforms during the state of ihram.",
       "originalTitle": "Petugas Haji Dikenakan Fidyah Saat Berseragam, Kemenhaj Paparkan Rincian dan Keringanan Fiqih",
       "originalDescription": "Ada konsekuensi fiqih bagi petugas haji yang berseragam saat masa ihram.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/petugas-haji_1796481290.webp",
@@ -1698,8 +1924,8 @@
       "description": "Allah (SWT) emphasizes the importance of unity and warns against division in the following verses of the Quran.",
       "originalTitle": "3 Ayat Al-Qur'an tentang Persatuan",
       "originalDescription": "Allah swt menegaskan pentingnya persatuan dan mengancam terhadap perpecahan dalam sejumlah ayat Al-Qur'an berikut.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/persatuan-freepik_1796468078.webp",
@@ -2206,7 +2432,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2024/04/03/thumbs_b_c_84363e1217f54b3ec8a16677c18aaaf0.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2227,12 +2453,12 @@
       "description": "The Prophet (SAW) said: \"Verily! What does that mean?",
       "originalTitle": "Dua Rakaat Sebelum Subuh, Lebih Baik daripada Dunia dan Seisinya",
       "originalDescription": "Rasulullah saw menyebut dua rakaat shalat sunnah sebelum Subuh lebih baik daripada dunia dan seisinya. Apa maksudnya?",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsul_1796345992.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2330,12 +2556,12 @@
       "description": "Allah refers to the Fajr prayer as Qur'anal Fajr in Surah Al-Isra, verse 78. What is the meaning and significance behind this specific designation?",
       "originalTitle": "Mengungkap Makna Qur’anal Fajr dalam Surat Al-Isra’ Ayat 78",
       "originalDescription": "Allah menyebut shalat Subuh dengan istilah Qur’anal Fajr dalam Surat Al-Isra’ ayat 78. Apa makna dan keistimewaan di balik penyebutan tersebut?",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ilustrasi-nu-online1_1796345160.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -2818,7 +3044,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261120/21386bf17de0-2026-11-20T045426Z_1775682050_RC2GROAV4LIZ_RTRMADP_3_MYANMAR-ROHINGYA-UNGA-PRESIDENT.JPG",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2868,7 +3094,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BHAIRPASAM_BHfield_image_listing_featured_v2.var_1796374151.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2893,7 +3119,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261204/2aa36e6197b1-2026-12-04T080412Z_1633812610_RC2Q0PAQ5E0F_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -2918,7 +3144,7 @@
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH4SBPPERLIS-O_BHfield_image_listing_featured_v2.var_1796373727.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3299,7 +3525,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/_261204201408-279.png",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3320,12 +3546,12 @@
       "description": "Indeed, those who disbelieve are in a state of sanctity.",
       "originalTitle": "Benarkah Keutamaan Zikir Setelah Shalat Subuh Setara Pahala Haji dan Umrah?",
       "originalDescription": "Mengulas keutamaan zikir setelah shalat Subuh yang disebut berpahala setara haji dan umrah berdasarkan hadis dan penjelasan ulama.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2693_1796342908.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3351,7 +3577,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796388801751-tVvRtRgI.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -3453,7 +3679,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796384203.jpg?resize=1920%2C1080&quality=80",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3478,7 +3704,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/12/04/IMG_1779.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3681,7 +3907,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -3851,8 +4077,8 @@
       "description": "Extreme weather has exacerbated the humanitarian crisis in Gaza. The WHO has reported over 530 cases of meningitis and four deaths, primarily among infants.",
       "originalTitle": "Hujan dan Banjir Perparah Krisis Kemanusiaan di Gaza, WHO Laporkan 530 Kasus Meningitis",
       "originalDescription": "Cuaca ekstrem memperburuk krisis kemanusiaan di Gaza. WHO melaporkan lebih dari 530 kasus meningitis dan empat kematian, terutama pada bayi.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002779812_1796381409.webp",
@@ -4159,7 +4385,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070638Z_338547315_RC2HZOA5BTXG_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4335,7 +4561,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/ulama-hadits-ilustrasi-_140219113532-356.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -4431,8 +4657,8 @@
       "description": "Kiai Aqsa is one of the fundamental goals of Islam.",
       "originalTitle": "Kerusuhan di Kendari dan Papua, Wakil Rais Aam PBNU: Diskriminasi dan Kekerasan Tidak Dapat Dibenarkan",
       "originalDescription": "Kiai Afif juga mengingatkan bahwa menjaga keselamatan jiwa (hifdzun nafs) merupakan salah satu tujuan fundamental syariat Islam.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kh-afifuddin-muhajir-witno-2_1796349669.webp",
@@ -4483,8 +4709,8 @@
       "description": "The Ministry has extended hajji prep 2027 with operations starting April 10th. The payment of the pilgrimage cost is 58 percent.",
       "originalTitle": "Kemenhaj Matangkan Persiapan Haji 2027, Operasional Dimulai 10 April",
       "originalDescription": "Kemenhaj matangkan persiapan haji 2027 dengan operasional dimulai 10 April. Pelunasan biaya haji mencapai 58 persen.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/menhaj-news-04122026_1796349074.webp",
@@ -4508,8 +4734,8 @@
       "description": "NU Muslim histeas and BPKH education management and Hajj financial supervision. This event encourages transparency and public participation.",
       "originalTitle": "Hidmat Muslimat NU Edukasi Masyarakat tentang Pengelolaan Dana Haji",
       "originalDescription": "Hidmat Muslimat NU dan BPKH edukasi pengelolaan serta pengawasan keuangan haji. Kegiatan ini mendorong transparansi dan partisipasi publik.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/hikmat-muslimat-bpkh_1796344264.webp",
@@ -4538,7 +4764,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://img.antaranews.com/cache/800x533/2026/08/28/shalat-jumat-di-masjid-darurat-pascagempa-ntt-2851949.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -4585,12 +4811,12 @@
       "description": "Identify the 3 signs of a sick heart in Islam, their causes, and how to cure them through the Quran, Hadith, and the advice of scholars in this Friday sermon.",
       "originalTitle": "Khutbah Jumat: 3 Tanda Hati Sedang Sakit dan Cara Mengobatinya",
       "originalDescription": "Kenali 3 tanda hati sedang sakit menurut Islam, penyebabnya, serta cara mengobatinya melalui Al-Qur'an, hadis, dan nasihat ulama dalam khutbah Jumat.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/9902_1796339887.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -4616,7 +4842,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -4762,8 +4988,8 @@
       "description": "KH Muhyiddin Isaac was chosen as the Thanksgiving Rais of Nahdlatul Ulama (PWNU) DKI Jakarta khidmah 2026-2031.",
       "originalTitle": "KH Muhyiddin Ishaq Terpilih Jadi Rais Syuriyah PWNU Jakarta Masa Khidmah 2026-2031",
       "originalDescription": "KH Muhyiddin Ishaq terpilih sebagai Rais Syuriah Pengurus Wilayah Nahdlatul Ulama (PWNU) DKI Jakarta masa khidmah 2026–2031.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/whatsapp-image-2026-12-03-at-235752_1796317147.webp",
@@ -4812,8 +5038,8 @@
       "description": "The seven members got a mandate to parley with Rais Thank God of the Nahdlatul Ulama (PWNU) DKI Jakarta palamat 2026-2031.",
       "originalTitle": "Konferwil Ke-21 NU Jakarta Tetapkan Tujuh Anggota AHWA, Inilah Daftarnya",
       "originalDescription": "Ketujuh anggota mendapat mandat untuk bermusyawarah memilih Rais Syuriyah Pengurus Wilayah Nahdlatul Ulama (PWNU) DKI Jakarta masa khidmat 2026–2031.",
-      "translated": true,
-      "translationStatus": "success",
+      "translated": false,
+      "translationStatus": "not_required",
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/80a81e28-5e94-4bdd-a770-2160e76003a4_1796318153.webp",
@@ -5422,7 +5648,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T132246Z_1745705336_RC2MZOAYXSZ7_RTRMADP_3_INDIA-POLITICS-1796294213.jpg?resize=1920%2C1440",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5548,7 +5774,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/044593500-1773156200-830-556.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5699,7 +5925,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/02/membaca-surat-pendek-setelah-al-fatihah-dalam-salat-iftitah-perlu-atau-tidak.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5749,7 +5975,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Dadan-Kahmad.jpeg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -5925,7 +6151,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-55_1796189657.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -6025,7 +6251,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/082046000-1689493744-830-556.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -6050,7 +6276,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-02t120251372_1796188606.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -6225,7 +6451,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://static.republika.co.id/uploads/images/detailnews/042303200-1796237238-21467jpg.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -6425,7 +6651,7 @@
       "originalLanguage": "id",
       "language": "en",
       "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masjid-di-texas-dibakar_1796205265.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith"
       ],
@@ -6551,7 +6777,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -6759,7 +6985,7 @@
       "originalLanguage": "en",
       "language": "en",
       "image": "https://muslimmatters.org/wp-content/uploads/now_im_hui_shahadah_scene-1024x683.jpg",
-      "category": "Quran & Haiti",
+      "category": "Quran & Hadith",
       "tags": [
         "Quran & Hadith",
         "Quran & Hadith"
@@ -6824,31 +7050,6 @@
       "region": "",
       "publishedAt": "2026-11-29T13:14:31+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666600/saudi-arabia/foreign-women-pilgrims-outnumber-men-in-performing-umrah-during-q2-2026"
-    },
-    {
-      "id": "d79ed686ea358260",
-      "title": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement",
-      "description": "ISLAMABAD — Pakistan has deployed troops to Saudi Arabia under agreed commitments and the established framework of defense cooperation between the two countries, the Pakistani military announced Sunday.A send-off ceremony for the Pakistani army troops heading to Saudi Arabia was attended by Defense Minister Khawaja Muhammad Asif, Saudi Ambassador to Pakistan Rajeh Albugamy, Pakistan Army Chief of General Staff Lt. Gen. Omer Ahmed Bokhari and Lahore Corps Commander Lt. Gen. Muhammad Umer Bashir.The deployment comes days after the defense and foreign ministers of Saudi Arabia, Pakistan and Türkiye met in Islamabad under the framework of the Makkah Defense Alliance and reaffirmed their commitment to safeguarding the Kingdom's security.\"The military deployment reflects Pakistan’s unwavering commitment to the security, sovereignty and territorial integrity of the Kingdom of Saudi Arabia, rooted in the longstanding strategic partnership and fraternal bonds between the two brotherly countries,\" the Pakistan Army said in a statement.The Pakistani troops will carry out their assigned responsibilities within Saudi territory under agreed commitments and the established framework of defense cooperation.\"This deployment will contribute towards further strengthening the Kingdom’s defensive capabilities amid emerging security concerns,\" the statement added.Saudi Arabia and Pakistan signed a mutual defense agreement last year, stipulating that an attack against either country would be considered an attack against both.The agreement paved the way for the trilateral Makkah Joint Defense Agreement, signed in August 2026 by Saudi Crown Prince and Prime Minister Mohammed bin Salman, Pakistani Prime Minister Shehbaz Sharif and Turkish President Recep Tayyip Erdogan in Makkah.The agreement aims to strengthen the security of the three countries through collective deterrence and defense.",
-      "originalTitle": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement",
-      "originalDescription": "ISLAMABAD — Pakistan has deployed troops to Saudi Arabia under agreed commitments and the established framework of defense cooperation between the two countries, the Pakistani military announced Sunday.A send-off ceremony for the Pakistani army troops heading to Saudi Arabia was attended by Defense Minister Khawaja Muhammad Asif, Saudi Ambassador to Pakistan Rajeh Albugamy, Pakistan Army Chief of General Staff Lt. Gen. Omer Ahmed Bokhari and Lahore Corps Commander Lt. Gen. Muhammad Umer Bashir.The deployment comes days after the defense and foreign ministers of Saudi Arabia, Pakistan and Türkiye met in Islamabad under the framework of the Makkah Defense Alliance and reaffirmed their commitment to safeguarding the Kingdom's security.\"The military deployment reflects Pakistan’s unwavering commitment to the security, sovereignty and territorial integrity of the Kingdom of Saudi Arabia, rooted in the longstanding strategic partnership and fraternal bonds between the two brotherly countries,\" the Pakistan Army said in a statement.The Pakistani troops will carry out their assigned responsibilities within Saudi territory under agreed commitments and the established framework of defense cooperation.\"This deployment will contribute towards further strengthening the Kingdom’s defensive capabilities amid emerging security concerns,\" the statement added.Saudi Arabia and Pakistan signed a mutual defense agreement last year, stipulating that an attack against either country would be considered an attack against both.The agreement paved the way for the trilateral Makkah Joint Defense Agreement, signed in August 2026 by Saudi Crown Prince and Prime Minister Mohammed bin Salman, Pakistani Prime Minister Shehbaz Sharif and Turkish President Recep Tayyip Erdogan in Makkah.The agreement aims to strengthen the security of the three countries through collective deterrence and defense.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/29/2801299.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-11-29T08:52:43+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
     }
   ]
 }
