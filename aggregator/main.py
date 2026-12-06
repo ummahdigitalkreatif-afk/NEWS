@@ -2,9 +2,9 @@ import os
 import re
 import json
 import html
-import time
 import hashlib
 import logging
+
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit, urlunsplit, urljoin, parse_qsl, urlencode
@@ -17,17 +17,21 @@ import feedparser
 
 
 # =========================================================
-# KONFIGURASI UTAMA
+# KONFIGURASI
 # =========================================================
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SOURCES_FILE = os.path.join(BASE_DIR, "aggregator", "sources.json")
 CATEGORIES_FILE = os.path.join(BASE_DIR, "aggregator", "categories.json")
-OUTPUT_FILE_ID = os.path.join(BASE_DIR, "data", "news_id.json")
-OUTPUT_FILE_EN = os.path.join(BASE_DIR, "data", "news_en.json")
-LEGACY_OUTPUT_FILE = os.path.join(BASE_DIR, "data", "news.json")
+
+OUTPUT_ID_FILE = os.path.join(BASE_DIR, "data", "news_id.json")
+OUTPUT_EN_FILE = os.path.join(BASE_DIR, "data", "news_en.json")
 TRANSLATION_CACHE_FILE = os.path.join(BASE_DIR, "data", "translation_cache.json")
+
+GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_TIMEOUT = 30
 
 MAX_ARTICLES = 500
 MAX_AGE_DAYS = 7  # Hapus berita yang lebih lama dari 7 hari
@@ -38,73 +42,8 @@ DUPLICATE_TIME_WINDOW_HOURS = 72
 TITLE_SIMILARITY_THRESHOLD = 0.82
 DESCRIPTION_SIMILARITY_THRESHOLD = 0.48
 
-SUPPORTED_LANGS = ["id", "en"]
-
-LANG_NAMES = {
-    "id": "Indonesian",
-    "ms": "Malay",
-    "en": "English",
-}
-
-CATEGORY_EN_MAP = {
-    "Nasional Islam": "Indonesian Islam",
-    "Internasional Islam": "International Islam",
-    "Palestina": "Palestine",
-    "Palestina & Gaza": "Palestine & Gaza",
-    "Dunia Muslim": "Muslim World",
-    "Dakwah dan Ulama": "Dawah & Scholars",
-    "Al-Qur'an dan Hadis": "Quran & Hadith",
-    "Al-Qur'an & Hadis": "Quran & Hadith",
-    "Akhir Zaman": "End Times & Eschatology",
-    "Pendidikan Islam": "Islamic Education",
-    "Pesantren dan Madrasah": "Islamic Boarding Schools",
-    "Ekonomi Syariah": "Islamic Economy",
-    "Arab Saudi": "Saudi Arabia",
-    "Haji dan Umrah": "Hajj & Umrah",
-    "Masjid dan Peradaban": "Mosques & Civilization",
-    "Sosial dan Kemanusiaan": "Social & Humanitarian",
-    "Islamofobia dan Diskriminasi": "Islamophobia & Discrimination",
-    "Keluarga dan Muslim": "Muslim Family",
-    "Sains dan Teknologi Islam": "Islamic Science & Tech",
-}
-
-# =========================================================
-# KONFIGURASI LAPISAN 1 (GROQ) & LAPISAN 2 (ARGOS TRANSLATE)
-# =========================================================
-
-GROQ_CHAT_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip()
-
-PREFERRED_GROQ_MODELS = [
-    GROQ_MODEL,
-    "qwen/qwen3.8-27b",
-    "allam-2-7b",
-    "openai/gpt-oss-120b",
-    "openai/gpt-oss-20b",
-]
-EXCLUDED_MODEL_KEYWORDS = ("whisper", "guard", "tts", "orpheus", "safeguard")
-GROQ_SLEEP_SECONDS = 2.0
-
-ACTIVE_GROQ_MODEL = None
-GROQ_LIMIT_HIT = False
-GROQ_SUCCESS_COUNT = 0
-ARGOS_SUCCESS_COUNT = 0
-
-ARGOS_MODELS = {}
-ARGOS_FAILED_PAIRS = set()
-ARGOS_INDEX_UPDATED = False
-
-TRANSLATION_CACHE = None
-TRANSLATION_CACHE_DIRTY = False
-
 RSS_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/131.0.0.0 Safari/537.36"
-    ),
+    "User-Agent": "KabarUmmahNewsBot/1.0 (+https://github.com/sscorpfam/kabar-ummah)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
 }
 
@@ -123,91 +62,19 @@ logging.basicConfig(
     format="%(asctime)s | %(levelname)s | %(message)s"
 )
 
+GROQ_API_KEY = None
+GROQ_RATE_LIMITED = False
+GROQ_DISABLED = False
 
-# =========================================================
-# KATA KUNCI ISLAMI, PENGECUALIAN, & POLA KATEGORI KHUSUS
-# =========================================================
+ARGOS_MODELS = {}
+ARGOS_FAILED_PAIRS = set()
 
-ISLAMIC_KEYWORDS = [
-    r"\bislam\b", r"\bislamic\b", r"\bkeislaman\b",
-    r"\bmuslim\b", r"\bmuslims\b", r"\bmuslimin\b", r"\bmuslimah\b",
-    r"\bummah\b", r"\bumat islam\b",
-    r"\bhajj\b", r"\bhaji\b", r"\bumrah\b", r"\bumroh\b", r"\btabung haji\b",
-    r"\bramadan\b", r"\bramadhan\b", r"\bramadhani\b", r"\bpuasa\b",
-    r"\beid\b", r"\bidul fitri\b", r"\bidul adha\b", r"\blebaran\b", r"\baidilfitri\b", r"\baidiladha\b",
-    r"\biftar\b", r"\bbuka puasa\b", r"\bsahur\b", r"\bsuhoor\b",
-    r"\bmosque\b", r"\bmosques\b", r"\bmasjid\b", r"\bsurau\b", r"\bmushola\b", r"\bmusholla\b",
-    r"\bprayer\b", r"\bprayers\b", r"\bsalat\b", r"\bsholat\b", r"\bshalat\b", r"\bsolat\b", r"\bsembahyang\b",
-    r"\bquran\b", r"\bqur'an\b", r"\bal-quran\b", r"\bkoran\b", r"\bsurah\b", r"\bayat\b", r"\btafsir\b",
-    r"\bhadith\b", r"\bhadis\b", r"\bhadits\b", r"\bsunnah\b", r"\bbukhari\b", r"\briwayat\b",
-    r"\bend times\b", r"\bakhir zaman\b", r"\bhari akhir\b", r"\bkiamat\b", r"\beschatology\b",
-    r"\bhalal\b", r"\bharam\b", r"\bzakat\b", r"\binfaq\b", r"\bsedekah\b", r"\bwaqf\b", r"\bwakaf\b", r"\bsadaqah\b",
-    r"\bsharia\b", r"\bshariah\b", r"\bsyariah\b", r"\bfiqh\b", r"\bfikih\b", r"\bfatwa\b",
-    r"\bimam\b", r"\bmufti\b", r"\bshaykh\b", r"\bsheikh\b", r"\bulama\b", r"\bkyai\b", r"\bkiai\b", r"\bustadz\b", r"\bustaz\b",
-    r"\bpesantren\b", r"\bpondok pesantren\b", r"\bmadrasa\b", r"\bmadrasah\b",
-    r"\bhijab\b", r"\bjilbab\b", r"\bniqab\b",
-    r"\bislamic banking\b", r"\bbank syariah\b", r"\bekonomi syariah\b", r"\bsukuk\b", r"\btakaful\b",
-    r"\bmuhammadiyah\b", r"\bnahdlatul ulama\b", r"\bnu\b", r"\bmui\b", r"\bjakim\b",
-    r"\bgaza\b", r"\bpalestine\b", r"\bpalestinian\b", r"\bpalestinians\b", r"\bpalestina\b", r"\bpalestin\b",
-    r"\bwest bank\b", r"\btepi barat\b", r"\brafah\b", r"\bkhan yunis\b",
-    r"\bjerusalem\b", r"\bal-quds\b", r"\bal-aqsa\b", r"\baqsa\b",
-    r"\bmecca\b", r"\bmekah\b", r"\bmekkah\b", r"\bmakkah\b",
-    r"\bmedina\b", r"\bmadinah\b", r"\bkaaba\b", r"\bkabah\b", r"\bka'bah\b",
-    r"\boic\b", r"\boki\b", r"\borganisation of islamic cooperation\b",
-    r"\bmiddle east\b", r"\btimur tengah\b", r"\bgulf\b", r"\bteluk\b", r"\barab league\b", r"\bliga arab\b",
-]
-
-EXCLUDED_KEYWORDS = [
-    r"\bchurch\b", r"\bchurches\b", r"\bgereja\b",
-    r"\bcathedral\b", r"\bkatedral\b", r"\bchapel\b", r"\bkapel\b",
-    r"\bvatican\b", r"\bvatikan\b", r"\bpope\b", r"\bpaus\b", r"\bpaus katolik\b",
-    r"\bbishop\b", r"\buskup\b", r"\bpendeta\b", r"\bpastor\b", r"\bpastur\b",
-    r"\bchristian\b", r"\bchristians\b", r"\bchristianity\b", r"\bkristen\b", r"\bkristiani\b", r"\bnasrani\b",
-    r"\bcatholic\b", r"\bkatolik\b", r"\bprotestant\b", r"\bprotestan\b",
-    r"\binjil\b", r"\balkitab\b", r"\bbible\b", r"\byesus\b", r"\bisa almasih\b",
-    r"\bbaptis\b", r"\bkebaktian\b", r"\bmisa\b", r"\bjemaat gereja\b", r"\bsinode gereja\b",
-    r"\bjewish\b", r"\bjudaism\b", r"\bsynagogue\b", r"\bsinagoge\b", r"\brabbi\b",
-    r"\bhindu\b", r"\bhinduism\b", r"\btemple\b", r"\btemples\b", r"\bkuil\b", r"\bpura\b", r"\btokong\b",
-    r"\bbuddhist\b", r"\bbuddhism\b", r"\bbuddha\b", r"\bbudha\b",
-    r"\bmonastery\b", r"\bwihara\b", r"\bvihara\b", r"\bmonk\b", r"\bbiksu\b", r"\bbhikkhu\b",
-    r"\bkonghucu\b", r"\bklenteng\b",
-    r"\bchristmas\b", r"\bnatal\b", r"\bperayaan natal\b", r"\bkrismas\b", r"\beaster\b", r"\bpaskah\b",
-    r"\bnon-muslim\b", r"\bnon muslim\b", r"\bnon-islamic\b", r"\bnon islamic\b",
-    r"\bsport\b", r"\bsports\b", r"\bolahraga\b", r"\bsukan\b",
-    r"\bfootball\b", r"\bsoccer\b", r"\bsepakbola\b", r"\bsepak bola\b", r"\bbola sepak\b",
-    r"\bbasketball\b", r"\bbasket\b", r"\bbadminton\b", r"\bbulu tangkis\b", r"\bbulutangkis\b",
-    r"\btennis\b", r"\btenis\b", r"\bvolleyball\b", r"\bvoli\b", r"\bgolf\b", r"\bcricket\b",
-    r"\bboxing\b", r"\btinju\b", r"\bufc\b", r"\bmma\b", r"\bwrestling\b", r"\bgulat\b",
-    r"\bmotogp\b", r"\bformula 1\b", r"\bf1\b", r"\brally\b", r"\bbalap\b",
-    r"\bolympic\b", r"\bolympics\b", r"\bolimpiade\b", r"\bworld cup\b", r"\bpiala dunia\b",
-    r"\bleague\b", r"\bliga\b", r"\btournament\b", r"\bturnamen\b", r"\bkejohanan\b", r"\bchampionship\b",
-    r"\bmatch\b", r"\bmatches\b", r"\bpertandingan\b", r"\bstadium\b", r"\bstadion\b",
-    r"\bcoach\b", r"\bpelatih\b", r"\bgoal\b", r"\bgoals\b", r"\bscore\b", r"\bskor\b",
-    r"\bhoroscope\b", r"\bzodiac\b", r"\bzodiak\b", r"\bramalan\b",
-    r"\bcasino\b", r"\bgambling\b", r"\bjudi\b", r"\bperjudian\b",
-    r"\balcohol\b", r"\bbeer\b", r"\bwine\b", r"\bmiras\b", r"\bminuman keras\b",
-    r"\bconcert\b", r"\bkonser\b", r"\bnightclub\b", r"\bklub malam\b",
-]
-
-ISLAMIC_PATTERN = re.compile("|".join(ISLAMIC_KEYWORDS), re.IGNORECASE)
-EXCLUDED_PATTERN = re.compile("|".join(EXCLUDED_KEYWORDS), re.IGNORECASE)
-
-PALESTINE_PATTERN = re.compile(
-    r"\b(gaza|palestine|palestinian|palestinians|palestina|palestin|west bank|tepi barat|jerusalem|al-quds|al-aqsa|aqsa|rafah|khan yunis)\b",
-    re.IGNORECASE,
-)
-QURAN_HADITH_PATTERN = re.compile(
-    r"\b(quran|qur'an|al-quran|koran|surah|ayat|tafsir|hadith|hadis|hadits|sunnah|bukhari|muslim|riwayat|sanad)\b",
-    re.IGNORECASE,
-)
-END_TIMES_PATTERN = re.compile(
-    r"\b(end times|akhir zaman|hari akhir|kiamat|doomsday|apocalypse|eschatology|dajjal|mahdi|signs of the hour|tanda kiamat)\b",
-    re.IGNORECASE,
-)
+TRANSLATION_CACHE = None
+TRANSLATION_CACHE_DIRTY = False
 
 
 # =========================================================
-# JSON
+# JSON & SECRET GROQ
 # =========================================================
 
 def load_json(path, default=None):
@@ -232,8 +99,47 @@ def save_json(path, data):
     os.replace(temp_path, path)
 
 
+def resolve_groq_api_key():
+    global GROQ_API_KEY, GROQ_DISABLED
+
+    if GROQ_API_KEY is not None:
+        return GROQ_API_KEY
+
+    env_key = (os.environ.get("GROQ_API_KEY") or "").strip()
+    if env_key:
+        GROQ_API_KEY = env_key
+        return GROQ_API_KEY
+
+    candidate_paths = [
+        os.path.join(os.getcwd(), "GROQ_API_KEY"),
+        os.path.join(BASE_DIR, "GROQ_API_KEY"),
+        os.path.join(BASE_DIR, "aggregator", "GROQ_API_KEY"),
+        os.path.join(BASE_DIR, "data", "GROQ_API_KEY"),
+    ]
+
+    for path in candidate_paths:
+        if os.path.isfile(path):
+            try:
+                with open(path, "r", encoding="utf-8") as file:
+                    content = file.read().strip()
+                    # Jika isi file berupa "GROQ_API_KEY=gsk_...", ambil nilainya saja
+                    if "=" in content and not content.startswith("gsk_"):
+                        content = content.split("=", 1)[1].strip().strip("\"'")
+                    if content:
+                        GROQ_API_KEY = content
+                        logging.info("GROQ_API_KEY dimuat dari file: %s", path)
+                        return GROQ_API_KEY
+            except Exception as error:
+                logging.warning("Gagal membaca file GROQ_API_KEY (%s): %s", path, error)
+
+    GROQ_API_KEY = ""
+    GROQ_DISABLED = True
+    logging.warning("GROQ_API_KEY tidak ditemukan. Langsung menggunakan Argos Translate.")
+    return ""
+
+
 # =========================================================
-# TEKS DAN URL
+# TEKS, BAHASA, DAN URL
 # =========================================================
 
 def clean_text(value):
@@ -248,21 +154,15 @@ def normalize_text(value):
     return re.sub(r"\s+", " ", value).strip()
 
 
-def normalize_lang_code(lang_code):
-    code = str(lang_code or "id").strip().lower()
-    if code in ("in", "id", "ind", "indonesian"):
+def normalize_lang_code(lang):
+    code = str(lang or "id").lower().strip()
+    if code in ("id", "ind", "indonesia", "indonesian"):
         return "id"
-    if code in ("ms", "msa", "may", "malay", "melayu"):
+    if code in ("ms", "may", "malay", "malaysia", "bahasa malaysia", "bahasa melayu"):
         return "ms"
     if code in ("en", "eng", "english"):
         return "en"
-    return "en"
-
-
-def is_malaysia_article(article):
-    country = str(article.get("country") or article.get("sourceCountry") or "").strip().lower()
-    src_lang = normalize_lang_code(article.get("originalLanguage") or article.get("language") or "id")
-    return country == "malaysia" or src_lang == "ms"
+    return code or "id"
 
 
 def valid_http_url(url):
@@ -340,23 +240,16 @@ def get_published_date(entry):
 
 
 def get_article_datetime(article):
-    """Mengubah publishedAt menjadi datetime UTC yang aman untuk dibandingkan."""
     value = article.get("publishedAt", "")
     if not value:
         return None
     try:
-        date = datetime.fromisoformat(str(value).strip().replace("Z", "+00:00"))
+        date = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
         if date.tzinfo is None:
             date = date.replace(tzinfo=timezone.utc)
         return date.astimezone(timezone.utc)
-    except (ValueError, TypeError, OverflowError):
+    except (ValueError, TypeError):
         return None
-
-
-def article_sort_key(article):
-    """Kunci pengurutan kronologis; tanggal invalid selalu berada di bawah."""
-    date = get_article_datetime(article)
-    return date.timestamp() if date else 0.0
 
 
 # =========================================================
@@ -395,8 +288,29 @@ def parse_rss_safely(content, response_encoding=None):
 
 
 # =========================================================
-# CACHE TERJEMAHAN
+# PENERJEMAHAN 2 JALUR: GROQ -> ARGOS TRANSLATE
 # =========================================================
+
+CATEGORY_EN_MAP = {
+    "Nasional Islam": "National Islam",
+    "Internasional Islam": "International Islam",
+    "Palestina": "Palestine",
+    "Dunia Muslim": "Muslim World",
+    "Dakwah dan Ulama": "Da'wah and Scholars",
+    "Al-Qur'an dan Hadis": "Quran and Hadith",
+    "Pendidikan Islam": "Islamic Education",
+    "Pesantren dan Madrasah": "Islamic Boarding Schools",
+    "Ekonomi Syariah": "Sharia Economy",
+    "Arab Saudi": "Saudi Arabia",
+    "Haji dan Umrah": "Hajj and Umrah",
+    "Masjid dan Peradaban": "Mosques and Civilization",
+    "Sosial dan Kemanusiaan": "Social and Humanitarian",
+    "Islamofobia dan Diskriminasi": "Islamophobia and Discrimination",
+    "Keluarga dan Muslim": "Muslim Family",
+    "Sains dan Teknologi Islam": "Islamic Science and Technology",
+    "Akhir zaman": "End Times"
+}
+
 
 def load_translation_cache():
     global TRANSLATION_CACHE
@@ -416,10 +330,6 @@ def save_translation_cache():
         return
 
     try:
-        if len(TRANSLATION_CACHE) > 3000:
-            latest_items = list(TRANSLATION_CACHE.items())[-3000:]
-            TRANSLATION_CACHE.clear()
-            TRANSLATION_CACHE.update(latest_items)
         save_json(TRANSLATION_CACHE_FILE, TRANSLATION_CACHE)
         TRANSLATION_CACHE_DIRTY = False
         logging.info("Cache terjemahan tersimpan: %d entri", len(TRANSLATION_CACHE))
@@ -427,179 +337,99 @@ def save_translation_cache():
         logging.error("Gagal menyimpan cache terjemahan: %s", error)
 
 
-def get_translation_cache_key(from_lang, to_lang, text):
-    raw = f"{from_lang}|{to_lang}|{text.strip()}"
+def get_translation_cache_key(text, src_lang, dst_lang):
+    raw = f"{src_lang}|{dst_lang}|{text.strip()}"
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
 
-# =========================================================
-# LAPISAN 1: GROQ TRANSLATOR
-# =========================================================
-
-def is_chat_capable_model(model_id):
-    lower = (model_id or "").lower()
-    return bool(lower) and not any(kw in lower for kw in EXCLUDED_MODEL_KEYWORDS)
-
-
-def resolve_active_groq_model():
-    global ACTIVE_GROQ_MODEL
-    if ACTIVE_GROQ_MODEL:
-        return ACTIVE_GROQ_MODEL
-
-    fallback_model = next(
-        (m for m in PREFERRED_GROQ_MODELS if m and is_chat_capable_model(m)),
-        "allam-2-7b"
-    )
-    if not GROQ_API_KEY:
-        ACTIVE_GROQ_MODEL = fallback_model
-        return ACTIVE_GROQ_MODEL
-
-    headers = {
-        "Authorization": f"Bearer {GROQ_API_KEY}",
-        "Content-Type": "application/json",
+def lang_name(code):
+    mapping = {
+        "id": "Indonesian",
+        "ms": "Malay",
+        "en": "English"
     }
-
-    try:
-        resp = requests.get(GROQ_MODELS_URL, headers=headers, timeout=20)
-        if resp.ok:
-            models_data = resp.json().get("data", [])
-            available_ids = [m.get("id") for m in models_data if m.get("id")]
-            for candidate in PREFERRED_GROQ_MODELS:
-                if candidate and candidate in available_ids and is_chat_capable_model(candidate):
-                    ACTIVE_GROQ_MODEL = candidate
-                    logging.info("Model Groq aktif: %s", ACTIVE_GROQ_MODEL)
-                    return ACTIVE_GROQ_MODEL
-            for mid in available_ids:
-                if is_chat_capable_model(mid):
-                    ACTIVE_GROQ_MODEL = mid
-                    logging.info("Model Groq aktif (fallback): %s", ACTIVE_GROQ_MODEL)
-                    return ACTIVE_GROQ_MODEL
-    except Exception as error:
-        logging.debug("Gagal mengambil daftar model Groq: %s", error)
-
-    ACTIVE_GROQ_MODEL = fallback_model
-    return ACTIVE_GROQ_MODEL
+    return mapping.get(code, code)
 
 
-def parse_groq_json_object(raw_content):
-    if not raw_content:
-        return None
-    cleaned = re.sub(r"<think>.*?</think>", "", raw_content, flags=re.DOTALL).strip()
-    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.MULTILINE).strip()
+def translate_via_groq(text, src_lang, dst_lang):
+    global GROQ_RATE_LIMITED, GROQ_DISABLED
 
-    try:
-        parsed = json.loads(cleaned)
-        if isinstance(parsed, dict):
-            return parsed
-    except Exception:
-        pass
-
-    start = cleaned.find("{")
-    end = cleaned.rfind("}")
-    if start != -1 and end != -1 and end > start:
-        try:
-            parsed = json.loads(cleaned[start:end + 1])
-            if isinstance(parsed, dict):
-                return parsed
-        except Exception:
-            pass
-
-    return None
-
-
-def translate_pair_with_groq(title, description, source_lang, target_lang):
-    global GROQ_LIMIT_HIT, GROQ_SUCCESS_COUNT
-
-    if GROQ_LIMIT_HIT or not GROQ_API_KEY:
+    api_key = resolve_groq_api_key()
+    if not api_key or GROQ_DISABLED or GROQ_RATE_LIMITED:
         return None
 
-    model_name = resolve_active_groq_model()
-    src_name = LANG_NAMES.get(source_lang, source_lang)
-    tgt_name = LANG_NAMES.get(target_lang, target_lang)
+    src_label = lang_name(src_lang)
+    dst_label = lang_name(dst_lang)
 
     system_prompt = (
-        "You are a professional news translator for an Islamic mobile app called Kabar Ummah. "
-        f"Translate from {src_name} ({source_lang}) into {tgt_name} ({target_lang}). "
-        "Preserve Islamic terms accurately and respectfully. "
-        "Return ONLY a valid JSON object with keys: title, description. Do not wrap in markdown."
-    )
-    user_payload = json.dumps(
-        {
-            "title": title,
-            "description": description,
-        },
-        ensure_ascii=False,
+        f"You are a precise news translator. Translate from {src_label} to {dst_label}. "
+        "Preserve Islamic terms, proper names, and meaning accurately. "
+        "Return ONLY the translated text with no extra commentary or quotes."
     )
 
-    headers = {
-        "Authorization": f"Bearer {GROQ_API_KEY}",
-        "Content-Type": "application/json",
-    }
-    body = {
-        "model": model_name,
+    payload = {
+        "model": GROQ_MODEL,
+        "temperature": 0.1,
         "messages": [
             {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_payload},
-        ],
-        "temperature": 0.2,
+            {"role": "user", "content": text}
+        ]
+    }
+
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json"
     }
 
     try:
-        resp = requests.post(GROQ_CHAT_URL, headers=headers, json=body, timeout=45)
-        if resp.status_code == 429:
-            GROQ_LIMIT_HIT = True
-            logging.warning(
-                "Lapisan 1 (Groq) terkena rate limit (429). "
-                "Langsung beralih ke Lapisan 2 (Argos Translate) untuk sisa sesi."
-            )
+        response = requests.post(
+            GROQ_API_URL,
+            headers=headers,
+            json=payload,
+            timeout=GROQ_TIMEOUT
+        )
+
+        if response.status_code == 429:
+            GROQ_RATE_LIMITED = True
+            logging.warning("Groq API terkena batas limit (429). Beralih ke Argos Translate.")
             return None
 
-        if not resp.ok:
-            logging.warning("Groq HTTP %s: %s", resp.status_code, resp.text[:200])
+        if response.status_code in (401, 403):
+            GROQ_DISABLED = True
+            logging.error("Groq API key tidak valid/ditolak (%d). Beralih ke Argos Translate.", response.status_code)
             return None
 
-        content = resp.json().get("choices", [{}])[0].get("message", {}).get("content", "")
-        parsed = parse_groq_json_object(content)
-        if not parsed:
+        response.raise_for_status()
+        data = response.json()
+        choices = data.get("choices") or []
+        if not choices:
             return None
 
-        tr_title = str(parsed.get("title") or "").strip()
-        tr_desc = str(parsed.get("description") or "").strip()
+        translated = str(((choices[0].get("message") or {}).get("content")) or "").strip()
+        # Hapus tanda kutip pembungkus jika model menambahkannya
+        if len(translated) >= 2 and translated[0] == translated[-1] and translated[0] in ('"', "'"):
+            translated = translated[1:-1].strip()
 
-        if not tr_title:
-            return None
+        return translated if translated else None
 
-        GROQ_SUCCESS_COUNT += 1
-        time.sleep(GROQ_SLEEP_SECONDS)
-        return {
-            "title": tr_title,
-            "description": tr_desc or description,
-            "engine": "Groq",
-        }
-
+    except requests.exceptions.HTTPError as error:
+        status_code = getattr(error.response, "status_code", None)
+        if status_code == 429:
+            GROQ_RATE_LIMITED = True
+            logging.warning("Groq API rate limit tercapai. Beralih ke Argos Translate.")
+        else:
+            logging.warning("HTTP error dari Groq (%s): %s", status_code, error)
+        return None
     except Exception as error:
-        logging.warning("Lapisan 1 (Groq) error (%s->%s): %s", source_lang, target_lang, error)
+        logging.warning("Gagal menerjemahkan via Groq: %s", error)
         return None
 
 
-# =========================================================
-# LAPISAN 2: ARGOS TRANSLATE (LOKAL / TANPA BATAS KUOTA API)
-# =========================================================
-
-def get_argos_model(from_code, to_code):
-    global ARGOS_INDEX_UPDATED
-
-    # Argos mendukung 'en' <-> 'id'; teks Melayu ('ms') dipetakan ke 'id' untuk ke 'en'.
-    argos_from = "id" if from_code in ("id", "ms") else "en"
-    argos_to = "id" if to_code == "id" else "en"
-
-    if argos_from == argos_to:
-        return None
-
-    pair = (argos_from, argos_to)
-    if pair in ARGOS_MODELS:
-        return ARGOS_MODELS[pair]
-    if pair in ARGOS_FAILED_PAIRS:
+def get_argos_translator(from_code, to_code):
+    pair_key = f"{from_code}->{to_code}"
+    if pair_key in ARGOS_MODELS:
+        return ARGOS_MODELS[pair_key]
+    if pair_key in ARGOS_FAILED_PAIRS:
         return None
 
     try:
@@ -608,30 +438,31 @@ def get_argos_model(from_code, to_code):
 
         def find_pair():
             languages = argostranslate.translate.get_installed_languages()
-            src = next((x for x in languages if x.code == argos_from), None)
-            tgt = next((x for x in languages if x.code == argos_to), None)
-            return src, tgt
+            source = next((x for x in languages if x.code == from_code), None)
+            target = next((x for x in languages if x.code == to_code), None)
+            return source, target
 
         source_lang, target_lang = find_pair()
-        translation = source_lang.get_translation(target_lang) if (source_lang and target_lang) else None
+        translation = None
+
+        if source_lang and target_lang:
+            translation = source_lang.get_translation(target_lang)
 
         if translation is None:
-            logging.info("Model Argos %s->%s belum terpasang. Mengunduh...", argos_from, argos_to)
-            if not ARGOS_INDEX_UPDATED:
-                argostranslate.package.update_package_index()
-                ARGOS_INDEX_UPDATED = True
-
+            logging.info("Model Argos %s belum terpasang. Mengunduh model...", pair_key)
+            argostranslate.package.update_package_index()
             packages = argostranslate.package.get_available_packages()
+
             package = next(
-                (p for p in packages if p.from_code == argos_from and p.to_code == argos_to),
+                (p for p in packages if p.from_code == from_code and p.to_code == to_code),
                 None
             )
             if package is None:
-                raise RuntimeError(f"Model Argos {argos_from}->{argos_to} tidak ditemukan.")
+                raise RuntimeError(f"Model Argos {pair_key} tidak tersedia.")
 
             download_path = package.download()
             if not download_path:
-                raise RuntimeError(f"Pengunduhan model Argos {argos_from}->{argos_to} gagal.")
+                raise RuntimeError(f"Pengunduhan model Argos {pair_key} gagal.")
 
             argostranslate.package.install_from_path(download_path)
 
@@ -644,201 +475,99 @@ def get_argos_model(from_code, to_code):
                 clear_cache()
 
             source_lang, target_lang = find_pair()
-            translation = source_lang.get_translation(target_lang) if (source_lang and target_lang) else None
+            if not source_lang or not target_lang:
+                raise RuntimeError(f"Bahasa {pair_key} tidak terdeteksi setelah instalasi.")
+
+            translation = source_lang.get_translation(target_lang)
 
         if translation is None or not callable(getattr(translation, "translate", None)):
-            raise RuntimeError(f"Objek penerjemah Argos {argos_from}->{argos_to} tidak valid.")
+            raise RuntimeError(f"Objek penerjemah {pair_key} tidak valid.")
 
-        ARGOS_MODELS[pair] = translation
-        logging.info("Argos Translate siap: %s -> %s", argos_from, argos_to)
+        ARGOS_MODELS[pair_key] = translation
+        logging.info("Argos Translate siap untuk %s.", pair_key)
         return translation
 
     except Exception as error:
-        ARGOS_FAILED_PAIRS.add(pair)
-        logging.warning("Gagal menginisialisasi Argos Translate (%s->%s): %s", argos_from, argos_to, error)
+        ARGOS_FAILED_PAIRS.add(pair_key)
+        logging.warning("Argos Translate tidak tersedia untuk %s: %s", pair_key, error)
         return None
 
 
-def translate_pair_with_argos(title, description, source_lang, target_lang):
-    global ARGOS_SUCCESS_COUNT
+def translate_via_argos(text, src_lang, dst_lang):
+    # Argos Translate standar umumnya mendukung 'en' <-> 'id'
+    argos_src = "id" if src_lang == "ms" else src_lang
+    argos_dst = "id" if dst_lang == "ms" else dst_lang
 
-    model = get_argos_model(source_lang, target_lang)
-    if model is None:
+    if argos_src == argos_dst:
+        return None
+
+    translator = get_argos_translator(argos_src, argos_dst)
+    if translator is None:
         return None
 
     try:
-        tr_title = str(model.translate(title) or "").strip() if title else ""
-        tr_desc = str(model.translate(description) or "").strip() if description else ""
-
-        if not tr_title and not tr_desc:
-            return None
-
-        ARGOS_SUCCESS_COUNT += 1
-        return {
-            "title": tr_title or title,
-            "description": tr_desc or description,
-            "engine": "Argos Translate",
-        }
-    except Exception as error:
-        logging.warning("Lapisan 2 (Argos Translate) gagal (%s->%s): %s", source_lang, target_lang, error)
+        translated = str(translator.translate(text) or "").strip()
+        return translated if translated else None
+    except Exception:
+        logging.exception("Argos gagal menerjemahkan (%s->%s): %s", argos_src, argos_dst, text[:100])
         return None
 
 
-# =========================================================
-# ORKESTRASI 2 LAPISAN PENERJEMAHAN (CACHE -> GROQ -> ARGOS)
-# =========================================================
-
-def translate_text_pair(title, description, source_lang, target_lang):
+def translate_text(text, src_lang, dst_lang):
+    """
+    Menerjemahkan teks dari src_lang ke dst_lang:
+    1. Cek cache
+    2. Coba Groq API
+    3. Jika Groq terkena limit / gagal, gunakan Argos Translate
+    """
     global TRANSLATION_CACHE_DIRTY
 
-    original_title = str(title or "").strip()
-    original_description = str(description or "").strip()
-    src = normalize_lang_code(source_lang)
-    tgt = normalize_lang_code(target_lang)
+    original = str(text or "").strip()
+    src = normalize_lang_code(src_lang)
+    dst = normalize_lang_code(dst_lang)
 
-    if src == tgt:
-        return {
-            "title": original_title,
-            "description": original_description,
-            "translated": False,
-            "translationStatus": "not_required",
-            "engine": "none",
-        }
+    if not original:
+        return original, "not_required"
+
+    if src == dst:
+        return original, "not_required"
 
     cache = load_translation_cache()
-    title_key = get_translation_cache_key(src, tgt, original_title)
-    desc_key = get_translation_cache_key(src, tgt, original_description) if original_description else ""
+    key = get_translation_cache_key(original, src, dst)
 
-    cached_title = cache.get(title_key) if isinstance(cache.get(title_key), str) else ""
-    cached_desc = cache.get(desc_key) if (desc_key and isinstance(cache.get(desc_key), str)) else ""
+    cached = cache.get(key)
+    if isinstance(cached, str) and cached.strip():
+        return cached.strip(), "cached"
 
-    if cached_title and (not original_description or cached_desc):
-        return {
-            "title": cached_title,
-            "description": cached_desc or original_description,
-            "translated": True,
-            "translationStatus": "success",
-            "engine": "cache",
-        }
-
-    # Lapisan 1: Groq
-    result = translate_pair_with_groq(original_title, original_description, src, tgt)
-
-    # Lapisan 2: Argos Translate (jika Groq limit / error / tanpa API key)
-    if result is None:
-        result = translate_pair_with_argos(original_title, original_description, src, tgt)
-
-    if result is None:
-        return {
-            "title": original_title,
-            "description": original_description,
-            "translated": False,
-            "translationStatus": "failed",
-            "engine": "none",
-        }
-
-    tr_title = str(result.get("title") or "").strip() or original_title
-    tr_desc = str(result.get("description") or "").strip() or original_description
-
-    title_ok = bool(tr_title) and tr_title != original_title
-    desc_ok = (not original_description) or (bool(tr_desc) and tr_desc != original_description)
-
-    if title_ok:
-        cache[title_key] = tr_title
+    # Jalur 1: Groq
+    groq_result = translate_via_groq(original, src, dst)
+    if groq_result and groq_result != original:
+        cache[key] = groq_result
         TRANSLATION_CACHE_DIRTY = True
-    if desc_key and desc_ok and tr_desc != original_description:
-        cache[desc_key] = tr_desc
+        return groq_result, "groq"
+
+    # Jalur 2: Argos Translate (fallback jika Groq terkena limit atau error)
+    argos_result = translate_via_argos(original, src, dst)
+    if argos_result and argos_result != original:
+        cache[key] = argos_result
         TRANSLATION_CACHE_DIRTY = True
+        return argos_result, "argos"
 
-    if title_ok and desc_ok:
-        status = "success"
-    elif title_ok or desc_ok:
-        status = "partial"
-    else:
-        status = "failed"
-
-    return {
-        "title": tr_title,
-        "description": tr_desc,
-        "translated": status == "success",
-        "translationStatus": status,
-        "engine": result.get("engine", "unknown"),
-    }
+    return original, "failed"
 
 
-def translate_article(title, description, language, country=""):
-    original_title = str(title or "").strip()
-    original_description = str(description or "").strip()
-    src_lang = normalize_lang_code(language)
-    is_my = (str(country or "").strip().lower() == "malaysia") or (src_lang == "ms")
+def translate_category_to_en(category_id):
+    cat = str(category_id or "").strip()
+    if not cat:
+        return ""
+    if cat in CATEGORY_EN_MAP:
+        return CATEGORY_EN_MAP[cat]
 
-    # Untuk news_id.json:
-    # - Jika sumber berbahasa 'id' atau berasal dari Malaysia ('ms'), langsung dipakai tanpa diterjemahkan ke 'id'.
-    # - Jika sumber berbahasa 'en', diterjemahkan 'en' -> 'id' (Groq lalu Argos).
-    if src_lang == "id" or is_my:
-        id_version = {
-            "title": original_title,
-            "description": original_description,
-            "translated": False,
-            "translationStatus": "not_required",
-            "language": "id",
-        }
-    else:
-        tr_id = translate_text_pair(original_title, original_description, src_lang, "id")
-        id_version = {
-            "title": tr_id["title"],
-            "description": tr_id["description"],
-            "translated": tr_id["translated"],
-            "translationStatus": tr_id["translationStatus"],
-            "language": "id" if tr_id["translationStatus"] == "success" else src_lang,
-        }
-
-    # Untuk news_en.json:
-    # - Jika sumber berbahasa 'en', langsung dipakai.
-    # - Jika sumber berbahasa 'id' atau 'ms' (Malaysia), diterjemahkan ke 'en' (Groq lalu Argos).
-    if src_lang == "en":
-        en_version = {
-            "title": original_title,
-            "description": original_description,
-            "translated": False,
-            "translationStatus": "not_required",
-            "language": "en",
-        }
-    else:
-        tr_en = translate_text_pair(original_title, original_description, src_lang, "en")
-        en_version = {
-            "title": tr_en["title"],
-            "description": tr_en["description"],
-            "translated": tr_en["translated"],
-            "translationStatus": tr_en["translationStatus"],
-            "language": "en" if tr_en["translationStatus"] == "success" else src_lang,
-        }
-
-    return {
-        "title": id_version["title"],
-        "description": id_version["description"],
-        "originalTitle": original_title,
-        "originalDescription": original_description,
-        "originalLanguage": src_lang,
-        "language": id_version["language"],
-        "translated": id_version["translated"],
-        "translationStatus": id_version["translationStatus"],
-        "titleEn": en_version["title"],
-        "descriptionEn": en_version["description"],
-        "translatedEn": en_version["translated"],
-        "translationStatusEn": en_version["translationStatus"],
-    }
-
-
-def translate_category_to_en(category_name):
-    if not category_name:
-        return "Muslim World"
-    cleaned = str(category_name).strip()
-    if cleaned in CATEGORY_EN_MAP:
-        return CATEGORY_EN_MAP[cleaned]
-
-    tr = translate_text_pair(cleaned, "", "id", "en")
-    return tr.get("title") or cleaned
+    translated, status = translate_text(cat, "id", "en")
+    if status in ("groq", "argos", "cached") and translated:
+        CATEGORY_EN_MAP[cat] = translated
+        return translated
+    return cat
 
 
 # =========================================================
@@ -1087,148 +816,723 @@ def refresh_missing_images(articles):
 
 
 # =========================================================
-# PENYARINGAN TOPIK ISLAMI & KATEGORISASI
+# KONTEKS ISLAMI, FILTER SEPAK BOLA, & KATEGORISASI
 # =========================================================
 
-def is_allowed_islamic_content(title, description, original_title="", original_description="", islamic_only=False):
-    combined = " ".join([
-        str(title or ""),
-        str(description or ""),
-        str(original_title or ""),
-        str(original_description or ""),
-    ])
-    if EXCLUDED_PATTERN.search(combined):
-        return False
-    if islamic_only:
-        return True
-    return bool(ISLAMIC_PATTERN.search(combined))
+ISLAMIC_CONTEXT_KEYWORDS = [
+    # Umum & identitas keislaman
+    "islam",
+    "islamic",
+    "muslim",
+    "muslims",
+    "muslimah",
+    "muslimin",
+    "kaum muslim",
+    "kaum muslimin",
+    "umat islam",
+    "umat muslim",
+    "masyarakat muslim",
+    "dunia islam",
+    "muslim world",
+    "islamic world",
+    "ummah",
+    "umat",
+    "syahadat",
+    "shahada",
+    "rukun islam",
+    "rukun iman",
 
+    # Akidah, tauhid & nama/sifat allah
+    "tauhid",
+    "tawhid",
+    "aqidah",
+    "akidah",
+    "iman",
+    "takwa",
+    "taqwa",
+    "ihsan",
+    "allah",
+    "subhanahu wa ta ala",
+    "subhanahu wa ta'ala",
+    "asmaul husna",
+    "asma al husna",
+    "malaikat",
+    "angels in islam",
+    "jibril",
+    "mikail",
+    "israfil",
+    "izrail",
+    "kitabullah",
+    "taurat",
+    "zabur",
+    "injil dalam islam",
+    "qada dan qadar",
+    "takdir",
+    "syirik",
+    "bidah",
+    "bid'ah",
+    "kufur",
+    "munafik",
+    "niat",
+    "ikhlas",
+    "tawakal",
+    "istighfar",
+    "taubat",
+    "repentance in islam",
 
-def categorize(title, description, categories, original_title="", original_description="", default_category=""):
-    raw_combined = " ".join([
-        str(title or ""),
-        str(description or ""),
-        str(original_title or ""),
-        str(original_description or ""),
-    ])
+    # Al-quran, hadis & ilmu keislaman
+    "al quran",
+    "al-quran",
+    "alquran",
+    "quran",
+    "koran",
+    "holy quran",
+    "quranic",
+    "ayat",
+    "surah",
+    "sura",
+    "juz",
+    "mushaf",
+    "tilawah",
+    "tajwid",
+    "tahfidz",
+    "hafiz",
+    "hafidz",
+    "tafsir",
+    "hadis",
+    "hadith",
+    "sunnah",
+    "atsar",
+    "sanad",
+    "matan",
+    "shahih bukhari",
+    "sahih bukhari",
+    "shahih muslim",
+    "sahih muslim",
+    "sunan abu dawud",
+    "sunan at tirmidhi",
+    "sunan an nasai",
+    "sunan ibn majah",
+    "riyad us saliheen",
+    "ushul fiqh",
+    "usul al fiqh",
+    "maqashid syariah",
+    "maqasid al shariah",
+    "ijma",
+    "qiyas",
+    "ijtihad",
+    "fatwa",
+    "shara man qablana",
+    "syar man qablana",
 
-    # Deteksi kategori khusus prioritas tinggi (konsisten dalam bahasa Indonesia untuk news_id.json)
-    if PALESTINE_PATTERN.search(raw_combined):
-        return "Palestina & Gaza", ["Palestina & Gaza"]
-    if QURAN_HADITH_PATTERN.search(raw_combined):
-        return "Al-Qur'an & Hadis", ["Al-Qur'an & Hadis"]
-    if END_TIMES_PATTERN.search(raw_combined):
-        return "Akhir Zaman", ["Akhir Zaman"]
+    # Fikih & ibadah
+    "syariat",
+    "syariah",
+    "sharia",
+    "fiqh",
+    "fikih",
+    "halal",
+    "haram",
+    "mubah",
+    "makruh",
+    "wajib",
+    "sunat",
+    "fardhu",
+    "fardu",
+    "thaharah",
+    "taharah",
+    "bersuci",
+    "wudu",
+    "wudhu",
+    "ablution",
+    "tayammum",
+    "mandi wajib",
+    "junub",
+    "najis",
+    "shalat",
+    "sholat",
+    "salat",
+    "salah",
+    "prayer in islam",
+    "adzan",
+    "azan",
+    "iqamah",
+    "iqamat",
+    "shaf",
+    "imam shalat",
+    "makmum",
+    "khutbah",
+    "jumat",
+    "jumaat",
+    "friday prayer",
+    "shalat jumat",
+    "shalat id",
+    "idul fitri",
+    "eid al fitr",
+    "idul adha",
+    "eid al adha",
+    "qurban",
+    "korban",
+    "udhiyah",
+    "zakat",
+    "zakat fitrah",
+    "zakat mal",
+    "infak",
+    "infaq",
+    "sedekah",
+    "sadaqah",
+    "wakaf",
+    "waqf",
+    "puasa",
+    "shaum",
+    "sawm",
+    "fasting in ramadan",
+    "ramadan",
+    "ramadhan",
+    "sahur",
+    "suhur",
+    "berbuka",
+    "iftar",
+    "tarawih",
+    "lailatul qadar",
+    "itikaf",
+    "i'tikaf",
+    "haji",
+    "hajj",
+    "umrah",
+    "umroh",
+    "miqat",
+    "ihram",
+    "thawaf",
+    "tawaf",
+    "sai",
+    "sa'i",
+    "wukuf",
+    "arafah",
+    "muzdlifah",
+    "mina",
+    "lempar jumrah",
+    "ka'bah",
+    "kaaba",
+    "kabah",
+    "masjidil haram",
+    "masjid nabawi",
+    "masjid al aqsa",
+    "al aqsa",
+    "nikah",
+    "pernikahan islam",
+    "islamic marriage",
+    "mahar",
+    "walimah",
+    "talak",
+    "iddah",
+    "waris",
+    "faraidh",
+    "muamalah",
+    "riba",
+    "gharar",
+    "maysir",
+    "bank syariah",
+    "ekonomi syariah",
+    "keuangan syariah",
+    "islamic finance",
+    "islamic banking",
+    "sukuk",
+    "takaful",
+    "jenazah",
+    "sholat jenazah",
+    "doa",
+    "dzikir",
+    "dhikr",
+    "wirid",
+    "kaffarah",
+    "nadzar",
+    "nazar",
 
-    text = normalize_text(
-        f"{title or ''} {description or ''} {original_title or ''} {original_description or ''}"
-    )
-    scores = {}
-    matched = {}
+    # Para nabi & rasul dalam islam
+    "nabi",
+    "rasul",
+    "rasulullah",
+    "prophet muhammad",
+    "prophet jesus",
+    "nabi muhammad",
+    "nabi adam",
+    "nabi idris",
+    "nabi nuh",
+    "nabi hud",
+    "nabi shaleh",
+    "nabi ibrahim",
+    "nabi ismail",
+    "nabi ishaq",
+    "nabi yaqub",
+    "nabi yusuf",
+    "nabi ayyub",
+    "nabi syuaib",
+    "nabi musa",
+    "nabi harun",
+    "nabi dzulkifli",
+    "nabi daud",
+    "nabi sulaiman",
+    "nabi ilyas",
+    "nabi ilyasa",
+    "nabi yunus",
+    "nabi zakariya",
+    "nabi yahya",
+    "nabi isa",
+    "isa almasih",
+    "isa ibn maryam",
+    "maryam",
+    "ahlul bait",
+    "keluarga nabi",
+    "istri nabi",
+    "ummul mukminin",
+    "khadijah",
+    "aisha",
+    "fatimah az zahra",
 
-    if isinstance(categories, dict):
-        for category, keywords in categories.items():
-            if not isinstance(keywords, list):
-                continue
+    # Sahabat nabi & ulama besar
+    "sahabat nabi",
+    "companions of the prophet",
+    "khulafaur rasyidin",
+    "rashidun",
+    "abu bakar",
+    "abu bakr",
+    "umar bin al khattab",
+    "umar bin khattab",
+    "umar ibn al khattab",
+    "umar",
+    "utsman bin affan",
+    "uthman ibn affan",
+    "ali bin abi thalib",
+    "ali ibn abi talib",
+    "umar bin abd al aziz",
+    "umar ibn abd al aziz",
+    "bilal bin rabah",
+    "khalid bin walid",
+    "salman al farisi",
+    "abdullah bin masud",
+    "abdullah bin abbas",
+    "anas bin malik",
+    "abu hurairah",
+    "imam abu hanifah",
+    "imam malik",
+    "imam syafii",
+    "imam shafi'i",
+    "imam ahmad",
+    "imam ahmad bin hanbal",
+    "imam al ghazali",
+    "al ghazali",
+    "ibnu taimiyah",
+    "ibn taymiyyah",
+    "ibnu katsir",
+    "ibn kathir",
+    "imam nawawi",
+    "al bukhari",
+    "muslim bin al hajjaj",
+    "wali songo",
+    "ulama",
+    "kyai",
+    "kiai",
+    "ustaz",
+    "ustadz",
+    "habib",
+    "mufti",
+    "qadi",
+    "qadhi",
+    "dai",
+    "da'i",
+    "muballigh",
+    "dakwah",
+    "dawah",
 
-            score = 0
-            found = []
+    # Sejarah, kekhalifahan & peradaban islam
+    "sejarah islam",
+    "islamic history",
+    "peradaban islam",
+    "islamic civilization",
+    "golden age of islam",
+    "zaman keemasan islam",
+    "sirah nabawiyah",
+    "seerah",
+    "hijrah",
+    "fathu mekkah",
+    "perang badar",
+    "perang uhud",
+    "perang khandaq",
+    "perjanjian hudaibiyah",
+    "perjanjian umar",
+    "pact of umar",
+    "khilafah",
+    "kalifah",
+    "khalifah",
+    "caliphate",
+    "caliph",
+    "kekhalifahan",
+    "daulah islamiyah",
+    "umayyad",
+    "umayyah",
+    "bani umayyah",
+    "abbasid",
+    "abbasiyah",
+    "bani abbasiyah",
+    "ottoman",
+    "utsmaniyah",
+    "kekaisaran ottoman",
+    "kesultanan utsmaniyah",
+    "andalusia",
+    "al andalus",
+    "cordoba",
+    "granada",
+    "baitul hikmah",
+    "house of wisdom",
+    "salahuddin al ayyubi",
+    "saladin",
+    "muhammad al fatih",
+    "mehmeth ii",
+    "konstantinopel",
+    "constantinople",
+    "istanbul",
+    "baghdad",
+    "damaskus",
+    "kairo",
+    "al azhar",
+    "masjid",
+    "mosque",
+    "mushola",
+    "surau",
+    "menara masjid",
+    "kubah masjid",
+    "mimbar",
+    "mihrab",
 
-            for raw_keyword in keywords:
-                keyword = normalize_text(raw_keyword)
-                if not keyword:
-                    continue
+    # Pendidikan, organisasi & kemasyarakatan islam
+    "pesantren",
+    "pondok pesantren",
+    "santri",
+    "santriwati",
+    "madrasah",
+    "madrasa",
+    "sekolah islam",
+    "islamic school",
+    "islamic boarding school",
+    "universitas islam",
+    "islamic university",
+    "majelis taklim",
+    "majelis ulama",
+    "mui",
+    "kementerian agama",
+    "kemenag",
+    "nahdlatul ulama",
+    "muhammadiyah",
+    "islamic relief",
+    "bantuan kemanusiaan muslim",
+    "pengungsi muslim",
+    "muslim refugees",
+    "muslim minority",
+    "minoritas muslim",
+    "islamophobia",
+    "islamofobia",
+    "anti muslim",
+    "anti-muslim",
 
-                pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
-                if re.search(pattern, text, flags=re.UNICODE):
-                    found.append(str(raw_keyword).strip())
-                    score += 3 if len(keyword.split()) > 1 else 2
+    # Eskatologi, akhir zaman & akhirat
+    "akhir zaman",
+    "akhirat",
+    "yaumul akhir",
+    "yaumul qiyamah",
+    "qiyamah",
+    "hari kiamat",
+    "hari akhir",
+    "hari pembalasan",
+    "hari kebangkitan",
+    "day of judgment",
+    "day of judgement",
+    "day of resurrection",
+    "islamic eschatology",
+    "end times in islam",
+    "islamic end times",
+    "signs of qiyamah",
+    "signs of judgment day",
+    "signs of the day of judgment",
+    "tanda kiamat",
+    "tanda-tanda kiamat",
+    "tanda kiamat besar",
+    "tanda kiamat kecil",
+    "kiamat kubra",
+    "kiamat sugra",
+    "dajjal",
+    "fitnah dajjal",
+    "imam mahdi",
+    "al mahdi",
+    "turunnya nabi isa",
+    "yajuj majuj",
+    "ya'juj ma'juj",
+    "ya'juj and ma'juj",
+    "gog and magog",
+    "dukhan",
+    "dukhon",
+    "malhamah kubra",
+    "perang akhir zaman",
+    "alam kubur",
+    "barzakh",
+    "sirath",
+    "shirath",
+    "hisab",
+    "mizan",
+    "syafaat",
+    "surga",
+    "jannah",
+    "neraka",
+    "jahannam",
+    "bidadari"
+]
 
-            if found:
-                scores[category] = score
-                matched[category] = found
-
-    if scores:
-        best = max(scores, key=scores.get)
-        tags = sorted(matched, key=lambda item: scores[item], reverse=True)
-        return best, tags
-
-    if default_category:
-        return default_category, [default_category]
-
-    return None, []
-
-
-# =========================================================
-# FILTER KHUSUS SEPAK BOLA
-# =========================================================
+NON_MUSLIM_KEYWORDS = [
+    "gereja", "pendeta", "pastor", "pastur",
+    "uskup", "paus katolik", "vatikan",
+    "katedral", "kapel", "kristen", "kristiani",
+    "katolik", "protestan", "injil", "alkitab",
+    "bible", "baptis", "kebaktian", "misa",
+    "jemaat gereja", "sinode gereja",
+    "perayaan natal", "paskah",
+    "wihara", "vihara", "biksu", "bhikkhu",
+    "buddha", "budha", "hindu", "pura",
+    "konghucu", "klenteng"
+]
 
 FOOTBALL_DIRECT_KEYWORDS = [
-    "sepak bola", "football", "soccer", "fifa", "uefa",
-    "fifa world cup", "world cup qualifiers", "kualifikasi piala dunia",
-    "piala dunia sepak bola", "world cup football",
-    "timnas", "timnas indonesia", "timnas malaysia", "timnas arab saudi",
-    "tim nasional sepak bola", "national football team", "national soccer team",
-    "afc asian cup", "piala asia sepak bola", "asian football",
-    "afc champions league", "afc cup", "uefa champions league",
-    "champions league", "europa league", "conference league",
-    "copa america", "copa del rey", "euro 2028", "uefa nations league",
-    "premier league", "english premier league", "la liga", "serie a",
-    "bundesliga", "ligue 1", "saudi pro league", "liga arab saudi",
-    "liga inggris", "liga spanyol", "liga italia", "liga jerman",
-    "liga prancis", "liga indonesia", "liga 1 indonesia", "bri liga 1", "liga 2 indonesia",
-    "pertandingan sepak bola", "laga sepak bola", "skor sepak bola",
-    "hasil pertandingan sepak bola", "jadwal sepak bola", "klasemen sepak bola",
-    "transfer pemain sepak bola", "bursa transfer sepak bola",
-    "striker", "center forward", "centre forward", "goalkeeper",
-    "penjaga gawang", "kiper", "bek tengah", "bek sayap", "gelandang",
-    "winger", "penyerang", "penalti", "offside", "hat trick",
-    "clean sheet", "kick off", "kickoff", "extra time", "adu penalti",
-    "tendangan bebas", "tendangan sudut", "kartu merah", "kartu kuning"
+    "sepak bola",
+    "football",
+    "soccer",
+    "fifa",
+    "uefa",
+    "fifa world cup",
+    "world cup qualifiers",
+    "kualifikasi piala dunia",
+    "piala dunia sepak bola",
+    "world cup football",
+    "timnas",
+    "timnas indonesia",
+    "timnas malaysia",
+    "timnas arab saudi",
+    "tim nasional sepak bola",
+    "national football team",
+    "national soccer team",
+    "afc asian cup",
+    "piala asia sepak bola",
+    "asian football",
+    "afc champions league",
+    "afc cup",
+    "uefa champions league",
+    "champions league",
+    "europa league",
+    "conference league",
+    "copa america",
+    "copa del rey",
+    "euro 2028",
+    "uefa nations league",
+    "premier league",
+    "english premier league",
+    "la liga",
+    "serie a",
+    "bundesliga",
+    "ligue 1",
+    "saudi pro league",
+    "liga arab saudi",
+    "liga inggris",
+    "liga spanyol",
+    "liga italia",
+    "liga jerman",
+    "liga prancis",
+    "liga indonesia",
+    "liga 1 indonesia",
+    "bri liga 1",
+    "liga 2 indonesia",
+    "pertandingan sepak bola",
+    "laga sepak bola",
+    "skor sepak bola",
+    "hasil pertandingan sepak bola",
+    "jadwal sepak bola",
+    "klasemen sepak bola",
+    "transfer pemain sepak bola",
+    "bursa transfer sepak bola",
+    "striker",
+    "center forward",
+    "centre forward",
+    "goalkeeper",
+    "penjaga gawang",
+    "kiper",
+    "bek tengah",
+    "bek sayap",
+    "gelandang",
+    "winger",
+    "penalti",
+    "offside",
+    "hat trick",
+    "clean sheet",
+    "kick off",
+    "kickoff",
+    "extra time",
+    "adu penalti",
+    "tendangan bebas",
+    "tendangan sudut",
+    "kartu merah",
+    "kartu kuning"
 ]
 
 FOOTBALL_TEAM_KEYWORDS = [
-    "real madrid", "barcelona", "atletico madrid", "manchester united",
-    "manchester city", "liverpool", "arsenal", "chelsea",
-    "tottenham hotspur", "tottenham", "bayern munich", "borussia dortmund",
-    "paris saint germain", "paris saint-germain", "psg", "juventus",
-    "inter milan", "ac milan", "napoli", "ajax", "benfica", "porto",
+    "real madrid",
+    "barcelona",
+    "atletico madrid",
+    "manchester united",
+    "manchester city",
+    "liverpool",
+    "arsenal",
+    "chelsea",
+    "tottenham hotspur",
+    "tottenham",
+    "bayern munich",
+    "borussia dortmund",
+    "paris saint germain",
+    "paris saint-germain",
+    "psg",
+    "juventus",
+    "inter milan",
+    "ac milan",
+    "napoli",
+    "ajax",
+    "benfica",
+    "porto",
     "sporting lisbon",
-    "al nassr", "al hilal", "al ittihad", "al ahli",
-    "al shabab", "al fateh", "al ettifaq",
-    "persib bandung", "persija jakarta", "persebaya surabaya",
-    "psm makassar", "arema fc", "borneo fc", "bali united",
-    "persik kediri", "persis solo", "psis semarang",
-    "madura united", "dewa united"
+    "al nassr",
+    "al hilal",
+    "al ittihad",
+    "al ahli",
+    "al shabab",
+    "al fateh",
+    "al ettifaq",
+    "persib bandung",
+    "persija jakarta",
+    "persebaya surabaya",
+    "psm makassar",
+    "arema fc",
+    "borneo fc",
+    "bali united",
+    "persik kediri",
+    "persis solo",
+    "psis semarang",
+    "madura united",
+    "dewa united"
 ]
+
+STRONG_FOOTBALL_MARKERS = [
+    "sepak bola",
+    "football",
+    "soccer",
+    "fifa",
+    "uefa",
+    "piala dunia",
+    "world cup",
+    "liga inggris",
+    "premier league",
+    "la liga",
+    "serie a",
+    "bundesliga",
+    "ligue 1",
+    "saudi pro league",
+    "liga arab saudi",
+    "liga 1 indonesia",
+    "bri liga 1",
+    "champions league",
+    "europa league",
+    "timnas",
+    "striker",
+    "goalkeeper",
+    "penjaga gawang",
+    "kiper",
+    "offside",
+    "hat trick",
+    "clean sheet",
+    "kick off",
+    "kickoff",
+    "adu penalti",
+    "tendangan bebas",
+    "tendangan sudut",
+    "kartu merah",
+    "kartu kuning",
+    "mencetak gol",
+    "cetak gol",
+    "gol kemenangan",
+    "top skor"
+] + FOOTBALL_TEAM_KEYWORDS
 
 FOOTBALL_CONTEXT_KEYWORDS = [
-    "pemain", "pelatih", "klub", "liga", "pertandingan", "laga",
-    "kompetisi", "transfer", "mencetak gol", "cetak gol", "gol kemenangan",
-    "menang", "kalah", "imbang", "imbang tanpa gol", "skor", "klasemen",
-    "juara", "runner up", "top skor", "pencetak gol", "kapten", "debut",
-    "kartu merah", "kartu kuning", "penalti", "babak pertama", "babak kedua",
-    "semifinal", "final"
+    "pemain",
+    "pelatih",
+    "klub",
+    "tim",
+    "liga",
+    "pertandingan",
+    "laga",
+    "kompetisi",
+    "transfer",
+    "penyerang",
+    "mencetak gol",
+    "cetak gol",
+    "gol kemenangan",
+    "menang",
+    "kalah",
+    "imbang",
+    "imbang tanpa gol",
+    "skor",
+    "klasemen",
+    "juara",
+    "runner up",
+    "top skor",
+    "pencetak gol",
+    "kapten",
+    "debut",
+    "kartu merah",
+    "kartu kuning",
+    "penalti",
+    "babak pertama",
+    "babak kedua",
+    "semifinal",
+    "final"
 ]
 
 
-def contains_complete_keyword(text, keywords):
+def find_complete_keyword(text, keywords):
     normalized = normalize_text(text)
     if not normalized:
-        return False
+        return None
 
     for raw_keyword in keywords:
         keyword = normalize_text(raw_keyword)
         if not keyword:
             continue
+
         pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
         if re.search(pattern, normalized, flags=re.UNICODE):
-            return True
+            return raw_keyword
 
-    return False
+    return None
 
 
-def is_football_news(title, description, original_title="", original_description=""):
+def contains_complete_keyword(text, keywords):
+    return find_complete_keyword(text, keywords) is not None
+
+
+def has_islamic_context(text):
+    return contains_complete_keyword(text, ISLAMIC_CONTEXT_KEYWORDS)
+
+
+def is_football_news(
+    title,
+    description,
+    original_title="",
+    original_description=""
+):
     combined_text = " ".join([
         str(title or ""),
         str(description or ""),
@@ -1240,26 +1544,241 @@ def is_football_news(title, description, original_title="", original_description
     if not normalized:
         return False
 
+    if contains_complete_keyword(normalized, STRONG_FOOTBALL_MARKERS):
+        return True
+
+    if has_islamic_context(normalized):
+        return False
+
     if contains_complete_keyword(normalized, FOOTBALL_DIRECT_KEYWORDS):
         return True
 
-    if contains_complete_keyword(normalized, FOOTBALL_TEAM_KEYWORDS):
-        return True
+    has_football_context = contains_complete_keyword(
+        normalized,
+        FOOTBALL_CONTEXT_KEYWORDS
+    )
 
-    has_football_context = contains_complete_keyword(normalized, FOOTBALL_CONTEXT_KEYWORDS)
     has_football_anchor = contains_complete_keyword(
         normalized,
         [
-            "football", "soccer", "sepak bola", "fifa", "uefa",
-            "liga inggris", "liga spanyol", "liga italia", "liga arab saudi",
-            "saudi pro league", "premier league", "la liga", "bundesliga",
-            "serie a", "liga 1 indonesia", "bri liga 1",
-            "afc champions league", "champions league",
+            "football",
+            "soccer",
+            "sepak bola",
+            "fifa",
+            "uefa",
+            "liga inggris",
+            "liga spanyol",
+            "liga italia",
+            "liga arab saudi",
+            "saudi pro league",
+            "premier league",
+            "la liga",
+            "bundesliga",
+            "serie a",
+            "liga 1 indonesia",
+            "bri liga 1",
+            "afc champions league",
+            "champions league",
+            "timnas",
             "tim nasional sepak bola"
         ]
     )
 
-    return has_football_context and has_football_anchor
+    return bool(has_football_context and has_football_anchor)
+
+
+def is_non_muslim_topic(
+    title,
+    description,
+    original_title="",
+    original_description=""
+):
+    combined_text = " ".join([
+        str(title or ""),
+        str(description or ""),
+        str(original_title or ""),
+        str(original_description or "")
+    ])
+    normalized = normalize_text(combined_text)
+    if not normalized:
+        return False
+
+    if has_islamic_context(normalized) and not contains_complete_keyword(
+        normalized,
+        ["gereja", "wihara", "vihara", "pura", "klenteng", "misa", "kebaktian", "perayaan natal", "paskah"]
+    ):
+        return False
+
+    return contains_complete_keyword(normalized, NON_MUSLIM_KEYWORDS)
+
+
+def infer_islamic_fallback_category(normalized_text, categories):
+    available = set(categories.keys()) if isinstance(categories, dict) else set()
+
+    if any(k in normalized_text for k in ("al quran", "alquran", "quran", "hadis", "hadith", "tafsir", "wudu", "wudhu", "shalat", "salat")):
+        if "Al-Qur'an dan Hadis" in available:
+            return "Al-Qur'an dan Hadis"
+
+    if any(k in normalized_text for k in ("nabi muhammad", "nabi isa", "rasulullah", "sahabat nabi", "umar bin al khattab", "umar bin abd al aziz", "khilafah", "kalifah", "khalifah", "ottoman", "abbasid", "abbasiyah", "umayyad", "umayyah", "shara man qablana")):
+        if "Masjid dan Peradaban" in available:
+            return "Masjid dan Peradaban"
+        if "Internasional Islam" in available:
+            return "Internasional Islam"
+
+    if has_islamic_context(normalized_text):
+        for fallback in ("Internasional Islam", "Nasional Islam", "Dakwah dan Ulama"):
+            if fallback in available:
+                return fallback
+
+    return None
+
+
+def categorize(title, description, categories, original_title="", original_description=""):
+    text = normalize_text(
+        f"{title or ''} {description or ''} {original_title or ''} {original_description or ''}"
+    )
+    scores = {}
+    matched = {}
+
+    for category, keywords in categories.items():
+        if not isinstance(keywords, list):
+            continue
+
+        score = 0
+        found = []
+
+        for raw_keyword in keywords:
+            keyword = normalize_text(raw_keyword)
+            if not keyword:
+                continue
+
+            pattern = r"(?<!\w)" + re.escape(keyword) + r"(?!\w)"
+            if re.search(pattern, text, flags=re.UNICODE):
+                found.append(str(raw_keyword).strip())
+                score += 3 if len(keyword.split()) > 1 else 2
+
+        if found:
+            scores[category] = score
+            matched[category] = found
+
+    if scores:
+        best = max(scores, key=scores.get)
+        tags = sorted(matched, key=lambda item: scores[item], reverse=True)
+        return best, tags
+
+    fallback_category = infer_islamic_fallback_category(text, categories)
+    if fallback_category:
+        return fallback_category, [fallback_category]
+
+    return None, []
+
+
+# =========================================================
+# PEMBENTUKAN VERSI ID & EN
+# =========================================================
+
+def build_localized_versions(
+    original_title,
+    original_description,
+    src_lang,
+    category_id
+):
+    """
+    Aturan:
+    - src_lang == 'id':
+        * news_id: tetap Indonesia (title, description, category_id)
+        * news_en: diterjemahkan ke Inggris (title, description, category_en)
+    - src_lang == 'ms':
+        * news_id: dibiarkan saja (title, description, category_id)
+        * news_en: diterjemahkan ke Inggris (title, description, category_en)
+    - src_lang == 'en':
+        * news_id: diterjemahkan ke Indonesia (title, description, category_id)
+        * news_en: tetap Inggris (title, description, category_en)
+    """
+    src = normalize_lang_code(src_lang)
+    category_en = translate_category_to_en(category_id)
+
+    # Versi ID (untuk news_id.json)
+    if src == "en":
+        id_title, id_title_engine = translate_text(original_title, "en", "id")
+        id_desc, id_desc_engine = (
+            translate_text(original_description, "en", "id")
+            if original_description else ("", "not_required")
+        )
+        id_lang = "id" if (
+            id_title_engine in ("groq", "argos", "cached")
+            and (not original_description or id_desc_engine in ("groq", "argos", "cached"))
+        ) else "en"
+        id_translated = id_lang == "id"
+    else:
+        # Untuk 'id' maupun 'ms': dibiarkan saja untuk news_id.json
+        id_title = original_title
+        id_desc = original_description
+        id_title_engine = "unchanged"
+        id_desc_engine = "unchanged"
+        id_lang = src
+        id_translated = False
+
+    # Versi EN (untuk news_en.json)
+    if src == "en":
+        en_title = original_title
+        en_desc = original_description
+        en_title_engine = "unchanged"
+        en_desc_engine = "unchanged"
+        en_lang = "en"
+        en_translated = False
+    else:
+        # Untuk 'id' maupun 'ms': terjemahkan ke bahasa Inggris
+        en_title, en_title_engine = translate_text(original_title, src, "en")
+        en_desc, en_desc_engine = (
+            translate_text(original_description, src, "en")
+            if original_description else ("", "not_required")
+        )
+        en_lang = "en" if (
+            en_title_engine in ("groq", "argos", "cached")
+            and (not original_description or en_desc_engine in ("groq", "argos", "cached"))
+        ) else src
+        en_translated = en_lang == "en"
+
+    engines_used = {
+        e for e in (id_title_engine, id_desc_engine, en_title_engine, en_desc_engine)
+        if e in ("groq", "argos", "cached")
+    }
+    if not engines_used:
+        summary_engine = "none"
+    elif len(engines_used) == 1:
+        summary_engine = next(iter(engines_used))
+    else:
+        summary_engine = "mixed(" + ",".join(sorted(engines_used)) + ")"
+
+    if src == "en":
+        primary_status = "success" if id_translated else "failed"
+    else:
+        primary_status = "success" if en_translated else "failed"
+
+    id_payload = {
+        "title": id_title,
+        "description": id_desc[:2000],
+        "category": category_id,
+        "language": id_lang,
+        "translated": id_translated
+    }
+
+    en_payload = {
+        "title": en_title,
+        "description": en_desc[:2000],
+        "category": category_en,
+        "language": en_lang,
+        "translated": en_translated
+    }
+
+    meta = {
+        "originalLanguage": src,
+        "translationStatus": primary_status,
+        "translationEngine": summary_engine
+    }
+
+    return id_payload, en_payload, meta
 
 
 # =========================================================
@@ -1267,6 +1786,7 @@ def is_football_news(title, description, original_title="", original_description
 # =========================================================
 
 def fetch_source(source, categories):
+
     result = {
         "name": source.get("name", "Unknown"),
         "status": "error",
@@ -1280,7 +1800,8 @@ def fetch_source(source, categories):
         "error": None
     }
 
-    articles = []
+    articles_id = []
+    articles_en = []
 
     try:
         source_url = source.get("url", "")
@@ -1309,14 +1830,9 @@ def fetch_source(source, categories):
         source_language = normalize_lang_code(source.get("language", "id"))
         source_name = source.get("name", "Unknown")
         source_country = source.get("country", source.get("sourceCountry", ""))
-        islamic_only = bool(source.get("islamic_only", False))
-        default_category = str(source.get("category", "")).strip()
-        feed_limit = int(source.get("limit", MAX_ARTICLES))
+        source_region = source.get("region", "")
 
         for entry in entries:
-            if len(articles) >= feed_limit:
-                break
-
             original_title = clean_text(entry.get("title", ""))
             original_description = clean_text(
                 entry.get("summary", "") or entry.get("description", "")
@@ -1327,35 +1843,50 @@ def fetch_source(source, categories):
                 result["filtered"] += 1
                 continue
 
-            # Saring konten non-Islami / olahraga / eksklusi sebelum memanggil API terjemahan
-            if not is_allowed_islamic_content(
-                original_title,
-                original_description,
-                islamic_only=islamic_only
-            ):
-                result["filtered"] += 1
-                continue
-
+            # Filter sepak bola & topik non-Muslim
             if is_football_news(
                 title=original_title,
-                description=original_description
+                description=original_description,
+                original_title=original_title,
+                original_description=original_description
             ):
                 result["filtered"] += 1
                 result["filteredFootball"] += 1
+                logging.info("BERITA SEPAK BOLA DITOLAK: %s", original_title[:150])
                 continue
 
-            # Terjemahkan dengan 2 lapisan (Groq -> Argos Translate)
-            translation = translate_article(
+            if is_non_muslim_topic(
+                title=original_title,
+                description=original_description,
+                original_title=original_title,
+                original_description=original_description
+            ):
+                result["filtered"] += 1
+                logging.debug("TOPIK NON-MUSLIM DISARING: %s", original_title[:150])
+                continue
+
+            # Kategorisasi
+            category_id, tags = categorize(
                 original_title,
                 original_description,
-                source_language,
-                country=source_country
+                categories,
+                original_title=original_title,
+                original_description=original_description
             )
 
-            title = translation["title"]
-            description = translation["description"]
+            if not category_id:
+                result["filtered"] += 1
+                continue
 
-            status = translation["translationStatus"]
+            # Terjemahan 2 jalur (Groq -> Argos Translate) untuk versi ID dan EN
+            id_ver, en_ver, meta = build_localized_versions(
+                original_title=original_title,
+                original_description=original_description,
+                src_lang=source_language,
+                category_id=category_id
+            )
+
+            status = meta["translationStatus"]
             if status == "success":
                 result["translated"] += 1
             elif status == "partial":
@@ -1363,97 +1894,76 @@ def fetch_source(source, categories):
             elif status == "failed":
                 result["translationFailed"] += 1
 
-            # Cek ulang filter setelah diterjemahkan
-            if is_football_news(
-                title=title,
-                description=description,
-                original_title=translation.get("originalTitle", ""),
-                original_description=translation.get("originalDescription", "")
-            ):
-                result["filtered"] += 1
-                result["filteredFootball"] += 1
-                continue
-
-            if not is_allowed_islamic_content(
-                title,
-                description,
-                translation.get("originalTitle", ""),
-                translation.get("originalDescription", ""),
-                islamic_only=islamic_only
-            ):
-                result["filtered"] += 1
-                continue
-
-            # Kategorisasi berita
-            category, tags = categorize(
-                title,
-                description,
-                categories,
-                original_title=translation.get("originalTitle", ""),
-                original_description=translation.get("originalDescription", ""),
-                default_category=default_category
-            )
-
-            if not category:
-                result["filtered"] += 1
-                continue
-
             image_url = extract_image(entry, url)
+            published_at = get_published_date(entry)
+            article_id = generate_id(url)
 
-            article = {
-                "id": generate_id(url),
-                "title": title,
-                "description": description[:2000],
-                "titleEn": translation["titleEn"],
-                "descriptionEn": translation["descriptionEn"][:2000],
-                "originalTitle": translation["originalTitle"],
-                "originalDescription": translation["originalDescription"][:2000],
-                "translated": translation["translated"],
-                "translationStatus": translation["translationStatus"],
-                "translatedEn": translation["translatedEn"],
-                "translationStatusEn": translation["translationStatusEn"],
-                "originalLanguage": translation["originalLanguage"],
-                "language": translation["language"],
+            base_article = {
+                "id": article_id,
+                "originalTitle": original_title,
+                "originalDescription": original_description[:2000],
+                "originalLanguage": meta["originalLanguage"],
+                "translationStatus": meta["translationStatus"],
+                "translationEngine": meta["translationEngine"],
                 "image": image_url,
-                "category": category,
                 "tags": tags,
                 "source": source_name,
                 "sources": [source_name],
                 "country": source_country,
                 "sourceCountry": source_country,
-                "region": source.get("region", ""),
-                "publishedAt": get_published_date(entry),
+                "region": source_region,
+                "publishedAt": published_at,
                 "originalUrl": url
             }
 
-            articles.append(article)
+            article_id_obj = {
+                **base_article,
+                "title": id_ver["title"],
+                "description": id_ver["description"],
+                "category": id_ver["category"],
+                "language": id_ver["language"],
+                "translated": id_ver["translated"]
+            }
 
-        result["accepted"] = len(articles)
+            article_en_obj = {
+                **base_article,
+                "title": en_ver["title"],
+                "description": en_ver["description"],
+                "category": en_ver["category"],
+                "language": en_ver["language"],
+                "translated": en_ver["translated"]
+            }
+
+            articles_id.append(article_id_obj)
+            articles_en.append(article_en_obj)
+
+        result["accepted"] = len(articles_id)
 
         logging.info(
-            "%s (%s) | RSS: %d | Lolos: %d | Disaring: %d | "
-            "Terjemahan ID sukses: %d | Sebagian: %d | Gagal: %d",
+            "%s | RSS: %d | Lolos: %d | Disaring: %d | "
+            "Sepak bola ditolak: %d | "
+            "Terjemahan sukses: %d | Sebagian: %d | Gagal: %d",
             result["name"],
-            source_country or "-",
             result["raw"],
             result["accepted"],
             result["filtered"],
+            result["filteredFootball"],
             result["translated"],
             result["translationPartial"],
             result["translationFailed"]
         )
 
-        return articles, result
+        return articles_id, articles_en, result
 
     except Exception as error:
         result["status"] = "error"
         result["error"] = str(error)
         logging.exception("Sumber RSS %s gagal: %s", result["name"], error)
-        return [], result
+        return [], [], result
 
 
 # =========================================================
-# DEDUPLIKASI BERITA
+# DEDUPLIKASI & PENGGABUNGAN BERITA
 # =========================================================
 
 STOPWORDS = {
@@ -1578,68 +2088,17 @@ def article_quality(article):
     )
 
 
-def translation_succeeded(article):
-    return (
-        article.get("translated") is True
-        and str(article.get("language", "")).lower() == "id"
-        and article.get("translationStatus") == "success"
-    )
-
-
 def merge_duplicate_metadata(preferred, other):
     result = dict(preferred)
 
-    # PENTING: pilihan metadata terbaik (gambar/deskripsi) tidak boleh
-    # membuat tanggal berita kembali menjadi tanggal artikel yang lebih lama.
-    # Saat dua record merujuk berita/URL/peristiwa yang sama, simpan tanggal
-    # publishedAt paling baru agar hasil akhir tetap berada di urutan terbaru.
-    preferred_date = get_article_datetime(preferred)
-    other_date = get_article_datetime(other)
-    if preferred_date and other_date:
-        result["publishedAt"] = max(preferred_date, other_date).isoformat()
-    elif other_date:
-        result["publishedAt"] = other_date.isoformat()
-    elif preferred_date:
-        result["publishedAt"] = preferred_date.isoformat()
-
-    if translation_succeeded(other) and not translation_succeeded(preferred):
-        for key in (
-            "title", "description", "originalTitle", "originalDescription",
-            "originalLanguage", "language", "translated", "translationStatus",
-            "titleEn", "descriptionEn", "translatedEn", "translationStatusEn"
-        ):
-            if key in other:
-                result[key] = other[key]
-
-    if translation_succeeded(result):
-        if len(clean_text(other.get("description", ""))) > len(
-            clean_text(result.get("description", ""))
-        ):
-            if other.get("language") == "id":
-                result["description"] = other.get("description", "")
-    elif len(clean_text(other.get("description", ""))) > len(
+    if len(clean_text(other.get("description", ""))) > len(
         clean_text(result.get("description", ""))
     ):
         result["description"] = other.get("description", "")
 
-    for field in ("image", "originalUrl", "originalTitle", "originalDescription", "titleEn", "descriptionEn"):
+    for field in ("image", "originalUrl", "originalTitle", "originalDescription", "category"):
         if not result.get(field) and other.get(field):
             result[field] = other[field]
-
-    if translation_succeeded(result):
-        result["translated"] = True
-        result["translationStatus"] = "success"
-        result["language"] = "id"
-    else:
-        original_language = normalize_lang_code(
-            result.get("originalLanguage", result.get("language", "id"))
-        )
-        if original_language == "en":
-            result["originalLanguage"] = "en"
-            result["language"] = "en"
-            result["translated"] = False
-            if result.get("translationStatus") not in ("partial", "failed"):
-                result["translationStatus"] = "failed"
 
     tags = []
     for tag in (result.get("tags") or []) + (other.get("tags") or []):
@@ -1660,19 +2119,16 @@ def merge_duplicate_metadata(preferred, other):
     return result
 
 
-# =========================================================
-# MEMUAT DAN MENGGABUNGKAN BERITA LAMA/BARU
-# =========================================================
+def load_previous_articles(file_path):
+    previous = load_json(file_path, default={})
+    if not isinstance(previous, dict):
+        return []
 
-def load_previous_articles():
-    for path in (OUTPUT_FILE_ID, LEGACY_OUTPUT_FILE):
-        previous = load_json(path, default=None)
-        if isinstance(previous, dict) and isinstance(previous.get("articles"), list):
-            return previous["articles"]
-    return []
+    articles = previous.get("articles", [])
+    return articles if isinstance(articles, list) else []
 
 
-def merge_articles(new_articles, old_articles):
+def merge_localized_articles(new_articles, old_articles, target_lang):
     url_map = {}
 
     for article in old_articles + new_articles:
@@ -1698,86 +2154,51 @@ def merge_articles(new_articles, old_articles):
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     candidates = []
-    expired_count = 0
-    invalid_date_count = 0
 
     for article in url_map.values():
         date = get_article_datetime(article)
-
-        if date is None:
-            invalid_date_count += 1
+        if date is None or date < cutoff:
             continue
-
-        if date < cutoff:
-            expired_count += 1
-            continue
-
         candidates.append(article)
 
-    logging.info(
-        "Pembersihan berita: %d kedaluwarsa (>%d hari), %d tanggal tidak valid, %d dipertahankan.",
-        expired_count, MAX_AGE_DAYS, invalid_date_count, len(candidates)
-    )
+    candidates.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
 
-    candidates.sort(key=article_sort_key, reverse=True)
-
-    # Periksa ulang artikel lama yang belum diterjemahkan ke ID maupun EN
-    checked = succeeded = partial = failed = skipped = 0
-
+    # Pastikan artikel lama yang belum sesuai aturan target_lang ikut diperbarui
     for article in candidates:
-        src_lang = normalize_lang_code(
-            article.get("originalLanguage", article.get("language", "id"))
-        )
-        country = article.get("country", article.get("sourceCountry", ""))
-        need_id = (src_lang == "en") and (not translation_succeeded(article))
-        need_en = (src_lang in ("id", "ms")) and (not article.get("titleEn"))
+        orig_lang = normalize_lang_code(article.get("originalLanguage", "id"))
+        orig_title = str(article.get("originalTitle") or article.get("title") or "").strip()
+        orig_desc = str(article.get("originalDescription") or article.get("description") or "").strip()
+        cat_id = str(article.get("category") or "").strip()
 
-        if not need_id and not need_en:
-            skipped += 1
-            continue
+        if target_lang == "en":
+            if orig_lang != "en" and not article.get("translated"):
+                t_title, t_eng = translate_text(orig_title, orig_lang, "en")
+                t_desc, d_eng = (
+                    translate_text(orig_desc, orig_lang, "en")
+                    if orig_desc else ("", "not_required")
+                )
+                if t_eng in ("groq", "argos", "cached"):
+                    article["title"] = t_title
+                    article["description"] = (t_desc or orig_desc)[:2000]
+                    article["language"] = "en"
+                    article["translated"] = True
+                    article["translationEngine"] = t_eng
+            if cat_id:
+                article["category"] = translate_category_to_en(cat_id)
 
-        original_title = str(
-            article.get("originalTitle") or article.get("title") or ""
-        ).strip()
-        original_description = str(
-            article.get("originalDescription") or article.get("description") or ""
-        ).strip()
-
-        if not original_title:
-            failed += 1
-            continue
-
-        checked += 1
-        translated = translate_article(
-            original_title, original_description, src_lang, country=country
-        )
-
-        article["title"] = translated["title"]
-        article["description"] = translated["description"][:2000]
-        article["titleEn"] = translated["titleEn"]
-        article["descriptionEn"] = translated["descriptionEn"][:2000]
-        article["originalTitle"] = translated["originalTitle"]
-        article["originalDescription"] = translated["originalDescription"][:2000]
-        article["originalLanguage"] = src_lang
-        article["language"] = translated["language"]
-        article["translated"] = translated["translated"]
-        article["translationStatus"] = translated["translationStatus"]
-        article["translatedEn"] = translated["translatedEn"]
-        article["translationStatusEn"] = translated["translationStatusEn"]
-
-        if translated["translationStatus"] == "success" or translated["translationStatusEn"] == "success":
-            succeeded += 1
-        elif translated["translationStatus"] == "partial" or translated["translationStatusEn"] == "partial":
-            partial += 1
-        else:
-            failed += 1
-
-    logging.info(
-        "Pemeriksaan berita lama: diperiksa=%d, sukses=%d, sebagian=%d, gagal=%d, dilewati=%d",
-        checked, succeeded, partial, failed, skipped
-    )
-
-    save_translation_cache()
+        elif target_lang == "id":
+            if orig_lang == "en" and not article.get("translated"):
+                t_title, t_eng = translate_text(orig_title, "en", "id")
+                t_desc, d_eng = (
+                    translate_text(orig_desc, "en", "id")
+                    if orig_desc else ("", "not_required")
+                )
+                if t_eng in ("groq", "argos", "cached"):
+                    article["title"] = t_title
+                    article["description"] = (t_desc or orig_desc)[:2000]
+                    article["language"] = "id"
+                    article["translated"] = True
+                    article["translationEngine"] = t_eng
 
     id_map = {}
     for article in candidates:
@@ -1795,16 +2216,13 @@ def merge_articles(new_articles, old_articles):
 
     valid_articles = sorted(
         id_map.values(),
-        key=article_sort_key,
+        key=lambda x: x.get("publishedAt", ""),
         reverse=True
     )
 
     unique = []
-    duplicate_count = 0
-
     for article in valid_articles:
         match_index = None
-
         for index, existing in enumerate(unique):
             if is_same_news(article, existing):
                 match_index = index
@@ -1813,73 +2231,56 @@ def merge_articles(new_articles, old_articles):
         if match_index is None:
             unique.append(article)
         else:
-            duplicate_count += 1
             existing = unique[match_index]
-
             if article_quality(article) > article_quality(existing):
                 unique[match_index] = merge_duplicate_metadata(article, existing)
             else:
                 unique[match_index] = merge_duplicate_metadata(existing, article)
 
-    unique.sort(key=article_sort_key, reverse=True)
-    final_articles = unique[:MAX_ARTICLES]
-
-    logging.info("Duplikasi peristiwa digabung: %d | Total berita unik: %d", duplicate_count, len(final_articles))
-    return final_articles
+    unique.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
+    return unique[:MAX_ARTICLES]
 
 
-# =========================================================
-# MEMBANGUN OUTPUT PER BAHASA (news_id.json & news_en.json)
-# =========================================================
+def build_output_payload(
+    articles,
+    new_count,
+    previous_count,
+    sources_total,
+    successful_sources,
+    failed_sources,
+    source_stats,
+    target_lang
+):
+    images_found = sum(1 for item in articles if item.get("image"))
+    images_missing = len(articles) - images_found
+    translated_count = sum(1 for item in articles if item.get("translated") is True)
 
-def build_language_articles(final_articles, target_lang):
-    localized = []
-    # Jangan bergantung pada urutan input dari tahap sebelumnya.
-    ordered_articles = sorted(final_articles, key=article_sort_key, reverse=True)
-    for item in ordered_articles:
-        raw_category = item.get("category", "Dunia Muslim")
-        raw_tags = item.get("tags", [])
+    status = "success" if failed_sources == 0 else "partial"
 
-        if target_lang == "en":
-            title_val = item.get("titleEn") or item.get("originalTitle") or item.get("title", "")
-            desc_val = item.get("descriptionEn") or item.get("originalDescription") or item.get("description", "")
-            tr_flag = bool(item.get("translatedEn", False))
-            tr_status = item.get("translationStatusEn", "not_required")
-            category_val = translate_category_to_en(raw_category)
-            tags_val = [
-                translate_category_to_en(t) if t in CATEGORY_EN_MAP else t
-                for t in raw_tags
-            ]
-        else:
-            title_val = item.get("title") or item.get("originalTitle", "")
-            desc_val = item.get("description") or item.get("originalDescription", "")
-            tr_flag = bool(item.get("translated", False))
-            tr_status = item.get("translationStatus", "not_required")
-            category_val = raw_category
-            tags_val = raw_tags
-
-        localized.append({
-            "id": item.get("id", ""),
-            "title": title_val,
-            "description": desc_val,
-            "originalTitle": item.get("originalTitle", title_val),
-            "originalDescription": item.get("originalDescription", desc_val),
-            "translated": tr_flag,
-            "translationStatus": tr_status,
-            "originalLanguage": item.get("originalLanguage", target_lang),
-            "language": target_lang,
-            "image": item.get("image", ""),
-            "category": category_val,
-            "tags": tags_val,
-            "source": item.get("source", ""),
-            "sources": item.get("sources", []),
-            "country": item.get("country", ""),
-            "sourceCountry": item.get("sourceCountry", ""),
-            "region": item.get("region", ""),
-            "publishedAt": item.get("publishedAt", ""),
-            "originalUrl": item.get("originalUrl", ""),
-        })
-    return localized
+    return {
+        "status": status,
+        "outputLanguage": target_lang,
+        "lastUpdated": datetime.now(timezone.utc).isoformat(),
+        "total": len(articles),
+        "newArticles": new_count,
+        "previousArticles": previous_count,
+        "sourcesChecked": sources_total,
+        "sourcesSucceeded": successful_sources,
+        "sourcesFailed": failed_sources,
+        "sourceStats": source_stats,
+        "translation": {
+            "primaryEngine": "Groq",
+            "fallbackEngine": "Argos Translate",
+            "groqRateLimited": GROQ_RATE_LIMITED,
+            "translatedArticles": translated_count,
+            "cacheEntries": len(load_translation_cache())
+        },
+        "images": {
+            "found": images_found,
+            "missing": images_missing
+        },
+        "articles": articles
+    }
 
 
 # =========================================================
@@ -1887,7 +2288,8 @@ def build_language_articles(final_articles, target_lang):
 # =========================================================
 
 def main():
-    logging.info("========== MEMULAI UPDATE KABAR UMMAH (GROQ + ARGOS) ==========")
+    logging.info("========== MEMULAI UPDATE KABAR UMMAH ==========")
+    resolve_groq_api_key()
 
     sources = load_json(SOURCES_FILE, default=[])
     categories = load_json(CATEGORIES_FILE, default={})
@@ -1895,26 +2297,27 @@ def main():
     if not isinstance(sources, list) or not sources:
         raise RuntimeError("Daftar sumber RSS kosong atau tidak valid.")
 
-    if not isinstance(categories, dict):
-        categories = {}
+    if not isinstance(categories, dict) or not categories:
+        raise RuntimeError("Daftar kategori kosong atau tidak valid.")
 
     load_translation_cache()
-    previous_articles = load_previous_articles()
+    previous_id = load_previous_articles(OUTPUT_ID_FILE)
+    previous_en = load_previous_articles(OUTPUT_EN_FILE)
 
-    logging.info("Berita lama ditemukan: %d", len(previous_articles))
+    logging.info("Berita lama dimuat -> news_id: %d | news_en: %d", len(previous_id), len(previous_en))
 
-    all_new_articles = []
+    all_new_id = []
+    all_new_en = []
     source_stats = []
 
     for index, source in enumerate(sources, start=1):
-        if source.get("enabled") is False:
-            continue
         logging.info(
             "Memproses sumber %d/%d: %s",
             index, len(sources), source.get("name", "Unknown")
         )
-        articles, stats = fetch_source(source, categories)
-        all_new_articles.extend(articles)
+        new_id, new_en, stats = fetch_source(source, categories)
+        all_new_id.extend(new_id)
+        all_new_en.extend(new_en)
         source_stats.append(stats)
 
     successful = sum(1 for item in source_stats if item["status"] == "success")
@@ -1929,69 +2332,46 @@ def main():
                 item.get("name"), item.get("status"), item.get("error")
             )
         save_translation_cache()
-        raise RuntimeError("Semua sumber RSS gagal. File JSON lama dipertahankan.")
+        raise RuntimeError("Semua sumber RSS gagal. news_id.json & news_en.json lama dipertahankan.")
 
-    final_articles = merge_articles(all_new_articles, previous_articles)
-    final_articles = refresh_missing_images(final_articles)
+    final_id = merge_localized_articles(all_new_id, previous_id, target_lang="id")
+    final_en = merge_localized_articles(all_new_en, previous_en, target_lang="en")
+
+    final_id = refresh_missing_images(final_id)
+    final_en = refresh_missing_images(final_en)
+
     save_translation_cache()
 
-    images_found = sum(1 for item in final_articles if item.get("image"))
-    images_missing = len(final_articles) - images_found
-    status = "success" if failed_sources == 0 else "partial"
-    now_iso = datetime.now(timezone.utc).isoformat()
+    payload_id = build_output_payload(
+        articles=final_id,
+        new_count=len(all_new_id),
+        previous_count=len(previous_id),
+        sources_total=len(sources),
+        successful_sources=successful,
+        failed_sources=failed_sources,
+        source_stats=source_stats,
+        target_lang="id"
+    )
 
-    for lang in SUPPORTED_LANGS:
-        localized_articles = build_language_articles(final_articles, lang)
-        translated_count = sum(1 for a in localized_articles if a.get("translationStatus") == "success")
-        partial_count = sum(1 for a in localized_articles if a.get("translationStatus") == "partial")
-        failed_tr_count = sum(1 for a in localized_articles if a.get("translationStatus") == "failed")
+    payload_en = build_output_payload(
+        articles=final_en,
+        new_count=len(all_new_en),
+        previous_count=len(previous_en),
+        sources_total=len(sources),
+        successful_sources=successful,
+        failed_sources=failed_sources,
+        source_stats=source_stats,
+        target_lang="en"
+    )
 
-        output = {
-            "status": status,
-            "language": lang,
-            "lastUpdated": now_iso,
-            "total": len(localized_articles),
-            "newArticles": len(all_new_articles),
-            "sourcesChecked": len(source_stats),
-            "sourcesSucceeded": successful,
-            "sourcesFailed": failed_sources,
-            "sourceStats": source_stats,
-            "translation": {
-                "layers": ["Groq", "Argos Translate"],
-                "groqSuccessCalls": GROQ_SUCCESS_COUNT,
-                "groqLimitHit": GROQ_LIMIT_HIT,
-                "argosSuccessCalls": ARGOS_SUCCESS_COUNT,
-                "targetLanguage": lang,
-                "translatedArticles": translated_count,
-                "partialArticles": partial_count,
-                "failedArticles": failed_tr_count,
-                "cacheEntries": len(load_translation_cache()),
-            },
-            "images": {
-                "found": images_found,
-                "missing": images_missing,
-            },
-            "articles": localized_articles,
-        }
-
-        out_path = OUTPUT_FILE_ID if lang == "id" else OUTPUT_FILE_EN
-        save_json(out_path, output)
-        logging.info("Tersimpan %s (%d artikel)", out_path, len(localized_articles))
+    save_json(OUTPUT_ID_FILE, payload_id)
+    save_json(OUTPUT_EN_FILE, payload_en)
 
     logging.info("========== UPDATE SELESAI ==========")
-    logging.info("Status                 : %s", status)
-    logging.info("Sumber RSS berhasil    : %d/%d", successful, len(source_stats))
-    logging.info("Total berita unik      : %d", len(final_articles))
-    if final_articles:
-        newest = final_articles[0]
-        logging.info(
-            "Berita paling baru     : %s | %s",
-            newest.get("publishedAt", "-"),
-            clean_text(newest.get("title", ""))[:160]
-        )
-    logging.info("Groq panggilan sukses  : %d (Limit hit: %s)", GROQ_SUCCESS_COUNT, GROQ_LIMIT_HIT)
-    logging.info("Argos panggilan sukses : %d", ARGOS_SUCCESS_COUNT)
-    logging.info("Gambar ditemukan       : %d | Kosong: %d", images_found, images_missing)
+    logging.info("Sumber RSS berhasil : %d/%d", successful, len(sources))
+    logging.info("Total news_id.json  : %d artikel", len(final_id))
+    logging.info("Total news_en.json  : %d artikel", len(final_en))
+    logging.info("Groq rate limited   : %s", GROQ_RATE_LIMITED)
     logging.info("====================================")
 
 
