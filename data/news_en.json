@@ -1,22 +1,22 @@
 {
   "status": "partial",
   "outputLanguage": "en",
-  "lastUpdated": "2026-12-06T09:43:46.612740+00:00",
-  "total": 174,
-  "newArticles": 246,
-  "previousArticles": 0,
+  "lastUpdated": "2026-12-06T10:03:48.755948+00:00",
+  "total": 187,
+  "newArticles": 253,
+  "previousArticles": 174,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 1,
-      "translated": 7,
+      "translated": 6,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -51,7 +51,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 2,
+      "filteredFootball": 0,
       "translated": 4,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -95,15 +95,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 7,
+      "filtered": 93,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 7,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -157,10 +157,10 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 1,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -171,7 +171,7 @@
       "raw": 50,
       "accepted": 11,
       "filtered": 39,
-      "filteredFootball": 2,
+      "filteredFootball": 3,
       "translated": 11,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -253,15 +253,58 @@
   "translation": {
     "primaryEngine": "Groq",
     "fallbackEngine": "Argos Translate",
+    "preferredModels": [
+      "llama-3.3-70b-versatile",
+      "qwen/qwen3-32b",
+      "qwen/qwen3.8-27b",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "allam-2-7b",
+      "llama-3.1-8b-instant"
+    ],
+    "unavailableModels": [
+      "llama-3.1-8b-instant",
+      "llama-3.3-70b-versatile",
+      "qwen/qwen3-32b"
+    ],
+    "rateLimitedModels": [
+      "qwen/qwen3.8-27b"
+    ],
     "groqRateLimited": false,
-    "translatedArticles": 96,
-    "cacheEntries": 492
+    "translatedArticles": 108,
+    "cacheEntries": 521
   },
   "images": {
-    "found": 174,
+    "found": 187,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a919c6b06243ff8a",
+      "originalTitle": "Angka korban serangan di Plateau, Nigeria meningkat kepada 62 orang",
+      "originalDescription": "BARKIN LADI (Nigeria): Angka korban akibat serangan terancang terhadap beberapa komuniti di negeri Plateau, tengah Nigeria meningkat kepada 62 orang, termasuk empat anggota keselamatan, menurut pemimpin masyarakat setempat, lapor Anadolu Ajansi.",
+      "originalLanguage": "ms",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://assets.bharian.com.my/images/articles/BHGIRIYAK_BHfield_image_listing_featured_v2.var_1796549487.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T17:31:28+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/afrika/2026/12/1746915/angka-korban-serangan-di-plateau-nigeria-meningkat-kepada-62-orang",
+      "title": "Casualty figures from the attack in Plateau, Nigeria rise to 62",
+      "description": "BARKIN LADI (Nigeria): The number of casualties resulting from a coordinated attack on several communities in Plateau state, central Nigeria, has risen to 62, including four security personnel, according to a local community leader, reported Anadolu Agency.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
     {
       "id": "b021d52e87fe736f",
       "originalTitle": "20,000 pelajar asnaf Pulau Pinang terima bantuan seragam sekolah RM3j",
@@ -544,6 +587,136 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746674/kenapa-tangan-yang-banyak-berjasa-kena-potong",
       "title": "'Why did you cut your hands so much? '",
       "description": "ALOR OVER: \"The child once asked why his right hand was cut off and I said, God would take it back, let's take it back,\" said Nor Athykhoh Mohd Nordin, 44.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "0d9835ff974e850b",
+      "originalTitle": "General : 20,000 Penang Asnaf Students Get RM3 Mln School Uniform Aid",
+      "originalDescription": "KEPALA BATAS, Dec 6 (Bernama) -- A total of 20,000 students from asnaf families in Penang will receive RM3 million in school uniform assistance for the 2027 academic session under a cashless purchasing scheme organised by Zakat Majlis Agama Islam Negeri Pulau Pinang (MAINPP).",
+      "originalLanguage": "en",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://www.bernama.com/storage/photos/32dd55eeb3619108abc832572ac597466b1526137d5c6-medium",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T09:56:09.279690+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644545",
+      "title": "General : 20,000 Penang Asnaf Students Get RM3 Mln School Uniform Aid",
+      "description": "KEPALA BATAS, Dec 6 (Bernama) -- A total of 20,000 students from asnaf families in Penang will receive RM3 million in school uniform assistance for the 2027 academic session under a cashless purchasing scheme organised by Zakat Majlis Agama Islam Negeri Pulau Pinang (MAINPP).",
+      "category": "Sharia Economy",
+      "language": "en",
+      "translated": false
+    },
+    {
+      "id": "d1911a709ac5c6f0",
+      "originalTitle": "Menkomdigi Ajak ‘Aisyiyah Jadi Mitra Strategis Lindungi Anak di Ruang Digital",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menteri Komunikasi dan Digital (Menkomdigi), Meutya Hafid mengajak Pimpinan Pusat (PP) ‘Aisyiyah serta kalangan keluarga untuk bersama-sama mendukung implementasi Peraturan Pemerintah (PP) Tunas atau Tumbuh Anak Siap dalam melindungi anak-anak di ruang digital. Ajakan tersebut disampaikan di hadapan para ibu dan peserta Tanwir II ‘Aisyiyah di Dormitory UMY pada (5/12). Meutya menekankan […] The post Menkomdigi Ajak ‘Aisyiyah Jadi Mitra Strategis Lindungi Anak di Ruang Digital appeared first on Muhammadiyah .",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/menkomdigi-ajak-aisyiyah-jadi-mitra-strategis-lindungi-anak-di-ruang-digital.jpeg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:44:50+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/menkomdigi-ajak-aisyiyah-jadi-mitra-strategis-lindungi-anak-di-ruang-digital",
+      "title": "Menkomdigi Invites ‘Aisyiyah to Become a Strategic Partner to Protect Children in the Digital Space",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – The Minister of Communication and Digital (Menkomdigi), Meutya Hafid, invites the Central Board (PP) of ‘Aisyiyah and families to jointly support the implementation of Government Regulation (PP) Tunas or Tumbuh Anak Siap in protecting children in the digital space. The invitation was delivered in front of mothers and participants of Tanwir II ‘Aisyiyah at the UMY Dormitory on (5/12). Meutya emphasized […] The post Menkomdigi Invites ‘Aisyiyah to Become a Strategic Partner to Protect Children in the Digital Space appeared first on Muhammadiyah.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "73ae21ba41940b08",
+      "originalTitle": "Delapan Keputusan Tanwir II ‘Aisyiyah, Matangkan Langkah Menuju Muktamar ke-49",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tanwir II ‘Aisyiyah yang berlangsung pada 4–6 Desember 2026 menetapkan delapan keputusan strategis sebagai bagian dari persiapan menuju Muktamar ke-49 ‘Aisyiyah. Salah satu keputusan tersebut adalah pembentukan panitia pemilihan anggota Pimpinan Pusat (PP) ‘Aisyiyah. Delapan keputusan tersebut dibacakan Sekretaris Umum PP ‘Aisyiyah, Tri Hastuti Nur Rochimah, dalam penutupan Tanwir II ‘Aisyiyah di […] The post Delapan Keputusan Tanwir II ‘Aisyiyah, Matangkan Langkah Menuju Muktamar ke-49 appeared first on Muhammadiyah .",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/delapan-keputusan-tanwir-ii-aisyiyah-matangkan-langkah-menuju-muktamar-ke-49.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:41:47+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/delapan-keputusan-tanwir-ii-aisyiyah-matangkan-langkah-menuju-muktamar-ke-49",
+      "title": "Eight Decisions of Tanwir II ‘Aisyiyah, Strengthen Steps Towards the 49th Muktamar",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tanwir II ‘Aisyiyah, held from December 4–6, 2026, adopted eight strategic decisions as part of the preparation for the 49th ‘Aisyiyah Muktamar. One of the decisions is the formation of a committee to elect members of the Central Leadership (PP) of ‘Aisyiyah. The eight decisions were read by the Secretary General of PP ‘Aisyiyah, Tri Hastuti Nur Rochimah, during the closing of Tanwir II ‘Aisyiyah in […] The post Eight Decisions of Tanwir II ‘Aisyiyah, Strengthen Steps Towards the 49th Muktamar appeared first on Muhammadiyah.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "a74ba771f9b3bf03",
+      "originalTitle": "Muhammadiyah Jajaki Kolaborasi Sosial dan Kemanusiaan dengan Yayasan Kasih Suria di Sabah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, KINABALU – Pimpinan Pusat (PP) Muhammadiyah menghadiri kegiatan Semarak Kasih Suria Bersama Menyinar Harapan yang diselenggarakan Yayasan Kasih Suriah pada Sabtu (5/12) di Sabah International Convention Centre (SICC), Kinabalu, Sabah. Kehadiran Muhammadiyah dalam kegiatan tersebut menjadi momentum untuk menjajaki kerja sama di bidang pendidikan, kesehatan, sosial, dan dakwah. Delegasi Muhammadiyah dipimpin Ketua PP Muhammadiyah […] The post Muhammadiyah Jajaki Kolaborasi Sosial dan Kemanusiaan dengan Yayasan Kasih Suria di Sabah appeared first on Muhammadiyah .",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-15.48.16.jpeg",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:38:38+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-jajaki-kolaborasi-sosial-dan-kemanusiaan-dengan-yayasan-kasih-suria-di-sabah",
+      "title": "Muhammadiyah Explores Social and Humanitarian Collaboration with Yayasan Kasih Suria in Sabah",
+      "description": "MUHAMMADIYAH.OR.ID, KINABALU – The Central Board (PP) of Muhammadiyah attended the event \"Semarak Kasih Suria Bersama Menyinar Harapan\" organized by Yayasan Kasih Suria on Saturday (5/12) at the Sabah International Convention Centre (SICC), Kinabalu, Sabah. Muhammadiyah's presence at the event served as a momentum to explore cooperation in the fields of education, health, social welfare, and da'wah. The Muhammadiyah delegation was led by the Chairman of the Central Board of Muhammadiyah […] The post Muhammadiyah Explores Social and Humanitarian Collaboration with Yayasan Kasih Suria in Sabah appeared first on Muhammadiyah.",
+      "category": "Da'wah and Scholars",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "2989c4e09b963a51",
+      "originalTitle": "Kawasan lereng Merapi Sleman utara jadi magnet wisata libur Nataru",
+      "originalDescription": "Kawasan lereng Gunung Merapi di sisi utara Kabupaten Sleman, Daerah Istimewa Yogyakarta, menjadi salah satu tujuan ...",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1000372823.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:36:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902371/kawasan-lereng-merapi-sleman-utara-jadi-magnet-wisata-libur-nataru",
+      "title": "Northern Merapi Slopes in Sleman Become a Tourism Magnet for the Christmas and New Year Holiday",
+      "description": "The slopes of Mount Merapi on the northern side of Sleman Regency, in the Special Region of Yogyakarta, have become one of the destinations...",
       "category": "International Islam",
       "language": "en",
       "translated": true
@@ -1203,6 +1376,32 @@
       "translated": true
     },
     {
+      "id": "9532c79cdf8c947c",
+      "originalTitle": "Jaksa Perjuangkan Ganti Rugi untuk 83 Korban Daycare Little Aresha Jogja",
+      "originalDescription": "Jaksa Kejari Jogja ajukan banding untuk memperjuangkan restitusi bagi 83 anak korban kekerasan di Daycare Little Aresha setelah putusan hakim dinilai rendah.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/18/ortu-korban-daycare-little-aresha-hadiri-sidang-perdana-selasa-1882026-1787032122682_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T06:21:45+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785572/jaksa-perjuangkan-ganti-rugi-untuk-83-korban-daycare-little-aresha-jogja",
+      "title": "Prosecutor Fights for Compensation for 83 Victims of Little Aresha Daycare in Yogyakarta",
+      "description": "The Yogyakarta District Attorney's Office filed an appeal to pursue restitution for 83 child victims of violence at Little Aresha Daycare after the judge's ruling was deemed insufficient.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
       "id": "b7a9fd4232f66169",
       "originalTitle": "Lebih dari 300 Peserta Ikuti Hackathon Sirah Nabi di Qassim",
       "originalDescription": "Lebih dari 300 pelajar SMA dan mahasiswa di Qassim mengikuti Hackathon Sirah Nabi untuk mengembangkan proyek yang mengangkat nilai-nilai kenabian.",
@@ -1305,6 +1504,32 @@
       "category": "Saudi Arabia",
       "language": "en",
       "translated": false
+    },
+    {
+      "id": "ff07889606550391",
+      "originalTitle": "2 Korban Tewas Imbas Selasar Pasar Singosari Malang Ambruk",
+      "originalDescription": "Dua korban meninggal akibat ambruknya atap dan beton di Pasar Singosari, Malang. Petugas masih mencari kemungkinan korban lain di lokasi kejadian.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/pasar-singaosari-malang-ambruk-1796530545013_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:08:50+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785509/2-korban-tewas-imbas-selasar-pasar-singosari-malang-ambruk",
+      "title": "2 Victims Killed as Singosari Market Roof Collapses in Malang",
+      "description": "Two victims died due to the collapse of the roof and concrete at Singosari Market, Malang. Officials are still searching for possible additional victims at the scene.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
     },
     {
       "id": "f4c2ce92c495f162",
@@ -1438,6 +1663,58 @@
       "translated": false
     },
     {
+      "id": "03799cba1a2219c7",
+      "originalTitle": "Kapolda Aceh Minta Maaf ke Keluarga Korban Tewas Diduga Kena Tembak Oknum Brimob",
+      "originalDescription": "Bakhtiar (47) tewas diduga akibat ditembak oknum Brimob di Aceh. Kapolda Aceh Irjen Ruddi Setiawan beserta jajaran meminta maaf langsung ke keluarga korban.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/kapolda-aceh-ruddi-setiawan-turut-mengantarkan-jenazah-warga-aceh-timur-yang-diduga-tewas-ditembak-anggota-brimob-dok-polda-ac-1796527719169_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T04:02:57+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785393/kapolda-aceh-minta-maaf-ke-keluarga-korban-tewas-diduga-kena-tembak-oknum-brimob",
+      "title": "Aceh Police Chief Apologizes to Family of Victim Who Died, Suspected Shot by Brimob Officer",
+      "description": "Bakhtiar (47) died, allegedly after being shot by a Brimob officer in Aceh. Aceh Police Chief, Police Brigadier General Ruddi Setiawan, together with his staff, directly apologized to the victim's family.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "b0b96a3d40525fc1",
+      "originalTitle": "Heboh Akun Kemenag Pesibar Diduga Pakai Foto Bintang Porno, ASN Akui Lalai",
+      "originalDescription": "Kemenag Lampung menanggapi unggahan kontroversial akun Kemenag Pesibar menampilkan sosok diduga bintang film porno. ASN mengakui ada kelalaian.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/akun-kemenag-pesisir-barat-posting-foto-artis-film-dewasa-1796460407021_169.jpeg?w=360&q=90",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T03:32:06+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785343/heboh-akun-kemenag-pesibar-diduga-pakai-foto-bintang-porno-asn-akui-lalai",
+      "title": "Controversy Over Kemenag Pesibar Account Allegedly Using Porn Star Photo, ASN Admits Lapse",
+      "description": "Kemenag Lampung responded to the controversial post by the Kemenag Pesibar account featuring a figure alleged to be a porn film star. The ASN admitted there was negligence.",
+      "category": "National Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
       "id": "f82ae39cd4ac3120",
       "originalTitle": "Pimpin Duta Santri Nasional 2026-2028, Fajar Amali Prioritaskan Program Berkelanjutan",
       "originalDescription": "Fajar Amali prioritaskan program berkelanjutan, memperkuat kelembagaan Duta Santri Nasional. Ia mendorong kolaborasi dan pengabdian santri.",
@@ -1485,6 +1762,32 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7rhjjxeul",
       "title": "The Ministry of Islamic Affairs provides more than 425 thousand Volunteer Chance",
       "description": "The Islamic Ministry of Affairs announced over 425,000 volunteer opportunities and 2.5 million participants in order for World Volunteers and the Year of International Volunteers 2026.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "b8b7fca9ae9ff2dc",
+      "originalTitle": "Guntur Romli PDIP soal Sosok Disegani Listyo Sigit: Salah Satunya Jokowi",
+      "originalDescription": "Guntur Romli PDIP menyebut sosok disegani Listyo Sigit dalam kasus makar mungkin Joko Widodo. Jokowi membantah keterlibatannya dalam isu penyadapan.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/20/politisi-pdip-guntur-romli_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T02:05:06+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785255/guntur-romli-pdip-soal-sosok-disegani-listyo-sigit-salah-satunya-jokowi",
+      "title": "Guntur Romli (PDIP) on the Person Respected by Listyo Sigit: One of Them is Jokowi",
+      "description": "Guntur Romli of PDIP says the figure respected by Listyo Sigit in the alleged treason case may be Joko Widodo. Jokowi denies any involvement in the wiretapping issue.",
       "category": "International Islam",
       "language": "en",
       "translated": true
@@ -1750,6 +2053,32 @@
       "translated": true
     },
     {
+      "id": "7224fac940e26a1a",
+      "originalTitle": "Sebaran Hoax Tokoh Separatis di Balik Kerusuhan Papua",
+      "originalDescription": "Kerusuhan di Papua dipicu hoax oleh kelompok ekstremis, menyebabkan 62 korban jiwa. Polisi menetapkan tersangka dan mengimbau masyarakat tidak terprovokasi.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/dikawal-tni-warga-wamena-tinggalkan-rumah-imbas-kericuhan-1796272017624_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T23:30:54+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785140/sebaran-hoax-tokoh-separatis-di-balik-kerusuhan-papua",
+      "title": "Spread of Hoax About Separatist Figures Behind the Papua Unrest",
+      "description": "The unrest in Papua was triggered by hoaxes from extremist groups, causing 62 fatalities. Police have identified suspects and urged the public not to be provoked.",
+      "category": "International Islam",
+      "language": "en",
+      "translated": true
+    },
+    {
       "id": "24662f244c7cd11e",
       "originalTitle": "Organisasi Pariwisata Arab Kecam Serangan Milisi Houthi di Pelabuhan Farasan",
       "originalDescription": "Organisasi Pariwisata Arab mengecam keras serangan teroris yang dilakukan milisi Houthi terhadap dermaga Pelabuhan Farasan di Arab Saudi.",
@@ -1798,6 +2127,32 @@
       "title": "Saudi Rescue Team, gold-grabbing in the World Championship in the Historical Debut.",
       "description": "Saudi rescue team scored its history by winning gold in a 90-meter relay race at the World Rescue Championship in South Africa.",
       "category": "Saudi Arabia",
+      "language": "en",
+      "translated": true
+    },
+    {
+      "id": "d494a0cc8f108a0a",
+      "originalTitle": "Wanita di Medan Bunuh Anak Pacar yang Masih Balita gegara BAB di Celana",
+      "originalDescription": "Adrian mengatakan salah satu motif pelaku tega menganiaya korban karena kesal. Pelaku yang baru saja pulang bekerja, mendapat korban buang air besar di celana.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/21/ilustrasi-kekerasan-pada-anak_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T22:25:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785119/wanita-di-medan-bunuh-anak-pacar-yang-masih-balita-gegara-bab-di-celana",
+      "title": "Woman in Medan Kills Boyfriend's Infant Child Over Defecating in Pants",
+      "description": "Adrian said one of the perpetrator's motives for brutally abusing the victim was because he was angry. The perpetrator, who had just returned from work, discovered the victim had defecated in his pants.",
+      "category": "International Islam",
       "language": "en",
       "translated": true
     },
@@ -2791,7 +3146,7 @@
       "originalUrl": "https://islam.nu.or.id/tafsir/mengungkap-makna-qur-anal-fajr-dalam-surat-al-isra-ayat-78-ajudv",
       "title": "Reveal the meaning of the Qur'anal Fajr in Al-Isra'mail Ayat 78",
       "description": "Allah is Mighty, Wise. What is the meaning and privilege behind the mention?",
-      "category": "Quran and Haiti",
+      "category": "Could you please provide the Indonesian text you’d like translated into English?",
       "language": "en",
       "translated": true
     },
@@ -2921,7 +3276,7 @@
       "originalUrl": "https://islam.nu.or.id/syariah/men-of-fajr-shalat-subuh-berjamaah-yang-disaksikan-malaikat-1PsnP",
       "title": "Men of Fajr: Salaat Jumua",
       "description": "There are indeed signs in that for a people who have faith.",
-      "category": "Quran and Haiti",
+      "category": "Could you please provide the Indonesian text you’d like translated into English?",
       "language": "en",
       "translated": true
     },
@@ -2973,7 +3328,7 @@
       "originalUrl": "https://muslimmatters.org/2026/12/04/three-weeks-after-eid-whats-left-of-your-teenagers-ramadan",
       "title": "Three Weeks After Eid, What’s Left Of Your Teenager’s Ramadan?",
       "description": "If you have a teenager at home, you’ve probably watched it happen. A Ramadan that genuinely changed them, and a Shawwal that undid most of it. In Ramadan they surprise you. They’re up for suhoor without being dragged, they pray taraweeh, they read Quran after Fajr, and at some point they tell you, quite seriously, […] The post Three Weeks After Eid, What’s Left Of Your Teenager’s Ramadan? appeared first on MuslimMatters.org . The post Three Weeks After Eid, What’s Left Of Your Teenager’s Ramadan? appeared first on MuslimMatters.org .",
-      "category": "Quran and Haiti",
+      "category": "Could you please provide the Indonesian text you’d like translated into English?",
       "language": "en",
       "translated": false
     },
@@ -3632,7 +3987,7 @@
       "originalUrl": "https://islam.nu.or.id/ilmu-hadits/kebiasaan-rasulullah-setelah-melaksanakan-shalat-subuh-SPam5",
       "title": "The habit of the Prophet after Praying dawn.",
       "description": "And know that the Messenger of Allah (SAW) is (a Messenger) of Allah (i.e. the Prophet Muhammad SAW) among you (Muhammad SAW) till sunrise.",
-      "category": "Quran and Haiti",
+      "category": "Could you please provide the Indonesian text you’d like translated into English?",
       "language": "en",
       "translated": true
     },
@@ -3658,7 +4013,7 @@
       "originalUrl": "https://www.antaranews.com/berita/5897819/tidak-bisa-shalat-jumat-karena-pekerjaan-ini-hukumnya-dalam-islam",
       "title": "Can't pray Friday because of work? This is the law in Islam",
       "description": "Friday prayer is one of the duty of worship for Muslims, particularly Muslim men who have met...",
-      "category": "Quran and Haiti",
+      "category": "Could you please provide the Indonesian text you’d like translated into English?",
       "language": "en",
       "translated": true
     },
@@ -3711,7 +4066,7 @@
       "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-keutamaan-shalat-subuh-berjamaah-XlLQ4",
       "title": "Kupbah Friday: Main Shalatan Subah",
       "description": "It is a great reward.",
-      "category": "Quran and Haiti",
+      "category": "Could you please provide the Indonesian text you’d like translated into English?",
       "language": "en",
       "translated": true
     },

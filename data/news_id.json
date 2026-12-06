@@ -1,22 +1,22 @@
 {
   "status": "partial",
   "outputLanguage": "id",
-  "lastUpdated": "2026-12-06T09:43:46.612689+00:00",
-  "total": 176,
-  "newArticles": 246,
-  "previousArticles": 0,
+  "lastUpdated": "2026-12-06T10:03:48.755888+00:00",
+  "total": 189,
+  "newArticles": 253,
+  "previousArticles": 176,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 1,
-      "translated": 7,
+      "translated": 6,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -51,7 +51,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 2,
+      "filteredFootball": 0,
       "translated": 4,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -95,15 +95,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 7,
+      "filtered": 93,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 7,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -157,10 +157,10 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 1,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -171,7 +171,7 @@
       "raw": 50,
       "accepted": 11,
       "filtered": 39,
-      "filteredFootball": 2,
+      "filteredFootball": 3,
       "translated": 11,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -253,15 +253,58 @@
   "translation": {
     "primaryEngine": "Groq",
     "fallbackEngine": "Argos Translate",
+    "preferredModels": [
+      "llama-3.3-70b-versatile",
+      "qwen/qwen3-32b",
+      "qwen/qwen3.8-27b",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "allam-2-7b",
+      "llama-3.1-8b-instant"
+    ],
+    "unavailableModels": [
+      "llama-3.1-8b-instant",
+      "llama-3.3-70b-versatile",
+      "qwen/qwen3-32b"
+    ],
+    "rateLimitedModels": [
+      "qwen/qwen3.8-27b"
+    ],
     "groqRateLimited": false,
-    "translatedArticles": 80,
-    "cacheEntries": 492
+    "translatedArticles": 81,
+    "cacheEntries": 521
   },
   "images": {
-    "found": 176,
+    "found": 189,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a919c6b06243ff8a",
+      "originalTitle": "Angka korban serangan di Plateau, Nigeria meningkat kepada 62 orang",
+      "originalDescription": "BARKIN LADI (Nigeria): Angka korban akibat serangan terancang terhadap beberapa komuniti di negeri Plateau, tengah Nigeria meningkat kepada 62 orang, termasuk empat anggota keselamatan, menurut pemimpin masyarakat setempat, lapor Anadolu Ajansi.",
+      "originalLanguage": "ms",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://assets.bharian.com.my/images/articles/BHGIRIYAK_BHfield_image_listing_featured_v2.var_1796549487.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T17:31:28+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/afrika/2026/12/1746915/angka-korban-serangan-di-plateau-nigeria-meningkat-kepada-62-orang",
+      "title": "Angka korban serangan di Plateau, Nigeria meningkat kepada 62 orang",
+      "description": "BARKIN LADI (Nigeria): Angka korban akibat serangan terancang terhadap beberapa komuniti di negeri Plateau, tengah Nigeria meningkat kepada 62 orang, termasuk empat anggota keselamatan, menurut pemimpin masyarakat setempat, lapor Anadolu Ajansi.",
+      "category": "Internasional Islam",
+      "language": "ms",
+      "translated": false
+    },
     {
       "id": "b021d52e87fe736f",
       "originalTitle": "20,000 pelajar asnaf Pulau Pinang terima bantuan seragam sekolah RM3j",
@@ -549,6 +592,136 @@
       "translated": false
     },
     {
+      "id": "0d9835ff974e850b",
+      "originalTitle": "General : 20,000 Penang Asnaf Students Get RM3 Mln School Uniform Aid",
+      "originalDescription": "KEPALA BATAS, Dec 6 (Bernama) -- A total of 20,000 students from asnaf families in Penang will receive RM3 million in school uniform assistance for the 2027 academic session under a cashless purchasing scheme organised by Zakat Majlis Agama Islam Negeri Pulau Pinang (MAINPP).",
+      "originalLanguage": "en",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://www.bernama.com/storage/photos/32dd55eeb3619108abc832572ac597466b1526137d5c6-medium",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T09:56:09.279690+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644545",
+      "title": "Umum: 20.000 Mahasiswa Asnaf Penang Dapat Bantuan Seragam Sekolah RM3 Juta",
+      "description": "KEPALA BATAS, 6 Des (Bernama) -- Sebanyak 20.000 siswa dari keluarga asnaf di Penang akan menerima bantuan seragam sekolah senilai RM3 juta untuk sesi akademik 2027 melalui skema pembelian tanpa tunai yang diselenggarakan oleh Zakat Majlis Agama Islam Negeri Pulau Pinang (MAINPP).",
+      "category": "Ekonomi Syariah",
+      "language": "id",
+      "translated": true
+    },
+    {
+      "id": "d1911a709ac5c6f0",
+      "originalTitle": "Menkomdigi Ajak ‘Aisyiyah Jadi Mitra Strategis Lindungi Anak di Ruang Digital",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menteri Komunikasi dan Digital (Menkomdigi), Meutya Hafid mengajak Pimpinan Pusat (PP) ‘Aisyiyah serta kalangan keluarga untuk bersama-sama mendukung implementasi Peraturan Pemerintah (PP) Tunas atau Tumbuh Anak Siap dalam melindungi anak-anak di ruang digital. Ajakan tersebut disampaikan di hadapan para ibu dan peserta Tanwir II ‘Aisyiyah di Dormitory UMY pada (5/12). Meutya menekankan […] The post Menkomdigi Ajak ‘Aisyiyah Jadi Mitra Strategis Lindungi Anak di Ruang Digital appeared first on Muhammadiyah .",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/menkomdigi-ajak-aisyiyah-jadi-mitra-strategis-lindungi-anak-di-ruang-digital.jpeg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:44:50+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/menkomdigi-ajak-aisyiyah-jadi-mitra-strategis-lindungi-anak-di-ruang-digital",
+      "title": "Menkomdigi Ajak ‘Aisyiyah Jadi Mitra Strategis Lindungi Anak di Ruang Digital",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menteri Komunikasi dan Digital (Menkomdigi), Meutya Hafid mengajak Pimpinan Pusat (PP) ‘Aisyiyah serta kalangan keluarga untuk bersama-sama mendukung implementasi Peraturan Pemerintah (PP) Tunas atau Tumbuh Anak Siap dalam melindungi anak-anak di ruang digital. Ajakan tersebut disampaikan di hadapan para ibu dan peserta Tanwir II ‘Aisyiyah di Dormitory UMY pada (5/12). Meutya menekankan […] The post Menkomdigi Ajak ‘Aisyiyah Jadi Mitra Strategis Lindungi Anak di Ruang Digital appeared first on Muhammadiyah .",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "73ae21ba41940b08",
+      "originalTitle": "Delapan Keputusan Tanwir II ‘Aisyiyah, Matangkan Langkah Menuju Muktamar ke-49",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tanwir II ‘Aisyiyah yang berlangsung pada 4–6 Desember 2026 menetapkan delapan keputusan strategis sebagai bagian dari persiapan menuju Muktamar ke-49 ‘Aisyiyah. Salah satu keputusan tersebut adalah pembentukan panitia pemilihan anggota Pimpinan Pusat (PP) ‘Aisyiyah. Delapan keputusan tersebut dibacakan Sekretaris Umum PP ‘Aisyiyah, Tri Hastuti Nur Rochimah, dalam penutupan Tanwir II ‘Aisyiyah di […] The post Delapan Keputusan Tanwir II ‘Aisyiyah, Matangkan Langkah Menuju Muktamar ke-49 appeared first on Muhammadiyah .",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/delapan-keputusan-tanwir-ii-aisyiyah-matangkan-langkah-menuju-muktamar-ke-49.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:41:47+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/delapan-keputusan-tanwir-ii-aisyiyah-matangkan-langkah-menuju-muktamar-ke-49",
+      "title": "Delapan Keputusan Tanwir II ‘Aisyiyah, Matangkan Langkah Menuju Muktamar ke-49",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tanwir II ‘Aisyiyah yang berlangsung pada 4–6 Desember 2026 menetapkan delapan keputusan strategis sebagai bagian dari persiapan menuju Muktamar ke-49 ‘Aisyiyah. Salah satu keputusan tersebut adalah pembentukan panitia pemilihan anggota Pimpinan Pusat (PP) ‘Aisyiyah. Delapan keputusan tersebut dibacakan Sekretaris Umum PP ‘Aisyiyah, Tri Hastuti Nur Rochimah, dalam penutupan Tanwir II ‘Aisyiyah di […] The post Delapan Keputusan Tanwir II ‘Aisyiyah, Matangkan Langkah Menuju Muktamar ke-49 appeared first on Muhammadiyah .",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "a74ba771f9b3bf03",
+      "originalTitle": "Muhammadiyah Jajaki Kolaborasi Sosial dan Kemanusiaan dengan Yayasan Kasih Suria di Sabah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, KINABALU – Pimpinan Pusat (PP) Muhammadiyah menghadiri kegiatan Semarak Kasih Suria Bersama Menyinar Harapan yang diselenggarakan Yayasan Kasih Suriah pada Sabtu (5/12) di Sabah International Convention Centre (SICC), Kinabalu, Sabah. Kehadiran Muhammadiyah dalam kegiatan tersebut menjadi momentum untuk menjajaki kerja sama di bidang pendidikan, kesehatan, sosial, dan dakwah. Delegasi Muhammadiyah dipimpin Ketua PP Muhammadiyah […] The post Muhammadiyah Jajaki Kolaborasi Sosial dan Kemanusiaan dengan Yayasan Kasih Suria di Sabah appeared first on Muhammadiyah .",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-15.48.16.jpeg",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:38:38+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-jajaki-kolaborasi-sosial-dan-kemanusiaan-dengan-yayasan-kasih-suria-di-sabah",
+      "title": "Muhammadiyah Jajaki Kolaborasi Sosial dan Kemanusiaan dengan Yayasan Kasih Suria di Sabah",
+      "description": "MUHAMMADIYAH.OR.ID, KINABALU – Pimpinan Pusat (PP) Muhammadiyah menghadiri kegiatan Semarak Kasih Suria Bersama Menyinar Harapan yang diselenggarakan Yayasan Kasih Suriah pada Sabtu (5/12) di Sabah International Convention Centre (SICC), Kinabalu, Sabah. Kehadiran Muhammadiyah dalam kegiatan tersebut menjadi momentum untuk menjajaki kerja sama di bidang pendidikan, kesehatan, sosial, dan dakwah. Delegasi Muhammadiyah dipimpin Ketua PP Muhammadiyah […] The post Muhammadiyah Jajaki Kolaborasi Sosial dan Kemanusiaan dengan Yayasan Kasih Suria di Sabah appeared first on Muhammadiyah .",
+      "category": "Dakwah dan Ulama",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "2989c4e09b963a51",
+      "originalTitle": "Kawasan lereng Merapi Sleman utara jadi magnet wisata libur Nataru",
+      "originalDescription": "Kawasan lereng Gunung Merapi di sisi utara Kabupaten Sleman, Daerah Istimewa Yogyakarta, menjadi salah satu tujuan ...",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1000372823.jpg",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T09:36:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902371/kawasan-lereng-merapi-sleman-utara-jadi-magnet-wisata-libur-nataru",
+      "title": "Kawasan lereng Merapi Sleman utara jadi magnet wisata libur Nataru",
+      "description": "Kawasan lereng Gunung Merapi di sisi utara Kabupaten Sleman, Daerah Istimewa Yogyakarta, menjadi salah satu tujuan ...",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
       "id": "fe0517fc3f49ba70",
       "originalTitle": "Tutup Tanwir II ‘Aisyiyah, Salmah Orbayinah Dorong Penguatan Gerakan dan Kepemimpinan Perempuan",
       "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) ‘Aisyiyah, Salmah Orbayinah, menegaskan pentingnya memperkuat konsolidasi gerakan, kualitas kepemimpinan, serta dakwah pemberdayaan masyarakat. Ketiga aspek tersebut menjadi langkah strategis untuk menjaga keberlanjutan ‘Aisyiyah sebagai gerakan perempuan Islam berkemajuan. Hal itu disampaikan Salmah dalam sambutan penutupan Tanwir II ‘Aisyiyah, Ahad (6/12), di Yogyakarta. Menurut Salmah, Tanwir II […] The post Tutup Tanwir II ‘Aisyiyah, Salmah Orbayinah Dorong Penguatan Gerakan dan Kepemimpinan Perempuan appeared first on Muhammadiyah .",
@@ -602,11 +775,11 @@
     },
     {
       "id": "140b86517ee5380b",
-      "originalTitle": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year’s total",
-      "originalDescription": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year’s total Submitted by Daniel Tester on Sat, 12/05/2026 - 16:23 Exports surge despite accusations of Israeli war crimes in Gaza and a case accusing Berlin of complicity in genocide at the ICJ Demonstrators attend a pro-Palestinian rally titled United4Palestine in Berlin, 10 October 2026 (Adam Berry/AFP) Off Germany is set to have approved 1 billion euros ($1.08 billion) in arms exports to Israel in 2026 by the end of the year, according to German government statistics. Sales are expected to be five times higher than the previous year, buoyed by a major submarine deal under which Israel will acquire a Dolphin-class vessel capable of carrying nuclear warheads. Other equipment licenced for export includes guns, ammunition, explosive devices, surveillance devices, vehicles, naval vessels and aircraft, according to German government data seen by the Israeli newspaper Haaretz. Germany, Israel’s second-largest arms supplier after the US , is facing accusations of complicity in acts of genocide perpetrated by Israel in Gaza at the International Court of Justice (ICJ), following a case filed by Nicaragua in March 2024. A ruling on Germany’s appeal to dismiss the case is expected in February 2027. Israel has killed over 74,000 Palestinians in Gaza since the Hamas-led attacks in October 2023, and is itself charged with genocide at the ICJ by South Africa, as well as by a UN commission of investigators and major human rights organisations. The new German export figures were disclosed following a formal parliamentary question submitted by Germany’s Die Lienke (The Left) party, which has long expressed solidarity with Palestinians and criticised Israeli conduct in Gaza. Lea Reisner, Die Linke's spokesperson for international affairs, told Haaretz that she considers the continued exports a scandal \"in light of the grave human rights violations and ongoing war crimes in Gaza, particularly given that G",
+      "originalTitle": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
+      "originalDescription": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total Submitted by Daniel Tester on Sat, 12/05/2026 - 16:23 Exports surge despite accusations of Israeli war crimes in Gaza and a case accusing Berlin of complicity in genocide at the ICJ Demonstrators attend a pro-Palestine rally titled United4Palestine in Berlin, 10 October 2026 (Adam Berry/AFP) Off Germany is set to have approved 1 billion euros ($1.08bn) in arms exports to Israel by the end of the year, according to German government statistics. Sales are expected to be five times higher than the previous year, buoyed by a major submarine deal under which Israel will acquire a Dolphin-class vessel capable of carrying nuclear warheads. Other equipment licenced for export includes guns, ammunition, explosive devices, surveillance devices, vehicles, naval vessels and aircraft, according to German government data seen by the Israeli newspaper Haaretz. Germany, Israel's second-largest arms supplier after the United States , is facing accusations of complicity in acts of genocide perpetrated by Israel in Gaza at the International Court of Justice (ICJ), following a case filed by Nicaragua in March 2024. A ruling on Germany's appeal to dismiss the case is expected in February. Israel has killed over 74,000 Palestinians in Gaza since the Hamas-led attacks in October 2023, and is itself charged with genocide at the ICJ by South Africa, as well as by a UN commission of investigators and major human rights organisations. The new German export figures were disclosed following a formal parliamentary question submitted by Germany's Die Linke (The Left) party, which has long expressed solidarity with Palestinians and criticised Israel's actions in Gaza. Lea Reisner, Die Linke's spokesperson for international affairs, told Haaretz that she considers the continued exports a scandal \"in light of the grave human rights violations and ongoing war crimes in Gaza, particularly given that German weap",
       "originalLanguage": "en",
       "translationStatus": "success",
-      "translationEngine": "argos",
+      "translationEngine": "groq:qwen/qwen3.8-27b",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20attend%20a%20pro-Palestinian%20rally%20titled%20United4Palestine%20in%20Berlin%2C%2010%20October%202026%20%28Adam%20Berry%20AFP%29.jpg.jpg?itok=DvJxEfZP",
       "tags": [
         "Palestina"
@@ -620,8 +793,8 @@
       "region": "",
       "publishedAt": "2026-12-06T09:22:11+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/germany-approve-eu1bn-arms-exports-israel",
-      "title": "Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata untuk Israel pada tahun 2026, total lima kali tahun lalu",
-      "description": "Jerman ditetapkan untuk menyetujui $1bn dalam ekspor senjata kepada Israel pada tahun 2026, total 5 kali tahun lalu yang ditetapkan oleh Daniel Temter pada Sat, 12 / 05 / 2026 - 16: 23 Eksport lonjakan meskipun tuduhan kejahatan perang Israel di Gaza dan kasus menuduh Berlin terlibat dalam aksi genosida di ICJ Demonstrtator di Sat, menghadiri demonstrasi pro- Palestina yang berjudul United4ISH di Berlin, 10 Oktober 2026 (Adam Berry / AFP) Jerman telah ditetapkan selama $1 miliar pada tahun tersebut dalam tahun tersebut. Penjualan diharapkan menjadi lima kali lebih tinggi dari tahun sebelumnya, dibintangi oleh sebuah kapal selam besar di mana Israel akan mendapatkan sebuah kapal kelas Dolphin mampu membawa hulu ledak nuklir. Peralatan lainnya terdaftar untuk ekspor termasuk senjata, amunisi, perangkat peledak, alat pengawasan, kendaraan, kapal angkatan laut dan pesawat terbang, menurut data pemerintah Jerman dilihat oleh koran Israel Haaretz. Jerman, pemasok senjata kedua terbesar Israel setelah AS, menghadapi tuduhan keterlibatan dalam tindakan genosida yang dilakukan oleh Israel di Gaza di Pengadilan Internasional (ICJ), berikut kasus yang diajukan oleh Nikaragua pada bulan Maret 2024. Sebuah putusan banding Jerman untuk memberhentikan kasus ini diharapkan pada Februari 2027. Israel telah membunuh lebih dari 74.000 warga Palestina di Gaza sejak serangan Hamas- dipimpin pada Oktober 2023, dan itu sendiri dikenakan genosida di ICJ di Afrika Selatan, juga oleh komisi penyelidikan PBB dan organisasi hak asasi manusia besar. Sosok ekspor Jerman yang baru diungkapkan mengikuti pertanyaan resmi parlemen yang diajukan oleh Partai Die Lienke (The Left), yang telah lama menyatakan solidaritas dengan Palestina dan mengkritik perilaku Israel di Gaza. Lea Reisner, juru bicara Die Linke untuk urusan internasional, mengatakan kepada Haaretz bahwa dia menganggap eksportasi terus-menerus sebuah skandal \"dalam terang-terangan pelanggaran hak asasi manusia makam dan kejahatan perang ",
+      "title": "Jerman Siap Setujui Ekspor Senjata Senilai $1 Miliar ke Israel pada 2026, Lima Kali Lipat dari Total Tahun Lalu",
+      "description": "Jerman diperkirakan akan menyetujui ekspor senjata senilai 1 miliar euro ($1,08 miliar) ke Israel hingga akhir tahun ini, menurut statistik pemerintah Jerman. Penjualan ini diperkirakan akan meningkat lima kali lipat dibandingkan tahun sebelumnya, didorong oleh kesepakatan kapal selam besar di mana Israel akan memperoleh kapal kelas Dolphin yang mampu membawa hulu ledak nuklir. Peralatan lain yang diizinkan untuk diekspor meliputi meriam, amunisi, perangkat peledak, perangkat pengawasan, kendaraan, kapal laut, dan pesawat, menurut data pemerintah Jerman yang dilihat oleh surat kabar Israel Haaretz. Jerman, pemasok senjata terbesar kedua bagi Israel setelah Amerika Serikat, menghadapi tuduhan keterlibatan dalam tindakan genosida yang dilakukan Israel di Gaza di Mahkamah Internasional (ICJ), menyusul kasus yang diajukan oleh Nikaragua pada Maret 2024. Putusan atas banding Jerman untuk membatalkan kasus ini diharapkan pada Februari. Israel telah membunuh lebih dari 74.000 warga Palestina di Gaza sejak serangan yang dipimpin Hamas pada Oktober 2023, dan Israel sendiri didakwa melakukan genosida di ICJ oleh Afrika Selatan, serta oleh komisi penyelidik PBB dan organisasi hak asasi manusia besar. Angka ekspor Jerman baru ini diungkapkan setelah pertanyaan parlemen resmi yang diajukan oleh partai Die Linke (Kiri) Jerman, yang telah lama menyatakan solidaritas dengan warga Palestina dan mengkritik tindakan Israel di Gaza. Lea Reisner, juru bicara urusan internasional Die Linke, mengatakan kepada Haaretz bahwa ia menganggap kelanjutan ekspor tersebut sebagai skandal \"mengingat pelanggaran hak asasi manusia yang serius dan kejahatan perang yang sedang berlangsung di Gaza, terutama mengingat senjata Jerman mungkin telah berkontribusi pada kejahatan-kejahatan ini\". \"Para pelaku akan suatu hari harus mempertanggungjawabkan tindakan mereka di hadapan pengadilan internasional,\" tambahnya. Jerman memberlakukan pembatasan terbatas pada ekspor senjata ke Israel pada Agustus 2025 sebel",
       "category": "Palestina",
       "language": "id",
       "translated": true
@@ -1176,6 +1349,32 @@
       "translated": false
     },
     {
+      "id": "9532c79cdf8c947c",
+      "originalTitle": "Jaksa Perjuangkan Ganti Rugi untuk 83 Korban Daycare Little Aresha Jogja",
+      "originalDescription": "Jaksa Kejari Jogja ajukan banding untuk memperjuangkan restitusi bagi 83 anak korban kekerasan di Daycare Little Aresha setelah putusan hakim dinilai rendah.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/18/ortu-korban-daycare-little-aresha-hadiri-sidang-perdana-selasa-1882026-1787032122682_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T06:21:45+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785572/jaksa-perjuangkan-ganti-rugi-untuk-83-korban-daycare-little-aresha-jogja",
+      "title": "Jaksa Perjuangkan Ganti Rugi untuk 83 Korban Daycare Little Aresha Jogja",
+      "description": "Jaksa Kejari Jogja ajukan banding untuk memperjuangkan restitusi bagi 83 anak korban kekerasan di Daycare Little Aresha setelah putusan hakim dinilai rendah.",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
       "id": "0a80a165cfb11f48",
       "originalTitle": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
       "originalDescription": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
@@ -1304,6 +1503,32 @@
       "category": "Arab Saudi",
       "language": "id",
       "translated": true
+    },
+    {
+      "id": "ff07889606550391",
+      "originalTitle": "2 Korban Tewas Imbas Selasar Pasar Singosari Malang Ambruk",
+      "originalDescription": "Dua korban meninggal akibat ambruknya atap dan beton di Pasar Singosari, Malang. Petugas masih mencari kemungkinan korban lain di lokasi kejadian.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/pasar-singaosari-malang-ambruk-1796530545013_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:08:50+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785509/2-korban-tewas-imbas-selasar-pasar-singosari-malang-ambruk",
+      "title": "2 Korban Tewas Imbas Selasar Pasar Singosari Malang Ambruk",
+      "description": "Dua korban meninggal akibat ambruknya atap dan beton di Pasar Singosari, Malang. Petugas masih mencari kemungkinan korban lain di lokasi kejadian.",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
     },
     {
       "id": "f4c2ce92c495f162",
@@ -1437,6 +1662,58 @@
       "translated": true
     },
     {
+      "id": "03799cba1a2219c7",
+      "originalTitle": "Kapolda Aceh Minta Maaf ke Keluarga Korban Tewas Diduga Kena Tembak Oknum Brimob",
+      "originalDescription": "Bakhtiar (47) tewas diduga akibat ditembak oknum Brimob di Aceh. Kapolda Aceh Irjen Ruddi Setiawan beserta jajaran meminta maaf langsung ke keluarga korban.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/kapolda-aceh-ruddi-setiawan-turut-mengantarkan-jenazah-warga-aceh-timur-yang-diduga-tewas-ditembak-anggota-brimob-dok-polda-ac-1796527719169_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T04:02:57+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785393/kapolda-aceh-minta-maaf-ke-keluarga-korban-tewas-diduga-kena-tembak-oknum-brimob",
+      "title": "Kapolda Aceh Minta Maaf ke Keluarga Korban Tewas Diduga Kena Tembak Oknum Brimob",
+      "description": "Bakhtiar (47) tewas diduga akibat ditembak oknum Brimob di Aceh. Kapolda Aceh Irjen Ruddi Setiawan beserta jajaran meminta maaf langsung ke keluarga korban.",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "b0b96a3d40525fc1",
+      "originalTitle": "Heboh Akun Kemenag Pesibar Diduga Pakai Foto Bintang Porno, ASN Akui Lalai",
+      "originalDescription": "Kemenag Lampung menanggapi unggahan kontroversial akun Kemenag Pesibar menampilkan sosok diduga bintang film porno. ASN mengakui ada kelalaian.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/akun-kemenag-pesisir-barat-posting-foto-artis-film-dewasa-1796460407021_169.jpeg?w=360&q=90",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T03:32:06+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785343/heboh-akun-kemenag-pesibar-diduga-pakai-foto-bintang-porno-asn-akui-lalai",
+      "title": "Heboh Akun Kemenag Pesibar Diduga Pakai Foto Bintang Porno, ASN Akui Lalai",
+      "description": "Kemenag Lampung menanggapi unggahan kontroversial akun Kemenag Pesibar menampilkan sosok diduga bintang film porno. ASN mengakui ada kelalaian.",
+      "category": "Nasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
       "id": "477ba244698b050f",
       "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi yang Mengarah ke Riyadh",
       "originalDescription": "Juru bicara Koalisi Arab Saudi menyatakan pertahanan udara berhasil mencegat dan menghancurkan drone Houthi yang mengarah ke wilayah Riyadh.",
@@ -1510,6 +1787,32 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7rhjjxeul",
       "title": "Kementerian Urusan Islam Sediakan Lebih dari 425 Ribu Kesempatan Relawan",
       "description": "Kementerian Urusan Islam mengumumkan lebih dari 425 ribu peluang relawan dan 2,5 juta partisipan dalam rangka Hari Relawan Sedunia dan Tahun Relawan Internasional 2026.",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "b8b7fca9ae9ff2dc",
+      "originalTitle": "Guntur Romli PDIP soal Sosok Disegani Listyo Sigit: Salah Satunya Jokowi",
+      "originalDescription": "Guntur Romli PDIP menyebut sosok disegani Listyo Sigit dalam kasus makar mungkin Joko Widodo. Jokowi membantah keterlibatannya dalam isu penyadapan.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/20/politisi-pdip-guntur-romli_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T02:05:06+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785255/guntur-romli-pdip-soal-sosok-disegani-listyo-sigit-salah-satunya-jokowi",
+      "title": "Guntur Romli PDIP soal Sosok Disegani Listyo Sigit: Salah Satunya Jokowi",
+      "description": "Guntur Romli PDIP menyebut sosok disegani Listyo Sigit dalam kasus makar mungkin Joko Widodo. Jokowi membantah keterlibatannya dalam isu penyadapan.",
       "category": "Internasional Islam",
       "language": "id",
       "translated": false
@@ -1775,6 +2078,32 @@
       "translated": false
     },
     {
+      "id": "7224fac940e26a1a",
+      "originalTitle": "Sebaran Hoax Tokoh Separatis di Balik Kerusuhan Papua",
+      "originalDescription": "Kerusuhan di Papua dipicu hoax oleh kelompok ekstremis, menyebabkan 62 korban jiwa. Polisi menetapkan tersangka dan mengimbau masyarakat tidak terprovokasi.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/dikawal-tni-warga-wamena-tinggalkan-rumah-imbas-kericuhan-1796272017624_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T23:30:54+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785140/sebaran-hoax-tokoh-separatis-di-balik-kerusuhan-papua",
+      "title": "Sebaran Hoax Tokoh Separatis di Balik Kerusuhan Papua",
+      "description": "Kerusuhan di Papua dipicu hoax oleh kelompok ekstremis, menyebabkan 62 korban jiwa. Polisi menetapkan tersangka dan mengimbau masyarakat tidak terprovokasi.",
+      "category": "Internasional Islam",
+      "language": "id",
+      "translated": false
+    },
+    {
       "id": "24662f244c7cd11e",
       "originalTitle": "Organisasi Pariwisata Arab Kecam Serangan Milisi Houthi di Pelabuhan Farasan",
       "originalDescription": "Organisasi Pariwisata Arab mengecam keras serangan teroris yang dilakukan milisi Houthi terhadap dermaga Pelabuhan Farasan di Arab Saudi.",
@@ -1823,6 +2152,32 @@
       "title": "Tim Penyelamatan Arab Saudi Raih Emas di Kejuaraan Dunia pada Debut Bersejarah",
       "description": "Tim penyelamatan Arab Saudi mencetak sejarah dengan meraih medali emas pada lomba estafet lari cepat 90 meter di Kejuaraan Dunia Penyelamatan di Afrika Selatan.",
       "category": "Arab Saudi",
+      "language": "id",
+      "translated": false
+    },
+    {
+      "id": "d494a0cc8f108a0a",
+      "originalTitle": "Wanita di Medan Bunuh Anak Pacar yang Masih Balita gegara BAB di Celana",
+      "originalDescription": "Adrian mengatakan salah satu motif pelaku tega menganiaya korban karena kesal. Pelaku yang baru saja pulang bekerja, mendapat korban buang air besar di celana.",
+      "originalLanguage": "id",
+      "translationStatus": "success",
+      "translationEngine": "groq:openai/gpt-oss-120b",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/21/ilustrasi-kekerasan-pada-anak_169.jpeg?w=360&q=90",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-05T22:25:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8785119/wanita-di-medan-bunuh-anak-pacar-yang-masih-balita-gegara-bab-di-celana",
+      "title": "Wanita di Medan Bunuh Anak Pacar yang Masih Balita gegara BAB di Celana",
+      "description": "Adrian mengatakan salah satu motif pelaku tega menganiaya korban karena kesal. Pelaku yang baru saja pulang bekerja, mendapat korban buang air besar di celana.",
+      "category": "Internasional Islam",
       "language": "id",
       "translated": false
     },
