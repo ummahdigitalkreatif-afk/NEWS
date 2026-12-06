@@ -40,8 +40,9 @@ jobs:
         run: |
           git config user.name "Kabar Ummah Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/news_id.json
-          git add data/news_en.json
-          git add data/translation_cache.json
-          git diff --cached --quiet || git commit -m "Update Kabar Ummah news"
-          git push
+          git add data/news_id.json data/news_en.json data/translation_cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Kabar Ummah news"
+            git pull --rebase --autostash origin HEAD
+            git push
+          fi
