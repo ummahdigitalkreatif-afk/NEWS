@@ -1,21 +1,21 @@
 {
   "status": "partial",
   "language": "id",
-  "lastUpdated": "2026-12-06T05:20:10.823031+00:00",
-  "total": 249,
-  "newArticles": 108,
+  "lastUpdated": "2026-12-06T07:29:53.650948+00:00",
+  "total": 260,
+  "newArticles": 93,
   "sourcesChecked": 21,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 0,
-      "translated": 3,
+      "translated": 5,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -23,9 +23,9 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 24,
+      "raw": 25,
       "accepted": 0,
-      "filtered": 24,
+      "filtered": 25,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -48,8 +48,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -84,10 +84,10 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 0,
-      "translated": 8,
+      "translated": 9,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -106,15 +106,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 14,
-      "filtered": 36,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Hidayatullah",
@@ -132,8 +132,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -214,15 +214,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 1,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x799d134a1130>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -266,20 +266,70 @@
       "Groq",
       "Argos Translate"
     ],
-    "groqSuccessCalls": 8,
-    "groqLimitHit": false,
-    "argosSuccessCalls": 0,
+    "groqSuccessCalls": 1,
+    "groqLimitHit": true,
+    "argosSuccessCalls": 10,
     "targetLanguage": "id",
-    "translatedArticles": 119,
+    "translatedArticles": 124,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1068
+    "cacheEntries": 1090
   },
   "images": {
-    "found": 249,
+    "found": 260,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "9f3a80b6665ba4e1",
+      "title": "Teknologi kecerdasan buatan (AI) bukan pengganti ulama",
+      "description": "BUKIT MERTAJAM: Pendakwah perlu menguasai teknologi kecerdasan buatan (AI) dan media digital sebagai medium memperkasakan dakwah, namun kemajuan teknologi itu tidak boleh menggantikan peranan ulama dalam membimbing masyarakat.",
+      "originalTitle": "Teknologi kecerdasan buatan (AI) bukan pengganti ulama",
+      "originalDescription": "BUKIT MERTAJAM: Pendakwah perlu menguasai teknologi kecerdasan buatan (AI) dan media digital sebagai medium memperkasakan dakwah, namun kemajuan teknologi itu tidak boleh menggantikan peranan ulama dalam membimbing masyarakat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "id",
+      "image": "https://assets.bharian.com.my/images/articles/BH06AIXGANTIULAMA-O_BHfield_image_listing_featured_v2.var_1796540578.jpg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T15:02:58+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746684/teknologi-kecerdasan-buatan-ai-bukan-pengganti-ulama"
+    },
+    {
+      "id": "594e87c1c2e372ed",
+      "title": "Banjir di Marang pulih, PPS terakhir ditutup",
+      "description": "KUALA TERENGGANU: Keadaan banjir di Marang pulih sepenuhnya apabila pusat pemindahan sementara (PPS) terakhir di Dewan Sivik Wakaf Tapai ditutup jam 9 pagi tadi.",
+      "originalTitle": "Banjir di Marang pulih, PPS terakhir ditutup",
+      "originalDescription": "KUALA TERENGGANU: Keadaan banjir di Marang pulih sepenuhnya apabila pusat pemindahan sementara (PPS) terakhir di Dewan Sivik Wakaf Tapai ditutup jam 9 pagi tadi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "id",
+      "image": "https://assets.bharian.com.my/images/articles/BH6PAPAS_BHfield_image_listing_featured_v2.var_1796538607.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-06T14:28:04+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746633/banjir-di-marang-pulih-pps-terakhir-ditutup"
+    },
     {
       "id": "40655db4e1af5199",
       "title": "Lelaki tumbuk imam selepas solat Asar direman 4 hari",
@@ -329,6 +379,231 @@
       "region": "",
       "publishedAt": "2026-12-06T10:32:03+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1746247/bimbang-banjir-berulang-dua-keluarga-kekal-di-pps"
+    },
+    {
+      "id": "01ceb4e87cc34841",
+      "title": "Pemukim Israel Menargetkan Pekerja Tepi Barat untuk Melumpuhkan Kehidupan Sipil",
+      "description": "Serangan pemukim terhadap pekerja utilitas berdampak pada layanan listrik dan air di Tepi Barat yang diduduki.",
+      "originalTitle": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+      "originalDescription": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Electricity-company-employee-Mujir-Odallah-has-sustained-fractures-and-bruises-following-an-assault-by-settlers-near-Ramallah.-Al-Jazeera-1796535617.jpeg?resize=1920%2C1440",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T07:14:50+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life"
+    },
+    {
+      "id": "f4e5cd451d5b2a5d",
+      "title": "Optimalkan manfaat haji, Kemenhaj minta syarikah pakai bumbu dari RI",
+      "description": "Kementerian Haji dan Umroh (Kemenhaj) mendorong produk lokal masuk dalam rantai pasok penyelenggaraan ibadah haji agar ...",
+      "originalTitle": "Optimalkan manfaat haji, Kemenhaj minta syarikah pakai bumbu dari RI",
+      "originalDescription": "Kementerian Haji dan Umroh (Kemenhaj) mendorong produk lokal masuk dalam rantai pasok penyelenggaraan ibadah haji agar ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1001726945.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T07:04:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902167/optimalkan-manfaat-haji-kemenhaj-minta-syarikah-pakai-bumbu-dari-ri"
+    },
+    {
+      "id": "ada7a364baa4150a",
+      "title": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (2): Tamim Ad-Dari, Teladan dari Palestina",
+      "description": "JAKARTA— Sosok kedua yang mampu mengkhatamkan Alquran dalam satu rakaat setela Utsman bin Affan adalah Tamim ad-Dari. Menurut penjelasan Muhammad Ali Ibad Hamisan dengan judul A’lam Khatamu Alquran fi Rak’atin,...",
+      "originalTitle": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (2): Tamim Ad-Dari, Teladan dari Palestina",
+      "originalDescription": "JAKARTA— Sosok kedua yang mampu mengkhatamkan Alquran dalam satu rakaat setela Utsman bin Affan adalah Tamim ad-Dari. Menurut penjelasan Muhammad Ali Ibad Hamisan dengan judul A’lam Khatamu Alquran fi Rak’atin,...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/053537600-1732673447-830-556.jpg",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T07:00:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tplhrm320/tokohtokoh-yang-khatamkan-alquran-dalam-satu-rakaat-2-tamim-addari-teladan-dari-palestina"
+    },
+    {
+      "id": "4d6e41e90ee4f45c",
+      "title": "Israel mengatakan Komandan Militer Hamas tewas dalam serangan udara Gaza",
+      "description": "Israel mengatakan komandan militer Hamas tewas di Gaza Airstrike Israel pada hari Minggu mengatakan tentara telah membunuh kepala Hamas Al- Qassam Brigades, Nafez Sabs, dalam serangan semalam di Gaza. ACP melaporkan bahwa kantor perdana menteri Israel mengatakan dia berada di belakang serangan terhadap \"warga sipil Israel dan tentara\". Sumber dekat dengan Hamas dikonfirmasi AFP bahwa Sabih telah tewas dalam serangan udara Israel yang menargetkan sebuah apartemen di menara perumahan Al- Quds di Gaza. Sebelumnya, Netanyahu dan menteri pertahanannya mengatakan Sabih adalah komandan Al- Qassam Brigades yang akan dibunuh sejak 7 Oktober 2023 Hamas menyerang Israel.",
+      "originalTitle": "Israel says Hamas military commander killed in Gaza airstrike",
+      "originalDescription": "Israel says Hamas military commander killed in Gaza airstrike Israel on Sunday said the army had killed head of Hamas's Al-Qassam Brigades, Nafez Sabih, in an overnight strike in Gaza. AFP reported that Israeli prime minister's office said he was behind attacks against \"Israeli civilians and soldiers\". Sources close to Hamas confirmed to AFP that Sabih had been killed in an Israeli airstrike that targeted an apartment in the Al-Quds residential tower in Gaza. Earlier, Netanyahu and his defence minister said Sabih is the fifth Al-Qassam Brigades commander to be killed since the 7 October 2023 Hamas attack on Israel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T06:53:46+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-hamas-military-commander-killed-gaza-airstrike"
+    },
+    {
+      "id": "c54fa78d6e023cb5",
+      "title": "Korban tewas dari serangan Israel di apartemen Gaza naik menjadi empat",
+      "description": "Korban tewas dari serangan Israel di apartemen Gaza naik menjadi empat Korban tewas dari serangan udara Israel di sebuah apartemen di Gaza City telah meningkat menjadi empat, sumber medis di rumah sakit al- Shifa telah mengatakan kepada Al Jazeera. Beberapa lainnya terluka dalam pemogokan menargetkan apartemen perumahan di al- Sahaba lingkungan di pusat Gaza City, Wafa dilaporkan. Perdana Menteri Israel Benjamin Netanyahu dan Menteri Pertahanan Israel Katz mengatakan bahwa kepala sayap militer Hamas, Nafez Sabih, menjadi target dalam serangan itu. Tapi tidak jelas apakah dia dibunuh dalam serangan itu.",
+      "originalTitle": "Death toll from Israeli strike on Gaza apartment rises to four",
+      "originalDescription": "Death toll from Israeli strike on Gaza apartment rises to four The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. Several others were wounded in strike targeting a residential apartment in the al-Sahaba neighbourhood in central Gaza City, Wafa reported. Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafez Sabih, was targeted in the strike. But it is not clear whether he was killed in the strike.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T06:37:31+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israeli-strike-gaza-apartment-rises-four"
+    },
+    {
+      "id": "0a80a165cfb11f48",
+      "title": "Israel mengatakan itu membunuh Komandan Hamas Nafez Sabih di serangan Gaza",
+      "description": "Sumber di Rumah Sakit Al- Shifa mengatakan setidaknya empat orang tewas dalam serangan udara pada bangunan perumahan di Gaza City.",
+      "originalTitle": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+      "originalDescription": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T092617Z_533727480_RC2I1PAQ9BV2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796538116.jpg?resize=1920%2C1440",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T06:17:58+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+    },
+    {
+      "id": "f159004d13245bf8",
+      "title": "Netanyahu dan Katz mengatakan Hamas sayap bersenjata kepala Nafiz Sabah menargetkan",
+      "description": "Netanyahu dan Katz mengatakan Hamas kepala sayap bersenjata Nafiz Sabah menargetkan Perdana Menteri Israel Benjamin Netanyahu dan Menteri Pertahanan Israel Katz mengatakan bahwa kepala sayap militer Hamas, Nafiz Sabah, menjadi target dalam serangan militer Israel pada Minggu pagi di Gaza. Dalam pernyataan bersama, mereka bilang Sabah adalah kepala kelima sayap militer Hamas sejak pembunuhan Yahya Sinwar pada tahun 2024. Sebelumnya, militer Israel dan Shin Bet mengklaim bahwa mereka telah menyerang anggota senior Hamas di Gaza, sementara sumber di Rumah Sakit Al- Shifa mengatakan kepada Al Jazeera bahwa tiga orang Palestina tewas dalam serangan terhadap sebuah apartemen.",
+      "originalTitle": "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted",
+      "originalDescription": "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafiz Sabah, was targeted in an Israeli military strike on Sunday morning in Gaza. In a joint statement, they said Sabah is the fifth head of Hamas’s military wing since the assassination of Yahya Sinwar in 2024. Earlier, Israeli military and Shin Bet claimed they have struck a senior Hamas member in Gaza, while a source at al-Shifa Hospital told Al Jazeera that three Palestinians were killed in a strike on an apartment.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-06T06:06:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-and-katz-say-hamas-armed-wing-head-nafiz-sabah-killed"
+    },
+    {
+      "id": "2a76e2e47ca32bf4",
+      "title": "Arif Satria kembali terpilih sebagai Ketua Umum ICMI periode 2026-2031",
+      "description": "Arif Satria kembali terpilih secara aklamasi menjadi Ketua Umum Majelis Pengurus Pusat Ikatan Cendekiawan Muslim ...",
+      "originalTitle": "Arif Satria kembali terpilih sebagai Ketua Umum ICMI periode 2026-2031",
+      "originalDescription": "Arif Satria kembali terpilih secara aklamasi menjadi Ketua Umum Majelis Pengurus Pusat Ikatan Cendekiawan Muslim ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/1000589651.jpg",
+      "category": "Al-Qur'an & Hadis",
+      "tags": [
+        "Al-Qur'an & Hadis"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:31:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902011/arif-satria-kembali-terpilih-sebagai-ketua-umum-icmi-periode-2026-2031"
+    },
+    {
+      "id": "60645f999cc04ea7",
+      "title": "Lebih dari 220.000 pengungsi di Gaza terdampak tiga badai dan banjir",
+      "description": "Sebanyak tiga insiden badai berturut-turut yang melanda Jalur Gaza sejak awal November 2026 memperburuk keadaan lebih ...",
+      "originalTitle": "Lebih dari 220.000 pengungsi di Gaza terdampak tiga badai dan banjir",
+      "originalDescription": "Sebanyak tiga insiden badai berturut-turut yang melanda Jalur Gaza sejak awal November 2026 memperburuk keadaan lebih ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/Gaza-Israel-mematikan-aliran-listrik.jpg",
+      "category": "Palestina & Gaza",
+      "tags": [
+        "Palestina & Gaza"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-06T05:27:46+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5902007/lebih-dari-220000-pengungsi-di-gaza-terdampak-tiga-badai-dan-banjir"
     },
     {
       "id": "d39ce6680b200bd2",
