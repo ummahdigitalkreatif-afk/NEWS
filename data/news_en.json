@@ -1,21 +1,21 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-07T04:35:32.845310+00:00",
-  "total": 199,
-  "newArticles": 242,
+  "lastUpdated": "2026-12-07T06:37:09.331905+00:00",
+  "total": 218,
+  "newArticles": 238,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 0,
-      "translated": 24,
-      "translationPartial": 1,
+      "accepted": 7,
+      "filtered": 18,
+      "filteredFootball": 1,
+      "translated": 25,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 36,
-      "accepted": 2,
-      "filtered": 34,
+      "accepted": 1,
+      "filtered": 35,
       "filteredFootball": 0,
       "translated": 36,
       "translationPartial": 0,
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 13,
-      "filtered": 2,
+      "accepted": 12,
+      "filtered": 3,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
-      "filteredFootball": 1,
+      "accepted": 12,
+      "filtered": 8,
+      "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 34,
-      "filtered": 16,
-      "filteredFootball": 6,
+      "accepted": 32,
+      "filtered": 18,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x75f7e63662d0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 4,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,67 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 115,
+    "translatedArticles": 130,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1257
+    "cacheEntries": 1312
   },
   "images": {
-    "found": 199,
+    "found": 218,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "9b4b06aa6dc01699",
+      "title": "UiTM receives RM2.35 million in zakat wakalah from PLUS",
+      "description": "KUALA LUMPUR: Universiti Teknologi MARA (UiTM) received a zakat wakalah contribution of RM2.35 million from PLUS Malaysia Berhad (PLUS) to help alleviate the financial burden of asnaf students who face constraints in continuing their studies.",
+      "originalTitle": "UiTM terima RM2.35 juta wakalah zakat daripada PLUS",
+      "originalDescription": "KUALA LUMPUR: Universiti Teknologi MARA (UiTM) menerima sumbangan wakalah zakat berjumlah RM2.35 juta daripada PLUS Malaysia Berhad (PLUS) bagi membantu meringankan beban kewangan mahasiswa asnaf yang berdepan kekangan untuk meneruskan pengajian.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bhwakalah-o_BHfield_image_listing_featured_v2.var_1796621863.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:37:44+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748148/uitm-terima-rm235-juta-wakalah-zakat-daripada-plus"
+    },
+    {
+      "id": "a1548652637ae003",
+      "title": "Teenager fulfilled mother’s trust to manage charity contributions before dying in accident",
+      "description": "KOTA TINGGI: An 18-year-old youth managed to fulfill his mother’s trust, who was performing Umrah, by preparing an infak meal to be given in charity to the mosque before he died in a road accident last night.",
+      "originalTitle": "Remaja sempat tunaikan amanah ibu uruskan infak sebelum maut nahas",
+      "originalDescription": "KOTA TINGGI: Seorang pemuda berusia 18 tahun sempat menunaikan amanah ibunya yang sedang mengerjakan umrah dengan menyediakan juadah infak untuk disedekahkan ke masjid sebelum maut dalam kemalangan jalan raya, semalam.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHMANAKANA-O_BHfield_image_listing_featured_v2.var_1796620366.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Mosques and Civilization"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:12:47+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748090/remaja-sempat-tunaikan-amanah-ibu-uruskan-infak-sebelum-maut-nahas"
+    },
     {
       "id": "efcb52af8b498c7e",
       "title": "Two years to save RM15,000 to retain Hajj queue position",
@@ -486,6 +537,410 @@
       "region": "",
       "publishedAt": "2026-12-07T08:42:09+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747582/persidangan-dewan-negara-dijangka-tumpu-isu-penguatkuasaan-cca-2025"
+    },
+    {
+      "id": "3e1ba1ec0c6afaed",
+      "title": "Meeting with the Saudi Arabian Minister of Investment, BSI Strengthens Investment Commitment and Business Expansion",
+      "description": "Jakarta (ANTARA) – PT Bank Syariah Indonesia (Persero) Tbk (BSI) has reaffirmed its long-term investment commitment in ...",
+      "originalTitle": "Bertemu Menteri Investasi Arab Saudi, BSI Perkuat Komitmen Investasi dan Ekspansi Bisnis",
+      "originalDescription": "Jakarta (ANTARA) – PT Bank Syariah Indonesia (Persero) Tbk (BSI) mempertegas komitmen investasi jangka panjang di ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/BSI-bertemu-Menteri-Investasi-Arab.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics",
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T06:32:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5903547/bertemu-menteri-investasi-arab-saudi-bsi-perkuat-komitmen-investasi-dan-ekspansi-bisnis"
+    },
+    {
+      "id": "2fe9b025184f03bc",
+      "title": "Houthis report 15 killed in Saudi attack",
+      "description": "The Houthi group in Yemen declared on Sunday (December 6) that the airstrikes and other military attacks by ...",
+      "originalTitle": "Houthi laporkan 15 orang tewas akibat serangan Saudi",
+      "originalDescription": "Kelompok Houthi di Yaman pada Minggu (6/12) menyatakan bahwa serangan udara serta serangan militer lainnya oleh ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/CjkinzN000005_20261207_CBMFN0A001.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T06:26:39+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5903539/houthi-laporkan-15-orang-tewas-akibat-serangan-saudi"
+    },
+    {
+      "id": "9dac5c0ec2acfc74",
+      "title": "Warning of Moderate Rain and Strong Winds in Several Areas of Jazan",
+      "description": "The Saudi Arabia National Meteorology Center issued a warning for moderate rain and strong winds in Jazan, including Jazan City and several districts, until 8:00 p.m.",
+      "originalTitle": "Peringatan Hujan Sedang dan Angin Kencang di Sejumlah Wilayah Jazan",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi mengeluarkan peringatan hujan sedang dan angin kencang di Jazan, termasuk Kota Jazan dan sejumlah kabupaten hingga pukul delapan malam.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796622071298-qWkQgiEa.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T06:13:04+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kj5hns9wm"
+    },
+    {
+      "id": "cedfbf566f213d1d",
+      "title": "Chechen President Ramzan Kadyrov Leaves Medina After Visiting the Prophet's Mosque",
+      "description": "Chechen President Ramzan Kadyrov left Madinah after visiting the Prophet’s Mosque and being greeted by several local officials.",
+      "originalTitle": "Presiden Chechnya Ramzan Kadyrov Tinggalkan Madinah Usai Kunjungi Masjid Nabawi",
+      "originalDescription": "Presiden Chechnya Ramzan Kadyrov meninggalkan Madinah setelah berkunjung ke Masjid Nabawi dan disambut sejumlah pejabat setempat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796621949497-1xRQb8BV.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:55:03+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9zeg4kkew"
+    },
+    {
+      "id": "e3919ffd5da43c75",
+      "title": "Rumah Zakat Distributes Logistics Aid and Psychosocial Support to Survivors of the Unrest in Papua",
+      "description": "JAYAPURA – The unrest that has occurred in several regions of Papua since early December 2026 has impacted the lives of the community. Thousands of residents have been forced to leave their homes to seek shelter,...",
+      "originalTitle": "Rumah Zakat Salurkan Bantuan Logistik dan Pendampingan Psikososial bagi Penyintas Kerusuhan di Papua",
+      "originalDescription": "JAYAPURA – Situasi kerusuhan yang terjadi di sejumlah wilayah Papua sejak awal Desember 2026 telah berdampak terhadap kehidupan masyarakat. Ribuan warga terpaksa meninggalkan tempat tinggal mereka untuk mencari perlindungan,...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207124555-549.png",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:46:05+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpnuot490/rumah-zakat-salurkan-bantuan-logistik-dan-pendampingan-psikososial-bagi-penyintas-kerusuhan-di-papua"
+    },
+    {
+      "id": "555514bd1578fb74",
+      "title": "Ministry of Religious Affairs: Umrah Fund Escrow Account Valid Until 2027",
+      "description": "JAKARTA — The Indonesian Ministry of Hajj and Umrah (Kemenhaj) targets the implementation of an \"escrow account\" system, or a holding account for umrah pilgrims' funds, starting in 2027. Currently, the government is still refining the technical mechanisms of the policy...",
+      "originalTitle": "Kemenhaj: Rekening Penampungan Dana Umrah Berlaku 2027",
+      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) RI menargetkan penerapan sistem \"escrow account\" atau rekening penampungan dana jamaah umrah mulai 2027. Saat ini, pemerintah masih mematangkan mekanisme teknis kebijakan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/087853400-1715587388-830-556.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:45:35+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpnunz483/kemenhaj-rekening-penampungan-dana-umrah-berlaku-2027"
+    },
+    {
+      "id": "898b683cc940e23b",
+      "title": "Papua Governor ensures that the needs of displacement victims of the riots are met",
+      "description": "Papua Governor Matius D. Fakhiri assured that the regional government (local government) would meet the basic needs of displaced residents...",
+      "originalTitle": "Gubernur Papua pastikan kebutuhan pengungsi korban kerusuhan terpenuhi",
+      "originalDescription": "Gubernur Papua Matius D. Fakhiri memastikan pemerintah daerah (pemda) memenuhi kebutuhan dasar warga yang mengungsi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1002500640.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:41:48+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5903415/gubernur-papua-pastikan-kebutuhan-pengungsi-korban-kerusuhan-terpenuhi"
+    },
+    {
+      "id": "6642ae121a5eb9f8",
+      "title": "Palestinian territories top UN’s $37 billion aid appeal for 2027",
+      "description": "Palestinian territories top UN’s $37 billion aid appeal for 2027 The United Nations on Monday appealed for $37 billion to deliver vital aid next year to 148 million people, with the occupied Palestinian territories accounting for the largest share at $4.6 billion, followed by $3.3 billion requested for Sudan, $2.9 billion for Syria and $2.7 billion for Ukraine. Another $2.7 billion is being requested for a plan focused on the resilience and return of Syrian refugees. With brutal conflicts spiralling in places like Gaza, Sudan and Ukraine, an Ebola epidemic raging in Africa and climate and extreme weather disasters taking an ever-heavier toll, the UN stressed that aid remained \"a lifeline\" for millions. Some 234 million people globally currently need some form of emergency assistance, the UN humanitarian agency estimated. Its plan for 2027 meanwhile aims to provide aid only to the 148 million in the most dire need. That marks an increase of 13 million from this year, but will still leave tens of millions of people in need without assistance, it acknowledged. The UN has also hiked its ask for 2027 by $4 billion, driven by ever-growing needs and the rising cost of aid, it said. The world body's appeal for 2026 meanwhile remains just 45-percent funded, and 31 million people it had aimed to provide aid to this year have been left unassisted. \"The last two years have been dominated by funding cuts, insecurity, crippling restrictions on humanitarian access and rising costs, and the consequences have been tragic for millions of people,\" UN aid chief Tom Fletcher said in the statement. Report by AFP The largest UN funding appeal for 2027 concerns aid in the occupied Palestinian territories, at $4.6 billion. (AFP)",
+      "originalTitle": "Palestinian territories top UN’s $37 billion aid appeal for 2027",
+      "originalDescription": "Palestinian territories top UN’s $37 billion aid appeal for 2027 The United Nations on Monday appealed for $37 billion to deliver vital aid next year to 148 million people, with the occupied Palestinian territories accounting for the largest share at $4.6 billion, followed by $3.3 billion requested for Sudan, $2.9 billion for Syria and $2.7 billion for Ukraine. Another $2.7 billion is being requested for a plan focused on the resilience and return of Syrian refugees. With brutal conflicts spiralling in places like Gaza, Sudan and Ukraine, an Ebola epidemic raging in Africa and climate and extreme weather disasters taking an ever-heavier toll, the UN stressed that aid remained \"a lifeline\" for millions. Some 234 million people globally currently need some form of emergency assistance, the UN humanitarian agency estimated. Its plan for 2027 meanwhile aims to provide aid only to the 148 million in the most dire need. That marks an increase of 13 million from this year, but will still leave tens of millions of people in need without assistance, it acknowledged. The UN has also hiked its ask for 2027 by $4 billion, driven by ever-growing needs and the rising cost of aid, it said. The world body's appeal for 2026 meanwhile remains just 45-percent funded, and 31 million people it had aimed to provide aid to this year have been left unassisted. \"The last two years have been dominated by funding cuts, insecurity, crippling restrictions on humanitarian access and rising costs, and the consequences have been tragic for millions of people,\" UN aid chief Tom Fletcher said in the statement. Report by AFP The largest UN funding appeal for 2027 concerns aid in the occupied Palestinian territories, at $4.6 billion. (AFP)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/gaza-children-deir-balah-2026-11-09-reuters.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T05:35:29+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-territories-top-uns-37-billion-aid-appeal-2027"
+    },
+    {
+      "id": "ab5d68783cbccba8",
+      "title": "Deputy Minister of Creative Economy: Female esports athletes prove gender stereotypes wrong",
+      "description": "Deputy Minister of Creative Economy Irene Umar assessed the achievements of Indonesian female esports athletes in ...",
+      "originalTitle": "Wamen Ekraf: Atlet esports perempuan buktikan stigma gender keliru",
+      "originalDescription": "Wakil Menteri Ekonomi Kreatif Irene Umar menilai prestasi atlet olahraga elektronik (esports) perempuan Indonesia di ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/UNI07586.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:34:28+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5903403/wamen-ekraf-atlet-esports-perempuan-buktikan-stigma-gender-keliru"
+    },
+    {
+      "id": "440ca6e0c4865ea2",
+      "title": "Monday's Weather: Thunderstorms and Dusty Winds in Several Regions",
+      "description": "The National Meteorological Center forecast thunderstorms, strong winds, and potential fog in various regions of Saudi Arabia on Monday.",
+      "originalTitle": "Cuaca Senin: Hujan Petir dan Angin Berdebu di Sejumlah Wilayah",
+      "originalDescription": "Pusat Meteorologi Nasional memprediksi hujan petir, angin kencang, dan potensi kabut di berbagai wilayah Arab Saudi pada Senin ini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796619655278-lrXAQ3nt.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:21:31+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/s3cke15iw"
+    },
+    {
+      "id": "c4ad217df7b14b51",
+      "title": "The body of a young man from Ngawi, a victim of the riots in Papua, has been buried.",
+      "description": "The body of Rahmat Satria Nur Sabila (24), a young man from Ngawi Regency, East Java, who was a victim of the Wamena riots, ...",
+      "originalTitle": "Jenazah pemuda asal Ngawi korban kerusuhan di Papua dimakamkan",
+      "originalDescription": "Jenazah Rahmat Satria Nur Sabila (24), pemuda asal Kabupaten Ngawi, Jawa Timur yang menjadi korban kerusuhan Wamena, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/Korban-kerusuhan-di-Jayapura-dimakamkan-di-Pati-031226-ND-8.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:19:59+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5903359/jenazah-pemuda-asal-ngawi-korban-kerusuhan-di-papua-dimakamkan"
+    },
+    {
+      "id": "18688b8d1c998f1c",
+      "title": "Canada condemns Houthi attack on Riyadh, urges protection of civilians",
+      "description": "Canada condemns Houthi attack on Riyadh, urges protection of civilians Canada has condemned the latest Houthi attack on Riyadh and urged all parties to ensure protection of civilians and civilian infrastructure. In social media posts, Global Affairs Canada said that Canada strongly condemns the \"Houthis’ latest attack that targeted civilian infrastructure and financial sector buildings in Riyadh, Saudi Arabia\". \"These reckless actions endanger civilians and threaten regional security and stability,\" it added.",
+      "originalTitle": "Canada condemns Houthi attack on Riyadh, urges protection of civilians",
+      "originalDescription": "Canada condemns Houthi attack on Riyadh, urges protection of civilians Canada has condemned the latest Houthi attack on Riyadh and urged all parties to ensure protection of civilians and civilian infrastructure. In social media posts, Global Affairs Canada said that Canada strongly condemns the \"Houthis’ latest attack that targeted civilian infrastructure and financial sector buildings in Riyadh, Saudi Arabia\". \"These reckless actions endanger civilians and threaten regional security and stability,\" it added.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Gadi%20Eisenkot%20gives%20a%20thumbs%20up%20following%20the%20exit%20polls%20at%20his%20party%20headquarters%2C%20on%20the%20evening%20of%20Israel%27s%20national%20election%2C%20in%20Tel%20Aviv%2C%20Israel%20October%2028%2C%202026.%20REUTERS.JPG",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T05:08:57+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/canada-condemns-houthi-attack-riyadh-urges-protection-civilians"
+    },
+    {
+      "id": "2e6d87126fcac633",
+      "title": "Resident Arrested for Violating Grass-Cutting Ban in King Abdulaziz National Park",
+      "description": "Saudi Arabia's Environmental Security Forces apprehended a resident who was herding 20 camels in a prohibited area of the King Abdulaziz National Park.",
+      "originalTitle": "Warga Ditangkap karena Melanggar Larangan Merumput di Cagar Alam Raja Abdulaziz",
+      "originalDescription": "Pasukan Keamanan Lingkungan Arab Saudi menangkap seorang warga yang menggembalakan 20 ekor unta di area terlarang Cagar Alam Raja Abdulaziz.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796595183837-o7ttX5Mu.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:51:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gpuif1fop"
+    },
+    {
+      "id": "14d7251446575cd5",
+      "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+      "description": "Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
+      "originalTitle": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+      "originalDescription": "Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26320680890927-1796608286_8b256b-1796609551.jpg?resize=1200%2C630&quality=80",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T04:47:15+00:00",
+      "originalUrl": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"
+    },
+    {
+      "id": "edcd64a181509161",
+      "title": "Expanding Da'wah and Cross-Border Goodness Movements, LAZISMU Australia Officially Launched",
+      "description": "MUHAMMADIYAH.OR.ID, AUSTRALIA – The echoes of the 114th Muhammadiyah Anniversary were felt and celebrated in various countries. One of them is the Special Branch Executive Board of Muhammadiyah (PCIM) Australia, which held the commemoration of the 114th Muhammadiyah Anniversary at Brunswick Town Hall, Melbourne, Australia. The series of agendas, which carried the spirit of collaboration and empowerment, represents a step by Muhammadiyah together with PCIM Australia in developing the fields of education, health, […] The post Expanding Da'wah and Goodness Movements Across Borders, LAZISMU Australia Officially Launched appeared first on Muhammadiyah.",
+      "originalTitle": "Perluas Dakwah dan Gerakan Kebaikan Lintas Negara, LAZISMU Australia Resmi Diluncurkan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, AUSTRALIA – Gema Milad ke-114 Muhammadiyah turut dirasakan dan dimeriahkan di berbagai negara. Satu diantaranya adalah Pimpinan Cabang Istimewa Muhammadiyah (PCIM) Australia yang menyelenggarakan peringatan Milad ke-114 Muhammadiyah di Brunswick Town Hall, Melbourne, Australia. Rangkaian agenda yang mengusung semangat kolaborasi dan pemberdayaan ini merupakan langkah Muhammadiyah bersama PCIM Australia dalam pengembangan bidang pendidikan, kesehatan, […] The post Perluas Dakwah dan Gerakan Kebaikan Lintas Negara, LAZISMU Australia Resmi Diluncurkan appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/perluas-dakwah-dan-gerakan-kebaikan-lintas-negara-lazismu-australia-resmi-diluncurkan.jpeg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:42:42+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/perluas-dakwah-dan-gerakan-kebaikan-lintas-negara-lazismu-australia-resmi-diluncurkan"
+    },
+    {
+      "id": "1683843f0780b06f",
+      "title": "From Padang to Makassar: The Footprints of Buya Hamka’s Da’wah in the Growth of Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, SINJAI – Muhammadiyah was indeed born in Yogyakarta, then expanded in Padang, and grew large in Makassar through one of its key actors, namely Buya Haji Abdul Malik Karim Amrullah (Hamka). This brief history was revealed by the Chairman of the Central Executive Board (PP) of Muhammadiyah, Dr. Agus Taufiqurrahman, on Sunday (6/12) at the 114th Anniversary Reception of Muhammadiyah held by the South Sulawesi Regional Executive Board (PWM) in Sinjai. […] The post From Padang to Makassar, The Footprints of Buya Hamka’s Da’wah in Growing Muhammadiyah appeared first on Muhammadiyah.",
+      "originalTitle": "Dari Padang ke Makassar, Jejak Dakwah Buya Hamka Membesarkan Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, SINJAI – Muhammadiyah memang lahir di Yogyakarta, kemudian berkembang di Padang, dan besar di Makassar oleh salah aktornya yakni Buya Haji Abdul Malik Karim Amrullah (Hamka). Sejarah singkat itu diungkap oleh Ketua Pimpinan Pusat (PP) Muhammadiyah, dr. Agus Taufiqurrahman pada Ahad (6/12) dalam Resepsi Milad ke-114 Muhammadiyah yang diselenggarakan PWM Sulawesi Selatan di Sinjai. […] The post Dari Padang ke Makassar, Jejak Dakwah Buya Hamka Membesarkan Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/02/hamka.png",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars",
+        "Hajj and Umrah"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:38:15+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/dari-padang-ke-makassar-jejak-dakwah-buya-hamka-membesarkan-muhammadiyah"
     },
     {
       "id": "2747523e2517e877",
@@ -1165,6 +1620,31 @@
       "region": "",
       "publishedAt": "2026-12-07T00:00:59+00:00",
       "originalUrl": "https://www.nu.or.id/nasional/cak-fu-tekankan-pentingnya-fikih-disabilitas-yMVir"
+    },
+    {
+      "id": "b61ed185b1ab610a",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "description": "US military says the fighter jet was shot down due to 'incorrect targeting' by another American aircraft.",
+      "originalTitle": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "originalDescription": "US military says the fighter jet was shot down due to 'incorrect targeting' by another American aircraft.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
     },
     {
       "id": "c04278f6b8d53976",
@@ -4034,9 +4514,9 @@
     {
       "id": "dced304064ee36b7",
       "title": "Dahnil explain the reason Officer Haji's training was performed by Semi Military",
-      "description": "JAKARTA - the Ministry of Haji and Urah Ri are performing an Offline Dictionary for the candidates of Haji (PPH) 1448 H / 2027 at Haji Hut Gede, East Jakarta. Training has...",
+      "description": "JAKARTA -- The Ministry of Hajj and Umrah of the Republic of Indonesia is conducting an offline training for prospective Hajj Service Organizers (PPIH) 1448 H/2027 at the Pondok Gede Hajj Dormitory, East Jakarta. The training has...",
       "originalTitle": "Dahnil Jelaskan Alasan Pelatihan Petugas Haji Dilakukan Semi Militer",
-      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah RI sedang menggelar Diklat Offline bagi para calon Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 di Asrama Haji Pondok Gede, Jakarta Timur. Pelatihan telah...",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah RI sedang menggelar Diklat Offline bagi para calon Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 di Asrama Haji Pondok Gede, Jakarta Timur. Pelatihan telah...",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "id",
