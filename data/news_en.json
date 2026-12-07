@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-07T09:00:36.568640+00:00",
-  "total": 238,
-  "newArticles": 233,
+  "lastUpdated": "2026-12-07T10:36:33.547634+00:00",
+  "total": 263,
+  "newArticles": 217,
   "sourcesChecked": 20,
   "sourcesSucceeded": 17,
   "sourcesFailed": 3,
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 5,
       "filtered": 20,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 33,
+      "raw": 34,
       "accepted": 1,
-      "filtered": 32,
+      "filtered": 33,
       "filteredFootball": 0,
-      "translated": 33,
+      "translated": 34,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 1,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 12,
-      "filtered": 8,
+      "accepted": 15,
+      "filtered": 5,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -117,22 +117,22 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 31,
-      "filtered": 19,
+      "accepted": 27,
+      "filtered": 23,
       "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7db72b6e1070>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 12,
+      "filtered": 38,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,266 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 145,
+    "translatedArticles": 164,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1376
+    "cacheEntries": 1467
   },
   "images": {
-    "found": 238,
+    "found": 263,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "1703375d1b0b2d8f",
+      "title": "Alya Iman could not bear to look at her own face on the screen",
+      "description": "KUALA LUMPUR: Uncontrollable weight fluctuations that affected her on-screen appearance have caused actress Alya Iman to feel stressed, especially when she saw herself looking heavier in her latest drama series.",
+      "originalTitle": "Alya Iman tak sanggup tatap wajah sendiri di layar",
+      "originalDescription": "KUALA LUMPUR: Perubahan berat badan yang sukar dikawal hingga menjejaskan penampilan di layar kaca membuatkan pelakon, Alya Iman berasa tertekan, apatah lagi apabila melihat dirinya kelihatan lebih berisi dalam drama lakonan terbaharu.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/AlyawajahONL_BHfield_image_listing_featured_v2.var_1796638769.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T18:19:30+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1748671/alya-iman-tak-sanggup-tatap-wajah-sendiri-di-layar"
+    },
+    {
+      "id": "e5774458e55b4f33",
+      "title": "Holding two positions does not render the charges against Muhyiddin defective or confusing – TPR",
+      "description": "KUALA LUMPUR: The prosecution argued in the High Court here today that Tan Sri Muhyiddin Yassin’s dual positions as Prime Minister and President of BERSATU in the three charges of abuse of power involving RM25.3 million related to the Jana Wibawa project do not render the charges defective or misleading.",
+      "originalTitle": "Dua jawatan disandang tak menjadikan pertuduhan terhadap Muhyiddin cacat atau mengelirukan - TPR",
+      "originalDescription": "KUALA LUMPUR: Pihak pendakwaan berhujah di Mahkamah Tinggi, di sini hari ini, bahawa dua jawatan Tan Sri Muhyiddin Yassin iaitu sebagai Perdana Menteri dan Presiden BERSATU dalam tiga pertuduhan salah guna kuasa membabitkan nilai RM25.3 juta berkaitan projek Jana Wibawa, tidak menjadikan pertuduhan itu cacat atau mengelirukan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH7MUDIN_BHfield_image_listing_featured_v2.var_1796637993.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T18:06:34+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748662/dua-jawatan-disandang-tak-menjadikan-pertuduhan-terhadap-muhyiddin"
+    },
+    {
+      "id": "0295af885380eba0",
+      "title": "Malaysia explores halal industry and TVET cooperation with Georgia and Macedonia",
+      "description": "DOHA: Malaysia is exploring opportunities for cooperation and new developments through bilateral meetings with North Macedonia and Georgia, particularly in the halal industry and Technical and Vocational Education and Training (TVET).",
+      "originalTitle": "Malaysia teroka kerjasama industri halal, TVET dengan Georgia, Macedonia",
+      "originalDescription": "DOHA: Malaysia meneroka peluang kerjasama serta kemajuan baharu menerusi pertemuan dua hala dengan Macedonia dan Georgia, khususnya dalam industri halal dan Pendidikan Latihan Teknikal dan Vokasional (TVET).",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH7ZAHIDHALAL-O_BHfield_image_listing_featured_v2.var_1796636716.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:45:17+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748646/malaysia-teroka-kerjasama-industri-halal-tvet-dengan-georgia"
+    },
+    {
+      "id": "6472da43ac85b4dc",
+      "title": "2,479 religious education teachers and Quran teachers in Penang received a token of appreciation",
+      "description": "BUTTERWORTH: A total of 2,479 religious teachers and Quran teachers in Penang received goodwill payments of RM1,000 and RM800 respectively, involving a total amount of RM2.048 million, in recognition of their contributions and roles.",
+      "originalTitle": "2,479 guru agama, guru al-Quran di Pulau Pinang terima sagu hati",
+      "originalDescription": "BUTTERWORTH: Seramai 2,479 guru agama dan guru al-Quran di Pulau Pinang menerima sagu hati masing-masing RM1,000 dan RM800, membabitkan jumlah keseluruhan RM2.048 juta bagi menghargai sumbangan dan peranan golongan itu.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH7SAGUHATI-O_BHfield_image_listing_featured_v2.var_1796636200.jpg",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:36:42+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748642/2479-guru-agama-guru-al-quran-di-pulau-pinang-terima-sagu-hati"
+    },
+    {
+      "id": "18409f00f2ec1f47",
+      "title": "Immigration raids illegal migrant 'colony' in Skudai, 59 detained",
+      "description": "JOHOR BAHRU: A total of 59 foreigners were detained during an enforcement operation by the Johor Immigration Department at several shophouse units in the Skudai area here yesterday.",
+      "originalTitle": "Imigresen gempur 'koloni' pendatang haram di Skudai, 59 ditahan",
+      "originalDescription": "JOHOR BAHRU: Seramai 59 warga asing ditahan dalam operasi penguatkuasaan Jabatan Imigresen Johor di beberapa unit rumah kedai sekitar Skudai, di sini, semalam.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHGOPO_BHfield_image_listing_featured_v2.var_1796635873.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:31:13+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748595/imigresen-gempur-koloni-pendatang-haram-di-skudai-59-ditahan"
+    },
+    {
+      "id": "ed3e48d7213ef133",
+      "title": "Drug smuggling syndicate: MACC sends investigators to TUDM Subang Air Base",
+      "description": "SUBANG: The Malaysian Anti-Corruption Commission (MACC) sent investigators to Subang Air Base last Thursday to examine governance and integrity aspects concerning a drug smuggling syndicate suspected of misusing Royal Malaysian Air Force (RMAF) assets for illicit activities.",
+      "originalTitle": "Sindiket seludup dadah: SPRM hantar pegawai penyiasat ke Pangkalan Udara TUDM Subang",
+      "originalDescription": "SUBANG: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menghantar pegawai penyiasat ke Pangkalan Udara Subang, Khamis lalu, bagi meneliti aspek tadbir urus dan integriti berhubung sindiket penyeludupan dadah yang dipercayai menyalahgunakan aset Tentera Udara Diraja Malaysia (TUDM) untuk kegiatan haram.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH7SPRMSIASAT-O_BHfield_image_listing_featured_v2.var_1796635490.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:24:51+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748589/sindiket-seludup-dadah-sprm-hantar-pegawai-penyiasat-ke-pangkalan-udara"
+    },
+    {
+      "id": "79fd0e5b5dff838b",
+      "title": "\"Her husband ate extra asam pedas daging (sour-spicy meat dish), and it turned out to be his last meal.\"",
+      "description": "JASIN: It never crossed the mind of Kamariah Mohd Dali, 45, that the sour-spicy meat dish she cooked last Friday night would become the final meal for her beloved husband.",
+      "originalTitle": "'Suami makan asam pedas daging sampai bertambah, rupanya itu hidangan terakhir'",
+      "originalDescription": "JASIN: Tidak pernah terlintas di fikiran Kamariah Mohd Dali, 45, bahawa asam pedas daging dimasaknya pada malam Jumaat lalu menjadi hidangan terakhir buat suami tercinta.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHAKIR_BHfield_image_listing_featured_v2.var_1796635217.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:20:18+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748586/suami-makan-asam-pedas-daging-sampai-bertambah-rupanya-itu-hidangan"
+    },
+    {
+      "id": "b240ae0bca6bc72a",
+      "title": "Offering sexual services on Michat, 'Sofea' jailed for one month, fined RM4,000",
+      "description": "KUALA TERENGGANU: A man using the MiChat account name ‘Sofea’ was sentenced to one month in prison and fined RM4,000 by the Syariah High Court here today, after being found guilty of encouraging sin.",
+      "originalTitle": "Tawar khidmat seks di Michat, 'Sofea' dipenjara sebulan, denda RM4,000",
+      "originalDescription": "KUALA TERENGGANU: Seorang lelaki yang menggunakan nama akaun MiChat ‘Sofea’ dijatuhi hukuman penjara sebulan dan denda RM4,000 oleh Mahkamah Tinggi Syariah, di sini, hari ini, selepas didapati bersalah menggalakkan maksiat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH7MICHAT_BHfield_image_listing_featured_v2.var_1796634531.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:06:49+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748574/tawar-khidmat-seks-di-michat-sofea-dipenjara-sebulan-denda-rm4000"
+    },
+    {
+      "id": "d06c9e7b12f957ed",
+      "title": "US$76 million returned; BERSAMA questions why the government has reconciled with an INTERPOL fugitive?",
+      "description": "KUALA LUMPUR: The Malaysia United Front (BERSAMA) questioned the decision of the authorities and the government regarding the handling of assets worth US$76 million (RM317.04 million) linked to a Chinese national wanted by INTERPOL for alleged involvement in an illegal online gambling syndicate in Cambodia and the Philippines.",
+      "originalTitle": "AS$76 juta dipulangkan, BERSAMA persoal mengapa kerajaan berdamai dengan buruan INTERPOL?",
+      "originalDescription": "KUALA LUMPUR: Parti Bersama Malaysia (BERSAMA) mempersoal keputusan pihak berkuasa dan kerajaan berhubung pengendalian aset bernilai AS$76 juta (RM317.04 juta) yang dikaitkan dengan seorang warga China yang diburu INTERPOL kerana dikatakan terbabit sindiket perjudian haram dalam talian di Kemboja dan Filipina.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHBERSAMAK_BHfield_image_listing_featured_v2.var_1796633969.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T16:58:46+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748538/as76-juta-dipulangkan-bersama-persoal-mengapa-kerajaan-berdamai"
+    },
+    {
+      "id": "0d7a22e8346e4a0f",
+      "title": "JDT in action at Larkin Stadium for the remaining ACC match.",
+      "description": "JOHOR BAHRU: Johor Darul Ta’zim Football Club (JDT) announced that all remaining matches of the 2025/26 ASEAN Club Championship (ACC) will be held at the Tan Sri Dato’ Haji Hassan Yunos Stadium in Larkin, here.",
+      "originalTitle": "JDT beraksi di Stadium Larkin bagi baki perlawanan ACC",
+      "originalDescription": "JOHOR BAHRU: Kelab Bolasepak Johor Darul Ta’zim (JDT) mengumumkan kesemua baki perlawanan Kejohanan Kelab ASEAN (ACC) 2025/26, akan diadakan di Stadium Tan Sri Dato’ Haji Hassan Yunos, Larkin di sini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/jjj712_BHfield_image_listing_featured_v2.var_1796633923.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T16:58:45+00:00",
+      "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1748537/jdt-beraksi-di-stadium-larkin-bagi-baki-perlawanan-acc"
+    },
     {
       "id": "faaaa762389aa642",
       "title": "25 heirs of Nepal flood victims have yet to receive the special RM10,000 aid",
@@ -514,6 +764,181 @@
       "originalUrl": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1747797/bursa-malaysia-dibuka-rendah-sejajar-penurunan-wall-street"
     },
     {
+      "id": "956d18603d38356a",
+      "title": "General : Mâ€™sia Offers To Share Halal Certification Expertise With Georgia - Ahmad Zahid",
+      "description": "From Ahmad Syabil Sultan Noordin Ahmad DOHA, Dec 7 (Bernama) -- Malaysia has offered to share its expertise in halal certification with Georgia to explore new areas of cooperation between the two countries, Deputy Prime Minister Datuk Seri Dr Ahmad Zahid Hamidi said.",
+      "originalTitle": "General : Mâ€™sia Offers To Share Halal Certification Expertise With Georgia - Ahmad Zahid",
+      "originalDescription": "From Ahmad Syabil Sultan Noordin Ahmad DOHA, Dec 7 (Bernama) -- Malaysia has offered to share its expertise in halal certification with Georgia to explore new areas of cooperation between the two countries, Deputy Prime Minister Datuk Seri Dr Ahmad Zahid Hamidi said.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/a6e5f4ffa9ab8a69c7e3fac1de1392da6b1684b2da35d-medium",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T10:35:38.370269+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2645041"
+    },
+    {
+      "id": "85d08a0810f16894",
+      "title": "Gaza storms damage more than 103,000 tents as hospitals run short of fuel",
+      "description": "Gaza storms damage more than 103,000 tents as hospitals run short of fuel Storms have flooded or damaged more than 103,000 tents across Gaza, inundating thousands of already damaged homes and disrupting care at field hospitals and clinics, the Palestinian news agency Wafa reported. Muhammad Saleh, director general of NGOs in Gaza, said the storms had affected hundreds of thousands of people. He said supplies inside the besgied Strip covered at most 10 percent of needs, including food, shelter, medicines, medical equipment and fuel. About 2,000 homes are at risk of collapse, Saleh said, but people continue to live in them because they have nowhere else to go. A shortage of space has also pushed families to pitch tents on roads, pavements and near sewage channels. Saleh said tents flood with each storm and urged authorities to let temporary housing into Gaza. Bashar Murad, who leads health programmes for the Palestinian Red Crescent Society in Gaza, said rainwater had seeped into some tent-based clinics and field hospitals. He said sewage had entered the basements of hospitals previously raided and destroyed. He warned that rainwater mixing with sewage could spread disease, including meningitis among children. Saleh said public and private hospitals were struggling to secure fuel for their generators. Some health facilities last received fuel through the World Health Organization on 3 December, he said, citing a funding shortfall. Some hospitals have already shut vital departments, while other facilities are keeping services running on small generators and may have to suspend care. Saleh called for urgent international action to get aid, temporary housing, shelter supplies and fuel into Gaza, warning that continued restrictions would put more lives at risk this winter.",
+      "originalTitle": "Gaza storms damage more than 103,000 tents as hospitals run short of fuel",
+      "originalDescription": "Gaza storms damage more than 103,000 tents as hospitals run short of fuel Storms have flooded or damaged more than 103,000 tents across Gaza, inundating thousands of already damaged homes and disrupting care at field hospitals and clinics, the Palestinian news agency Wafa reported. Muhammad Saleh, director general of NGOs in Gaza, said the storms had affected hundreds of thousands of people. He said supplies inside the besgied Strip covered at most 10 percent of needs, including food, shelter, medicines, medical equipment and fuel. About 2,000 homes are at risk of collapse, Saleh said, but people continue to live in them because they have nowhere else to go. A shortage of space has also pushed families to pitch tents on roads, pavements and near sewage channels. Saleh said tents flood with each storm and urged authorities to let temporary housing into Gaza. Bashar Murad, who leads health programmes for the Palestinian Red Crescent Society in Gaza, said rainwater had seeped into some tent-based clinics and field hospitals. He said sewage had entered the basements of hospitals previously raided and destroyed. He warned that rainwater mixing with sewage could spread disease, including meningitis among children. Saleh said public and private hospitals were struggling to secure fuel for their generators. Some health facilities last received fuel through the World Health Organization on 3 December, he said, citing a funding shortfall. Some hospitals have already shut vital departments, while other facilities are keeping services running on small generators and may have to suspend care. Saleh called for urgent international action to get aid, temporary housing, shelter supplies and fuel into Gaza, warning that continued restrictions would put more lives at risk this winter.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T10:25:08+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-storms-damage-more-103000-tents-hospitals-run-short-fuel"
+    },
+    {
+      "id": "7276f53ba1f36bb7",
+      "title": "PIF Launches Global Port and Logistics Services Company (GPLC)",
+      "description": "The Saudi Public Investment Fund launches GPLC to strengthen the national logistics sector and drive its transformation.",
+      "originalTitle": "PIF Luncurkan Perusahaan Global Pelabuhan dan Layanan Logistik (GPLC)",
+      "originalDescription": "Dana Investasi Publik Arab Saudi meluncurkan GPLC untuk memperkuat sektor logistik nasional dan mendorong transformasinya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796638639111-hUKelTMv.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:17:24+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/p5uthmizc"
+    },
+    {
+      "id": "10ee42347cd5e6bb",
+      "title": "Residents in the Eastern Region Arrested for Distributing Sabu and 3,000 Medicine Pills",
+      "description": "A resident in the Eastern region of Saudi Arabia was arrested on suspicion of distributing methamphetamine, amphetamines, and 3,000 tablets of controlled medication.",
+      "originalTitle": "Warga di Wilayah Timur Ditangkap karena Edarkan Sabu dan 3.000 Pil Obat",
+      "originalDescription": "Seorang warga di wilayah Timur Arab Saudi ditangkap atas dugaan mengedarkan sabu, amfetamin, dan 3.000 butir obat yang diatur peredarannya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796637477143-9Lmse5-E.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:17:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/leeyz12rf"
+    },
+    {
+      "id": "5eed461ead10d81f",
+      "title": "20 Thousand Refugee Tents Flooded, Worsening Humanitarian Crisis in the Gaza Strip",
+      "description": "JAKARTA -- The Chairman of the Friendship and Civilization Studies Foundation (YPSP), Ahed Abu Al‑Ata, said that more than 20,000 tents in refugee camps in the Gaza Strip have been flooded due to the increasingly strong storm...",
+      "originalTitle": "20 Ribu Tenda Pengungsian Terendam Banjir, Perparah Krisis Kemanusiaan di Jalur Gaza",
+      "originalDescription": "JAKARTA -- Ketua Yayasan Persahabatan dan Studi Peradaban (YPSP), Ahed Abu Al-Ata mengatakan, terendamnya lebih dari 20 ribu tenda di kamp-kamp pengungsian di Jalur Gaza akibat semakin kuatnya badai...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261109052139-303.png",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:03:35+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpo6lz430/20-ribu-tenda-pengungsian-terendam-banjir-perparah-krisis-kemanusiaan-di-jalur-gaza"
+    },
+    {
+      "id": "6e27f593eeb8fab0",
+      "title": "LPSK reaches victims and witnesses of child abuse cases in Malang",
+      "description": "The Witness and Victim Protection Agency (LPSK) reached out to victims, families, and witnesses in the case of alleged violence ...",
+      "originalTitle": "LPSK jangkau korban dan saksi kasus kekerasan anak di Malang",
+      "originalDescription": "Lembaga Pelindungan Saksi dan Korban (LPSK) menjangkau korban, keluarga, dan saksi dalam perkara dugaan kekerasan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/1001663067.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:03:26+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5904319/lpsk-jangkau-korban-dan-saksi-kasus-kekerasan-anak-di-malang"
+    },
+    {
+      "id": "983eaf5badef10bd",
+      "title": "Israeli air strike in Gaza kills at least two Palestinians",
+      "description": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+      "originalTitle": "Israeli air strike in Gaza kills at least two Palestinians",
+      "originalDescription": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b166d798d24-1796631929.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T10:02:39+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+    },
+    {
       "id": "c05790373727f18a",
       "title": "Even if it were just one more day, I would still fight corruption – Anwar",
       "description": "PUTRAJAYA: Datuk Seri Anwar Ibrahim emphasized that he will not be lenient in efforts to combat corruption and abuse of power, even if his tenure as Prime Minister has only one day or a few months remaining.",
@@ -537,6 +962,206 @@
       "region": "",
       "publishedAt": "2026-12-07T10:02:17+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747723/jika-sehari-lagi-pun-saya-tetap-lawan-rasuah-anwar"
+    },
+    {
+      "id": "248f7d567e488abc",
+      "title": "Pigai affirms that the recovery of victims of gross human rights violations is being strengthened",
+      "description": "Human Rights Minister Natalius Pigai emphasized that President Prabowo Subianto’s administration is continuing efforts to ...",
+      "originalTitle": "Pigai tegaskan pemulihan korban pelanggaran HAM berat diperkuat",
+      "originalDescription": "Menteri Hak Asasi Manusia (HAM) Natalius Pigai menegaskan pemerintahan Presiden Prabowo Subianto melanjutkan upaya ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/18/1000047811.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:02:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5904315/pigai-tegaskan-pemulihan-korban-pelanggaran-ham-berat-diperkuat"
+    },
+    {
+      "id": "b208c09559f80caf",
+      "title": "Algerian Journalist Put on Trial After Criticizing Trend of Children Praying Fajr at Mosques",
+      "description": "ALJAZAIR -- A newspaper editorial editor in Algeria is undergoing trial on charges of defaming imams after he criticized a trend on social media that invites children to perform...",
+      "originalTitle": "Jurnalis Aljazair Diadili Usai Kritik Tren Anak Sholat Subuh di Masjid",
+      "originalDescription": "ALJAZAIR -- Seorang editor redaksi surat kabar di Aljazair menjalani persidangan atas tuduhan mencemarkan nama baik para imam setelah ia mengkritik tren di media sosial yang mengajak anak-anak menunaikan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/palu-hakim-ilustrasi-hakim-mengusir-nicolas-gil-pereg-sebagai_211027085811-690.jpg",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:00:15+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpo6gf430/jurnalis-aljazair-diadili-usai-kritik-tren-anak-sholat-subuh-di-masjid"
+    },
+    {
+      "id": "9258927498884baf",
+      "title": "Discuss the Draft Law on Hajj Financial Management, Muhammadiyah Emphasizes Protection of the Faithful’s Funds.",
+      "description": "REPUBLIKA.CO.ID, JAKARTA -- The Central Board (PP) of Muhammadiyah, through the Hajj and Umrah Development Agency (LPHU), attended the Public Hearing (RDPU) together with the Working Committee (Panja) of Commission VIII of the House of Representatives of the Republic of Indonesia (DPR RI) at...",
+      "originalTitle": "Bahas RUU Pengelolaan Keuangan Haji, Muhammadiyah Tekankan Perlindungan Dana Umat",
+      "originalDescription": "REPUBLIKA.CO.ID, JAKARTA -- Pimpinan Pusat (PP) Muhammadiyah melalui Lembaga Pembinaan Haji dan Umrah (LPHU) menghadiri Rapat Dengar Pendapat Umum (RDPU) bersama Panitia Kerja (Panja) Komisi VIII DPR RI di...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207165459-797.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:56:35+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpo6ab484/bahas-ruu-pengelolaan-keuangan-haji-muhammadiyah-tekankan-perlindungan-dana-umat"
+    },
+    {
+      "id": "af8f29e0afef8ded",
+      "title": "Indonesia and Qatar explore expansion of religious cooperation",
+      "description": "The Ministry of Religious Affairs is exploring the expansion of religious cooperation with the Government of Qatar to strengthen the quality ...",
+      "originalTitle": "Indonesia dan Qatar jajaki perluasan kerja sama keagamaan",
+      "originalDescription": "Kementerian Agama menjajaki perluasan kerja sama keagamaan dengan Pemerintah Qatar dalam memperkuat kualitas ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/22095.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:53:44+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5904279/indonesia-dan-qatar-jajaki-perluasan-kerja-sama-keagamaan"
+    },
+    {
+      "id": "1df452e269f1e8ac",
+      "title": "Israeli bombing kills Palestinian child who sought treatment in Jordan",
+      "description": "Israeli bombing kills Palestinian child who sought treatment in Jordan An Israeli bombing fatally wounded Hamza Sami Tabash, a Palestinian child from Abasan al-Kabira, east of Khan Younis in southern Gaza. He died in Jordan while receiving treatment for his injuries, the Palestinian news agency Wafa reported. Seperately earlier this morning, Israeli warplanes struck a home in the Sheikh Radwan neighbourhood in northern Gaza City, killing two Palestinians, including a child, and wounding others.",
+      "originalTitle": "Israeli bombing kills Palestinian child who sought treatment in Jordan",
+      "originalDescription": "Israeli bombing kills Palestinian child who sought treatment in Jordan An Israeli bombing fatally wounded Hamza Sami Tabash, a Palestinian child from Abasan al-Kabira, east of Khan Younis in southern Gaza. He died in Jordan while receiving treatment for his injuries, the Palestinian news agency Wafa reported. Seperately earlier this morning, Israeli warplanes struck a home in the Sheikh Radwan neighbourhood in northern Gaza City, killing two Palestinians, including a child, and wounding others.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T09:52:27+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombing-kills-palestinian-child-who-sought-treatment-jordan"
+    },
+    {
+      "id": "f7d2919833c9dbfc",
+      "title": "The Danger of Hoaxes in the Digital Era: Why Does Islam Command Us to Tabayyun?",
+      "description": "JAKARTA -- In the digital era, information can spread to thousands of people in just minutes or even seconds. A single post on social media can provoke anger, shape opinions, up to...",
+      "originalTitle": "Bahaya Hoaks di Era Digital: Mengapa Islam Memerintahkan Kita untuk Tabayyun?",
+      "originalDescription": "JAKARTA -- Di era digital, sebuah informasi dapat menyebar ke ribuan orang hanya dalam hitungan menit bahkan detik. Satu unggahan di media sosial bisa memancing kemarahan, membentuk opini, hingga...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi_260113055252-150.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:29:04+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpo50g430/bahaya-hoaks-di-era-digital-mengapa-islam-memerintahkan-kita-untuk-tabayyun"
+    },
+    {
+      "id": "fae6ca859841089e",
+      "title": "Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran",
+      "description": "Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran Israeli Defence Minister Israel Katz has claimed that Gadi Eisenkot announced an emergency government “solely to prevent the possibility of a joint Israeli-American attack on Iran”. Katz wrote on X that Eisenkot received a briefing last week “on the severity of the threats” and that the president asked him to hold off forming a government. The defence minister suggested Eisenkot feared losing the backing of Palestinian citizens of Israel if it attacked Iran. Katz also claimed that “with the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out”.",
+      "originalTitle": "Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran",
+      "originalDescription": "Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran Israeli Defence Minister Israel Katz has claimed that Gadi Eisenkot announced an emergency government “solely to prevent the possibility of a joint Israeli-American attack on Iran”. Katz wrote on X that Eisenkot received a briefing last week “on the severity of the threats” and that the president asked him to hold off forming a government. The defence minister suggested Eisenkot feared losing the backing of Palestinian citizens of Israel if it attacked Iran. Katz also claimed that “with the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out”.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T09:25:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-ministe-accuses-eisenkot-trying-block-joint-us-israeli"
+    },
+    {
+      "id": "6ae99b80adbe1eec",
+      "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
+      "description": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded.",
+      "originalTitle": "No respite: Palestinian families struggle as rain floods Gaza camps again",
+      "originalDescription": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A9754-copy-1796631667.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T09:16:45+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again"
     },
     {
       "id": "f02cf567c5469754",
