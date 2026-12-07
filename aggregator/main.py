@@ -1744,7 +1744,9 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "balapan",
     "race",
     "mma",
-    "championship"
+    "championship",
+    "bursa saham",
+    "bursa"
 ]
 
 
