@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-07T03:16:12.421328+00:00",
-  "total": 187,
-  "newArticles": 258,
+  "lastUpdated": "2026-12-07T04:35:32.845310+00:00",
+  "total": 199,
+  "newArticles": 242,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 0,
       "translated": 24,
       "translationPartial": 1,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 37,
+      "raw": 36,
       "accepted": 2,
-      "filtered": 35,
+      "filtered": 34,
       "filteredFootball": 0,
-      "translated": 37,
+      "translated": 36,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 13,
-      "filtered": 7,
+      "accepted": 11,
+      "filtered": 9,
       "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 14,
-      "filtered": 86,
-      "filteredFootball": 2,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
+      "accepted": 25,
+      "filtered": 25,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 34,
       "filtered": 16,
-      "filteredFootball": 5,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 3,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 6,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,91 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 108,
+    "translatedArticles": 115,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1201
+    "cacheEntries": 1257
   },
   "images": {
-    "found": 187,
+    "found": 199,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "efcb52af8b498c7e",
+      "title": "Two years to save RM15,000 to retain Hajj queue position",
+      "description": "KUALA LUMPUR: The 4.1 million depositors of the Pilgrims Fund Board (Tabung Haji) who have registered for the Hajj have until 31 December 2028 to ensure their respective savings meet the minimum requirement of RM15,000 in order to retain their original queue position for performing the pilgrimage.",
+      "originalTitle": "Dua tahun cukupkan simpanan RM15,000 untuk kekal giliran haji",
+      "originalDescription": "KUALA LUMPUR: Seramai 4.1 juta pendeposit Lembaga Tabung Haji (TH) yang mendaftar haji mempunyai tempoh hingga 31 Disember 2028 untuk mencukupkan simpanan masing-masing minimum RM15,000 bagi mengekalkan giliran asal menunaikan ibadah itu.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHHAJIKA-O_BHfield_image_listing_featured_v2.var_1796617031.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:17:12+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747959/dua-tahun-cukupkan-simpanan-rm15000-untuk-kekal-giliran-haji"
+    },
+    {
+      "id": "c5bf060db6ecd27a",
+      "title": "BNPL transactions exceeding RM1,000 must undergo a borrowing capacity assessment",
+      "description": "KUALA LUMPUR: Buy Now Pay Later (BNPL) scheme providers are required to conduct an affordability assessment when the facility offered exceeds RM1,000 per borrower, taking into account the borrower’s financial position and existing credit commitments.",
+      "originalTitle": "BNPL lebih RM1,000 wajib melalui penilaian kemampuan berhutang",
+      "originalDescription": "KUALA LUMPUR: Penyedia skim Beli Sekarang Bayar Kemudian (BNPL) wajib menjalankan penilaian kemampuan berhutang apabila kemudahan yang ditawarkan melebihi RM1,000 bagi setiap peminjam, dengan mengambil kira kedudukan kewangan dan komitmen kredit sedia ada.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/chintong_BHfield_image_listing_featured_v2.var_1796616539.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:09:00+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747955/bnpl-lebih-rm1000-wajib-melalui-penilaian-kemampuan-berhutang"
+    },
+    {
+      "id": "52fa3f7309e6b563",
+      "title": "Hafiz Suip and Ajai recreate magic through Kita",
+      "description": "KUALA LUMPUR: The collaboration that previously produced several hit songs and elevated singer Hafiz Suip’s profile on the local music scene is recurring, as he teams up again with renowned composer Ajai for their latest single titled Kita.",
+      "originalTitle": "Hafiz Suip, Ajai kembali cipta magis menerusi Kita",
+      "originalDescription": "KUALA LUMPUR: Kerjasama yang pernah melahirkan beberapa lagu hit dan mengangkat nama penyanyi Hafiz Suip di persada muzik tempatan kembali berulang apabila beliau bergandingan semula dengan komposer terkenal, Ajai menerusi single terbaharu berjudul Kita.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/HafizsingleKitaONL_BHfield_image_listing_featured_v2.var_1796614224.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T11:30:25+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1747861/hafiz-suip-ajai-kembali-cipta-magis-menerusi-kita"
+    },
     {
       "id": "5028f31618cebbb7",
       "title": "Bursa Malaysia opened lower in line with the decline in Wall Street",
@@ -413,6 +488,182 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747582/persidangan-dewan-negara-dijangka-tumpu-isu-penguatkuasaan-cca-2025"
     },
     {
+      "id": "2747523e2517e877",
+      "title": "General : 4.1 Mln Registered TH Depositors Given Two Years To Preserve Haj Waiting List Positions",
+      "description": "KUALA LUMPUR, Dec 7 (Bernama) -- A total of 4.1 million Lembaga Tabung Haji (TH) depositors registered for haj have until Dec 31, 2028, to ensure they have at least RM15,000 in savings if they wish to retain their original positions on the waiting list, the Dewan Negara was told today.",
+      "originalTitle": "General : 4.1 Mln Registered TH Depositors Given Two Years To Preserve Haj Waiting List Positions",
+      "originalDescription": "KUALA LUMPUR, Dec 7 (Bernama) -- A total of 4.1 million Lembaga Tabung Haji (TH) depositors registered for haj have until Dec 31, 2028, to ensure they have at least RM15,000 in savings if they wish to retain their original positions on the waiting list, the Dewan Negara was told today.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/d9696d8a5a641cd11c473dd9f74018f56ae896434dcee-medium",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T04:34:46.277381+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644782"
+    },
+    {
+      "id": "a475e21101d021e4",
+      "title": "General : JAWI Considers Legal Action Over Allegations Linked To Sri Rampai Mosque Upgrading",
+      "description": "KUALA LUMPUR, Dec 7 (Bernama) -- The Federal Territories Islamic Religious Department (JAWI) is considering legal action over allegations concerning the upgrading of the Abu Ubaidah Al-Jarrah Mosque in Taman Sri Rampai, here.",
+      "originalTitle": "General : JAWI Considers Legal Action Over Allegations Linked To Sri Rampai Mosque Upgrading",
+      "originalDescription": "KUALA LUMPUR, Dec 7 (Bernama) -- The Federal Territories Islamic Religious Department (JAWI) is considering legal action over allegations concerning the upgrading of the Abu Ubaidah Al-Jarrah Mosque in Taman Sri Rampai, here.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/55be87ba49301af3d926d2a50c32d8ed69f32aa7d1ff8-medium",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T04:34:40.630467+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644792"
+    },
+    {
+      "id": "814534f07d329de4",
+      "title": "General : KL East Mall Surau Opens For Friday Prayers",
+      "description": "KUALA LUMPUR, Dec 7 (Bernama) -- KL East Mall’s surau in Taman Melati held its first Friday prayers last week, giving Muslim workers, shoppers and nearby residents another place to worship.",
+      "originalTitle": "General : KL East Mall Surau Opens For Friday Prayers",
+      "originalDescription": "KUALA LUMPUR, Dec 7 (Bernama) -- KL East Mall’s surau in Taman Melati held its first Friday prayers last week, giving Muslim workers, shoppers and nearby residents another place to worship.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.bernama.com/storage/photos/83f5729169273a1017123562eed9a6a06b1633a70b9d9-medium",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T04:34:35.054954+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2644803"
+    },
+    {
+      "id": "f7df0d899fd20ece",
+      "title": "Jeddah Municipality issued and renewed 17,364 health certificates in November",
+      "description": "The Jeddah Municipality issued and renewed 17,364 health certificates and inspected 8,665 food samples during November as part of health supervision.",
+      "originalTitle": "Pemkot Jeddah terbitkan dan perbarui 17.364 sertifikat kesehatan pada November",
+      "originalDescription": "Pemerintah Kota Jeddah menerbitkan dan memperbarui 17.364 sertifikat kesehatan serta memeriksa 8.665 sampel makanan selama November sebagai bagian dari pengawasan kesehatan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796593670090-JlOg301o.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:12:40+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/im2khcxqb"
+    },
+    {
+      "id": "7469be461ca874c6",
+      "title": "Jazan Islamic Affairs Ministry Conducts 100,000 Mosque Inspections in Two Months",
+      "description": "The Jazan branch of the Saudi Ministry of Islamic Affairs conducted more than 104,000 inspections of mosques and women's prayer rooms during October–November 2026.",
+      "originalTitle": "Kementerian Urusan Islam Jazan Lakukan 100 Ribu Inspeksi Masjid dalam Dua Bulan",
+      "originalDescription": "Kementerian Urusan Islam Arab Saudi cabang Jazan telah melakukan lebih dari 104 ribu inspeksi terhadap masjid dan musala perempuan selama Oktober-November 2026.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796595074251-pltdii-m.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:10:53+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/lk44azhye"
+    },
+    {
+      "id": "db459266d21586ce",
+      "title": "Muhammadiyah’s 114th Anniversary Becomes a Momentum for a Movement of Goodness; Abdul Mu’ti: This Is the DNA of the Organization’s Members",
+      "description": "MUHAMMADIYAH.OR.ID, KENDAL – Abdul Mu’ti, the General Secretary of the Central Executive Board (PP) of Muhammadiyah, expressed appreciation for the vibrant celebration of the 114th Muhammadiyah Anniversary, which was not merely ceremonial but involved collective constructive action driven by the spirit of infak (voluntary charity), sedekah (alms), and wakaf (endowment). Mu’ti conveyed this appreciation on Sunday (6/12) during the Grand Preaching (Tabligh Akbar) for the 114th Muhammadiyah Anniversary, themed “Together, Uniting the Nation,” organized by the Regional Executive Board of Muhammadiyah (PDM) Kendal […] The post “114th Muhammadiyah Anniversary Becomes a Momentum for a Movement of Goodness, Abdul Mu’ti: This is the DNA of the Organization’s Members” appeared first on Muhammadiyah.",
+      "originalTitle": "Milad ke-114 Muhammadiyah Jadi Momentum Gerakan Kebaikan, Abdul Mu’ti: Ini DNA Warga Persyarikatan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, KENDAL – Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti apresiasi semarak Milad ke-114 Muhammadiyah yang tak sekadar seremonial, tapi ada aksi membangun bersama melalui semangat infak, sedekah, sampai dengan wakaf. Apresiasi itu disampaikan Mu’ti pada Ahad (6/12) dalam Tabligh Akbar Milad ke-114 Muhammadiyah “Bersama Satukan Bangsa” yang diselenggarakan Pimpinan Daerah Muhammadiyah (PDM) Kendal […] The post Milad ke-114 Muhammadiyah Jadi Momentum Gerakan Kebaikan, Abdul Mu’ti: Ini DNA Warga Persyarikatan appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/07/penampilan-abdul-muti-di-panggung-lenong-tegaskan-seni-sebagai-jalan-dakwah-muhammadiyah.jpeg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:04:06+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/milad-ke-114-muhammadiyah-jadi-momentum-gerakan-kebaikan-abdul-muti-ini-dna-warga-persyarikatan"
+    },
+    {
+      "id": "0ce43f380bc3f214",
+      "title": "PERADI Profesional states that pro bono work is a tangible manifestation of an advocate's honor.",
+      "description": "The Professional Indonesian Advocates Association (PERADI) stated that free legal aid (pro bono) is one of the ...",
+      "originalTitle": "PERADI Profesional sebut pro bono wujud nyata kehormatan advokat",
+      "originalDescription": "Perhimpunan Advokat Indonesia (PERADI) Profesional menyebut bantuan hukum cuma-cuma (pro bono) merupakan salah satu ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1000684893.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T04:00:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5903203/peradi-profesional-sebut-pro-bono-wujud-nyata-kehormatan-advokat"
+    },
+    {
       "id": "088eb835d5ca74d0",
       "title": "Former Head of Dana Syariah Indonesia Sentenced to 11 Years in Prison and Ordered to Pay IDR 435 Billion",
       "description": "The panel of judges at the Depok District Court has delivered guilty verdicts against three former heads of Dana Syariah Indonesia.",
@@ -436,6 +687,31 @@
       "region": "",
       "publishedAt": "2026-12-07T03:10:25+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8786498/eks-bos-dana-syariah-indonesia-divonis-11-tahun-penjara-dan-bayar-rp-435-m"
+    },
+    {
+      "id": "74153238023e9441",
+      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "description": "Community leader says more bodies have been discovered in different locations following the attacks.",
+      "originalTitle": "Death toll in central Nigeria village attacks rises to 98",
+      "originalDescription": "Community leader says more bodies have been discovered in different locations following the attacks.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2022/04/WEB-NIGERIA-PLATEAU-STATE-1000X562.jpg?resize=1200%2C675",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T03:04:49+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
     },
     {
       "id": "dac9c3c00f265b24",
@@ -664,6 +940,31 @@
       "region": "",
       "publishedAt": "2026-12-07T01:43:47+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/c9mlkd6m9"
+    },
+    {
+      "id": "b12f70ea4e7480b6",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "description": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "originalTitle": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "originalDescription": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T01:35:32+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "e368fa8d29a4b563",
