@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-07T20:43:02.534932+00:00",
-  "total": 376,
-  "newArticles": 228,
+  "lastUpdated": "2026-12-07T22:20:48.544761+00:00",
+  "total": 383,
+  "newArticles": 221,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 2,
       "filtered": 23,
-      "filteredFootball": 5,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 13,
-      "filtered": 7,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 9,
-      "filtered": 91,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
-      "filteredFootball": 7,
+      "accepted": 22,
+      "filtered": 28,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,191 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 165,
+    "translatedArticles": 171,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1920
+    "cacheEntries": 1958
   },
   "images": {
-    "found": 376,
+    "found": 383,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "14d6271a12554d7b",
+      "title": "Pasukan Israel menggerebek kota-kota di Tepi Barat yang diduduki, menurut laporan media lokal",
+      "description": "Pasukan Israel menggerebek kota-kota di Tepi Barat yang diduduki, menurut laporan media lokal. Media lokal melaporkan bahwa pasukan Israel telah menggerebek kota-kota Arqa dan Silat al-Harithiya di wilayah Jenin di Tepi Barat yang diduduki pada dini hari Selasa. Selama penggerebekan tersebut, pasukan Israel menyerbu dan menggeledah rumah-rumah di kedua kota itu.",
+      "originalTitle": "Israeli forces raid towns in occupied West Bank, local media reports",
+      "originalDescription": "Israeli forces raid towns in occupied West Bank, local media reports Israeli forces have raided the towns of Arqa and Silat al-Harithiya in Jenin governorate in the occupied West Bank in the early hours of Tuesday, local media reported. During the raids, Israeli forces stormed and searched homes in both towns.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T21:55:58+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-towns-occupied-west-bank-local-media-reports"
+    },
+    {
+      "id": "7c3a906f5e91ef86",
+      "title": "Gelombang Dingin Diprediksi Turunkan Suhu hingga Nol Derajat Mulai Rabu",
+      "description": "Pusat Meteorologi Nasional Arab Saudi memperkirakan gelombang dingin akan melanda wilayah utara, timur, dan tengah mulai Rabu, dengan suhu mencapai nol derajat atau lebih rendah.",
+      "originalTitle": "Gelombang Dingin Diprediksi Turunkan Suhu hingga Nol Derajat Mulai Rabu",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi memperkirakan gelombang dingin akan melanda wilayah utara, timur, dan tengah mulai Rabu, dengan suhu mencapai nol derajat atau lebih rendah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796678439095-7GpcKn9c.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T21:25:37+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9zwu88nre"
+    },
+    {
+      "id": "2f63d55645735f57",
+      "title": "Kapal pesiar Israel hadapi protes pro-Palestina di Italia",
+      "description": "Sebuah kapal pesiar Israel yang mengangkut sekitar 1.500 wisatawan disambut dengan sorakan penentang dan protes di Catania, Italia.",
+      "originalTitle": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+      "originalDescription": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796677953.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T21:14:02+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy"
+    },
+    {
+      "id": "c6a41d4d5e92c523",
+      "title": "Pangeran Turki bin Talal Resmikan Pasar Selasa Bersejarah di Abha Usai Revitalisasi",
+      "description": "Pangeran Turki bin Talal meresmikan Pasar Selasa bersejarah di Abha setelah revitalisasi oleh perusahaan pengembangan milik Dana Investasi Publik Arab Saudi.",
+      "originalTitle": "Pangeran Turki bin Talal Resmikan Pasar Selasa Bersejarah di Abha Usai Revitalisasi",
+      "originalDescription": "Pangeran Turki bin Talal meresmikan Pasar Selasa bersejarah di Abha setelah revitalisasi oleh perusahaan pengembangan milik Dana Investasi Publik Arab Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796677700638-zq766FoZ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T21:11:50+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l0tvyp3ny"
+    },
+    {
+      "id": "3c9e88379a43b235",
+      "title": "Koalisi pimpinan Arab Saudi menyatakan telah mencegat rudal Houthi yang menargetkan Riyadh.",
+      "description": "Koalisi pimpinan Arab Saudi menyatakan telah mencegat rudal Houthi yang menargetkan Riyadh. Koalisi pimpinan Arab Saudi mengatakan pada akhir Senin bahwa mereka telah mencegat dan menghancurkan rudal balistik Houthi yang menargetkan Riyadh.",
+      "originalTitle": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+      "originalDescription": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh The Saudi-led coalition said late on Monday that it had intercepted and destroyed a Houthi ballistic missile targeting Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T21:02:48+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
+    },
+    {
+      "id": "942e25913d53a3e6",
+      "title": "Kotak tiket bioskop Arab Saudi melampaui 1 miliar riyal untuk pertama kalinya sejak pembukaan kembali bioskop",
+      "description": "RIYADH — Pendapatan box office Arab Saudi melampaui 1 miliar riyal (SR) pada tahun 2026 untuk pertama kalinya sejak bioskop-bioskop dibuka kembali di Kerajaan pada tahun 2018, demikian diumumkan oleh Komisi Film. Pencapaian tonggak sejarah ini tercapai sekitar tiga minggu sebelum akhir tahun, menyusul performa box office yang kuat dengan lebih dari 500 film lokal, Arab, dan internasional yang diputar di seluruh Arab Saudi. Angka-angka tersebut mencerminkan selera penonton yang semakin beragam serta kehadiran penonton bioskop yang berkelanjutan di berbagai wilayah negara. CEO Komisi Film, Abdullah Al-Qahtani, mengatakan bahwa melampaui 1 miliar riyal dalam pendapatan box office tahunan semakin mengukuhkan posisi Arab Saudi sebagai pasar bioskop terkemuka di Timur Tengah dari segi pendapatan. Ia menambahkan bahwa pencapaian ini menunjukkan daya tarik yang semakin besar dari pasar teater Kerajaan bagi distributor dan studio film internasional. “Angka ini adalah hasil dari upaya bersama operator bioskop, distributor, dan pembuat film, dan di atas segalanya, penonton yang terus hadir untuk menonton film di bioskop,” kata Al-Qahtani. “Fokus kami di fase berikutnya adalah memperkuat kehadiran film-film Saudi di pasar ini dan memperluas peluang bagi para pembuat film.” Film “The Odyssey” menduduki puncak peringkat box office tahun ini, menjual lebih dari 1,25 juta tiket dan menghasilkan pendapatan sebesar 76 juta riyal. Film-film Saudi juga mempertahankan kehadiran yang kuat, menghasilkan lebih dari 100 juta riyal dalam pendapatan box office gabungan. Judul-judul lokal terkemuka termasuk “7 Dogs”, “Shabab El Bomb 3”, “Aks Seir”, dan “The Watchful Eyes”. Tonggak sejarah box office ini datang saat infrastruktur bioskop Arab Saudi mencapai skala terbesarnya sejak bioskop dibuka kembali, dengan 70 bioskop yang mengoperasikan 647 layar di 20 kota. Komisi Film terus bekerja sama dengan mitra industri untuk mengembangkan pasar teater dan memperkuat kehadiran film-film Saudi di lay",
+      "originalTitle": "Saudi box office surpasses SR1 billion for first time since reopening cinemas",
+      "originalDescription": "RIYADH — Saudi Arabia’s box office revenues surpassed SR1 billion in 2026 for the first time since cinemas reopened in the Kingdom in 2018, the Film Commission announced. The milestone was reached around three weeks before the end of the year, following a strong box office performance that saw more than 500 local, Arab, and international films screened across Saudi Arabia. The figures reflect the increasingly diverse tastes of moviegoers and sustained cinema attendance across the country’s regions. Film Commission CEO Abdullah Al-Qahtani said surpassing SR1 billion in annual box office revenues further cements Saudi Arabia’s position as the Middle East’s leading cinema market in terms of revenue. He added that the achievement demonstrates the growing appeal of the Kingdom’s theatrical market to international distributors and film studios. “This figure is the result of joint efforts by cinema operators, distributors and filmmakers, and above all, an audience that continues to turn out for cinema screenings,” Al-Qahtani said. “Our focus in the next phase is to strengthen the presence of Saudi films in this market and expand opportunities for the filmmakers.” “The Odyssey” topped the year’s box office rankings, selling more than 1.25 million tickets and generating SR76 million in revenue. Saudi films also maintained a strong presence, generating more than SR100 million in combined box office revenues. Leading local titles included “7 Dogs,” “Shabab El Bomb 3,” “Aks Seir,” and “The Watchful Eyes.” The box office milestone comes as Saudi Arabia’s cinema infrastructure reaches its largest scale since cinemas reopened, with 70 cinemas operating 647 screens across 20 cities. The Film Commission continues to work with industry partners to develop the theatrical market and strengthen the presence of Saudi films on cinema screens, in line with the National Culture Strategy under Saudi Vision 2030.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805852.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T20:44:00+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666800/saudi-arabia/saudi-box-office-surpasses-sr1-billion-for-first-time-since-reopening-cinemas"
+    },
+    {
+      "id": "944a2af5cda7dd7f",
+      "title": "Pertahanan Sipil Arab Saudi: Bahaya telah berlalu di Riyadh",
+      "description": "Pertahanan Sipil Arab Saudi: Bahaya telah berlalu di Riyadh\n\nPertahanan Sipil Arab Saudi menyatakan bahwa ancaman udara di atas ibu kota Arab Saudi, Riyadh, telah berlalu. Laporan lokal menyebutkan bahwa terdengar ledakan. Belum diketahui apakah ledakan tersebut disebabkan oleh upaya intersepsi atau hantaman langsung.",
+      "originalTitle": "Saudi Civil Defence: Danger passed in Riyadh",
+      "originalDescription": "Saudi Civil Defence: Danger passed in Riyadh Saudi Civil Defence said the aerial threat over the Saudi capital, Riyadh, had passed. Local reports said an explosion was heard. It remains unknown whether the explosion was due to interception or a direct hit.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T20:43:37+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defense-danger-passed-riyadh"
+    },
     {
       "id": "8394b341ce197148",
       "title": "Khabib tegas pertahan maruah Islam",
@@ -315,14 +490,14 @@
     {
       "id": "8250ca8f2c315f26",
       "title": "Sirine berbunyi di Riyadh",
-      "description": "Sirine berbunyi di Riyadh. Pertahanan sipil Arab Saudi mengeluarkan peringatan terhadap ancaman udara di ibu kota Arab Saudi, Riyadh.",
+      "description": "Sirine berbunyi di Riyadh. Pertahanan Sipil Arab Saudi telah mengeluarkan peringatan terkait ancaman udara di ibu kota Arab Saudi, Riyadh.",
       "originalTitle": "Sirens sound in Riyadh",
-      "originalDescription": "Sirens sound in Riyadh Saudi civil defence issued an alert against aerial threat in the Saudi capital Riyadh.",
+      "originalDescription": "Sirens sound in Riyadh Saudi Civil Defence has issued an alert for an aerial threat in the Saudi capital, Riyadh.",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "en",
       "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
       "category": "Arab Saudi",
       "tags": [
         "Arab Saudi"
@@ -336,6 +511,31 @@
       "region": "",
       "publishedAt": "2026-12-07T20:33:52+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/sirens-sound-riyadh"
+    },
+    {
+      "id": "77c57df773d0466a",
+      "title": "BCG mempromosikan Arab Saudi sebagai alternatif dari Uni Emirat Arab dengan kenaikan gaji dan perekrutan baru: Laporan",
+      "description": "BCG mempromosikan Arab Saudi sebagai alternatif dari Uni Emirat Arab dengan kenaikan gaji dan perekrutan baru: Laporan\n\nDiajukan oleh staf MEE pada Senin, 12/07/2026 - 20:02\n\nKelompok konsultan mengaitkan “progresi karier” dengan relokasi ke Arab Saudi dari Dubai, serta mengurangi staf di UAE melalui pengurangan alami (attrition)\n\nFoto siaran pers ini menunjukkan Presiden UAE Sheikh Mohamed bin Zayed al-Nahyan, di sebelah kanan, bertemu dengan Pangeran Mahkota Arab Saudi Mohammed bin Salman di Qasr al-Rawdha di Abu Dhabi, pada 1 Desember 2024 (Abdulla al-Bedwawi/istana kepresidenan UAE/AFP)\n\nBoston Consulting Group (BCG) berusaha menarik staf dari Uni Emirat Arab (UAE) ke Arab Saudi dengan janji kenaikan gaji dan promosi, yang menegaskan bagaimana firma konsultan global ini bertaruh pada kerajaan tersebut meskipun adanya serangan terbaru oleh Houthi.\n\nBCG, salah satu firma konsultan strategi terbesar di dunia, secara spesifik mengaitkan “progresi karier” bagi staf di Dubai dengan relokasi ke Arab Saudi, serta mengurangi stafnya di Dubai melalui pengurangan alami (attrition).\n\nKetika staf meninggalkan Dubai, perusahaan tersebut merekrut pengganti di Riyadh, sebagaimana dilaporkan Financial Times pada Senin.\n\nLangkah ini bisa menjadi sinyal kepercayaan diri di Riyadh, bahkan ketika kelompok Houthi di Yaman menyerang kerajaan tersebut dengan rudal dan drone.\n\nSerangan Houthi telah menyebabkan pembatalan forum-forum bisnis dan membatasi perjalanan luar negeri.\n\nArab Saudi mulai memperketat aturan bagi perusahaan multinasional pada tahun 2024, mewajibkan mereka memiliki kantor pusat regional di kerajaan tersebut untuk dapat mengajukan penawaran pekerjaan pemerintah.\n\nMulai April 2027, firma konsultan tidak akan memenuhi syarat untuk mengajukan penawaran kontrak senilai $2,7 juta atau lebih kecuali mereka membuktikan bahwa 30 persen dari kontribusi mereka masuk ke ekonomi kerajaan.\n\nUpaya Arab Saudi untuk menarik perusahaan multinasional menempatkan Dubai dalam sorotan.\n\n",
+      "originalTitle": "BCG promotes Saudi Arabia as alternative to UAE with pay rises and new hiring: Report",
+      "originalDescription": "BCG promotes Saudi Arabia as alternative to UAE with pay rises and new hiring: Report Submitted by MEE staff on Mon, 12/07/2026 - 20:02 Consulting group linking 'career progression' to relocation in Saudi Arabia from Dubai, as well as reducing UAE staff through attrition This handout picture shows UAE President Sheikh Mohamed bin Zayed al-Nahyan, right, meeting with Saudi Crown Prince Mohammed bin Salman at Qasr al-Rawdha in Abu Dhabi, on 1 December 2024 (Abdulla al-Bedwawi/UAE presidential court/AFP) Off Boston Consulting Group (BCG) is trying to entice staff away from the United Arab Emirates (UAE) to Saudi Arabia with promises of pay rises and promotions, underscoring how the global consulting firm is betting on the kingdom despite recent Houthi attacks. BCG, one of the world’s largest strategy consultancies, is specifically linking “career progression” for staff in Dubai to relocation to Saudi Arabia, as well as reducing its Dubai staff through attrition. When staff leave Dubai, the company is hiring replacements in Riyadh, the Financial Times reported on Monday. The move could signal a show of confidence in Riyadh even as the Houthis in Yemen attack the kingdom with missiles and drones. The Houthi strikes have led to the cancellation of business forums and curbed foreign travel. Saudi Arabia began tightening rules for multinationals in 2024, requiring them to have a regional headquarters in the kingdom to bid on government work. Starting in April 2027, consulting firms will be ineligible to bid on contracts worth $2.7m or more unless they prove that 30 percent of their contributions go to the kingdom’s economy. Saudi Arabia’s push to attract multinationals puts Dubai in the crosshairs. Dubai's claim to fame is to be a free-wheeling business hub for the region. A key element of its success was serving as a hub for foreign workers, particularly from the West, whose companies have served other Gulf states. Saudi Arabia is trying to diversify its economy away from ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/MBS-MBZ-Meet-AFP_0.jpg.jpg?itok=TSimFJJn",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T20:33:46+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/bcg-promotes-saudi-arabia-alternative-uae-pay-rises-and-new-hiring-report"
     },
     {
       "id": "45f6b1d2908e71d8",
@@ -539,31 +739,6 @@
       "region": "",
       "publishedAt": "2026-12-07T19:31:09+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/cgb9pryw4"
-    },
-    {
-      "id": "b54dca8882c477a4",
-      "title": "Gelombang Dingin Sentuh Nol Derajat di Utara, Timur, dan Tengah Arab Saudi pada Rabu",
-      "description": "Badan Meteorologi Nasional memperkirakan gelombang dingin melanda wilayah utara, timur, dan tengah Arab Saudi mulai Rabu hingga Jumat, dengan suhu mendekati nol derajat.",
-      "originalTitle": "Gelombang Dingin Sentuh Nol Derajat di Utara, Timur, dan Tengah Arab Saudi pada Rabu",
-      "originalDescription": "Badan Meteorologi Nasional memperkirakan gelombang dingin melanda wilayah utara, timur, dan tengah Arab Saudi mulai Rabu hingga Jumat, dengan suhu mendekati nol derajat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796671114354-NN6AH71m.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:18:52+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4ygwa8y0v"
     },
     {
       "id": "d73a5dd33e7014be",
@@ -2092,6 +2267,31 @@
       "region": "",
       "publishedAt": "2026-12-07T14:09:42+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief"
+    },
+    {
+      "id": "6083dff270f5aea3",
+      "title": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi di Wilayah Barat",
+      "description": "Juru bicara Koalisi Arab Saudi menyatakan sistem pertahanan udara berhasil menembak jatuh drone Houthi yang mengarah ke wilayah barat pada Senin sore.",
+      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi di Wilayah Barat",
+      "originalDescription": "Juru bicara Koalisi Arab Saudi menyatakan sistem pertahanan udara berhasil menembak jatuh drone Houthi yang mengarah ke wilayah barat pada Senin sore.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796652458571-1AYiEDWH.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:07:42+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/nd1rw56om"
     },
     {
       "id": "0a22dd56e5f9e8d0",
@@ -7517,31 +7717,6 @@
       "region": "",
       "publishedAt": "2026-12-06T09:00:35+00:00",
       "originalUrl": "https://www.nu.or.id/nasional/kemenhaj-pantau-kesiapan-hotel-dan-katering-jamaah-haji-2027-DEHTY"
-    },
-    {
-      "id": "05e6ab586429c1eb",
-      "title": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi di Wilayah Selatan",
-      "description": "Koalisi Arab Saudi mengumumkan berhasil mencegat dan menghancurkan drone yang diluncurkan kelompok Houthi ke wilayah selatan pada Minggu.",
-      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi di Wilayah Selatan",
-      "originalDescription": "Koalisi Arab Saudi mengumumkan berhasil mencegat dan menghancurkan drone yang diluncurkan kelompok Houthi ke wilayah selatan pada Minggu.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796546611736-1LJyzhOm.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T08:43:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wqdx1jb0a"
     },
     {
       "id": "a134e275839f6c0e",
