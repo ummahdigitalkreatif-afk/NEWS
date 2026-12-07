@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-07T12:20:46.111200+00:00",
-  "total": 277,
-  "newArticles": 234,
+  "lastUpdated": "2026-12-07T13:47:52.688262+00:00",
+  "total": 291,
+  "newArticles": 209,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 34,
-      "accepted": 2,
-      "filtered": 32,
+      "raw": 31,
+      "accepted": 3,
+      "filtered": 28,
       "filteredFootball": 0,
-      "translated": 34,
+      "translated": 31,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 3,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 12,
-      "filtered": 8,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 28,
-      "filtered": 22,
-      "filteredFootball": 8,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x73ead3d2be00>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
-      "filteredFootball": 0,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,41 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 102,
+    "translatedArticles": 110,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1522
+    "cacheEntries": 1574
   },
   "images": {
-    "found": 277,
+    "found": 291,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "8394b341ce197148",
+      "title": "Khabib tegas pertahan maruah Islam",
+      "description": "LONDON: Bekas juara seni bela diri campuran (MMA), Khabib Nurmagomedov menegaskan beliau boleh memaafkan kritikan yang ditujukan kepadanya secara peribadi, namun tidak akan sesekali bertolak ansur terhadap penghinaan kepada Islam.",
+      "originalTitle": "Khabib tegas pertahan maruah Islam",
+      "originalDescription": "LONDON: Bekas juara seni bela diri campuran (MMA), Khabib Nurmagomedov menegaskan beliau boleh memaafkan kritikan yang ditujukan kepadanya secara peribadi, namun tidak akan sesekali bertolak ansur terhadap penghinaan kepada Islam.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/poy712_BHfield_image_listing_featured_v2.var_1796647211.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-07T20:40:12+00:00",
+      "originalUrl": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1748943/khabib-tegas-pertahan-maruah-islam"
+    },
     {
       "id": "7c91d50037ae758b",
       "title": "Polis gempur aktiviti maksiat, 591 GRO warga asing antara ditahan seluruh negara",
@@ -763,6 +788,56 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748148/uitm-terima-rm235-juta-wakalah-zakat-daripada-plus"
     },
     {
+      "id": "04b2c1f1a5ab0eab",
+      "title": "Para penentang Eisenkot mengecam prospek terbentuknya pemerintah Israel dengan dukungan dari partai-partai yang dipimpin oleh Palestina",
+      "description": "Eisenkot lawan‑lawannya mengutuk prospek pemerintah Israel dengan dukungan partai‑partai yang dipimpin Palestina  \nDikirim oleh staf MEE pada Sen, 12/07/2026 - 12:39  \n\nLikud milik Netanyahu dan sekutu sayap kanan ekstremnya mengecam sebuah pemerintah yang mereka katakan akan didukung oleh “pendukung teror” dan “musuh negara”  \n\nGadi Eisenkot, mantan kepala militer Israel dan pemimpin partai Yashar, menghadiri pertemuan faksi di Knesset, parlemen Israel, di Yerusalem, 30 November 2026 (Reuters/Ronen Zvulun)  \n\nKeluar  \nPartai Likud milik Perdana Menteri Israel yang akan mengundurkan diri, Benjamin Netanyahu, dan sekutu sayap kanan ekstremnya telah melontarkan kritik keras terhadap pemerintah minoritas yang diusulkan yang dipimpin oleh Gadi Eisenkot, yang kemungkinan akan bergantung pada suara partai‑partai yang dipimpin Palestina. Dalam sebuah pernyataan yang diposting di akun X milik Netanyahu, Likud menuduh Eisenkot memilih membentuk pemerintah dengan “musuh negara” yang “mendukung terorisme”. “Siapa pun yang membantu pemerintah bencana ini melalui dukungan, pengunduran diri, atau abstain akan dikenang dalam keburukan dan akan dihakimi oleh sejarah,” kata partai tersebut.  \n\nEisenkot, mantan kepala militer Israel, memberi tahu Presiden Isaac Herzog pada hari Minggu bahwa ia telah berhasil membentuk “pemerintah darurat” yang akan dilantik minggu depan. Blok yang dipimpin Eisenkot saat ini memiliki 47 anggota Knesset, parlemen Israel yang berjumlah 120 kursi. Untuk bertahan dari pemungutan suara tidak percaya, pemerintahnya memerlukan mayoritas sederhana, dengan lebih banyak suara mendukung daripada menentang.  \n\nPartai‑partai yang dipimpin Palestina, Joint List dan United Arab List, yang bersama‑sama memegang 19 kursi, sebelumnya telah menyatakan dukungan mereka terhadap pemerintah yang dipimpin Eisenkot.  \n\nIsrael: Tibi mendesak Eisenkot untuk menunjukkan ‘keberanian’ dan membentuk pemerintah minoritas dengan Palestina Baca Selengkapnya »  \n\nNamun, partai Yashar m",
+      "originalTitle": "Eisenkot opponents condemn prospect of Israeli government with Palestinian-led parties’ backing",
+      "originalDescription": "Eisenkot opponents condemn prospect of Israeli government with Palestinian-led parties’ backing Submitted by MEE staff on Mon, 12/07/2026 - 12:39 Netanyahu’s Likud and his far-right allies decry a government they say will be backed by ‘terror-supporters’ and ‘enemies of the state’ Israeli former military chief Gadi Eisenkot, leader of the Yashar party, attends a faction meeting at the Knesset, Israel's parliament, in Jerusalem, 30 November 2026 (Reuters/Ronen Zvulun) Off Outgoing Israeli Prime Minister Benjamin Netanyahu’s Likud party and its far-right allies have lashed out at the proposed minority government led by Gadi Eisenkot, which is likely be reliant on Palestinian-led parties' votes. In a statement posted on Netanyahu’s X account, Likud accused Eisenkot of choosing to form a government with “enemies of the state” who “support terrorism”. “Anyone who lends a hand to this disastrous government through support, resignation or abstention will be remembered in infamy and judged by history,” the party said. Eisenkot, a former chief of the Israeli military, informed President Isaac Herzog on Sunday that he had succeeded in forming an “emergency government” which is set to be sworn in next week. An Eisenkot-led bloc currently has 47 members of the Knesset, Israel’s 120-seat parliament. To survive a no-confidence vote, his government would need a simple majority, with more votes in favour than against. Palestinian-led parties, the Joint List and the United Arab List, which hold a combined 19 seats, have previously expressed support for an Eisenkot-led government. Israel: Tibi urges Eisenkot to show 'courage' and form minority government with Palestinians Read More » However, Eisenkot’s Yashar party has yet to reach a coalition agreement with either party or with its other potential partners, the ultra-Orthodox parties. It remains unclear whether Palestinian parties will join Eisenkot’s coalition or provide a safety net from outside by abstaining in parliamentary vot",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-11-30T134631Z_292020638_RC2CYOABG57M_RTRMADP_3_ISRAEL-POLITICS%20%281%29.jpg.jpg?itok=PIT-L5rD",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T13:37:01+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israel-eisenkot-opponents-condemn-prospect-government-palestinian-parties-backing"
+    },
+    {
+      "id": "f4f0804dc8425bcd",
+      "title": "Legislator: Ancol jadi percontohan pengembangan ekosistem pariwisata",
+      "description": "Wakil Ketua Komisi VII DPR RI Lamhot Sinaga mengatakan kawasan Ancol, Jakarta Utara, merupakan salah satu destinasi ...",
+      "originalTitle": "Legislator: Ancol jadi percontohan pengembangan ekosistem pariwisata",
+      "originalDescription": "Wakil Ketua Komisi VII DPR RI Lamhot Sinaga mengatakan kawasan Ancol, Jakarta Utara, merupakan salah satu destinasi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/9ca1345db8d2.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:34:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5905023/legislator-ancol-jadi-percontohan-pengembangan-ekosistem-pariwisata"
+    },
+    {
       "id": "a1548652637ae003",
       "title": "Remaja sempat tunaikan amanah ibu uruskan infak sebelum maut nahas",
       "description": "KOTA TINGGI: Seorang pemuda berusia 18 tahun sempat menunaikan amanah ibunya yang sedang mengerjakan umrah dengan menyediakan juadah infak untuk disedekahkan ke masjid sebelum maut dalam kemalangan jalan raya, semalam.",
@@ -787,6 +862,281 @@
       "region": "",
       "publishedAt": "2026-12-07T13:12:47+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748090/remaja-sempat-tunaikan-amanah-ibu-uruskan-infak-sebelum-maut-nahas"
+    },
+    {
+      "id": "1c70b4c67e58f37e",
+      "title": "Tesla dan SpaceX milik Elon Musk membatalkan pembicaraan terkait merger raksasa",
+      "description": "Kombinasi kedua perusahaan tersebut akan menandai salah satu merger terbesar dalam sejarah.",
+      "originalTitle": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "originalDescription": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T13:04:24+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "84a651702badd3c5",
+      "title": "Pemerintah Israel di bawah kepemimpinan Eisenkot juga akan bergabung dalam serangan AS terhadap Iran",
+      "description": "Pemerintah Israel di bawah kepemimpinan Eisenkot juga akan bergabung dalam serangan AS terhadap Iran\n\nDikirim oleh staf MEE pada Senin, 12/07/2026 - 12:42\n\nPartai Yashar milik calon perdana menteri Gadi Eisenkot menolak klaim dari sekutu-sekutu Netanyahu bahwa ia ingin menghalangi putaran baru serangan terhadap Teheran.\n\nMantan kepala militer dan pemimpin partai Yashar, Gadi Eisenkot, berbicara di Knesset di Yerusalem, 23 November (Reuters/Ronen Zvulun).\n\nPartai Yashar Israel menyatakan bahwa pemimpinnya, Gadi Eisenkot, telah memberitahu Presiden Amerika Serikat Donald Trump dan Perdana Menteri Israel yang akan mengundurkan diri, Benjamin Netanyahu, bahwa ia akan mendukung operasi militer gabungan terhadap Iran.\n\nDalam sebuah unggahan di platform X pada hari Senin, partai tersebut menuduh Menteri Pertahanan yang akan mengundurkan diri, Israel Katz, “berbohong” mengenai posisi Eisenkot tentang perang.\n\nKatz sebelumnya menuduh Eisenkot berusaha membentuk pemerintah dengan cepat untuk menghalangi serangan gabungan terhadap Iran. Ia mengklaim bahwa Eisenkot mengumumkan pembentukan pemerintah darurat “hanya untuk mencegah kemungkinan serangan gabungan Israel-Amerika terhadap Iran”.\n\nKatz menulis di X bahwa Eisenkot menerima penjelasan situasi (briefing) minggu lalu “mengenai tingkat keparahan ancaman” dan bahwa presiden meminta dirinya untuk menahan diri dari membentuk pemerintah. Ia juga mengklaim bahwa “dengan dilantiknya pemerintah yang akan mengandalkan partai-partai Arab yang mendukung terorisme, kemungkinan serangan terhadap Iran akan sepenuhnya dihapuskan”.\n\nBagaimana pemilu mengungkap sumpah sinis Netanyahu untuk 'melindungi' Druze\nWesam Sharaf\nBaca Selengkapnya »\n\nPartai Yashar menanggapi dengan mengatakan: “Berbeda dengan Katz dan rekan-rekannya di Likud, Eisenkot tidak akan pernah membiarkan pertimbangan politik memengaruhi keamanan Israel.\n\n“Klaim bahwa presiden negara meminta Eisenkot untuk menunggu sebelum membentuk pemerintah adalah kebohongan telak lainny",
+      "originalTitle": "Israeli government under Eisenkot would also join US attack Iran",
+      "originalDescription": "Israeli government under Eisenkot would also join US attack Iran Submitted by MEE staff on Mon, 12/07/2026 - 12:42 Prime minister hopeful Gadi Eisenkot's Yashar party rejected claims by Netanyahu allies that he wanted to block a new round of attacks on Tehran Former military chief and Yashar party leader Gadi Eisenkot speaks at the Knesset in Jerusalem, 23 November (Reuters/Ronen Zvulun) Off Israel’s Yashar party says its leader Gadi Eisenkot told US President Donald Trump and outgoing Israeli Prime Minister Benjamin Netanyahu that he would back a joint military operation against Iran. In a post on X on Monday, the party accused outgoing Defense Minister Israel Katz of “lying” about Eisenkot’s position on the war. Katz had accused Eisenkot of trying to form a government quickly to block a joint strike on Iran. He claimed that Eisenkot announced an emergency government “solely to prevent the possibility of a joint Israeli-American attack on Iran”. Katz wrote on X that Eisenkot received a briefing last week “on the severity of the threats” and that the president asked him to hold off forming a government. He also claimed that “with the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out”. How elections exposed Netanyahu's cynical vow to 'protect' the Druze Wesam Sharaf Read More » Yashar, responded, saying: “Unlike Katz and his Likud colleagues, Eisenkot will never let political considerations influence Israel’s security. \"The claim that the president of the state asked Eisenkot to wait before forming a government is yet another outright lie,” the party said. Eisenkot is the current front runner to form Israel's next government but his road to becoming prime minister is still not a done deal and is subject to a vote in the Knesset. His bloc is holding off that vote until at least Thursday as it seeks more support for his incoming government, Israeli media reported. Israel’",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Former%20military%20chief%20and%20Yashar%20party%20leader%20Gadi%20Eisenkot%20speaks%20at%20the%20Knesset%20in%20Jerusalem%2C%2023%20November%202026%20%28Ronen%20Zvulun%20Reuters%29.jpg.jpg?itok=_AjftBuj",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T13:03:30+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israeli-government-under-eisenkot-would-also-join-us-attack-iran"
+    },
+    {
+      "id": "046f87ea5056508e",
+      "title": "Sekutu Israel di Amerika Tengah terus memperdalam hubungan di tengah genosida.",
+      "description": "Sekutu Israel di Amerika Tengah terus memperdalam hubungan di tengah genosida  \n\nDikirim oleh Ana Maria Monjardino pada Sen, 12/07/2026 - 10:17  \n\nPengusiran pelapor khusus PBB oleh Kosta Rika menyoroti pengaruh Israel yang masih bertahan di wilayah tersebut  \n\nPerdana Menteri Israel Benjamin Netanyahu menyapa Presiden Argentina Javier Milei di hadapan Ketua Parlemen Amir Ohana, saat Milei menghadiri parlemen Israel di markas Knesset di Yerusalem, 11 Juni 2025 (Menahem Kahana/AFP)  \n\nPada 28 November 2026, Pelapor Khusus PBB untuk Wilayah Palestina yang Diduduki, Francesca Albanese, ditolak masuk ke Kosta Rika dan ditahan selama 50 jam di Bandara Internasional Juan Santamaria. Penulis sejumlah laporan yang membuktikan genosida di Gaza itu sedang dalam perjalanan untuk menerima gelar doktor kehormatan dari Universitas Kosta Rika ketika ia ditangkap. Langkah tersebut menimbulkan kekhawatiran tentang kebijakan luar negeri Kosta Rika yang pro‑Israel.  \n\nOmer Badilla, direktur‑jenderal otoritas imigrasi Kosta Rika, segera menjelaskan keputusan itu, menyebutnya “subjek peringatan internasional karena kaitannya dengan tindakan teroris”. Ia tidak menyebutkan sumber peringatan tersebut, namun semua mata tertuju pada Washington, yang menjatuhkan sanksi terhadap Albanese pada Juli 2025. Universitas tersebut menuntut penjelasan dan anggota parlemen dari partai sayap kiri Broad Front mengajukan petisi habeas corpus atas namanya.  \n\nSementara kepala hak asasi manusia PBB Volker Turk menyatakan keprihatinan mendalam, Duta Besar Israel untuk PBB Danny Danon memuji keputusan itu, menggambarkan Albanese sebagai propagandis dan legitimator teroris.  \n\nMeskipun memiliki reputasi menghormati hak asasi manusia, Kosta Rika tetap menjaga hubungan dekat dengan Israel sepanjang genosida di Gaza. Faktanya, kecuali pada periode singkat solidaritas pasif pro‑Palestina di Honduras di bawah mantan presiden Xiomara Castro, penangguhan hubungan dengan Israel di Belize, dan pemutusan hubungan di Nik",
+      "originalTitle": "Israel's allies in Central America continue to deepen ties in the face of genocide",
+      "originalDescription": "Israel's allies in Central America continue to deepen ties in the face of genocide Submitted by Ana Maria Monjardino on Mon, 12/07/2026 - 10:17 Costa Rica's expulsion of UN special rapporteur has highlighted Israel's lingering influence on the region Israel's Prime Minister Benjamin Netanyahu addresses Argentina's President Javier Milei in presence of Parliament Speaker Amir Ohana, as Milei attends the Israeli parliament at the Knesset headquarters in Jerusalem, 11 June 2025 (Menahem Kahana/AFP) Off On 28 November 2026, the UN Special Rapporteur on the Occupied Palestinian Territories Francesca Albanese was denied entry into Costa Rica and held for 50 hours at Juan Santamaria International Airport. The author of numerous reports evidencing the genocide in Gaza, Albanese was on her way to receive an honorary doctorate from the University of Costa Rica when she was detained. The move raised concerns about the Central American nation's pro- Israel foreign policy. Omer Badilla, director-general of Costa Rica’s immigration authority, promptly explained the decision, calling her “the subject of an international alert due to links to terrorist acts”. He did not cite the source of the alert but all eyes are on Washington, who imposed sanctions on Albanese in July 2025. The university demanded an explanation and deputies from the left-wing Broad Front party filed a habeas corpus petition on her behalf. While UN human rights chief Volker Turk expressed deep concern, Israeli Ambassador to the UN Danny Danon commended the decision, describing Albanese as a propagandist and terrorist legitimiser. Despite a reputation of respect for human rights, Costa Rica has maintained close ties with Israel throughout the genocide in Gaza. In fact, barring a brief period of passive pro-Palestine solidarity in Honduras under former president Xiomara Castro, suspended ties with Israel in Belize and severed relations in Nicaragua, the majority of Central American governments have silently sustai",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20250611__49YE9RK__v3__MidRes__IsraelArgentinaPoliticsDiplomacyParliament.jpg.jpg?itok=FJLDUvMi",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T13:02:31+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide"
+    },
+    {
+      "id": "b7af4691eab639d8",
+      "title": "FII PRIORITY Miami 2027 siap membahas pergeseran kekuatan ekonomi global",
+      "description": "RIYADH — Institut Future Investment Initiative (FII) mengumumkan pada hari Senin edisi kelima FII PRIORITY Miami, yang akan berlangsung dari 31 Maret hingga 2 April 2027, di Faena Hotel & Forum di Miami Beach. Puncak pertemuan ini akan mempertemukan investor, pembuat kebijakan, inovator, dan eksekutif bisnis dari seluruh dunia untuk meneliti kekuatan-kekuatan yang mentransformasi ekonomi global dan mengidentifikasi peluang-peluang yang muncul dari era baru disrupsi dan pertumbuhan. Diadakan dengan tema “Era Baru: Pergeseran Kekuatan”, puncak pertemuan ini akan mengeksplorasi bagaimana pengaruh semakin ditentukan oleh akses ke komputasi, energi, modal, dan infrastruktur kritis. Seiring kecerdasan buatan mempercepat permintaan daya, aliran investasi global diarahkan ulang ke koridor pertumbuhan baru, dan realignment geopolitik membentuk ulang pasar, para pemimpin menghadapi pertanyaan penentu: siapa yang akan membentuk era kepemimpinan ekonomi berikutnya. Dari investor berdaulat dan korporasi global hingga pelopor teknologi dan pembuat kebijakan, para peserta akan meneliti bagaimana kekuatan-kekuatan ini mendefinisikan ulang industri, mentransformasi strategi investasi, dan menciptakan pusat-pusat gravitasi ekonomi baru. Kepala Eksekutif Institut FII, Putri Dr. Maha bint Mishari, mengatakan: “Keseimbangan kekuatan global sedang dibentuk ulang oleh konvergensi AI, energi, dan investasi. Keputusan yang dibuat hari ini mengenai infrastruktur, teknologi, dan alokasi modal akan menentukan siapa yang akan memimpin ekonomi esok hari. FII PRIORITY Miami menyediakan platform bagi para pemimpin tidak hanya untuk mendiskusikan pergeseran-pergeseran ini, tetapi juga untuk membangun kemitraan, investasi, dan solusi-solusi yang akan mendefinisikan masa depan pertumbuhan dan peluang.” Sebagai salah satu persimpangan utama dunia untuk investasi, inovasi, dan bisnis internasional, Miami menyediakan pengaturan yang ideal untuk percakapan-percakapan yang membentuk masa depan pertumbuhan",
+      "originalTitle": "FII PRIORITY Miami 2027 set to discuss shifts in global economic power",
+      "originalDescription": "RIYADH — The Future Investment Initiative (FII) Institute announced on Monday the fifth edition of FII PRIORITY Miami, taking place from March 31 to April 2, 2027, at the Faena Hotel & Forum in Miami Beach. The summit will convene investors, policymakers, innovators and business executives from around the world to examine the forces transforming the global economy and identify the opportunities emerging from a new era of disruption and growth. Held under the theme “The New Era: Power Shift,” the summit will explore how influence is increasingly being determined by access to compute, energy, capital and critical infrastructure. As artificial intelligence accelerates demand for power, global investment flows are redirected toward new growth corridors, and geopolitical realignment reshapes markets, leaders face a defining question: who will shape the next era of economic leadership. From sovereign investors and global corporations to technology pioneers and policymakers, participants will examine how these forces are redefining industries, transforming investment strategies and creating new centers of economic gravity. Chief Executive Officer of FII Institute Princess Dr. Maha bint Mishari said: “The global balance of power is being reshaped by the convergence of AI, energy and investment. The decisions made today about infrastructure, technology and capital allocation will determine who leads tomorrow's economy. FII PRIORITY Miami provides a platform for leaders not only to discuss these shifts, but to build the partnerships, investments and solutions that will define the future of growth and opportunity.” As one of the world's foremost crossroads for investment, innovation and international business, Miami provides the ideal setting for conversations shaping the future of global growth. Through its signature focus on The Americas Opportunity, FII PRIORITY Miami 2027 will spotlight a region emerging as one of the most dynamic investment frontiers in the world. Leaders",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805534.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:50:10+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666787/saudi-arabia/fii-priority-miami-2027-set-to-discuss-shifts-in-global-economic-power"
+    },
+    {
+      "id": "2ce46865a68049fc",
+      "title": "Bintang yang diabaikan oleh media Hollywood: 13 aktor Arab terhebat (Bagian 1)",
+      "description": "Bintang Hollywood media mengabaikan: 13 aktor Arab terbesar (Bagian 1) Diberikan oleh Joseph Fahim pada Fri, 12 / 04 / 2026 - 09: 08 Dalam salah satu perhitungan mundur kami, kritikus film MeE Joseph Fahim melihat beberapa aktor yang telah mendefinisikan film Arab di Netflix Ola, Hed Sabry 's karakter (kanan) menghadapi tantangan saat dia mencoba untuk mencari suami (Netflix) Off setiap tahun, publikasi Inggris-bahasa membawanya pada dirinya sendiri untuk mengompile sebuah \"paling umum dari\" daftar film yang selalu memicu keributan di atasnya. Sebagian besar memiliki kebiasaan overlooking film Arab, mundur ke kategori sinema muncul dengan pengaruh internasional kecil melampaui mereka hot- tombol politik. Pada tahun 2020, platform hiburan Amerika IndieWire gagal untuk memasukkan satu film oleh seorang pembuat film wanita Arab dalam daftar dari 111 film terbaik yang diarahkan oleh perempuan. Lebih baru-baru ini adalah usaha Variety pada collating daftar aktor besar. Bisa ditebak, itu tidak menampilkan seorang pemain Arab. Salah satu masalah terbesar dalam daftar tersebut adalah judul dari \"The 100 Greatest Movie Stars of All Time\". Ini bukan daftar dari 100 bintang Hollywood terbesar sepanjang masa, meskipun sebagian besar yang dipilih adalah bintang Hollywood - 94 persen, tepatnya. Hanya enam lainnya ikon performer membuat cut, lima dari mereka juga telah membintangi film Hollywood. Daftar ini membuat upaya yang rumit untuk tampil beragam, jelas dalam penyertaan banyak legenda Afrika-Amerika dan aneh performer seperti Divine, bintang John Waters yang dipuja sampah pelana. Tapi ada batas-batas untuk inklusif daftar seperti: gagal untuk menggabungkan satu bintang Hispanik tunggal, misalnya, menghadap seperti Rita Hayworth dan Anthony Quinn. Lists dari Variety dan IndieWire ilk terus untuk melihat sejarah film melalui prisma Amerika yang sangat sempit. Bintang Timur: Umm Kulthum dan kelahiran diva Arab Baca Lebih \"Kriteria mereka untuk kebesaran mengorbit Hollywood bahk",
+      "originalTitle": "Stars the Hollywood media ignores: The 13 greatest Arab actors (Part 1)",
+      "originalDescription": "Stars the Hollywood media ignores: The 13 greatest Arab actors (Part 1) Submitted by Joseph Fahim on Fri, 12/04/2026 - 09:08 In part one of our countdown, MEE's film critic Joseph Fahim looks at some the actors that have defined Arab cinema In Netflix's Ola, Hend Sabry's character (right) faces challenges as she tries to find a husband (Netflix) Off Every year, an English-language publication takes it upon itself to compile an invariably generic “best of” film list that inevitably sparks an uproar over its glaring omissions. Most have a habit of overlooking Arab film, relegating it to the category of emerging cinemas with little international clout beyond their hot-button politics. In 2020, the American entertainment platform IndieWire failed to include a single film by an Arab woman filmmaker in its list of the 111 best films directed by women . More recently is Variety’s attempt at collating a list of great actors. Predictably, it featured not a single Arab performer. One of the list’s biggest problems lies in its very title: “The 100 Greatest Movie Stars of All Time”. This is not a list of the 100 greatest Hollywood stars of all time, even though the vast majority of those selected are, in fact, Hollywood stars- 94 percent, to be exact. Only six other iconic performers made the cut, five of whom have also starred in Hollywood films. The list makes a concerted effort to appear diverse, evident in its inclusion of numerous African-American legends and queer performers such as Divine, the star of John Waters’s adored trashy satires. But there are limits to the inclusivity of such lists: it fails to incorporate a single Hispanic star, for instance, overlooking the likes of Rita Hayworth and Anthony Quinn. Lists of the Variety and IndieWire ilk continue to view film history through the frustratingly narrow American prism. The Star of the East: Umm Kulthum and the birth of the Arab diva Read More » Their criteria for greatness orbits Hollywood even when they venture be",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AAAABf6NIKfj29NWFMwr8-i0_nOeAvgKEM2D7qWzkhvQqYGJjIfoJMAJPh9FeyH9SvZPEMtNFf5IVXhbIo92o2Qknra1RFAM.jpeg.jpg?itok=KV2BDnKv",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T12:47:02+00:00",
+      "originalUrl": "https://www.middleeasteye.net/discover/stars-hollywood-media-ignores-13-greatest-arab-actors"
+    },
+    {
+      "id": "3c786528d6e3f2de",
+      "title": "Direktorat Jenderal Paspor jelaskan langkah perpanjangan Kartu Penduduk ibu warga negara secara daring lewat Absher",
+      "description": "Direktorat Jenderal Paspor Arab Saudi mengumumkan perpanjangan Kartu Penduduk untuk ibu warga negara kini bisa dilakukan secara daring melalui platform Absher.",
+      "originalTitle": "Direktorat Jenderal Paspor jelaskan langkah perpanjangan Kartu Penduduk ibu warga negara secara daring lewat Absher",
+      "originalDescription": "Direktorat Jenderal Paspor Arab Saudi mengumumkan perpanjangan Kartu Penduduk untuk ibu warga negara kini bisa dilakukan secara daring melalui platform Absher.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796645781230-CPL_Nkig.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:46:51+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/uvq7stp87"
+    },
+    {
+      "id": "c6c9cddc1d6a7f59",
+      "title": "Film santri Dayah MUDI raih penghargaan Sanffest 2026",
+      "description": "Film pendek \"Tsiqah\" karya santri Dayah MUDI (Ma’hadal ‘Ulum Diniyyah Islamiyyah), Aceh, ...",
+      "originalTitle": "Film santri Dayah MUDI raih penghargaan Sanffest 2026",
+      "originalDescription": "Film pendek \"Tsiqah\" karya santri Dayah MUDI (Ma’hadal ‘Ulum Diniyyah Islamiyyah), Aceh, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/santri3.jpeg",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:43:10+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5904887/film-santri-dayah-mudi-raih-penghargaan-sanffest-2026"
+    },
+    {
+      "id": "9425fe25d9302d81",
+      "title": "Musim Bastha Riyadh Ketujuh Dimulai di Enam Lokasi Selama 50 Hari",
+      "description": "Musim Bastha Riyadh ketujuh resmi dibuka di Jalan Tahlia dan akan berlangsung selama 50 hari di enam lokasi berbeda di ibu kota.",
+      "originalTitle": "Musim Bastha Riyadh Ketujuh Dimulai di Enam Lokasi Selama 50 Hari",
+      "originalDescription": "Musim Bastha Riyadh ketujuh resmi dibuka di Jalan Tahlia dan akan berlangsung selama 50 hari di enam lokasi berbeda di ibu kota.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796646537562-2MSE0Uwt.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:29:24+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/luu1sfjam"
+    },
+    {
+      "id": "bc77f3dbcc9ab5da",
+      "title": "DPR RI segera susun UU untuk perkuat perlindungan korban perundungan",
+      "description": "ANTARA - DPR RI segera menetapkan undang-undang guna memperkuat perlindungan hukum bagi para korban perundungan ...",
+      "originalTitle": "DPR RI segera susun UU untuk perkuat perlindungan korban perundungan",
+      "originalDescription": "ANTARA - DPR RI segera menetapkan undang-undang guna memperkuat perlindungan hukum bagi para korban perundungan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/DPR-RI-SEGERA-SUSUN-UU-UNTUK-PERKUAT-PERLINDUNGAN-KORBAN-PERUNDUNGAN.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:27:04+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5904819/dpr-ri-segera-susun-uu-untuk-perkuat-perlindungan-korban-perundungan"
+    },
+    {
+      "id": "0869c6ba16446dcb",
+      "title": "Bisakah Azerbaijan mempertahankan hubungan dengan Israel sambil menghindari perang dengan Iran?",
+      "description": "Bisakah Azerbaijan mempertahankan hubungan dengan Israel sambil menghindari perang dengan Iran? Diajukan oleh Shady Ibrahim pada Kamis, 12/03/2026 - 18:15\n\nKesepakatan minyak-demi-senjata membangun aliansi mereka, tetapi konflik regional yang sedang berlangsung berisiko mengubahnya menjadi beban.\n\nPerdana Menteri Israel Benjamin Netanyahu dan Presiden Azerbaijan Ilham Aliyev terlihat dalam pertemuan tahun 2016 di Baku (Dokumen resmi).\n\nKetegangan terlihat jelas di Ruang Oval minggu ini, ketika Presiden Amerika Serikat Donald Trump dan Presiden Azerbaijan Ilham Aliyev menandatangani piagam yang memperdalam hubungan pertahanan dan ekonomi bilateral. Ketika percakapan beralih ke Iran, Trump mengatakan bahwa Washington tidak mencari kesepakatan dengan Teheran. Duduk di sampingnya, Aliyev mengatakan ia berharap kedua negara akan membuat perdamaian.\n\nSejak Agustus 2025, Washington telah dalam pembicaraan dengan Baku tentang membawa Azerbaijan ke dalam Perjanjian Abraham. Selama bertahun-tahun, Baku telah menjual minyak ke Israel dan membeli senjatanya; bergabung dengan perjanjian tersebut akan memberikan dukungan publik AS untuk hubungan itu, pada saat ketika Aliyev ingin mempertahankan kebebasan untuk tetap di luar perang di ambang pintu negaranya.\n\nPada Maret tahun lalu, setelah serangan drone terhadap eksklaf Nakhchivan, pemimpin Azerbaijan memperingatkan bahwa serangan akan dihadapi dengan “kekuatan besi”, dan mulai memobilisasi angkatan bersenjata negara tersebut. Selama beberapa hari yang tegang, tampaknya perang Iran mungkin meluas ke Kaukasus Selatan.\n\nTeheran menjawab dengan menyerukan Azerbaijan untuk “mengusir Zionis” dari tanahnya dan berhenti membahayakan keamanan Iran. Tetapi suhu segera turun, dengan presiden Iran secara resmi menyangkal peran apa pun dalam serangan Nakhchivan dan bersumpah untuk menyelidiki.\n\nKrisis berlalu, tetapi pertanyaan utama tetap ada: bagaimana sebuah republik bekas Soviet yang mayoritas Syiah menjadi salah satu aset paling berharg",
+      "originalTitle": "Can Azerbaijan maintain ties with Israel while avoiding Iran war?",
+      "originalDescription": "Can Azerbaijan maintain ties with Israel while avoiding Iran war? Submitted by Shady Ibrahim on Thu, 12/03/2026 - 18:15 Oil-for-arms arrangement built their alliance, but ongoing regional conflict risks turning it into a liability Israeli Prime Minister Benjamin Netanyahu and Azerbaijani President Ilham Aliyev are pictured during a 2016 meeting in Baku (Handout) Off Tensions were on display in the Oval Office this week, when US President Donald Trump and Azerbaijani President Ilham Aliyev signed a charter deepening bilateral defence and economic ties. When the conversation turned to Iran , Trump said Washington was not seeking an agreement with Tehran. Sitting beside him, Aliyev said he hoped the two countries would make peace. As early as August 2025, Washington was in talks with Baku about bringing Azerbaijan into the Abraham Accords. For years, Baku has sold oil to Israel and bought its weapons ; joining the accords would give that relationship a public US endorsement, at a time when Aliyev wants to preserve the freedom to stay out of a war on his own doorstep. This past March, after a drone strike on the exclave of Nakhchivan, the Azerbaijani leader warned that attacks would be met with an “ iron fist ”, and began mobilising the country’s armed forces. For a few tense days, it looked as though the Iran war might spill into the South Caucasus. Tehran answered by calling on Azerbaijan to “ expel the Zionists ” from its soil and stop endangering Iran’s security. But the temperature soon dropped, with Iran’s president officially denying any role in the Nakhchivan attack and vowing to investigate. The crisis passed, but the central question lingered: how did a Shia-majority former Soviet republic become one of Israel’s most valuable assets against Iran - and how far can that partnership go before Baku pays the price? Growing relations Israel’s interest in Azerbaijan began in Tehran in 1979. Under the shah, Iran became the second Muslim-majority country to recognise I",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/azerbaijan-israel-baku-meeting-netanyahu-aliyev-2016-handout.jpg.jpg?itok=O5LDrcnR",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T12:22:48+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/can-azerbaijan-maintain-ties-israel-while-avoiding-iran-war"
+    },
+    {
+      "id": "b7391b99412aeb01",
+      "title": "Israel menewaskan enam orang dan melukai 16 orang di Gaza dalam 24 jam.",
+      "description": "Israel menewaskan enam orang dan melukai 16 orang di Gaza dalam 24 jam\n\nSerangan Israel menewaskan enam warga Palestina dan melukai 16 orang di Gaza selama 24 jam terakhir, kata kementerian Palestina pada Senin. Jumlah korban tewas sejak “ceasefire” dimulai pada 11 Oktober 2025 telah meningkat menjadi 1,745, dengan 6,307 orang terluka sementara Israel terus menyerang Palestina di Jalur yang terkepung hampir setiap hari. Tim juga telah menemukan 859 jenazah sejak gencatan senjata dimulai. Genosida Israel di Gaza telah menewaskan setidaknya 74,818 warga Palestina dan melukai lebih dari 176,448 orang sejak 7 Oktober 2023.",
+      "originalTitle": "Israel kills six and wounds 16 in Gaza in 24 hours",
+      "originalDescription": "Israel kills six and wounds 16 in Gaza in 24 hours Israeli attacks killed six Palestinians and wounded 16 in Gaza over the past 24 hours, the Palestinian ministry said said on Monday. The death toll since the \"ceasefire\" began on 11 October 2025 has risen to 1,745, with 6,307 people wounded as Israel continues t0 attack Palestinians on the besiged Strip on a almost daily basis. Teams have also recovered 859 bodies since the truce began. Israel’s genocide on Gaza has killed at least 74,818 Palestinians and wounded more than 176,448 since 7 October 2023.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T12:20:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-and-wounds-16-gaza-24-hours"
     },
     {
       "id": "3263179ae9251323",
