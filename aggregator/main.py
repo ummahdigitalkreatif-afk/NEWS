@@ -34,7 +34,7 @@ GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models"
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "").strip()
 GROQ_TIMEOUT = 30
-GROQ_MIN_INTERVAL_SEC = 0.35
+GROQ_MIN_INTERVAL_SEC = 0.35  # Jeda ringan antar request agar tidak memicu burst limit
 
 PREFERRED_GROQ_MODELS = [
     GROQ_MODEL,
@@ -114,7 +114,6 @@ def save_json(path, data):
     with open(temp_path, "w", encoding="utf-8") as file:
         json.dump(data, file, ensure_ascii=False, indent=2)
 
-    # Penulisan atomik mencegah file JSON terpotong jika proses gagal.
     os.replace(temp_path, path)
 
 
@@ -286,37 +285,40 @@ def parse_iso_datetime(value):
 
 def get_published_date(entry):
     now_utc = datetime.now(timezone.utc)
-    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    parsed_date = None
 
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if parsed:
         try:
-            dt = datetime.fromtimestamp(timegm(parsed), timezone.utc)
-            if dt > now_utc:
-                dt = now_utc
-            return dt.isoformat()
+            parsed_date = datetime.fromtimestamp(timegm(parsed), timezone.utc)
         except Exception:
-            pass
+            parsed_date = None
 
-    for field in ("published", "updated", "pubDate", "date"):
-        value = entry.get(field)
-        if not value:
-            continue
-        try:
-            date = parsedate_to_datetime(str(value))
-            if date.tzinfo is None:
-                date = date.replace(tzinfo=timezone.utc)
-            dt = date.astimezone(timezone.utc)
-            if dt > now_utc:
-                dt = now_utc
-            return dt.isoformat()
-        except Exception:
-            date = parse_iso_datetime(value)
-            if date is not None:
-                if date > now_utc:
-                    date = now_utc
-                return date.isoformat()
+    if parsed_date is None:
+        for field in ("published", "updated", "pubDate", "date"):
+            value = entry.get(field)
+            if not value:
+                continue
+            try:
+                date = parsedate_to_datetime(str(value))
+                if date.tzinfo is None:
+                    date = date.replace(tzinfo=timezone.utc)
+                parsed_date = date.astimezone(timezone.utc)
+                break
+            except Exception:
+                date = parse_iso_datetime(value)
+                if date is not None:
+                    parsed_date = date
+                    break
 
-    return now_utc.isoformat()
+    if parsed_date is None:
+        parsed_date = now_utc
+
+    # Cegah tanggal masa depan (akibat zona waktu RSS salah) mengunci urutan paling atas
+    if parsed_date > now_utc:
+        parsed_date = now_utc
+
+    return parsed_date.isoformat()
 
 
 def get_article_datetime(article):
@@ -324,16 +326,11 @@ def get_article_datetime(article):
 
 
 def article_sort_key(article):
-    """
-    Urutkan berdasarkan waktu masuk/diperbarui (fetchedAt) terbaru lebih dulu,
-    lalu publishedAt terbaru. Artikel lama tanpa fetchedAt tetap memakai publishedAt.
-    """
-    fetch_dt = parse_iso_datetime(article.get("fetchedAt", ""))
     pub_dt = get_article_datetime(article)
-
-    fetch_ts = fetch_dt.timestamp() if fetch_dt else (pub_dt.timestamp() if pub_dt else 0.0)
+    fetch_dt = parse_iso_datetime(article.get("fetchedAt", ""))
     pub_ts = pub_dt.timestamp() if pub_dt else 0.0
-    return (fetch_ts, pub_ts)
+    fetch_ts = fetch_dt.timestamp() if fetch_dt else pub_ts
+    return (pub_ts, fetch_ts)
 
 
 # =========================================================
@@ -1670,42 +1667,124 @@ FOOTBALL_DIRECT_KEYWORDS = [
 ]
 
 FOOTBALL_TEAM_KEYWORDS = [
-    "real madrid", "barcelona", "atletico madrid",
-    "manchester united", "manchester city", "liverpool",
-    "arsenal", "chelsea", "tottenham hotspur", "tottenham",
-    "bayern munich", "borussia dortmund",
-    "paris saint germain", "paris saint-germain", "psg",
-    "juventus", "inter milan", "ac milan", "napoli",
-    "ajax", "benfica", "porto", "sporting lisbon",
-    "al nassr", "al hilal", "al ittihad", "al ahli",
-    "al shabab", "al fateh", "al ettifaq",
-    "persib bandung", "persija jakarta", "persebaya surabaya",
-    "psm makassar", "arema fc", "borneo fc", "bali united",
-    "persik kediri", "persis solo", "psis semarang",
-    "madura united", "dewa united"
+    "real madrid",
+    "barcelona",
+    "atletico madrid",
+    "manchester united",
+    "manchester city",
+    "liverpool",
+    "arsenal",
+    "chelsea",
+    "tottenham hotspur",
+    "tottenham",
+    "bayern munich",
+    "borussia dortmund",
+    "paris saint germain",
+    "paris saint-germain",
+    "psg",
+    "juventus",
+    "inter milan",
+    "ac milan",
+    "napoli",
+    "ajax",
+    "benfica",
+    "porto",
+    "sporting lisbon",
+    "al nassr",
+    "al hilal",
+    "al ittihad",
+    "al ahli",
+    "al shabab",
+    "al fateh",
+    "al ettifaq",
+    "persib bandung",
+    "persija jakarta",
+    "persebaya surabaya",
+    "psm makassar",
+    "arema fc",
+    "borneo fc",
+    "bali united",
+    "persik kediri",
+    "persis solo",
+    "psis semarang",
+    "madura united",
+    "dewa united"
 ]
 
 STRONG_FOOTBALL_MARKERS = [
-    "sepak bola", "football", "soccer", "fifa", "uefa",
-    "piala dunia", "world cup", "liga inggris", "premier league",
-    "la liga", "serie a", "bundesliga", "ligue 1",
-    "saudi pro league", "liga arab saudi", "liga 1 indonesia",
-    "bri liga 1", "champions league", "europa league", "timnas",
-    "striker", "goalkeeper", "penjaga gawang", "kiper",
-    "offside", "hat trick", "clean sheet", "kick off", "kickoff",
-    "adu penalti", "tendangan bebas", "tendangan sudut",
-    "kartu merah", "kartu kuning", "mencetak gol", "cetak gol",
-    "gol kemenangan", "top skor"
+    "sepak bola",
+    "football",
+    "soccer",
+    "fifa",
+    "uefa",
+    "piala dunia",
+    "world cup",
+    "liga inggris",
+    "premier league",
+    "la liga",
+    "serie a",
+    "bundesliga",
+    "ligue 1",
+    "saudi pro league",
+    "liga arab saudi",
+    "liga 1 indonesia",
+    "bri liga 1",
+    "champions league",
+    "europa league",
+    "timnas",
+    "striker",
+    "goalkeeper",
+    "penjaga gawang",
+    "kiper",
+    "offside",
+    "hat trick",
+    "clean sheet",
+    "kick off",
+    "kickoff",
+    "adu penalti",
+    "tendangan bebas",
+    "tendangan sudut",
+    "kartu merah",
+    "kartu kuning",
+    "mencetak gol",
+    "cetak gol",
+    "gol kemenangan",
+    "top skor"
 ] + FOOTBALL_TEAM_KEYWORDS
 
 FOOTBALL_CONTEXT_KEYWORDS = [
-    "pemain", "pelatih", "klub", "tim", "liga",
-    "pertandingan", "laga", "kompetisi", "transfer", "penyerang",
-    "mencetak gol", "cetak gol", "gol kemenangan",
-    "menang", "kalah", "imbang", "imbang tanpa gol",
-    "skor", "klasemen", "juara", "runner up", "top skor",
-    "pencetak gol", "kapten", "debut", "kartu merah", "kartu kuning",
-    "penalti", "babak pertama", "babak kedua", "semifinal", "final"
+    "pemain",
+    "pelatih",
+    "klub",
+    "tim",
+    "liga",
+    "pertandingan",
+    "laga",
+    "kompetisi",
+    "transfer",
+    "penyerang",
+    "mencetak gol",
+    "cetak gol",
+    "gol kemenangan",
+    "menang",
+    "kalah",
+    "imbang",
+    "imbang tanpa gol",
+    "skor",
+    "klasemen",
+    "juara",
+    "runner up",
+    "top skor",
+    "pencetak gol",
+    "kapten",
+    "debut",
+    "kartu merah",
+    "kartu kuning",
+    "penalti",
+    "babak pertama",
+    "babak kedua",
+    "semifinal",
+    "final"
 ]
 
 
@@ -1768,12 +1847,26 @@ def is_football_news(
     has_football_anchor = contains_complete_keyword(
         normalized,
         [
-            "football", "soccer", "sepak bola", "fifa", "uefa",
-            "liga inggris", "liga spanyol", "liga italia",
-            "liga arab saudi", "saudi pro league", "premier league",
-            "la liga", "bundesliga", "serie a", "liga 1 indonesia",
-            "bri liga 1", "afc champions league", "champions league",
-            "timnas", "tim nasional sepak bola"
+            "football",
+            "soccer",
+            "sepak bola",
+            "fifa",
+            "uefa",
+            "liga inggris",
+            "liga spanyol",
+            "liga italia",
+            "liga arab saudi",
+            "saudi pro league",
+            "premier league",
+            "la liga",
+            "bundesliga",
+            "serie a",
+            "liga 1 indonesia",
+            "bri liga 1",
+            "afc champions league",
+            "champions league",
+            "timnas",
+            "tim nasional sepak bola"
         ]
     )
 
@@ -1874,45 +1967,22 @@ def build_localized_versions(
     original_title,
     original_description,
     src_lang,
-    category_id,
-    pretranslated_id_title="",
-    pretranslated_id_desc="",
-    pretranslated_id_title_engine="not_required",
-    pretranslated_id_desc_engine="not_required"
+    category_id
 ):
-    """
-    Aturan:
-    - src_lang == 'id':
-      - news_id: tetap Indonesia (title, description, category_id)
-      - news_en: diterjemahkan ke Inggris (title, description, category_en)
-    - src_lang == 'ms':
-      - news_id: dibiarkan saja (title, description, category_id)
-      - news_en: diterjemahkan ke Inggris (title, description, category_en)
-    - src_lang == 'en':
-      - news_id: diterjemahkan ke Indonesia (title, description, category_id)
-      - news_en: tetap Inggris (title, description, category_en)
-    """
     src = normalize_lang_code(src_lang)
     category_en = translate_category_to_en(category_id)
 
     # Versi ID (untuk news_id.json)
     if src == "en":
-        if pretranslated_id_title:
-            id_title = pretranslated_id_title
-            id_desc = pretranslated_id_desc
-            id_title_engine = pretranslated_id_title_engine
-            id_desc_engine = pretranslated_id_desc_engine
-        else:
-            id_title, id_desc, id_title_engine, id_desc_engine = translate_article_fields(
-                original_title, original_description, "en", "id"
-            )
+        id_title, id_desc, id_title_engine, id_desc_engine = translate_article_fields(
+            original_title, original_description, "en", "id"
+        )
         id_lang = "id" if (
             id_title_engine != "failed"
             and (not original_description or id_desc_engine != "failed")
         ) else "en"
         id_translated = id_lang == "id"
     else:
-        # Untuk 'id' maupun 'ms': dibiarkan saja untuk news_id.json
         id_title = original_title
         id_desc = original_description
         id_title_engine = "unchanged"
@@ -1929,7 +1999,6 @@ def build_localized_versions(
         en_lang = "en"
         en_translated = False
     else:
-        # Untuk 'id' maupun 'ms': terjemahkan ke bahasa Inggris
         en_title, en_desc, en_title_engine, en_desc_engine = translate_article_fields(
             original_title, original_description, src, "en"
         )
@@ -2042,44 +2111,30 @@ def fetch_source(source, categories):
                 result["filtered"] += 1
                 continue
 
-            # Terjemahkan dulu ke ID jika sumber bahasa Inggris agar filter & kategorisasi akurat
-            pre_id_title = ""
-            pre_id_desc = ""
-            pre_id_title_engine = "not_required"
-            pre_id_desc_engine = "not_required"
-
-            if source_language == "en":
-                pre_id_title, pre_id_desc, pre_id_title_engine, pre_id_desc_engine = translate_article_fields(
-                    original_title, original_description, "en", "id"
-                )
-
-            filter_title = pre_id_title or original_title
-            filter_desc = pre_id_desc or original_description
-
             if is_football_news(
-                title=filter_title,
-                description=filter_desc,
+                title=original_title,
+                description=original_description,
                 original_title=original_title,
                 original_description=original_description
             ):
                 result["filtered"] += 1
                 result["filteredFootball"] += 1
-                logging.info("BERITA SEPAK BOLA DITOLAK: %s", filter_title[:150])
+                logging.info("BERITA SEPAK BOLA DITOLAK: %s", original_title[:150])
                 continue
 
             if is_non_muslim_topic(
-                title=filter_title,
-                description=filter_desc,
+                title=original_title,
+                description=original_description,
                 original_title=original_title,
                 original_description=original_description
             ):
                 result["filtered"] += 1
-                logging.debug("TOPIK NON-MUSLIM DISARING: %s", filter_title[:150])
+                logging.debug("TOPIK NON-MUSLIM DISARING: %s", original_title[:150])
                 continue
 
             category_id, tags = categorize(
-                filter_title,
-                filter_desc,
+                original_title,
+                original_description,
                 categories,
                 original_title=original_title,
                 original_description=original_description
@@ -2093,11 +2148,7 @@ def fetch_source(source, categories):
                 original_title=original_title,
                 original_description=original_description,
                 src_lang=source_language,
-                category_id=category_id,
-                pretranslated_id_title=pre_id_title,
-                pretranslated_id_desc=pre_id_desc,
-                pretranslated_id_title_engine=pre_id_title_engine,
-                pretranslated_id_desc_engine=pre_id_desc_engine
+                category_id=category_id
             )
 
             status = meta["translationStatus"]
@@ -2316,6 +2367,7 @@ def merge_duplicate_metadata(preferred, other):
         if not result.get(field) and other.get(field):
             result[field] = other[field]
 
+    # Pertahankan publishedAt & fetchedAt paling baru agar update naik ke urutan teratas
     pub_pref = get_article_datetime(preferred)
     pub_other = get_article_datetime(other)
     if pub_other and (not pub_pref or pub_other > pub_pref):
@@ -2372,11 +2424,11 @@ def merge_localized_articles(new_articles, old_articles, target_lang):
         article["originalUrl"] = url
         article["id"] = generate_id(url)
 
+        # Normalisasi publishedAt lama jika masih ada tanggal masa depan
         pub_dt = get_article_datetime(article)
         if pub_dt and pub_dt > now_utc:
             article["publishedAt"] = now_utc.isoformat()
 
-        # Artikel lama tanpa fetchedAt memakai publishedAt lamanya agar berita baru tetap di atas
         if not article.get("fetchedAt"):
             article["fetchedAt"] = article.get("publishedAt", now_utc.isoformat())
 
