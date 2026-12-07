@@ -1,11 +1,11 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-07T15:27:28.324407+00:00",
-  "total": 346,
-  "newArticles": 262,
+  "status": "partial",
+  "lastUpdated": "2026-12-07T17:21:32.709606+00:00",
+  "total": 357,
+  "newArticles": 221,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 20,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 3,
       "filtered": 22,
-      "filteredFootball": 2,
+      "filteredFootball": 6,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 33,
+      "raw": 36,
       "accepted": 3,
-      "filtered": 30,
-      "filteredFootball": 0,
-      "translated": 33,
+      "filtered": 33,
+      "filteredFootball": 1,
+      "translated": 36,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 1,
+      "filtered": 49,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 13,
-      "filtered": 7,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
+      "accepted": 21,
+      "filtered": 29,
       "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 3,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -237,28 +237,28 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 28,
-      "filtered": 22,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 50,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 198,
+    "translatedArticles": 201,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1790
+    "cacheEntries": 1850
   },
   "images": {
-    "found": 346,
+    "found": 357,
     "missing": 0
   },
   "articles": [
@@ -588,6 +588,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748586/suami-makan-asam-pedas-daging-sampai-bertambah-rupanya-itu-hidangan"
     },
     {
+      "id": "111647b4ba26add5",
+      "title": "Attorney General Launches the First Prosecution Strategy for 2027-2030",
+      "description": "Attorney General Dr. Khalid Al-Yusuf launched the Saudi Arabian Prosecution’s first strategy for 2027-2030 to enhance criminal justice and strengthen the rule of law.",
+      "originalTitle": "Jaksa Agung Luncurkan Strategi Pertama Kejaksaan 2027-2030",
+      "originalDescription": "Jaksa Agung Dr. Khalid Al-Yusuf meluncurkan strategi pertama Kejaksaan Arab Saudi 2027-2030 untuk meningkatkan keadilan pidana dan memperkuat supremasi hukum.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796663257586-jGDefmlI.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T17:07:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fayb2d8lh"
+    },
+    {
       "id": "b240ae0bca6bc72a",
       "title": "Offering sexual services on Michat, 'Sofea' jailed for one month, fined RM4,000",
       "description": "KUALA TERENGGANU: A man using the MiChat account name ‘Sofea’ was sentenced to one month in prison and fined RM4,000 by the Syariah High Court here today, after being found guilty of encouraging sin.",
@@ -663,6 +688,108 @@
       "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1748537/jdt-beraksi-di-stadium-larkin-bagi-baki-perlawanan-acc"
     },
     {
+      "id": "9ca563c0350b42c8",
+      "title": "Several Important Inputs for the Bill Amending the Law on the Management of Hajj Finance",
+      "description": "JAKARTA‑ Sejumlah ormas Islam menyampaikan masukan kepada Komisi VIII DPR RI dalam Rapat Dengar Pendapat Umum (RDPU), terkait Rancangan Undang‑Undang (RUU) tentang Perubahan atas Undang‑Undang Nomor 34 Tahun 2014...",
+      "originalTitle": "Sejumlah Masukan Penting untuk RUU Perubahan Atas UU Pengelolaan Keuangan Haji",
+      "originalDescription": "JAKARTA- Sejumlah ormas Islam menyampaikan masukan kepada Komisi VIII DPR RI dalam Rapat Dengar Pendapat Umum (RDPU), terkait Rancangan Undang-Undang (RUU) tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2014...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207234826-743.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T16:58:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpopdw320/sejumlah-masukan-penting-untuk-ruu-perubahan-atas-uu-pengelolaan-keuangan-haji"
+    },
+    {
+      "id": "a20afec4d18e2544",
+      "title": "Figures Who Completed the Recitation of the Quran in a Single Rak'ah (5-8): The Pious and Ascetic Scholars",
+      "description": "JAKARTA— The next figures who have completed the recitation of the Quran in a single rakaat come from the Salaf generation, among the ranks of scholars and Sufis. If the previous article has already explained four figures who once...",
+      "originalTitle": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (5-8): Para Ulama Wara dan Zuhud",
+      "originalDescription": "JAKARTA— Tokoh-tokoh yang pernah mengkhatamkan Alquran dalam satu rakaat berikutnya berasal dari generasi salaf dari kalangan ulama dan kaum sufi. Jika pada artikel sebelumnya sudah dijelaskan empat tokoh yang pernah...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/095008800-1681240086-830-556.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars",
+        "The Quran and Hadith"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T16:32:31+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpoom7320/tokohtokoh-yang-khatamkan-alquran-dalam-satu-rakaat-58-para-ulama-wara-dan-zuhud"
+    },
+    {
+      "id": "b83f08b46f8177ff",
+      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+      "description": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+      "originalTitle": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+      "originalDescription": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796659813.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T16:12:57+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power"
+    },
+    {
+      "id": "8b70eb69c6c91ef0",
+      "title": "Saudi Arabia reintroduces Arabian caracals to northwestern habitats after nearly three decades without recorded sightings",
+      "description": "TABUK — The National Center for Wildlife (NCW) has released a pair of Arabian caracals into the Prince Mohammed bin Salman Royal Reserve, marking significant progress in its efforts to breed and reintroduce native predators and restore endangered wildlife species. The release, conducted in cooperation with the reserve’s development authority, builds on the success of the caracal breeding program established in 2022 at the Prince Saud Al-Faisal Wildlife Research Center in Taif, which recorded its first births in 2024. The released pair includes the first female caracal born under the program, marking a step toward restoring the species to its historical habitats in the mountains and valleys of northwestern Saudi Arabia, where its presence had not been recorded for nearly three decades. The reintroduction process follows scientific and technical procedures, including assessing the animals’ health and behavioral readiness, preparing them to hunt and survive independently, and monitoring their gradual adaptation to natural habitats. Satellite tracking technologies are also being used to monitor their movements and behavioral patterns and assess the success of the reintroduction process. The restoration of predators plays a significant ecological role in regulating prey populations, distribution and behavior, stabilizing food webs, maintaining ecological balance and enhancing ecosystems’ capacity for regeneration. NCW CEO Dr. Mohammed Ali Qurban said the success of the caracal breeding program forms part of the center’s broader efforts to conserve native predators, including the Arabian wolf, cheetah and striped hyena. He explained that specialized breeding programs follow scientific methodologies that consider the biological characteristics of each species and the genetic diversity of breeding populations to support the establishment of sustainable wild populations. Qurban stressed that restoring predators is a strategic priority in rehabilitating ecosystems, highlighti",
+      "originalTitle": "Saudi Arabia reintroduces Arabian caracals to northwestern habitats after nearly three decades without recorded sightings",
+      "originalDescription": "TABUK — The National Center for Wildlife (NCW) has released a pair of Arabian caracals into the Prince Mohammed bin Salman Royal Reserve, marking significant progress in its efforts to breed and reintroduce native predators and restore endangered wildlife species. The release, conducted in cooperation with the reserve’s development authority, builds on the success of the caracal breeding program established in 2022 at the Prince Saud Al-Faisal Wildlife Research Center in Taif, which recorded its first births in 2024. The released pair includes the first female caracal born under the program, marking a step toward restoring the species to its historical habitats in the mountains and valleys of northwestern Saudi Arabia, where its presence had not been recorded for nearly three decades. The reintroduction process follows scientific and technical procedures, including assessing the animals’ health and behavioral readiness, preparing them to hunt and survive independently, and monitoring their gradual adaptation to natural habitats. Satellite tracking technologies are also being used to monitor their movements and behavioral patterns and assess the success of the reintroduction process. The restoration of predators plays a significant ecological role in regulating prey populations, distribution and behavior, stabilizing food webs, maintaining ecological balance and enhancing ecosystems’ capacity for regeneration. NCW CEO Dr. Mohammed Ali Qurban said the success of the caracal breeding program forms part of the center’s broader efforts to conserve native predators, including the Arabian wolf, cheetah and striped hyena. He explained that specialized breeding programs follow scientific methodologies that consider the biological characteristics of each species and the genetic diversity of breeding populations to support the establishment of sustainable wild populations. Qurban stressed that restoring predators is a strategic priority in rehabilitating ecosystems, highlighti",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805634.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T16:10:59+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666795/saudi-arabia/saudi-arabia-reintroduces-arabian-caracals-to-northwestern-habitats-after-nearly-three-decades-without-recorded-sightings"
+    },
+    {
       "id": "faaaa762389aa642",
       "title": "25 heirs of Nepal flood victims have yet to receive the special RM10,000 aid",
       "description": "KUALA LUMPUR: 25 out of 54 families affected by the flood and landslide tragedy in Nepal have yet to receive the special assistance of RM10,000.",
@@ -688,6 +815,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748468/25-waris-mangsa-banjir-nepal-masih-belum-terima-bantuan-khas-rm10000"
     },
     {
+      "id": "4e1cf177f1563b05",
+      "title": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff",
+      "description": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff Submitted by MEE correspondent on Mon, 12/07/2026 - 14:28 A week after the government referred a Hezbollah explosives case to the country’s top court, the group says protests are 'only the beginning' Hezbollah supporters during a protest against the government’s decision to refer an explosives case involving the group to the judiciary in Beirut, 5 December 2026 (Ibrahim Amro/AFP) Off A week into Hezbollah’s protest campaign against the Lebanese government, neither side is showing any sign of backing down, raising fears that the country is heading into a prolonged political crisis just as it pins its hopes on the holiday season to revive a battered economy. The protests erupted on 1 December, after the cabinet referred the case of a truck carrying explosives seized at a checkpoint in Dahr al-Baidar, east of Beirut, to the Judicial Council, Lebanon’s highest exceptional criminal court whose rulings cannot be appealed. The truck, stopped on 5 October, was carrying around 780kg of explosives, including TNT and C4. Hezbollah has acknowledged that the shipment was its own and said it was intended for use against Israeli forces occupying parts of southern Lebanon. The military judiciary has charged 13 people in the case. The referral, the first of its kind against the group, was approved despite a walkout by Hezbollah’s two ministers. Its ally, the Amal Movement, voted against the decision but did not leave the session or join the street protests. For Hezbollah, the case is no longer about a single shipment of explosives. According to a senior Hezbollah official, “the state had not understood, up until Naim Qassem’s speech, that the party had decided to overturn the status quo, and that the protests were only the beginning.\" How Israel's war on Lebanon's water has become existential Read More » In a televised speech on Saturday, Qassem announced what he called a movement “to defend our",
+      "originalTitle": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff",
+      "originalDescription": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff Submitted by MEE correspondent on Mon, 12/07/2026 - 14:28 A week after the government referred a Hezbollah explosives case to the country’s top court, the group says protests are 'only the beginning' Hezbollah supporters during a protest against the government’s decision to refer an explosives case involving the group to the judiciary in Beirut, 5 December 2026 (Ibrahim Amro/AFP) Off A week into Hezbollah’s protest campaign against the Lebanese government, neither side is showing any sign of backing down, raising fears that the country is heading into a prolonged political crisis just as it pins its hopes on the holiday season to revive a battered economy. The protests erupted on 1 December, after the cabinet referred the case of a truck carrying explosives seized at a checkpoint in Dahr al-Baidar, east of Beirut, to the Judicial Council, Lebanon’s highest exceptional criminal court whose rulings cannot be appealed. The truck, stopped on 5 October, was carrying around 780kg of explosives, including TNT and C4. Hezbollah has acknowledged that the shipment was its own and said it was intended for use against Israeli forces occupying parts of southern Lebanon. The military judiciary has charged 13 people in the case. The referral, the first of its kind against the group, was approved despite a walkout by Hezbollah’s two ministers. Its ally, the Amal Movement, voted against the decision but did not leave the session or join the street protests. For Hezbollah, the case is no longer about a single shipment of explosives. According to a senior Hezbollah official, “the state had not understood, up until Naim Qassem’s speech, that the party had decided to overturn the status quo, and that the protests were only the beginning.\" How Israel's war on Lebanon's water has become existential Read More » In a televised speech on Saturday, Qassem announced what he called a movement “to defend our ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Hezbollah%20supporters%2C%20one%20wearing%20an%20Anonymous%20mask%2C%20hold%20the%20party%20flag%20near%20burning%20tyres%20during%20a%20protest.jpg.jpg?itok=pbT3SIZ8",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T16:07:55+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/hezbollah-street-campaign-enters-second-week-lebanon-braces-prolonged-standoff"
+    },
+    {
       "id": "20c5366de206806e",
       "title": "Boustead strengthens integrity, no compromise on anti-corruption practices",
       "description": "KUALA LUMPUR: Boustead Group has reaffirmed its zero-tolerance stance towards corruption and misconduct, strengthening a culture of integrity and accountability across all levels of the organization through the implementation of the Boustead Integrity & Governance Day 2026.",
@@ -711,6 +863,56 @@
       "region": "",
       "publishedAt": "2026-12-07T16:04:00+00:00",
       "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1748445/boustead-perkukuh-integriti-tiada-kompromi-amalan-rasuah"
+    },
+    {
+      "id": "7292795bfab7f491",
+      "title": "Saudi air defenses intercept Houthi drone fired toward western region",
+      "description": "RIYADH — Saudi air defenses intercepted and destroyed a drone launched by the terrorist Houthi militia toward the western region. This was disclosed by Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen.",
+      "originalTitle": "Saudi air defenses intercept Houthi drone fired toward western region",
+      "originalDescription": "RIYADH — Saudi air defenses intercepted and destroyed a drone launched by the terrorist Houthi militia toward the western region. This was disclosed by Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805697.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T16:03:14+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666794/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-fired-toward-western-region"
+    },
+    {
+      "id": "d5daf5d6f6d9e05f",
+      "title": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies",
+      "description": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies Submitted by Fayha Shalash on Mon, 12/07/2026 - 14:49 Basem Amair, a father of two, was due to be released next week. Instead his family learnt he had died in Israeli custody, days before his expected release Basem Amair, 32, died in Israeli custody after nearly a year in detention without charge or trial (X) Off Basem Amair’s family prepared a hall to celebrate his freedom from Israeli jail, which was expected on 12 December. They were shocked to be informed of his death in custody from untreated scabies last week, turning the release party into a funeral. \"We were devastated by the news,\" his brother Fadi Amair told Middle East Eye. \"We never imagined he would become one of the prisoners who died in custody, especially since we had received reassurances about his health on several occasions.\" Basem, 32, was a Palestinian husband and father of two from Bal'a, east of Tulkarm in the occupied West Bank. He was arrested in early December 2024 and placed under administrative detention, which can be extended indefinitely without charge or trial. His latest detention order was due to expire on 12 December - the day his family had hoped to welcome him home. Instead, a lawyer was informed of his death last week after submitting a request to the Israeli Supreme Court concerning his detention. His death was announced by the Commission of Detainees and Ex-Detainees Affairs (CDA) and the Palestinian Prisoners' Society (PPS) on Friday. 'We were hoping to welcome him home soon; now, we are left hoping only to receive his body' - Fadi Amair, brother The two prisoner advocacy groups did not specify when he died, but said the Israeli Prison Service (IPS) had failed to inform his family. \"The Israeli authorities intentionally concealed his death, failing to disclose his fate to his family or relevant organisations,\" they said in a statement. His body also underwent an autopsy without the family's knowled",
+      "originalTitle": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies",
+      "originalDescription": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies Submitted by Fayha Shalash on Mon, 12/07/2026 - 14:49 Basem Amair, a father of two, was due to be released next week. Instead his family learnt he had died in Israeli custody, days before his expected release Basem Amair, 32, died in Israeli custody after nearly a year in detention without charge or trial (X) Off Basem Amair’s family prepared a hall to celebrate his freedom from Israeli jail, which was expected on 12 December. They were shocked to be informed of his death in custody from untreated scabies last week, turning the release party into a funeral. \"We were devastated by the news,\" his brother Fadi Amair told Middle East Eye. \"We never imagined he would become one of the prisoners who died in custody, especially since we had received reassurances about his health on several occasions.\" Basem, 32, was a Palestinian husband and father of two from Bal'a, east of Tulkarm in the occupied West Bank. He was arrested in early December 2024 and placed under administrative detention, which can be extended indefinitely without charge or trial. His latest detention order was due to expire on 12 December - the day his family had hoped to welcome him home. Instead, a lawyer was informed of his death last week after submitting a request to the Israeli Supreme Court concerning his detention. His death was announced by the Commission of Detainees and Ex-Detainees Affairs (CDA) and the Palestinian Prisoners' Society (PPS) on Friday. 'We were hoping to welcome him home soon; now, we are left hoping only to receive his body' - Fadi Amair, brother The two prisoner advocacy groups did not specify when he died, but said the Israeli Prison Service (IPS) had failed to inform his family. \"The Israeli authorities intentionally concealed his death, failing to disclose his fate to his family or relevant organisations,\" they said in a statement. His body also underwent an autopsy without the family's knowled",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/basem-amair-x.jpg.jpg?itok=obO12z5O",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T15:55:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israel-concealed-death-palestinian-prisoner-who-suffered-untreated-scabies"
     },
     {
       "id": "a52110b668505fcd",
@@ -761,6 +963,31 @@
       "region": "",
       "publishedAt": "2026-12-07T15:43:23+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748401/pasangan-remaja-dihukum-enam-sebatan-di-laman-masjid-selepas-mengaku-cuba"
+    },
+    {
+      "id": "1304930dec378595",
+      "title": "UKMTO says tanker hit by 'unknown projectile' in Hormuz",
+      "description": "UKMTO says tanker hit by 'unknown projectile' in Hormuz The United Kingdom Maritime Trade Operations (UKMTO) said on Monday that a tanker had been hit by an unknown projectile in the southern Strait of Hormuz. No casualties or environmental damage was reported, according to UKMTO.",
+      "originalTitle": "UKMTO says tanker hit by 'unknown projectile' in Hormuz",
+      "originalDescription": "UKMTO says tanker hit by 'unknown projectile' in Hormuz The United Kingdom Maritime Trade Operations (UKMTO) said on Monday that a tanker had been hit by an unknown projectile in the southern Strait of Hormuz. No casualties or environmental damage was reported, according to UKMTO.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T15:35:15+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-hormuz"
     },
     {
       "id": "5adc33c5c13e0696",
@@ -938,6 +1165,31 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/h9knbhyul"
     },
     {
+      "id": "7c5db6cb30d57095",
+      "title": "Saudi rose production doubles to 1 billion roses in 2026",
+      "description": "RIYADH — The Sustainable Agricultural Rural Development Program (Saudi Reef) announced that rose production reached more than one billion roses in 2026, a 100 percent increase from 2020, with support provided to more than 686 beneficiaries. This strengthens Saudi perfume manufacturing and marketing locally and internationally, in line with Saudi Vision 2030 targets. Saudi Reef Spokesperson Majed Al-Buraikan said the program has supported and trained small farmers in modern farming methods, raised their productivity, and provided SR7 million in support to improve their income and living standards. He said the program aims to achieve leadership in rose production, manufacturing, and marketing, increase the income of small producers, export rose products to the Gulf countries and Europe, and create jobs, especially for women. Al-Buraikan said that the number of beneficiaries rose by 428 percent compared with 2021, spread across six regions and led by Asir with 320 beneficiaries, followed by Jazan with 156 and Makkah with 92. He noted that the program is implementing 12 demonstration fields to apply improved agricultural practices, of which five are completed and six are under way. It has also installed a model cooling system in the Jazan region and activated six mobile cooling units to preserve product quality during transport.",
+      "originalTitle": "Saudi rose production doubles to 1 billion roses in 2026",
+      "originalDescription": "RIYADH — The Sustainable Agricultural Rural Development Program (Saudi Reef) announced that rose production reached more than one billion roses in 2026, a 100 percent increase from 2020, with support provided to more than 686 beneficiaries. This strengthens Saudi perfume manufacturing and marketing locally and internationally, in line with Saudi Vision 2030 targets. Saudi Reef Spokesperson Majed Al-Buraikan said the program has supported and trained small farmers in modern farming methods, raised their productivity, and provided SR7 million in support to improve their income and living standards. He said the program aims to achieve leadership in rose production, manufacturing, and marketing, increase the income of small producers, export rose products to the Gulf countries and Europe, and create jobs, especially for women. Al-Buraikan said that the number of beneficiaries rose by 428 percent compared with 2021, spread across six regions and led by Asir with 320 beneficiaries, followed by Jazan with 156 and Makkah with 92. He noted that the program is implementing 12 demonstration fields to apply improved agricultural practices, of which five are completed and six are under way. It has also installed a model cooling system in the Jazan region and activated six mobile cooling units to preserve product quality during transport.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805649.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:54:19+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666793/saudi-arabia/saudi-rose-production-doubles-to-1-billion-roses-in-2026"
+    },
+    {
       "id": "308133199fa2766d",
       "title": "The Plenary Session for the Election of the Vice President Will Be Held This Friday, Starting at 09:00",
       "description": "The MPR RI will hold a plenary session for the election of a vice president to replace Gibran on Friday, December 7, 2026. It is planned that the session will start at 09:00 WIB.",
@@ -1036,6 +1288,31 @@
       "region": "",
       "publishedAt": "2026-12-07T14:43:36+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5905163/bank-jateng-fasilitasi-kredit-industri-genteng-dukung-gentengisasi"
+    },
+    {
+      "id": "dc88946f3c0f9338",
+      "title": "Investment minister starts visit to UK to strengthen Saudi-British business partnerships",
+      "description": "RIYADH — Minister of Investment Fahad Al-Saif starts three-day official visit to the United Kingdom on Monday. He was accompanied by representatives of several government entities and Saudi private-sector organizations. The visit is part of Saudi Arabia’s efforts to attract more investment, diversify its sources, and strengthen business partnerships between the two countries. During the visit, Al-Saif will meet with senior government officials, business leaders, and representatives of financial and investment institutions. He will also participate in roundtable discussions and workshops with representatives of British banks, asset management firms, and investment funds. The discussions will cover opportunities to develop financing solutions to support the growth of companies in Saudi Arabia’s priority sectors, and the role of capital and private credit in supporting investment. The meetings will also explore ways for British financial institutions to participate in infrastructure financing and benefit from Saudi Arabia’s competitive advantages, helping them enter the Saudi market and expand their operations there. The visit builds on investment ties between the two countries. The UK’s foreign direct investment (FDI) stock in Saudi Arabia reached SR68.8 billion at the end of 2025, making the UK the fifth-largest source of FDI in the Kingdom.",
+      "originalTitle": "Investment minister starts visit to UK to strengthen Saudi-British business partnerships",
+      "originalDescription": "RIYADH — Minister of Investment Fahad Al-Saif starts three-day official visit to the United Kingdom on Monday. He was accompanied by representatives of several government entities and Saudi private-sector organizations. The visit is part of Saudi Arabia’s efforts to attract more investment, diversify its sources, and strengthen business partnerships between the two countries. During the visit, Al-Saif will meet with senior government officials, business leaders, and representatives of financial and investment institutions. He will also participate in roundtable discussions and workshops with representatives of British banks, asset management firms, and investment funds. The discussions will cover opportunities to develop financing solutions to support the growth of companies in Saudi Arabia’s priority sectors, and the role of capital and private credit in supporting investment. The meetings will also explore ways for British financial institutions to participate in infrastructure financing and benefit from Saudi Arabia’s competitive advantages, helping them enter the Saudi market and expand their operations there. The visit builds on investment ties between the two countries. The UK’s foreign direct investment (FDI) stock in Saudi Arabia reached SR68.8 billion at the end of 2025, making the UK the fifth-largest source of FDI in the Kingdom.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805645.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:32:47+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666792/saudi-arabia/investment-minister-starts-visit-to-uk-to-strengthen-saudi-british-business-partnerships"
     },
     {
       "id": "ba33df2ed765fc88",
