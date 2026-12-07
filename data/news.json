@@ -1,11 +1,11 @@
 {
-  "status": "partial",
-  "lastUpdated": "2026-12-07T13:47:52.688262+00:00",
-  "total": 291,
-  "newArticles": 209,
+  "status": "success",
+  "lastUpdated": "2026-12-07T15:27:28.324407+00:00",
+  "total": 346,
+  "newArticles": 262,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 20,
+  "sourcesFailed": 0,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 31,
+      "raw": 33,
       "accepted": 3,
-      "filtered": 28,
+      "filtered": 30,
       "filteredFootball": 0,
-      "translated": 31,
+      "translated": 33,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 2,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
+      "accepted": 13,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 8,
+      "filtered": 92,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 20,
+      "filtered": 30,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 27,
-      "filtered": 23,
-      "filteredFootball": 7,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x73ead3d2be00>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -237,28 +237,28 @@
     },
     {
       "name": "Arab News",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 28,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
+      "error": null
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 110,
+    "translatedArticles": 148,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 1574
+    "cacheEntries": 1755
   },
   "images": {
-    "found": 291,
+    "found": 346,
     "missing": 0
   },
   "articles": [
@@ -763,6 +763,707 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748401/pasangan-remaja-dihukum-enam-sebatan-di-laman-masjid-selepas-mengaku-cuba"
     },
     {
+      "id": "5adc33c5c13e0696",
+      "title": "Politik: Suara Bumiputera Menjadi Faktor Penentu dalam Perebutan Kursi Perkotaan DAP-SUPP – Analis",
+      "description": "KUCHING, 7 Dis (Bernama) -- Sokongan daripada pengundi Bumiputera dalam kawasan undi bandar yang majoritinya etnik Cina dilihat sebagai salah satu faktor penentu dalam persaingan antara Parti Tindakan Demokratik (DAP) dan Parti Rakyat Bersatu Sarawak (SUPP) dalam pilihan raya negeri Sarawak ke-13.",
+      "originalTitle": "Politics : Bumiputera Votes A Deciding Factor In DAP-SUPP Urban Seat Contest â€“ Analyst",
+      "originalDescription": "KUCHING, Dec 7 (Bernama) -- Support from Bumiputera voters in Chinese-majority urban constituencies is seen as one of the deciding factors in the contest between DAP and the Sarawak United Peoples’ Party (SUPP) in the 13th Sarawak state election.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/335222f7af42bffa5ef6358ff7dcbdfe6b16bbe02106f-medium",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T15:24:42.930084+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2645164"
+    },
+    {
+      "id": "0ca31c886c0502e6",
+      "title": "Dunia : CEO OpenAI mengatakan umat manusia berada di 'Eve Of Singularity,' memperingatkan risiko dari kemajuan AI yang cepat.",
+      "description": "ISTANBUL, 7 Dis (Bernama-Anadolu) -- Ketua Pegawai Eksekutif OpenAI, Sam Altman, berkata bahawa umat manusia semakin menghampiri singularity, iaitu titik hipotetikal di mana kemajuan teknologi mengatasi kawalan atau pemahaman manusia, menurut laporan Anadolu Ajansi.",
+      "originalTitle": "World : OpenAI CEO Says Humanity On 'Eve Of Singularity,' Warns Of Risks From Rapid AI Advances",
+      "originalDescription": "ISTANBUL, Dec 7 (Bernama-Anadolu) -- OpenAI CEO Sam Altman said humanity is nearing the singularity, the hypothetical point at which technological progress outpaces human control or understanding, Anadolu Ajansi reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.bernama.com/storage/photos/a46603ac03f831f49a6632e4b692a3876abc58dd4a622-medium",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Bernama",
+      "sources": [
+        "Bernama"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T15:24:33.577812+00:00",
+      "originalUrl": "http://www.bernama.com/en/news.php?id=2645182"
+    },
+    {
+      "id": "88ee7601fb46f66b",
+      "title": "Tim gabungan siapkan dua crane cari korban kebakaran PT FAM Serang",
+      "description": "Tim gabungan menyiapkan dua unit alat berat jenis crane untuk mendukung operasi pencarian lanjutan korban kebakaran ...",
+      "originalTitle": "Tim gabungan siapkan dua crane cari korban kebakaran PT FAM Serang",
+      "originalDescription": "Tim gabungan menyiapkan dua unit alat berat jenis crane untuk mendukung operasi pencarian lanjutan korban kebakaran ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1001207503.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T15:19:00+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5905251/tim-gabungan-siapkan-dua-crane-cari-korban-kebakaran-pt-fam-serang"
+    },
+    {
+      "id": "0fb3e1c068f08a2c",
+      "title": "Dewan Urusan Ekonomi dan Pembangunan meninjau laporan kinerja ekonomi",
+      "description": "RIYADH: Dewan Urusan Ekonomi dan Pembangunan mengadakan pertemuan melalui konferensi video untuk meninjau laporan Kementerian Ekonomi dan Perencanaan mengenai kinerja ekonomi pada kuartal ketiga. Peninjauan tersebut menguji kinerja dan prospek pertumbuhan ekonomi nasional, dengan menyoroti tanda-tanda ketahanan dalam perdagangan luar negeri, menurut Kantor Berita Arab Saudi (SPA). Peningkatan ekspor minyak dan barang non-minyak diidentifikasi sebagai indikator utama aktivitas ekonomi yang lebih kuat, meskipun terdapat tantangan regional dan global.",
+      "originalTitle": "Council of Economic and Development Affairs reviews economic performance report",
+      "originalDescription": "RIYADH: The Council of Economic and Development Affairs convened via video conference to review the Ministry of Economy and Planning’s report on economic performance in the third quarter. The review examined the national economy’s performance and growth outlook, highlighting signs of resilience in foreign trade, according to the Saudi Press Agency. Higher oil and non-oil merchandise exports were identified as key indicators of stronger economic activity despite regional and global challenges. Th",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796656685739-8b6d3322f6211ab5.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T15:18:56+00:00",
+      "originalUrl": "https://www.arabnews.com/business/council-of-economic-and-development-affairs-reviews-economic-performance-report-3015565"
+    },
+    {
+      "id": "05d391bf2cf064e6",
+      "title": "Otoritas Kesehatan Arab Saudi ungkap fakta mutasi baru Covid-19 PJ.2.1",
+      "description": "Otoritas Kesehatan Arab Saudi menjelaskan mutasi baru Covid-19 PJ.2.1 yang pertama kali terdeteksi di Kanada pada Mei 2022 dan kini tercatat di 18 negara.",
+      "originalTitle": "Otoritas Kesehatan Arab Saudi ungkap fakta mutasi baru Covid-19 PJ.2.1",
+      "originalDescription": "Otoritas Kesehatan Arab Saudi menjelaskan mutasi baru Covid-19 PJ.2.1 yang pertama kali terdeteksi di Kanada pada Mei 2022 dan kini tercatat di 18 negara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796655837721-1Hqfc6xT.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T15:10:51+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/aznw3z1j3"
+    },
+    {
+      "id": "9e96bbafde5b2765",
+      "title": "Orsap PKB Soroti Konflik: Jangan Sampai Kita Sibuk Pertajam Perbedaan",
+      "description": "DPP BERANI serukan kasih dan persaudaraan sebagai prioritas. Bulan Kasih ditetapkan untuk memperkuat solidaritas lintas iman dan membantu masyarakat kecil.",
+      "originalTitle": "Orsap PKB Soroti Konflik: Jangan Sampai Kita Sibuk Pertajam Perbedaan",
+      "originalDescription": "DPP BERANI serukan kasih dan persaudaraan sebagai prioritas. Bulan Kasih ditetapkan untuk memperkuat solidaritas lintas iman dan membantu masyarakat kecil.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/cak-imin-1796655891908_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T15:05:42+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787778/orsap-pkb-soroti-konflik-jangan-sampai-kita-sibuk-pertajam-perbedaan"
+    },
+    {
+      "id": "9b1a2f440894f2ea",
+      "title": "Al-Sati Apresiasi Upaya Duta Besar Irak Perkuat Hubungan Bilateral",
+      "description": "Wakil Menteri Luar Negeri Arab Saudi, Saud Al-Sati, menerima Duta Besar Irak, Safia Talib Al-Suhail, jelang akhir masa tugasnya di Kerajaan.",
+      "originalTitle": "Al-Sati Apresiasi Upaya Duta Besar Irak Perkuat Hubungan Bilateral",
+      "originalDescription": "Wakil Menteri Luar Negeri Arab Saudi, Saud Al-Sati, menerima Duta Besar Irak, Safia Talib Al-Suhail, jelang akhir masa tugasnya di Kerajaan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796643554183-Ale-CMLa.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:58:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/h9knbhyul"
+    },
+    {
+      "id": "308133199fa2766d",
+      "title": "Sidang Paripurna Pemilihan Wapres Digelar Jumat Ini, Dimulai Pukul 09.00",
+      "description": "MPR RI akan menggelar sidang paripurna pemilihan wapres pengganti Gibran pada Jumat, 7 Desember 2026. Rencananya, sidang akan dimulai pukul 09.00 WIB.",
+      "originalTitle": "Sidang Paripurna Pemilihan Wapres Digelar Jumat Ini, Dimulai Pukul 09.00",
+      "originalDescription": "MPR RI akan menggelar sidang paripurna pemilihan wapres pengganti Gibran pada Jumat, 7 Desember 2026. Rencananya, sidang akan dimulai pukul 09.00 WIB.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/konferensi-pers-mpr-senin-7122026-1796655093982_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:52:06+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787757/sidang-paripurna-pemilihan-wapres-digelar-jumat-ini-dimulai-pukul-09-00"
+    },
+    {
+      "id": "8e0ac14443f38b0b",
+      "title": "Kementerian Sumber Daya Manusia Batalkan Program Saudisasi Sosial",
+      "description": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial Arab Saudi membatalkan keputusan menteri terkait Program Saudisasi melalui investasi sosial.",
+      "originalTitle": "Kementerian Sumber Daya Manusia Batalkan Program Saudisasi Sosial",
+      "originalDescription": "Kementerian Sumber Daya Manusia dan Pembangunan Sosial Arab Saudi membatalkan keputusan menteri terkait Program Saudisasi melalui investasi sosial.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796654936958-7O0CNcQQ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:49:36+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wr6ydscd4"
+    },
+    {
+      "id": "64a18ecdd4d0692d",
+      "title": "Pakar Hukum: Likuidasi Merupakan Tahap Kepailitan Jika Usaha Tak Bisa Berlanjut",
+      "description": "Pengacara Maimunah Thahir menjelaskan, likuidasi adalah salah satu tahapan kepailitan yang dilakukan jika sebuah usaha tidak mampu melanjutkan operasinya.",
+      "originalTitle": "Pakar Hukum: Likuidasi Merupakan Tahap Kepailitan Jika Usaha Tak Bisa Berlanjut",
+      "originalDescription": "Pengacara Maimunah Thahir menjelaskan, likuidasi adalah salah satu tahapan kepailitan yang dilakukan jika sebuah usaha tidak mampu melanjutkan operasinya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/ai-generated/2026-12/ajel-tpl-ai-generated-1796654253291-kYd3f1tU.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:48:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/qq2nc3i7a"
+    },
+    {
+      "id": "2a3fa8dbedfcd675",
+      "title": "Bank Jateng fasilitasi kredit industri genteng dukung gentengisasi",
+      "description": "Bank Jateng sebagai salah satu badan usaha milik daerah (BUMD) di Jawa Tengah mendukung penuh program gentengisasi di ...",
+      "originalTitle": "Bank Jateng fasilitasi kredit industri genteng dukung gentengisasi",
+      "originalDescription": "Bank Jateng sebagai salah satu badan usaha milik daerah (BUMD) di Jawa Tengah mendukung penuh program gentengisasi di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1002442385.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:43:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5905163/bank-jateng-fasilitasi-kredit-industri-genteng-dukung-gentengisasi"
+    },
+    {
+      "id": "ba33df2ed765fc88",
+      "title": "Amerika Serikat dan Israel membom arsip-arsip Iran. Sejarawan Barat harus bersuara",
+      "description": "Pembakti pada 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update Date Override 05/04/2020 - 21:29 Update ",
+      "originalTitle": "The US and Israel bombed Iran's archives. Western historians must speak up",
+      "originalDescription": "The US and Israel bombed Iran's archives. Western historians must speak up Submitted by Mohammad Ataie on Fri, 12/04/2026 - 14:01 Records of the shah's secret police and the Iran-Iraq war may be lost, along with evidence of US and Israeli complicity, and the American Historical Association has said nothing A laboratory at Shahid Beheshti University in Tehran lies in ruins on 4 April 2026 following US and Israeli missile attacks (Kyodo via Reuters Connect) Off The US - Israeli assault on Iran has struck numerous schools and universities , killed Iranian scientists and damaged some of the country's most treasured cultural and historical landmarks . While the massacre of schoolchildren in Minab and the bombing of Sharif University of Technology and Shahid Beheshti University in Tehran have received international attention, the destruction and loss of Iran's historical archives is only now coming to light. These archives have been a crucial source for scholars like me who work on 20th-century Iranian history and the wider Middle East. I drew extensively on them for my forthcoming book on the 1979 revolution and its global impact. This academic year, after the University of Massachusetts Amherst subjected me to an internal investigation , took away my courses and blocked me from a tenure-track appointment in modern Middle Eastern history, I have been teaching at my alma mater, the University of Tehran, where I have also been conducting archival research. It was during a conversation with a colleague who has long been involved in collecting oral histories of the 1979 revolution that I learned of the devastating loss of some of these irreplaceable historical sources, and what I heard was horrific and outrageous. Extensive historical archives were reportedly destroyed or damaged in the bombings of the Ministry of Intelligence's compound in Seyyed Khandan and the Islamic Revolutionary Guard Corps (IRGC) headquarters on Pirouzi Street in Tehran. These archives contained vast ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-04-06T000000Z_2029125335_MT1KYODO00031SJFG_RTRMADP_3_SCENE-FROM-TEHRAN%281%29_0.jpg.jpg?itok=QwXxrPop",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T14:30:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/us-and-israel-bombed-irans-historical-archives-western-historians-are-silent"
+    },
+    {
+      "id": "a685103404fdeeef",
+      "title": "Apakah Warga Asing Harus Bayar Pajak Penghasilan 20% dari Keuntungan Usaha?",
+      "description": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menjelaskan ketentuan pajak penghasilan 20% bagi warga asing yang memiliki usaha.",
+      "originalTitle": "Apakah Warga Asing Harus Bayar Pajak Penghasilan 20% dari Keuntungan Usaha?",
+      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menjelaskan ketentuan pajak penghasilan 20% bagi warga asing yang memiliki usaha.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796652256709-3h-aLXIm.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah",
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:29:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/tv5rsgzdj"
+    },
+    {
+      "id": "74c0e80c73621be3",
+      "title": "Masa Panen Sidr di Jazan Jadi Salah Satu Musim Madu Terpenting di Arab Saudi",
+      "description": "Suleiman Al-Harisi menyebut musim sidr di Jazan sebagai salah satu musim produksi madu terpenting di Arab Saudi, dengan minat peternak lebah yang terus meningkat.",
+      "originalTitle": "Masa Panen Sidr di Jazan Jadi Salah Satu Musim Madu Terpenting di Arab Saudi",
+      "originalDescription": "Suleiman Al-Harisi menyebut musim sidr di Jazan sebagai salah satu musim produksi madu terpenting di Arab Saudi, dengan minat peternak lebah yang terus meningkat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1796653478958-0xINSyE_.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:29:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/rmj7cf5nr"
+    },
+    {
+      "id": "0ec2db52cb2edc03",
+      "title": "PIIF meluncurkan Perusahaan Pelabuhan dan Logistik Global dalam upaya bernilai 13,2 miliar dolar AS",
+      "description": "RIYADH: Dana Investasi Publik Arab Saudi telah meluncurkan Global Ports and Logistics Co., sebuah entitas baru yang dirancang untuk mengintegrasikan pelabuhan, zona logistik, dan rantai pasokan Kerajaan, sekaligus menarik lebih dari 13,2 miliar dolar AS dalam investasi sektor swasta selama lima tahun ke depan. Dalam pernyataan pers, dana kekayaan negara tersebut mengatakan bahwa GPLC akan menghubungkan pelabuhan laut, pelabuhan kering, dan layanan logistik di bawah satu model operasional, sambil menggunakan teknologi digital dan kecerdasan buatan untuk memindahkan barang.",
+      "originalTitle": "PIF launches Global Ports and Logistics Co. in $13.2bn push",
+      "originalDescription": "RIYADH: Saudi Arabia’s Public Investment Fund has launched Global Ports and Logistics Co., a new entity designed to integrate the Kingdom’s ports, logistics zones and supply chains while attracting more than $13.2 billion in private-sector investment over the next five years. In a press statement, the sovereign wealth fund said GPLC will connect seaports, dry ports and logistics services under a single operating model, while using digital technologies and artificial intelligence to move goods",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795621452734-7dc7ef178af57834.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:29:02+00:00",
+      "originalUrl": "https://www.arabnews.com/business/pif-launches-global-ports-and-logistics-co-in-132bn-push-3015541"
+    },
+    {
+      "id": "37914da11e7f4b3b",
+      "title": "Lonceng Penutupan: Bursa Tadawul Arab Saudi memantul dan ditutup di level 10.220",
+      "description": "Indeks Saham Seluruh Tadawul Arab Saudi naik 0,3% pada Senin, ditutup di level 10.219,94, dengan lebih dari 230,5 juta saham diperdagangkan. PT Semen Al-Jouf memimpin kenaikan dengan lonjakan 8,35%, sementara Grup Asuransi Koperasi Allied mengalami kerugian signifikan sebesar 6,65%. Momentum positif pasar ini beriringan dengan berbagai pengumuman korporasi, termasuk rencana investasi Al-Jouf di Suriah.",
+      "originalTitle": "Closing Bell: Saudi Arabia’s Tadawul rebounds to close at 10,220",
+      "originalDescription": "Saudi Arabia's Tadawul All Share Index gained 0.3% on Monday, closing at 10,219.94, with over 230.5 million shares traded. Al-Jouf Cement Co. led gainers with an 8.35% rise, while Allied Cooperative Insurance Group saw a significant loss of 6.65%. The market's positive momentum coincided with various corporate announcements, including Al-Jouf's investment plans in Syria.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794147479444-743389f1f2626606.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:28:33+00:00",
+      "originalUrl": "https://www.arabnews.com/finance/closing-bell-saudi-arabias-tadawul-rebounds-to-close-at-10220-3015557"
+    },
+    {
+      "id": "711d9c853ab5e4db",
+      "title": "Dalam 24 jam, enam warga sipil Palestina tewas akibat serangan Israel",
+      "description": "Enam warga sipil tewas dan 16 lainnya terluka akibat serangan Israel di Jalur Gaza dalam 24 jam terakhir, menurut ...",
+      "originalTitle": "Dalam 24 jam, enam warga sipil Palestina tewas akibat serangan Israel",
+      "originalDescription": "Enam warga sipil tewas dan 16 lainnya terluka akibat serangan Israel di Jalur Gaza dalam 24 jam terakhir, menurut ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/AA-20261206-43279317-43279294-HEAVY_RAINS_FLOOD_TENT_CAMPS_IN_GAZA.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:24:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5905123/dalam-24-jam-enam-warga-sipil-palestina-tewas-akibat-serangan-israel"
+    },
+    {
+      "id": "52f9063e4fd12c29",
+      "title": "Menteri Luar Negeri Norwegia: Pemerintah Israel menciptakan “lingkungan yang permisif” untuk perang di Gaza",
+      "description": "Menteri Luar Negeri Norwegia, Espen Barth Eide, menyatakan bahwa pemerintah Israel telah melemahkan penghormatan terhadap hukum internasional.",
+      "originalTitle": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+      "originalDescription": "Norway’s Foreign Minister Espen Barth Eide says Israel's government has undermined respect for international law.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796653420.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T14:23:52+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war"
+    },
+    {
+      "id": "450480e7080e9d82",
+      "title": "Arabia Saudi menjadi tuan rumah peluncuran rencana aksi regional untuk memajukan pemberdayaan ekonomi dan sosial perempuan Arab",
+      "description": "RIYADH — Arab Saudi, yang diwakili oleh Dewan Urusan Keluarga, pada Senin menjadi tuan rumah peluncuran resmi Rencana Aksi Eksekutif untuk Program Regional Pemberdayaan Ekonomi dan Sosial Perempuan Arab (2025–2028). Acara virtual tingkat tinggi ini diselenggarakan bekerja sama dengan Sekretariat Jenderal Liga Negara-Negara Arab dan berkoordinasi dengan Kantor Regional UN Women untuk Negara-Negara Arab, yang mempertemukan para menteri Arab yang bertanggung jawab atas urusan perempuan, pejabat senior, serta perwakilan organisasi regional dan internasional. Rencana ini dibangun di atas upaya bersama Arab untuk memajukan pemberdayaan ekonomi dan sosial perempuan. Rencana ini diadopsi berdasarkan Resolusi No. 96 yang diterbitkan pada Puncak Pembangunan Ekonomi dan Sosial Arab kelima, yang diselenggarakan di Baghdad pada Mei 2025. Sekretaris Jenderal Dewan Urusan Keluarga, Dr. Maimoonah bint Khalil Al-Khalil, menekankan pentingnya rencana ini dalam memperkuat aksi bersama Arab dan kerja sama regional dalam pemberdayaan perempuan, dengan mempertimbangkan prioritas nasional dan aspirasi pembangunan negara-negara Arab. Acara tersebut meninjau pilar-pilar utama rencana, jalur implementasi, dan langkah-langkah regional mendatang, serta inisiatif dan pengalaman nasional untuk memfasilitasi pertukaran pengetahuan dan memperkuat kerja sama antara upaya nasional dan regional. Sebuah sesi berjudul “Kesehatan Perempuan: Fondasi Pemberdayaan Mereka” menyoroti hubungan antara kesehatan fisik dan mental perempuan dengan pemberdayaan ekonomi dan sosial mereka, serta menekankan pentingnya hal tersebut dalam memastikan partisipasi mereka yang efektif dan berkelanjutan dalam pembangunan. Sesi tersebut juga membahas kesadaran, pencegahan, dan deteksi dini kanker, serta pentingnya dukungan psikologis dan sosial serta perlindungan sosial bagi perempuan yang terkena kanker. Diskusi dibangun di atas “Deklarasi Riyadh tentang Kesehatan Perempuan Arab: Menuju Peta Jalan untuk Mengaktifkan Inisiat",
+      "originalTitle": "Saudi Arabia hosts launch of regional action plan to advance Arab women’s economic and social empowerment",
+      "originalDescription": "RIYADH — Saudi Arabia, represented by the Family Affairs Council, hosted on Monday the official launch of the Executive Action Plan for the Regional Program for the Economic and Social Empowerment of Arab Women (2025–2028). The high-level virtual event was held in partnership with the General Secretariat of the League of Arab States and in cooperation with UN Women’s Regional Office for the Arab States, bringing together Arab ministers responsible for women’s affairs, senior officials and representatives of regional and international organizations. The plan builds on joint Arab efforts to advance women’s economic and social empowerment. It was adopted under Resolution No. 96 issued at the fifth Arab Economic and Social Development Summit, held in Baghdad in May 2025. Family Affairs Council Secretary-General Dr. Maimoonah bint Khalil Al-Khalil emphasized the importance of the plan in strengthening joint Arab action and regional cooperation in women’s empowerment, while taking into account the national priorities and development aspirations of Arab countries. The event reviewed the plan’s main pillars, implementation tracks and upcoming regional steps, alongside national initiatives and experiences to facilitate knowledge exchange and strengthen cooperation between national and regional efforts. A session titled “Women’s Health: The Foundation of Their Empowerment” highlighted the link between women’s physical and mental health and their economic and social empowerment, emphasizing its importance in ensuring their effective and sustainable participation in development. The session also addressed cancer awareness, prevention and early detection, as well as the importance of psychological and social support and social protection for women affected by cancer. Discussions built on the “Riyadh Declaration on Arab Women’s Health: Towards a Roadmap for Activating the Pink Portfolio Initiative,” issued in October 2023, to strengthen the link between women’s health and empower",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805632.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:23:50+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666791/saudi-arabia/saudi-arabia-hosts-launch-of-regional-action-plan-to-advance-arab-womens-economic-and-social-empowerment"
+    },
+    {
+      "id": "65c3572ab51aca25",
+      "title": "JIAT menemukan bahwa pasukan Koalisi tidak menargetkan dua rumah di Aden, Yaman, pada tahun 2015",
+      "description": "RIYADH — Tim Penilaian Insiden Gabungan (JIAT) menyimpulkan bahwa pasukan Koalisi tidak menargetkan dua rumah di desa Al‑Falaheen di distrik Dar Saad, Provinsi Aden, pada 21 Juni 2015, seperti yang dituduhkan. Penyelidikan tersebut mengikuti tuduhan yang diajukan oleh Komisi Nasional Yaman untuk Menyelidiki Dugaan Pelanggaran Hak Asasi Manusia bahwa pasukan Koalisi telah menargetkan dua rumah di desa itu, yang mengakibatkan penghancurannya. JIAT melakukan penyelidikan komprehensif, meninjau catatan misi udara, prosedur operasional, rekaman video, citra satelit, sumber terbuka, laporan kunjungan lapangan, aturan keterlibatan (rules of engagement) Koalisi, serta prinsip‑prinsip dan ketentuan hukum humaniter internasional serta aturan kebiasaan yang mengaturnya. Tim menemukan bahwa pasukan Koalisi telah melaksanakan misi udara pada 21 Juni 2015, terhadap target militer di area yang bebas bangunan, sekitar 1.200 meter dari dua rumah yang disebutkan dalam tuduhan. JIAT menentukan bahwa rumah‑rumah tersebut berada pada jarak aman di luar jangkauan efek samping bom, sementara rekaman video menunjukkan bahwa target militer terkena secara akurat dan langsung. Penyelidikan juga mengidentifikasi ketidaksesuaian antara lokasi dan waktu yang disebutkan dalam tuduhan dengan lokasi serta waktu misi udara yang dilaksanakan oleh pasukan Koalisi. Tinjauan terhadap catatan operasional menemukan bahwa pasukan Koalisi tidak melaksanakan misi udara apa pun di distrik Dar Saad pada 20 Juni atau 22 Juni 2015, hari‑hari sebelum dan sesudah insiden yang dituduhkan. JIAT menyatakan bahwa pemeriksaan citra satelit dan inspeksi lapangan tidak menemukan jejak penargetan udara terhadap dua rumah tersebut. Saksi‑saksi memberi tahu tim penyelidikan bahwa milisi Houthi bersenjata telah masuk dan menguasai desa serta penduduknya telah dipindahkan. JIAT juga menemukan melalui tinjauan sumber terbuka bahwa milisi Houthi bersenjata telah menembaki lingkungan pemukiman di Provinsi Aden pada tanggal insid",
+      "originalTitle": "JIAT finds Coalition forces did not target two houses in Yemen’s Aden in 2015",
+      "originalDescription": "RIYADH — The Joint Incidents Assessment Team (JIAT) concluded that Coalition forces did not target two houses in Al-Falaheen village in Dar Saad district, Aden Governorate, on June 21, 2015, as alleged. The investigation followed allegations submitted by Yemen’s National Commission to Investigate Alleged Violations of Human Rights that Coalition forces had targeted two houses in the village, resulting in their destruction. JIAT conducted a comprehensive investigation, reviewing air mission records, operational procedures, video recordings, satellite imagery, open sources, a field visit report, the Coalition’s rules of engagement, and the principles and provisions of international humanitarian law and its customary rules. The team found that Coalition forces had conducted an air mission on June 21, 2015, against a military target in an area free of buildings, approximately 1,200 meters from the two houses cited in the allegation. JIAT determined that the houses were at a safe distance beyond the range of the bombs’ collateral effects, while video recordings showed that the military target was struck accurately and directly. The investigation also identified discrepancies between the location and timing cited in the allegation and those of the air mission conducted by Coalition forces. A review of operational records found that Coalition forces had not conducted any air missions in Dar Saad district on June 20 or June 22, 2015, the days preceding and following the alleged incident. JIAT said its examination of satellite imagery and field inspections revealed no traces of aerial targeting ofthe two houses. Witnesses told the investigation team that the armed Houthi militia had entered and seized control of the village and that its residents had been displaced. JIAT also found through its review of open sources that the armed Houthi militia had shelled residential neighborhoods in Aden Governorate on the date of the alleged incident.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805629.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:17:58+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666790/saudi-arabia/jiat-finds-coalition-forces-did-not-target-two-houses-in-yemens-aden-in-2015"
+    },
+    {
+      "id": "f1b540f96fe89930",
+      "title": "Arab Saudi dan Tiongkok menjajaki kerja sama industri militer serta transfer teknologi",
+      "description": "ZHUHAI, Tiongkok — Menteri Negara Arab Saudi Bandar Alkhorayef bertemu dengan Guan Jun, Wakil Direktur Departemen Pengembangan Peralatan Komisi Militer Pusat Tiongkok, untuk membahas kerja sama di sektor industri militer. Pertemuan antara Alkhorayef, yang juga menjabat sebagai anggota Kabinet dan Pelaksana Tugas Gubernur Otoritas Umum Industri Militer (GAMI), dengan Guan berlangsung sebagai bagian dari kegiatan paviliun Arab Saudi di Pameran Penerbangan dan Antariksa Internasional Tiongkok 2026 di Zhuhai, Tiongkok. Selama pertemuan tersebut, kedua belah pihak menjajaki peluang kerja sama di sektor industri militer untuk memfasilitasi pertukaran keahlian, transfer teknologi, dan pengembangan kapabilitas nasional. **media[2805591]**",
+      "originalTitle": "Saudi Arabia, China explore military industries cooperation and technology transfer",
+      "originalDescription": "ZHUHAI, China — Saudi Minister of State Bandar Alkhorayef met with Guan Jun, Deputy Director of the Equipment Development Department of China’s Central Military Commission, to discuss cooperation in the military industries sector. The meeting between Alkhorayef, who also serves as a Cabinet member and Acting Governor of the General Authority for Military Industries (GAMI), and Guan took place as part of the Saudi pavilion’s activities at the China International Aviation and Aerospace Exhibition 2026 in Zhuhai, China. During the meeting, the two sides explored opportunities for cooperation in the military industries sector to facilitate the exchange of expertise, technology transfer and the development of national capabilities. **media[2805591]**",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805592.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:13:50+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666789/saudi-arabia/saudi-arabia-china-explore-military-industries-cooperation-and-technology-transfer"
+    },
+    {
+      "id": "ac20c6a7d1b99121",
+      "title": "Basta Riyadh kembali untuk musim ketujuh di enam lokasi",
+      "description": "RIYADH: Musim ketujuh Basta Riyadh diluncurkan pada hari Sabtu di Prince Mohammed bin Abdulaziz Road (Tahlia Street), menyediakan para wirausahawan, usaha rumahan, dan merek lokal dengan ruang untuk memamerkan dan menjual produk mereka secara langsung kepada publik. Acara ini diselenggarakan oleh Riyadh Municipality bekerja sama dengan Saudi Benchmark, lapor Aleqtisadiah. Inisiatif ini bertujuan mendukung bisnis lokal dan memperkuat ikatan komunitas dengan mengubah taman, jalur pejalan kaki, dan fasilitas publik di seluruh",
+      "originalTitle": "Basta Riyadh returns for seventh season across six locations",
+      "originalDescription": "RIYADH: The seventh season of Basta Riyadh launched on Saturday on Prince Mohammed bin Abdulaziz Road (Tahlia Street), providing entrepreneurs, home-based businesses and local brands with spaces to showcase and sell their products directly to the public. The event is organized by Riyadh Municipality in partnership with Saudi Benchmark, Aleqtisadiah reported. The initiative aims to support local businesses and strengthen community ties by transforming parks, walkways and public facilities across",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796646183057-83fc8b61f4099781.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:11:38+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/basta-riyadh-returns-for-seventh-season-across-six-locations-3015551"
+    },
+    {
+      "id": "496a53b661994705",
+      "title": "Kepala PBB memperingatkan dunia menghadapi 'serangan skala penuh' terhadap hukum kemanusiaan",
+      "description": "Dari Gaza hingga Ukraina, Guterres mengecam pengabaian terhadap hukum yang melindungi warga sipil dalam konflik di seluruh dunia.",
+      "originalTitle": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+      "originalDescription": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1690768522-1796640886.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T14:09:42+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief"
+    },
+    {
+      "id": "0a22dd56e5f9e8d0",
+      "title": "Paviliun Arab Saudi dibuka di Pameran Penerbangan dan Antariksa Internasional Tiongkok",
+      "description": "RIYADH: Paviliun Arab Saudi, yang didirikan oleh Otoritas Umum Industri Militer (GAMI), dibuka pada Senin di ajang Pameran Penerbangan dan Antariksa Internasional Tiongkok, yang berlangsung dari 7 hingga 13 Desember di Zhuhai. Bandar Alkhorayef, menteri negara dan pelaksana tugas gubernur GAMI, meresmikan paviliun tersebut di hadapan Wakil Menteri Garda Nasional Nasser Al-Daoud, bersama para pejabat senior serta perwakilan dari sektor publik dan swasta, demikian dilaporkan oleh Kantor Berita Arab Saudi.",
+      "originalTitle": "Saudi pavilion opens at China International Aviation and Aerospace Exhibition",
+      "originalDescription": "RIYADH: Saudi Arabia’s pavilion, set up by the General Authority for Military Industries, opened on Monday at the China International Aviation and Aerospace Exhibition, which is taking place from Dec. 7 to 13 in Zhuhai. Bandar Alkhorayef, minister of state and acting governor of GAMI, inaugurated the pavilion in the presence of Vice Minister of the National Guard Nasser Al-Daoud, alongside senior officials and representatives from the public and private sectors, the Saudi Press Agency reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796649522775-93939db219efdacb.jfif",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T14:00:29+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-pavilion-opens-at-china-international-aviation-and-aerospace-exhibition-3015554"
+    },
+    {
+      "id": "87cc645f8438520d",
+      "title": "Dewan Ekonomi Optimis Seiring Meningkatnya Keyakinan terhadap Iklim Investasi Arab Saudi",
+      "description": "RIYADH — Dewan Urusan Ekonomi dan Pembangunan, yang mengadakan pertemuan pada hari Senin melalui konferensi video, menyoroti bahwa pertumbuhan berkelanjutan dalam arus investasi asing mencerminkan meningkatnya kepercayaan para investor lokal dan internasional terhadap lingkungan investasi Kerajaan. Hal ini menyusul diskusi dewan mengenai presentasi Kementerian Investasi tentang lanskap investasi Kerajaan dari tahun 2017 hingga paruh pertama tahun 2026. Diskusi tersebut mencakup analisis rinci tentang iklim investasi saat ini dan kemajuan dalam beberapa indikator kinerja: pertumbuhan investasi domestik secara tahunan pada paruh pertama tahun 2026, ekspansi investasi sektor swasta dan peningkatan pangsa investasinya terhadap total investasi domestik, pertumbuhan arus masuk investasi langsung asing (FDI) pada tahun 2025, serta stok FDI pada akhir kuartal kedua tahun 2026. Pertemuan dewan juga meninjau laporan kuartal ketiga Kementerian Ekonomi dan Perencanaan mengenai kinerja ekonomi nasional dan prospek pertumbuhannya. Laporan tersebut menyoroti ketahanan ekonomi, khususnya dalam perdagangan luar negeri, yang didukung oleh nilai ekspor minyak dan non-minyak yang lebih tinggi, mencerminkan peningkatan aktivitas ekonomi meskipun terdapat tantangan regional dan global. Dewan mengambil keputusan-keputusan yang diperlukan dan memberikan rekomendasi setelah meninjau topik-topik tersebut.",
+      "originalTitle": "Economic Council upbeat as confidence in Saudi Arabia’s investment climate deepens",
+      "originalDescription": "RIYADH — The Council of Economic and Development Affairs, which met on Monday via videoconference, highlighted that the sustained growth in foreign investment flows reflects deepening confidence among local and international investors in the Kingdom's investment environment.This follows the council’s discussion of a Ministry of Investment presentation on the Kingdom's investment landscape from 2017 through the first half of 2026. The discussion included a detailed analysis of the current investment climate and progress on several performance indicators: year-on-year growth in domestic investment in the first half of 2026, the expansion of private sector investment and its rising share of total domestic investment, growth in foreign direct investment (FDI) inflows in 2025, and the FDI stock at the end of the second quarter of 2026. The council meeting also reviewed the Ministry of Economy and Planning's third-quarter report on the performance of the national economy and its growth outlook. The report highlighted the economy's resilience, particularly in foreign trade, supported by higher oil and non-oil export values, reflecting improved economic activity despite regional and global challenges. The council took the necessary decisions and made recommendations after reviewing these topics.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805588.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:47:14+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666788/saudi-arabia/economic-council-upbeat-as-confidence-in-saudi-arabias-investment-climate-deepens"
+    },
+    {
+      "id": "7a9556950905c927",
+      "title": "Eisenkot memberitahu ketua parlemen Israel bahwa ia telah membentuk pemerintahan.",
+      "description": "Eisenkot memberitahu Ketua Parlemen Israel bahwa ia telah membentuk pemerintahan. Gadi Eisenkot telah menyerahkan pemberitahuan resmi kepada Ketua Knesset Matan Kahana bahwa ia telah menyusun sebuah pemerintahan. Kahana akan menginformasikan hal ini kepada para legislator dalam sesi pleno hari ini, yang menandai dimulainya masa tujuh hari bagi pemerintahan baru untuk dilantik. Media Israel melaporkan bahwa para legislator dapat melakukan pemungutan suara mengenai pemerintahan tersebut selambat-lambatnya pada hari Rabu.",
+      "originalTitle": "Eisenkot tells Israeli parliament speaker he has formed a government",
+      "originalDescription": "Eisenkot tells Israeli parliament speaker he has formed a government Gadi Eisenkot has submitted formal notice to Knesset Speaker Matan Kahana that he has put together a government. Kahana will inform lawmakers at today’s plenary session, starting the seven-day period for the new government to take office. Israeli media report that lawmakers could vote on the government as soon as Wednesday.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-07T13:46:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-tells-israeli-parliament-speaker-he-has-formed-government"
+    },
+    {
+      "id": "d86a43876cef4161",
+      "title": "Heboh Kasus Penyadapan, SBY: Kalau Benar Saya Disadap, Mengapa Menyadap Saya?",
+      "description": "SBY menyoroti kasus penyadapan ilegal dan dugaan makar terhadap Prabowo. SBY mempertanyakan alasan dirinya diduga menjadi salah satu target penyadapan ilegal.",
+      "originalTitle": "Heboh Kasus Penyadapan, SBY: Kalau Benar Saya Disadap, Mengapa Menyadap Saya?",
+      "originalDescription": "SBY menyoroti kasus penyadapan ilegal dan dugaan makar terhadap Prabowo. SBY mempertanyakan alasan dirinya diduga menjadi salah satu target penyadapan ilegal.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/06/28/presiden-ke-6-ri-susilo-bambang-yudhoyono-dokistimewa-1782644586904_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:43:58+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787677/heboh-kasus-penyadapan-sby-kalau-benar-saya-disadap-mengapa-menyadap-saya"
+    },
+    {
+      "id": "a0d958f806580f30",
+      "title": "Kedutaan Sri Lanka di Riyadh meluncurkan program penanaman pohon di Qassim.",
+      "description": "Sebuah acara penanaman pohon diluncurkan minggu ini oleh Kedutaan Besar Sri Lanka di Riyadh bersama dengan Pusat Nasional untuk Pengembangan Tutupan Vegetasi dan Penanggulangan Penggurunan. Bertepatan dengan Musim Penanaman Pohon Nasional, acara di Taman Nasional Qassim bertujuan untuk mendukung tujuan Inisiatif Hijau Arab Saudi dalam memperluas tutupan vegetasi dan merehabilitasi lahan yang terdegradasi, kata kedutaan tersebut. “Sebagai bagian dari inisiatif penanaman pohon yang sedang berlangsung oleh Duta Besar Sri Lanka, Duta Besar Ameer Ajwad menan",
+      "originalTitle": "Sri Lankan Embassy in Riyadh launches tree-planting drive in Qassim",
+      "originalDescription": "A tree-planting event was launched this week by the Sri Lankan Embassy in Riyadh together with the National Center for Vegetation Cover Development and Combating Desertification. Coinciding with the National Afforestation Season, the event at Qassim National Park aims to support the Saudi Green Initiative’s goals of expanding vegetation cover and rehabilitating degraded land, the embassy said. “As part of the ongoing Sri Lankan ambassador’s tree-planting initiative, Ambassador Ameer Ajwad plante",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796646195032-0ca8d7d10f946d13.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:42:14+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/sri-lankan-embassy-in-riyadh-launches-tree-planting-drive-in-qassim-3015550"
+    },
+    {
       "id": "9b4b06aa6dc01699",
       "title": "UiTM terima RM2.35 juta wakalah zakat daripada PLUS",
       "description": "KUALA LUMPUR: Universiti Teknologi MARA (UiTM) menerima sumbangan wakalah zakat berjumlah RM2.35 juta daripada PLUS Malaysia Berhad (PLUS) bagi membantu meringankan beban kewangan mahasiswa asnaf yang berdepan kekangan untuk meneruskan pengajian.",
@@ -864,6 +1565,56 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748090/remaja-sempat-tunaikan-amanah-ibu-uruskan-infak-sebelum-maut-nahas"
     },
     {
+      "id": "a267699dc920cbc5",
+      "title": "Arab Saudi menyediakan air minum untuk 485 keluarga pengungsi di Yaman.",
+      "description": "RIYADH: Lembaga bantuan Arab Saudi, KSrelief, mengumumkan pada hari Minggu penyediaan air minum yang aman bagi 485 keluarga pengungsi di provinsi Aden, Yaman, melalui 21 titik distribusi di kamp Al-Firdous di distrik Al-Buraiqah. Upaya serupa dilakukan di Taiz pada minggu lalu, di mana 500 keluarga dari komunitas pengungsi, komunitas yang terdampak konflik, dan komunitas tuan rumah menerima air minum melalui 13 titik distribusi di distrik Al-Mudhaffar. Akses terhadap air minum yang aman tetap menjadi salah satu masalah paling mendesak di Yaman",
+      "originalTitle": "Saudi Arabia provides drinking water to 485 displaced families in Yemen",
+      "originalDescription": "RIYADH: Saudi Arabia’s aid agency KSrelief announced on Sunday the supply of safe drinking water to 485 displaced families in Yemen’s Aden governorate through 21 distribution points at Al-Firdous camp in Al-Buraiqah district. Similar efforts were carried out in Taiz last week, where 500 families from displaced, conflict-affected and host communities received drinking water through 13 distribution points in Al-Mudhaffar district. Access to safe drinking water remains one of Yemen’s most pressing",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796644482518-8014cc3339631c21.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:12:20+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-drinking-water-to-485-displaced-families-in-yemen-3015547"
+    },
+    {
+      "id": "4371dbd022f683ec",
+      "title": "Palestina dan perjuangan untuk keadilan di Eropa",
+      "description": "Kekalahan elektoral koalisi penguasa Spanyol di bawah Perdana Menteri Pedro Sanchez pada minggu lalu dan prospek masuknya sayap kanan ekstrem ke dalam pemerintahan secara tak terbantahkan merupakan kemunduran bagi Palestina. Meskipun hal ini tidak mungkin mengubah secara fundamental sentimen populer di Spanyol, hal ini dapat membahayakan beberapa pencapaian politik penting yang telah diraih dalam beberapa tahun terakhir. Hasil pemungutan suara, yang memberikan mayoritas parlemen gabungan kepada Partai Rakyat konservatif dan Vox sayap kanan ekstrem, sulit ditafsirkan sebagai",
+      "originalTitle": "Palestine and the battle for justice in Europe",
+      "originalDescription": "Last week’s electoral defeat of Spain’s ruling coalition under Prime Minister Pedro Sanchez and the prospect of the far right entering government undeniably amount to a setback for Palestine. Though it is unlikely to fundamentally alter popular sentiment in Spain, it could jeopardize some of the important political gains made in recent years. The outcome of the vote, which gave the conservative People’s Party and the far-right Vox a combined parliamentary majority, can hardly be interpreted as a",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796648786911-7f2638ce87a904ae.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T13:07:10+00:00",
+      "originalUrl": "https://www.arabnews.com/opinion/palestine-and-the-battle-for-justice-in-europe-3015516"
+    },
+    {
       "id": "1c70b4c67e58f37e",
       "title": "Tesla dan SpaceX milik Elon Musk membatalkan pembicaraan terkait merger raksasa",
       "description": "Kombinasi kedua perusahaan tersebut akan menandai salah satu merger terbesar dalam sejarah.",
@@ -890,10 +1641,10 @@
     },
     {
       "id": "84a651702badd3c5",
-      "title": "Pemerintah Israel di bawah kepemimpinan Eisenkot juga akan bergabung dalam serangan AS terhadap Iran",
-      "description": "Pemerintah Israel di bawah kepemimpinan Eisenkot juga akan bergabung dalam serangan AS terhadap Iran\n\nDikirim oleh staf MEE pada Senin, 12/07/2026 - 12:42\n\nPartai Yashar milik calon perdana menteri Gadi Eisenkot menolak klaim dari sekutu-sekutu Netanyahu bahwa ia ingin menghalangi putaran baru serangan terhadap Teheran.\n\nMantan kepala militer dan pemimpin partai Yashar, Gadi Eisenkot, berbicara di Knesset di Yerusalem, 23 November (Reuters/Ronen Zvulun).\n\nPartai Yashar Israel menyatakan bahwa pemimpinnya, Gadi Eisenkot, telah memberitahu Presiden Amerika Serikat Donald Trump dan Perdana Menteri Israel yang akan mengundurkan diri, Benjamin Netanyahu, bahwa ia akan mendukung operasi militer gabungan terhadap Iran.\n\nDalam sebuah unggahan di platform X pada hari Senin, partai tersebut menuduh Menteri Pertahanan yang akan mengundurkan diri, Israel Katz, “berbohong” mengenai posisi Eisenkot tentang perang.\n\nKatz sebelumnya menuduh Eisenkot berusaha membentuk pemerintah dengan cepat untuk menghalangi serangan gabungan terhadap Iran. Ia mengklaim bahwa Eisenkot mengumumkan pembentukan pemerintah darurat “hanya untuk mencegah kemungkinan serangan gabungan Israel-Amerika terhadap Iran”.\n\nKatz menulis di X bahwa Eisenkot menerima penjelasan situasi (briefing) minggu lalu “mengenai tingkat keparahan ancaman” dan bahwa presiden meminta dirinya untuk menahan diri dari membentuk pemerintah. Ia juga mengklaim bahwa “dengan dilantiknya pemerintah yang akan mengandalkan partai-partai Arab yang mendukung terorisme, kemungkinan serangan terhadap Iran akan sepenuhnya dihapuskan”.\n\nBagaimana pemilu mengungkap sumpah sinis Netanyahu untuk 'melindungi' Druze\nWesam Sharaf\nBaca Selengkapnya »\n\nPartai Yashar menanggapi dengan mengatakan: “Berbeda dengan Katz dan rekan-rekannya di Likud, Eisenkot tidak akan pernah membiarkan pertimbangan politik memengaruhi keamanan Israel.\n\n“Klaim bahwa presiden negara meminta Eisenkot untuk menunggu sebelum membentuk pemerintah adalah kebohongan telak lainny",
-      "originalTitle": "Israeli government under Eisenkot would also join US attack Iran",
-      "originalDescription": "Israeli government under Eisenkot would also join US attack Iran Submitted by MEE staff on Mon, 12/07/2026 - 12:42 Prime minister hopeful Gadi Eisenkot's Yashar party rejected claims by Netanyahu allies that he wanted to block a new round of attacks on Tehran Former military chief and Yashar party leader Gadi Eisenkot speaks at the Knesset in Jerusalem, 23 November (Reuters/Ronen Zvulun) Off Israel’s Yashar party says its leader Gadi Eisenkot told US President Donald Trump and outgoing Israeli Prime Minister Benjamin Netanyahu that he would back a joint military operation against Iran. In a post on X on Monday, the party accused outgoing Defense Minister Israel Katz of “lying” about Eisenkot’s position on the war. Katz had accused Eisenkot of trying to form a government quickly to block a joint strike on Iran. He claimed that Eisenkot announced an emergency government “solely to prevent the possibility of a joint Israeli-American attack on Iran”. Katz wrote on X that Eisenkot received a briefing last week “on the severity of the threats” and that the president asked him to hold off forming a government. He also claimed that “with the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out”. How elections exposed Netanyahu's cynical vow to 'protect' the Druze Wesam Sharaf Read More » Yashar, responded, saying: “Unlike Katz and his Likud colleagues, Eisenkot will never let political considerations influence Israel’s security. \"The claim that the president of the state asked Eisenkot to wait before forming a government is yet another outright lie,” the party said. Eisenkot is the current front runner to form Israel's next government but his road to becoming prime minister is still not a done deal and is subject to a vote in the Knesset. His bloc is holding off that vote until at least Thursday as it seeks more support for his incoming government, Israeli media reported. Israel’",
+      "title": "Pemerintah Israel di bawah Eisenkot juga akan bergabung dalam serangan AS terhadap Iran, kata partai.",
+      "description": "Pemerintah Israel di bawah kepemimpinan Eisenkot juga akan bergabung dalam serangan AS terhadap Iran, kata partai tersebut\n\nDikirim oleh staf MEE pada Senin, 12/07/2026 - 12:42\n\nPartai Yashar milik calon perdana menteri Gadi Eisenkot menolak klaim dari sekutu-sekutu Netanyahu bahwa ia ingin menghalangi putaran baru serangan terhadap Teheran.\n\nMantan kepala militer dan pemimpin partai Yashar, Gadi Eisenkot, berbicara di Knesset di Yerusalem, 23 November (Reuters/Ronen Zvulun)\n\nPartai Yashar Israel menyatakan bahwa pemimpinnya, Gadi Eisenkot, telah memberitahu Presiden Amerika Serikat Donald Trump dan Perdana Menteri Israel yang akan segera mengundurkan diri, Benjamin Netanyahu, bahwa ia akan mendukung operasi militer gabungan terhadap Iran.\n\nDalam sebuah unggahan di platform X pada hari Senin, partai tersebut menuduh Menteri Pertahanan yang akan segera mengundurkan diri, Israel Katz, “berbohong” mengenai posisi Eisenkot tentang perang tersebut.\n\nKatz sebelumnya menuduh Eisenkot berusaha membentuk pemerintah dengan cepat untuk menghalangi serangan gabungan terhadap Iran. Ia mengklaim bahwa Eisenkot mengumumkan pembentukan pemerintah darurat “hanya untuk mencegah kemungkinan serangan gabungan Israel-Amerika terhadap Iran”.\n\nKatz menulis di X bahwa Eisenkot menerima penjelasan situasi (“briefing”) minggu lalu “mengenai tingkat keparahan ancaman” dan bahwa presiden meminta agar ia menunda pembentukan pemerintah. Ia juga mengklaim bahwa “dengan dilantiknya pemerintah yang akan mengandalkan partai-partai Arab yang mendukung terorisme, kemungkinan serangan terhadap Iran akan sepenuhnya dihapuskan”.\n\nBagaimana pemilu mengungkap janji sinis Netanyahu untuk “melindungi” Druze\nWesam Sharaf\nBaca Selengkapnya »\n\nPartai Yashar menanggapi dengan mengatakan: “Berbeda dengan Katz dan rekan-rekannya di partai Likud, Eisenkot tidak akan pernah membiarkan pertimbangan politik memengaruhi keamanan Israel.\n\n“Klaim bahwa presiden negara meminta Eisenkot untuk menunggu sebelum membentuk pem",
+      "originalTitle": "Israeli government under Eisenkot would also join US attack on Iran, party says",
+      "originalDescription": "Israeli government under Eisenkot would also join US attack on Iran, party says Submitted by MEE staff on Mon, 12/07/2026 - 12:42 Prime minister hopeful Gadi Eisenkot's Yashar party rejected claims by Netanyahu allies that he wanted to block a new round of attacks on Tehran Former military chief and Yashar party leader Gadi Eisenkot speaks at the Knesset in Jerusalem, 23 November (Reuters/Ronen Zvulun) Off Israel’s Yashar party says its leader Gadi Eisenkot told US President Donald Trump and outgoing Israeli Prime Minister Benjamin Netanyahu that he would back a joint military operation against Iran. In a post on X on Monday, the party accused outgoing Defense Minister Israel Katz of “lying” about Eisenkot’s position on the war. Katz had accused Eisenkot of trying to form a government quickly to block a joint strike on Iran. He claimed that Eisenkot announced an emergency government “solely to prevent the possibility of a joint Israeli-American attack on Iran”. Katz wrote on X that Eisenkot received a briefing last week “on the severity of the threats” and that the president asked him to hold off forming a government. He also claimed that “with the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out”. How elections exposed Netanyahu's cynical vow to 'protect' the Druze Wesam Sharaf Read More » Yashar, responded, saying: “Unlike Katz and his Likud colleagues, Eisenkot will never let political considerations influence Israel’s security. \"The claim that the president of the state asked Eisenkot to wait before forming a government is yet another outright lie,” the party said. Eisenkot is the current front runner to form Israel's next government but his road to becoming prime minister is still not a done deal and is subject to a vote in the Knesset. His bloc is holding off that vote until at least Thursday as it seeks more support for his incoming government, Israeli media re",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "en",
@@ -937,6 +1688,31 @@
       "region": "",
       "publishedAt": "2026-12-07T13:02:31+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide"
+    },
+    {
+      "id": "ac8d3ad19c96f28f",
+      "title": "Bandara Zagreb dibuka kembali setelah ancaman bom pada penerbangan Turki.",
+      "description": "Bandara Zagreb ditutup setelah ancaman bom yang menargetkan penerbangan Turkish Airlines dari Istanbul. Pesawat mendarat dengan selamat.",
+      "originalTitle": "Zagreb airport reopens after Turkish flight bomb threat",
+      "originalDescription": "Zagreb’s airport was closed following a bomb threat targeting a Turkish Airlines flight from Istanbul. The plane landed safely.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2021/06/2652276-912546690.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:57:04+00:00",
+      "originalUrl": "https://www.arabnews.com/world/zagreb-airport-reopens-after-turkish-flight-bomb-threat-3015540"
     },
     {
       "id": "b7af4691eab639d8",
@@ -1014,6 +1790,31 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/uvq7stp87"
     },
     {
+      "id": "629de3d4aac8c6e3",
+      "title": "Bashar Assad mengingat",
+      "description": "Desember telah kembali — seandainya tidak. Harinya adalah belati beracun, sungai kehilangan dan muram. Pagi yang keruh memberi jalan pada awan gelap dan salju tidak pernah berhenti. Kota itu tenggelam, larut menjadi lumpur di jalannya. Dalam pengasingan, ladang salju berubah menjadi ladang bara. Bermimpi tidak mungkin dan tidak ada yang menawarkan jendela keluar. Pengasingan adalah racun murni, bahkan ketika tempat tinggalnya berkilau emas. Haruskah aku bermain‑main dengan hari‑hari seperti seorang pria tua yang rusak bermain‑main dengan manik‑manik doa? Haruskah aku menunggu hidup habis, seperti",
+      "originalTitle": "Bashar Assad remembers",
+      "originalDescription": "December has returned — if only it hadn’t. Its days are poisoned daggers, a river of loss and gloom. Murky mornings give way to dark clouds and the snow never stops. The city drowns, dissolving into the mud of its streets. In exile, fields of snow turn to fields of embers. Dreaming is out of the question and nothing offers a window out. Exile is pure poison, even when residency is golden. Must I toy with the days as a broken old man toys with his prayer beads? Must I wait for life to run out, as",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794515710804-f4328fa924273d56.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:44:17+00:00",
+      "originalUrl": "https://www.arabnews.com/opinion/bashar-assad-remembers-3015535"
+    },
+    {
       "id": "c6c9cddc1d6a7f59",
       "title": "Film santri Dayah MUDI raih penghargaan Sanffest 2026",
       "description": "Film pendek \"Tsiqah\" karya santri Dayah MUDI (Ma’hadal ‘Ulum Diniyyah Islamiyyah), Aceh, ...",
@@ -1039,6 +1840,56 @@
       "originalUrl": "https://www.antaranews.com/berita/5904887/film-santri-dayah-mudi-raih-penghargaan-sanffest-2026"
     },
     {
+      "id": "fbd77a19e3f5a345",
+      "title": "Wamendagri Ribka Pastikan Bantuan Medis untuk Korban Konflik Wamena",
+      "description": "Wamendagri Ribka Haluk meninjau RSUD Wamena pascakonflik sosial, memastikan ketersediaan obat dan alat kesehatan. Pemulihan terus diupayakan untuk korban.",
+      "originalTitle": "Wamendagri Ribka Pastikan Bantuan Medis untuk Korban Konflik Wamena",
+      "originalDescription": "Wamendagri Ribka Haluk meninjau RSUD Wamena pascakonflik sosial, memastikan ketersediaan obat dan alat kesehatan. Pemulihan terus diupayakan untuk korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/kemendagri-1796645026569_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:40:25+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787559/wamendagri-ribka-pastikan-bantuan-medis-untuk-korban-konflik-wamena"
+    },
+    {
+      "id": "e5df1a77ae85506f",
+      "title": "Menteri Investasi Arab Saudi akan mengunjungi Inggris untuk memperkuat hubungan bilateral",
+      "description": "RIYADH: Menteri Investasi Saudi Fahad Al‑Saif sedang mengunjungi Inggris dari Dec. 7‑9 untuk memperkuat hubungan investasi bilateral. Menteri tersebut akan ditemani oleh perwakilan entitas pemerintah Saudi dan organisasi sektor swasta, lapor Saudi Press Agency. Kunjungan ini merupakan bagian dari upaya Kerajaan untuk menarik dan mendiversifikasi investasi asing sejalan dengan Saudi Vision 2030. Al‑Saif akan berpartisipasi dalam diskusi meja bundar dan lokakarya dengan perwakilan bank‑bank Inggris, asset",
+      "originalTitle": "Saudi investment minister to visit UK to strengthen bilateral ties",
+      "originalDescription": "RIYADH: Saudi Investment Minister Fahad Al-Saif is visiting the UK from Dec. 7-9 to strengthen bilateral investment ties. The minister will be accompanied by representatives of Saudi government entities and private-sector organizations, the Saudi Press Agency reported The visit forms part of the Kingdom’s efforts to attract and diversify foreign investment in line with Saudi Vision 2030. Al-Saif will participate in roundtable discussions and workshops with representatives of British banks, asset",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796642444304-cf9c713e44f2a0bd.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:39:39+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-investment-minister-to-visit-uk-to-strengthen-bilateral-ties-3015543"
+    },
+    {
       "id": "9425fe25d9302d81",
       "title": "Musim Bastha Riyadh Ketujuh Dimulai di Enam Lokasi Selama 50 Hari",
       "description": "Musim Bastha Riyadh ketujuh resmi dibuka di Jalan Tahlia dan akan berlangsung selama 50 hari di enam lokasi berbeda di ibu kota.",
@@ -1062,6 +1913,31 @@
       "region": "",
       "publishedAt": "2026-12-07T12:29:24+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/luu1sfjam"
+    },
+    {
+      "id": "e158c30f0d7f6ca0",
+      "title": "Menkop Ferry Dorong Provinsi Sumbar Jadi Model Ekonomi Syariah",
+      "description": "Menteri Koperasi Ferry Juliantono melantik Pengurus Wilayah MES Sumbar 2026-2031. Ia dorong perluasan kepengurusan dan implementasi ekonomi syariah.",
+      "originalTitle": "Menkop Ferry Dorong Provinsi Sumbar Jadi Model Ekonomi Syariah",
+      "originalDescription": "Menteri Koperasi Ferry Juliantono melantik Pengurus Wilayah MES Sumbar 2026-2031. Ia dorong perluasan kepengurusan dan implementasi ekonomi syariah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/menteri-koperasi-sekaligus-ketua-harian-masyarakat-ekonomi-syariah-mes-ferry-juliantono-1796646482042.jpeg?w=360&q=90",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T12:28:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787578/menkop-ferry-dorong-provinsi-sumbar-jadi-model-ekonomi-syariah"
     },
     {
       "id": "bc77f3dbcc9ab5da",
@@ -1366,10 +2242,10 @@
       "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1747861/hafiz-suip-ajai-kembali-cipta-magis-menerusi-kita"
     },
     {
-      "id": "488cbba9b141e503",
-      "title": "Innalilahi, Pimpinan Pesantren Darul Amanah Kendal KH Mas’ud Abdul Qodir Wafat",
+      "id": "c85937c1bf16e140",
+      "title": "Innalillahi, Pimpinan Pesantren Darul Amanah Kendal KH Mas’ud Abdul Qodir Wafat",
       "description": "KH Mas’ud Abdul Qodir, Pimpinan Pesantren Darul Amanah Sukorejo Kendal, wafat pada usia 77 tahun.",
-      "originalTitle": "Innalilahi, Pimpinan Pesantren Darul Amanah Kendal KH Mas’ud Abdul Qodir Wafat",
+      "originalTitle": "Innalillahi, Pimpinan Pesantren Darul Amanah Kendal KH Mas’ud Abdul Qodir Wafat",
       "originalDescription": "KH Mas’ud Abdul Qodir, Pimpinan Pesantren Darul Amanah Sukorejo Kendal, wafat pada usia 77 tahun.",
       "translated": false,
       "translationStatus": "not_required",
@@ -1388,7 +2264,7 @@
       "sourceCountry": "Indonesia",
       "region": "",
       "publishedAt": "2026-12-07T11:30:15+00:00",
-      "originalUrl": "https://www.nu.or.id/jateng/innalilahi-pimpinan-pesantren-darul-amanah-kendal-kh-masud-abdul-qodir-wafat-870OA"
+      "originalUrl": "https://www.nu.or.id/jateng/innalillahi-pimpinan-pesantren-darul-amanah-kendal-kh-masud-abdul-qodir-wafat-870OA"
     },
     {
       "id": "a6d35d644c0cb974",
@@ -1416,6 +2292,31 @@
       "originalUrl": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_campaign=rss&at_medium=RSS"
     },
     {
+      "id": "de0a2c43f0efb681",
+      "title": "Oman dan Korea Selatan menjajaki prospek investasi di bidang ekonomi, zona bebas, dan kota-kota industri",
+      "description": "RIYADH: Oman dan Korea Selatan sedang menjajaki kemitraan investasi dalam proyek‑proyek di zona ekonomi khusus dan zona bebas sultanat serta kota industri, sementara Muscat berupaya menarik perusahaan‑perusahaan Korea. Qais bin Mohammed Al‑Yousef, ketua Public Authority for Special Economic Zones and Free Zones Oman, bertemu dengan Kim Jung‑kwan dari Ministry of Trade, Industry and Resources Korea Selatan untuk membahas peluang kerja sama dalam zona‑zona yang berada di bawah pengawasan otoritas tersebut. Pertemuan tersebut dihadiri.",
+      "originalTitle": "Oman, South Korea explore investment prospects in economic, free zones, industrial cities",
+      "originalDescription": "RIYADH: Oman and South Korea are exploring investment partnerships in projects across the sultanate’s special economic and free zones as well as industrial cities, as Muscat seeks to attract Korean companies. Qais bin Mohammed Al-Yousef, chairman of Oman’s Public Authority for Special Economic Zones and Free Zones, met South Korean Ministry of Trade, Industry and Resources Kim Jung-kwan to discuss opportunities for cooperation within the zones overseen by the authority. The meeting was attended",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796641574643-8b67dc9bdbd5ebad.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T11:10:58+00:00",
+      "originalUrl": "https://www.arabnews.com/business/oman-south-korea-explore-investment-prospects-in-economic-free-zones-industrial-cities-3015536"
+    },
+    {
       "id": "5028f31618cebbb7",
       "title": "Bursa Malaysia dibuka rendah sejajar penurunan Wall Street",
       "description": "KUALA LUMPUR: Bursa Malaysia memulakan dagangan minggu ini dengan mencatatkan prestasi rendah pada Isnin, seiring dengan penurunan di Wall Street pada Jumaat lepas berikutan kebimbangan mengenai pelbagai cabaran, terutamanya berkaitan dengan kecerdasan buatan.",
@@ -1439,6 +2340,56 @@
       "region": "",
       "publishedAt": "2026-12-07T10:52:02+00:00",
       "originalUrl": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1747797/bursa-malaysia-dibuka-rendah-sejajar-penurunan-wall-street"
+    },
+    {
+      "id": "00b86d76b1746e15",
+      "title": "Peminjaman bank-bank GCC mencapai rekor $2,6 triliun pada Q3.",
+      "description": "RIYADH: Total pinjaman bank-bank yang terdaftar di kawasan Teluk melonjak ke rekor 2,66 triliun dolar AS pada kuartal ketiga, menandai pertumbuhan tercepat dalam setahun, menurut analisis baru. Penyaluran kredit naik 3,1 persen secara kuartalan dan 11 persen secara tahunan, menurut laporan riset terbaru Kamco Invest, yang menganalisis 54 bank terdaftar di enam negara anggota Dewan Kerja Sama Teluk (Gulf Cooperation Council). Laba bersih sektor ini mencapai 17,5 miliar dolar AS, naik 4,2 persen dari setahun sebelumnya, meskipun turun 0,7 persen dari kuartal",
+      "originalTitle": "GCC banks’ lending hits record $2.6tn in Q3",
+      "originalDescription": "RIYADH: Gross loans at listed Gulf banks climbed to a record $2.66 trillion in the third quarter, marking their fastest growth in a year, a new analysis showed. Lending rose 3.1 percent quarter on quarter and 11 percent year on year, according to the latest Kamco Invest Research report, which analyses 54 listed banks across the six Gulf Cooperation Council countries. The sector’s net profit reached $17.5 billion, up 4.2 percent from a year earlier, although it slipped 0.7 percent from the previ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796640233345-e262f8d6a47cefd2.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:44:42+00:00",
+      "originalUrl": "https://www.arabnews.com/finance/gcc-banks-lending-hits-record-26tn-in-q3-3015530"
+    },
+    {
+      "id": "cba5e4511ef84b65",
+      "title": "2 Terdakwa Swasta Kasus Haji Minta Dibebaskan dari Seluruh Tuntutan Jaksa",
+      "description": "Dua terdakwa dari pihak swasta kasus korupsi kuota haji menyampaikan pleidoi. Mereka meminta agar dibebaskan dari tuntutan 4 dan 5 tahun penjara.",
+      "originalTitle": "2 Terdakwa Swasta Kasus Haji Minta Dibebaskan dari Seluruh Tuntutan Jaksa",
+      "originalDescription": "Dua terdakwa dari pihak swasta kasus korupsi kuota haji menyampaikan pleidoi. Mereka meminta agar dibebaskan dari tuntutan 4 dan 5 tahun penjara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/dua-terdakwa-dari-pihak-swasta-kasus-korupsi-kuota-haji-menyampaikan-pleidoi-mereka-minta-dibebaskan-dari-tuntutan-4-dan-5-tah-1796639744023_169.jpeg?w=360&q=90",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:37:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787463/2-terdakwa-swasta-kasus-haji-minta-dibebaskan-dari-seluruh-tuntutan-jaksa"
     },
     {
       "id": "b318f8f73847d1c5",
@@ -1489,6 +2440,31 @@
       "region": "",
       "publishedAt": "2026-12-07T10:35:38.370269+00:00",
       "originalUrl": "http://www.bernama.com/en/news.php?id=2645041"
+    },
+    {
+      "id": "4e839beb64b2a595",
+      "title": "Vego milik Arab Saudi akan mengekspor 20,500 EV, membangun 26 stasiun pengisian di Sierra Leone.",
+      "description": "Pengembang transportasi listrik Saudi Vego Group berencana menginvestasikan SR1,05 miliar ($279,45 juta) selama tiga tahun untuk meluncurkan proyek di Sierra Leone, yang mencakup pasokan 3.100 kendaraan listrik dan pendirian 26 stasiun pengisian tenaga surya. Inisiatif ini bertujuan untuk mendiversifikasi ekspor non‑minyak Saudi Arabia dan meningkatkan daya saingnya di sektor transportasi bersih sebagai bagian dari strategi yang lebih luas untuk memperluas kehadirannya di pasar global.",
+      "originalTitle": "Saudi Arabia's Vego to export 20,500 EVs, build 26 charging stations in Sierra Leone",
+      "originalDescription": "Saudi electric transport developer Vego Group plans to invest SR1.05 billion ($279.45 million) over three years to launch a project in Sierra Leone, which includes the supply of 3,100 electric vehicles and the establishment of 26 solar-powered charging stations. This initiative aims to diversify Saudi Arabia's non-oil exports and enhance its competitiveness in the clean transport sector as part of a broader strategy to expand its presence in global markets.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796639148686-53153556fc2e01f4.avif",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:30:12+00:00",
+      "originalUrl": "https://www.arabnews.com/business/saudi-arabias-vego-to-export-20500-evs-build-26-charging-stations-in-sierra-leone-3015537"
     },
     {
       "id": "85d08a0810f16894",
@@ -1564,6 +2540,31 @@
       "region": "",
       "publishedAt": "2026-12-07T10:17:07+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/leeyz12rf"
+    },
+    {
+      "id": "6fcdf50569cc7147",
+      "title": "Aktivitas konstruksi Saudi meningkat berkat pelaksanaan proyek yang kuat.",
+      "description": "RIYADH: Aktivitas konstruksi Arab Saudi melaju ke tingkat tercepat sejak Agustus pada bulan November, dengan indeks sektor naik menjadi 54,9 meskipun pertumbuhan pesanan baru melambat ke titik terendah dalam tujuh bulan, menurut sebuah survei. Indeks Konstruksi Saudi alrajhi capital yang disesuaikan secara musiman, yang disusun oleh S&P Global, naik dari 52,3 pada Oktober, ketika indeks tersebut sempat turun ke titik terendah dalam lima bulan. Pembacaan di atas 50 menunjukkan ekspansi aktivitas. Kenaikan ini didorong oleh peningkatan output yang lebih kuat di sektor perumahan dan non-perumahan",
+      "originalTitle": "Saudi construction activity accelerates on strong project execution",
+      "originalDescription": "RIYADH: Saudi Arabia’s construction activity accelerated to its fastest pace since August in November, with the sector index rising to 54.9 even as new-order growth slowed to a seven-month low, a survey showed. The seasonally adjusted alrajhi capital Saudi Construction Index, compiled by S&P Global, climbed from 52.3 in October, when it had fallen to a five-month low. Readings above 50 indicate an expansion in activity. The increase was driven by stronger output across residential, non-resid",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796637716442-d5e31ce611a34296.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T10:03:38+00:00",
+      "originalUrl": "https://www.arabnews.com/business/saudi-construction-activity-accelerates-on-strong-project-execution-3015526"
     },
     {
       "id": "5eed461ead10d81f",
@@ -1716,6 +2717,56 @@
       "originalUrl": "https://khazanah.republika.co.id/berita/tpo6gf430/jurnalis-aljazair-diadili-usai-kritik-tren-anak-sholat-subuh-di-masjid"
     },
     {
+      "id": "22d13ca9e9501a05",
+      "title": "Esports Foundation memperluas program klub global menjadi 100 untuk tahun 2027.",
+      "description": "RIYADH: Esports Foundation telah mengumumkan evolusi berikutnya dari Program Klub globalnya — jaringan tersebut akan diperluas dari 40 menjadi 100 klub pada tahun 2027, langkah yang akan menciptakan peluang baru bagi organisasi esports untuk menjangkau audiens baru, memperkuat merek mereka, dan menghasilkan pendapatan komersial. Ekspansi ini menandai fase berikutnya dari ambisi EF untuk membangun ekosistem esports yang terhubung secara global dan berkelanjutan. Dengan menyatukan klub‑klub yang sudah mapan dan yang sedang berkembang, hal ini akan menciptakan peluang.",
+      "originalTitle": "Esports Foundation expands global club program to 100 for 2027",
+      "originalDescription": "RIYADH: The Esports Foundation has announced the next evolution of its global Club Program — it will expand the network from 40 to 100 clubs in 2027, a move that will create new opportunities for esports organizations to reach new audiences, strengthen their brands and generate commercial revenue. The expansion marks the next phase of the EF’s ambition to build a globally connected and sustainable esports ecosystem. By bringing together established and emerging clubs, it will make opportunities",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796632299372-e75d47d2138feb14.png",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:59:26+00:00",
+      "originalUrl": "https://www.arabnews.com/sport/esports-foundation-expands-global-club-program-to-100-for-2027-3015523"
+    },
+    {
+      "id": "842d0ece78333760",
+      "title": "Investor pasti akan datang ke Arab Saudi, taipan investasi AS Ken Fisher memberi tahu Al‑Eqtisadiah.",
+      "description": "Investor miliarder AS Ken Fisher menyoroti ketahanan ekonomi Saudi dan transformasi Vision 2030 yang sedang berlangsung, memprediksi kebangkitan kembali aliran investasi asing pada akhir tahun depan. Ia menekankan bahwa meskipun fokus pasar global sering pada AI dan saham pertumbuhan, saham nilai tradisional memberikan pengembalian yang signifikan, menunjukkan bahwa perlambatan terbaru pasar saham Saudi bersifat sementara dan akan membaik seiring Kerajaan melanjutkan upaya transformasinya.",
+      "originalTitle": "Investors will inevitably come to Saudi Arabia, US investment tycoon Ken Fisher tells Al-Eqtisadiah",
+      "originalDescription": "US billionaire investor Ken Fisher highlighted the resilience of the Saudi economy and its ongoing Vision 2030 transformation, predicting a resurgence in foreign investment inflows by the end of next year. He emphasized that while global market focus is often on AI and growth stocks, traditional value stocks are yielding significant returns, suggesting that the Saudi stock market's recent slowdown is temporary and will improve as the Kingdom continues its transformative efforts.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796637074564-104eb2f8bb617e0d.png",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:58:18+00:00",
+      "originalUrl": "https://www.arabnews.com/business/investors-will-inevitably-come-to-saudi-arabia-us-investment-tycoon-ken-fisher-tells-al-eqtisadiah-3015529"
+    },
+    {
       "id": "9258927498884baf",
       "title": "Bahas RUU Pengelolaan Keuangan Haji, Muhammadiyah Tekankan Perlindungan Dana Umat",
       "description": "REPUBLIKA.CO.ID, JAKARTA -- Pimpinan Pusat (PP) Muhammadiyah melalui Lembaga Pembinaan Haji dan Umrah (LPHU) menghadiri Rapat Dengar Pendapat Umum (RDPU) bersama Panitia Kerja (Panja) Komisi VIII DPR RI di...",
@@ -1791,6 +2842,31 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombing-kills-palestinian-child-who-sought-treatment-jordan"
     },
     {
+      "id": "30f87be343c33218",
+      "title": "Arabian Dyar merayakan peluncuran Tahap 1 proyek Dyar Al-Haram di Makkah.",
+      "description": "Dalam kehadiran CEO Royal Commission for Makkah City and Holy Sites Saleh Al-Rasheed, Arabian Dyar Real Estate Development merayakan peresmian fase pertama proyek “Dyar Al-Haram 1” di Masar Destination di Makkah pada 2 Desember. Fase ini terdiri dari dua menara residensial, bagian dari 13 yang direncanakan untuk proyek yang selesai. Ini menjadikan perusahaan sebagai pengembang properti pertama yang menyelesaikan fase awal proyek residensial di destinasi tersebut. Pencapaian ini r",
+      "originalTitle": "Arabian Dyar celebrates inauguration of Phase 1 of Dyar Al-Haram project in Makkah",
+      "originalDescription": "In the presence of the CEO of the Royal Commission for Makkah City and Holy Sites Saleh Al-Rasheed, Arabian Dyar Real Estate Development celebrated the inauguration of the first phase of the “Dyar Al-Haram 1” project at Masar Destination in Makkah on Dec. 2. This phase comprises two residential towers, part of the 13 planned for the completed project. It makes the company the first real estate developer to complete the initial phase of a residential project at the destination. This achievement r",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796637099350-315499c162a3fbf3.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:40:33+00:00",
+      "originalUrl": "https://www.arabnews.com/corporate-and-sponsored-content/arabian-dyar-celebrates-inauguration-of-phase-1-of-dyar-al-haram-project-in-makkah-3015532"
+    },
+    {
       "id": "f7d2919833c9dbfc",
       "title": "Bahaya Hoaks di Era Digital: Mengapa Islam Memerintahkan Kita untuk Tabayyun?",
       "description": "JAKARTA -- Di era digital, sebuah informasi dapat menyebar ke ribuan orang hanya dalam hitungan menit bahkan detik. Satu unggahan di media sosial bisa memancing kemarahan, membentuk opini, hingga...",
@@ -1814,6 +2890,31 @@
       "region": "",
       "publishedAt": "2026-12-07T09:29:04+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tpo50g430/bahaya-hoaks-di-era-digital-mengapa-islam-memerintahkan-kita-untuk-tabayyun"
+    },
+    {
+      "id": "d426f4a77daf7d0f",
+      "title": "Begal Bersajam Beraksi di Cilincing, Warga Baru Pulang Kerja Jadi Korban",
+      "description": "Warga berinisial NM (25) menjadi korban begal di Jalan Rorotan IV, Cilincing, Jakarta Utara. Motor dan sejumlah barang korban dibawa kabur kelompok begal itu.",
+      "originalTitle": "Begal Bersajam Beraksi di Cilincing, Warga Baru Pulang Kerja Jadi Korban",
+      "originalDescription": "Warga berinisial NM (25) menjadi korban begal di Jalan Rorotan IV, Cilincing, Jakarta Utara. Motor dan sejumlah barang korban dibawa kabur kelompok begal itu.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/15/ilustrasi-pembegalan-1784104797218_169.png?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T09:27:33+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787268/begal-bersajam-beraksi-di-cilincing-warga-baru-pulang-kerja-jadi-korban"
     },
     {
       "id": "fae6ca859841089e",
@@ -1916,6 +3017,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1747590/suspek-serang-mb-kelantan-tiba-di-mahkamah-untuk-sambung-reman"
     },
     {
+      "id": "c748be8d7f963123",
+      "title": "PMI non-minyak UAE naik ke puncak 32 bulan karena pesanan baru meningkat",
+      "description": "RIYADH: Indeks Manajer Pembelian (Purchasing Managers’ Index/PMI) sektor swasta non-minyak Uni Emirat Arab naik menjadi 56 pada November dari 54,8 pada Oktober, menjadi pembacaan tertinggi sejak Maret 2024, seiring pertumbuhan pesanan baru mencapai level tertinggi dalam hampir tiga tahun dan tekanan harga mereda. Menurut laporan terbaru S&P Global, permintaan yang lebih kuat membantu mempercepat aktivitas bisnis, dengan pertumbuhan output mencapai level tertinggi dalam sembilan bulan. Baik biaya input maupun harga jual meningkat dengan laju yang lebih lambat dibandingkan Oktober, menunjukkan moderasi dalam harga",
+      "originalTitle": "UAE non-oil PMI climbs to 32-month high as new orders accelerate",
+      "originalDescription": "RIYADH: The UAE’s non-oil private sector Purchasing Managers’ Index rose to 56 in November from 54.8 in October, its highest reading since March 2024, as new order growth hit a near three-year high and price pressures eased. According to the latest report by S&P Global, stronger demand helped accelerate business activity, with output growth reaching its highest level in nine months. Both input costs and selling prices increased at slower rates than in October, indicating a moderation in price",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796633902641-89539e7c4859b0be.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T08:58:55+00:00",
+      "originalUrl": "https://www.arabnews.com/business/uae-non-oil-pmi-climbs-to-32-month-high-as-new-orders-accelerate-3015521"
+    },
+    {
       "id": "eff083e781a922b3",
       "title": "Abdul Hadi dilantik Ketua Setiausaha KESUMA berkuat kuasa hari ini",
       "description": "PUTRAJAYA: Datuk Abdul Hadi Omar dilantik sebagai Ketua Setiausaha Kementerian Sumber Manusia (KESUMA) yang baharu berkuat kuasa hari ini, umum Ketua Setiausaha Negara Tan Sri Dr Shamsul Azri Abu Bakar.",
@@ -1941,6 +3067,31 @@
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747588/abdul-hadi-dilantik-ketua-setiausaha-kesuma-berkuat-kuasa-hari-ini"
     },
     {
+      "id": "bb78fd0a52be761b",
+      "title": "Pemuda Lintas Iman Serukan Jaga Indonesia: Utamakan Persatuan, Setop Kekerasan",
+      "description": "Pemuda Lintas Iman menyerukan persatuan di tengah kerusuhan Papua. Mereka mengajak masyarakat menahan diri dan mengedepankan dialog untuk menjaga kedamaian.",
+      "originalTitle": "Pemuda Lintas Iman Serukan Jaga Indonesia: Utamakan Persatuan, Setop Kekerasan",
+      "originalDescription": "Pemuda Lintas Iman menyerukan persatuan di tengah kerusuhan Papua. Mereka mengajak masyarakat menahan diri dan mengedepankan dialog untuk menjaga kedamaian.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/08/03/ilustrasi-bendera-indonesia_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-07T08:48:38+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8787176/pemuda-lintas-iman-serukan-jaga-indonesia-utamakan-persatuan-setop-kekerasan"
+    },
+    {
       "id": "5f7fd9910f026d7e",
       "title": "Lebih dari 99 Ribu Keluarga Saudi Tempati Rumah Pertama Sejak Awal 2026",
       "description": "Kementerian Permukiman dan Perumahan Arab Saudi mengumumkan 99.700 keluarga telah menempati rumah pertama mereka sejak Januari hingga Oktober 2026 melalui Program Sakani.",
@@ -1964,6 +3115,31 @@
       "region": "",
       "publishedAt": "2026-12-07T08:46:43+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kmg6bkiym"
+    },
+    {
+      "id": "3da0318ff8ad1964",
+      "title": "Mengapa telekomunikasi begitu penting bagi Houthi di Yaman",
+      "description": "Di bawah kendali Houthi selama hampir 12 tahun, sektor telekomunikasi Yaman telah menjadi salah satu sumber dukungan paling penting bagi kelompok yang didukung Iran dalam perjuangannya melawan pasukan bersenjata Yaman yang didukung Saudi yang berbasis di Aden. Houthi merebut ibu kota, Sanaa, pada tahun 2014, dan menggunakan kendali terpusat mereka atas telekomunikasi dan internet untuk pengawasan, memotong komunikasi, dan memfasilitasi serangan militer. Hal ini terlihat jelas selama ofensif besar mereka yang baru-baru ini diluncurkan pada 3 September, yang...",
+      "originalTitle": "Why telecoms are so important to the Houthis in Yemen",
+      "originalDescription": "Under Houthi control for nearly 12 years, Yemen’s telecommunications sector has become one of the Iran-backed group’s most important sources of support in its fight against the Saudi-backed Yemeni armed forces based in Aden. The Houthis captured the capital, Sanaa, in 2014, and use their centralised control of telecoms and internet for surveillance, intercepting communications, and facilitating military attacks. This was evident during their recent major offensive, launched on 3 September, whic",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796632371063-a9959544634617b4.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T08:42:56+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/why-telecoms-are-so-important-to-the-houthis-in-yemen-3015524"
     },
     {
       "id": "86c912ff1c50b760",
@@ -2167,6 +3343,31 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-visit-iraq-us-pressure-mounts-baghdad-curb-ties"
     },
     {
+      "id": "27d80391cdc98ac7",
+      "title": "Penunggang kuda Saudi Sara Jedea menukar lompat rintangan dengan dressage dalam perjalanan menuju Los Angeles.",
+      "description": "Dengan kurang dari dua tahun tersisa hingga Olimpiade Los Angeles, penunggang kuda Arab Saudi Sara Jedea berharap dapat memenuhi syarat untuk mengikuti acara tersebut dalam disiplin baru. Ketika Arab News pertama kali memprofilnya pada tahun 2022, Jedea adalah penunggang kuda lompat rintangan. Sejak saat itu, ia beralih ke dressage, yang menurutnya ia lakukan demi tantangan melakukan sesuatu yang baru. Meskipun lompat rintangan sudah mapan di Arab Saudi, dressage masih berada pada tahap awal. Dressage meminta kuda untuk melakukan gerakan-gerakan presisi sebagai respons terhadap sinyal dari penunggangnya, m",
+      "originalTitle": "Saudi rider Sara Jedea trades show jumping for dressage on road to Los Angeles",
+      "originalDescription": "With fewer than two years to go until the Los Angeles Olympics, Saudi rider Sara Jedea is hoping to qualify for the event in a new discipline. When Arab News first profiled her in 2022, Jedea was a show jumper. She has since moved to dressage, which she says she has done for the challenge of doing something new. While show jumping is well established in Saudi Arabia, dressage is still in its early stages. Dressage asks a horse to perform precise movements in response to signals from its rider, m",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795264565230-71e1e1320677d39c.JPEG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T07:49:21+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-rider-sara-jedea-trades-show-jumping-for-dressage-on-road-to-los-angeles-3013339"
+    },
+    {
       "id": "300185b9c2a97a98",
       "title": "Pemerintah Israel yang dipimpin oleh Avigdor Lieberman memberikan sedikit harapan akan perubahan bagi rakyat Palestina.",
       "description": "Para analis mengatakan bahwa pemerintahan Israel baru yang dipimpin oleh Eisenkot menawarkan pendudukan yang dikelola, tetapi sedikit hal lain bagi rakyat Palestina.",
@@ -2190,6 +3391,31 @@
       "region": "",
       "publishedAt": "2026-12-07T07:47:59+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians"
+    },
+    {
+      "id": "865a8a58db9d4208",
+      "title": "2. edukasi pertama menawarkan jalur Kentucky Derby, poin Saudi Derby yang lebih banyak\n\n2. edukasi pertama menawarkan jalur Kentucky Derby, poin Saudi Derby yang lebih banyak",
+      "description": "RIYADH: Balapan kedua di Arab Saudi akan memberikan kesempatan untuk meraih poin bagi Kentucky Derby yang bergengsi, dengan Saudi 2000 Guineas dimasukkan ke dalam The Road to Kentucky. Acara berjarak 1.600 meter di King Abdulaziz Racecourse pada 8 Januari tahun depan bergabung dengan The Saudi Derby—yang juga telah menerima peningkatan poin—sebagai jalur menuju Kentucky Derby ke-153 di Churchill Downs pada 1 Mei. Poin kualifikasi pemenang The Saudi Derby telah ditingkatkan dari 30 menjadi 40 pada skala 40-20-12-8-4 untuk lima finisher ter",
+      "originalTitle": "2nd race to offer Kentucky Derby pathway, increased Saudi Derby Points",
+      "originalDescription": "RIYADH: A second race in Saudi Arabia will offer the chance to earn points for the prestigious Kentucky Derby, with the Saudi 2000 Guineas incorporated into The Road to Kentucky. The 1,600m event at King Abdulaziz Racecourse on Jan. 8 next year joins The Saudi Derby — which has also received a points boost — as a route to the 153rd Kentucky Derby at Churchill Downs on May 1. The Saudi Derby winner’s qualifying points have been boosted from 30 to 40 on a 40-20-12-8-4 scale to the top five finishe",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796618314518-ce1a8ed5ae306f4d.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T07:47:10+00:00",
+      "originalUrl": "https://www.arabnews.com/sport/2nd-race-to-offer-kentucky-derby-pathway-increased-saudi-derby-points-3015507"
     },
     {
       "id": "666d7b21b520b955",
@@ -2269,6 +3495,31 @@
       "originalUrl": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_campaign=rss&at_medium=RSS"
     },
     {
+      "id": "a689016280704e9c",
+      "title": "Perancang perhiasan Noor Alfardan berupaya menciptakan 'pembuka percakapan'",
+      "description": "TORONTO: Lebih dari satu dekade setelah peluncurannya, merek perhiasan Qatar Noudar sedang mencuri perhatian dengan kehadiran yang berkembang di Arab Saudi dan desain yang menurut pendirinya Noor Alfardan adalah “pembuka percakapan.” Koleksi terbaru Al‑Fardan, Enchanted Henna, sudah “sukses di kalangan pelanggan kami” dan dipamerkan di butik Alfardan Jewellery di Westfield Jeddah. Desainer ini mengambil inspirasi dari seni Islam dan geometri, dengan Enchanted Henna mengambil inspirasi dari simbol dan elemen visual.",
+      "originalTitle": "Jewelry designer Noor Alfardan seeks to create ‘conversation starters’",
+      "originalDescription": "TORONTO: More than a decade after its launch, Qatari jewelry brand Noudar is making a splash with an expanding presence in Saudi Arabia and designs that its founder Noor Alfardan says are “conversation starters.” Al-Fardan’s latest collection, Enchanted Henna, has already “been a hit with our customers” and is featured in Alfardan Jewellery’s boutique at Westfield Jeddah. The designer takes inspiration from Islamic art and geometry, with Enchanted Henna riffing on the symbols and visual elements",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796043271910-8b3b792570146804.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T07:37:14+00:00",
+      "originalUrl": "https://www.arabnews.com/lifestyle/jewelry-designer-noor-alfardan-seeks-to-create-conversation-starters-3014615"
+    },
+    {
       "id": "2bf0298c43741ab9",
       "title": "Presiden Chechnya Ramzan Kadyrov Masuk Ka'bah Suci Saat Umrah",
       "description": "Presiden Chechen Ramzan Kadyrov Masuk ke Ka'bah Suci Saat Umrah\n\nPresiden Chechen Ramzan Kadyrov melaksanakan Umrah di Makkah pada 7 Desember 2026, dan dilaporkan telah memasuki Ka'bah Suci, sebuah keistimewaan langka yang diberikan kepada pengunjung tertentu.\n\nPresiden Chechen Ramzan Kadyrov Masuk ke Ka'bah Suci Saat Umrah Maisah.",
@@ -2293,6 +3544,57 @@
       "region": "",
       "publishedAt": "2026-12-07T07:25:20+00:00",
       "originalUrl": "https://theislamicinformation.com/news/ramzan-kadyrov-enters-holy-kaaba-7-dec-2026"
+    },
+    {
+      "id": "9a1ff8d008fc22f8",
+      "title": "Pemimpin Chechnya Ramzan Kadyrov tiba di Jeddah untuk Umrah.",
+      "description": "Ramzan Kadyrov, pemimpin Republik Chechen, tiba di Jeddah, Arab Saudi, untuk melaksanakan ritual Umrah. Ia disambut di Bandara Internasional King Abdulaziz oleh Pangeran Saud bin Mishaal bin Abdulaziz dan pejabat lainnya.",
+      "originalTitle": "Chechen leader Ramzan Kadyrov arrives in Jeddah for Umrah",
+      "originalDescription": "Ramzan Kadyrov, the leader of the Chechen Republic, arrived in Jeddah, Saudi Arabia, to perform Umrah rituals. He was welcomed at King Abdulaziz International Airport by Prince Saud bin Mishaal bin Abdulaziz and other officials.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796589808707-c9d5fb5118369b30.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T07:25:14+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/chechen-leader-ramzan-kadyrov-arrives-in-jeddah-for-umrah-3015485"
+    },
+    {
+      "id": "2ce34bd8e1ed90eb",
+      "title": "Arab Saudi menegaskan kembali komitmennya terhadap stabilitas Lebanon selama Forum Doha",
+      "description": "Selama Forum Doha 2026, Wakil Menteri Luar Negeri Arab Saudi, Waleed Elkhereiji, menegaskan kembali komitmen Kerajaan untuk mendukung stabilitas dan kedaulatan Lebanon di tengah ketegangan regional yang sedang berlangsung. Ia menekankan partisipasi Arab Saudi dalam upaya internasional untuk menumbuhkan perdamaian di Lebanon, yang telah terdampak oleh konflik-konflik terbaru yang melibatkan Hezbollah dan Israel.",
+      "originalTitle": "Saudi Arabia reaffirms commitment to Lebanon’s stability during Doha Forum",
+      "originalDescription": "During the Doha Forum 2026, Saudi Arabia’s Deputy Minister of Foreign Affairs Waleed Elkhereiji reiterated the Kingdom's commitment to supporting Lebanon's stability and sovereignty amidst ongoing regional tensions. He emphasized Saudi Arabia's participation in international efforts to foster peace in Lebanon, which has been affected by recent conflicts involving Hezbollah and Israel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796581469045-343705b952876100.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T07:22:57+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-arabia-reaffirms-commitment-to-lebanons-stability-during-doha-forum-3015472"
     },
     {
       "id": "6a626e799458ee65",
@@ -2343,6 +3645,31 @@
       "region": "",
       "publishedAt": "2026-12-07T06:50:57+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-airstrikes-target-houthi-positions-yemen"
+    },
+    {
+      "id": "f1465f57789f506f",
+      "title": "Menteri luar negeri Iran akan mengunjungi Irak pada hari Selasa, kata ISNA.",
+      "description": "Menteri Luar Negeri Iran Abbas Araqchi akan mengunjungi Irak saat US menekan Baghdad untuk membatasi perdagangan dengan Iran. Ia akan bertemu pejabat di Baghdad dan Kurdistan.",
+      "originalTitle": "Iran’s foreign minister to visit Iraq on Tuesday, ISNA says",
+      "originalDescription": "Iranian Foreign Minister Abbas Araqchi will visit Iraq as US pressures Baghdad to limit trade with Iran. He will meet officials in Baghdad and Kurdistan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794171345800-de0971c715b9227d.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T06:47:19+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/irans-foreign-minister-to-visit-iraq-on-tuesday-isna-says-3015518"
     },
     {
       "id": "c9c1d43050df19e6",
@@ -2522,6 +3849,31 @@
       "region": "",
       "publishedAt": "2026-12-07T05:55:03+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9zeg4kkew"
+    },
+    {
+      "id": "fa94ae59fcab4dd6",
+      "title": "Benih minyak naik lebih dari $1 per beliut karena keinginan penyedia dan terorisme pada kapal penyimpanan minyak",
+      "description": "SINGAPORE/PERTH: Harga minyak naik pada pagi Senin lebih dari $1 per barel setelah awalnya turun untuk sesi ketiga berturut‑turut karena investor memfokuskan pada pasokan yang membaik dan kekhawatiran tentang pertumbuhan ekonomi AS meskipun konflik yang sedang berlangsung di Timur Tengah. Brent crude futures naik $1,42, atau 1,55 persen, menjadi $93,05 per barel pada pukul 08:13 waktu Saudi setelah turun 1,4 persen pada Jumat. US West Texas Intermediate crude naik $1,27, atau 1,53 persen, menjadi $84,42 per barel, setelah turun 1,43 persen lo",
+      "originalTitle": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+      "originalDescription": "SINGAPORE/PERTH: Oil prices rose on ​Monday morning by more than $1 a barrel after initially slipping for a third straight session as investors ‌focused on improved supplies and concerns about US economic growth despite the ongoing conflict in the Middle East. Brent crude futures rose $1.42, or 1.55 percent, to $93.05 a barrel at 08:13 a.m. Saudi time after falling 1.4 percent on Friday. US West Texas Intermediate crude rose $1.27, or 1.53 percent, to $84.42 a barrel, following a 1.43 percent lo",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796622543379-ada4f42ab61e208c.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T05:51:42+00:00",
+      "originalUrl": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
     },
     {
       "id": "e3919ffd5da43c75",
@@ -3074,6 +4426,31 @@
       "region": "",
       "publishedAt": "2026-12-07T03:01:13+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis"
+    },
+    {
+      "id": "d6c5cf354cc01406",
+      "title": "Distrik Al-Dhala tua-tua menunjukkan hebatnya kebudayaan Saudi Arabiabawah\n\nDistrik Al-Dhala, yang berdekatan dengan kawasan Al-Jouf di Saudi Arabiabawah, menunjukkan kebudayaan yang berlimpah dan sejarah yang panjang negara ini. Al-Dhala merupakan sebuah kawasan yang berpengaruh dalam pengembangan budaya dan ekonomi Saudi Arabiabawah sejak abad ke-19.\n\nPada masa tersebut, Al-Dhala menjadi pusat perdagangan dan pengembangan pertanian di kawasan ini. Pengembangan pertanian ini menjadi faktor penting dalam pengembangan ekonomi Saudi Arabiabawah dan membawa kemajuan kepada kawasan tersebut.\n\nDalam Al-Dhala, terdapat banyak budaya tradisional dan sejarah yang menarik. Pemandangan alam sekitar, seperti jarih dan alam sekitar, juga menjadi faktor penting dalam pengembangan budaya dan kehidupan masyarakat di kawasan ini.\n\nBerbagai objek wisata seperti museums, pusat kebudayaan, dan pusat perpustakaan menjadi salah satu faktor penting dalam pengembangan budaya dan pengembangan pendidikan di kawasan ini. Pengembangan ini membantu mengembangkan kemampuan dan kreativitas masyarakat Al-Dhala.\n\nDalam Al-Dhala, masyarakat juga mengembangkan budaya tradisional dan kehidupan masyarakat yang berbeda dari kawasan lain di Saudi Arabiabawah. Pengembangan budaya tradisional ini menjadi salah satu faktor penting dalam pengembangan kemakmuran dan kesuksesan masyarakat Al-Dhala.\n\nDalam Al-Dhala, masyarakat juga mengembangkan budaya Islam yang berbeda dari kawasan lain di Saudi Arabiabawah. Pengembangan budaya Islam ini membantu mengembangkan kesuksesan dan kemakmuran masyarakat Al-Dhala.\n\nPada tahun 1950-an, Al-Dhala menjadi salah satu kawasan yang berkembang pesat di Saudi Arabiabawah. Pengembangan ekonomi dan pengembangan budaya di kawasan ini membantu mengembangkan kemakmuran dan kesuksesan masyarakat Al-Dhala.\n\nDalam Al-Dhala, masyarakat juga mengembangkan budaya dan kehidupan masyarakat yang berbeda dari kawasan lain di Saudi Arabiabawah. Pengembangan budaya dan kehidupan masyarakat ini membantu mengembangkan kesuksesan dan kemakmuran masyarakat Al-Dhala.\n\nDalam Al-Dhala, masyarakat juga mengembangkan budaya Islam yang berbeda dari kawasan lain di Saudi Arabiabawah. Pengembangan budaya Islam ini membantu mengembangkan kesuksesan dan kemakmuran masyarakat Al-Dhala.\n\nPada tahun 1950-an, Al-Dhala menjadi salah satu kawasan yang berkembang pesat di Saudi Arabiabawah. Pengembangan ekonomi dan pengembangan budaya di kawasan ini membantu mengembangkan kemakmuran dan kesuksesan masyarakat Al-Dhala.\n\nDalam Al-Dhala, masyarakat juga mengembangkan budaya dan kehidupan masyarakat yang berbeda dari kawasan lain di Saudi Arabiabawah. Pengembangan budaya dan kehidupan masyarakat ini membantu mengembangkan kesuksesan dan kemakmuran masyarakat Al-Dhala.\n\nPada tahun 1950-an, Al-Dhala menjadi salah satu kawasan yang berkembang pesat di Saudi Arabiabawah. Pengembangan ekonomi dan pengembangan budaya di kawasan ini membantu mengembangkan kemakmuran dan kesuksesan masyarakat Al-Dhala.",
+      "description": "SAKAKA: حي الدحلة التاريخي في ساكاكا يوفر نظرة حية على تراث الجوف المعماري والتقاليد الاجتماعية، ويسلط الضوء على الجهود المبذولة لحماية المعالم الثقافية للمملكة. يقع الحي على السفوح أسفل قلعة زابل الأيقونية، ويعود تاريخه إلى حوالي 200 عام ويمتد على مساحة تقدر بـ20,000 متر مربع مربع. تعكس المنازل المترابطة والأزقة الضيقة التخطيط العمراني التقليدي المتكيف مع البيئة المحلية والحياة الاجتماعية. بُني الحي باستخدام مواد محلية المصدر.",
+      "originalTitle": "Centuries-old Al-Dhala district reflects rich heritage of Saudi Arabia’s north",
+      "originalDescription": "SAKAKA: The historic Al-Dhala neighborhood in Sakaka offers a vivid glimpse into Jouf’s architectural heritage and social traditions, and highlights efforts to safeguard the Kingdom’s cultural landmarks. Located on the slopes below the iconic Zaabal Castle, the neighborhood dates back about 200 years and spans an estimated 20,000 sq. meters. Its interconnected homes and narrow alleys reflect traditional urban planning adapted to the region’s environment and social life. Built using locally sour",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796611878373-7788c0436db8007d.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-07T02:55:41+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/centuries-old-al-dhala-district-reflects-rich-heritage-of-saudi-arabias-north-3015504"
     },
     {
       "id": "0325a48710ef55e6",
