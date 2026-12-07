@@ -1,8 +1,10 @@
+
 name: Update Kabar Ummah
 
 on:
   schedule:
     - cron: '17 * * * *'
+
   workflow_dispatch:
 
 permissions:
@@ -20,29 +22,21 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          cache: 'pip'
-
-      - name: Cache Argos Translate Packages
-        uses: actions/cache@v4
-        with:
-          path: ~/.local/share/argos-translate
-          key: argos-translate-packages-v1
 
       - name: Install Requirements
         run: pip install -r requirements.txt
 
       - name: Fetch Islamic News
+        run: python aggregator/main.py
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python aggregator/main.py
 
       - name: Commit Updated News
         run: |
           git config user.name "Kabar Ummah Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/news_id.json data/news_en.json data/translation_cache.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Update Kabar Ummah news"
-            git pull --rebase --autostash origin HEAD
-            git push
-          fi
+          git add data/news.json
+          git add data/news_en.json
+          git add data/translation_cache.json
+          git diff --cached --quiet || git commit -m "Update Kabar Ummah news"
+          git push
