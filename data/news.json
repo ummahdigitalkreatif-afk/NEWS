@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T12:20:34.122138+00:00",
-  "total": 475,
-  "newArticles": 235,
+  "lastUpdated": "2026-12-08T13:46:36.374178+00:00",
+  "total": 497,
+  "newArticles": 231,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 2,
       "filtered": 23,
-      "filteredFootball": 2,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
+      "raw": 26,
       "accepted": 0,
-      "filtered": 25,
+      "filtered": 26,
       "filteredFootball": 0,
-      "translated": 25,
+      "translated": 26,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
-      "filteredFootball": 0,
+      "accepted": 15,
+      "filtered": 5,
+      "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 11,
-      "filtered": 89,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
-      "filteredFootball": 8,
+      "accepted": 29,
+      "filtered": 21,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,569 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 182,
+    "translatedArticles": 189,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2375
+    "cacheEntries": 2451
   },
   "images": {
-    "found": 475,
+    "found": 497,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "083f855065e11c45",
+      "title": "Orang-orang penyandang disabilitas di Gaza melawan genosida Israel melalui seni",
+      "description": "Orang-orang penyandang disabilitas di Gaza telah selamat dari genosida dan berupaya mengekspresikan pengalaman mereka melalui seni.",
+      "originalTitle": "Gaza’s people with disabilities fight Israel’s genocide through art",
+      "originalDescription": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A0187-copy-1796728211.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T13:28:26+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art"
+    },
+    {
+      "id": "cb673a71f1e91943",
+      "title": "Imigrasi Saudi imbau warga Yaman urus legalitas dalam dua bulan",
+      "description": "Direktorat Jenderal Imigrasi Arab Saudi mengimbau warga Yaman yang tinggal secara ilegal untuk memperbaiki status mereka dalam dua bulan mulai 30 Rabiulakhir 1448 H.",
+      "originalTitle": "Imigrasi Saudi imbau warga Yaman urus legalitas dalam dua bulan",
+      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengimbau warga Yaman yang tinggal secara ilegal untuk memperbaiki status mereka dalam dua bulan mulai 30 Rabiulakhir 1448 H.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796735497329-yft3OzIW.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T13:26:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ue7kqy71x"
+    },
+    {
+      "id": "f788a74e5a8ed382",
+      "title": "KemenHAM dorong percepatan regulasi untuk korban pelanggaran HAM berat",
+      "description": "Kementerian Hak Asasi Manusia (KemenHAM) mendorong percepatan pengesahan empat regulasi strategis untuk memperkuat ...",
+      "originalTitle": "KemenHAM dorong percepatan regulasi untuk korban pelanggaran HAM berat",
+      "originalDescription": "Kementerian Hak Asasi Manusia (KemenHAM) mendorong percepatan pengesahan empat regulasi strategis untuk memperkuat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/12/aksi-kamisan-ke-933-di-jakarta-2905779.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T13:18:28+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907759/kemenham-dorong-percepatan-regulasi-untuk-korban-pelanggaran-ham-berat"
+    },
+    {
+      "id": "93ffc9521b9aecb1",
+      "title": "Perang di Sudan: Penyelidikan senjata kimia diperlukan, tetapi gencatan senjata harus didahulukan",
+      "description": "Perang Sudan: Penyelidikan senjata kimia diperlukan, tetapi gencatan senjata harus datang terlebih dahulu\n\nDiajukan oleh Osama Abuzaid pada Senin, 12/07/2026 - 16:37\n\nDengan negara yang berada di ambang kelaparan, kebutuhan paling mendesak adalah memastikan warga sipil memiliki akses ke air bersih, makanan, dan bahan bakar.\n\nSeorang ibu Sudan dan anak-anaknya duduk di tanah di kamp pengungsi internal di Darfur utara, pada 21 Januari 2025 (AFP)\n\nSebuah drone menghantam sebuah rumah tamu di Nyala, Sudan, minggu lalu, sementara staf Perserikatan Bangsa-Bangsa (PBB) dan organisasi non-pemerintah (NGO) berada di dalamnya. Sebelumnya, Sekretaris Jenderal PBB mengatakan kepada para wartawan bahwa tanda-tanda peringatan kelaparan di negara tersebut sedang \"berkedip merah\".\n\nPerkembangan ini bertepatan dengan penarikan diri Uni Emirat Arab (UEA) dari kelompok mediasi Quad, pembatasan bantuan Washington kepada pemerintah Sudan, dan hilangnya kursi Sudan di dewan eksekutif Organisasi untuk Pelarangan Senjata Kimia (OPCW).\n\nTidak satu pun dari ketiga keputusan tersebut mendorong gencatan senjata, dan tidak satu pun yang membuat makanan atau air bersih terjangkau bagi satu pun keluarga. Akuntabilitas, aliansi, dan sanksi maju dengan cepat; perdamaian tidak.\n\nBiaya dari ketidakseimbangan itu ditanggung oleh orang-orang yang tidak pernah diizinkan masuk ke ruang-ruang tersebut.\n\nSebuah klip video pendek, yang dilokalisasi ke pangkalan militer Garri pada September 2024, menunjukkan asap berwarna kuning-hijau yang naik dari tong yang dijatuhkan oleh pesawat perang. Ini menjadi dasar tuduhan paling serius dalam perang ini: bahwa Angkatan Bersenjata Sudan (SAF) menjatuhkan gas klorin.\n\nWashington memutuskan pada Mei 2025 bahwa pasukan Sudan telah menggunakan senjata kimia. Pada September tahun ini, file-file yang bocor dan dibagikan kepada New York Times dan Washington Post, termasuk sekitar 150 dokumen dan pesan teks para perwira, menggambarkan pengujian di gurun dan perintah yang di",
+      "originalTitle": "Sudan war: A chemical-weapons probe is needed, but a truce must come first",
+      "originalDescription": "Sudan war: A chemical-weapons probe is needed, but a truce must come first Submitted by Osama Abuzaid on Mon, 12/07/2026 - 16:37 With the country on the brink of famine, the most urgent necessity is to ensure civilians have access to clean water, food and fuel A Sudanese mother and her children sit on the ground at a camp for internally displaced persons in northern Darfur, on 21 January 2025 (AFP) Off A drone last week struck a guesthouse in Nyala, Sudan , while United Nations and NGO staff were inside. Earlier, the UN secretary general told reporters that the warning signs of famine in the country were “flashing red”. These developments coincided with the UAE withdrawing from the Quad mediation group , Washington restricting aid to the Sudanese government, and Sudan losing its seat on the executive council of the Organisation for the Prohibition of Chemical Weapons (OPCW). None of the three decisions advances a truce, and none places food or clean water within reach of a single family. Accountability, alliances and sanctions are advancing briskly; peace is not. The cost of that imbalance falls on people who have never been admitted to any of these rooms. A short video clip, geolocated to the Garri military base in September 2024, shows a yellow-green plume rising from a barrel dropped by a warplane. It anchors the gravest allegation of this war: that the Sudanese Armed Forces (SAF) dropped chlorine gas. Washington determined in May 2025 that Sudanese forces had used chemical weapons. By September of this year , leaked files shared with the New York Times and Washington Post, including around 150 documents and officers’ text messages, described desert tests and an alleged order from the army chief to “erase all traces”. Forensic specialists commissioned by one newspaper found no sign that key images or videos had been manipulated. If proven, this is no technicality. The Chemical Weapons Convention , to which Sudan is a party, bans use outright and obliges members t",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/sudan-displaced-darfur-january-2025-afp.jpg.jpg?itok=L49cujO0",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T13:15:58+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/sudan-war-chemical-weapons-probe-needed-truce-must-come-first"
+    },
+    {
+      "id": "e65008489e23d006",
+      "title": "Pemerintah Israel mempercepat perubahan terkait permukiman untuk mengukuhkan pendudukan",
+      "description": "Israel menyetujui 10 yurisdiksi permukiman di Tepi Barat dalam upaya mengunci aneksasi melampaui pergeseran politik.",
+      "originalTitle": "Israeli government rushes through settlement changes to entrench occupation",
+      "originalDescription": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-09-30T122620Z_1663633799_RC2KTNA9H4SR_RTRMADP_3_ISRAEL-PALESTINIANS-WEST-BANK-SETTLERS-1794323277.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T13:13:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation"
+    },
+    {
+      "id": "9beb8f1e119c4e55",
+      "title": "Sebagian besar orang Jerman menolak memperlakukan keamanan Israel sebagai “alasan negara”, temuan survei.",
+      "description": "Sebagian Besar Jerman menolak memperlakukan keamanan Israel sebagai ‘alasan negara’, temuan survei\n\nDikirim oleh Elis Gjevori pada Sel, 12/08/2026 - 11:34\n\nSebuah survei WDR menemukan bahwa 53 persen responden menganggap komitmen Jerman terhadap keamanan Israel tidak beralasan\n\nBendera Israel dan Jerman berkibar di pangkalan udara Annaburger Heide Angkatan Udara Jerman di Schoenewalde, 3 Desember 2025 (AFP)\n\nOff\n\nMayoritas warga Jerman menentang prinsip kebijakan luar negeri pemerintah mereka bahwa memastikan keamanan Israel merupakan bagian dari alasan negara Jerman. Sekitar 53 persen dari mereka yang disurvei menganggap pernyataan “Keamanan Israel adalah bagian dari raison d'etat Jerman” sebagai “agak tidak beralasan” (29 persen) atau bahkan “sangat tidak beralasan” (24 persen). Infratest dimap melakukan survei tersebut, yang dipublikasikan oleh West German Broadcasting (WDR) pada Senin. Hasilnya menunjukkan bahwa opini publik Jerman terus berbalik menentang Israel, meskipun establishment politik negara itu terus mendukung genosida Israel di Gaza, sistem apartheid, dan pembersihan etnis yang semakin cepat di Tepi Barat yang diduduki. WDR telah mengajukan pertanyaan yang sama sejak 2023. Dukungan terhadap gagasan bahwa mendukung Israel adalah bagian dari “alasan negara” Jerman, atau apa yang disebut warga Jerman sebagai Staatsrason, turun dari 42,9 persen pada musim gugur 2023 menjadi 27 persen pada Mei 2026. Pada 2023, penolakan terhadap Staatsrason berada di sekitar 40 persen, meningkat sekitar 14 poin persentase selama tiga tahun terakhir. Mantan Kanselir Jerman Angela Merkel menjadikan Staatsrason prinsip penentu kebijakan luar negeri negara itu dalam pidato tahun 2008 kepada parlemen Israel. Dalam pidatonya, ia bertanya, “Bagaimana kita menanggapi ketika survei menunjukkan mayoritas jelas responden di Eropa mengatakan bahwa ancaman yang lebih besar bagi dunia datang dari Israel? Bagaimana kita bereaksi ketika survei menunjukkan mayoritas jelas responden Eropa ",
+      "originalTitle": "Most Germans reject treating Israel’s security as a ‘reason of state’, poll finds",
+      "originalDescription": "Most Germans reject treating Israel’s security as a ‘reason of state’, poll finds Submitted by Elis Gjevori on Tue, 12/08/2026 - 11:34 A WDR poll finds that 53 percent of respondents consider Germany’s commitment to Israel’s security unjustified The flags of Israel and Germany fly at the German air force's Annaburger Heide airbase in Schoenewalde, 3 December 2025 (AFP) Off A majority of Germans oppose their government’s foreign policy principle that ensuring Israel’s security is part of Germany ’s reason of state. Around 53 percent of those surveyed consider the statement \"The security of Israel is part of Germany's raison d'etat\" to be \"rather not justified\" (29 percent) or even \"definitely not justified\" (24 percent). Infratest dimap conducted the survey, which West German Broadcasting (WDR) published on Monday . The results show that German public opinion continues to turn against Israel , even as the country's political establishment continues to support Israel's genocide in Gaza , apartheid system and accelerating ethnic cleansing in the occupied West Bank. WDR has asked the same question since 2023. Support for the notion that backing Israel is part of Germany’s “reason of state”, or what Germans call Staatsrason, fell from 42.9 percent in autumn 2023 to 27 percent in May 2026. In 2023, opposition to Staatsrason stood at around 40 percent, a rise of about 14 percentage points over the past three years. Former German chancellor Angela Merkel made Staatsrason a defining principle of the country’s foreign policy in a 2008 speech to Israel’s parliament. In her address, she asked, “How do we deal with it when polls show a clear majority of respondents in Europe saying that the greater threat to the world comes from Israel? \"How do we react when surveys show that a clear majority of European respondents say that Israel is a bigger threat to the world than Iran?\" Her answer was that Germany's commitment to Israel's security would remain non-negotiable, regardless of ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/000_86XV86V.jpg.jpg?itok=mlWdQsJ-",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T13:01:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/most-germans-reject-treating-israels-security-reason-state-poll-finds"
+    },
+    {
+      "id": "4562ede5db803e90",
+      "title": "KPK tanggapi pembelaan Yaqut soal arahan Jokowi terkait kuota haji",
+      "description": "Komisi Pemberantasan Korupsi menanggapi pembelaan Menteri Agama periode 2020–2024 Yaqut Cholil Qoumas mengenai ...",
+      "originalTitle": "KPK tanggapi pembelaan Yaqut soal arahan Jokowi terkait kuota haji",
+      "originalDescription": "Komisi Pemberantasan Korupsi menanggapi pembelaan Menteri Agama periode 2020–2024 Yaqut Cholil Qoumas mengenai ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/IMG_0906.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:57:35+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907703/kpk-tanggapi-pembelaan-yaqut-soal-arahan-jokowi-terkait-kuota-haji"
+    },
+    {
+      "id": "958a66813470cbe1",
+      "title": "Tiga Prinsip Pengawasan Keuangan Muhammadiyah, Marpuji Ali Tekankan Pendekatan Humanis",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Penataan dan pengelolaan keuangan di lingkungan Persyarikatan Muhammadiyah menunjukkan perkembangan yang semakin baik. Capaian tersebut perlu terus diperkuat melalui sistem pengawasan yang tidak hanya berorientasi pada kepatuhan administrasi, tetapi juga mengedepankan pembinaan secara humanis. Hal tersebut disampaikan Bendahara Pimpinan Pusat (PP) Muhammadiyah, Marpuji Ali, dalam Rapat Kerja Nasional Lembaga Pembinaan dan Pengawasan […] The post Tiga Prinsip Pengawasan Keuangan Muhammadiyah, Marpuji Ali Tekankan Pendekatan Humanis appeared first on Muhammadiyah .",
+      "originalTitle": "Tiga Prinsip Pengawasan Keuangan Muhammadiyah, Marpuji Ali Tekankan Pendekatan Humanis",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Penataan dan pengelolaan keuangan di lingkungan Persyarikatan Muhammadiyah menunjukkan perkembangan yang semakin baik. Capaian tersebut perlu terus diperkuat melalui sistem pengawasan yang tidak hanya berorientasi pada kepatuhan administrasi, tetapi juga mengedepankan pembinaan secara humanis. Hal tersebut disampaikan Bendahara Pimpinan Pusat (PP) Muhammadiyah, Marpuji Ali, dalam Rapat Kerja Nasional Lembaga Pembinaan dan Pengawasan […] The post Tiga Prinsip Pengawasan Keuangan Muhammadiyah, Marpuji Ali Tekankan Pendekatan Humanis appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/tiga-prinsip-pengawasan-keuangan-muhammadiyah-marpuji-ali-tekankan-pendekatan-humanis.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:55:34+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/tiga-prinsip-pengawasan-keuangan-muhammadiyah-marpuji-ali-tekankan-pendekatan-humanis"
+    },
+    {
+      "id": "bcc3472feb1b5bf8",
+      "title": "Menhaj: Pemeriksaan istithaah kesehatan haji objektif tanpa intervensi",
+      "description": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf mengatakan penerapan syarat istithaah kesehatan secara ketat, ...",
+      "originalTitle": "Menhaj: Pemeriksaan istithaah kesehatan haji objektif tanpa intervensi",
+      "originalDescription": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf mengatakan penerapan syarat istithaah kesehatan secara ketat, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22203.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:55:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907687/menhaj-pemeriksaan-istithaah-kesehatan-haji-objektif-tanpa-intervensi"
+    },
+    {
+      "id": "16a109ba85545ef1",
+      "title": "Apakah Jus dan Minuman Bersoda Bebas Bea Masuk? Otoritas Pajak Menjawab",
+      "description": "Otoritas Pajak Arab Saudi menegaskan jus dan minuman bersoda tidak bebas bea masuk, dan besaran pajak bergantung pada kadar gula.",
+      "originalTitle": "Apakah Jus dan Minuman Bersoda Bebas Bea Masuk? Otoritas Pajak Menjawab",
+      "originalDescription": "Otoritas Pajak Arab Saudi menegaskan jus dan minuman bersoda tidak bebas bea masuk, dan besaran pajak bergantung pada kadar gula.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796728593820-yh7sOHxs.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:53:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/g7qi416t2"
+    },
+    {
+      "id": "b8e9930ba1bf5c51",
+      "title": "Layanan Pengiriman Blue Nile Tambah Koneksi Maritim Jeddah–India",
+      "description": "Otoritas Pelabuhan Arab Saudi menambah layanan pengiriman Blue Nile di Pelabuhan Jeddah untuk memperkuat konektivitas maritim dengan India dan pasar global.",
+      "originalTitle": "Layanan Pengiriman Blue Nile Tambah Koneksi Maritim Jeddah–India",
+      "originalDescription": "Otoritas Pelabuhan Arab Saudi menambah layanan pengiriman Blue Nile di Pelabuhan Jeddah untuk memperkuat konektivitas maritim dengan India dan pasar global.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796729692516--pruxJ6d.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:52:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/0zakoypcd"
+    },
+    {
+      "id": "be8c41ada220f228",
+      "title": "Tiga Warga Saudi dan Dua WNA Ditangkap karena Edarkan Narkoba di Madinah dan Hail",
+      "description": "Direktorat Jenderal Narkotika Arab Saudi menangkap tiga warga Saudi dan dua WNA asal Yordania dan Ethiopia terkait peredaran ganja dan pil terlarang di Madinah dan Hail.",
+      "originalTitle": "Tiga Warga Saudi dan Dua WNA Ditangkap karena Edarkan Narkoba di Madinah dan Hail",
+      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap tiga warga Saudi dan dua WNA asal Yordania dan Ethiopia terkait peredaran ganja dan pil terlarang di Madinah dan Hail.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796722608275-r-a7cxW_.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:51:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hkp21z1ci"
+    },
+    {
+      "id": "0295913b4ed28c22",
+      "title": "Imigrasi Arab Saudi jelaskan manfaat dan cara pakai gerbang elektronik",
+      "description": "Direktorat Jenderal Imigrasi Arab Saudi memaparkan keunggulan dan tata cara pemanfaatan gerbang elektronik yang memungkinkan pelancong mengurus keimigrasian secara mandiri.",
+      "originalTitle": "Imigrasi Arab Saudi jelaskan manfaat dan cara pakai gerbang elektronik",
+      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi memaparkan keunggulan dan tata cara pemanfaatan gerbang elektronik yang memungkinkan pelancong mengurus keimigrasian secara mandiri.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796726264878-DQEAX_V7.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:49:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/g5v7t5d27"
+    },
+    {
+      "id": "ed47652508e97baa",
+      "title": "Empat orang terluka dalam serangan drone Houthi terhadap stasiun pengisian bahan bakar di Khamis Mushait",
+      "description": "RIYADH — Empat orang terluka ketika sebuah drone yang diluncurkan oleh milisi Houthi teroris menargetkan sebuah stasiun pengisian bahan bakar swasta di Khamis Mushait, di wilayah Asir bagian selatan, pada hari Selasa, menurut Mayor Jenderal Turki Al-Maliki, juru bicara Koalisi untuk Pemulihan Legitimasi di Yaman. “Sebuah stasiun pengisian bahan bakar swasta di Khamis Mushait menjadi sasaran drone yang diluncurkan oleh milisi Houthi teroris, yang mengakibatkan empat orang terluka, menurut penilaian awal,” katanya, menambahkan bahwa otoritas terkait telah bergegas ke lokasi dan menanggapi insiden tersebut. Sementara itu, Al-Maliki mengatakan bahwa pertahanan udara Arab Saudi telah mencegat dan menghancurkan drone lain yang diluncurkan oleh milisi Houthi menuju wilayah barat.",
+      "originalTitle": "4 injured in Houthi drone attack on Khamis Mushait gas station",
+      "originalDescription": "RIYADH — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait, in the southern Asir region, on Tuesday, said Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen.“A private gas station in Khamis Mushait was targeted by a drone launched by the terrorist Houthi militia, resulting in four injuries, according to preliminary assessments,” he said, adding that the relevant authorities had rushed to the scene and responded to the incident.Meanwhile, Al-Maliki said that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806151.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:48:44+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666808/saudi-arabia/4-injured-in-houthi-drone-attack-on-khamis-mushait-gas-station"
+    },
+    {
+      "id": "1d8a643bcec9de2a",
+      "title": "417 Peserta Ikuti Penutupan Lomba Nasional Hafalan Al-Qur'an Ketiga di Thailand",
+      "description": "Kementerian Urusan Islam Arab Saudi menutup lomba nasional hafalan Al-Qur'an ketiga di Thailand dengan partisipasi 417 peserta.",
+      "originalTitle": "417 Peserta Ikuti Penutupan Lomba Nasional Hafalan Al-Qur'an Ketiga di Thailand",
+      "originalDescription": "Kementerian Urusan Islam Arab Saudi menutup lomba nasional hafalan Al-Qur'an ketiga di Thailand dengan partisipasi 417 peserta.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796732989176-1LuSWsje.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:47:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/emjrkfwrx"
+    },
+    {
+      "id": "91d35d1ff73ecbf7",
+      "title": "Menhaj minta pimpinan ormas Islam hati-hati pilih rekanan travel umrah",
+      "description": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meminta pimpinan organisasi keagamaan Islam, khususnya di ...",
+      "originalTitle": "Menhaj minta pimpinan ormas Islam hati-hati pilih rekanan travel umrah",
+      "originalDescription": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meminta pimpinan organisasi keagamaan Islam, khususnya di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22200.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Nasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:37:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907635/menhaj-minta-pimpinan-ormas-islam-hati-hati-pilih-rekanan-travel-umrah"
+    },
+    {
+      "id": "a191c841ca16389a",
+      "title": "MPR dorong parpol wajib bina kapasitas kader perempuan",
+      "description": "Wakil Ketua MPR RI Lestari Moerdijat mendorong partai politik menginvestasikan sumber daya untuk membina kapasitas ...",
+      "originalTitle": "MPR dorong parpol wajib bina kapasitas kader perempuan",
+      "originalDescription": "Wakil Ketua MPR RI Lestari Moerdijat mendorong partai politik menginvestasikan sumber daya untuk membina kapasitas ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/08/19/1001315542.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:36:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907623/mpr-dorong-parpol-wajib-bina-kapasitas-kader-perempuan"
+    },
+    {
+      "id": "1d01d71406fe2ea5",
+      "title": "GASTAT: Aktivitas non-minyak mencatat pertumbuhan 2,8% pada kuartal III 2026",
+      "description": "RIYADH — Aktivitas non-minyak Saudi Arabia mencatat pertumbuhan sebesar 2,8 persen dibandingkan periode yang sama pada tahun 2025, menurut Otoritas Statistik Umum (GASTAT). Buletin Produk Domestik Bruto (PDB) untuk kuartal ketiga tahun 2026, yang dirilis oleh GASTAT, menunjukkan bahwa PDB riil menurun sebesar 3,2 persen pada kuartal ketiga tahun 2026 dibandingkan kuartal yang sama pada tahun 2025, akibat penurunan aktivitas minyak. Sementara itu, PDB riil yang disesuaikan secara musiman mencatat pertumbuhan sebesar 2,3 persen dibandingkan kuartal kedua tahun yang sama. GASTAT mengumumkan rincian yang lebih detail dalam tabel PDB kuartalannya, dengan meningkatkan jumlah aktivitas ekonomi dari 16 menjadi 24. Langkah ini bertujuan untuk memberikan wawasan yang lebih mendalam mengenai kinerja ekonomi nasional, membantu memahami pergeseran, melacak tren pertumbuhan, dan memantau kontribusi masing-masing aktivitas terhadap output.",
+      "originalTitle": "GASTAT: Non-oil activities post 2.8% growth in Q3 2026",
+      "originalDescription": "RIYADH — Saudi Arabia’s in non-oil activities recorded a growth of 2.8 percent compared to the same period in 2025, according to the General Authority for Statistics (GASTAT).The gross domestic product (GDP) bulletin for the third quarter of 2026, released by GASTAT, showed that the real GDP decreased by 3.2 percent in the third quarter of 2026 compared to the same quarter of 2025, due to a decline in oil activities. Meanwhile, seasonally adjusted real GDP posted a growth of 2.3 percent compared to the second quarter of the same year. GASTAT announced a more detailed breakdown in its quarterly GDP tables, increasing the number of economic activities from 16 to 24. The move aims to provide deeper insights into the performance of the national economy, help understand shifts, track growth trends, and monitor each activity's contribution to output.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806094.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:31:43+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666807/saudi-arabia/gastat-non-oil-activities-post-28-growth-in-q3-2026"
+    },
+    {
+      "id": "a1d12591d4316017",
+      "title": "Rakernas di Pesantren Kempek Cirebon, PBNU Siapkan Program 100 Tahun ke Depan",
+      "description": "PBNU menggelar Rakernas di Pesantren KHAS Kempek pada 15–17 Desember 2026. Forum ini membahas arah organisasi untuk 100 tahun mendatang ke depan.",
+      "originalTitle": "Rakernas di Pesantren Kempek Cirebon, PBNU Siapkan Program 100 Tahun ke Depan",
+      "originalDescription": "PBNU menggelar Rakernas di Pesantren KHAS Kempek pada 15–17 Desember 2026. Forum ini membahas arah organisasi untuk 100 tahun mendatang ke depan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-ipul-aji_1796734379.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:30:05+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/rakernas-di-pesantren-kempek-cirebon-pbnu-siapkan-program-100-tahun-ke-depan-JqQlG"
+    },
+    {
+      "id": "a878743a53070a77",
+      "title": "Mengapa Orang Munafik Menjauhkan Masyarakat dari Kebaikan dan Mengajak kepada Keburukan?",
+      "description": "JAKARTA— Di antara hikmah Allah SWT dalam menguji hamba-hamba-Nya yang beriman adalah dengan menempatkan orang-orang yang menghalangi manusia dari jalan kebaikan dan mengajak mereka menuju jalan yang lain. Sebagaimana Allah...",
+      "originalTitle": "Mengapa Orang Munafik Menjauhkan Masyarakat dari Kebaikan dan Mengajak kepada Keburukan?",
+      "originalDescription": "JAKARTA— Di antara hikmah Allah SWT dalam menguji hamba-hamba-Nya yang beriman adalah dengan menempatkan orang-orang yang menghalangi manusia dari jalan kebaikan dan mengajak mereka menuju jalan yang lain. Sebagaimana Allah...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-sifat_250930075754-964.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:30:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tppxw5320/mengapa-orang-munafik-menjauhkan-masyarakat-dari-kebaikan-dan-mengajak-kepada-keburukan"
+    },
+    {
+      "id": "e141e22a8071345a",
+      "title": "Perusahaan Tiongkok Hampir Penuhi Kuota Paviliun di World Defense Show 2028 Riyadh",
+      "description": "Minat perusahaan Tiongkok di World Defense Show 2028 Riyadh terus meningkat, dengan hampir seluruh area paviliun Tiongkok telah terisi.",
+      "originalTitle": "Perusahaan Tiongkok Hampir Penuhi Kuota Paviliun di World Defense Show 2028 Riyadh",
+      "originalDescription": "Minat perusahaan Tiongkok di World Defense Show 2028 Riyadh terus meningkat, dengan hampir seluruh area paviliun Tiongkok telah terisi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796732898446-MmiF7W7b.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:28:36+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/16meht21f"
+    },
+    {
+      "id": "cf6447ff5d77b282",
+      "title": "‘Efek menakutkan’: Guru‑guru Inggris memperingatkan penindasan terhadap pidato pro‑Palestina di sekolah.",
+      "description": "‘Efek mendinginkan’: Guru-guru Inggris memperingatkan penindasan terhadap pidato pro-Palestina di sekolah  \nDikirim oleh Fleur Hargreaves pada Sel, 12/08/2026 - 12:27  \n\nSerikat pekerja dan staf mengatakan rekomendasi tinjauan Bell yang diadopsi oleh pemerintah Inggris berisiko membungkam perdebatan tentang Palestina dengan menyamakan kritik terhadap Israel dengan antisemitisme.  \n\nSeorang anak melihat mainan lembut yang mewakili anak-anak yang terbunuh di Gaza, diletakkan di gerbang Kementerian Luar Negeri pada sebuah protes yang diselenggarakan oleh Parents for Palestine di London pada 27 Oktober 2023 (Daniel Leal/AFP).  \n\nGuru-guru di Inggris telah memberi tahu Middle East Eye tentang ketakutan mereka bahwa tinjauan yang didukung pemerintah tentang antisemitisme di sekolah akan memiliki “efek mendinginkan” pada kebebasan mereka untuk mengekspresikan solidaritas dengan Palestina, sementara banyak yang mengeluhkan bahwa mereka sudah menjadi target karena aktivisme mereka.  \n\nPada bulan Oktober, Departemen Pendidikan Inggris menerbitkan temuan tinjauan independen tentang antisemitisme di sekolah dan perguruan tinggi, yang dipimpin oleh Sir David Bell. Pemerintah menerima semua 27 rekomendasi, mengakui antisemitisme sebagai “bentuk rasisme yang berbeda” yang memerlukan “tanggapan yang jelas dan berkelanjutan”. Laporan tersebut menyatakan “identitas politik tidak memiliki tempat di sekolah kami”, merujuk pada tinjauan Lord Mann tentang antisemitisme di NHS, yang merekomendasikan pelarangan seragam medis pada protes dan simbol pro-Palestina di tempat kerja.  \n\nMeskipun tidak menyarankan larangan menyeluruh, tinjauan Bell merekomendasikan para pemimpin sekolah “mempertimbangkan dengan cermat waktu, tempat, dan cara ekspresi politik” ketika staf menampilkan simbol politik, untuk memastikan kepatuhan terhadap netralitas. Rekomendasi ini disambut baik oleh kelompok pro-Israel UK Lawyers for Israel (UKLFI) dan Campaign Against Antisemitism (CAA), keduanya menyatakan bahwa t",
+      "originalTitle": "‘A chilling effect’: UK teachers warn of clampdown on pro-Palestine speech in schools",
+      "originalDescription": "‘A chilling effect’: UK teachers warn of clampdown on pro-Palestine speech in schools Submitted by Fleur Hargreaves on Tue, 12/08/2026 - 12:27 Unions and staff say the Bell review recommendations adopted by the British government risk silencing debate on Palestine by conflating criticism of Israel with antisemitism A child looks at soft toys representing children killed in Gaza, left at the gates of the Foreign Office at a protest organised by Parents for Palestine in London on 27 October 2023 (Daniel Leal/AFP) Off Teachers in the UK have told Middle East Eye of their fears that a government-backed review into antisemitism in schools will have a \"chilling effect\" on their freedom to express solidarity with Palestine , while many complained that they had already been targeted for their activism. In October, the UK Department of Education published the findings of an independent review into antisemitism in schools and colleges, led by Sir David Bell. The government accepted all 27 recommendations, recognising antisemitism as a “distinct form of racism” requiring a “clear and sustained response”. The report states “political identifiers do not have a place in our schools”, referencing Lord Mann’s review of antisemitism in the NHS, which recommended banning medical scrubs at protests and pro- Palestine symbols in the workplace. Although it does not suggest a blanket ban, the Bell review recommends school leaders “carefully consider the time, place and manner or political expression” when staff display political symbols, to ensure compliance with impartiality. It was welcomed by pro-Israel groups UK Lawyers for Israel (UKLFI) and Campaign Against Antisemitism (CAA), both of which said that the review adopted “major recommendations” they made. CAA is a lobbying group previously accused of improper political campaigning, Islamophobia and conflating criticism of Israel with antisemitism. Senior UKLFI barristers faced complaints to a legal regulator over alleged intimidation",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20231027__33Z79GM__v1__HighRes__BritainIsraelPalestiniansConflictGazaProtest.jpg.jpg?itok=v9Q-EgAm",
+      "category": "Palestina",
+      "tags": [
+        "Palestina",
+        "Dunia Muslim",
+        "Islamofobia dan Diskriminasi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T12:27:33+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/chilling-effect-uk-teachers-warn-clampdown-pro-palestine-speech-schools"
+    },
     {
       "id": "b00ede215ef99233",
       "title": "Dua Warga Saudi Dieksekusi di Riyadh karena Edarkan Amfetamin",
