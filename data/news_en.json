@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T13:46:36.374178+00:00",
-  "total": 497,
-  "newArticles": 231,
+  "lastUpdated": "2026-12-08T15:24:13.253843+00:00",
+  "total": 500,
+  "newArticles": 241,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,8 +11,8 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 14,
-      "filtered": 1,
+      "accepted": 13,
+      "filtered": 2,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 3,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 12,
+      "filtered": 88,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 29,
-      "filtered": 21,
-      "filteredFootball": 5,
+      "accepted": 30,
+      "filtered": 20,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x768512109c70>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 4,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,442 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 308,
+    "translatedArticles": 321,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2483
+    "cacheEntries": 2545
   },
   "images": {
-    "found": 497,
+    "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "67c1b668c2428efa",
+      "title": "10 Real Estate Offices in Riyadh Shut Down for Operating Without a License",
+      "description": "Ten property offices in southern Riyadh were shut down after being found to have conducted property sales and rentals without business licenses, following a joint government crackdown.",
+      "originalTitle": "10 Kantor Properti di Riyadh Ditutup karena Beroperasi Tanpa Izin",
+      "originalDescription": "Sepuluh kantor properti di selatan Riyadh ditutup setelah kedapatan melakukan jual beli dan sewa properti tanpa izin usaha, hasil razia gabungan pemerintah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796742708015-ShHXz2Oc.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T15:14:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ihly75hj1"
+    },
+    {
+      "id": "e3bad349551441b9",
+      "title": "Mohammed bin Salman City Holds First Saudi Purebred Horse Conference",
+      "description": "The Mohammed bin Salman City in Riyadh will host the first Saudi Arabian Purebred Horse Conference on December 16, 2026, under the supervision of the King Abdulaziz Center.",
+      "originalTitle": "Kota Mohammed bin Salman Gelar Konferensi Perdana Kuda Asli Saudi",
+      "originalDescription": "Kota Mohammed bin Salman di Riyadh akan menjadi tuan rumah konferensi pertama kuda asli Saudi pada 16 Desember 2026, di bawah pengawasan Pusat Raja Abdulaziz.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796742740215-nypUfDDu.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T15:13:36+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r3tvjyfoj"
+    },
+    {
+      "id": "1946278791258818",
+      "title": "US senator condemns NBA over ties to UAE",
+      "description": "US senator condemns NBA over ties to UAE US Senator Jeff Merkley has condemned the National Basketball Association for its ties to the United Arab Emirates through the annual Emirates NBA Cup. In a forthcoming letter, part of which was seen by Middle East Eye, Merkley writes: “The NBA should not be in the business of laundering the reputation of a government credibly accused of financing and arming a genocidal campaign. \"No sponsorship deal, however lucrative, should come at the expense of fuelling genocide.” The Democrat from Oregon was writing to draw attention to the UAE's role in supporting the Rapid Support Forces, which has been found by UN experts to have committed genocide in Darfur, western Sudan. The Emirates NBA Cup - the NBA's annual in-season tournament – is one of professional basketball’s most high-profile spectacles. The championship game will be played on Friday at Butler University’s Hinkle Fieldhouse in Indianapolis, Indiana. The NBA has a lucrative sponsorship deal with Emirates, the UAE's state-owned airline, and additional commercial partnerships with Abu Dhabi government entities.",
+      "originalTitle": "US senator condemns NBA over ties to UAE",
+      "originalDescription": "US senator condemns NBA over ties to UAE US Senator Jeff Merkley has condemned the National Basketball Association for its ties to the United Arab Emirates through the annual Emirates NBA Cup. In a forthcoming letter, part of which was seen by Middle East Eye, Merkley writes: “The NBA should not be in the business of laundering the reputation of a government credibly accused of financing and arming a genocidal campaign. \"No sponsorship deal, however lucrative, should come at the expense of fuelling genocide.” The Democrat from Oregon was writing to draw attention to the UAE's role in supporting the Rapid Support Forces, which has been found by UN experts to have committed genocide in Darfur, western Sudan. The Emirates NBA Cup - the NBA's annual in-season tournament – is one of professional basketball’s most high-profile spectacles. The championship game will be played on Friday at Butler University’s Hinkle Fieldhouse in Indianapolis, Indiana. The NBA has a lucrative sponsorship deal with Emirates, the UAE's state-owned airline, and additional commercial partnerships with Abu Dhabi government entities.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T15:11:31+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-nba-over-ties-uae"
+    },
+    {
+      "id": "55ac99d85c67e3ff",
+      "title": "Child Protection Bill Becomes a DPR Initiative; PDIP Highlights the Dangers of Child Grooming",
+      "description": "The revision of the Child Protection Law officially became a DPR initiative proposal. It focuses on child protection in the digital space and the strengthening of restitution rights for victims.",
+      "originalTitle": "RUU Perlindungan Anak Jadi Usul Inisiatif DPR, PDIP Soroti Bahaya Child Grooming",
+      "originalDescription": "Revisi UU Perlindungan Anak resmi jadi usul inisiatif DPR. Fokus pada perlindungan anak di ruang digital dan penguatan hak restitusi bagi korban.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/24/anggota-komisi-viii-dpr-ri-selly-andriany-gantina-adrialdetikcom-1756026293480_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:56:26+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8789320/ruu-perlindungan-anak-jadi-usul-inisiatif-dpr-pdip-soroti-bahaya-child-grooming"
+    },
+    {
+      "id": "d0d1d087b7051cf8",
+      "title": "Pertamina affirms its commitment to optimizing the oil and gas potential of the Cepu Block",
+      "description": "PT Pertamina (Persero) reaffirmed its commitment to supporting the realization of the government’s energy security targets, among other things ...",
+      "originalTitle": "Pertamina tegaskan komitmen mengoptimalkan potensi migas Blok Cepu",
+      "originalDescription": "PT Pertamina (Persero) menegaskan komitmen dalam mendukung realisasi target ketahanan energi pemerintah, salah satunya ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2025/06/26/WhatsApp-Image-2025-06-26-at-14.50.45_1.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:43:19+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5908023/pertamina-tegaskan-komitmen-mengoptimalkan-potensi-migas-blok-cepu"
+    },
+    {
+      "id": "98334b9c2b068747",
+      "title": "Umrah Guarantee Bank Expected to Be Expanded to Saudi Arabia",
+      "description": "JAKARTA – The plan by the Ministry of Hajj and Umrah (Kemenhaj) to mandate a Rp 1 billion bank guarantee for umrah travel agencies is considered necessary to be developed through bilateral cooperation between Indonesia and Saudi Arabia. An economic observer...",
+      "originalTitle": "Bank Garansi Umrah Diharapkan dapat Diperluas hingga Arab Saudi",
+      "originalDescription": "JAKARTA – Rencana Kementerian Haji dan Umrah (Kemenhaj) mewajibkan bank garansi Rp 1 miliar bagi travel umrah dinilai perlu dikembangkan melalui kerja sama bilateral Indonesia dan Arab Saudi. Pengamat ekonomi...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/jamaah-umrah_241230142509-519.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:42:38+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpqe72456/bank-garansi-umrah-diharapkan-dapat-diperluas-hingga-arab-saudi"
+    },
+    {
+      "id": "6d139c2bab33655f",
+      "title": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
+      "description": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov't",
+      "originalTitle": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
+      "originalDescription": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov't",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796740440.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T14:34:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-govt"
+    },
+    {
+      "id": "f6f852938668556f",
+      "title": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in",
+      "description": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in Submitted by Sebastian Shehadi on Tue, 12/08/2026 - 12:32 Approval of controversial bond sales comes after pressure by pro-Palestinian campaigners forced Ireland and Luxembourg to give up regulatory responsibility Protesters campaign against the sale of Israel war bonds outside Ireland's Central Bank in May 2025 (Reuters) Off Germany's financial regulator has approved a new prospectus allowing Israel to sell government bonds across the European Union, reopening a route that had closed after Ireland and Luxembourg both refused to facilitate the sales. The Federal Financial Supervisory Authority (BaFin) announced last week that it had approved a base prospectus submitted by Israel, certifying that it meets the requirements of the EU Prospectus Regulation . The approval runs for one year. It marks the third EU home for the controversial bond programme in under two years, and reopens a financing channel for Israel that campaigners had fought for more than a year to shut down. How Israel got back in Under EU rules, a country outside the bloc must have its bond prospectus approved by a single member state - its \"home member state\" - in order for its bonds to be sold anywhere in the EU. ‘Illegal and immoral’: How Luxembourg became the EU hub for Israeli war bonds Read More » London had long been the regulatory home of the bonds - but following the UK's exit from the EU, Israel designated Ireland as its home member state in 2021. Facing sustained pressure by campaigners, Dublin forced the Central Bank of Ireland to stop approving the prospectus in September 2025, and a one-off transfer to Luxembourg followed. In July, Luxembourg's regulator also declined to renew , and Israel's prospectus duly expired in early September. That should have left Israel without a route into the EU market. Instead, it restructured the offering. The new bonds carry a minimum denomination of €1,000 ($1,083) p",
+      "originalTitle": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in",
+      "originalDescription": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in Submitted by Sebastian Shehadi on Tue, 12/08/2026 - 12:32 Approval of controversial bond sales comes after pressure by pro-Palestinian campaigners forced Ireland and Luxembourg to give up regulatory responsibility Protesters campaign against the sale of Israel war bonds outside Ireland's Central Bank in May 2025 (Reuters) Off Germany's financial regulator has approved a new prospectus allowing Israel to sell government bonds across the European Union, reopening a route that had closed after Ireland and Luxembourg both refused to facilitate the sales. The Federal Financial Supervisory Authority (BaFin) announced last week that it had approved a base prospectus submitted by Israel, certifying that it meets the requirements of the EU Prospectus Regulation . The approval runs for one year. It marks the third EU home for the controversial bond programme in under two years, and reopens a financing channel for Israel that campaigners had fought for more than a year to shut down. How Israel got back in Under EU rules, a country outside the bloc must have its bond prospectus approved by a single member state - its \"home member state\" - in order for its bonds to be sold anywhere in the EU. ‘Illegal and immoral’: How Luxembourg became the EU hub for Israeli war bonds Read More » London had long been the regulatory home of the bonds - but following the UK's exit from the EU, Israel designated Ireland as its home member state in 2021. Facing sustained pressure by campaigners, Dublin forced the Central Bank of Ireland to stop approving the prospectus in September 2025, and a one-off transfer to Luxembourg followed. In July, Luxembourg's regulator also declined to renew , and Israel's prospectus duly expired in early September. That should have left Israel without a route into the EU market. Instead, it restructured the offering. The new bonds carry a minimum denomination of €1,000 ($1,083) p",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/ireland-bonds-protest-dublin-2025-reuters.jpg.jpg?itok=JUMpHnvV",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T14:28:13+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israeli-war-bonds-are-back-sale-eu-after-german-financial-regulator-steps"
+    },
+    {
+      "id": "abb65d22574fa209",
+      "title": "Culture minister tours Riyadh University of Arts campus",
+      "description": "RIYADH — Minister of Culture and Chairman of the Board of Trustees of the Riyadh University of Arts (RUA) Prince Badr bin Abdullah visited the new university campus in Irqah on Monday. The minister toured its colleges and educational facilities, and met with its faculty members and students. **media[2806212]**Prince Badr reviewed ongoing work to prepare the main campus for the launch of several colleges in the upcoming admission and registration cycle, ensuring that it meets the highest standards and best practices to provide students with an innovative learning environment. During the visit, the minister commended the efforts of faculty and administrative staff and met with several members of the inaugural cohort at the Kingdom's first cultural university. He praised their creativity, which will help shape a cultural future that inspires the world and is worthy of national ambitions. **media[2806213]** Since its launch in March 2026, RUA has aspired to become a leading academic institution in Saudi Arabia and one of the foremost in the Middle East specializing in arts and culture. The Irqah campus opened in September to welcome its first students.",
+      "originalTitle": "Culture minister tours Riyadh University of Arts campus",
+      "originalDescription": "RIYADH — Minister of Culture and Chairman of the Board of Trustees of the Riyadh University of Arts (RUA) Prince Badr bin Abdullah visited the new university campus in Irqah on Monday. The minister toured its colleges and educational facilities, and met with its faculty members and students. **media[2806212]**Prince Badr reviewed ongoing work to prepare the main campus for the launch of several colleges in the upcoming admission and registration cycle, ensuring that it meets the highest standards and best practices to provide students with an innovative learning environment. During the visit, the minister commended the efforts of faculty and administrative staff and met with several members of the inaugural cohort at the Kingdom's first cultural university. He praised their creativity, which will help shape a cultural future that inspires the world and is worthy of national ambitions. **media[2806213]** Since its launch in March 2026, RUA has aspired to become a leading academic institution in Saudi Arabia and one of the foremost in the Middle East specializing in arts and culture. The Irqah campus opened in September to welcome its first students.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806209.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:20:26+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666810/saudi-arabia/culture-minister-tours-riyadh-university-of-arts"
+    },
+    {
+      "id": "2a3304b2c560c684",
+      "title": "Why Does Allah SWT Provide Different Sustenance to Humans? Here Is the Wisdom Behind It",
+      "description": "JAKARTA— Allah SWT has perfect wisdom in creation, in the determination of destiny, in the narrowing of sustenance for His servants, and in granting ease to them. Likewise, Allah has perfect wisdom in establishing…",
+      "originalTitle": "Mengapa Allah SWT Memberikan Rezeki yang Berbeda-Beda kepada Manusia? Ini Hikmahnya",
+      "originalDescription": "JAKARTA— Allah SWT memiliki hikmah yang sempurna dalam penciptaan, penetapan takdir, penyempitan rezeki bagi hamba-Nya, maupun dalam memberikan kemudahan kepada mereka. Demikian pula, Allah memiliki hikmah yang sempurna dalam menetapkan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/berbagi-rezeki-ilustrasi-_160526145715-405.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:20:02+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpqd5e320/mengapa-allah-swt-memberikan-rezeki-yang-berbedabeda-kepada-manusia-ini-hikmahnya"
+    },
+    {
+      "id": "4bec167543db6da0",
+      "title": "Kemenag achieves first rank in information openness 2026.",
+      "description": "The Ministry of Religious Affairs secured the first place among public bodies in the Ministry and Agency (K/L) category with the rating of ...",
+      "originalTitle": "Kemenag raih peringkat pertama keterbukaan informasi 2026",
+      "originalDescription": "Kementerian Agama meraih peringkat pertama badan publik kategori Kementerian dan Lembaga (K/L) dengan predikat ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22241.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:16:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907947/kemenag-raih-peringkat-pertama-keterbukaan-informasi-2026"
+    },
+    {
+      "id": "705fefd37109a8de",
+      "title": "BPKH and the DPD RI agree to promote strengthening of Hajj financial governance.",
+      "description": "The Hajj Financial Management Agency (BPKH) together with Committee III of the Regional Representative Council (DPD) of the Republic of Indonesia agreed to promote strengthening ...",
+      "originalTitle": "BPKH dan DPD RI sepakat dorong penguatan tata kelola keuangan haji",
+      "originalDescription": "Badan Pengelola Keuangan Haji (BPKH) bersama Komite III Dewan Perwakilan Daerah (DPD) RI sepakat mendorong penguatan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22231.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:11:57+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907919/bpkh-dan-dpd-ri-sepakat-dorong-penguatan-tata-kelola-keuangan-haji"
+    },
+    {
+      "id": "fae6b50418ea281f",
+      "title": "Jayapura Rumah Zakat Sets Up Fresh Water Points and Distributes Superqurban at Displacement Camps",
+      "description": "JAKARTA – Rumah Zakat has established a Pos Segar (Fresh Supply Point) for residents at the evacuation center, located on Jeruk Nipis Street, Tongkonan Toraja, Kotaraja, Jayapura City, Papua. Pos Segar is an activity providing...",
+      "originalTitle": "Rumah Zakat Jayapura Hadirkan Pos Segar dan Salurkan Superqurban di Posko Pengungsian",
+      "originalDescription": "JAKARTA – Rumah Zakat menghadirkan Pos Segar bagi masyarakat yang berada di posko pengungsian, berlokasi di Jalan Jeruk Nipis, Tongkonan Toraja, Kotaraja, Kota Jayapura, Papua. Pos Segar merupakan kegiatan penyediaan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/rumah-zakat-berharap-kehadiran-pos-segar-dan-penyaluran-superqurban_261208211101-864.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:11:56+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpqcrw430/rumah-zakat-jayapura-hadirkan-pos-segar-dan-salurkan-superqurban-di-posko-pengungsian"
+    },
+    {
+      "id": "c64b5b69fd00d45a",
+      "title": "Syrians celebrate anniversary of Assad’s toppling",
+      "description": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime.",
+      "originalTitle": "Syrians celebrate anniversary of Assad’s toppling",
+      "originalDescription": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1796738841.jpg?resize=1920%2C1080&quality=80",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T14:07:50+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling"
+    },
+    {
+      "id": "bdeb992414cc4f5c",
+      "title": "Prices on the Banner Are Cheap, But Expensive When Purchased: What Is the Ruling?",
+      "description": "The price of goods on the banner differs from the price at the cashier? Learn about Islamic law regarding price changes, the buyer’s rights, and honesty in sales transactions.",
+      "originalTitle": "Harga di Spanduk Murah, Tapi Saat Dibeli Mahal: Bagaimana Hukumnya?",
+      "originalDescription": "Harga barang di spanduk berbeda dengan kasir? Simak hukum Islam tentang perubahan harga, hak pembeli, dan kejujuran dalam transaksi jual beli.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2151529995_1796738267.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:00:45+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/harga-di-spanduk-murah-tapi-saat-dibeli-mahal-bagaimana-hukumnya-RTYZW"
+    },
+    {
+      "id": "f03b0de30e4b2837",
+      "title": "Infrastructure-related Saudi commercial registrations surge 40% in 2026",
+      "description": "RIYADH — The Ministry of Commerce said commercial registrations for infrastructure-related activities recorded a huge increase in 2026, driven by efforts to improve service quality and efficiency for citizens across sectors. Active commercial registrations for the construction of port docks and marine facilities grew 40 percent to 23,105 at the end of the third quarter of 2026, from 16,489 a year earlier, the ministry said. Registrations for bridge and tunnel construction rose 34 percent to 46,073, from 34,312, while those for building water distribution stations and main pipelines grew 33 percent to 41,715, from 31,231. Registrations for railway infrastructure increased 31 percent to 5,419, from 4,117.",
+      "originalTitle": "Infrastructure-related Saudi commercial registrations surge 40% in 2026",
+      "originalDescription": "RIYADH — The Ministry of Commerce said commercial registrations for infrastructure-related activities recorded a huge increase in 2026, driven by efforts to improve service quality and efficiency for citizens across sectors. Active commercial registrations for the construction of port docks and marine facilities grew 40 percent to 23,105 at the end of the third quarter of 2026, from 16,489 a year earlier, the ministry said. Registrations for bridge and tunnel construction rose 34 percent to 46,073, from 34,312, while those for building water distribution stations and main pipelines grew 33 percent to 41,715, from 31,231. Registrations for railway infrastructure increased 31 percent to 5,419, from 4,117.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806208.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:00:01+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666809/saudi-arabia/infrastructure-related-saudi-commercial-registrations-surge-40-in-2026"
+    },
+    {
+      "id": "4d7d11d86afc3a65",
+      "title": "Sinergi Foundation Distributes Clean Water to Gaza from the Donations’ Trust of the “From History to Solidarity” Event",
+      "description": "GAZA -- The availability of clean water has become one of the most urgent needs for the Palestinian people amid the ongoing humanitarian crisis. In response to this need, Sinergi Foundation has distributed donated funds...",
+      "originalTitle": "Sinergi Foundation Salurkan Air Bersih untuk Gaza dari Amanah Donasi Acara “From History to Solidari",
+      "originalDescription": "GAZA -- Ketersediaan air bersih menjadi salah satu kebutuhan paling mendesak bagi masyarakat Palestina di tengah krisis kemanusiaan yang masih berlangsung. Menjawab kebutuhan tersebut, Sinergi Foundation menyalurkan amanah donasi...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/sinergi-foundation-menyalurkan-amanah-donasi-masyarakat-yang-dihimpun-melalui_261208205555-378.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T13:56:27+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpqc23430/sinergi-foundation-salurkan-air-bersih-untuk-gaza-dari-amanah-donasi-acara-from-history-to-solidari"
+    },
     {
       "id": "083f855065e11c45",
       "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
@@ -436,6 +862,56 @@
       "region": "",
       "publishedAt": "2026-12-08T12:57:35+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5907703/kpk-tanggapi-pembelaan-yaqut-soal-arahan-jokowi-terkait-kuota-haji"
+    },
+    {
+      "id": "f257d2511b1e88b6",
+      "title": "MPR Amended 2 Vice Presidential Candidates Since the Start of Friday Morning Session, Prabowo During Inauguration",
+      "description": "The two vice-presidential candidates will be present from the beginning of the election session on Friday, December 11. Prabowo is expected to be present at the inauguration.",
+      "originalTitle": "MPR Undang 2 Cawapres Sejak Awal Sidang Jumat Pagi, Prabowo Saat Pelantikan",
+      "originalDescription": "Dua cawapres akan hadir sejak awal di sidang pemilihan Jumat 11 Desember. Prabowo diadwalkan hadir saat pelantikan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/konferensi-pers-di-gedung-mpr-senayan-jakarta-selasa-8122026-1796731569699_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:57:04+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8789184/mpr-undang-2-cawapres-sejak-awal-sidang-jumat-pagi-prabowo-saat-pelantikan"
+    },
+    {
+      "id": "f5b223ba4f114380",
+      "title": "4-Year-Old Child with Special Needs Drowns in a Digging Pit at a Project Site in South Tangerang",
+      "description": "A 4-year-old boy was found dead after drowning in a housing project excavation site in South Tangerang. The victim was a child with special needs.",
+      "originalTitle": "Bocah 4 Tahun Berkebutuhan Khusus Tewas Tenggelam di Galian Proyek Tangsel",
+      "originalDescription": "Seorang bocah berusia 4 tahun ditemukan tewas tenggelam di galian proyek perumahan di Tangerang Selatan. Korban adalah anak berkebutuhan khusus.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2021/04/01/ilustrasi-garis-polisi-1_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T12:55:48+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8789182/bocah-4-tahun-berkebutuhan-khusus-tewas-tenggelam-di-galian-proyek-tangsel"
     },
     {
       "id": "958a66813470cbe1",
@@ -12349,412 +12825,6 @@
       "region": "",
       "publishedAt": "2026-12-02T21:31:15+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666701/saudi-arabia/saudi-arabia-tops-arabian-mathematical-olympiad-2026-with-5-gold"
-    },
-    {
-      "id": "a2d7ca903bc1dd4e",
-      "title": "Missiles launched by Houthi militia toward Western region and Jazan intercepted",
-      "description": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, stated that a cruise missile launched by the terrorist Houthi militia toward the western region was intercepted and destroyed. He said that a ballistic missile fired by the Houthi militia toward the Jazan region was intercepted and destroyed. Al-Maliki also stated that a ballistic missile launcher in Hajjah had been destroyed after being used by the Houthi militia in its attempted attack on the Jazan region on Wednesday.",
-      "originalTitle": "Missiles launched by Houthi militia toward Western region and Jazan intercepted",
-      "originalDescription": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, stated that a cruise missile launched by the terrorist Houthi militia toward the western region was intercepted and destroyed. He said that a ballistic missile fired by the Houthi militia toward the Jazan region was intercepted and destroyed. Al-Maliki also stated that a ballistic missile launcher in Hajjah had been destroyed after being used by the Houthi militia in its attempted attack on the Jazan region on Wednesday.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803441.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T21:25:19+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666700/saudi-arabia/missiles-launched-by-houthi-militia-toward-western-region-and-jazan-intercepted"
-    },
-    {
-      "id": "c6123167781ac375",
-      "title": "Over 130 million faithful visit Makkah Grand Mosque, Prophet’s Mosque in Q2 2026",
-      "description": "MAKKAH — More than 130.5 million worshipers visited the Grand Mosque in Makkah and the Prophet’s Mosque in Madinah during the second quarter of 2026, supported by a range of services and facilities provided to worshipers, Umrah pilgrims, and visitors. The General Authority for the Care of the Affairs of the Two Holy Mosques said the two mosques received a total of 130,594,284 worshipers during the period. Of these, 67,863,677 visited the Grand Mosque and 62,730,607 the Prophet’s Mosque. The Grand Mosque figure comprised 67,779,967 worshipers in the mosque and 83,710 in Hijr Ismail.At the Prophet’s Mosque, 6,116,911 visitors offered greetings to Prophet Muhammad (peace be upon him) and his two companions, while 3,833,291 visited Al-Rawdah Al-Sharifah. The figures reflect the high turnout at the Two Holy Mosques and the operational, organizational, health and guidance services provided to visitors, with human and technological resources mobilized to facilitate their worship.These efforts are part of Saudi Arabia’s continued care for the Two Holy Mosques and its commitment to improving services for visitors, in line with the goals of Saudi Vision 2030 to enrich the experience of pilgrims and other visitors.",
-      "originalTitle": "Over 130 million faithful visit Makkah Grand Mosque, Prophet’s Mosque in Q2 2026",
-      "originalDescription": "MAKKAH — More than 130.5 million worshipers visited the Grand Mosque in Makkah and the Prophet’s Mosque in Madinah during the second quarter of 2026, supported by a range of services and facilities provided to worshipers, Umrah pilgrims, and visitors. The General Authority for the Care of the Affairs of the Two Holy Mosques said the two mosques received a total of 130,594,284 worshipers during the period. Of these, 67,863,677 visited the Grand Mosque and 62,730,607 the Prophet’s Mosque. The Grand Mosque figure comprised 67,779,967 worshipers in the mosque and 83,710 in Hijr Ismail.At the Prophet’s Mosque, 6,116,911 visitors offered greetings to Prophet Muhammad (peace be upon him) and his two companions, while 3,833,291 visited Al-Rawdah Al-Sharifah. The figures reflect the high turnout at the Two Holy Mosques and the operational, organizational, health and guidance services provided to visitors, with human and technological resources mobilized to facilitate their worship.These efforts are part of Saudi Arabia’s continued care for the Two Holy Mosques and its commitment to improving services for visitors, in line with the goals of Saudi Vision 2030 to enrich the experience of pilgrims and other visitors.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803438.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Hajj and Umrah",
-        "Mosques and Civilization"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T21:21:38+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666699/saudi-arabia/over-130-million-faithful-visit-makkah-grand-mosque-prophets-mosque-in-q2-2026"
-    },
-    {
-      "id": "31e22968596ba6ae",
-      "title": "Saudi Arabia slams Houthi attacks; calls for concrete UNSC action",
-      "description": "NEW YORK — Saudi Arabia reiterated its condemnation of the terrorist Houthi militia’s continued, repeated attacks on its territory, targeting civilians, civilian objects, holy sites, and vital and economic facilities. Addressing the UN Security Council session on Yemen on Wednesday, Faris Al-Otaibi, acting Chargé d’Affaires of Saudi Arabia’s Permanent Mission to the United Nations in New York, affirmed that Saudi Arabia looks forward to the Security Council translating its positions and resolutions into concrete measures that end these terrorist attacks, prevent continued impunity, and safeguard the Yemeni people’s right to a secure and stable future, free from the grip of weapons and terrorism. Al-Otaibi affirmed that Saudi Arabia has made every political, diplomatic, humanitarian, and economic effort over the past years to achieve peace in Yemen and end the suffering of its people. The Kingdom supported all regional and international efforts aimed at reaching a comprehensive and sustainable political solution in the country.Al-Otaibi said the terrorist Houthi militia had responded to these efforts with further intransigence and escalation, choosing to continue its hostile approach rather than engage seriously in peace efforts. He said the militia had sought to blackmail Saudi Arabia and the international community, holding the Yemeni people and their humanitarian suffering hostage to achieve its objectives and advance its extremist agendas.He pointed to the militia’s continued, repeated, and systematic attacks on Saudi territory and its deliberate targeting of civilians, civilian objects, and vital and economic facilities, in flagrant violation of international law and international humanitarian law and in disregard of Security Council resolutions. He stressed that the terrorist nature of the militia’s conduct has become clear to the international community, as it claims responsibility for these attacks and publicly boasts of targeting airports, economic facilitie",
-      "originalTitle": "Saudi Arabia slams Houthi attacks; calls for concrete UNSC action",
-      "originalDescription": "NEW YORK — Saudi Arabia reiterated its condemnation of the terrorist Houthi militia’s continued, repeated attacks on its territory, targeting civilians, civilian objects, holy sites, and vital and economic facilities. Addressing the UN Security Council session on Yemen on Wednesday, Faris Al-Otaibi, acting Chargé d’Affaires of Saudi Arabia’s Permanent Mission to the United Nations in New York, affirmed that Saudi Arabia looks forward to the Security Council translating its positions and resolutions into concrete measures that end these terrorist attacks, prevent continued impunity, and safeguard the Yemeni people’s right to a secure and stable future, free from the grip of weapons and terrorism. Al-Otaibi affirmed that Saudi Arabia has made every political, diplomatic, humanitarian, and economic effort over the past years to achieve peace in Yemen and end the suffering of its people. The Kingdom supported all regional and international efforts aimed at reaching a comprehensive and sustainable political solution in the country.Al-Otaibi said the terrorist Houthi militia had responded to these efforts with further intransigence and escalation, choosing to continue its hostile approach rather than engage seriously in peace efforts. He said the militia had sought to blackmail Saudi Arabia and the international community, holding the Yemeni people and their humanitarian suffering hostage to achieve its objectives and advance its extremist agendas.He pointed to the militia’s continued, repeated, and systematic attacks on Saudi territory and its deliberate targeting of civilians, civilian objects, and vital and economic facilities, in flagrant violation of international law and international humanitarian law and in disregard of Security Council resolutions. He stressed that the terrorist nature of the militia’s conduct has become clear to the international community, as it claims responsibility for these attacks and publicly boasts of targeting airports, economic facilitie",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803449.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T20:41:35+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666698/saudi-arabia/saudi-arabia-slams-houthi-attacks-calls-for-concrete-unsc-action"
-    },
-    {
-      "id": "1145684bdb536a6a",
-      "title": "China extends visa exemption for Saudi citizens through end of 2028",
-      "description": "RIYADH — The Embassy of Saudi Arabia in China announced that the Chinese Ministry of Foreign Affairs has decided to extend the visa exemption policy for Saudi citizens holding ordinary passports until December 31, 2028. The exemption applies to travel for the purposes of tourism, business, visits to relatives and friends, and transit, provided that the duration of each stay does not exceed 30 days. The Embassy also announced that the mutual visa exemption agreement between Saudi Arabia and China for holders of diplomatic, special and service passports will come into force on May 29, 2026. Under the agreement, the permitted stay will not exceed 30 days per visit. The Embassy urged Saudi citizens travelling to China to complete the electronic entry card and ensure that all required information is accurately provided before departure to facilitate entry procedures at Chinese ports of entry. The card can be completed through the official website.",
-      "originalTitle": "China extends visa exemption for Saudi citizens through end of 2028",
-      "originalDescription": "RIYADH — The Embassy of Saudi Arabia in China announced that the Chinese Ministry of Foreign Affairs has decided to extend the visa exemption policy for Saudi citizens holding ordinary passports until December 31, 2028. The exemption applies to travel for the purposes of tourism, business, visits to relatives and friends, and transit, provided that the duration of each stay does not exceed 30 days. The Embassy also announced that the mutual visa exemption agreement between Saudi Arabia and China for holders of diplomatic, special and service passports will come into force on May 29, 2026. Under the agreement, the permitted stay will not exceed 30 days per visit. The Embassy urged Saudi citizens travelling to China to complete the electronic entry card and ensure that all required information is accurately provided before departure to facilitate entry procedures at Chinese ports of entry. The card can be completed through the official website.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2803336.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T16:12:47+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666697/saudi-arabia/china-extends-visa-exemption-for-saudi-citizens-through-end-of-2028"
-    },
-    {
-      "id": "c0c0f296200bf671",
-      "title": "National Center for Security Operations receives 2.8 million calls in November",
-      "description": "RIYADH — The National Center for Security Operations received 2,799,691 calls through the unified emergency number (911) in the regions of Makkah, Madinah, Riyadh, and the Eastern Province during November 2026. The unified security operations centers (911) receive calls and route them to the appropriate security or service agencies, using advanced automated systems run by a specialized, multilingual team that works around the clock with high precision and professionalism. The breakup of the calls in each region was 907,847 in Makkah, 235,773 in Madinah, 1,135,372 in Riyadh, and 520,699 in the Eastern Province.",
-      "originalTitle": "National Center for Security Operations receives 2.8 million calls in November",
-      "originalDescription": "RIYADH — The National Center for Security Operations received 2,799,691 calls through the unified emergency number (911) in the regions of Makkah, Madinah, Riyadh, and the Eastern Province during November 2026. The unified security operations centers (911) receive calls and route them to the appropriate security or service agencies, using advanced automated systems run by a specialized, multilingual team that works around the clock with high precision and professionalism. The breakup of the calls in each region was 907,847 in Makkah, 235,773 in Madinah, 1,135,372 in Riyadh, and 520,699 in the Eastern Province.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2803212.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T14:24:07+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666695/saudi-arabia/national-center-for-security-operations-receives-28-million-calls-in-november"
-    },
-    {
-      "id": "69878eb9f4bebf52",
-      "title": "Absher launches service to extend stay of GCC-registered vehicles",
-      "description": "RIYADH — The Ministry of Interior has launched an online service to request an extension of the permitted stay of vehicles registered in Gulf Cooperation Council (GCC) countries. This is through the ministry’s Absher electronic platform and in cooperation with the Zakat, Tax and Customs Authority. The move is part of the ongoing efforts to streamline procedures and enhance electronic services. The service allows citizens and residents who own vehicles registered in GCC countries, or are authorized to drive them, to request an extension of up to 30 days, provided the vehicles entered the Kingdom on or after August 26, 2026, and subject to specific terms and conditions. Users can submit extension requests during the final 10 days of the authorized stay by accessing the Absher platform, selecting the service for extending the stay of GCC-registered vehicles, and following the required steps. The service is part of joint efforts to develop the digital services ecosystem, strengthen integration among relevant authorities, support digital transformation goals, improve the user experience, and facilitate compliance with regulations governing the stay of GCC-registered vehicles in the Kingdom.It is noteworthy that the 90-day grace period for vehicles registered in GCC countries and present in the Kingdom to regularize their status expired on Nov. 23. The grace period was granted by the Zakat, Tax and Customs Authority in cooperation with the Ministry of Interior, represented by the General Directorate of Traffic. Running from August 26 to November 23, the grace period allowed vehicle owners to regularize their status either by exporting their vehicles from the Kingdom or completing the registration procedures and obtaining Saudi license plates.",
-      "originalTitle": "Absher launches service to extend stay of GCC-registered vehicles",
-      "originalDescription": "RIYADH — The Ministry of Interior has launched an online service to request an extension of the permitted stay of vehicles registered in Gulf Cooperation Council (GCC) countries. This is through the ministry’s Absher electronic platform and in cooperation with the Zakat, Tax and Customs Authority. The move is part of the ongoing efforts to streamline procedures and enhance electronic services. The service allows citizens and residents who own vehicles registered in GCC countries, or are authorized to drive them, to request an extension of up to 30 days, provided the vehicles entered the Kingdom on or after August 26, 2026, and subject to specific terms and conditions. Users can submit extension requests during the final 10 days of the authorized stay by accessing the Absher platform, selecting the service for extending the stay of GCC-registered vehicles, and following the required steps. The service is part of joint efforts to develop the digital services ecosystem, strengthen integration among relevant authorities, support digital transformation goals, improve the user experience, and facilitate compliance with regulations governing the stay of GCC-registered vehicles in the Kingdom.It is noteworthy that the 90-day grace period for vehicles registered in GCC countries and present in the Kingdom to regularize their status expired on Nov. 23. The grace period was granted by the Zakat, Tax and Customs Authority in cooperation with the Ministry of Interior, represented by the General Directorate of Traffic. Running from August 26 to November 23, the grace period allowed vehicle owners to regularize their status either by exporting their vehicles from the Kingdom or completing the registration procedures and obtaining Saudi license plates.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2803200.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Islamic Economics"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T14:10:54+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666694/saudi-arabia/absher-launches-service-to-extend-stay-of-gcc-registered-vehicles"
-    },
-    {
-      "id": "b4c58bda05a9e3b7",
-      "title": "Saudi Arabia launches anti-dumping probe into frozen chicken imports from 4 countries",
-      "description": "RIYADH — The General Authority of Foreign Trade has announced the initiation of an anti-dumping investigation concerning Saudi Arabia’s imports of frozen chicken originating in or exported from Brazil, France, Russia, and Ukraine, Okaz newspaper reported. A decision in this regard was issued according to the Law of Trade Remedies in International Trade issued on November 23, 2022. As provided in Article 4.1 \"The authority is responsible for trade remedies including conducting investigations, reviews and the imposition of measures in accordance with the Kingdom's international commitments, especially under the Anti-dumping Agreement, the Agreement on Subsidies and Countervailing Measures, and the Agreement on Safeguards.” This law aims to protect the domestic industry from injury caused by dumped and subsidized imports and to safeguard from the increase in imports, and to defend the Kingdom's exports that are subject to trade remedies proceedings.",
-      "originalTitle": "Saudi Arabia launches anti-dumping probe into frozen chicken imports from 4 countries",
-      "originalDescription": "RIYADH — The General Authority of Foreign Trade has announced the initiation of an anti-dumping investigation concerning Saudi Arabia’s imports of frozen chicken originating in or exported from Brazil, France, Russia, and Ukraine, Okaz newspaper reported. A decision in this regard was issued according to the Law of Trade Remedies in International Trade issued on November 23, 2022. As provided in Article 4.1 \"The authority is responsible for trade remedies including conducting investigations, reviews and the imposition of measures in accordance with the Kingdom's international commitments, especially under the Anti-dumping Agreement, the Agreement on Subsidies and Countervailing Measures, and the Agreement on Safeguards.” This law aims to protect the domestic industry from injury caused by dumped and subsidized imports and to safeguard from the increase in imports, and to defend the Kingdom's exports that are subject to trade remedies proceedings.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2803152.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T12:50:53+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666693/saudi-arabia/saudi-arabia-launches-anti-dumping-probe-into-frozen-chicken-imports-from-4-countries"
-    },
-    {
-      "id": "247891f38faa08b4",
-      "title": "Coalition intercepts ballistic missile and two drones, thwarts imminent missile attack",
-      "description": "RIYADH — The Coalition to Restore Legitimacy in Yemen intercepted and destroyed a ballistic missile and two drones, while a separate military operation thwarted an imminent missile attack. The Coalition’s official spokesperson, Major General Turki Al-Malki, announced on Tuesday evening the interception and destruction of a ballistic missile launched by the Houthi terrorist militia toward the Jazan region. Late Wednesday morning, the spokesperson announced that the Coalition’s air defenses had intercepted and destroyed a drone in the western region. On Wednesday afternoon, Al-Malki announced the interception and destruction of another drone launched by the Houthi terrorist militia toward the Riyadh region. Al-Malki also released footage showing a military operation that thwarted an imminent missile attack.",
-      "originalTitle": "Coalition intercepts ballistic missile and two drones, thwarts imminent missile attack",
-      "originalDescription": "RIYADH — The Coalition to Restore Legitimacy in Yemen intercepted and destroyed a ballistic missile and two drones, while a separate military operation thwarted an imminent missile attack. The Coalition’s official spokesperson, Major General Turki Al-Malki, announced on Tuesday evening the interception and destruction of a ballistic missile launched by the Houthi terrorist militia toward the Jazan region. Late Wednesday morning, the spokesperson announced that the Coalition’s air defenses had intercepted and destroyed a drone in the western region. On Wednesday afternoon, Al-Malki announced the interception and destruction of another drone launched by the Houthi terrorist militia toward the Riyadh region. Al-Malki also released footage showing a military operation that thwarted an imminent missile attack.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2803151.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T12:46:51+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666692/saudi-arabia/coalition-intercepts-ballistic-missile-and-two-drones-thwarts-imminent-missile-attack"
-    },
-    {
-      "id": "1680e4178dc0749e",
-      "title": "2 Mosques in Texas Set On Fire",
-      "description": "The Islamic Information 2 Mosques in Texas Set On Fire Fires damaged two mosques in Edinburg and Weslaco, Texas. CAIR is offering a $20,000 reward and urging a hate crime investigation. 2 Mosques in Texas Set On Fire Warda Shahid .",
-      "originalTitle": "2 Mosques in Texas Set On Fire",
-      "originalDescription": "The Islamic Information 2 Mosques in Texas Set On Fire Fires damaged two mosques in Edinburg and Weslaco, Texas. CAIR is offering a $20,000 reward and urging a hate crime investigation. 2 Mosques in Texas Set On Fire Warda Shahid .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/MOSQUES-FIRE-TEXAS-IMG4.webp",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-02T12:39:55+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/2-mosques-in-texas-set-on-fire"
-    },
-    {
-      "id": "0fe5f4b2034a33d7",
-      "title": "Saudi, Indonesian defense ministers discuss military ties in phone call",
-      "description": "RIYADH — Minister of Defense Prince Khalid bin Salman held a phone call with Indonesian Minister of Defense Sjafrie Sjamsoeddin on Wednesday. During the call, they reviewed bilateral military and defense relations between the two countries. They also discussed ways to further strengthen regional security and stability, as well as other matters of mutual interest.",
-      "originalTitle": "Saudi, Indonesian defense ministers discuss military ties in phone call",
-      "originalDescription": "RIYADH — Minister of Defense Prince Khalid bin Salman held a phone call with Indonesian Minister of Defense Sjafrie Sjamsoeddin on Wednesday. During the call, they reviewed bilateral military and defense relations between the two countries. They also discussed ways to further strengthen regional security and stability, as well as other matters of mutual interest.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2803139.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T12:30:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666690/saudi-arabia/saudi-indonesian-defense-ministers-discuss-military-ties-in-phone-call"
-    },
-    {
-      "id": "ece468df2ea748b7",
-      "title": "Saudi Arabia, Qatar sign defense cooperation agreement",
-      "description": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman and Qatari Deputy Prime Minister and Minister of State for Defense Affairs Sheikh Saoud bin Abdulrahman bin Hassan Al Thani signed an agreement between the Saudi and Qatari governments on enhancing defense cooperation.The signing ceremony was held during their meeting in Riyadh on Monday. The ministers reviewed prospects for military and defense cooperation within the framework of the longstanding fraternal relations between Saudi Arabia and Qatar, in line with the aspirations of the leaderships of the two countries. They also emphasized the importance of coordinating efforts and strengthening joint action to support regional security and stability. Several officials from both countries attended the meeting.",
-      "originalTitle": "Saudi Arabia, Qatar sign defense cooperation agreement",
-      "originalDescription": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman and Qatari Deputy Prime Minister and Minister of State for Defense Affairs Sheikh Saoud bin Abdulrahman bin Hassan Al Thani signed an agreement between the Saudi and Qatari governments on enhancing defense cooperation.The signing ceremony was held during their meeting in Riyadh on Monday. The ministers reviewed prospects for military and defense cooperation within the framework of the longstanding fraternal relations between Saudi Arabia and Qatar, in line with the aspirations of the leaderships of the two countries. They also emphasized the importance of coordinating efforts and strengthening joint action to support regional security and stability. Several officials from both countries attended the meeting.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2802927.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:41:31+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666675/saudi-arabia/saudi-arabia-qatar-sign-defense-cooperation-agreement"
-    },
-    {
-      "id": "5c9755ac69f57ab7",
-      "title": "Riyadh Public Transport carries over 500 million passengers in 2 years",
-      "description": "RIYADH — The Royal Commission for Riyadh City (RCRC) said the capital’s public transport network has served more than 500 million passengers since operations began. More than 331 million passengers traveled on Riyadh Metro, 189 million on Riyadh Bus, and 1.15 million used the Bus on Demand service, reflecting growing reliance on public transport across the city.The milestone coincides with the second anniversary of Riyadh Metro’s launch. With all six lines now operational, the metro has driven a major shift in the capital’s public transport system, establishing itself as a reliable travel option and a part of daily life for Riyadh residents and visitors.Riyadh’s public transport network serves more than five million passengers a week. Peak hours fall between 7 a.m. and 9 a.m. and between 4 p.m. and 7 p.m. Ridership on weekdays is around 63 percent higher than on weekends for Riyadh Metro and 22 percent higher for Riyadh Bus, reflecting the growing use of public transport for daily commutes to work, educational institutions and other destinations across the city.Since operations began, the metro and bus networks have completed more than nine million trips, covering over 200 million kilometers in total, equivalent to circling the Earth more than 5,000 times. The cumulative operational service quality rate reached 99.76 percent for Riyadh Metro and 99.23 percent for Riyadh Bus, reflecting operational efficiency and consistent service delivery.Riyadh Metro’s six lines span 176 kilometers and include 85 stations. It integrates with Riyadh Bus, the Bus on Demand service, and public transport parking facilities, offering passengers a range of travel options and easier access to destinations across the city. The integrated network also helps ease traffic congestion and reduce emissions.RCRC continues to develop the public transport system, strengthen integration among its services and improve operational efficiency to keep pace with the capital’s growing population and urba",
-      "originalTitle": "Riyadh Public Transport carries over 500 million passengers in 2 years",
-      "originalDescription": "RIYADH — The Royal Commission for Riyadh City (RCRC) said the capital’s public transport network has served more than 500 million passengers since operations began. More than 331 million passengers traveled on Riyadh Metro, 189 million on Riyadh Bus, and 1.15 million used the Bus on Demand service, reflecting growing reliance on public transport across the city.The milestone coincides with the second anniversary of Riyadh Metro’s launch. With all six lines now operational, the metro has driven a major shift in the capital’s public transport system, establishing itself as a reliable travel option and a part of daily life for Riyadh residents and visitors.Riyadh’s public transport network serves more than five million passengers a week. Peak hours fall between 7 a.m. and 9 a.m. and between 4 p.m. and 7 p.m. Ridership on weekdays is around 63 percent higher than on weekends for Riyadh Metro and 22 percent higher for Riyadh Bus, reflecting the growing use of public transport for daily commutes to work, educational institutions and other destinations across the city.Since operations began, the metro and bus networks have completed more than nine million trips, covering over 200 million kilometers in total, equivalent to circling the Earth more than 5,000 times. The cumulative operational service quality rate reached 99.76 percent for Riyadh Metro and 99.23 percent for Riyadh Bus, reflecting operational efficiency and consistent service delivery.Riyadh Metro’s six lines span 176 kilometers and include 85 stations. It integrates with Riyadh Bus, the Bus on Demand service, and public transport parking facilities, offering passengers a range of travel options and easier access to destinations across the city. The integrated network also helps ease traffic congestion and reduce emissions.RCRC continues to develop the public transport system, strengthen integration among its services and improve operational efficiency to keep pace with the capital’s growing population and urba",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2802919.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:17:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666674/saudi-arabia/riyadh-public-transport-carries-over-500-million-passengers-in-2-years"
-    },
-    {
-      "id": "24983ba2a9e087c2",
-      "title": "Saudi Arabia reaffirms continued support to humanitarian partners at UNHCR Pledging Conference",
-      "description": "GENEVA — Saudi Arabia has reaffirmed its commitment to continuing to support the Office of the UN High Commissioner for Refugees (UNHCR) in protecting refugees and preserving their dignity. The Kingdom emphasized the need for equitable burden- and responsibility-sharing and for host countries to be involved in setting funding priorities and developing solutions that take into account their capacities and the pressures they face.Permanent Representative of Saudi Arabia to the United Nations Office in Geneva Ambassador Abdulmohsen Majed bin Khothaila made the remarks while delivering the Kingdom’s speech at the UNHCR Pledging Conference in Geneva. The ambassador said Saudi Arabia ranks second globally among humanitarian aid donor countries. He noted that humanitarian assistance provided through the King Salman Humanitarian Aid and Relief Center (KSrelief) exceeded $1 billion from 2025 through November 2026. The assistance covered more than 1,131 projects across several sectors, including health and food security.Saudi Arabia also emphasized its commitment to ensuring its humanitarian and development assistance addresses urgent needs and creates conditions for recovery by investing in essential services and strengthening the resilience of affected and host communities.Saudi Arabia expressed its intention to continue working with the UN High Commissioner for Refugees and his team, donor countries, and host countries to address the root causes of humanitarian crises, including displacement, and to facilitate aid delivery. This approach goes hand in hand with humanitarian diplomacy, including mediation and peacebuilding, as well as support for lasting solutions, foremost among them the voluntary, safe, and dignified return of refugees.Saudi Arabia reaffirmed its continued support for its humanitarian partners, particularly UNHCR, in protecting refugees and ensuring the sustainability of humanitarian efforts.",
-      "originalTitle": "Saudi Arabia reaffirms continued support to humanitarian partners at UNHCR Pledging Conference",
-      "originalDescription": "GENEVA — Saudi Arabia has reaffirmed its commitment to continuing to support the Office of the UN High Commissioner for Refugees (UNHCR) in protecting refugees and preserving their dignity. The Kingdom emphasized the need for equitable burden- and responsibility-sharing and for host countries to be involved in setting funding priorities and developing solutions that take into account their capacities and the pressures they face.Permanent Representative of Saudi Arabia to the United Nations Office in Geneva Ambassador Abdulmohsen Majed bin Khothaila made the remarks while delivering the Kingdom’s speech at the UNHCR Pledging Conference in Geneva. The ambassador said Saudi Arabia ranks second globally among humanitarian aid donor countries. He noted that humanitarian assistance provided through the King Salman Humanitarian Aid and Relief Center (KSrelief) exceeded $1 billion from 2025 through November 2026. The assistance covered more than 1,131 projects across several sectors, including health and food security.Saudi Arabia also emphasized its commitment to ensuring its humanitarian and development assistance addresses urgent needs and creates conditions for recovery by investing in essential services and strengthening the resilience of affected and host communities.Saudi Arabia expressed its intention to continue working with the UN High Commissioner for Refugees and his team, donor countries, and host countries to address the root causes of humanitarian crises, including displacement, and to facilitate aid delivery. This approach goes hand in hand with humanitarian diplomacy, including mediation and peacebuilding, as well as support for lasting solutions, foremost among them the voluntary, safe, and dignified return of refugees.Saudi Arabia reaffirmed its continued support for its humanitarian partners, particularly UNHCR, in protecting refugees and ensuring the sustainability of humanitarian efforts.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/02/2802916.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T21:07:41+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666673/saudi-arabia/saudi-arabia-reaffirms-continued-support-to-humanitarian-partners-at-unhcr-pledging-conference"
-    },
-    {
-      "id": "a9b62a272037f6ed",
-      "title": "Registration opens for 2027 Hajj from countries under Direct Hajj Program",
-      "description": "MAKKAH — The Ministry of Hajj and Umrah has announced the opening of registration for the 2027 Hajj season for prospective pilgrims from countries included in the Direct Hajj Program. Registration is available through the Nusuk Hajj platform, an integrated digital ecosystem overseen by the ministry that enables pilgrims to register, select and book Hajj packages, and make payments directly without intermediaries.The ministry explained that the current phase allows prospective pilgrims to create accounts and complete their registration procedures. The platform will enable users to view and compare Hajj packages and activate digital wallets on Rajab 15, 1448 AH, while package bookings will open on Shaban 1, 1448 AH.Registration is available through the platform's website (‏https://hajj.nusuk.sa/). Applicants must select their country of residence, enter their personal details, and upload the required documents. They can also track their application status and add up to seven family members to the same account. The platform also allows individuals interested in working as Hajj guides to apply through the \"Tour Guide\" service. Profiles of successful applicants will then be made available to Hajj service providers licensed by the ministry.The ministry emphasized that the Nusuk Hajj platform is the sole official channel for registration, booking Hajj packages, and making payments under the Direct Hajj Program. It urged prospective pilgrims to avoid third-party websites and intermediaries, disregard unofficial advertisements and links, and refrain from transferring funds outside the platform.Support is available through the platform's live chat service, by email at Support@hajj.nusuk.sa, or through the call center at +966 920031201. The early opening of registration is part of the Kingdom's ongoing efforts to improve services for pilgrims, streamline arrival procedures, and enable them to plan their spiritual journey and perform their rituals with ease and peace of mind. I",
-      "originalTitle": "Registration opens for 2027 Hajj from countries under Direct Hajj Program",
-      "originalDescription": "MAKKAH — The Ministry of Hajj and Umrah has announced the opening of registration for the 2027 Hajj season for prospective pilgrims from countries included in the Direct Hajj Program. Registration is available through the Nusuk Hajj platform, an integrated digital ecosystem overseen by the ministry that enables pilgrims to register, select and book Hajj packages, and make payments directly without intermediaries.The ministry explained that the current phase allows prospective pilgrims to create accounts and complete their registration procedures. The platform will enable users to view and compare Hajj packages and activate digital wallets on Rajab 15, 1448 AH, while package bookings will open on Shaban 1, 1448 AH.Registration is available through the platform's website (‏https://hajj.nusuk.sa/). Applicants must select their country of residence, enter their personal details, and upload the required documents. They can also track their application status and add up to seven family members to the same account. The platform also allows individuals interested in working as Hajj guides to apply through the \"Tour Guide\" service. Profiles of successful applicants will then be made available to Hajj service providers licensed by the ministry.The ministry emphasized that the Nusuk Hajj platform is the sole official channel for registration, booking Hajj packages, and making payments under the Direct Hajj Program. It urged prospective pilgrims to avoid third-party websites and intermediaries, disregard unofficial advertisements and links, and refrain from transferring funds outside the platform.Support is available through the platform's live chat service, by email at Support@hajj.nusuk.sa, or through the call center at +966 920031201. The early opening of registration is part of the Kingdom's ongoing efforts to improve services for pilgrims, streamline arrival procedures, and enable them to plan their spiritual journey and perform their rituals with ease and peace of mind. I",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802894.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T20:16:09+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666672/saudi-arabia/registration-opens-for-2027-hajj-from-countries-under-direct-hajj-program"
-    },
-    {
-      "id": "b7af3f01b4dd457e",
-      "title": "Hajj 2027 Registration Opens on Nusuk",
-      "description": "The Islamic Information Hajj 2027 Registration Opens on Nusuk Registration for Hajj 2027 (1448 AH) is open on Nusuk Hajj. Create your account now, compare packages from 15 Rajab and book from 1 Shaban. Hajj 2027 Registration Opens on Nusuk Warda Shahid .",
-      "originalTitle": "Hajj 2027 Registration Opens on Nusuk",
-      "originalDescription": "The Islamic Information Hajj 2027 Registration Opens on Nusuk Registration for Hajj 2027 (1448 AH) is open on Nusuk Hajj. Create your account now, compare packages from 15 Rajab and book from 1 Shaban. Hajj 2027 Registration Opens on Nusuk Warda Shahid .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/Hajj-2027-Registration-Opens-on-Nusuk-Hajj-Platform.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-01T18:41:35+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/hajj-2027-registration-opens-on-nusuk-hajj-platform"
-    },
-    {
-      "id": "5d9bf7a428fe4bc9",
-      "title": "Abdullah Kamel calls for financial and administrative sustainability of Fiqh Academy",
-      "description": "PUTRAJAYA — Sheikh Abdullah Saleh Kamel, chairman of the Board of Trustees of the AlBaraka Forum for Islamic Economy, called for transforming the International Islamic Fiqh Academy into a financially and administratively sustainable institution. **media[2802820]** In his special address as a guest of honor at the opening ceremony of the 27th session of the International Islamic Fiqh Academy Council Conference, in Putrajaya, Malaysia on Tuesday, he said that this will enable the academy to redouble its efforts and keep pace with the rapidly evolving contemporary issues confronting Muslims worldwide, Okaz newspaper reported. **media[2802822]**The conference is being held under the patronage of Malaysian Prime Minister Anwar Ibrahim. The dignitaries who attend the opening session include Sheikh Saleh bin Abdullah bin Humaid, imam and khateeb of the Makkah Grand Mosque, advisor to the Royal Court, and president of the International Islamic Fiqh Academy. In his speech, Abdullah Kamel said: \"I find this an important opportunity to emphasize the need to work diligently and earnestly to transform the academy into a financially and administratively sustainable institution, enabling it to redouble its efforts, expedite the issuance of its recommendations, disseminate its resolutions, and translate them into various languages. This is alongside fulfilling its other significant responsibilities entrusted to it under its founding charter.\" **media[2802818]** Sheikh Kamel linked this call to the rapidly changing nature of the present era, which he described as one \"where new developments converge and communicate like a deluge.\" He noted that even a cursory review of this year's agenda, in comparison with previous sessions and the resolutions and recommendations issued by the academy, underscores the magnitude of the responsibility entrusted to it. **media[2802819]** The current council session considers 139 scientific papers under seven themes, covering developments in digital co",
-      "originalTitle": "Abdullah Kamel calls for financial and administrative sustainability of Fiqh Academy",
-      "originalDescription": "PUTRAJAYA — Sheikh Abdullah Saleh Kamel, chairman of the Board of Trustees of the AlBaraka Forum for Islamic Economy, called for transforming the International Islamic Fiqh Academy into a financially and administratively sustainable institution. **media[2802820]** In his special address as a guest of honor at the opening ceremony of the 27th session of the International Islamic Fiqh Academy Council Conference, in Putrajaya, Malaysia on Tuesday, he said that this will enable the academy to redouble its efforts and keep pace with the rapidly evolving contemporary issues confronting Muslims worldwide, Okaz newspaper reported. **media[2802822]**The conference is being held under the patronage of Malaysian Prime Minister Anwar Ibrahim. The dignitaries who attend the opening session include Sheikh Saleh bin Abdullah bin Humaid, imam and khateeb of the Makkah Grand Mosque, advisor to the Royal Court, and president of the International Islamic Fiqh Academy. In his speech, Abdullah Kamel said: \"I find this an important opportunity to emphasize the need to work diligently and earnestly to transform the academy into a financially and administratively sustainable institution, enabling it to redouble its efforts, expedite the issuance of its recommendations, disseminate its resolutions, and translate them into various languages. This is alongside fulfilling its other significant responsibilities entrusted to it under its founding charter.\" **media[2802818]** Sheikh Kamel linked this call to the rapidly changing nature of the present era, which he described as one \"where new developments converge and communicate like a deluge.\" He noted that even a cursory review of this year's agenda, in comparison with previous sessions and the resolutions and recommendations issued by the academy, underscores the magnitude of the responsibility entrusted to it. **media[2802819]** The current council session considers 139 scientific papers under seven themes, covering developments in digital co",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/01/2802821.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Mosques and Civilization",
-        "Islamic Economics"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-01T18:17:23+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666671/saudi-arabia/abdullah-kamel-calls-for-financial-and-administrative-sustainability-of-fiqh-academy"
     }
   ]
 }
