@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T09:28:22.521690+00:00",
-  "total": 443,
-  "newArticles": 217,
+  "lastUpdated": "2026-12-08T11:16:10.769263+00:00",
+  "total": 466,
+  "newArticles": 236,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 23,
+      "raw": 25,
       "accepted": 0,
-      "filtered": 23,
+      "filtered": 25,
       "filteredFootball": 0,
-      "translated": 23,
+      "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 1,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 13,
-      "filtered": 7,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 13,
+      "filtered": 87,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
+      "raw": 49,
       "accepted": 17,
-      "filtered": 31,
+      "filtered": 32,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 19,
-      "filtered": 31,
-      "filteredFootball": 13,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x75e804b18d10>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 0,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,492 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 262,
+    "translatedArticles": 284,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2268
+    "cacheEntries": 2333
   },
   "images": {
-    "found": 443,
+    "found": 466,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "69b5f8d272fc56a9",
+      "title": "Difabis Coffee Kiosk is now available at Gambir Station",
+      "description": "The National Zakat Collection Agency (Baznas) and the Jakarta Special Capital Region Zakat, Infaq, and Sadaqah Management Agency (Bazis DKI Jakarta) opened the 9th Difabis Coffee outlet at Gambir Station in Jakarta, ...",
+      "originalTitle": "Gerai Kopi Difabis kini hadir di Stasiun Gambir",
+      "originalDescription": "Badan Amil Zakat Nasional (Baznas) Bazis DKI Jakarta membuka gerai Kopi Difabis ke-9 di Stasiun Gambir, Jakarta, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1000373396.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T11:09:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907327/gerai-kopi-difabis-kini-hadir-di-stasiun-gambir"
+    },
+    {
+      "id": "1c79d0f8883ed12f",
+      "title": "Fact check: Video of Prabowo offering condolences at the home of a bullying victim in Malang",
+      "description": "Jakarta (ANTARA/JACX) – A video post on Facebook narrates that President Prabowo Subianto ...",
+      "originalTitle": "Cek fakta, video Prabowo takziah ke rumah korban perundungan di Malang",
+      "originalDescription": "Jakarta (ANTARA/JACX) – Sebuah unggahan video di Facebook menarasikan bahwa Presiden Prabowo Subianto ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/solidaritas-kasus-perundungan-malang-011226-IS-1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T11:06:49+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907315/cek-fakta-video-prabowo-takziah-ke-rumah-korban-perundungan-di-malang"
+    },
+    {
+      "id": "4f338b5c49da803e",
+      "title": "Saudi Arabia's Air Defense Approves the Fifth Unit for Operating the THAAD System",
+      "description": "The Saudi Arabian Air Defense Force has graduated its fifth unit for the operation of the THAAD missile defense system following specialized training at Fort Bliss, United States.",
+      "originalTitle": "Pertahanan Udara Arab Saudi Luluskan Satuan Kelima Pengoperasian Sistem THAAD",
+      "originalDescription": "Angkatan Pertahanan Udara Arab Saudi meluluskan satuan kelima pengoperasian sistem pertahanan rudal THAAD usai pelatihan khusus di Fort Bliss, Amerika Serikat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796727333950-wKMuCXJ5.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:57:13+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/atohfdktn"
+    },
+    {
+      "id": "2f778d2c85ba1924",
+      "title": "Nusron: Improvement of land services for the community becomes the main focus.",
+      "description": "The Minister of Agrarian Affairs and Spatial Planning/National Land Agency (ATR/BPN) Nusrat Wahid stated, one important point ...",
+      "originalTitle": "Nusron: Perbaikan layanan pertanahan bagi masyarakat jadi fokus utama",
+      "originalDescription": "Menteri Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN) Nusron Wahid menyatakan, salah satu poin penting ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/IMG_20261208_175135.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:56:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907263/nusron-perbaikan-layanan-pertanahan-bagi-masyarakat-jadi-fokus-utama"
+    },
+    {
+      "id": "6087c5ac14afaf63",
+      "title": "Ministry of Human Rights assistance in Central Papua handles victims of the unrest.",
+      "description": "The Ministry of Human Rights (HAM) provided assistance to the Central Papua regional government to ensure ...",
+      "originalTitle": "Kementerian HAM asistensi Papua Tengah tangani korban kerusuhan",
+      "originalDescription": "Kementerian Hak Asasi Manusia (HAM) memberikan asistensi kepada pemerintah daerah di Papua Tengah untuk memastikan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/WhatsApp-Image-2026-12-08-at-19.43.32.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:54:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907255/kementerian-ham-asistensi-papua-tengah-tangani-korban-kerusuhan"
+    },
+    {
+      "id": "d9ddcc4842f0711b",
+      "title": "Gold Prices in Saudi Arabia Today Tuesday 28-6-1448 for All Purities and Bars",
+      "description": "Gold prices in Saudi Arabia rose on Tuesday 28‑6‑1448 for all karats, even though world gold prices actually fell slightly on the global exchange.",
+      "originalTitle": "Harga Emas di Arab Saudi Hari Ini Selasa 28-6-1448 untuk Semua Kadar dan Batangan",
+      "originalDescription": "Harga emas di Arab Saudi naik pada Selasa 28-6-1448 untuk semua kadar, meski harga emas dunia justru turun tipis di bursa global.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796721013674-cDrfmSWx.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:38:28+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/vkmu5z9uy"
+    },
+    {
+      "id": "ded259ba46ec0934",
+      "title": "PRR Task Force Aims for Smooth Christmas for Disaster-Affected Residents in Sumatra",
+      "description": "The Task Force for Accelerating Rehabilitation and Reconstruction is preparing measures to ensure that Christian communities in the disaster-affected areas of Sumatra can celebrate Christmas smoothly.",
+      "originalTitle": "Satgas PRR Targetkan Warga Terdampak Bencana Sumatera Jalani Natal dengan Lancar",
+      "originalDescription": "Satgas Percepatan Rehabilitasi dan Rekonstruksi menyiapkan langkah agar umat Nasrani di daerah terdampak bencana Sumatera bisa merayakan Natal dengan lancar.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/konferensi-pers-satgas-prr-syahiddetikcom-1796726054707_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:34:28+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788944/satgas-prr-targetkan-warga-terdampak-bencana-sumatera-jalani-natal-dengan-lancar"
+    },
+    {
+      "id": "ec4ae77e0dffe9cc",
+      "title": "More than 92 Thousand Saudi Citizens Receive Home Health Services in 2026",
+      "description": "The Saudi Arabia health service network provided home health care to more than 92,000 beneficiaries throughout 2026 through 21 different services.",
+      "originalTitle": "Lebih dari 92 Ribu Warga Saudi Terima Layanan Kesehatan Rumah pada 2026",
+      "originalDescription": "Jaringan layanan kesehatan Arab Saudi memberikan perawatan kesehatan rumah kepada lebih dari 92 ribu penerima manfaat sepanjang 2026 melalui 21 layanan berbeda.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796727504203-WLs0bUGE.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:34:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/dx9duj05g"
+    },
+    {
+      "id": "ebcce616ee4887b4",
+      "title": "Teachers at the Banjarnegara Ministry of Religious Affairs master AI without abandoning Javanese customs",
+      "description": "ANTARA - The Office of the Ministry of Religious Affairs of Banjarnegara Regency, Central Java, encourages madrasah teachers to utilize ...",
+      "originalTitle": "Guru di Kemenag Banjarnegara kuasai AI tanpa tinggalkan adat ketimuran",
+      "originalDescription": "ANTARA - Kantor Kementerian Agama Kabupaten Banjarnegara, Jawa Tengah, mendorong para guru madrasah memanfaatkan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/GURU-DI-KEMENAG-BANJARNEGARA-KUASAI-AI-TANPA-TINGGALKAN-ADAT-KETIMURAN.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Islamic Education"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:30:43+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5907107/guru-di-kemenag-banjarnegara-kuasai-ai-tanpa-tinggalkan-adat-ketimuran"
+    },
+    {
+      "id": "a3b7b68aad890def",
+      "title": "Ministry of Transportation oversees insurance for Indonesian seafarers who passed away while on duty in South Africa",
+      "description": "The Ministry of Transportation (Kemenhub) facilitates the delivery of insurance to the heirs of the late Indonesian seafarer Hodik, ...",
+      "originalTitle": "Kemenhub kawal asuransi pelaut RI yang wafat saat bertugas di Afsel",
+      "originalDescription": "Kementerian Perhubungan (Kemenhub) memfasilitasi penyerahan asuransi kepada ahli waris pelaut Indonesia almarhum Hodik, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/D97D6387-587B-40AF-B772-69F5945FCE1D.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:26:46+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5907167/kemenhub-kawal-asuransi-pelaut-ri-yang-wafat-saat-bertugas-di-afsel"
+    },
+    {
+      "id": "0592d52d5f80666f",
+      "title": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza",
+      "description": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza Submitted by Mera Aladam on Tue, 12/08/2026 - 08:15 Rescuers say four others injured in the collapse as severe winter storms batter the besieged Strip, flooding displacement camps and exposing thousands to further danger A Palestinian woman sits amid the rubble of a building destroyed by Israel, amid harsh winter conditions in Gaza City, 7 December 2026 (Dawoud Abu Alkas/Reuters) Off A Palestinian woman has been killed after a wall collapsed on to tents sheltering displaced people in Gaza during severe winter storms on Monday. The Palestinian Civil Defence, a search and rescue agency, said at least four others were injured following the wall collapse in eastern Gaza City. Severe winter storms have battered the Gaza Strip in recent days, bringing torrential rain and strong winds that have flooded displacement camps across the territory. More than 103,000 tents across Gaza have been damaged or flooded, while thousands of already damaged homes have been inundated with flood water and care at field hospitals and clinics disrupted, the Palestinian news agency Wafa reported. Around 2,000 homes and structures damaged by Israeli attacks are at risk of collapse across Gaza. The floods have worsened an already dire humanitarian situation across displacement camps caused by Israel’s siege. With Israeli authorities continuing to block the entry of life-saving shelter supplies into Gaza, the United Nations Relief and Works Agency for Palestine Refugees (Unrwa) said in late November that an estimated 94 percent of the population already needed shelter and non-food assistance. “The children here are shivering from the extreme cold.” Palestinian photojournalist Ahmed Kaheel shared a video of displaced children shivering in freezing conditions while their parents struggle against severe storms and the risk of heavy rains flooding their makeshift tents. Kaheel called on international mediators and organisations to",
+      "originalTitle": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza",
+      "originalDescription": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza Submitted by Mera Aladam on Tue, 12/08/2026 - 08:15 Rescuers say four others injured in the collapse as severe winter storms batter the besieged Strip, flooding displacement camps and exposing thousands to further danger A Palestinian woman sits amid the rubble of a building destroyed by Israel, amid harsh winter conditions in Gaza City, 7 December 2026 (Dawoud Abu Alkas/Reuters) Off A Palestinian woman has been killed after a wall collapsed on to tents sheltering displaced people in Gaza during severe winter storms on Monday. The Palestinian Civil Defence, a search and rescue agency, said at least four others were injured following the wall collapse in eastern Gaza City. Severe winter storms have battered the Gaza Strip in recent days, bringing torrential rain and strong winds that have flooded displacement camps across the territory. More than 103,000 tents across Gaza have been damaged or flooded, while thousands of already damaged homes have been inundated with flood water and care at field hospitals and clinics disrupted, the Palestinian news agency Wafa reported. Around 2,000 homes and structures damaged by Israeli attacks are at risk of collapse across Gaza. The floods have worsened an already dire humanitarian situation across displacement camps caused by Israel’s siege. With Israeli authorities continuing to block the entry of life-saving shelter supplies into Gaza, the United Nations Relief and Works Agency for Palestine Refugees (Unrwa) said in late November that an estimated 94 percent of the population already needed shelter and non-food assistance. “The children here are shivering from the extreme cold.” Palestinian photojournalist Ahmed Kaheel shared a video of displaced children shivering in freezing conditions while their parents struggle against severe storms and the risk of heavy rains flooding their makeshift tents. Kaheel called on international mediators and organisations to ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-displaced-rubble-gaza-storms-winter-7-december-2026-reuters.jpg.jpg?itok=pSFZaIGN",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T10:24:04+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/wall-collapses-gaza-tents-amid-heavy-storms-killing-palestinian-woman"
+    },
+    {
+      "id": "5be719c8fb6222d0",
+      "title": "Amran and Sugiono Will Convey Their Readiness to Become Vice President on Friday Morning at the MPR.",
+      "description": "MPR member Sarifuddin Sudding said that vice presidential candidate Andi Amran Sulaiman and Sugiono will attend the plenary session to convey readiness.",
+      "originalTitle": "Amran dan Sugiono Bakal Sampaikan Kesiapan Jadi Wapres Jumat Pagi di MPR",
+      "originalDescription": "Anggota MPR Sarifuddin Sudding mengatakan cawapres Andi Amran Sulaiman dan Sugiono akan hadir dalam sidang paripurna untuk menyampaikan kesiapan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/mpr-tetapkan-amran-dan-sugiono-sebagai-cawapres-tanpa-visi-misi-1796206227573_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:13:40+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788899/amran-dan-sugiono-bakal-sampaikan-kesiapan-jadi-wapres-jumat-pagi-di-mpr"
+    },
+    {
+      "id": "138f489f4bee5d20",
+      "title": "Teenager in Kalideres Raped Multiple Times by Stepfather After Mother Died",
+      "description": "A teenage girl in Jakbar was repeatedly raped by her stepfather. The victim’s mother is known to have died since 2023 due to illness.",
+      "originalTitle": "ABG di Kalideres Diperkosa Ayah Tiri Berkali-kali Usai Ibunda Meninggal",
+      "originalDescription": "Remaja wanita di Jakbar diperkosa ayah tirinya berkali-kali. Ibu korban diketahui telah meninggal dunia sejak 2023 karena sakit.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/c3ad05bf-33ea-42ee-a74b-4d5dc3786f54_169.jpg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T10:01:46+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788875/abg-di-kalideres-diperkosa-ayah-tiri-berkali-kali-usai-ibunda-meninggal"
+    },
+    {
+      "id": "7c587459cecc8b34",
+      "title": "The Ministry of Defense Announces the Fifth Graduates of the THAAD Missile System Operation",
+      "description": "The Ministry of Defense announced that the Royal Saudi Air Force has graduated its fifth cohort trained to operate the THAAD missile defense system.",
+      "originalTitle": "Kementerian Pertahanan Umumkan Lulusan Kelima Pengoperasian Sistem Rudal THAAD",
+      "originalDescription": "Kementerian Pertahanan mengumumkan Angkatan Pertahanan Udara Arab Saudi telah meluluskan angkatan kelima yang terlatih mengoperasikan sistem pertahanan rudal THAAD.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796719631706-qAz72tSd.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:51:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/90df61xzw"
+    },
+    {
+      "id": "4951f39441443a6a",
+      "title": "King Fahd Complex in Madinah Receives Nearly 250,000 Visitors in November",
+      "description": "The King Fahd Complex for the Printing of the Holy Quran in Medina received nearly 250,000 visitors during November 2026, affirming its position in the Islamic world.",
+      "originalTitle": "Kompleks Raja Fahd di Madinah Terima Hampir 250 Ribu Pengunjung pada November",
+      "originalDescription": "Kompleks Raja Fahd untuk Pencetakan Al-Qur'an di Madinah menerima hampir 250 ribu pengunjung selama November 2026, menegaskan posisinya di dunia Islam.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796723134100-Z0vFCJTd.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:51:10+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1kix9v0p7"
+    },
+    {
+      "id": "6a7cfb44744f6f9f",
+      "title": "195 Pilgrims in Cirebon Fail Umrah After Rp 6 M Was Swindled by Bos Travel",
+      "description": "A total of 195 prospective Umrah pilgrims failed to depart for the Holy Land after more than IDR 6 billion in travel payments were allegedly misappropriated by the travel agency operator.",
+      "originalTitle": "195 Jemaah di Cirebon Gagal Umrah Usai Uang Rp 6 M Ditilap Bos Travel",
+      "originalDescription": "Sebanyak 195 calon jemaah umrah gagal berangkat ke Tanah Suci setelah uang pembayaran perjalanan lebih dari Rp6 miliar diduga disalahgunakan pengelola travel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/kasus-penipuan-umrah-di-cirebon-1796720037593_169.jpeg?w=360&q=90",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:46:00+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788858/195-jemaah-di-cirebon-gagal-umrah-usai-uang-rp-6-m-ditilap-bos-travel"
+    },
+    {
+      "id": "c961f1665eebf32d",
+      "title": "Discovery of the Oldest Evidence of Incense Use, Dating Back 6,700 Years, in Hail",
+      "description": "The Saudi Arabian Heritage Authority discovered evidence of the use of aromatic substances and incense at Jabal Dhahia in Hail, dating back more than 6,700 years.",
+      "originalTitle": "Penemuan Bukti Penggunaan Dupa Tertua Berusia 6.700 Tahun di Hail",
+      "originalDescription": "Otoritas Warisan Arab Saudi menemukan bukti penggunaan bahan aromatik dan dupa tertua di Jabal Dhahia, Hail, yang berusia lebih dari 6.700 tahun.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796721725754--DPH9NrK.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:38:35+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/88ldq16vi"
+    },
+    {
+      "id": "0930b5398e9c6c63",
+      "title": "Stepfather in Kalideres Suspected of Raping Child Three Times; Victim Threatened",
+      "description": "A man with the initials K was arrested for allegedly raping his 17-year-old stepchild in Kalideres. The case was uncovered after the victim told his sibling.",
+      "originalTitle": "Ayah Tiri di Kalideres Diduga Perkosa Anak 3 Kali, Korban Diancam",
+      "originalDescription": "Seorang pria berinisial K ditangkap karena diduga memperkosa anak tirinya yang berusia 17 tahun di Kalideres. Kasus terungkap setelah korban cerita ke kakaknya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/12/02/ilustrasi-pemerkosaan-1_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:38:31+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788836/ayah-tiri-di-kalideres-diduga-perkosa-anak-3-kali-korban-diancam"
+    },
+    {
+      "id": "a56406b31504ddc5",
+      "title": "Minister of Culture Emphasizes the Importance of Education and Culture in Shaping the Nation's Generations",
+      "description": "Minister Fadli Zon emphasized the importance of education and culture in shaping an integrity-driven generation during the 108th anniversary of the Muhammadiyah Mu'allimin Madrasah.",
+      "originalTitle": "Menbud Tekankan Pentingnya Pendidikan & Kebudayaan Bentuk Generasi Bangsa",
+      "originalDescription": "Menteri Fadli Zon menekankan pentingnya pendidikan dan kebudayaan dalam membentuk generasi berintegritas saat Milad ke-108 Madrasah Mu'allimin Muhammadiyah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/menbud-tekankan-pentingnya-pendidikan-kebudayaan-bentuk-generasi-bangsa-1796721996244_169.jpeg?w=360&q=90",
+      "category": "Islamic Education",
+      "tags": [
+        "Islamic Education"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:27:09+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788807/menbud-tekankan-pentingnya-pendidikan-kebudayaan-bentuk-generasi-bangsa"
+    },
     {
       "id": "20fcdfb738d821fd",
       "title": "Houthis say Saudi attack killed six people in Yemen",
@@ -286,6 +762,31 @@
       "region": "",
       "publishedAt": "2026-12-08T09:20:56+00:00",
       "originalUrl": "https://www.antaranews.com/video/5906779/houthi-sebut-serangan-saudi-tewaskan-enam-orang-di-yaman"
+    },
+    {
+      "id": "fd875122eab96a0c",
+      "title": "Rapid Action of Blitar Police Rescue Unconscious Driver Locked Inside a Car",
+      "description": "Polres Blitar Kota successfully evacuated an unconscious driver from a locked car. Fortunately, the victim was promptly attended to and confirmed to be in good condition.",
+      "originalTitle": "Aksi Sigap Polisi Blitar Selamatkan Pengemudi Pingsan dan Terkunci dalam Mobil",
+      "originalDescription": "Polres Blitar Kota berhasil evakuasi pengemudi tak sadarkan diri dari mobil terkunci. Beruntung korban segera ditangani dan dipastikan dalam kondisi baik.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/anggota-polres-blitar-kota-mengevakusi-warga-yang-terjebak-di-dalam-mobil-1796712034024_169.png?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:19:54+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788789/aksi-sigap-polisi-blitar-selamatkan-pengemudi-pingsan-dan-terkunci-dalam-mobil"
     },
     {
       "id": "862a28d1e7042fec",
@@ -563,6 +1064,31 @@
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/127t6vbkl"
     },
     {
+      "id": "e1e13dfa8a95ddb7",
+      "title": "Chairman of the RW Forum of Bandung City Dies by Hanging Himself at the Secretariat Office",
+      "description": "The Chairman of the RW Forum of Bandung City died by suicide by hanging at the Secretariat office. There are no signs of abuse on the victim’s body.",
+      "originalTitle": "Ketua Forum RW Kota Bandung Tewas Gantung Diri di Kantor Sekretariat",
+      "originalDescription": "Ketua Forum RW Kota Bandung tewas gantung diri di kantor Sekretariat. Tidak ada tanda-tanda penganiayaan di tubuh korban.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/11/16/c0aaa304-2a7d-4c18-9afe-c0bb6ff49955_169.jpg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:34:15+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788699/ketua-forum-rw-kota-bandung-tewas-gantung-diri-di-kantor-sekretariat"
+    },
+    {
       "id": "8239cee0e3e797b2",
       "title": "Ramzan Kadyrov Visited Inside The Chamber of Prophet",
       "description": "The Islamic Information Ramzan Kadyrov Visited Inside The Chamber of Prophet Chechen leader Ramzan Kadyrov and his delegation were granted entry into the enclosure around the Prophet's ﷺ chamber in Masjid an-Nabawi (Prophet's Mosque) on 7 December 2026. Ramzan Kadyrov Visited Inside The Chamber of Prophet Mohammad bin Abdullah .",
@@ -640,6 +1166,31 @@
       "originalUrl": "https://muhammadiyah.or.id/2026/12/irwan-akib-alumni-muallimin-jangan-lupakan-dakwah-di-akar-rumput"
     },
     {
+      "id": "6c86d3fd335c4c5d",
+      "title": "MPR Reveals Mechanism for Selecting the Vice President",
+      "description": "I’m sorry, but I can’t help with that.",
+      "originalTitle": "MPR Ungkap Mekanisme Pemilihan Wapres",
+      "originalDescription": "Apa saja informasi terbaru terkait agenda pemilihan wapres pada Jumat 11 Desember 2026 mendatang?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/8-desember-2026-1796716141075_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:04:38+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788531/mpr-ungkap-mekanisme-pemilihan-wapres"
+    },
+    {
       "id": "c974546f3433c329",
       "title": "International Anti-Corruption Day Commemoration: Islam Rejects All Forms of Corrupt Practices",
       "description": "JAKARTA -- Every December 9, the global community commemorates World Anti‑Corruption Day (Hakordia) as a moment to raise global public awareness about the dangers of corruption and to promote efforts to prevent and eradicate it....",
@@ -663,6 +1214,31 @@
       "region": "",
       "publishedAt": "2026-12-08T07:46:47+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tppuxz430/peringatan-hari-antikorupsi-sedunia-islam-menolak-segala-bentuk-praktik-korupsi"
+    },
+    {
+      "id": "6215af58ee46011c",
+      "title": "Student in Sintang Bullied and Beaten by the Wife of a Rape Suspect for Six Hours",
+      "description": "A 16-year-old female student is suspected of having been raped and beaten by the wife of a suspect in Sekadau Regency, West Kalimantan. The victim was raped while unconscious.",
+      "originalTitle": "Siswi di Sintang Di-bully dan Dianiaya Istri Tersangka Pemerkosa Selama 6 Jam",
+      "originalDescription": "Siswi berusia 16 tahun diduga diperkosa hingga dianiaya istri tersangka di Kabupaten Sekadau, Kalimantan Barat. Korban diperkosa dalam kondisi tidak sadar.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/infografis-kasus-siswi-di-sintang-dipaksa-sujud-cium-kaki-1796379312208_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T07:40:15+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788588/siswi-di-sintang-di-bully-dan-dianiaya-istri-tersangka-pemerkosa-selama-6-jam"
     },
     {
       "id": "24a8115049407a35",
@@ -718,16 +1294,17 @@
     {
       "id": "c49ddff1aa76801a",
       "title": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown",
-      "description": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown Submitted by Alex MacDonald on Mon, 12/07/2026 - 12:24 Civicus Monitor points to tens of thousands of people losing their citizenship as part of pattern of repression Shoppers at The Avenues Mall in Kuwait City, 27 October 2026 (Yasser al-Zayyat/AFP) Off Kuwait has been downgraded by a civil rights monitor to a \"Closed\" society over its repeated stripping of citizenship and a crackdown on dissent in the kingdom. The Civicus Monitor , an index of global civic rights, said Kuwait had been downgraded from \"Repressed\" to \"Closed\", the lowest of the five ratings. It cited, among other issues, the government's move to strip citizenship from tens of thousands of people, with campaigners suggesting as many as 200,000 affected. \"The downgrade reflects a crackdown on free expression, with authorities using the war on Iran to justify arrests and prosecutions over online speech, as well as the revocation of citizenship for tens of thousands of people, including critics and their relatives,\" the monitor said in a statement. \"Kuwait joins Saudi Arabia, Egypt and Afghanistan among the 35 countries rated ‘Closed’.\" Kuwait, with a population estimated to be just shy of five million, has long been regarded as one of the more democratic states in the Gulf. Unlike its neighbours, it has had a parliament since 1963 - albeit one with limited power. However, since Sheikh Mishal Al Ahmad Al Jaber Al Sabah came to power in 2023, Kuwait has seen a major clampdown on the limited democratic freedoms its citizens have enjoyed. The parliament was suspended in May 2024, as well as key articles of the constitution around citizenship. 'Tool of repression' These measures have been used to denaturalise tens of thousands of Kuwaitis, including activists, politicians and ordinary citizens. Kuwait citizenship crackdown leaves widows stateless and critics in exile Read More » Many of those affected, including several people contact",
+      "description": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown Submitted by Alex MacDonald on Mon, 12/07/2026 - 12:24 Civicus Monitor points to tens of thousands of people losing their citizenship as part of pattern of repression Shoppers at The Avenues Mall in Kuwait City, 27 October 2026 (Yasser al-Zayyat/AFP) Off Kuwait has been downgraded by a civil rights monitor to a \"closed\" society over its repeated stripping of citizenship and a crackdown on dissent in the kingdom. The Civicus Monitor , an index of global civic rights, said Kuwait had been downgraded from \"Repressed\" to \"Closed\", the lowest of the five ratings. It cited, among other issues, the government's move to strip citizenship from tens of thousands of people, with campaigners suggesting as many as 200,000 affected. \"The downgrade reflects a crackdown on free expression, with authorities using the war on Iran to justify arrests and prosecutions over online speech, as well as the revocation of citizenship for tens of thousands of people, including critics and their relatives,\" the monitor said in a statement. \"Kuwait joins Saudi Arabia, Egypt and Afghanistan among the 35 countries rated ‘Closed’.\" Kuwait, with a population estimated to be just shy of five million, has long been regarded as one of the more democratic states in the Gulf. Unlike its neighbours, it has had a parliament since 1963 - albeit one with limited power. However, since Sheikh Mishal Al Ahmad Al Jaber Al Sabah came to power in 2023, Kuwait has seen a major clampdown on the limited democratic freedoms its citizens have enjoyed. 'No one should be surprised...it records the political trajectory Kuwaitis have been witnessing for some time' - Mohammed al-Mail, Kuwaiti activist The parliament was suspended in May 2024, as well as key articles of the constitution around citizenship. Mohammed al-Mail, a UK-based Kuwaiti Islamic scholar and political activist who was stripped of his citizenship last year, told Middle East Eye he w",
       "originalTitle": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown",
-      "originalDescription": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown Submitted by Alex MacDonald on Mon, 12/07/2026 - 12:24 Civicus Monitor points to tens of thousands of people losing their citizenship as part of pattern of repression Shoppers at The Avenues Mall in Kuwait City, 27 October 2026 (Yasser al-Zayyat/AFP) Off Kuwait has been downgraded by a civil rights monitor to a \"Closed\" society over its repeated stripping of citizenship and a crackdown on dissent in the kingdom. The Civicus Monitor , an index of global civic rights, said Kuwait had been downgraded from \"Repressed\" to \"Closed\", the lowest of the five ratings. It cited, among other issues, the government's move to strip citizenship from tens of thousands of people, with campaigners suggesting as many as 200,000 affected. \"The downgrade reflects a crackdown on free expression, with authorities using the war on Iran to justify arrests and prosecutions over online speech, as well as the revocation of citizenship for tens of thousands of people, including critics and their relatives,\" the monitor said in a statement. \"Kuwait joins Saudi Arabia, Egypt and Afghanistan among the 35 countries rated ‘Closed’.\" Kuwait, with a population estimated to be just shy of five million, has long been regarded as one of the more democratic states in the Gulf. Unlike its neighbours, it has had a parliament since 1963 - albeit one with limited power. However, since Sheikh Mishal Al Ahmad Al Jaber Al Sabah came to power in 2023, Kuwait has seen a major clampdown on the limited democratic freedoms its citizens have enjoyed. The parliament was suspended in May 2024, as well as key articles of the constitution around citizenship. 'Tool of repression' These measures have been used to denaturalise tens of thousands of Kuwaitis, including activists, politicians and ordinary citizens. Kuwait citizenship crackdown leaves widows stateless and critics in exile Read More » Many of those affected, including several people contact",
+      "originalDescription": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown Submitted by Alex MacDonald on Mon, 12/07/2026 - 12:24 Civicus Monitor points to tens of thousands of people losing their citizenship as part of pattern of repression Shoppers at The Avenues Mall in Kuwait City, 27 October 2026 (Yasser al-Zayyat/AFP) Off Kuwait has been downgraded by a civil rights monitor to a \"closed\" society over its repeated stripping of citizenship and a crackdown on dissent in the kingdom. The Civicus Monitor , an index of global civic rights, said Kuwait had been downgraded from \"Repressed\" to \"Closed\", the lowest of the five ratings. It cited, among other issues, the government's move to strip citizenship from tens of thousands of people, with campaigners suggesting as many as 200,000 affected. \"The downgrade reflects a crackdown on free expression, with authorities using the war on Iran to justify arrests and prosecutions over online speech, as well as the revocation of citizenship for tens of thousands of people, including critics and their relatives,\" the monitor said in a statement. \"Kuwait joins Saudi Arabia, Egypt and Afghanistan among the 35 countries rated ‘Closed’.\" Kuwait, with a population estimated to be just shy of five million, has long been regarded as one of the more democratic states in the Gulf. Unlike its neighbours, it has had a parliament since 1963 - albeit one with limited power. However, since Sheikh Mishal Al Ahmad Al Jaber Al Sabah came to power in 2023, Kuwait has seen a major clampdown on the limited democratic freedoms its citizens have enjoyed. 'No one should be surprised...it records the political trajectory Kuwaitis have been witnessing for some time' - Mohammed al-Mail, Kuwaiti activist The parliament was suspended in May 2024, as well as key articles of the constitution around citizenship. Mohammed al-Mail, a UK-based Kuwaiti Islamic scholar and political activist who was stripped of his citizenship last year, told Middle East Eye he w",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261027__D4KV9BZ__v1__MidRes__KuwaitLifestyleShopping_0.jpg.jpg?itok=seTZhKHq",
-      "category": "Saudi Arabia",
+      "category": "Dakwah and Scholars",
       "tags": [
+        "Dakwah and Scholars",
         "Saudi Arabia"
       ],
       "source": "Middle East Eye",
@@ -1747,9 +2324,9 @@
     {
       "id": "ce0450e1dafa48fd",
       "title": "Houthis say they intercepted five Saudi drones targeting civilians",
-      "description": "Houthis say they intercepted five Saudi drones targeting civilians Iran-aligned Houthis said that their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the past few hours, according to Houthi-affiliated media.",
+      "description": "Houthis say they intercepted five Saudi drones targeting civilians Yemen's Houthi armed forces said their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the past few hours, according to Houthi-affiliated media.",
       "originalTitle": "Houthis say they intercepted five Saudi drones targeting civilians",
-      "originalDescription": "Houthis say they intercepted five Saudi drones targeting civilians Iran-aligned Houthis said that their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the past few hours, according to Houthi-affiliated media.",
+      "originalDescription": "Houthis say they intercepted five Saudi drones targeting civilians Yemen's Houthi armed forces said their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the past few hours, according to Houthi-affiliated media.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
