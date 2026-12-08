@@ -194,7 +194,9 @@ def get_published_date(entry):
             except Exception:
                 continue
 
-    return datetime.now(timezone.utc).isoformat()
+    # Jangan menganggap berita tanpa tanggal sebagai berita terbaru.
+    # Nilai kosong akan dikenali sebagai tanggal tidak valid oleh merge_articles().
+    return ""
 
 
 def get_article_datetime(article):
@@ -208,6 +210,16 @@ def get_article_datetime(article):
         return date.astimezone(timezone.utc)
     except (ValueError, TypeError):
         return None
+
+
+def article_sort_key(article):
+    """
+    Kunci pengurutan berdasarkan waktu publikasi sebenarnya.
+    Semua tanggal dinormalisasi ke UTC agar zona waktu berbeda
+    tidak menyebabkan urutan berita keliru.
+    """
+    published = get_article_datetime(article)
+    return published or datetime.min.replace(tzinfo=timezone.utc)
 
 
 # =========================================================
@@ -1747,6 +1759,7 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "championship",
     "bursa saham",
     "bursa"
+    
 ]
 
 
@@ -2377,7 +2390,7 @@ def merge_articles(new_articles, old_articles):
         expired_count, MAX_AGE_DAYS, invalid_date_count, len(candidates)
     )
 
-    candidates.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
+    candidates.sort(key=article_sort_key, reverse=True)
 
     checked = succeeded = partial = failed = skipped = 0
 
@@ -2449,7 +2462,7 @@ def merge_articles(new_articles, old_articles):
 
     valid_articles = sorted(
         id_map.values(),
-        key=lambda x: x.get("publishedAt", ""),
+        key=article_sort_key,
         reverse=True
     )
 
@@ -2475,7 +2488,7 @@ def merge_articles(new_articles, old_articles):
             else:
                 unique[match_index] = merge_duplicate_metadata(existing, article)
 
-    unique.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
+    unique.sort(key=article_sort_key, reverse=True)
     final_articles = unique[:MAX_ARTICLES]
 
     english_remaining = sum(
