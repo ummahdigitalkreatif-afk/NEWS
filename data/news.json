@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T07:40:59.258570+00:00",
-  "total": 426,
-  "newArticles": 227,
+  "lastUpdated": "2026-12-08T09:28:22.521690+00:00",
+  "total": 443,
+  "newArticles": 217,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
-      "accepted": 2,
-      "filtered": 27,
-      "filteredFootball": 1,
-      "translated": 29,
+      "raw": 23,
+      "accepted": 0,
+      "filtered": 23,
+      "filteredFootball": 0,
+      "translated": 23,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 15,
-      "filtered": 0,
+      "accepted": 14,
+      "filtered": 1,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 8,
+      "filtered": 42,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 18,
+      "raw": 48,
+      "accepted": 17,
       "filtered": 31,
       "filteredFootball": 1,
       "translated": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
+      "accepted": 19,
+      "filtered": 31,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 1,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,418 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 179,
+    "translatedArticles": 181,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2161
+    "cacheEntries": 2237
   },
   "images": {
-    "found": 426,
+    "found": 443,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "20fcdfb738d821fd",
+      "title": "Houthi sebut serangan Saudi tewaskan enam orang di Yaman",
+      "description": "ANTARA - Media yang dikelola kelompok Houthi melaporkan sedikitnya enam orang tewas dan 10 lainnya terluka dalam ...",
+      "originalTitle": "Houthi sebut serangan Saudi tewaskan enam orang di Yaman",
+      "originalDescription": "ANTARA - Media yang dikelola kelompok Houthi melaporkan sedikitnya enam orang tewas dan 10 lainnya terluka dalam ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/HOUTHI-SEBUT-SERANGAN-SAUDI-TEWASKAN-ENAM-ORANG-DI-YAMAN.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:20:56+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5906779/houthi-sebut-serangan-saudi-tewaskan-enam-orang-di-yaman"
+    },
+    {
+      "id": "862a28d1e7042fec",
+      "title": "Guru Besar UMY: Panen raya bawang putih modal awal menuju swasembada",
+      "description": "Guru Besar Universitas Muhammadiyah Yogyakarta (UMY) Triyono menilai panen raya bawang putih di Sembalun, Kabupaten ...",
+      "originalTitle": "Guru Besar UMY: Panen raya bawang putih modal awal menuju swasembada",
+      "originalDescription": "Guru Besar Universitas Muhammadiyah Yogyakarta (UMY) Triyono menilai panen raya bawang putih di Sembalun, Kabupaten ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1000376640.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:18:34+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906879/guru-besar-umy-panen-raya-bawang-putih-modal-awal-menuju-swasembada"
+    },
+    {
+      "id": "8b7942a27c67fb36",
+      "title": "USU perluas jejaring internasional dengan PTKI Al-Insaniah Malaysia",
+      "description": "Universitas Sumatera Utara (USU) menjalin kerja sama dengan Kolej Pengajian Tinggi Islam (KPTKI) Al-Insaniah Malaysia ...",
+      "originalTitle": "USU perluas jejaring internasional dengan PTKI Al-Insaniah Malaysia",
+      "originalDescription": "Universitas Sumatera Utara (USU) menjalin kerja sama dengan Kolej Pengajian Tinggi Islam (KPTKI) Al-Insaniah Malaysia ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1000666702.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:12:26+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906851/usu-perluas-jejaring-internasional-dengan-ptki-al-insaniah-malaysia"
+    },
+    {
+      "id": "350b7a82d672f344",
+      "title": "Danantara rilis Bait Jamaah tingkatkan akomodasi jamaah haji-umrah RI",
+      "description": "Danantara Indonesia melalui PT Danantara Investment Management (DIM) meluncurkan Bait Jamaah, sebuah inisiatif ...",
+      "originalTitle": "Danantara rilis Bait Jamaah tingkatkan akomodasi jamaah haji-umrah RI",
+      "originalDescription": "Danantara Indonesia melalui PT Danantara Investment Management (DIM) meluncurkan Bait Jamaah, sebuah inisiatif ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/WhatsApp-Image-2026-12-08-at-15.42.54.jpeg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:09:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906827/danantara-rilis-bait-jamaah-tingkatkan-akomodasi-jamaah-haji-umrah-ri"
+    },
+    {
+      "id": "d16931eeb8ef20df",
+      "title": "FKUB ajak masyarakat kedepankan cinta kasih-perdamaian di Tanah Papua",
+      "description": "Forum Kerukunan Umat Beragama (FKUB) Provinsi Papua Barat Daya mengajak seluruh masyarakat di Tanah Papua untuk ...",
+      "originalTitle": "FKUB ajak masyarakat kedepankan cinta kasih-perdamaian di Tanah Papua",
+      "originalDescription": "Forum Kerukunan Umat Beragama (FKUB) Provinsi Papua Barat Daya mengajak seluruh masyarakat di Tanah Papua untuk ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1001346336.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:08:57+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906823/fkub-ajak-masyarakat-kedepankan-cinta-kasih-perdamaian-di-tanah-papua"
+    },
+    {
+      "id": "cbd556d2e2d219c5",
+      "title": "Polisi serahkan korban kekerasan seksual di Kalideres kepada kakaknya",
+      "description": "Pihak kepolisian menyerahkan remaja perempuan berusia 17 tahun yang menjadi korban dugaan kekerasan seksual di ...",
+      "originalTitle": "Polisi serahkan korban kekerasan seksual di Kalideres kepada kakaknya",
+      "originalDescription": "Pihak kepolisian menyerahkan remaja perempuan berusia 17 tahun yang menjadi korban dugaan kekerasan seksual di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/07/07/Ilustrasi-kekerasan-anak-atau-pencabulan.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:08:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906819/polisi-serahkan-korban-kekerasan-seksual-di-kalideres-kepada-kakaknya"
+    },
+    {
+      "id": "d67db2f1a5da971c",
+      "title": "Satu Hari Menuju Bulan Rajab: Momentum Memperbaiki Diri dan Menyiapkan Hati Menuju Ramadhan",
+      "description": "JAKARTA -- Bulan Ramadhan masih berjarak sekitar dua bulan. Namun, bagi kaum muslimin, persiapan menyambut bulan penuh ampunan itu dapat dimulai sejak sekarang. Salah satu momentum yang bisa dimanfaatkan...",
+      "originalTitle": "Satu Hari Menuju Bulan Rajab: Momentum Memperbaiki Diri dan Menyiapkan Hati Menuju Ramadhan",
+      "originalDescription": "JAKARTA -- Bulan Ramadhan masih berjarak sekitar dua bulan. Namun, bagi kaum muslimin, persiapan menyambut bulan penuh ampunan itu dapat dimulai sejak sekarang. Salah satu momentum yang bisa dimanfaatkan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-bulan-di-tahun_210914094250-813.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:02:10+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tppyfm430/satu-hari-menuju-bulan-rajab-momentum-memperbaiki-diri-dan-menyiapkan-hati-menuju-ramadhan"
+    },
+    {
+      "id": "dee7099b62130349",
+      "title": "Iran Buka Akses SIM Motor bagi Perempuan Setelah Bertahun-tahun Terkendala Hukum",
+      "description": "Iran mulai buka penerbitan SIM motor bagi perempuan setelah bertahun terkendala hukum. Pemohon tetap wajib mematuhi aturan hijab dan keselamatan.",
+      "originalTitle": "Iran Buka Akses SIM Motor bagi Perempuan Setelah Bertahun-tahun Terkendala Hukum",
+      "originalDescription": "Iran mulai buka penerbitan SIM motor bagi perempuan setelah bertahun terkendala hukum. Pemohon tetap wajib mematuhi aturan hijab dan keselamatan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002792439_1796718857.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T09:00:24+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/iran-buka-akses-sim-motor-bagi-perempuan-setelah-bertahun-tahun-terkendala-hukum-1qver"
+    },
+    {
+      "id": "fc251323bf9105e5",
+      "title": "Pigai minta percepatan Inpres pemulihan korban pelanggaran HAM berat",
+      "description": "Menteri Hak Asasi Manusia (HAM) Natalius Pigai meminta Menteri Koordinator Hukum, HAM, Imigrasi dan Pemasyarakatan ...",
+      "originalTitle": "Pigai minta percepatan Inpres pemulihan korban pelanggaran HAM berat",
+      "originalDescription": "Menteri Hak Asasi Manusia (HAM) Natalius Pigai meminta Menteri Koordinator Hukum, HAM, Imigrasi dan Pemasyarakatan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1001478843.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:55:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906787/pigai-minta-percepatan-inpres-pemulihan-korban-pelanggaran-ham-berat"
+    },
+    {
+      "id": "958502a713218ee3",
+      "title": "Nilai Tukar Mata Uang Arab terhadap Riyal Saudi Hari Ini, Selasa 28-6-1448",
+      "description": "Nilai tukar mata uang Arab terhadap riyal Saudi stabil di Bank Sentral pada Selasa, 28-6-1448, tanpa perubahan signifikan pada sebagian besar kurs.",
+      "originalTitle": "Nilai Tukar Mata Uang Arab terhadap Riyal Saudi Hari Ini, Selasa 28-6-1448",
+      "originalDescription": "Nilai tukar mata uang Arab terhadap riyal Saudi stabil di Bank Sentral pada Selasa, 28-6-1448, tanpa perubahan signifikan pada sebagian besar kurs.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796719548513-mp_ft8ZH.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:49:47+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/ebzmoose6"
+    },
+    {
+      "id": "eccd2f1a5bc4cec0",
+      "title": "Menumbuhkan kepedulian dengan menanam liberika di halaman sekolah",
+      "description": "Matahari pagi mulai menyinari halaman Madrasah Ibtidaiyah/Tsanawiyah Al-Ihsan di Kelurahan Siantan Hulu, Kecamatan ...",
+      "originalTitle": "Menumbuhkan kepedulian dengan menanam liberika di halaman sekolah",
+      "originalDescription": "Matahari pagi mulai menyinari halaman Madrasah Ibtidaiyah/Tsanawiyah Al-Ihsan di Kelurahan Siantan Hulu, Kecamatan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/tanam-pohon.jpg",
+      "category": "Pendidikan Islam",
+      "tags": [
+        "Pendidikan Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:48:55+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906751/menumbuhkan-kepedulian-dengan-menanam-liberika-di-halaman-sekolah"
+    },
+    {
+      "id": "145b9d14768d08a8",
+      "title": "Tihama Catat Kerugian 41,55 Juta Riyal pada Kuartal II 2026",
+      "description": "Tihama melaporkan kerugian 41,55 juta riyal Saudi pada kuartal II 2026, naik 124% dibanding periode sama tahun lalu.",
+      "originalTitle": "Tihama Catat Kerugian 41,55 Juta Riyal pada Kuartal II 2026",
+      "originalDescription": "Tihama melaporkan kerugian 41,55 juta riyal Saudi pada kuartal II 2026, naik 124% dibanding periode sama tahun lalu.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796716122891-fr0wOy-O.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:38:03+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/127t6vbkl"
+    },
+    {
+      "id": "8239cee0e3e797b2",
+      "title": "Ramzan Kadyrov Mengunjungi Bagian Dalam Kamar Nabi",
+      "description": "Informasi Islam: Ramzan Kadyrov Mengunjungi Bagian Dalam Kamar Nabi\n\nPemimpin Chechnya, Ramzan Kadyrov, beserta delegasinya diizinkan memasuki area sekitar kamar Nabi ﷺ di Masjid an-Nabawi (Masjid Nabi) pada 7 Desember 2026. Ramzan Kadyrov mengunjungi bagian dalam kamar Nabi Muhammad bin Abdullah.",
+      "originalTitle": "Ramzan Kadyrov Visited Inside The Chamber of Prophet",
+      "originalDescription": "The Islamic Information Ramzan Kadyrov Visited Inside The Chamber of Prophet Chechen leader Ramzan Kadyrov and his delegation were granted entry into the enclosure around the Prophet's ﷺ chamber in Masjid an-Nabawi (Prophet's Mosque) on 7 December 2026. Ramzan Kadyrov Visited Inside The Chamber of Prophet Mohammad bin Abdullah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/ramzan-president-of-chechneya-in-chamber-of-prophet.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T08:19:09+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/ramzan-kadyrov-visited-inside-the-chamber-of-prophet-%ef%b7%ba"
+    },
+    {
+      "id": "3b485a469f8f665f",
+      "title": "108 Tahun Mu’allimin, Fadli Zon Apresiasi Peran Besarnya bagi Bangsa",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menteri Kebudayaan Republik Indonesia, Fadli Zon, mengapresiasi perjalanan 108 tahun Madrasah Mu’allimin Muhammadiyah Yogyakarta sebagai lembaga pendidikan dan perkaderan yang telah berkontribusi dalam mencetak kader umat, persyarikatan, dan bangsa. Apresiasi tersebut disampaikan Fadli Zon dalam peringatan Milad ke-108 Madrasah Mu’allimin Muhammadiyah Yogyakarta pada Selasa (8/12). Menurut Fadli, perjalanan panjang Mu’allimin tidak hanya […] The post 108 Tahun Mu’allimin, Fadli Zon Apresiasi Peran Besarnya bagi Bangsa appeared first on Muhammadiyah .",
+      "originalTitle": "108 Tahun Mu’allimin, Fadli Zon Apresiasi Peran Besarnya bagi Bangsa",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menteri Kebudayaan Republik Indonesia, Fadli Zon, mengapresiasi perjalanan 108 tahun Madrasah Mu’allimin Muhammadiyah Yogyakarta sebagai lembaga pendidikan dan perkaderan yang telah berkontribusi dalam mencetak kader umat, persyarikatan, dan bangsa. Apresiasi tersebut disampaikan Fadli Zon dalam peringatan Milad ke-108 Madrasah Mu’allimin Muhammadiyah Yogyakarta pada Selasa (8/12). Menurut Fadli, perjalanan panjang Mu’allimin tidak hanya […] The post 108 Tahun Mu’allimin, Fadli Zon Apresiasi Peran Besarnya bagi Bangsa appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/108-tahun-muallimin-fadli-zon-apresiasi-peran-besarnya-bagi-bangsa-scaled.jpg",
+      "category": "Pendidikan Islam",
+      "tags": [
+        "Pendidikan Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:14:32+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/108-tahun-muallimin-fadli-zon-apresiasi-peran-besarnya-bagi-bangsa"
+    },
+    {
+      "id": "a64ccc0bcfcdf5ff",
+      "title": "Irwan Akib: Alumni Mu’allimin Jangan Lupakan Dakwah di Akar Rumput",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Irwan Akib, mendorong para alumni dan santri Madrasah Mu’allimin Muhammadiyah Yogyakarta untuk memperkuat gerakan dakwah di tingkat cabang dan ranting sebagai bagian dari upaya mewujudkan masyarakat Islam yang sebenar-benarnya. Pesan tersebut disampaikan Irwan dalam Resepsi Milad ke-108 Madrasah Mu’allimin Muhammadiyah Yogyakarta pada Selasa (8/12). Menurut Irwan, keberhasilan […] The post Irwan Akib: Alumni Mu’allimin Jangan Lupakan Dakwah di Akar Rumput appeared first on Muhammadiyah .",
+      "originalTitle": "Irwan Akib: Alumni Mu’allimin Jangan Lupakan Dakwah di Akar Rumput",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Irwan Akib, mendorong para alumni dan santri Madrasah Mu’allimin Muhammadiyah Yogyakarta untuk memperkuat gerakan dakwah di tingkat cabang dan ranting sebagai bagian dari upaya mewujudkan masyarakat Islam yang sebenar-benarnya. Pesan tersebut disampaikan Irwan dalam Resepsi Milad ke-108 Madrasah Mu’allimin Muhammadiyah Yogyakarta pada Selasa (8/12). Menurut Irwan, keberhasilan […] The post Irwan Akib: Alumni Mu’allimin Jangan Lupakan Dakwah di Akar Rumput appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/irwan-akib-alumni-muallimin-jangan-lupakan-dakwah-di-akar-rumput.jpeg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama",
+        "Pendidikan Islam",
+        "Pesantren dan Madrasah"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T08:08:56+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/irwan-akib-alumni-muallimin-jangan-lupakan-dakwah-di-akar-rumput"
+    },
+    {
+      "id": "c974546f3433c329",
+      "title": "Peringatan Hari Antikorupsi Sedunia: Islam Menolak Segala Bentuk Praktik Korupsi",
+      "description": "JAKARTA -- Setiap tanggal 9 Desember, masyarakat dunia memperingati Hari Antikorupsi Sedunia (Hakordia) sebagai momentum untuk meningkatkan kesadaran masyarakat global tentang bahaya korupsi serta mendorong upaya pencegahan dan pemberantasannya....",
+      "originalTitle": "Peringatan Hari Antikorupsi Sedunia: Islam Menolak Segala Bentuk Praktik Korupsi",
+      "originalDescription": "JAKARTA -- Setiap tanggal 9 Desember, masyarakat dunia memperingati Hari Antikorupsi Sedunia (Hakordia) sebagai momentum untuk meningkatkan kesadaran masyarakat global tentang bahaya korupsi serta mendorong upaya pencegahan dan pemberantasannya....",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/tersangka-kasus-korupsi-dihadirkan-kpk-di-hadapan-media_231212143214-675.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T07:46:47+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tppuxz430/peringatan-hari-antikorupsi-sedunia-islam-menolak-segala-bentuk-praktik-korupsi"
+    },
     {
       "id": "24a8115049407a35",
       "title": "Kemenag siapkan 6.000-an masjid layani pemudik saat libur Natal",
@@ -287,6 +689,31 @@
       "region": "",
       "publishedAt": "2026-12-08T07:31:06+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5906471/kemenag-siapkan-6000-an-masjid-layani-pemudik-saat-libur-natal"
+    },
+    {
+      "id": "213800b291b85f8d",
+      "title": "Palestine Weekly: Eisenkot mengumumkan koalisi baru, di tengah pogrom pemukim",
+      "description": "Langkah Gadi Eisenkot menuju pembentukan pemerintahan telah menimbulkan lebih banyak pertanyaan daripada jawaban mengenai masa depan Israel.",
+      "originalTitle": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+      "originalDescription": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b179f7298-1796710258.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T07:28:35+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"
     },
     {
       "id": "c49ddff1aa76801a",
