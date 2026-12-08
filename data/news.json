@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T06:17:22.383725+00:00",
-  "total": 412,
-  "newArticles": 219,
+  "lastUpdated": "2026-12-08T07:40:59.258570+00:00",
+  "total": 426,
+  "newArticles": 227,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 1,
       "filtered": 24,
-      "filteredFootball": 0,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 34,
-      "accepted": 3,
-      "filtered": 31,
+      "raw": 29,
+      "accepted": 2,
+      "filtered": 27,
       "filteredFootball": 1,
-      "translated": 34,
+      "translated": 29,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 13,
-      "filtered": 2,
+      "accepted": 15,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 10,
+      "filtered": 90,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 49,
-      "accepted": 20,
-      "filtered": 29,
+      "accepted": 18,
+      "filtered": 31,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 19,
-      "filtered": 31,
+      "accepted": 18,
+      "filtered": 32,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7280b8d86780>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 3,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,292 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 177,
+    "translatedArticles": 179,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2106
+    "cacheEntries": 2161
   },
   "images": {
-    "found": 412,
+    "found": 426,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "24a8115049407a35",
+      "title": "Kemenag siapkan 6.000-an masjid layani pemudik saat libur Natal",
+      "description": "Kementerian Agama menyiapkan 6.000-an masjid ramah musafir yang tersebar di berbagai wilayah Indonesia untuk memberikan ...",
+      "originalTitle": "Kemenag siapkan 6.000-an masjid layani pemudik saat libur Natal",
+      "originalDescription": "Kementerian Agama menyiapkan 6.000-an masjid ramah musafir yang tersebar di berbagai wilayah Indonesia untuk memberikan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/04/07/IMG_20260407_114415_1.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Masjid dan Peradaban"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T07:31:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906471/kemenag-siapkan-6000-an-masjid-layani-pemudik-saat-libur-natal"
+    },
+    {
+      "id": "c49ddff1aa76801a",
+      "title": "Freedom Monitor menurunkan peringkat Kuwait akibat penertiban kewarganegaraan di negara Teluk tersebut",
+      "description": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown  \nSubmitted by Alex MacDonald on Mon, 12/07/2026 - 12:24  \n\nCivicus Monitor points to tens of thousands of people losing their citizenship as part of pattern of repression  \n\nShoppers at The Avenues Mall in Kuwait City, 27 October 2026 (Yasser al-Zayyat/AFP)  \n\nOff Kuwait telah diturunkan peringkatnya oleh sebuah monitor hak sipil menjadi masyarakat “Closed” karena penarikan kewarganegaraan yang berulang dan penindasan terhadap dissent di kerajaan tersebut. Civicus Monitor, sebuah indeks hak sipil global, mengatakan bahwa Kuwait telah diturunkan dari “Repressed” menjadi “Closed”, peringkat terendah dari lima peringkat. Monitor tersebut menyebut, di antara isu‑isu lainnya, langkah pemerintah untuk mencabut kewarganegaraan dari puluhan ribu orang, dengan para aktivis memperkirakan sebanyak 200.000 orang terdampak.  \n\n“Penurunan peringkat ini mencerminkan penindakan terhadap kebebasan berekspresi, dengan otoritas menggunakan perang melawan Iran untuk membenarkan penangkapan dan penuntutan atas ucapan daring, serta pencabutan kewarganegaraan bagi puluhan ribu orang, termasuk kritikus dan kerabat mereka,” kata monitor itu dalam sebuah pernyataan.  \n\n“Kuwait bergabung dengan Saudi Arabia, Mesir, dan Afghanistan di antara 35 negara yang dinilai ‘Closed’.”  \n\nKuwait, dengan populasi yang diperkirakan hampir lima juta, lama dianggap sebagai salah satu negara paling demokratis di Teluk. Tidak seperti tetangganya, Kuwait telah memiliki parlemen sejak 1963—meskipun dengan kekuasaan yang terbatas. Namun, sejak Sheikh Mishal Al Ahmad Al Jaber Al Sabah berkuasa pada 2023, Kuwait telah menyaksikan penindakan besar‑besar terhadap kebebasan demokratis terbatas yang dinikmati warganya. Parlemen ditangguhkan pada Mei 2024, bersamaan dengan artikel‑artikel kunci konstitusi mengenai kewarganegaraan.  \n\n‘Tool of repression’  \n\nLangkah‑langkah ini telah digunakan untuk men-denaturalisasi puluhan ribu warga Kuwait, te",
+      "originalTitle": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown",
+      "originalDescription": "Freedom monitor downgrades Kuwait over Gulf state’s citizenship crackdown Submitted by Alex MacDonald on Mon, 12/07/2026 - 12:24 Civicus Monitor points to tens of thousands of people losing their citizenship as part of pattern of repression Shoppers at The Avenues Mall in Kuwait City, 27 October 2026 (Yasser al-Zayyat/AFP) Off Kuwait has been downgraded by a civil rights monitor to a \"Closed\" society over its repeated stripping of citizenship and a crackdown on dissent in the kingdom. The Civicus Monitor , an index of global civic rights, said Kuwait had been downgraded from \"Repressed\" to \"Closed\", the lowest of the five ratings. It cited, among other issues, the government's move to strip citizenship from tens of thousands of people, with campaigners suggesting as many as 200,000 affected. \"The downgrade reflects a crackdown on free expression, with authorities using the war on Iran to justify arrests and prosecutions over online speech, as well as the revocation of citizenship for tens of thousands of people, including critics and their relatives,\" the monitor said in a statement. \"Kuwait joins Saudi Arabia, Egypt and Afghanistan among the 35 countries rated ‘Closed’.\" Kuwait, with a population estimated to be just shy of five million, has long been regarded as one of the more democratic states in the Gulf. Unlike its neighbours, it has had a parliament since 1963 - albeit one with limited power. However, since Sheikh Mishal Al Ahmad Al Jaber Al Sabah came to power in 2023, Kuwait has seen a major clampdown on the limited democratic freedoms its citizens have enjoyed. The parliament was suspended in May 2024, as well as key articles of the constitution around citizenship. 'Tool of repression' These measures have been used to denaturalise tens of thousands of Kuwaitis, including activists, politicians and ordinary citizens. Kuwait citizenship crackdown leaves widows stateless and critics in exile Read More » Many of those affected, including several people contact",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261027__D4KV9BZ__v1__MidRes__KuwaitLifestyleShopping_0.jpg.jpg?itok=seTZhKHq",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T07:16:21+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/freedom-monitor-downgrades-kuwait-over-gulf-state-citizenship-crackdown"
+    },
+    {
+      "id": "2e75d9b8ae7d18fc",
+      "title": "Balasan Pelaku LGBT akan Disegerakan di Dunia Sebelum Akhirat, Mengapa?",
+      "description": "JAKARTA— Di antara perbuatan keji yang paling buruk adalah perbuatan kaum Nabi Luth AS. Perbuatan tersebut merupakan penyimpangan dari syariat dan fitrah manusia. Perbuatan itu kemudian dikenal dengan istilah perbuatan...",
+      "originalTitle": "Balasan Pelaku LGBT akan Disegerakan di Dunia Sebelum Akhirat, Mengapa?",
+      "originalDescription": "JAKARTA— Di antara perbuatan keji yang paling buruk adalah perbuatan kaum Nabi Luth AS. Perbuatan tersebut merupakan penyimpangan dari syariat dan fitrah manusia. Perbuatan itu kemudian dikenal dengan istilah perbuatan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kampanye-lgbt_230601223646-649.jpeg",
+      "category": "Akhir zaman",
+      "tags": [
+        "Akhir zaman"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T07:07:29+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tppt4h320/balasan-pelaku-lgbt-akan-disegerakan-di-dunia-sebelum-akhirat-mengapa"
+    },
+    {
+      "id": "5c4c817847bf016b",
+      "title": "Doa Rasulullah Memohon Keberkahan Pagi dan Rahasia Kesuksesan Sahabat Shakhr",
+      "description": "Doa Rasulullah memohon keberkahan pagi dan kisah Sahabat Shakhr meraih kesuksesan melalui aktivitas yang dimulai sejak pagi hari.",
+      "originalTitle": "Doa Rasulullah Memohon Keberkahan Pagi dan Rahasia Kesuksesan Sahabat Shakhr",
+      "originalDescription": "Doa Rasulullah memohon keberkahan pagi dan kisah Sahabat Shakhr meraih kesuksesan melalui aktivitas yang dimulai sejak pagi hari.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1628558470_1796708470.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T07:00:13+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/doa-rasulullah-memohon-keberkahan-pagi-dan-rahasia-kesuksesan-sahabat-shakhr-dPQxy"
+    },
+    {
+      "id": "f396e106831e3234",
+      "title": "Jumlah Jamaah Lansia Prioritas 2027 Capai 10 Ribu Orang, Berpotensi Bertambah Setelah Pelunasan",
+      "description": "JAKARTA -- Jamaah lanjut usia (lansia), kelompok risiko tinggi (risti), dan penyandang disabilitas menjadi perhatian dalam penyelenggaraan ibadah haji 1448 Hijriyah/2027 Masehi. Kementerian Haji dan Umrah (Kemenhaj) meminta petugas...",
+      "originalTitle": "Jumlah Jamaah Lansia Prioritas 2027 Capai 10 Ribu Orang, Berpotensi Bertambah Setelah Pelunasan",
+      "originalDescription": "JAKARTA -- Jamaah lanjut usia (lansia), kelompok risiko tinggi (risti), dan penyandang disabilitas menjadi perhatian dalam penyelenggaraan ibadah haji 1448 Hijriyah/2027 Masehi. Kementerian Haji dan Umrah (Kemenhaj) meminta petugas...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/staf-ahli-hubungan-antar-lembaga-kemenhaj-hasan-afandi-saat_261208135712-167.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T06:58:56+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tppsq8502/jumlah-jamaah-lansia-prioritas-2027-capai-10-ribu-orang-berpotensi-bertambah-setelah-pelunasan"
+    },
+    {
+      "id": "994dcb00e1784d90",
+      "title": "UMPR rancang media pembelajaran biologi digital di Kalteng",
+      "description": "Universitas Muhammadiyah Palangkaraya (UMPR) menghilirkan BioSim Cerna, media pembelajaran biologi digital berbasis ...",
+      "originalTitle": "UMPR rancang media pembelajaran biologi digital di Kalteng",
+      "originalDescription": "Universitas Muhammadiyah Palangkaraya (UMPR) menghilirkan BioSim Cerna, media pembelajaran biologi digital berbasis ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/UMPR-biologi-1_1.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T06:55:27+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906311/umpr-rancang-media-pembelajaran-biologi-digital-di-kalteng"
+    },
+    {
+      "id": "1505a7844dc5e6c5",
+      "title": "Edirne, Jejak Kejayaan Ibu Kota Ottoman Pemikat Wisatawan",
+      "description": "EDIRNE — Kota Edirne di barat laut Turki menyimpan jejak panjang kejayaan Kesultanan Ottoman. Bekas ibu kota kekaisaran tersebut menawarkan perpaduan warisan arsitektur Islam, pasar tradisional, jembatan bersejarah, hingga...",
+      "originalTitle": "Edirne, Jejak Kejayaan Ibu Kota Ottoman Pemikat Wisatawan",
+      "originalDescription": "EDIRNE — Kota Edirne di barat laut Turki menyimpan jejak panjang kejayaan Kesultanan Ottoman. Bekas ibu kota kekaisaran tersebut menawarkan perpaduan warisan arsitektur Islam, pasar tradisional, jembatan bersejarah, hingga...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/foto-udara-menujukkan-wilayah-benteng-edirnekapi-yang-sepi-dari_200519142329-385.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T06:47:52+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpps7s483/edirne-jejak-kejayaan-ibu-kota-ottoman-pemikat-wisatawan"
+    },
+    {
+      "id": "e894776fbbd7fd1c",
+      "title": "Peserta aktif Mobile JKN bisa dapat poin untuk bayar listrik-air",
+      "description": "BPJS Kesehatan meluncurkan inovasi Loyalty Program Cemerlang (LPC) untuk kemudahan layanan, termasuk salah satunya ...",
+      "originalTitle": "Peserta aktif Mobile JKN bisa dapat poin untuk bayar listrik-air",
+      "originalDescription": "BPJS Kesehatan meluncurkan inovasi Loyalty Program Cemerlang (LPC) untuk kemudahan layanan, termasuk salah satunya ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/418941.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T06:45:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5906287/peserta-aktif-mobile-jkn-bisa-dapat-poin-untuk-bayar-listrik-air"
+    },
+    {
+      "id": "f849e91c84391819",
+      "title": "Aktivitas Nonmigas Arab Saudi Tumbuh 2,8 Persen pada Kuartal III 2026",
+      "description": "Data Otoritas Statistik Arab Saudi menunjukkan aktivitas nonmigas tumbuh 2,8 persen secara tahunan pada kuartal ketiga 2026.",
+      "originalTitle": "Aktivitas Nonmigas Arab Saudi Tumbuh 2,8 Persen pada Kuartal III 2026",
+      "originalDescription": "Data Otoritas Statistik Arab Saudi menunjukkan aktivitas nonmigas tumbuh 2,8 persen secara tahunan pada kuartal ketiga 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796710843171-0wjNhnb-.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T06:44:47+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/kx5a3lpkz"
+    },
+    {
+      "id": "0388e89015d92032",
+      "title": "California menjatuhkan hukuman penjara 34 tahun hingga seumur hidup kepada penyulut kebakaran Park Fire.",
+      "description": "Hakim menjatuhkan salah satu hukuman terberat dalam kasus pembakaran hutan liar di negara bagian berdasarkan undang-undang tiga kali pelanggaran.",
+      "originalTitle": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "originalDescription": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b177c2ad716f-1796701226.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T06:38:08+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison"
+    },
+    {
+      "id": "fd99f4332a7305f0",
+      "title": "AirPods Isi Cincin Raib di Ciputat, Pria Ini Minta Bantuan ke 110 Polri",
+      "description": "Seorang pria kehilangan AirPods berisi cincin nikah di kawasan Ciputat, Tangsel, Banten. Dia meminta bantuan polisi lewat call center Polri 110.",
+      "originalTitle": "AirPods Isi Cincin Raib di Ciputat, Pria Ini Minta Bantuan ke 110 Polri",
+      "originalDescription": "Seorang pria kehilangan AirPods berisi cincin nikah di kawasan Ciputat, Tangsel, Banten. Dia meminta bantuan polisi lewat call center Polri 110.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/seorang-pria-kehilangan-airpods-berisi-cincin-nikah-di-kawasan-ciputat-tangsel-banten-dia-meminta-bantuan-polisi-lewat-call-ce-1796711535488_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T06:33:32+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788462/airpods-isi-cincin-raib-di-ciputat-pria-ini-minta-bantuan-ke-110-polri"
+    },
     {
       "id": "e5f703731dba40b8",
       "title": "Jangan Biarkan Amarah Merusak Hubungan dengan Sesama",
@@ -388,6 +664,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5906087/mentan-salurkan-beras-5-ton-bagi-korban-kerusuhan-di-wamena-jayawijaya"
     },
     {
+      "id": "734c20f5497e0caf",
+      "title": "DPR Resmi Umumkan Pembentukan Tim Pengawas Haji 2027",
+      "description": "DPR membentuk Tim Pengawas Pelaksanaan Haji 2027, diumumkan dalam rapat paripurna. Jemaah haji Indonesia dijadwalkan berangkat mulai 11 April 2027.",
+      "originalTitle": "DPR Resmi Umumkan Pembentukan Tim Pengawas Haji 2027",
+      "originalDescription": "DPR membentuk Tim Pengawas Pelaksanaan Haji 2027, diumumkan dalam rapat paripurna. Jemaah haji Indonesia dijadwalkan berangkat mulai 11 April 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/rapat-paripurna-dpr-1796701277708_169.jpeg?w=360&q=90",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T04:41:33+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788244/dpr-resmi-umumkan-pembentukan-tim-pengawas-haji-2027"
+    },
+    {
       "id": "da6d9bf17f5d341b",
       "title": "Mengenal Rajab Bulan Kesunyian Bangsa Arab",
       "description": "Mengenal Rajab, bulan yang dimuliakan bangsa Arab sejak masa jahiliah dan menjadi salah satu dari empat bulan suci dalam Islam.",
@@ -512,6 +813,56 @@
       "region": "",
       "publishedAt": "2026-12-08T04:27:47+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5905899/bank-dunia-sebut-sistem-pangan-berpotensi-jadi-mesin-pertumbuhan-ri"
+    },
+    {
+      "id": "241d014eb494b05b",
+      "title": "Polisi Mediasi Kasus Pungli di CFD Bogor, Korban dan Pelaku Sepakat Damai",
+      "description": "Keduanya dimediasi pada Senin (7/12) malam di kantor polisi. Pihak-pihak yang terlibat adalah R, yang diduga melakukan pungli, dan F, yang merekam kejadian.",
+      "originalTitle": "Polisi Mediasi Kasus Pungli di CFD Bogor, Korban dan Pelaku Sepakat Damai",
+      "originalDescription": "Keduanya dimediasi pada Senin (7/12) malam di kantor polisi. Pihak-pihak yang terlibat adalah R, yang diduga melakukan pungli, dan F, yang merekam kejadian.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/polisi-mediasi-kasus-pungli-di-cfd-bogor-dokistimewa-1796703063750_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T04:15:24+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788194/polisi-mediasi-kasus-pungli-di-cfd-bogor-korban-dan-pelaku-sepakat-damai"
+    },
+    {
+      "id": "4a387d87dd1bf2dc",
+      "title": "Polisi Berikan Trauma Healing kepada Anak-anak Korban Kerusuhan di Wamena",
+      "description": "Polda Papua memfasilitasi pemulihan trauma atau kondisi psikologis dan emosi kepada anak-anak korban kerusuhan Wamena, Kabupaten Jayawijaya, Papua Pegunungan.",
+      "originalTitle": "Polisi Berikan Trauma Healing kepada Anak-anak Korban Kerusuhan di Wamena",
+      "originalDescription": "Polda Papua memfasilitasi pemulihan trauma atau kondisi psikologis dan emosi kepada anak-anak korban kerusuhan Wamena, Kabupaten Jayawijaya, Papua Pegunungan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/antarayudhi-efendi-1796702269721_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T03:58:07+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8788150/polisi-berikan-trauma-healing-kepada-anak-anak-korban-kerusuhan-di-wamena"
     },
     {
       "id": "28df46bf8989ee71",
