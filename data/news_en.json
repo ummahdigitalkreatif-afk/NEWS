@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T15:24:13.253843+00:00",
+  "lastUpdated": "2026-12-08T17:26:00.668521+00:00",
   "total": 500,
-  "newArticles": 241,
+  "newArticles": 239,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 20,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 26,
+      "raw": 30,
       "accepted": 0,
-      "filtered": 26,
-      "filteredFootball": 0,
-      "translated": 26,
+      "filtered": 30,
+      "filteredFootball": 1,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 2,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 12,
-      "filtered": 88,
+      "accepted": 10,
+      "filtered": 90,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 19,
-      "filtered": 31,
+      "accepted": 16,
+      "filtered": 34,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 30,
-      "filtered": 20,
-      "filteredFootball": 3,
+      "accepted": 31,
+      "filtered": 19,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x768512109c70>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 3,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,417 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 321,
+    "translatedArticles": 328,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2545
+    "cacheEntries": 2633
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "e0c72cf315835219",
+      "title": "The Constitutional Court urges victim-friendly justice for severe and systemic human rights violations to become the standard in Indonesia",
+      "description": "Deputy Chair of the Judicial Commission (KY) Desmihardi urged the establishment of a victim-friendly judiciary for sexual violence crimes to become ...",
+      "originalTitle": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
+      "originalDescription": "Wakil Ketua Komisi Yudisial (KY) Desmihardi mendorong peradilan ramah korban tindak pidana kekerasan seksual menjadi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1000014277.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T17:16:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5908411/ky-dorong-peradilan-ramah-korban-tpks-jadi-standar-baku-di-indonesia"
+    },
+    {
+      "id": "3de895290bfa09c5",
+      "title": "Tawakkalna App Launches 42 New Digital Services in November",
+      "description": "The Tawakkalna app added 42 new digital services in November 2026, the result of a collaboration between 17 government and private sector entities in Saudi Arabia.",
+      "originalTitle": "Aplikasi Tawakkalna Luncurkan 42 Layanan Digital Baru pada November",
+      "originalDescription": "Aplikasi Tawakkalna menambah 42 layanan digital baru pada November 2026, hasil kolaborasi 17 lembaga pemerintah dan swasta di Arab Saudi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796750095220-oYJslr1Y.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T17:15:39+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l6cbz2o88"
+    },
+    {
+      "id": "b147f745388ec239",
+      "title": "Civil Defense Announces That the Danger in Jazan Has Passed Following the Emergency Alert",
+      "description": "The Saudi Arabian Civil Defense announced that the alert status in Jazan has ended and urged residents to continue complying with safety guidelines.",
+      "originalTitle": "Pertahanan Sipil Nyatakan Bahaya di Jazan Telah Berlalu Usai Peringatan Darurat",
+      "originalDescription": "Pertahanan Sipil Arab Saudi menyatakan status waspada di Jazan telah berakhir dan meminta warga tetap mematuhi imbauan keselamatan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796748876774-HWY-YedO.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T17:07:12+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7lzjrxbdp"
+    },
+    {
+      "id": "d91f98f5405e8277",
+      "title": "The government urges the National Human Rights Commission to immediately provide data on victims of human rights violations.",
+      "description": "ANTARA - The government is accelerating the resolution of the rights of victims of past human rights abuses. Coordinating Minister for Legal, Human Rights, Immigration, and Corrections Yusril Ihza ...",
+      "originalTitle": "Pemerintah minta Komnas HAM segera beri data korban pelanggaran HAM",
+      "originalDescription": "ANTARA - Pemerintah mempercepat penuntasan hak korban kejahatan kemanusiaan masa lalu. Menko Kumham Imipas Yusril Ihza ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-08-233420.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:51:14+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5908327/pemerintah-minta-komnas-ham-segera-beri-data-korban-pelanggaran-ham"
+    },
+    {
+      "id": "dc3509a3c996ac9d",
+      "title": "The Future of 5,000 Saudi Employees in Doubt After Social Saudization Program Is Abolished",
+      "description": "The abolition of the investment-based Saudization program raises questions about the fate of more than 5,000 Saudi employees and its impact on the non-profit sector.",
+      "originalTitle": "Masa Depan 5.000 Pegawai Saudi Dipertanyakan Usai Program Saudisasi Sosial Dihapus",
+      "originalDescription": "Penghapusan program saudisasi berbasis investasi sosial menimbulkan pertanyaan tentang nasib lebih dari 5.000 pegawai Saudi dan dampaknya bagi sektor nirlaba.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796748489717-u8aSrgVF.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:49:24+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/npqj1s8cm"
+    },
+    {
+      "id": "3c590fde77a82bb2",
+      "title": "KPK responds to Yaqut's statement regarding Jokowi's directive on the Hajj quota",
+      "description": "ANTARA - The Corruption Eradication Commission (KPK) responded to statements by former Minister of Religious Affairs Yaqut Cholil Qoumas, who revealed the existence of ...",
+      "originalTitle": "KPK respons pernyataan Yaqut soal arahan Jokowi terkait kuota haji",
+      "originalDescription": "ANTARA - KPK memberikan respons terkait pernyataan mantan Menteri Agama Yaqut Cholil Qoumas yang mengungkapkan adanya ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-08-224643.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:31:17+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5908203/kpk-respons-pernyataan-yaqut-soal-arahan-jokowi-terkait-kuota-haji"
+    },
+    {
+      "id": "4d5fb74b178a741f",
+      "title": "Saudi Arabia, UK agree to strengthen Gaza aid efforts",
+      "description": "RIYADH — Saudi Arabia, represented by the King Salman Humanitarian Aid and Relief Center (KSrelief), and the United Kingdom's Foreign, Commonwealth and Development Office have signed a joint statement to enhance Saudi-UK cooperation in support of the humanitarian response in the Gaza Strip. The signing took place on the sidelines of the fourth Saudi-UK Strategic Dialogue on International Development and Humanitarian Assistance, held at KSrelief headquarters in Riyadh on Tuesday. The statement was signed by Advisor to the Royal Court and Supervisor General of KSrelief Dr. Abdullah Al Rabeeah and UK Minister of State for International Development and Africa Kirsty McNeill, in the presence of British Ambassador to Saudi Arabia Stephen Hitchen. The joint statement aims to strengthen cooperation to ensure the immediate, rapid, safe, and unimpeded delivery of humanitarian aid throughout the Gaza Strip, support early recovery efforts, facilitate coordination and the exchange of expertise and lessons learned, and engage with international partners and experts to explore further opportunities for practical collaboration to address urgent humanitarian needs, including preparations for the 2026–2027 winter season. This step comes within the framework of the relief and humanitarian projects and programs provided by Saudi Arabia through its humanitarian arm, KSrelief, to assist those in need and affected by crises worldwide.Speaking at the fourth Saudi-UK Strategic Dialogue on International Development and Humanitarian Assistance, Kirsty McNeill highlighted the importance of the growing partnership with the KSrelief. She noted that cooperation has progressed from dialogue to close joint action in several countries and regions, including Yemen and Bangladesh, and increasingly in the Gaza Strip. McNeill said the partnership involves implementing joint programs, strengthening technical cooperation, and exchanging expertise and lessons learned. These efforts help unify humanitarian",
+      "originalTitle": "Saudi Arabia, UK agree to strengthen Gaza aid efforts",
+      "originalDescription": "RIYADH — Saudi Arabia, represented by the King Salman Humanitarian Aid and Relief Center (KSrelief), and the United Kingdom's Foreign, Commonwealth and Development Office have signed a joint statement to enhance Saudi-UK cooperation in support of the humanitarian response in the Gaza Strip. The signing took place on the sidelines of the fourth Saudi-UK Strategic Dialogue on International Development and Humanitarian Assistance, held at KSrelief headquarters in Riyadh on Tuesday. The statement was signed by Advisor to the Royal Court and Supervisor General of KSrelief Dr. Abdullah Al Rabeeah and UK Minister of State for International Development and Africa Kirsty McNeill, in the presence of British Ambassador to Saudi Arabia Stephen Hitchen. The joint statement aims to strengthen cooperation to ensure the immediate, rapid, safe, and unimpeded delivery of humanitarian aid throughout the Gaza Strip, support early recovery efforts, facilitate coordination and the exchange of expertise and lessons learned, and engage with international partners and experts to explore further opportunities for practical collaboration to address urgent humanitarian needs, including preparations for the 2026–2027 winter season. This step comes within the framework of the relief and humanitarian projects and programs provided by Saudi Arabia through its humanitarian arm, KSrelief, to assist those in need and affected by crises worldwide.Speaking at the fourth Saudi-UK Strategic Dialogue on International Development and Humanitarian Assistance, Kirsty McNeill highlighted the importance of the growing partnership with the KSrelief. She noted that cooperation has progressed from dialogue to close joint action in several countries and regions, including Yemen and Bangladesh, and increasingly in the Gaza Strip. McNeill said the partnership involves implementing joint programs, strengthening technical cooperation, and exchanging expertise and lessons learned. These efforts help unify humanitarian ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806340.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Palestine"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:23:50+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666814/saudi-arabia/saudi-arabia-uk-agree-to-strengthen-gaza-aid-efforts"
+    },
+    {
+      "id": "a04605e9471eedd1",
+      "title": "UK Minister Affirms Strengthening of Cooperation with KSrelief",
+      "description": "UK Minister for International Development, Kirsty McNeill, emphasized the strengthening of cooperation with KSrelief, particularly in Yemen, Bangladesh, and Gaza.",
+      "originalTitle": "Menteri Inggris Tegaskan Penguatan Kerja Sama dengan KSrelief",
+      "originalDescription": "Menteri Inggris untuk Pembangunan Internasional, Kirsty McNeill, menegaskan peningkatan kerja sama dengan KSrelief, khususnya di Yaman, Bangladesh, dan Gaza.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796743025229-0r4yHj_g.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:17:38+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7ob62ndz8"
+    },
+    {
+      "id": "0dd45c48557078aa",
+      "title": "Saudi Arabia strongly condemns Iranian attack on Qatari tanker",
+      "description": "RIYADH — The Ministry of Foreign Affairs expressed Saudi Arabia’s strong condemnation and denunciation of the targeting of a tanker belonging to Qatar Gas Transport Company Limited (Nakilat). Saudi Arabia considered the attack a hostile act, a violation of international law and the United Nations Charter, and a threat to maritime security, freedom of international trade, and the stability of global energy supplies. The Kingdom reaffirmed its categorical rejection of Iran’s continued attacks against brotherly countries. Saudi Arabia reiterated its demand that Iran cease all such attacks, respect international law and the principles of good neighborliness, and allow diplomatic efforts to achieve peace and resolve the crisis through negotiations, thereby safeguarding the security and stability of the region and its peoples.",
+      "originalTitle": "Saudi Arabia strongly condemns Iranian attack on Qatari tanker",
+      "originalDescription": "RIYADH — The Ministry of Foreign Affairs expressed Saudi Arabia’s strong condemnation and denunciation of the targeting of a tanker belonging to Qatar Gas Transport Company Limited (Nakilat). Saudi Arabia considered the attack a hostile act, a violation of international law and the United Nations Charter, and a threat to maritime security, freedom of international trade, and the stability of global energy supplies. The Kingdom reaffirmed its categorical rejection of Iran’s continued attacks against brotherly countries. Saudi Arabia reiterated its demand that Iran cease all such attacks, respect international law and the principles of good neighborliness, and allow diplomatic efforts to achieve peace and resolve the crisis through negotiations, thereby safeguarding the security and stability of the region and its peoples.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806330.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:07:07+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666813/saudi-arabia/saudi-arabia-strongly-condemns-iranian-attack-on-qatari-tanker"
+    },
+    {
+      "id": "102f66fb96716ec5",
+      "title": "Saudi women’s basketball team clinches historic gold in Kuwait, qualifies for Asia Cup",
+      "description": "KUWAIT — Saudi Arabia’s women’s national basketball team made history on December 5, clinching gold at the inaugural Gulf Women’s Basketball Championship in Kuwait and securing qualification for the 2027 FIBA Women’s Asia Cup Division B. The Saudi team finished the tournament unbeaten, defeating Qatar 72–41 before overcoming hosts Kuwait 59–40 to claim the championship title.Saudi team captain Kawthar Khayyat delivered a standout performance against Kuwait, recording 18 points and 18 rebounds. The historic victory marks a milestone for Saudi women’s basketball, with the national team securing a place in the upcoming continental competition.",
+      "originalTitle": "Saudi women’s basketball team clinches historic gold in Kuwait, qualifies for Asia Cup",
+      "originalDescription": "KUWAIT — Saudi Arabia’s women’s national basketball team made history on December 5, clinching gold at the inaugural Gulf Women’s Basketball Championship in Kuwait and securing qualification for the 2027 FIBA Women’s Asia Cup Division B. The Saudi team finished the tournament unbeaten, defeating Qatar 72–41 before overcoming hosts Kuwait 59–40 to claim the championship title.Saudi team captain Kawthar Khayyat delivered a standout performance against Kuwait, recording 18 points and 18 rebounds. The historic victory marks a milestone for Saudi women’s basketball, with the national team securing a place in the upcoming continental competition.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806329.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:05:39+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666812/saudi-arabia/saudi-womens-basketball-team-clinches-historic-gold-in-kuwait-qualifies-for-asia-cup"
+    },
+    {
+      "id": "daa6fd06cab9bcb6",
+      "title": "AOC forgoes 2028 presidential bid in order to succeed Chuck Schumer as senator",
+      "description": "AOC forgoes 2028 presidential bid in order to succeed Chuck Schumer as senator Alexandria Ocasio-Cortez announced on Tuesday that she would run to succeed Chuck Schumer as a New York senator in 2028. The announcement means that the progressive Democrat representative, known as AOC, will not make a bid to become president. “Today I am declaring my intention to run for the United States Senate in 2028,” Ocasio-Cortez said in a video on social media. “I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted.” The announcement comes two days after Schumer, a lifelong supporter of Israel, revealed that he would not seek re-election in 2028, leaving an open Senate seat in New York for the first time since 2000, when Hillary Clinton was elected.",
+      "originalTitle": "AOC forgoes 2028 presidential bid in order to succeed Chuck Schumer as senator",
+      "originalDescription": "AOC forgoes 2028 presidential bid in order to succeed Chuck Schumer as senator Alexandria Ocasio-Cortez announced on Tuesday that she would run to succeed Chuck Schumer as a New York senator in 2028. The announcement means that the progressive Democrat representative, known as AOC, will not make a bid to become president. “Today I am declaring my intention to run for the United States Senate in 2028,” Ocasio-Cortez said in a video on social media. “I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted.” The announcement comes two days after Schumer, a lifelong supporter of Israel, revealed that he would not seek re-election in 2028, leaving an open Senate seat in New York for the first time since 2000, when Hillary Clinton was elected.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T16:03:48+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/aoc-forgoes-2028-presidential-bid-order-succeed-chuck-schumer-senator"
+    },
+    {
+      "id": "559e76624311b65e",
+      "title": "Saudi Arabia Discovers World’s Oldest Evidence of Incense Use in Hail",
+      "description": "The Saudi Arabian Heritage Authority announced the discovery of the world’s oldest archaeological evidence of incense use at Mount Dhahiyah in Hail, dating back approximately 6,700 years.",
+      "originalTitle": "Arab Saudi Temukan Bukti Tertua Penggunaan Dupa di Dunia di Hail",
+      "originalDescription": "Otoritas Warisan Arab Saudi mengumumkan penemuan bukti arkeologis tertua penggunaan dupa di dunia di Gunung Dhahiyah, Hail, berusia sekitar 6.700 tahun.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796743360028-tODyFa7d.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T16:01:37+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/73e1bmx20"
+    },
+    {
+      "id": "480177f836322a8d",
+      "title": "Saudi Arabia Condemns Attack on Qatari Gas Tanker",
+      "description": "The Saudi Arabian Ministry of Foreign Affairs strongly condemned the attack on a tanker owned by Qatar Gas Transport Company (Nakilat).",
+      "originalTitle": "Arab Saudi Kecam Serangan terhadap Kapal Tanker Gas Milik Qatar",
+      "originalDescription": "Kementerian Luar Negeri Arab Saudi mengecam keras serangan terhadap kapal tanker milik Qatar Gas Transport Company (Nakilat).",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796743587457-lH_XzeOY.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T15:51:28+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sge1dwyix"
+    },
+    {
+      "id": "8af8af4e1366c77f",
+      "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+      "description": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+      "originalTitle": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+      "originalDescription": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T15:39:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide"
+    },
+    {
+      "id": "25ab0c4711492831",
+      "title": "37-year-old man dies after stabbing on Bronx subway",
+      "description": "A 37-year-old man was fatally stabbed at a train station in New York on Friday",
+      "originalTitle": "37-year-old man dies after stabbing on Bronx subway",
+      "originalDescription": "A 37-year-old man was fatally stabbed at a train station in New York on Friday",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796744014.jpg?resize=1711%2C1080&quality=80",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T15:38:22+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway"
+    },
+    {
+      "id": "0ea0afbd84ffcf2c",
+      "title": "Jake Tapper pitches 'Muhammad-care' to Abdul el-Sayed",
+      "description": "Jake Tapper pitches 'Muhammad-care' to Abdul el-Sayed In an interview with senator-elect Abdul el-Sayed, CNN's Jake Tapper suggested that the Muslim politician could call his affordable healthcare plan \"Muhammad-care\". Speaking about whether Sayed would meet with US President Donald Trump to discuss a \"Medicare for all\" proposal that the Democrat has pitched as \"Trumpcare\", the Egyptian-American said, \"I don't quite care what it's called, I care that it operates for you in your life and that people can rest assured that they're going to get healthcare when they need it.\" \"Maybe Muhammad-care,\" Tapper replies. \"But now, let me move on though,\" the CNN anchor quickly adds. El-Sayed: \"I don't care what it's called, I care that people get healthcare when they need it.\" Tapper: \"Maybe 'Muhammad Care'?\" pic.twitter.com/EUnWk0AFLN — gato fumante (@KweenInYellow) December 8, 2026",
+      "originalTitle": "Jake Tapper pitches 'Muhammad-care' to Abdul el-Sayed",
+      "originalDescription": "Jake Tapper pitches 'Muhammad-care' to Abdul el-Sayed In an interview with senator-elect Abdul el-Sayed, CNN's Jake Tapper suggested that the Muslim politician could call his affordable healthcare plan \"Muhammad-care\". Speaking about whether Sayed would meet with US President Donald Trump to discuss a \"Medicare for all\" proposal that the Democrat has pitched as \"Trumpcare\", the Egyptian-American said, \"I don't quite care what it's called, I care that it operates for you in your life and that people can rest assured that they're going to get healthcare when they need it.\" \"Maybe Muhammad-care,\" Tapper replies. \"But now, let me move on though,\" the CNN anchor quickly adds. El-Sayed: \"I don't care what it's called, I care that people get healthcare when they need it.\" Tapper: \"Maybe 'Muhammad Care'?\" pic.twitter.com/EUnWk0AFLN — gato fumante (@KweenInYellow) December 8, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T15:37:01+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/jake-tapper-pitches-muhammad-care-abdul-el-sayed"
+    },
     {
       "id": "67c1b668c2428efa",
       "title": "10 Real Estate Offices in Riyadh Shut Down for Operating Without a License",
@@ -361,6 +762,31 @@
       "region": "",
       "publishedAt": "2026-12-08T14:56:26+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8789320/ruu-perlindungan-anak-jadi-usul-inisiatif-dpr-pdip-soroti-bahaya-child-grooming"
+    },
+    {
+      "id": "62fe1ffa0739bc33",
+      "title": "Al-Baha Airport to debut distinctive Sarawat Mountains architectural design",
+      "description": "AL-BAHA — The Saudi Architecture Steering Committee has approved applying the “Sarawat Mountains Architecture” guidelines to the development of King Saud bin Abdulaziz International Airport in Al-Baha region, making it the first aviation hub to adopt the style. The milestone reflects joint efforts by Cluster2 Airports Company and the Strategic Office for Developing Al-Baha Region. The project builds on the support and follow-up of Emir of Al-Baha Region and Chairman of the Office’s Supervisory Committee Prince Dr. Hussam bin Saud to advance development initiatives, accommodate growing air traffic, boost tourism and economic growth, and strengthen Al-Baha’s position as a destination for visitors. The design reflects the region’s mountainous environment and rich heritage, drawing inspiration from the gateways of its traditional urban fabric. The Al-Baha Design Studio helped align the project with local heritage while integrating traditional architecture with modern design requirements. The airport will accommodate approximately 1.6 million passengers annually. It will feature three main floors, 11 gates, 20 check-in counters, four baggage claim belts, electronic check-in gates, and more than 500 parking spaces. Officials highlighted the project’s role in preserving architectural identity, improving operational efficiency, developing airport infrastructure, and enhancing passenger experience through advanced technical standards and facilities.",
+      "originalTitle": "Al-Baha Airport to debut distinctive Sarawat Mountains architectural design",
+      "originalDescription": "AL-BAHA — The Saudi Architecture Steering Committee has approved applying the “Sarawat Mountains Architecture” guidelines to the development of King Saud bin Abdulaziz International Airport in Al-Baha region, making it the first aviation hub to adopt the style. The milestone reflects joint efforts by Cluster2 Airports Company and the Strategic Office for Developing Al-Baha Region. The project builds on the support and follow-up of Emir of Al-Baha Region and Chairman of the Office’s Supervisory Committee Prince Dr. Hussam bin Saud to advance development initiatives, accommodate growing air traffic, boost tourism and economic growth, and strengthen Al-Baha’s position as a destination for visitors. The design reflects the region’s mountainous environment and rich heritage, drawing inspiration from the gateways of its traditional urban fabric. The Al-Baha Design Studio helped align the project with local heritage while integrating traditional architecture with modern design requirements. The airport will accommodate approximately 1.6 million passengers annually. It will feature three main floors, 11 gates, 20 check-in counters, four baggage claim belts, electronic check-in gates, and more than 500 parking spaces. Officials highlighted the project’s role in preserving architectural identity, improving operational efficiency, developing airport infrastructure, and enhancing passenger experience through advanced technical standards and facilities.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806265.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T14:53:42+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666811/saudi-arabia/al-baha-airport-to-debut-distinctive-sarawat-mountains-architectural-design"
     },
     {
       "id": "d0d1d087b7051cf8",
@@ -689,6 +1115,31 @@
       "originalUrl": "https://khazanah.republika.co.id/berita/tpqc23430/sinergi-foundation-salurkan-air-bersih-untuk-gaza-dari-amanah-donasi-acara-from-history-to-solidari"
     },
     {
+      "id": "22614877f3afb222",
+      "title": "Losses Exceeding IDR 7.5 Billion: 250 Umrah Pilgrims in Cirebon Fail to Depart",
+      "description": "250 prospective Umrah pilgrims in Cirebon failed to depart, suffering losses exceeding IDR 7.5 billion. The Minister of Religious Affairs called on mass organizations to be selective in choosing travel partners.",
+      "originalTitle": "Rugi Lebih dari Rp7,5 Miliar, 250 Calon Jamaah Umrah di Cirebon Gagal Berangkat",
+      "originalDescription": "250 calon jamaah umrah di Cirebon gagal berangkat dengan kerugian lebih dari Rp7,5 miliar. Menhaj menyerukan ormas selektif memilih mitra travel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-irfan-di-cirebon_1796742266.webp",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T13:30:00+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/rugi-lebih-dari-rp7-5-miliar-250-calon-jamaah-umrah-di-cirebon-gagal-berangkat-AtZFo"
+    },
+    {
       "id": "083f855065e11c45",
       "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
       "description": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art.",
@@ -837,31 +1288,6 @@
       "region": "",
       "publishedAt": "2026-12-08T13:01:45+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/most-germans-reject-treating-israels-security-reason-state-poll-finds"
-    },
-    {
-      "id": "4562ede5db803e90",
-      "title": "KPK responds to Yaqut's defense regarding Jokowi's directive on the Hajj quota",
-      "description": "The Corruption Eradication Commission responded to the defense by Minister of Religion for the 2020–2024 period, Yaqut Cholil Qoumas, regarding ...",
-      "originalTitle": "KPK tanggapi pembelaan Yaqut soal arahan Jokowi terkait kuota haji",
-      "originalDescription": "Komisi Pemberantasan Korupsi menanggapi pembelaan Menteri Agama periode 2020–2024 Yaqut Cholil Qoumas mengenai ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/IMG_0906.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:57:35+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907703/kpk-tanggapi-pembelaan-yaqut-soal-arahan-jokowi-terkait-kuota-haji"
     },
     {
       "id": "f257d2511b1e88b6",
@@ -1065,15 +1491,15 @@
     },
     {
       "id": "ed47652508e97baa",
-      "title": "4 injured in Houthi drone attack on Khamis Mushait gas station",
-      "description": "RIYADH — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait, in the southern Asir region, on Tuesday, said Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen.“A private gas station in Khamis Mushait was targeted by a drone launched by the terrorist Houthi militia, resulting in four injuries, according to preliminary assessments,” he said, adding that the relevant authorities had rushed to the scene and responded to the incident.Meanwhile, Al-Maliki said that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
-      "originalTitle": "4 injured in Houthi drone attack on Khamis Mushait gas station",
-      "originalDescription": "RIYADH — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait, in the southern Asir region, on Tuesday, said Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen.“A private gas station in Khamis Mushait was targeted by a drone launched by the terrorist Houthi militia, resulting in four injuries, according to preliminary assessments,” he said, adding that the relevant authorities had rushed to the scene and responded to the incident.Meanwhile, Al-Maliki said that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
+      "title": "Khamis Mushait gas station attack sparks fire, injures 4 workers",
+      "description": "KHAMIS MUSHAIT — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait in the southern Asir region, on Tuesday. According to an official source at the Ministry of Energy, a private gas station in Khamis Mushait came under attack on Tuesday, triggering a fire that was subsequently brought under control. Some operations were temporarily suspended as a precautionary measure, while services continued without interruption.The source said that four workers sustained injuries, ranging from critical to moderate in the attack. They are receiving the necessary medical care, the source said while wishing for their speedy recovery.The source further noted that the relevant authorities are continuing their efforts to assess the damage and take all necessary measures to safeguard workers and facilities, as well as facilitate the resumption of suspended operations.Earlier on the day, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, disclosed about the Houthi drone attack on the gas station. He also stated that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
+      "originalTitle": "Khamis Mushait gas station attack sparks fire, injures 4 workers",
+      "originalDescription": "KHAMIS MUSHAIT — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait in the southern Asir region, on Tuesday. According to an official source at the Ministry of Energy, a private gas station in Khamis Mushait came under attack on Tuesday, triggering a fire that was subsequently brought under control. Some operations were temporarily suspended as a precautionary measure, while services continued without interruption.The source said that four workers sustained injuries, ranging from critical to moderate in the attack. They are receiving the necessary medical care, the source said while wishing for their speedy recovery.The source further noted that the relevant authorities are continuing their efforts to assess the damage and take all necessary measures to safeguard workers and facilities, as well as facilitate the resumption of suspended operations.Earlier on the day, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, disclosed about the Houthi drone attack on the gas station. He also stated that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806151.webp",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806309.webp",
       "category": "Saudi Arabia",
       "tags": [
         "Saudi Arabia"
@@ -1941,31 +2367,6 @@
       "region": "",
       "publishedAt": "2026-12-08T09:46:00+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8788858/195-jemaah-di-cirebon-gagal-umrah-usai-uang-rp-6-m-ditilap-bos-travel"
-    },
-    {
-      "id": "c961f1665eebf32d",
-      "title": "Discovery of the Oldest Evidence of Incense Use, Dating Back 6,700 Years, in Hail",
-      "description": "The Saudi Arabian Heritage Authority discovered evidence of the use of aromatic substances and incense at Jabal Dhahia in Hail, dating back more than 6,700 years.",
-      "originalTitle": "Penemuan Bukti Penggunaan Dupa Tertua Berusia 6.700 Tahun di Hail",
-      "originalDescription": "Otoritas Warisan Arab Saudi menemukan bukti penggunaan bahan aromatik dan dupa tertua di Jabal Dhahia, Hail, yang berusia lebih dari 6.700 tahun.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796721725754--DPH9NrK.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T09:38:35+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/88ldq16vi"
     },
     {
       "id": "0930b5398e9c6c63",
@@ -12417,414 +12818,6 @@
       "region": "",
       "publishedAt": "2026-12-04T06:59:01+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666729/saudi-arabia/second-persian-onager-foal-born-at-saudi-reserve-ceo-says"
-    },
-    {
-      "id": "aaa527e36c570f87",
-      "title": "Justice Ministry takes action against lawyers over professional misconduct on social media",
-      "description": "RIYADH — The Ministry of Justice has identified violations of the Law of Legal Practice and the rules of professional conduct for lawyers on social media platforms.The ministry said on Thursday a licensed lawyer had published misleading information regarding marital rights and obligations, contradicting the rights guaranteed to women under Saudi laws and violating the lawyer’s professional duties.The ministry also detected a case involving a non-Saudi legal consultant impersonating a lawyer, offering paid legal consultations and engaging in activities to recruit lawyers of a particular nationality, with the facilitation of his employing lawyer, in violation of the Law of Legal Practice.The first lawyer has been summoned for questioning, while the legal consultant has been referred to the Public Prosecution and his employing lawyer has been referred for investigation to complete the necessary legal procedures.The ministry called on all lawyers to comply with the laws, regulations and rules governing the legal profession.It stressed that it would not hesitate to take legal action against any violations to safeguard the rights of beneficiaries and uphold the integrity and standing of the legal profession.",
-      "originalTitle": "Justice Ministry takes action against lawyers over professional misconduct on social media",
-      "originalDescription": "RIYADH — The Ministry of Justice has identified violations of the Law of Legal Practice and the rules of professional conduct for lawyers on social media platforms.The ministry said on Thursday a licensed lawyer had published misleading information regarding marital rights and obligations, contradicting the rights guaranteed to women under Saudi laws and violating the lawyer’s professional duties.The ministry also detected a case involving a non-Saudi legal consultant impersonating a lawyer, offering paid legal consultations and engaging in activities to recruit lawyers of a particular nationality, with the facilitation of his employing lawyer, in violation of the Law of Legal Practice.The first lawyer has been summoned for questioning, while the legal consultant has been referred to the Public Prosecution and his employing lawyer has been referred for investigation to complete the necessary legal procedures.The ministry called on all lawyers to comply with the laws, regulations and rules governing the legal profession.It stressed that it would not hesitate to take legal action against any violations to safeguard the rights of beneficiaries and uphold the integrity and standing of the legal profession.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/04/2803922.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-04T01:22:16+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666725/saudi-arabia/saudi-justice-ministry-takes-action-over-lawyers-misconduct-on-social-media"
-    },
-    {
-      "id": "7b8f1241230ce809",
-      "title": "Abdullah Kamel calls for Saudi-Indonesian partnership to tap $2.4 trillion global halal market",
-      "description": "BALI — Chairman of the Federation of Saudi Chambers Sheikh Abdullah Saleh Kamel called for strengthening economic cooperation between Saudi Arabia and Indonesia and capitalizing on opportunities in the global halal market, estimated at $2.4 trillion, through cooperation in halal certification, joint production and manufacturing.Speaking alongside Saudi Minister of Investment Fahad Al-Saif during a panel discussion at the New Asia Forum on the Indonesian island of Bali, Kamel emphasized the importance of empowering the private sector to lead economic and investment partnerships between Gulf and Asian countries.He noted that the private sector had historically been at the forefront of building commercial ties with Asia, citing the centuries-old journeys of Arab merchants from the Gulf region to Asian islands.Today, he said, the private sector is returning to Asia with a renewed spirit of partnership.Kamel stressed that governments should focus on establishing policies, legislation and procedures that enable businesses to operate, emphasizing that sovereign wealth funds should support and empower the private sector rather than compete with it.He pointed out that Indonesia represents Saudi Arabia’s largest market in the Hajj and Umrah sector, while the halal market provides another economic link between the two countries.The halal economy, he noted, extends beyond food and beverages to encompass tourism, finance, cosmetics and other industries.Kamel underscored the importance of approaching the halal market from an economic perspective, with a focus on capturing market share.He said cooperation between Saudi Arabia and Indonesia in halal certification, joint production and manufacturing could enable both countries to tap into a vast global market.Turning to the Saudi economy, Kamel described Saudi Vision 2030 as the cornerstone of the Kingdom’s ongoing transformation, praising the role of Crown Prince and Prime Minister Mohammed bin Salman in empowering the private sect",
-      "originalTitle": "Abdullah Kamel calls for Saudi-Indonesian partnership to tap $2.4 trillion global halal market",
-      "originalDescription": "BALI — Chairman of the Federation of Saudi Chambers Sheikh Abdullah Saleh Kamel called for strengthening economic cooperation between Saudi Arabia and Indonesia and capitalizing on opportunities in the global halal market, estimated at $2.4 trillion, through cooperation in halal certification, joint production and manufacturing.Speaking alongside Saudi Minister of Investment Fahad Al-Saif during a panel discussion at the New Asia Forum on the Indonesian island of Bali, Kamel emphasized the importance of empowering the private sector to lead economic and investment partnerships between Gulf and Asian countries.He noted that the private sector had historically been at the forefront of building commercial ties with Asia, citing the centuries-old journeys of Arab merchants from the Gulf region to Asian islands.Today, he said, the private sector is returning to Asia with a renewed spirit of partnership.Kamel stressed that governments should focus on establishing policies, legislation and procedures that enable businesses to operate, emphasizing that sovereign wealth funds should support and empower the private sector rather than compete with it.He pointed out that Indonesia represents Saudi Arabia’s largest market in the Hajj and Umrah sector, while the halal market provides another economic link between the two countries.The halal economy, he noted, extends beyond food and beverages to encompass tourism, finance, cosmetics and other industries.Kamel underscored the importance of approaching the halal market from an economic perspective, with a focus on capturing market share.He said cooperation between Saudi Arabia and Indonesia in halal certification, joint production and manufacturing could enable both countries to tap into a vast global market.Turning to the Saudi economy, Kamel described Saudi Vision 2030 as the cornerstone of the Kingdom’s ongoing transformation, praising the role of Crown Prince and Prime Minister Mohammed bin Salman in empowering the private sect",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/04/2803921.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Hajj and Umrah",
-        "Islamic Economics"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-04T01:19:41+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666724/saudi-arabia/abdullah-kamel-calls-for-saudi-indonesian-partnership-to-tap-24-trillion-global-halal-market"
-    },
-    {
-      "id": "10ae73379e12939d",
-      "title": "Can't pray Friday because of work? This is the law in Islam",
-      "description": "Friday prayer is one of the duty of worship for Muslims, particularly Muslim men who have met...",
-      "originalTitle": "Tidak bisa shalat Jumat karena pekerjaan? Ini hukumnya dalam Islam",
-      "originalDescription": "Shalat Jumat merupakan salah satu kewajiban ibadah bagi umat Islam, khususnya laki-laki Muslim yang telah memenuhi ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/08/28/shalat-jumat-di-masjid-darurat-pascagempa-ntt-2851949.jpg",
-      "category": "The Quran and Hadith",
-      "tags": [
-        "The Quran and Hadith"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-03T23:38:03+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5897819/tidak-bisa-shalat-jumat-karena-pekerjaan-ini-hukumnya-dalam-islam"
-    },
-    {
-      "id": "1cda683a07ead488",
-      "title": "Saudi, Greek defense ministers discuss military cooperation in phone call",
-      "description": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman held a phone call with the Greek Minister of National Defense Nikos Dendias.During the call, the ministers discussed ways to enhance military and defense cooperation between the two friendly countries. They exchanged views on regional and international developments, as well as issues of mutual interest.",
-      "originalTitle": "Saudi, Greek defense ministers discuss military cooperation in phone call",
-      "originalDescription": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman held a phone call with the Greek Minister of National Defense Nikos Dendias.During the call, the ministers discussed ways to enhance military and defense cooperation between the two friendly countries. They exchanged views on regional and international developments, as well as issues of mutual interest.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/04/2803882.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T21:12:42+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666723/saudi-arabia/saudi-greek-defense-ministers-discuss-military-cooperation-in-phone-call"
-    },
-    {
-      "id": "7f0866f4b8ee7b91",
-      "title": "HR Ministry launches Mulaim program to improve vocational training for persons with disabilities",
-      "description": "RIYADH — The Ministry of Human Resources and Social Development has launched the Mulaim Program to coincide with the International Day of Persons with Disabilities. The program aims to accredit vocational training programs for persons with disabilities to ensure their suitability, in partnership with the Technical and Vocational Training Corporation (TVTC) and the Human Resources Development Fund (HRDF).The program seeks to improve the quality of vocational training and ensure that programs are aligned with the abilities and needs of persons with disabilities, as well as labor market requirements, thereby enhancing employment opportunities and promoting economic empowerment.The program represents a new phase in the development of the vocational training system for persons with disabilities and strengthens the ministry’s regulatory and supervisory role under the Regulations for Social and Vocational Programs for Persons with Disabilities.The ministry issues a Mulaim Certificate of Suitability for training programs that meet the approved standards. It works in coordination with the TVTC, which licenses training programs, and the HRDF, which supports and implements programs through its strategic partnerships.The program is based on standards that take into account the type and severity of disability. These include providing theoretical and practical training, supplying assistive technologies and reasonable accommodations, preparing suitable training materials, and employing qualified trainers.The standards also require programs to be delivered at facilities that meet accessibility requirements and hold the ministry’s Mowaamah Certificate, and training outcomes to be aligned with labor market needs.The ministry has called on entities and training centers wishing to offer vocational training programs for persons with disabilities to meet the approved standards and apply for certification of their programs’ suitability, thereby strengthening their role as partners in the",
-      "originalTitle": "HR Ministry launches Mulaim program to improve vocational training for persons with disabilities",
-      "originalDescription": "RIYADH — The Ministry of Human Resources and Social Development has launched the Mulaim Program to coincide with the International Day of Persons with Disabilities. The program aims to accredit vocational training programs for persons with disabilities to ensure their suitability, in partnership with the Technical and Vocational Training Corporation (TVTC) and the Human Resources Development Fund (HRDF).The program seeks to improve the quality of vocational training and ensure that programs are aligned with the abilities and needs of persons with disabilities, as well as labor market requirements, thereby enhancing employment opportunities and promoting economic empowerment.The program represents a new phase in the development of the vocational training system for persons with disabilities and strengthens the ministry’s regulatory and supervisory role under the Regulations for Social and Vocational Programs for Persons with Disabilities.The ministry issues a Mulaim Certificate of Suitability for training programs that meet the approved standards. It works in coordination with the TVTC, which licenses training programs, and the HRDF, which supports and implements programs through its strategic partnerships.The program is based on standards that take into account the type and severity of disability. These include providing theoretical and practical training, supplying assistive technologies and reasonable accommodations, preparing suitable training materials, and employing qualified trainers.The standards also require programs to be delivered at facilities that meet accessibility requirements and hold the ministry’s Mowaamah Certificate, and training outcomes to be aligned with labor market needs.The ministry has called on entities and training centers wishing to offer vocational training programs for persons with disabilities to meet the approved standards and apply for certification of their programs’ suitability, thereby strengthening their role as partners in the ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803866.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T20:46:37+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666722/saudi-arabia/hr-ministry-launches-mulaim-program-to-improve-vocational-training-for-persons-with-disabilities"
-    },
-    {
-      "id": "f5cdd7124e59a968",
-      "title": "Hajj Minister, Attorney General sign MoU to strengthen cooperation in protecting pilgrims’ rights",
-      "description": "RIYADH — The Public Prosecution and the Ministry of Hajj and Umrah signed a memorandum of understanding (MoU) on Thursday to strengthen cooperation in protecting the rights of Hajj and Umrah pilgrims.The agreement was signed in the presence of Minister of Hajj and Umrah Tawfiq Al-Rabiah and Attorney General and Chairman of the Public Prosecution Council Dr. Khalid Al-Yousef at the Public Prosecution’s headquarters in Riyadh. The MoU aims to leverage the two entities’ shared capabilities and expertise to protect pilgrims’ rights and prevent violations related to Hajj and Umrah services, in accordance with their respective statutory mandates.Areas of cooperation include developing and implementing multilingual awareness programs to inform pilgrims of their rights, exploring opportunities for technical integration and connectivity, and exchanging reports and information based on each entity’s mandate and needs. The agreement also provides for joint training programs and workshops, as well as studies and research to analyze indicators and patterns of violations associated with Hajj and Umrah services.The MoU is part of the Public Prosecution’s efforts to enhance coordination in protecting pilgrims’ rights. It aims to define roles and responsibilities, facilitate coordination with the Ministry of Hajj and Umrah and other relevant entities, and support the development of preventive measures and coordination mechanisms to improve the experience of Hajj and Umrah pilgrims.",
-      "originalTitle": "Hajj Minister, Attorney General sign MoU to strengthen cooperation in protecting pilgrims’ rights",
-      "originalDescription": "RIYADH — The Public Prosecution and the Ministry of Hajj and Umrah signed a memorandum of understanding (MoU) on Thursday to strengthen cooperation in protecting the rights of Hajj and Umrah pilgrims.The agreement was signed in the presence of Minister of Hajj and Umrah Tawfiq Al-Rabiah and Attorney General and Chairman of the Public Prosecution Council Dr. Khalid Al-Yousef at the Public Prosecution’s headquarters in Riyadh. The MoU aims to leverage the two entities’ shared capabilities and expertise to protect pilgrims’ rights and prevent violations related to Hajj and Umrah services, in accordance with their respective statutory mandates.Areas of cooperation include developing and implementing multilingual awareness programs to inform pilgrims of their rights, exploring opportunities for technical integration and connectivity, and exchanging reports and information based on each entity’s mandate and needs. The agreement also provides for joint training programs and workshops, as well as studies and research to analyze indicators and patterns of violations associated with Hajj and Umrah services.The MoU is part of the Public Prosecution’s efforts to enhance coordination in protecting pilgrims’ rights. It aims to define roles and responsibilities, facilitate coordination with the Ministry of Hajj and Umrah and other relevant entities, and support the development of preventive measures and coordination mechanisms to improve the experience of Hajj and Umrah pilgrims.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803861.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T20:04:00+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666721/saudi-arabia/hajj-minister-attorney-general-sign-mou-to-strengthen-cooperation-in-protecting-pilgrims-rights"
-    },
-    {
-      "id": "217f24d24e65c657",
-      "title": "12 arrested as Saudi Arabia foils smuggling of 1.8 million amphetamine pills at Jeddah port",
-      "description": "RIYADH — The Saudi security authorities have foiled an attempt to smuggle 1,826,361 amphetamine pills concealed in a shipment of mangoes at Jeddah Islamic Port. They arrested 12 people, who were to receive the shipment, from Tabuk region and Jeddah governorate, and they include two border security violators, four Yemeni residents, four Egyptian residents, and two Saudi citizens. The huge cache of drugs was seized in an operation carried out by the General Directorate of Narcotics Control (GDNC), in coordination with the Zakat, Tax and Customs Authority. The operation was part of the Ministry of Interior's efforts to combat narcotics and track smuggling and distribution activities that threaten the security of the Kingdom and its youth. Security authorities urged citizens and residents to report any information on narcotics smuggling or distribution by calling 911 in the regions of Makkah, Madinah, Riyadh, and the Eastern Province or 999 in the Kingdom's other regions. Reports may also be submitted through the GDNC hotline at 995 or by email at 995@gdnc.gov.sa. All reports will be treated confidentially, and whistleblowers face no legal liability.",
-      "originalTitle": "12 arrested as Saudi Arabia foils smuggling of 1.8 million amphetamine pills at Jeddah port",
-      "originalDescription": "RIYADH — The Saudi security authorities have foiled an attempt to smuggle 1,826,361 amphetamine pills concealed in a shipment of mangoes at Jeddah Islamic Port. They arrested 12 people, who were to receive the shipment, from Tabuk region and Jeddah governorate, and they include two border security violators, four Yemeni residents, four Egyptian residents, and two Saudi citizens. The huge cache of drugs was seized in an operation carried out by the General Directorate of Narcotics Control (GDNC), in coordination with the Zakat, Tax and Customs Authority. The operation was part of the Ministry of Interior's efforts to combat narcotics and track smuggling and distribution activities that threaten the security of the Kingdom and its youth. Security authorities urged citizens and residents to report any information on narcotics smuggling or distribution by calling 911 in the regions of Makkah, Madinah, Riyadh, and the Eastern Province or 999 in the Kingdom's other regions. Reports may also be submitted through the GDNC hotline at 995 or by email at 995@gdnc.gov.sa. All reports will be treated confidentially, and whistleblowers face no legal liability.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803800.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Islamic Economics"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T15:52:47+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666715/saudi-arabia/12-arrested-as-saudi-arabia-foils-smuggling-of-18-million-amphetamine-pills-at-jeddah-port"
-    },
-    {
-      "id": "eef65ad225061524",
-      "title": "Listen Masjid an Nabawi Friday Khutbah in Different Languages (4 December, 2026)",
-      "description": "The Islamic Information Listen Masjid an Nabawi Friday Khutbah in Different Languages (4 December, 2026) Friday Khutbah (Sermon) from Prohet's Mosque in Arabic, English, Urdu, French, Farsi, Malay, Indonesian, Hausa, Turkish, Russian, Hindi and Chinese. Listen Masjid an Nabawi Friday Khutbah in Different Languages (4 December, 2026) Zahra Ashfaq .",
-      "originalTitle": "Listen Masjid an Nabawi Friday Khutbah in Different Languages (4 December, 2026)",
-      "originalDescription": "The Islamic Information Listen Masjid an Nabawi Friday Khutbah in Different Languages (4 December, 2026) Friday Khutbah (Sermon) from Prohet's Mosque in Arabic, English, Urdu, French, Farsi, Malay, Indonesian, Hausa, Turkish, Russian, Hindi and Chinese. Listen Masjid an Nabawi Friday Khutbah in Different Languages (4 December, 2026) Zahra Ashfaq .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/07/Friday-sermon-jummah-khutbah-masjid-an-nabawi-e1785486244923.webp",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization",
-        "Hajj and Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-03T14:46:01+00:00",
-      "originalUrl": "https://theislamicinformation.com/more/listen-masjid-an-nabawi-friday-khutbah"
-    },
-    {
-      "id": "bc6871f7467cdde6",
-      "title": "Oud Instrument, Al Saafiyat inscribed on UNESCO’s Intangible Heritage List",
-      "description": "RIYADH — Saudi Arabia, in collaboration with a number of Arab countries, has successfully secured the inscription of two elements, “Oud Instrument: Practices, Skills and Performing Arts” and “Al Saafiyat and Plant Fibres: Craft and Social Traditions,” on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity. The inscriptions took place during the 21st session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, being held in Xiamen, China, from November 30 through December 5. The oud is one of the most prominent traditional musical instruments, holding an established place in artistic and musical heritage. Meanwhile, Al Saafiyat represents a traditional craft that embodies inherited knowledge and skills and reflects communities’ ties to their environment and cultural and social heritage. These inscriptions build on Saudi Arabia’s efforts and international partnerships to safeguard intangible cultural heritage, support cultural diversity, and strengthen international cooperation in protecting humanity’s shared heritage and raising awareness of its cultural and civilizational value.",
-      "originalTitle": "Oud Instrument, Al Saafiyat inscribed on UNESCO’s Intangible Heritage List",
-      "originalDescription": "RIYADH — Saudi Arabia, in collaboration with a number of Arab countries, has successfully secured the inscription of two elements, “Oud Instrument: Practices, Skills and Performing Arts” and “Al Saafiyat and Plant Fibres: Craft and Social Traditions,” on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity. The inscriptions took place during the 21st session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, being held in Xiamen, China, from November 30 through December 5. The oud is one of the most prominent traditional musical instruments, holding an established place in artistic and musical heritage. Meanwhile, Al Saafiyat represents a traditional craft that embodies inherited knowledge and skills and reflects communities’ ties to their environment and cultural and social heritage. These inscriptions build on Saudi Arabia’s efforts and international partnerships to safeguard intangible cultural heritage, support cultural diversity, and strengthen international cooperation in protecting humanity’s shared heritage and raising awareness of its cultural and civilizational value.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803737.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T14:37:58+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666714/saudi-arabia/oud-instrument-al-saafiyat-inscribed-on-unescos-intangible-heritage-list"
-    },
-    {
-      "id": "36239ecb2d23dcc1",
-      "title": "Saudi Arabia to issue world’s first purple gold coin, commemorative 300-riyal banknote",
-      "description": "RIYADH — Custodian of the Two Holy Mosques King Salman has approved on Thursday an initiative proposed by Crown Prince and Prime Minister Mohammed bin Salman for the Saudi Central Bank (SAMA) to issue a Saudi Arabian junaih coin crafted from rare purple gold, marking the first issue of its kind in the world. The royal approval also covers the issuance of a commemorative Saudi Arabian junaih in yellow gold and a 300-riyal polymer banknote, marking the Kingdom’s celebration of 300 years since the founding of the Saudi State. **media[2803608]**The purple gold Saudi Arabian junaih will be minted in limited quantities owing to the metal’s rarity and the complexity of its manufacturing process, which demands exceptional precision, making it one of the most distinctive commemorative issues ever produced. Its unique purple hue resonates deeply with Saudi heritage, evoking the lavender blossoms that blanket the Kingdom’s landscapes in spring. The issue also showcases exceptional craftsmanship in metalworking and treatment, seamlessly blending authentic national heritage with innovation in materials and production techniques.SAMA Governor Ayman Al-Sayari said the Crown Prince’s initiative to introduce these commemorative issues reinforces pride in national identity and represents an extension of Saudi Arabia’s monetary heritage, which dates back to the reign of King Abdulaziz. The issues feature the name and portrait of King Salman and commemorate Diriyah, the capital of the First Saudi State.Al-Sayari noted that the gold junaih issues will be made available for collection, while the polymer banknote will be issued for circulation, coinciding with the Kingdom’s celebrations marking 300 years since the founding of the Saudi State.",
-      "originalTitle": "Saudi Arabia to issue world’s first purple gold coin, commemorative 300-riyal banknote",
-      "originalDescription": "RIYADH — Custodian of the Two Holy Mosques King Salman has approved on Thursday an initiative proposed by Crown Prince and Prime Minister Mohammed bin Salman for the Saudi Central Bank (SAMA) to issue a Saudi Arabian junaih coin crafted from rare purple gold, marking the first issue of its kind in the world. The royal approval also covers the issuance of a commemorative Saudi Arabian junaih in yellow gold and a 300-riyal polymer banknote, marking the Kingdom’s celebration of 300 years since the founding of the Saudi State. **media[2803608]**The purple gold Saudi Arabian junaih will be minted in limited quantities owing to the metal’s rarity and the complexity of its manufacturing process, which demands exceptional precision, making it one of the most distinctive commemorative issues ever produced. Its unique purple hue resonates deeply with Saudi heritage, evoking the lavender blossoms that blanket the Kingdom’s landscapes in spring. The issue also showcases exceptional craftsmanship in metalworking and treatment, seamlessly blending authentic national heritage with innovation in materials and production techniques.SAMA Governor Ayman Al-Sayari said the Crown Prince’s initiative to introduce these commemorative issues reinforces pride in national identity and represents an extension of Saudi Arabia’s monetary heritage, which dates back to the reign of King Abdulaziz. The issues feature the name and portrait of King Salman and commemorate Diriyah, the capital of the First Saudi State.Al-Sayari noted that the gold junaih issues will be made available for collection, while the polymer banknote will be issued for circulation, coinciding with the Kingdom’s celebrations marking 300 years since the founding of the Saudi State.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803609.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Hajj and Umrah",
-        "Mosques and Civilization"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T12:55:41+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666711/saudi-arabia/saudi-arabia-to-issue-worlds-first-purple-gold-coin-commemorative-300-riyal-banknote"
-    },
-    {
-      "id": "f12fef2312b71274",
-      "title": "Syrian officers die during joint naval training with Saudi forces",
-      "description": "RIYADH — Saudi Arabia’s Ministry of Defense announced Thursday that Syrian military officers died during a joint naval training exercise with the Royal Saudi Naval Forces.Ministry of Defense spokesperson Maj. Gen. Turki Al-Maliki extended the ministry’s sincere condolences and heartfelt sympathies to the Syrian Ministry of Defense and the families and relatives of the officers who lost their lives during the exercise on Thursday morning, Dec. 3.He prayed to Almighty Allah to grant mercy to the deceased and a speedy recovery to those injured.Al-Maliki confirmed that the injured were receiving comprehensive medical care and that a joint investigation committee had been formed to determine the causes of the incident, within the framework of continued military cooperation and joint efforts between the two countries.",
-      "originalTitle": "Syrian officers die during joint naval training with Saudi forces",
-      "originalDescription": "RIYADH — Saudi Arabia’s Ministry of Defense announced Thursday that Syrian military officers died during a joint naval training exercise with the Royal Saudi Naval Forces.Ministry of Defense spokesperson Maj. Gen. Turki Al-Maliki extended the ministry’s sincere condolences and heartfelt sympathies to the Syrian Ministry of Defense and the families and relatives of the officers who lost their lives during the exercise on Thursday morning, Dec. 3.He prayed to Almighty Allah to grant mercy to the deceased and a speedy recovery to those injured.Al-Maliki confirmed that the injured were receiving comprehensive medical care and that a joint investigation committee had been formed to determine the causes of the incident, within the framework of continued military cooperation and joint efforts between the two countries.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803592.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T12:05:13+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666709/saudi-arabia/syrian-officers-die-during-joint-naval-training-with-saudi-forces"
-    },
-    {
-      "id": "665c3ee421a8842f",
-      "title": "Madinah Bus Offering 50% Discount For Students, Seniors and Persons with Disabilities",
-      "description": "The Islamic Information Madinah Bus Offering 50% Discount For Students, Seniors and Persons with Disabilities Madinah Bus offers a 50% fare discount for students, seniors and persons with disabilities. Apply online via the official form. No end date announced. Madinah Bus Offering 50% Discount For Students, Seniors and Persons with Disabilities Mohammad bin Abdullah .",
-      "originalTitle": "Madinah Bus Offering 50% Discount For Students, Seniors and Persons with Disabilities",
-      "originalDescription": "The Islamic Information Madinah Bus Offering 50% Discount For Students, Seniors and Persons with Disabilities Madinah Bus offers a 50% fare discount for students, seniors and persons with disabilities. Apply online via the official form. No end date announced. Madinah Bus Offering 50% Discount For Students, Seniors and Persons with Disabilities Mohammad bin Abdullah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/madinah-bus-2026-november.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-03T08:29:18+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/madinah-bus-offering-50-discount-2026"
-    },
-    {
-      "id": "d9e59ed5c518ea17",
-      "title": "130.5 Million Worshippers Visited Masjid al-Haram and Nabawi in Q2 2026",
-      "description": "The Islamic Information 130.5 Million Worshippers Visited Masjid al-Haram and Nabawi in Q2 2026 Masjid al-Haram (Grand Mosque) and Masjid an-Nabawi (Prophet's Mosque) recorded 130,594,284 worshippers in Q2 2026. 130.5 Million Worshippers Visited Masjid al-Haram and Nabawi in Q2 2026 Mohammad bin Abdullah .",
-      "originalTitle": "130.5 Million Worshippers Visited Masjid al-Haram and Nabawi in Q2 2026",
-      "originalDescription": "The Islamic Information 130.5 Million Worshippers Visited Masjid al-Haram and Nabawi in Q2 2026 Masjid al-Haram (Grand Mosque) and Masjid an-Nabawi (Prophet's Mosque) recorded 130,594,284 worshippers in Q2 2026. 130.5 Million Worshippers Visited Masjid al-Haram and Nabawi in Q2 2026 Mohammad bin Abdullah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/statistics-worshippers-two-holy-mosques-2026-Q2.webp",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization",
-        "Hajj and Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-03T07:43:48+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/130-5-million-worshippers-visited-masjid-al-haram-and-nabawi-in-q2-2026"
-    },
-    {
-      "id": "d7e7ea68c86207d4",
-      "title": "4 injured as debris from intercepted Houthi cruise missile falls on Riyadh office tower",
-      "description": "RIYADH — Debris from a Houthi cruise missile intercepted by Saudi air defenses struck an office tower in Riyadh in the early hours of Thursday, injuring four people, according to the General Directorate of Civil Defense. The directorate’s spokesperson said the falling debris caused minor to moderate injuries to two Saudi citizens and two Egyptian residents. He said Civil Defense teams responded to the incident after debris fell on the office tower at 1:59 a.m. on Thursday. The debris resulted from the interception and destruction of a cruise missile launched toward the city by the terrorist Houthi militia. The relevant authorities responded promptly, implementing all approved procedures and measures to deal with the incident and taking the necessary steps to safeguard lives and property, the spokesperson added. Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said on Wednesday evening that a cruise missile launched by the terrorist Houthi militia toward the western region had been intercepted and destroyed. He also announced that a ballistic missile fired by the Houthi militia toward the Jazan region had been intercepted and destroyed.",
-      "originalTitle": "4 injured as debris from intercepted Houthi cruise missile falls on Riyadh office tower",
-      "originalDescription": "RIYADH — Debris from a Houthi cruise missile intercepted by Saudi air defenses struck an office tower in Riyadh in the early hours of Thursday, injuring four people, according to the General Directorate of Civil Defense. The directorate’s spokesperson said the falling debris caused minor to moderate injuries to two Saudi citizens and two Egyptian residents. He said Civil Defense teams responded to the incident after debris fell on the office tower at 1:59 a.m. on Thursday. The debris resulted from the interception and destruction of a cruise missile launched toward the city by the terrorist Houthi militia. The relevant authorities responded promptly, implementing all approved procedures and measures to deal with the incident and taking the necessary steps to safeguard lives and property, the spokesperson added. Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, said on Wednesday evening that a cruise missile launched by the terrorist Houthi militia toward the western region had been intercepted and destroyed. He also announced that a ballistic missile fired by the Houthi militia toward the Jazan region had been intercepted and destroyed.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803488.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-03T06:26:30+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666707/saudi-arabia/4-injured-as-debris-from-intercepted-houthi-cruise-missile-falls-on-riyadh-office-tower"
-    },
-    {
-      "id": "220a48098cbcebe8",
-      "title": "Border Guard in Madinah rescues 3 expats stranded at sea",
-      "description": "YANBU — Border Guard search and rescue teams in Yanbu governorate in Madinah region, rescued three Egyptian and Indian residents after their boat broke down at sea. The General Directorate of Border Guard urged beachgoers and sea users to follow maritime safety guidelines and instructions, ensure their vessels are in good condition before setting sail, and wear life jackets. The directorate also urged the public to call 911 in the regions of Makkah, Madinah, and the Eastern Province and 994 in the rest of the Kingdom for emergency assistance.",
-      "originalTitle": "Border Guard in Madinah rescues 3 expats stranded at sea",
-      "originalDescription": "YANBU — Border Guard search and rescue teams in Yanbu governorate in Madinah region, rescued three Egyptian and Indian residents after their boat broke down at sea. The General Directorate of Border Guard urged beachgoers and sea users to follow maritime safety guidelines and instructions, ensure their vessels are in good condition before setting sail, and wear life jackets. The directorate also urged the public to call 911 in the regions of Makkah, Madinah, and the Eastern Province and 994 in the rest of the Kingdom for emergency assistance.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803444.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T21:37:28+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666702/saudi-arabia/border-guard-in-madinah-rescues-3-expats-stranded-at-sea"
-    },
-    {
-      "id": "c917fc99ae83f6a3",
-      "title": "Saudi Arabia tops Arabian Mathematical Olympiad 2026 with 5 gold",
-      "description": "RIYADH — Saudi Arabia has won five gold medals and one silver at the fifth Arabian Mathematical Olympiad (AMO 2026), topping the overall standings in the competition, which was held remotely on November 24. The results were announced on Wednesday.The Olympiad brought together 90 male and female students from 14 Arab countries. All five Saudi gold medalists achieved perfect scores, and every member of the Saudi team won a medal, highlighting the students’ strong performance and potential to excel in scientific competitions.With five gold medals at this year’s Olympiad, Saudi Arabia doubled its previous gold-medal tally. Its overall medal count across four participations now stands at 17, comprising 10 gold, six silver and one bronze. The Saudi team was selected by King Abdulaziz and His Companions Foundation for Giftedness and Creativity (Mawhiba) in partnership with the Ministry of Education, through the Mawhiba International Olympiad Program. The selection process involved a series of qualifying rounds and tests, followed by intensive training camps and programs throughout the year under the supervision of local and international coaches and experts.The achievement highlights the impact of the partnership between Mawhiba and the Ministry of Education in identifying national talent and developing students’ abilities in science and mathematics, while strengthening Saudi Arabia’s scientific competitiveness in line with Saudi Vision 2030. AMO is organized by the Arab League Educational, Cultural and Scientific Organization (ALECSO), in partnership with the Arab Bureau of Education for the Gulf States and in coordination with the Egyptian National Commission for Education, Science and Culture.The Olympiad aims to promote mathematics education, identify talented students and develop their skills, encourage academic competition, and foster the exchange of expertise among Arab countries.",
-      "originalTitle": "Saudi Arabia tops Arabian Mathematical Olympiad 2026 with 5 gold",
-      "originalDescription": "RIYADH — Saudi Arabia has won five gold medals and one silver at the fifth Arabian Mathematical Olympiad (AMO 2026), topping the overall standings in the competition, which was held remotely on November 24. The results were announced on Wednesday.The Olympiad brought together 90 male and female students from 14 Arab countries. All five Saudi gold medalists achieved perfect scores, and every member of the Saudi team won a medal, highlighting the students’ strong performance and potential to excel in scientific competitions.With five gold medals at this year’s Olympiad, Saudi Arabia doubled its previous gold-medal tally. Its overall medal count across four participations now stands at 17, comprising 10 gold, six silver and one bronze. The Saudi team was selected by King Abdulaziz and His Companions Foundation for Giftedness and Creativity (Mawhiba) in partnership with the Ministry of Education, through the Mawhiba International Olympiad Program. The selection process involved a series of qualifying rounds and tests, followed by intensive training camps and programs throughout the year under the supervision of local and international coaches and experts.The achievement highlights the impact of the partnership between Mawhiba and the Ministry of Education in identifying national talent and developing students’ abilities in science and mathematics, while strengthening Saudi Arabia’s scientific competitiveness in line with Saudi Vision 2030. AMO is organized by the Arab League Educational, Cultural and Scientific Organization (ALECSO), in partnership with the Arab Bureau of Education for the Gulf States and in coordination with the Egyptian National Commission for Education, Science and Culture.The Olympiad aims to promote mathematics education, identify talented students and develop their skills, encourage academic competition, and foster the exchange of expertise among Arab countries.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/03/2803443.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-02T21:31:15+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666701/saudi-arabia/saudi-arabia-tops-arabian-mathematical-olympiad-2026-with-5-gold"
     }
   ]
 }
