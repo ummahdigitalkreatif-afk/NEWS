@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T19:18:57.761184+00:00",
+  "lastUpdated": "2026-12-08T20:25:06.675841+00:00",
   "total": 500,
-  "newArticles": 236,
+  "newArticles": 223,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
-      "filteredFootball": 1,
+      "accepted": 2,
+      "filtered": 23,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
-      "filteredFootball": 1,
+      "accepted": 16,
+      "filtered": 4,
+      "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 29,
-      "filtered": 21,
-      "filteredFootball": 4,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7572d43dddc0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,216 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 174,
+    "translatedArticles": 175,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2671
+    "cacheEntries": 2699
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "19d765861e454ec8",
+      "title": "Bahrain Kecam Serangan Houthi Terhadap Arab Saudi dan Serangan ke Stasiun Gas di Khamis Mushait",
+      "description": "Bahrain mengecam berlanjutnya serangan Houthi ke Arab Saudi, termasuk serangan drone ke stasiun gas di Khamis Mushait, serta menyerukan tindakan tegas dari PBB.",
+      "originalTitle": "Bahrain Kecam Serangan Houthi Terhadap Arab Saudi dan Serangan ke Stasiun Gas di Khamis Mushait",
+      "originalDescription": "Bahrain mengecam berlanjutnya serangan Houthi ke Arab Saudi, termasuk serangan drone ke stasiun gas di Khamis Mushait, serta menyerukan tindakan tegas dari PBB.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-countries-2-plain-1796760368088-Jzi-BEC7.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T20:06:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ch9eopyqe"
+    },
+    {
+      "id": "bba7ca8b53cead9f",
+      "title": "Arab Saudi dan Yordania Bahas Penguatan Kerja Sama Kementerian Dalam Negeri di Amman",
+      "description": "Pejabat tinggi Kementerian Dalam Negeri Arab Saudi bertemu Menteri Dalam Negeri Yordania di Amman untuk membahas isu keamanan dan memperkuat koordinasi kedua negara.",
+      "originalTitle": "Arab Saudi dan Yordania Bahas Penguatan Kerja Sama Kementerian Dalam Negeri di Amman",
+      "originalDescription": "Pejabat tinggi Kementerian Dalam Negeri Arab Saudi bertemu Menteri Dalam Negeri Yordania di Amman untuk membahas isu keamanan dan memperkuat koordinasi kedua negara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796759948862-mgrx0Adz.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T20:04:46+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6mabp3aa7"
+    },
+    {
+      "id": "f1b3205019f3a149",
+      "title": "Agihan zakat dipantau, bantu lebih ramai asnaf",
+      "description": "KUALA LUMPUR: Keberkesanan agihan zakat terus dipantau seiring peningkatan kutipan setiap tahun bagi memastikan bantuan yang disalurkan memberi kesan kepada kehidupan golongan asnaf dan membantu mereka menjadi pembayar zakat.",
+      "originalTitle": "Agihan zakat dipantau, bantu lebih ramai asnaf",
+      "originalDescription": "KUALA LUMPUR: Keberkesanan agihan zakat terus dipantau seiring peningkatan kutipan setiap tahun bagi memastikan bantuan yang disalurkan memberi kesan kepada kehidupan golongan asnaf dan membantu mereka menjadi pembayar zakat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH8ZAKATPANTAU-O_BHfield_image_listing_featured_v2.var_1796731256.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-08T20:00:57+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1750637/agihan-zakat-dipantau-bantu-lebih-ramai-asnaf"
+    },
+    {
+      "id": "51537e8fecd1b8a1",
+      "title": "Eisenkot Israel berjanji akan membentuk penyelidikan terkait peristiwa 7 Oktober 2023 pada minggu pertamanya sebagai Perdana Menteri",
+      "description": "Gadi Eisenkot dari Israel, yang berupaya membentuk pemerintahan baru untuk menggantikan Benjamin Netanyahu, berjanji pada Selasa untuk memulai komisi penyelidikan pada minggu pertamanya sebagai perdana menteri terkait serangan yang dipimpin Hamas pada 7 Oktober 2023 di Israel bagian selatan. Dalam pesan video, Eisenkot menyatakan bahwa salah satu tujuan pemerintahannya adalah “membentuk komisi penyelidikan negara sesuai dengan hukum. Kami akan bekerja untuk mewujudkannya pada minggu pertama pemerintahan menjabat.” Eisenkot menyalahkan Netanyahu atas kegagalan keamanan yang menyebabkan serangan pada 7 Oktober 2023 tersebut.",
+      "originalTitle": "Israel's Eisenkot vows to form 7 October 2023 inquiry in first week as PM",
+      "originalDescription": "Israel's Eisenkot vows to form 7 October 2023 inquiry in first week as PM Israel's Gadi Eisenkot, who is seeking to form a new government to succeed Benjamin Netanyahu, vowed on Tuesday to start a commission of inquiry during his first week as prime minister into the 7 October 2023 Hamas-led attack on southern Israel. Eisenkot said in a video message that one of the goals of his administration was \"to establish a state commission of inquiry in accordance with the law. We will work to make that happen in the government's first week in office\". Eisenkot blamed Netanyahu for the security failures that led to the 7 October 2023 attack.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T19:59:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-says-will-form-oct-7-commission-inquiry-first-week-pm"
+    },
+    {
+      "id": "4f0319661d3e0fd2",
+      "title": "AOC mengumumkan pencalonannya untuk Senat AS saat Schumer menyatakan tidak akan mencalonkan diri kembali",
+      "description": "AOC mengumumkan pencalonan untuk Senat AS saat Schumer menyatakan tidak akan mencalonkan diri kembali\n\nDikirim oleh staf MEE pada Selasa, 08/12/2026 - 16:42\n\nBanyak progresif berharap wanita berusia 37 tahun itu akan mencalonkan diri sebagai presiden\n\nAnggota Kongres AS Alexandria Ocasio-Cortez (D-NY) terlihat pada hari pemilihan kepemimpinan Kaukus Demokrat di Dewan Perwakilan Rakyat di Gedung Capitol AS di Washington, DC, pada 18 November 2026 (Kevin Lamarque/Reuters)\n\nAnggota Kongres dari New York, Alexandria Ocasio-Cortez (AOC), telah mengumumkan rencananya untuk mencalonkan diri di kursi Senator Chuck Schumer pada tahun 2028, setelah Schumer mengumumkan bahwa ia tidak akan mencalonkan diri kembali setelah masa jabatannya saat ini berakhir.\n\nWanita berusia 37 tahun yang mantan pelayan restoran ini naik ke Washington pada tahun 2018, di tengah gelombang anti-Trump biru dalam pemilihan paruh waktu, dan dalam kekalahan mengejutkan atas petahana Demokrat terkemuka yang telah menghabiskan 20 tahun di Dewan Perwakilan Rakyat.\n\nIa adalah anggota Partai Sosialis Demokrat Amerika (DSA), berkampanye untuk sesama warga New York, Zohran Mamdani, yang kini menjabat sebagai wali kota, dan mendukung senator pendatang baru Michigan, Abdul El-Sayed, sehingga membuat namanya dikenal sebagai tokoh progresif yang berapi-api, meskipun tidak tanpa kritik dari kubu kiri di sepanjang jalan.\n\n\"Bersama-sama, kami berangkat untuk mengejar arah baru bagi pemerintahan kami, satu yang berdiri pertama dan terutama untuk Amerika kelas pekerja yang menolak pengaruh korup uang besar dalam politik dan berdiri untuk martabat dasar setiap Amerika, siapa pun Anda,\" kata AOC dalam sebuah video yang diunggah di akun media sosialnya pada Selasa.\n\n\"Pada saat itu, banyak orang sinis mengatakan itu mustahil dan bahkan naif, bahwa politik terlalu korup dan transaksional bagi visi itu untuk pernah menjadi kenyataan. Tapi kami tahu sesuatu yang tidak mereka ketahui. Kami tahu bahwa akan membutuhkan gerakan j",
+      "originalTitle": "AOC announces US Senate bid as Schumer says he will not seek reelection",
+      "originalDescription": "AOC announces US Senate bid as Schumer says he will not seek reelection Submitted by MEE staff on Tue, 12/08/2026 - 16:42 Many progressives had hoped the 37-year-old would run for president US Congresswoman Alexandria Ocasio-Cortez (D-NY) is seen on the day of House Democratic caucus leadership elections at the US Capitol in Washington, DC, on 18 November 2026 (Kevin Lamarque/Reuters) Off New York Congresswoman Alexandria Ocasio-Cortez (AOC) has announced she plans to run for Senator Chuck Schumer's seat in 2028, now that he has announced he will not seek reelection after his current term ends. The 37-year-old former waitress ascended to Washington in 2018, amid a blue anti-Trump wave in the midterm elections, and in a stunning defeat of a top Democratic incumbent who had spent 20 years in the House of Representatives. She is a member of the Democratic Socialists of America (DSA), campaigned for fellow New Yorker Zohran Mamdani, now the mayor, and backed Michigan's incoming senator Abdul El-Sayed, making a name for herself as a progressive firebrand, though not without criticism from the left along the way. \"Together, we set out to pursue a new direction for our government, one that stands first and foremost for working-class Americans that rejects the corrupting influence of big money in politics and stands for the basic dignity of every American, no matter who you are,\" AOC said in a video posted on her social media accounts on Tuesday. \"At the time, many cynics said it was impossible and even naive, that politics was too corrupt and transactional for that vision to ever become true. But we knew something they didn't. We knew that it would take a movement of millions of people to make it happen,\" she added. \"I am now proud to say that the cynics were wrong... Today, I am declaring my intention to run for the United States Senate in 2028.\" So far, that Senate seat has no other competitors. Schumer, who was elected as the leader of the Democrats in the Senate just l",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-11-18T140401Z_1712280088_RC2DQOAXNIME_RTRMADP_3_USA-CONGRESS-DEMOCRATS-2.jpg.jpg?itok=7YSDnTwO",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T19:48:28+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/aoc-announces-senate-bid-schumer-says-he-will-not-seek-reelection"
+    },
+    {
+      "id": "ceed30cdb768e73f",
+      "title": "IRGC mengatakan 91 drone milik AS telah dijatuhkan atau ditangkap hingga saat ini.",
+      "description": "IRGC mengatakan 91 drone milik AS telah dijatuhkan atau ditangkap hingga saat ini. Juru bicara Iran's Islamic Revolutionary Guard Corps (IRGC) Hossein Mohebbi mengatakan pada hari Selasa bahwa 91 drone milik AS telah ditembak jatuh atau ditangkap sejak AS dan Israel melancarkan perang mereka terhadap Iran pada 28 Februari. Berbicara kepada agen berita Fars, Mohebbi menyatakan bahwa 59 drone tipe MQ-9 dan 21 drone tipe MQ-1 telah ditembak jatuh, sementara 11 drone tipe MQM-170 berhasil dipulihkan dalam keadaan utuh dan ditangkap. Ia menambahkan bahwa respons IRGC terhadap serangan baru apa pun akan bersifat “asimetris, menghancurkan, dan luas - meliputi berbagai domain dan arah - tanpa memperhatikan batas geografis”.",
+      "originalTitle": "IRGC says 91 US-owned drones downed or captured to date",
+      "originalDescription": "IRGC says 91 US-owned drones downed or captured to date Spokesperson for Iran's Islamic Revolutionary Guard Corps (IRGC) Hossein Mohebbi said on Tuesday that 91 US-owned drones have been shot down or captured since the US and Israel launched their war on Iran on 28 February. Speaking to the Fars news agency, Mohebbi said that 59 MQ-9- and 21 MQ-1-type drones were shot down, while 11 MQM-170-type ones were recovered intact and captured. He added that the IRGC response to any new attack would be “asymmetric, crushing, and wide-ranging - spanning various domains and directions - without regard for geographical boundaries”.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T19:43:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-91-us-owned-drones-downed-or-captured-date"
+    },
+    {
+      "id": "57a8f3417122b947",
+      "title": "Norreen Iman hilang 92kg tanpa jalan pintas",
+      "description": "KUALA LUMPUR: Pelakon Norreen Iman berjaya menurunkan berat badan daripada 175 kilogram (kg) kepada 83kg dalam tempoh tiga tahun menerusi perubahan corak pemakanan dan gaya hidup secara konsisten.",
+      "originalTitle": "Norreen Iman hilang 92kg tanpa jalan pintas",
+      "originalDescription": "KUALA LUMPUR: Pelakon Norreen Iman berjaya menurunkan berat badan daripada 175 kilogram (kg) kepada 83kg dalam tempoh tiga tahun menerusi perubahan corak pemakanan dan gaya hidup secara konsisten.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/NorreenkirusONL_BHfield_image_listing_featured_v2.var_1796729151.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-08T19:25:52+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1750586/norreen-iman-hilang-92kg-tanpa-jalan-pintas"
+    },
+    {
+      "id": "fbcb682985e032af",
+      "title": "Houthi Yaman mengeluarkan peringatan evakuasi untuk Menara Kerajaan Arab Saudi",
+      "description": "Houthis Yaman mengeluarkan peringatan evakuasi untuk Kingdom Tower milik Arab Saudi di ibu kota negara, Riyadh. Hal ini muncul setelah juru bicara koalisi yang dipimpin Saudi di Yaman, Turki al-Maliki, mengatakan pasukan koalisi menghancurkan platform peluncuran rudal balistik milik Houthi di kota Saada, barat laut Yaman, yang digunakan untuk menyerang wilayah Jazan pada Selasa sebelumnya.",
+      "originalTitle": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
+      "originalDescription": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower Yemen's Houthis have issued an evacuation warning for Saudi Arabia's Kingdom Tower in the country's capital city Riyadh. This comes after the spokesman for Saudi-led coalition in Yemen, Turki al-Maliki, said the coalition forces destroyed a Houthi ballistic missile launch platform in northwest Yemen’s Saada city used to attack the Jazan region earlier on Tuesday.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T19:17:43+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower"
+    },
     {
       "id": "c412a8bd23ce9fab",
       "title": "Araghchi dari Iran tiba di Baghdad untuk pembicaraan",
@@ -12613,206 +12813,6 @@
       "region": "",
       "publishedAt": "2026-12-05T00:03:46+00:00",
       "originalUrl": "https://ramadhan.antaranews.com/berita/5900235/kapan-1-rajab-1448-h-cek-tanggal-dan-jadwal-puasa-sunahnya"
-    },
-    {
-      "id": "39082e0609c7b804",
-      "title": "Koalisi Masyarakat Sipil Desak Investigasi Independen atas Kekerasan di Kendari dan Papua",
-      "description": "Koalisi masyarakat sipil mendesak investigasi atas peristiwa kekerasan yang menimbulkan korban jiwa, kerusakan, dan konflik di Kendari dan Papua.",
-      "originalTitle": "Koalisi Masyarakat Sipil Desak Investigasi Independen atas Kekerasan di Kendari dan Papua",
-      "originalDescription": "Koalisi masyarakat sipil mendesak investigasi atas peristiwa kekerasan yang menimbulkan korban jiwa, kerusakan, dan konflik di Kendari dan Papua.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kekerasan-belenggu-kebebasan-freepik_1796442040.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-04T23:30:45+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/koalisi-masyarakat-sipil-desak-investigasi-independen-atas-kekerasan-di-kendari-dan-papua-VYig1"
-    },
-    {
-      "id": "dced304064ee36b7",
-      "title": "Dahnil Jelaskan Alasan Pelatihan Petugas Haji Dilakukan Semi Militer",
-      "description": "JAKARTA -- Kementerian Haji dan Umrah RI sedang menggelar Diklat Offline bagi para calon Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 di Asrama Haji Pondok Gede, Jakarta Timur. Pelatihan telah...",
-      "originalTitle": "Dahnil Jelaskan Alasan Pelatihan Petugas Haji Dilakukan Semi Militer",
-      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah RI sedang menggelar Diklat Offline bagi para calon Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 di Asrama Haji Pondok Gede, Jakarta Timur. Pelatihan telah...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261205050642-883.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-04T23:30:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpjjtu502/dahnil-jelaskan-alasan-pelatihan-petugas-haji-dilakukan-semi-militer"
-    },
-    {
-      "id": "eddfe02c55b3c5a1",
-      "title": "Men of Fajr: Shalat Subuh Berjamaah yang Disaksikan Malaikat",
-      "description": "Di balik viralnya gerakan Men of Fajr, terdapat keistimewaan shalat Subuh yang luar biasa, yakni disaksikan langsung oleh malaikat siang dan malam.",
-      "originalTitle": "Men of Fajr: Shalat Subuh Berjamaah yang Disaksikan Malaikat",
-      "originalDescription": "Di balik viralnya gerakan Men of Fajr, terdapat keistimewaan shalat Subuh yang luar biasa, yakni disaksikan langsung oleh malaikat siang dan malam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-04t071711259_1796343973.webp",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-04T22:30:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/men-of-fajr-shalat-subuh-berjamaah-yang-disaksikan-malaikat-1PsnP"
-    },
-    {
-      "id": "d6f13520a85d1c3f",
-      "title": "Saudi Arabia menebus Undang-Undang Praktek Hukum, memperluas lingkup firma hukum asing",
-      "description": "RIYADH - Arab Saudi kabinet telah menyetujui amandemen untuk Hukum Praktek Hukum, memungkinkan perusahaan hukum untuk membangun perusahaan-perusahaan profesional dan memperluas lingkup kegiatan bahwa perusahaan hukum asing lisensi dapat melakukan di Kingdom. Amandemen ini mempertahankan hak eksklusif pengacara yang terdaftar untuk mewakili klien di hadapan pihak pengadilan dan memberikan konsultasi hukum yang berkaitan dengan hukum Saudi. Amandemen meliputi paragraf pertama Artikel 50 dan 51 Hukum Praktek Hukum, dikeluarkan di bawah Royal Dekrit No M / 38 tanggal Rajab 28, 1422 AH, menurut gazette resmi Umm Al- Qura pada hari Jumat. Paragraf pertama Pasal 50 memungkinkan firma hukum untuk mendirikan perusahaan profesional sesuai dengan ketentuan hukum yang relevan dan persyaratan yang ditetapkan dalam peraturan hukum. Paragraf pertama yang diubah dari Pasal 51 mendefinisikan lingkup kegiatan yang perusahaan hukum luar negeri dilisensikan untuk berlatih di Kerajaan dapat diambil alih. Di bawah Amandemen, firma hukum asing diijinkan untuk terlibat dalam semua kegiatan yang terkait dengan profesi hukum, tunduk pada pembatasan hukum yang mengatur representasi hukum dan konsultasi terkait dengan hukum Saudi. Amandemen menetapkan representasi bahwa klien sebelum pihak berwenang ditetapkan dalam Pasal 1 dari Undang-undang Praktek Hukum tetap dibatasi oleh pengacara Saudi terdaftar pada roll praktek pengacara. Pihak berwenang ini termasuk pengadilan, Dewan Duka dan Komite didirikan di bawah hukum, perintah dan keputusan untuk menyesuaikan kasus yang jatuh dalam yurisdiksi mereka masing-masing. Amandemen ini juga menyediakan ketentuan konsultasi hukum yang berhubungan dengan hukum Saudi khusus untuk pengacara Saudi yang terdaftar.",
-      "originalTitle": "Saudi Arabia amends Law of Legal Practice, expands scope of foreign law firms",
-      "originalDescription": "RIYADH — Saudi Arabia’s Cabinet has approved amendments to the Law of Legal Practice, allowing law firms to establish professional companies and expanding the scope of activities that licensed foreign law firms may undertake in the Kingdom.The amendments maintain the exclusive right of registered practicing Saudi lawyers to represent clients before judicial authorities and provide legal consultations related to Saudi laws.The amendments cover the first paragraphs of Articles 50 and 51 of the Law of Legal Practice, issued under Royal Decree No. M/38 dated Rajab 28, 1422 AH, according to the official gazette Umm Al-Qura on Friday.The amended first paragraph of Article 50 allows law firms to establish professional companies in accordance with relevant statutory provisions and the requirements stipulated in the law’s implementing regulations.The amended first paragraph of Article 51 defines the scope of activities that foreign law firms licensed to practice in the Kingdom may undertake.Under the amendment, licensed foreign law firms are permitted to engage in all activities associated with the legal profession, subject to statutory restrictions governing legal representation and consultations related to Saudi laws.The amendment stipulates that representation of clients before the authorities specified in Article 1 of the Law of Legal Practice remains restricted to Saudi lawyers registered on the roll of practicing lawyers.These authorities include courts, the Board of Grievances and committees established under laws, orders and decisions to adjudicate cases falling within their respective jurisdictions.The amendment also reserves the provision of legal consultations related to Saudi laws exclusively for registered practicing Saudi lawyers.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/04/2804101.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-04T16:43:04+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666741/saudi-arabia/saudi-arabia-amends-legal-practice-law-expands-scope-of-foreign-law-firms"
-    },
-    {
-      "id": "dcb013c5d90f7171",
-      "title": "Tiga Minggu Setelah Idul Fitri, Apa yang tersisa dari Ramadhan Remaja Anda?",
-      "description": "Jika Anda memiliki seorang remaja di rumah, Anda mungkin telah menyaksikan hal itu terjadi. Ramadhan yang benar-benar mengubah mereka, dan Shawwal yang undid sebagian besar dari itu. Di Ramadan mereka mengejutkan Anda. Mereka untuk suhoor tanpa diseret, mereka berdoa taraweeh, mereka membaca Quran setelah Fajr, dan pada beberapa titik mereka memberitahu Anda, cukup serius, [...] Pos Tiga Minggu Setelah Idul Fitri, Apa yang tersisa Dari Ramadhan Remaja Anda? muncul pertama di MuslimMatters.org. Pos Tiga Minggu Setelah Idul Fitri, Apa yang tersisa Dari Ramadhan Remaja Anda? muncul pertama di MuslimMatters.org.",
-      "originalTitle": "Three Weeks After Eid, What’s Left Of Your Teenager’s Ramadan?",
-      "originalDescription": "If you have a teenager at home, you’ve probably watched it happen. A Ramadan that genuinely changed them, and a Shawwal that undid most of it. In Ramadan they surprise you. They’re up for suhoor without being dragged, they pray taraweeh, they read Quran after Fajr, and at some point they tell you, quite seriously, […] The post Three Weeks After Eid, What’s Left Of Your Teenager’s Ramadan? appeared first on MuslimMatters.org . The post Three Weeks After Eid, What’s Left Of Your Teenager’s Ramadan? appeared first on MuslimMatters.org .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://muslimmatters.org/wp-content/uploads/Ramadan-Article-Images-16-300x180.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "MuslimMatters",
-      "sources": [
-        "MuslimMatters"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-04T15:51:08+00:00",
-      "originalUrl": "https://muslimmatters.org/2026/12/04/three-weeks-after-eid-whats-left-of-your-teenagers-ramadan"
-    },
-    {
-      "id": "95c6a415a6515019",
-      "title": "Konsiti selektif: Mengapa Advokat Amerika Muslim Tidak Bisa Terlihat Jauh dari Pakistan",
-      "description": "Diam pada pelanggaran oleh pemerintah Muslim tidak netralitas. Ini adalah pilihan, dan itu adalah biaya kita. Oleh Zoobia Chaudhry organisasi hak asasi manusia Muslim Amerika telah berbicara untuk Rohingya, Uyghurs, Palestina, dan Muslim India, sering dengan biaya nyata. Pekerjaan itu penting. Tapi pola telah menjadi mustahil untuk diabaikan: ketika [...] Posting Selentive Conscience: Mengapa Advocates Amerika Muslim Can No Longer Look Away from Pakistan muncul pertama di MuslimMatters.org. Posting Selentive Conscience: Mengapa Advocates Amerika Muslim Can No Longer Look Away from Pakistan muncul pertama di MuslimMatters.org.",
-      "originalTitle": "Selective Conscience: Why Muslim American Advocates Can No Longer Look Away from Pakistan",
-      "originalDescription": "Silence on abuses by Muslim governments is not neutrality. It is a choice, and it is costing us. By Zoobia Chaudhry Muslim American human rights organizations have spoken for the Rohingya, the Uyghurs, the Palestinians, and India’s Muslims, often at real cost. That work matters. But a pattern has become impossible to ignore: when the […] The post Selective Conscience: Why Muslim American Advocates Can No Longer Look Away from Pakistan appeared first on MuslimMatters.org . The post Selective Conscience: Why Muslim American Advocates Can No Longer Look Away from Pakistan appeared first on MuslimMatters.org .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://muslimmatters.org/wp-content/uploads/immyk-300x168.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "MuslimMatters",
-      "sources": [
-        "MuslimMatters"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-04T14:29:34+00:00",
-      "originalUrl": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan"
-    },
-    {
-      "id": "18196285d67ea490",
-      "title": "Menag Imbau Umat Beragama Jaga Persatuan di Sultra dan Papua",
-      "description": "Menag Nasaruddin Umar ajak masyarakat Sulawesi Tenggara dan Papua menjaga persatuan, meredam konflik, serta memperkuat kerukunan antarumat beragama.",
-      "originalTitle": "Menag Imbau Umat Beragama Jaga Persatuan di Sultra dan Papua",
-      "originalDescription": "Menag Nasaruddin Umar ajak masyarakat Sulawesi Tenggara dan Papua menjaga persatuan, meredam konflik, serta memperkuat kerukunan antarumat beragama.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002780645_1796399883.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-04T14:15:48+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/menag-imbau-umat-beragama-jaga-persatuan-di-sultra-dan-papua-GB5fj"
-    },
-    {
-      "id": "38bd251f1222ea19",
-      "title": "Saat Pikiran Terasa Ruwet, Islam Mengajarkan untuk Muhasabah Diri",
-      "description": "JAKARTA -- Dalam menjalani kehidupan, setiap orang pernah berada dalam situasi ketika perasaan atau beban pikiran terasa sulit dijelaskan. Ada kalanya seseorang merasa sedih tanpa mengetahui penyebabnya, kecewa terhadap...",
-      "originalTitle": "Saat Pikiran Terasa Ruwet, Islam Mengajarkan untuk Muhasabah Diri",
-      "originalDescription": "JAKARTA -- Dalam menjalani kehidupan, setiap orang pernah berada dalam situasi ketika perasaan atau beban pikiran terasa sulit dijelaskan. Ada kalanya seseorang merasa sedih tanpa mengetahui penyebabnya, kecewa terhadap...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/berdzikir_200819235753-198.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-04T13:58:35+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpixhn430/saat-pikiran-terasa-ruwet-islam-mengajarkan-untuk-muhasabah-diri"
     }
   ]
 }
