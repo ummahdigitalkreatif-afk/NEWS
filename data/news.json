@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T20:25:06.675841+00:00",
+  "lastUpdated": "2026-12-08T22:12:52.771222+00:00",
   "total": 500,
-  "newArticles": 223,
+  "newArticles": 214,
   "sourcesChecked": 20,
   "sourcesSucceeded": 17,
   "sourcesFailed": 3,
@@ -11,8 +11,8 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 0,
+      "filtered": 25,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 13,
-      "filtered": 2,
+      "accepted": 12,
+      "filtered": 3,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 16,
-      "filtered": 4,
-      "filteredFootball": 0,
+      "accepted": 13,
+      "filtered": 7,
+      "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 27,
-      "filtered": 23,
-      "filteredFootball": 5,
+      "accepted": 23,
+      "filtered": 27,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -161,7 +161,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7572d43dddc0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "504 Server Error: Gateway Timeout for url: https://www.bernama.com/en/rssfeed.php"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 5,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,216 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 175,
+    "translatedArticles": 178,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2699
+    "cacheEntries": 2735
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "c074863b3413c630",
+      "title": "Terma rujukan jawatankuasa khas siasatan isu mafia korporat dibentang kepada Jemaah Menteri",
+      "description": "KUALA LUMPUR: Jabatan Peguam Negara membentangkan Terma Rujukan (TOR) Jawatankuasa Khas Siasatan terhadap isu mafia korporat kepada Jemaah Menteri pada Jumaat lalu.",
+      "originalTitle": "Terma rujukan jawatankuasa khas siasatan isu mafia korporat dibentang kepada Jemaah Menteri",
+      "originalDescription": "KUALA LUMPUR: Jabatan Peguam Negara membentangkan Terma Rujukan (TOR) Jawatankuasa Khas Siasatan terhadap isu mafia korporat kepada Jemaah Menteri pada Jumaat lalu.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH8MAFIA-O_BHfield_image_listing_featured_v2.var_1796738330.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-08T21:58:50+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1750822/terma-rujukan-jawatankuasa-khas-siasatan-isu-mafia-korporat"
+    },
+    {
+      "id": "85920f279cc7d4b6",
+      "title": "Arab Saudi mencegat dan menghancurkan dua drone Houthi, dua rudal jelajah.",
+      "description": "Arab Saudi menangkap dan menghancurkan dua drone Houthi, dua rudal jelajah. Juru bicara koalisi yang dipimpin Saudi, Turki al‑Maliki, mengatakan pada Selasa bahwa pertahanan udara telah menangkap dan menghancurkan dua drone Houthi yang diluncurkan menuju selatan negara dan dua rudal jelajah yang menargetkan wilayah Riyadh.",
+      "originalTitle": "Saudi Arabia intercepts and destroys two Houthi drones, two cruise missiles",
+      "originalDescription": "Saudi Arabia intercepts and destroys two Houthi drones, two cruise missiles Saudi-led coalition spokesman Turki al-Maliki said on Tuesday that air defences have intercepted and destroyed two Houthi drones launched towards the south of the country and two cruise missiles targeting the Riyadh region.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T21:17:16+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-intercepts-and-destroys-two-houthi-drones-two-cruise"
+    },
+    {
+      "id": "f0b6149c46b32317",
+      "title": "Koalisi Arab Saudi Tembak Jatuh Dua Rudal Kruis Houthi yang Mengarah ke Riyadh",
+      "description": "Koalisi Arab Saudi mengumumkan telah mencegat dan menghancurkan dua rudal kruis yang diluncurkan kelompok Houthi ke arah Riyadh pada Rabu dini hari.",
+      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Dua Rudal Kruis Houthi yang Mengarah ke Riyadh",
+      "originalDescription": "Koalisi Arab Saudi mengumumkan telah mencegat dan menghancurkan dua rudal kruis yang diluncurkan kelompok Houthi ke arah Riyadh pada Rabu dini hari.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796764211287--7OIi6MB.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T21:10:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/e9yl0dz07"
+    },
+    {
+      "id": "f581e44c314eed4f",
+      "title": "Data lebih 5 juta rakyat Australia terjejas dalam serangan siber terhadap Australia Post",
+      "description": "ISTANBUL: Australia Post pada Selasa memaklumkan bahawa data pelanggan dan kakitangannya terjejas dalam serangan siber yang melibatkan lebih lima juta rakyat Australia, lapor Anadolu Ajansi.",
+      "originalTitle": "Data lebih 5 juta rakyat Australia terjejas dalam serangan siber terhadap Australia Post",
+      "originalDescription": "ISTANBUL: Australia Post pada Selasa memaklumkan bahawa data pelanggan dan kakitangannya terjejas dalam serangan siber yang melibatkan lebih lima juta rakyat Australia, lapor Anadolu Ajansi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BHDANTAK_BHfield_image_listing_featured_v2.var_1796736516.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-08T20:56:08+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1750740/data-lebih-5-juta-rakyat-australia-terjejas-dalam-serangan-siber-terhadap"
+    },
+    {
+      "id": "086c8c4fe259faf9",
+      "title": "WHO memperingatkan bahwa hampir 1 juta warga Palestina tinggal di lokasi pengungsian yang rawan banjir di Gaza.",
+      "description": "Organisasi Kesehatan Dunia (WHO) memperingatkan bahwa hampir satu juta warga Palestina tinggal di lokasi pengungsian yang rawan banjir di Gaza. Pada Selasa, WHO memperingatkan bahwa “musim dingin keempat telah tiba di Gaza” saat hampir satu juta warga Palestina tinggal di lokasi pengungsian yang rawan banjir di seluruh Jalur Gaza. “Lebih dari 950.000 orang tinggal di lokasi pengungsian yang rawan banjir. Ribuan orang membutuhkan evakuasi medis, sementara fasilitas kesehatan terus menghadapi kekurangan pasokan medis,” tulis WHO di platform X. “Keluarga-keluarga sudah berada di ambang batas, dan musim dingin lainnya berarti perjuangan lain untuk tetap aman dan sehat,” tambahnya, dengan berjanji terus mendukung layanan kesehatan di seluruh Gaza, namun mencatat bahwa “kebutuhan masih sangat mendesak.” Musim dingin keempat telah tiba di Gaza. Dan orang-orang berjuang untuk tetap aman. Bagi keluarga yang tinggal di tenda dan tempat penampungan darurat, hujan dapat berarti banjir, air terkontaminasi, limbah, dan penyakit. Lebih dari 950.000 orang tinggal di lokasi pengungsian yang rawan banjir. Ribuan orang membutuhkan evakuasi medis, sementara fasilitas kesehatan terus menghadapi kekurangan pasokan medis. Keluarga-keluarga sudah berada di ambang batas, dan musim dingin lainnya berarti perjuangan lain untuk tetap aman dan sehat. WHO terus mendukung layanan kesehatan di seluruh Gaza, tetapi kebutuhan masih sangat mendesak. — Organisasi Kesehatan Dunia (WHO) (@WHO) 8 Desember 2026",
+      "originalTitle": "WHO warns almost 1 million Palestinians live in flood-prone displacement sites in Gaza",
+      "originalDescription": "WHO warns almost 1 million Palestinians live in flood-prone displacement sites in Gaza The World Health Organization (WHO) warned on Tuesday that \"the fourth winter is here in Gaza\" as almost one million Palestinians live in flood-prone displacement sites across the strip. “Over 950 000 people are living in flood-prone displacement sites. Thousands need medical evacuation, while health facilities continue to face a shortage of medical supplies,” the WHO posted on X. “Families are already being pushed to the brink, and another winter means another fight to stay safe and healthy,” it added, vowing continued support to health services across Gaza, but noting that “needs remain dire.” The fourth winter is here in Gaza. And people are struggling to stay safe. For families living in tents and makeshift shelters, rain can mean flooding, contaminated water, sewage and disease. Over 950 000 people are living in flood-prone displacement sites. Thousands need medical evacuation, while health facilities continue to face shortage of medical supplies. Families are already being pushed to the brink, and another winter means another fight to stay safe and healthy. WHO continues to support health services across Gaza, but the needs remain dire. — World Health Organization (WHO) (@WHO) December 8, 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T20:48:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/who-warns-over-950000-gazans-live-flood-prone-displacement-sites"
+    },
+    {
+      "id": "258316142eade71e",
+      "title": "Indonesia tergabung dalam Grup B Piala Asia U20 2027",
+      "description": "Indonesia tergabung dalam Grup B Piala Asia U20 2027 bersama Arab Saudi, Uzbekistan, dan Lebanon setelah ...",
+      "originalTitle": "Indonesia tergabung dalam Grup B Piala Asia U20 2027",
+      "originalDescription": "Indonesia tergabung dalam Grup B Piala Asia U20 2027 bersama Arab Saudi, Uzbekistan, dan Lebanon setelah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/03/05/pemusatan-latihan-timnas-indonesia-u-20-di-surabaya-2744851.jpeg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T20:38:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5908451/indonesia-tergabung-dalam-grup-b-piala-asia-u20-2027"
+    },
+    {
+      "id": "ff4a1d60d085b8fc",
+      "title": "Anggota Parlemen Partai Eisenkot mengundurkan diri karena menentang aliansi dengan partai Arab, ultra‑Ortodoks.",
+      "description": "Anggota Parlemen partai Eisenkot mengundurkan diri karena menentang aliansi dengan partai Arab, ultra‑Ortodoks. Seorang anggota legislatif dari partai Yashar milik Gadi Eisenkot mengundurkan diri pada hari Selasa sebagai penolakan terhadap kemungkinan aliansi dengan partai Palestina atau ultra‑Ortodoks dalam pembentukan pemerintah yang akan datang.  \n\n“Yashar! pemimpin Gadi Eisenkot telah menerima” pengunduran diri anggota legislatif Hili Tropper, kata pernyataan partai.  \n\nDalam sebuah posting di X, Eisenkot mengatakan bahwa Tropper telah memberi tahu dia tentang keputusan tersebut, menulis bahwa “Hili bertindak dengan tepat dan menghormati kesepakatan kami sebelumnya” dan mengucapkan terima kasih kepada Anggota Parlemen atas “kemitraan kami yang telah lama terjalin, atas jalan yang telah kami lalui bersama, dan atas layanan publiknya yang luas atas nama masyarakat Israel.”  \n\nAnggota Knesset Hili Tropper memberi tahu saya tentang keputusannya untuk mengundurkan diri dari Knesset. Hili bertindak secara layak dan menghormati kesepakatan kami sebelumnya. Saya ingin mengucapkan terima kasih kepadanya atas kemitraan jangka panjang, atas jalan bersama, dan atas kontribusi publiknya yang luas demi masyarakat Israel. Saya tidak ragu bahwa ia akan terus berkontribusi dan memengaruhi masa depan negara dengan cara apa pun yang ia pilih, dan saya mendoakan kesuksesan besar baginya ke depannya.  \n\n— Gadi Eisenkot - גדי איזנקוט (@gadi_eisenkot) December 8, 2026",
+      "originalTitle": "Eisenkot party MP resigns over opposition to alliance with Arab, ultra-Orthodox parties",
+      "originalDescription": "Eisenkot party MP resigns over opposition to alliance with Arab, ultra-Orthodox parties A lawmaker from Gadi Eisenkot's Yashar party resigned on Tuesday in opposition to any possible alliance with Palestinian or ultra-Orthodox parties in forming the upcoming government. \"Yashar! leader Gadi Eisenkot has accepted\" lawmaker Hili Tropper's resignation, a party statement said. In a post on X, Eisenkot said that Tropper had informed him of the decision, writing that \"Hili is acting appropriately and honoring our prior agreement\" and thanking the Member of Parliament for \"our long-standing partnership, for the path we have walked together, and for his extensive public service on behalf of Israeli society.\" ח״כ חילי טרופר הודיע לי על החלטתו להתפטר מהכנסת. חילי פועל באופן ראוי ומכבד את הסיכום שלנו מראש. אני מבקש להודות לו על שותפות ארוכת שנים, על הדרך המשותפת ועל עשייתו הציבורית הענפה למען החברה הישראלית. אין לי ספק כי ימשיך לתרום ולהשפיע על עתידה של המדינה בכל דרך שבה יבחר, ואני מאחל לו הצלחה רבה בהמשך. — Gadi Eisenkot - גדי איזנקוט (@gadi_eisenkot) December 8, 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-08T20:29:55+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-party-mp-resigns-over-opposition-alliance-arab-ultra-orthodox"
+    },
+    {
+      "id": "9bda8b947948031e",
+      "title": "FII Institute akan menyoroti 50 pemimpin baru melalui Rising Stars Program.",
+      "description": "RIYADH — Future Investment Initiative (FII) Institute meluncurkan pada hari Selasa Program FII Rising Stars dan membuka pendaftaran untuk kohort perdana. Program yang sangat selektif ini akan mengidentifikasi hanya 50 pemimpin muda di seluruh dunia untuk berkontribusi pada diskusi global tentang investasi, teknologi, kebijakan, riset, dan inovasi. Kandidat yang memenuhi syarat dapat mengajukan permohonan paling lambat 17 Januari 2027. FII Institute mengundang universitas dan akselerator untuk menyebarkan panggilan ini kepada kandidat yang memenuhi syarat dalam jaringan mereka. Pendaftaran terbuka untuk pemimpin muda berusia 21 hingga 35 tahun dengan setidaknya tiga tahun pengalaman profesional di bidang investasi, teknologi, kebijakan, riset, atau inovasi. Kandidat akan dipilih berdasarkan pencapaian mereka, potensi kepemimpinan, dan ambisi untuk memberikan dampak positif. Selama dua tahun, Rising Stars akan memiliki kesempatan belajar dari eksekutif senior melalui mentoring dan mendapatkan wawasan tentang cara dana kekayaan negara (sovereign wealth funds) mendekati investasi jangka panjang. Anggota kohort akan berkontribusi pada sesi khusus di FII PRIORITY Miami 2027, pertemuan FII PRIORITY berikutnya, dan FII10, konferensi unggulan institut di Riyadh. Antara acara, mereka akan berkolaborasi dalam kepemimpinan pemikiran dengan rekan-rekan lintas disiplin. \"Teknologi, perubahan iklim, dan pergeseran geopolitik mengubah pilihan yang dihadapi investor dan pembuat kebijakan,\" kata Chief Executive Officer FII Institute Princess Dr. Maha bint Mishari. \"Pilihan-pilihan itu akan membentuk ekonomi dan komunitas selama beberapa dekade. Melalui Rising Stars, kami memberikan 50 pemimpin muda dari seluruh dunia peran dalam percakapan tersebut hari ini dan kesempatan untuk bekerja dengan orang‑orang yang membuat keputusan itu,\" ujarnya.",
+      "originalTitle": "FII Institute to spotlight 50 emerging leaders through Rising Stars Program",
+      "originalDescription": "RIYADH — The Future Investment Initiative (FII) Institute launched on Tuesday the FII Rising Stars Program and opened applications for its inaugural cohort. The highly selective program will identify just 50 emerging leaders worldwide to contribute to global discussions on investment, technology, policy, research and innovation. Eligible candidates can apply by January 17, 2027. FII Institute invites universities and accelerators to share the call with eligible candidates in their networks. Applications are open to emerging leaders aged 21 to 35 with at least three years of professional experience in investment, technology, policy, research or innovation. Candidates will be selected based on their achievements, leadership potential and ambition to make a positive impact.Over two years, Rising Stars will have opportunities to learn from senior executives through mentoring and gain exposure to how sovereign wealth funds approach long-term investment. Cohort members will contribute to dedicated sessions at FII PRIORITY Miami 2027, subsequent FII PRIORITY Summits and FII10, the institute's flagship conference in Riyadh. Between events, they will collaborate on thought leadership with peers across disciplines.\"Technology, climate change and geopolitical shifts are changing the choices investors and policymakers face,\" said Chief Executive Officer of FII Institute Princess Dr. Maha bint Mishari. \"Those choices will shape economies and communities for decades. Through Rising Stars, we're giving 50 emerging leaders from around the world a role in those conversations today and a chance to work with the people making those decisions,\" she said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806429.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T20:20:41+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666822/saudi-arabia/fii-institute-to-spotlight-50-emerging-leaders-through-rising-stars-program"
+    },
     {
       "id": "19d765861e454ec8",
       "title": "Bahrain Kecam Serangan Houthi Terhadap Arab Saudi dan Serangan ke Stasiun Gas di Khamis Mushait",
@@ -12613,206 +12813,6 @@
       "region": "",
       "publishedAt": "2026-12-05T09:00:00+00:00",
       "originalUrl": "https://islam.nu.or.id/syariah/tiga-alasan-shalat-subuh-dan-ashar-begitu-istimewa-9M603"
-    },
-    {
-      "id": "24825dadb8da6822",
-      "title": "Koalisi mencegat rudal Houthi dan drone menargetkan wilayah Riyadh",
-      "description": "RIYADH - Koalisi untuk Mendukung Legitimasi di Yaman dicegat dan menghancurkan rudal balistik dan sebuah drone diluncurkan ke arah daerah Riyadh, saat Pertahanan Sipil mengeluarkan peringatan darurat di daerah Riyadh dan Farasan Governorate. Sabtu pagi, juru bicara Koalisi Mayor Turki Al- Malki mengumumkan bahwa pertahanan udara telah dicegat dan menghancurkan rudal balistik yang diluncurkan oleh milisi teroris Houthi menuju daerah Riyadh. Kemudian pagi itu, Koalisi mengkonfirmasi interception dan penghancuran sebuah drone diluncurkan oleh milisi menuju daerah yang sama. Sementara itu, Direktorat Umum Pertahanan Sipil mengeluarkan peringatan melalui National Early Warning Plaform untuk Darurat di daerah Riyadh dan Farasan Governorate. Peringatan pertama dikeluarkan di daerah Riyadh Sabtu pagi, diikuti oleh yang lain di Farasan Governorate akhir pagi itu, memperingatkan penduduk untuk potensi bahaya. Pertahanan sipil mendesak warga menerima peringatan darurat untuk tetap tenang, mengikuti instruksi resmi dan segera mencari tempat berlindung di terdekat aman lokasi, lebih baik di dalam gedung atau ruang interior jauh dari jendela. Otoritas juga mendesak publik untuk melaporkan keadaan darurat dengan menelepon 911 di Mekah, Madinah, Riyadh dan Provinsi Timur, atau 998 di bagian lain dari Kerajaan, dan untuk mengikuti petunjuk yang dikeluarkan melalui saluran resmi.",
-      "originalTitle": "Coalition intercepts Houthi missile and drone targeting Riyadh region",
-      "originalDescription": "RIYADH — The Coalition to Support Legitimacy in Yemen intercepted and destroyed a ballistic missile and a drone launched toward the Riyadh region, as Civil Defense issued emergency warnings in the Riyadh region and Farasan Governorate. Early Saturday morning, Coalition spokesperson Maj. Gen. Turki Al-Malki announced that air defenses had intercepted and destroyed a ballistic missile launched by the Houthi terrorist militia toward the Riyadh region. Later that morning, the Coalition confirmed the interception and destruction of a drone launched by the militia toward the same region. Meanwhile, the General Directorate of Civil Defense issued warnings through the National Early Warning Platform for Emergencies in the Riyadh region and Farasan Governorate. The first warning was issued in the Riyadh region early Saturday morning, followed by another in Farasan Governorate late that morning, alerting residents to potential danger. Civil Defense urged residents receiving emergency alerts to remain calm, follow official instructions and immediately seek shelter in the nearest safe location, preferably inside a building or an interior room away from windows. The authority also urged the public to report emergencies by calling 911 in Makkah, Madinah, Riyadh and the Eastern Province, or 998 in other parts of the Kingdom, and to follow instructions issued through official channels.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/05/2804296.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-05T08:35:01+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666742/saudi-arabia/coalition-intercepts-houthi-missile-and-drone-targeting-riyadh-region"
-    },
-    {
-      "id": "51a198c3f995306f",
-      "title": "Shalat Subuh Berjamaah Berpahala seperti Shalat Semalam Suntuk, Apa Maksudnya?",
-      "description": "Shalat Subuh berjamaah disebut berpahala seperti shalat semalam suntuk. Apakah harus disertai shalat Isya berjamaah?",
-      "originalTitle": "Shalat Subuh Berjamaah Berpahala seperti Shalat Semalam Suntuk, Apa Maksudnya?",
-      "originalDescription": "Shalat Subuh berjamaah disebut berpahala seperti shalat semalam suntuk. Apakah harus disertai shalat Isya berjamaah?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-02-19t162645031_1796346926.webp",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T06:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/shalat-subuh-berjamaah-berpahala-seperti-shalat-semalam-suntuk-apa-maksudnya-AB5HB"
-    },
-    {
-      "id": "3feb6c62f0e2a3c8",
-      "title": "Hadapi Ancaman Hoaks, Menkomdigi Dorong Kolaborasi dengan ‘Aisyiyah",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Menteri Komunikasi dan Digital Indonesia (Menkomdigi) Meutya Hafid ajak seluruh jajaran pimpinan dan kader ‘Aisyiyah se jagat raya untuk mewaspadai hoak. Mulai dari jari sendiri, maupun secara kolektif untuk menghalau dampak negatif dari berita hoak. Ajakan itu disampaikan Menkomdigi Meutya Hafid dalam Tanwir II ‘Aisyiyah di Universitas Muhammadiyah Yogyakarta (UMY) pada Sabtu […] The post Hadapi Ancaman Hoaks, Menkomdigi Dorong Kolaborasi dengan ‘Aisyiyah appeared first on Muhammadiyah .",
-      "originalTitle": "Hadapi Ancaman Hoaks, Menkomdigi Dorong Kolaborasi dengan ‘Aisyiyah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Menteri Komunikasi dan Digital Indonesia (Menkomdigi) Meutya Hafid ajak seluruh jajaran pimpinan dan kader ‘Aisyiyah se jagat raya untuk mewaspadai hoak. Mulai dari jari sendiri, maupun secara kolektif untuk menghalau dampak negatif dari berita hoak. Ajakan itu disampaikan Menkomdigi Meutya Hafid dalam Tanwir II ‘Aisyiyah di Universitas Muhammadiyah Yogyakarta (UMY) pada Sabtu […] The post Hadapi Ancaman Hoaks, Menkomdigi Dorong Kolaborasi dengan ‘Aisyiyah appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/hadapi-ancaman-hoaks-menkomdigi-dorong-kolaborasi-dengan-aisyiyah.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T05:57:58+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/hadapi-ancaman-hoaks-menkomdigi-dorong-kolaborasi-dengan-aisyiyah"
-    },
-    {
-      "id": "dc6770eee22dd03d",
-      "title": "Dari Transformasi Digital hingga Kepemimpinan Global, Ini Peta Jalan Muhammadiyah 2047",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Pimpinan Pusat Muhammadiyah Agung Danarto, memaparkan arah kebijakan dan program jangka panjang Persyarikatan menuju 2047 dalam Tanwir II ‘Aisyiyah yang berlangsung di Hotel Prime Universitas Muhammadiyah Yogyakarta (UMY) Jumat malam (4/12). Menurut Agung, visi 2047 merupakan visi antara untuk mencapai tujuan ideal Muhammadiyah, yakni terwujudnya masyarakat Islam yang sebenar-benarnya. Visi tersebut […] The post Dari Transformasi Digital hingga Kepemimpinan Global, Ini Peta Jalan Muhammadiyah 2047 appeared first on Muhammadiyah .",
-      "originalTitle": "Dari Transformasi Digital hingga Kepemimpinan Global, Ini Peta Jalan Muhammadiyah 2047",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Pimpinan Pusat Muhammadiyah Agung Danarto, memaparkan arah kebijakan dan program jangka panjang Persyarikatan menuju 2047 dalam Tanwir II ‘Aisyiyah yang berlangsung di Hotel Prime Universitas Muhammadiyah Yogyakarta (UMY) Jumat malam (4/12). Menurut Agung, visi 2047 merupakan visi antara untuk mencapai tujuan ideal Muhammadiyah, yakni terwujudnya masyarakat Islam yang sebenar-benarnya. Visi tersebut […] The post Dari Transformasi Digital hingga Kepemimpinan Global, Ini Peta Jalan Muhammadiyah 2047 appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/dari-transformasi-digital-hingga-kepemimpinan-global-ini-peta-jalan-muhammadiyah-2047.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T05:50:11+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/dari-transformasi-digital-hingga-kepemimpinan-global-ini-peta-jalan-muhammadiyah-2047"
-    },
-    {
-      "id": "e6126c42d4472068",
-      "title": "Dua Rakaat Sebelum Subuh, Lebih Baik daripada Dunia dan Seisinya",
-      "description": "Rasulullah saw menyebut dua rakaat shalat sunnah sebelum Subuh lebih baik daripada dunia dan seisinya. Apa maksudnya?",
-      "originalTitle": "Dua Rakaat Sebelum Subuh, Lebih Baik daripada Dunia dan Seisinya",
-      "originalDescription": "Rasulullah saw menyebut dua rakaat shalat sunnah sebelum Subuh lebih baik daripada dunia dan seisinya. Apa maksudnya?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsul_1796345992.webp",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T03:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/dua-rakaat-sebelum-subuh-lebih-baik-daripada-dunia-dan-seisinya-hSTCC"
-    },
-    {
-      "id": "baae30f8b377e3f2",
-      "title": "Mengungkap Makna Qur’anal Fajr dalam Surat Al-Isra’ Ayat 78",
-      "description": "Allah menyebut shalat Subuh dengan istilah Qur’anal Fajr dalam Surat Al-Isra’ ayat 78. Apa makna dan keistimewaan di balik penyebutan tersebut?",
-      "originalTitle": "Mengungkap Makna Qur’anal Fajr dalam Surat Al-Isra’ Ayat 78",
-      "originalDescription": "Allah menyebut shalat Subuh dengan istilah Qur’anal Fajr dalam Surat Al-Isra’ ayat 78. Apa makna dan keistimewaan di balik penyebutan tersebut?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ilustrasi-nu-online1_1796345160.webp",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T00:30:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/tafsir/mengungkap-makna-qur-anal-fajr-dalam-surat-al-isra-ayat-78-ajudv"
-    },
-    {
-      "id": "88033702d0ba35bd",
-      "title": "8 keutamaan bulan Rajab dan amalan yang dianjurkan dalam Islam",
-      "description": "Bulan Rajab merupakan salah satu bulan istimewa dalam kalender Hijriah. Dalam ajaran Islam, Rajab termasuk empat bulan ...",
-      "originalTitle": "8 keutamaan bulan Rajab dan amalan yang dianjurkan dalam Islam",
-      "originalDescription": "Bulan Rajab merupakan salah satu bulan istimewa dalam kalender Hijriah. Dalam ajaran Islam, Rajab termasuk empat bulan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/08/14/WhatsApp-Image-2026-08-14-at-15.38.05.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T00:27:38+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5900275/8-keutamaan-bulan-rajab-dan-amalan-yang-dianjurkan-dalam-islam"
-    },
-    {
-      "id": "8f0e8560593294c4",
-      "title": "Kapan 1 Rajab 1448 H? Cek tanggal dan jadwal puasa sunahnya",
-      "description": "Bulan Rajab merupakan salah satu bulan yang dimuliakan dalam kalender Islam. Menjelang pergantian tahun 2026, umat ...",
-      "originalTitle": "Kapan 1 Rajab 1448 H? Cek tanggal dan jadwal puasa sunahnya",
-      "originalDescription": "Bulan Rajab merupakan salah satu bulan yang dimuliakan dalam kalender Islam. Menjelang pergantian tahun 2026, umat ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/01/20/Labuhan-Keraton-Yogyakarta-Di-Parangkusumo-190125-5.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T00:03:46+00:00",
-      "originalUrl": "https://ramadhan.antaranews.com/berita/5900235/kapan-1-rajab-1448-h-cek-tanggal-dan-jadwal-puasa-sunahnya"
     }
   ]
 }
