@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-08T04:25:22.292792+00:00",
-  "total": 401,
-  "newArticles": 215,
+  "lastUpdated": "2026-12-08T04:46:19.456129+00:00",
+  "total": 405,
+  "newArticles": 197,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 49,
-      "accepted": 19,
-      "filtered": 30,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 19,
       "filtered": 31,
-      "filteredFootball": 11,
+      "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7735395f85f0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,117 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 224,
+    "translatedArticles": 228,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2082
+    "cacheEntries": 2092
   },
   "images": {
-    "found": 401,
+    "found": 405,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "ae2df237b4495320",
+      "title": "Yemeni National Arrested for Exploiting Natural Resources in Medina",
+      "description": "Saudi Arabia’s Environmental Security Forces arrested a Yemeni national suspected of illegally exploiting natural resources in Medina.",
+      "originalTitle": "Warga Yaman Ditangkap karena Eksploitasi Material Alam di Madinah",
+      "originalDescription": "Pasukan Keamanan Lingkungan Arab Saudi menangkap seorang warga Yaman yang diduga mengeksploitasi material alam secara ilegal di Madinah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796684024993-UeEaoL1Y.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T04:38:53+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9vwlfzgyq"
+    },
+    {
+      "id": "6ff09d3a68b85452",
+      "title": "Light Rain Warning in the Riyadh Region from Saudi Arabia's BMKG",
+      "description": "The Saudi Arabian Meteorological Authority issued a light rain warning for the Riyadh region today, including the capital and several districts.",
+      "originalTitle": "Peringatan Hujan Ringan di Wilayah Riyadh dari BMKG Arab Saudi",
+      "originalDescription": "Badan Meteorologi Arab Saudi mengeluarkan peringatan hujan ringan di wilayah Riyadh hari ini, termasuk ibu kota dan sejumlah kabupaten.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796678724337-Ux7FLifF.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-08T04:38:16+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/acql43jfp"
+    },
+    {
+      "id": "a02d8aef2be1bd7d",
+      "title": "The Ministry of Religious Affairs develops mosque-based beneficial family guidance",
+      "description": "The Ministry of Religious Affairs (Kemenag) is developing mosque-based beneficial family guidance to strengthen ...",
+      "originalTitle": "Kemenag kembangkan pembinaan keluarga maslahat berbasis masjid",
+      "originalDescription": "Kementerian Agama (Kemenag) tengah mengembangkan pembinaan keluarga maslahat berbasis masjid untuk memperkuat ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22135.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Mosques and Civilization"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T04:36:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5905927/kemenag-kembangkan-pembinaan-keluarga-maslahat-berbasis-masjid"
+    },
+    {
+      "id": "874d8c65adcc1568",
+      "title": "World Bank says food system has potential to become an engine of Indonesia's growth",
+      "description": "The World Bank assesses that Indonesia’s food system has the potential to become one of the engines of economic growth and job creation ...",
+      "originalTitle": "Bank Dunia sebut sistem pangan berpotensi jadi mesin pertumbuhan RI",
+      "originalDescription": "Bank Dunia menilai sistem pangan Indonesia berpotensi menjadi salah satu mesin pertumbuhan ekonomi dan penciptaan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/10/kunjungan-kerja-menteri-perdagangan-di-solo-2903639.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-08T04:27:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5905899/bank-dunia-sebut-sistem-pangan-berpotensi-jadi-mesin-pertumbuhan-ri"
+    },
     {
       "id": "28df46bf8989ee71",
       "title": "Rijalul Fajr: A Youth Movement to Revive the Dawn Prayer That Deserves Support",
