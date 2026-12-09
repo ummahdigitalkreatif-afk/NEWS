@@ -1,19 +1,19 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-09T14:01:56.502210+00:00",
+  "status": "partial",
+  "lastUpdated": "2026-12-09T16:00:07.112002+00:00",
   "total": 500,
-  "newArticles": 274,
+  "newArticles": 232,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 20,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
-      "filteredFootball": 2,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 4,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 37,
+      "raw": 36,
       "accepted": 3,
-      "filtered": 34,
+      "filtered": 33,
       "filteredFootball": 1,
-      "translated": 37,
+      "translated": 36,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 5,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 13,
-      "filtered": 87,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
+      "accepted": 20,
+      "filtered": 30,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -143,8 +143,8 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 47,
-      "filtered": 3,
+      "accepted": 49,
+      "filtered": 1,
       "filteredFootball": 1,
       "translated": 50,
       "translationPartial": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 4,
-      "filtered": 6,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7567ded5e6f0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
@@ -237,31 +237,510 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
-      "filteredFootball": 2,
-      "translated": 50,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 178,
+    "translatedArticles": 182,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 3318
+    "cacheEntries": 3417
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "780e45440a1d6b49",
+      "title": "Iran Versus Bahai, Lahir di Persia hingga Tuduhan Hubungan dengan Israel",
+      "description": "TEHERAN – Penangkapan kembali sejumlah anggota jaringan pengikut agama Bahai oleh Korps Garda Revolusi Islam Iran (IRGC) di Provinsi Isfahan, Iran bagian tengah, baru-baru ini menyoroti kondisi komunitas agama...",
+      "originalTitle": "Iran Versus Bahai, Lahir di Persia hingga Tuduhan Hubungan dengan Israel",
+      "originalDescription": "TEHERAN – Penangkapan kembali sejumlah anggota jaringan pengikut agama Bahai oleh Korps Garda Revolusi Islam Iran (IRGC) di Provinsi Isfahan, Iran bagian tengah, baru-baru ini menyoroti kondisi komunitas agama...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/taman-bahai-mount-carmel-haifa-israel-_140725030946-581.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T15:55:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tps5j6320/iran-versus-bahai-lahir-di-persia-hingga-tuduhan-hubungan-dengan-israel"
+    },
+    {
+      "id": "de9b6df08089e44a",
+      "title": "China wajibkan standar keselamatan tabrakan mobil listrik mulai 2028",
+      "description": "China mengusulkan standar wajib keselamatan kendaraan listrik setelah tabrakan yang mencakup pemantauan kebakaran ...",
+      "originalTitle": "China wajibkan standar keselamatan tabrakan mobil listrik mulai 2028",
+      "originalDescription": "China mengusulkan standar wajib keselamatan kendaraan listrik setelah tabrakan yang mencakup pemantauan kebakaran ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2025/10/19/5.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T15:54:28+00:00",
+      "originalUrl": "https://otomotif.antaranews.com/berita/5910847/china-wajibkan-standar-keselamatan-tabrakan-mobil-listrik-mulai-2028"
+    },
+    {
+      "id": "9def710b965bb284",
+      "title": "Pemprov Kaltim gencar edukasi warga desa soal pengurangan emisi lahan",
+      "description": "Pemerintah Provinsi Kalimantan Timur terus memperkuat pemahaman masyarakat desa, salah satunya di Kabupaten Kutai Barat ...",
+      "originalTitle": "Pemprov Kaltim gencar edukasi warga desa soal pengurangan emisi lahan",
+      "originalDescription": "Pemerintah Provinsi Kalimantan Timur terus memperkuat pemahaman masyarakat desa, salah satunya di Kabupaten Kutai Barat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1002175544.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T15:53:14+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5910843/pemprov-kaltim-gencar-edukasi-warga-desa-soal-pengurangan-emisi-lahan"
+    },
+    {
+      "id": "02f0f4d90663a13e",
+      "title": "Kuasa hukum sebut kondisi korban perundungan di Jakbar memprihatinkan",
+      "description": "Friska Fitria Dwiyetsy selaku kuasa hukum MDR (13), korban perundungan di SMP kawasan Cengkareng, Jakarta Barat ...",
+      "originalTitle": "Kuasa hukum sebut kondisi korban perundungan di Jakbar memprihatinkan",
+      "originalDescription": "Friska Fitria Dwiyetsy selaku kuasa hukum MDR (13), korban perundungan di SMP kawasan Cengkareng, Jakarta Barat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG20261209192908.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T15:44:14+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5910831/kuasa-hukum-sebut-kondisi-korban-perundungan-di-jakbar-memprihatinkan"
+    },
+    {
+      "id": "2c2714c021d35076",
+      "title": "Pusat Nasional untuk Satwa Liar meluncurkan situs web tentang pemulihan Oryx Arab di Arab Saudi",
+      "description": "RIYADH — Pusat Nasional untuk Satwa Liar (NCW) telah meluncurkan situs web interaktif yang didedikasikan untuk oriks Arab, merayakan peningkatan status konservasi spesies tersebut menjadi Hampir Terancam (Near Threatened) dalam Daftar Merah Spesies Terancam Punah International Union for Conservation of Nature (IUCN). Situs web ini juga mendokumentasikan pengalaman dan kontribusi Arab Saudi dalam upaya internasional untuk memulihkan spesies tersebut dan mengembalikannya ke habitat alaminya. Situs web ini berfungsi sebagai sumber informasi bagi publik dan peneliti satwa liar, yang menyatukan informasi ilmiah, data nasional, dan materi visual dalam pengalaman interaktif. **media[2806842]** Situs ini menelusuri sejarah dan distribusi oriks Arab, alasan hilangnya spesies tersebut dari alam liar, serta upaya penyelamatan, pemuliaan, dan reintroduksi spesies, beserta persyaratan untuk mempertahankan populasi dan memulihkan peran ekologisnya. Situs ini juga menampilkan peta interaktif yang menunjukkan lokasi populasi oriks Arab di seluruh Arab Saudi, linimasa tonggak penting dalam pemulihan spesies tersebut, serta data yang diperbarui secara berkala mengenai jumlah populasi dan distribusinya.\n\nSelain itu, situs web ini menyoroti karakteristik oriks Arab, adaptasinya terhadap lingkungan gurun, dan posisinya dalam warisan nasional Arab Saudi, memungkinkan pengunjung untuk menjelajahi kisah spesies tersebut melalui perspektif ilmiah, historis, dan budaya yang terintegrasi. **media[2806844]** Situs ini menampilkan pencapaian dari puluhan tahun upaya nasional, yang menggabungkan program pemuliaan, perawatan veteriner, dan konservasi keragaman genetik dengan perlindungan habitat, reintroduksi, dan pemantauan ilmiah. Platform ini juga menguraikan fondasi pengalaman Arab Saudi, mulai dari pemilihan lokasi reintroduksi dan persiapan individu hewan untuk dilepas, hingga pemantauan populasi, penilaian stabilitasnya, dan penggunaan data untuk memandu keputusan manajemen. Situs ini meny",
+      "originalTitle": "National Center for Wildlife launches website on Arabian Oryx recovery in Saudi Arabia",
+      "originalDescription": "RIYADH — The National Center for Wildlife (NCW) has launched an interactive website dedicated to the Arabian oryx, celebrating the species’ improved conservation status to Near Threatened on the International Union for Conservation of Nature Red List of Threatened Species. The website also documents Saudi Arabia’s experience and contribution to international efforts to restore the species and reintroduce it into its natural habitats. The website serves as an information resource for the public and wildlife researchers, bringing together scientific information, national data, and visual materials in an interactive experience. **media[2806842]** It traces the history and distribution of the Arabian oryx, the reasons for its disappearance from the wild, and efforts to rescue, breed, and reintroduce the species, as well as the requirements for sustaining its populations and restoring its ecological roles. It also features an interactive map showing the locations of Arabian oryx populations across Saudi Arabia, a timeline of key milestones in the species’ recovery, and regularly updated data on population numbers and distribution.Moreover, the website highlights the Arabian oryx’s characteristics, its adaptations to the desert environment, and its place in Saudi Arabia’s national heritage, allowing visitors to explore the species’ story through an integrated scientific, historical, and cultural perspective. **media[2806844]** It showcases the achievements of decades of national efforts, combining breeding programs, veterinary care, and genetic diversity conservation with habitat protection, reintroduction, and scientific monitoring. The platform also outlines the foundations of Saudi Arabia’s experience, from selecting reintroduction sites and preparing individual animals for release to monitoring populations, assessing their stability, and using data to guide management decisions. It highlights the roles of the NCW, royal reserves, national entities, and partners in exp",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806843.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T15:39:24+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666849/saudi-arabia/national-center-for-wildlife-launches-website-on-arabian-oryx-recovery-in-saudi-arabia"
+    },
+    {
+      "id": "da7457177965284b",
+      "title": "Eisenkot menandatangani kesepakatan dengan partai ultra-Ortodoks untuk bergabung dengan pemerintah Israel baru",
+      "description": "Eisenkot menandatangani perjanjian dengan partai ultra-Ortodoks untuk bergabung ke dalam pemerintah Israel baru\n\nDikirim oleh Alex MacDonald pada Rabu, 12/09/2026 - 14:09\n\nLangkah ini menandai pertama kalinya dalam beberapa dekade bahwa United Torah Judaism (Yahudi Taurat Terpadu) masuk ke dalam koalisi tanpa mitra dari Likud.\n\nPemimpin oposisi Israel Gadi Eisenkot berbicara dalam pertemuan fraksinya yang pertama di Knesset pada hari pembukaan parlemen baru di Yerusalem pada 10 November 2026 (Ilia Yefimovich / AFP)\n\nPemimpin oposisi Israel Gadi Eisenkot telah menandatangani perjanjian dengan sebuah partai ultra-Ortodoks yang akan memungkinkan partai tersebut mengambil sejumlah posisi pemerintahan dan memiliki hak veto atas urusan agama dan negara.\n\nUnited Torah Judaism (UTJ), yang merupakan mantan mitra Perdana Menteri Israel Benjamin Netanyahu, akan memiliki portofolio perumahan dan konstruksi, portofolio untuk Yerusalem, Negev, dan Galilea, sebuah jabatan menteri di Kantor Perdana Menteri, dan sebuah jabatan wakil menteri di kementerian pendidikan, menurut Haaretz.\n\nPartai tersebut juga akan mengawasi kementerian dalam negeri, sementara para anggota parlemennya akan memimpin komite keuangan, dalam negeri, dan hak anak di parlemen.\n\nPerjanjian baru ini akan memberikan hak veto kepada partai yang konservatif secara agama tersebut atas serangkaian isu, termasuk hari Sabat, pernikahan dan perceraian, konversi, dan Dinding Barat.\n\nPerjanjian ini juga menyerukan amandemen terhadap undang-undang anti-diskriminasi Israel untuk memungkinkan segregasi gender dalam beberapa pengaturan keagamaan dan budaya.\n\n“Tidak ada legislasi pemerintah yang akan diajukan, dan tidak ada peraturan, resolusi, prosedur, pedoman, atau pengaturan administratif yang akan dirumuskan atau diajukan, serta tidak ada legislasi anggota parlemen swasta yang akan disetujui, yang menyangkut status quo atau urusan agama dan negara, tanpa persetujuan tertulis sebelumnya dari Shas dan United Torah Judaism,”",
+      "originalTitle": "Eisenkot signs deal with ultra-Orthodox party to join new Israeli government",
+      "originalDescription": "Eisenkot signs deal with ultra-Orthodox party to join new Israeli government Submitted by Alex MacDonald on Wed, 12/09/2026 - 14:09 Move marks first time in decades United Torah Judaism enters coalition without a Likud partner Israeli opposition leader Gadi Eisenkot speaks at his first fraction meeting at the Knesset on the opening day of the new parliament in Jerusalem on 10 November 2026 (Ilia Yefimovich / AFP) Off Israeli opposition leader Gadi Eisenkot has signed a deal with an ultra-Orthodox party that will see it take a number of government positions and have veto power on matters of religion and state. United Torah Judaism (UTJ), an erstwhile partner of Israeli Prime Minister Benjamin Netnanyahu, will have the housing and construction portfolio, the portfolio for Jerusalem, the Negev and the Galilee, a ministerial post in the Prime Minister's Office and a deputy ministerial post in the education ministry, according to Haaretz. The party will also oversee the interior ministry, while its MPs will chair the parliament's finance, interior and children's rights committees. The new agreement will grant the religiously conservative party veto power over a range of issues including the Sabbath, marriage and divorce, conversion, and the Western Wall. It also calls for amending Israel's anti-discrimination law to allow gender segregation in some religious and cultural settings. \"No government legislation will be advanced, and no regulations, resolutions, procedures, guidelines or administrative arrangements will be formulated or advanced, nor will private members' legislation be approved, concerning the status quo or matters of religion and state, without the prior written consent of Shas and United Torah Judaism,\" the agreement states. It also stipulates that the government must bring forward legislation on the controversial issue of ultra-Orthodox military service within 15 days of swearing-in. Israel has allowed ultra-Orthodox religious students exemption from mili",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261110__D72B3JB__v1__MidRes__IsraelPoliticsParliament.jpg.jpg?itok=WTVlussD",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T15:17:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/eisenkot-signs-deal-ultra-orthodox-party-join-new-israeli-government"
+    },
+    {
+      "id": "b571cd61484ee9f5",
+      "title": "Lebih dari 5,6 juta dilayani melalui inisiatif sukarelawan di Dua Masjid Suci pada tahun 2026.",
+      "description": "MAKKAH — The Presidency of Religious Affairs at the Grand Mosque and the Prophet’s Mosque mencatat pertumbuhan dalam kerja sukarela pada tahun 2026, melayani lebih dari 5,6 juta penerima manfaat melalui inisiatifnya dan menghasilkan pengembalian ekonomi sebesar SR17,52 juta, naik 154 persen dari tahun sebelumnya. Presidensi mencatat 186 peluang sukarela dengan total 180.145 jam, meningkat 134 persen dalam jam peluang. Sebanyak 1.319 relawan pria dan 573 relawan wanita menyelesaikan 158.144 jam. Dari jumlah tersebut, 168 peluang dilaksanakan di Dua Masjid Suci, dengan total 154.343 jam, sementara 18 peluang jarak jauh menyumbang 25.802 jam. Presidensi juga menyediakan 37 peluang berbasis keterampilan dan melaksanakan beberapa inisiatif khas. Tingkat penyelesaian peluang sukarela mencapai 95 persen, dengan rata‑rata penilaian 4,90 dari lima untuk peluang dan 4,99 dari lima untuk relawan. Upaya ini bertujuan untuk mempromosikan budaya sukarela dan tanggung jawab sosial, melayani pengunjung Dua Masjid Suci, serta mendukung tujuan Saudi Vision 2030.",
+      "originalTitle": "Over 5.6 million served through volunteer initiatives at Two Holy Mosques in 2026",
+      "originalDescription": "MAKKAH — The Presidency of Religious Affairs at the Grand Mosque and the Prophet’s Mosque recorded growth in volunteer work in 2026, serving more than 5.6 million beneficiaries through its initiatives and generating an economic return of SR17.52 million, up 154 percent from the previous year. The presidency recorded 186 volunteer opportunities totaling 180,145 hours, a 134 percent increase in opportunity hours. A total of 1,319 male and 573 female volunteers completed 158,144 hours. Of these, 168 opportunities were implemented at the Two Holy Mosques, totaling 154,343 hours, while 18 remote opportunities accounted for 25,802 hours. The presidency also provided 37 skills-based opportunities and implemented several distinctive initiatives. The completion rate of volunteer opportunities reached 95 percent, with average ratings of 4.90 out of five for opportunities and 4.99 out of five for volunteers.These efforts aimed to promote a culture of volunteerism and social responsibility, serve visitors to the Two Holy Mosques, and support Saudi Vision 2030 goals.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806800.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Masjid dan Peradaban",
+        "Haji dan Umrah"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:39:37+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666847/saudi-arabia/over-56-million-served-through-volunteer-initiatives-at-two-holy-mosques-in-2026"
+    },
+    {
+      "id": "f638e29832e7490c",
+      "title": "Bintang tenis Filipina menarik kerumunan penonton saat kembali ke tanah air",
+      "description": "Pemain peringkat ke-15 dunia, Alexandra Eala, menarik salah satu kerumunan penonton terbesar dalam sejarah tenis saat ia kembali ke Filipina.",
+      "originalTitle": "Filipina tennis star draws crowds on return home",
+      "originalDescription": "World No. 15 player Alexandra Eala drew one of the biggest crowds in tennis history on her return to the Philippines.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796827060.jpg?resize=1920%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T14:37:51+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/filipina-tennis-star-draws-crowds-on-return-home"
+    },
+    {
+      "id": "4280cf73679a932c",
+      "title": "Para aktivis mendesak Belanda untuk menyelidiki Microsoft yang menampung aplikasi militer Israel di pusat data Belanda",
+      "description": "Para kampanye mendesak Belanda untuk menyelidiki Microsoft yang menampung aplikasi militer Israel di pusat data Belanda  \nDikirim oleh Areeb Ullah pada Rabu, 12/09/2026 - 12:00  \n\nBukti whistleblower mengaitkan pusat data Microsoft di Belanda dengan Al Munasseq, sebuah aplikasi militer Israel yang digunakan oleh warga Palestina untuk izin, perawatan medis, dan pergerakan. Microsoft mengatakan bahwa ia menanggapi tuduhan tersebut dan kewajibannya di bawah undang‑undang perlindungan data Eropa “dengan serius” setelah dituduh memfasilitasi aplikasi Israel yang digunakan untuk mengendalikan pergerakan warga Palestina (AFP).  \n\nMicrosoft memungkinkan pusat data mereka di Belanda menampung sebuah aplikasi militer Israel yang digunakan untuk mengendalikan pergerakan warga Palestina di Tepi Barat dan Gaza yang diduduki, menurut sebuah keluhan baru terhadap perusahaan tersebut. Kelompok kampanye Eko dan The Rights Forum yang berbasis di Belanda mengajukan permintaan penegakan kepada regulator Autoriteit Persoonsgegevens (AP) untuk menyelidiki bagaimana Microsoft memungkinkan pusat data Belanda mereka menampung infrastruktur digital untuk Al Munasseq — sebuah aplikasi yang dirancang untuk memfasilitasi sistem izin Israel bagi warga Palestina yang tinggal di Tepi Barat dan Gaza.  \n\nPermintaan yang diajukan pada hari Minggu menjelang rapat umum tahunan Microsoft tersebut mencakup bukti whistleblower internal yang ditinjau secara independen oleh Security Lab Amnesty International. Warga Palestina menggunakan Al Munasseq untuk mengajukan permohonan izin kerja, mengakses perawatan medis, beribadah, dan mengunjungi anggota keluarga. Kelompok‑kelompok tersebut mengatakan bahwa infrastruktur Microsoft membantu menjalankan sistem izin melalui mana Israel membatasi pergerakan warga Palestina.  \n\nMenurut pengajuan tersebut, pusat data West Europe Microsoft di Belanda digunakan untuk memantau, mengamankan, dan mengelola komponen kunci aplikasi tersebut. Materi whistleblower mencakup komp",
+      "originalTitle": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
+      "originalDescription": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres Submitted by Areeb Ullah on Wed, 12/09/2026 - 12:00 Whistleblower evidence links Microsoft’s Dutch data centres to Al Munasseq, an Israeli military application used by Palestinians for permits, medical treatment and movement Microsoft said it takes the allegations its and obligations under European Data protection laws 'seriously' after it was accused of facilitating Israeli app used to control the movement of Palestinians (AFP) Off Microsoft is allowing its data centres in the Netherlands to host an Israeli military application used to control the movement of Palestinians in the occupied West Bank and Gaza, a new complaint against the company has claimed. Campaign groups Eko and the Netherlands-based The Rights Forum submitted an enforcement request to the Autoriteit Persoonsgegevens (AP) regulator to investigate how Microsoft allows its Dutch data centres to host the digital infrastructure for Al Munasseq - an app designed to facilitate Israel’s permit system for Palestinians living in the West Bank and Gaza. The request, submitted on Sunday ahead of Microsoft’s annual general meeting, includes internal whistleblower evidence independently reviewed by Amnesty International’s Security Lab. Palestinians use Al Munasseq to apply for work permits, access medical treatment, pray and visit family members. The groups say Microsoft’s infrastructure helps operate the permit system through which Israel restricts Palestinian movement. According to the submission, Microsoft’s West Europe data centre in the Netherlands is used to monitor, secure and manage key components of the application. The whistleblower material includes technical components associated with a procedure requiring Palestinian permit holders to prove they have returned to the occupied West Bank by submitting a selfie with their phone’s GPS switched on. It also identifies a function that the campaigners sa",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Microsoft%20israel%20reuters.jpg.jpg?itok=40w1rA54",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T14:33:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli-military-app-dutch-data"
+    },
+    {
+      "id": "8516f33fa36db658",
+      "title": "Korban perundungan di Jakbar masuk RS, kuasa hukum buat laporan polisi",
+      "description": "Pihak keluarga MDR (13), korban bullying di SMPN 176 Jakarta, Cengkareng, melayangkan laporan ke Polres Metro Jakarta ...",
+      "originalTitle": "Korban perundungan di Jakbar masuk RS, kuasa hukum buat laporan polisi",
+      "originalDescription": "Pihak keluarga MDR (13), korban bullying di SMPN 176 Jakarta, Cengkareng, melayangkan laporan ke Polres Metro Jakarta ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG_20261209_204816.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:32:00+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5910683/korban-perundungan-di-jakbar-masuk-rs-kuasa-hukum-buat-laporan-polisi"
+    },
+    {
+      "id": "f04299595a20f209",
+      "title": "Kementerian Perdagangan Saudi melakukan lebih dari 27.000 kunjungan inspeksi pada bulan November.",
+      "description": "RIYADH — Kementerian Perdagangan melakukan lebih dari 27.000 kunjungan inspeksi ke usaha komersial dan outlet ritel di seluruh Kerajaan pada bulan November. Inspeksi mencakup usaha komersial, supermarket, gudang, dan outlet yang menjual peralatan listrik dan elektronik. Kementerian menyatakan bahwa inspeksi bertujuan untuk memverifikasi ketersediaan barang dan produk serta berbagai alternatifnya, memastikan tampilan harga yang jelas melalui label harga dan sistem penetapan harga elektronik, serta memantau diskon komersial. Inspeksi juga bertujuan memastikan bahwa usaha komersial mematuhi peraturan kementerian. **media[2806785]**",
+      "originalTitle": "Saudi Commerce Ministry conducts over 27,000 inspection visits in November",
+      "originalDescription": "RIYADH — The Ministry of Commerce conducted more than 27,000 inspection visits to commercial establishments and retail outlets across the Kingdom in November. Inspections covered commercial establishments, supermarkets, warehouses, and outlets selling electrical and electronic appliances. The ministry said the inspections aimed to verify the availability of goods and products and their various alternatives, ensure clear price displays through price tags and electronic pricing systems, and monitor commercial discounts. The inspections also sought to ensure that commercial establishments comply with the ministry’s regulations. **media[2806785]**",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806784.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:26:34+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666846/saudi-arabia/saudi-commerce-ministry-conducts-over-27000-inspection-visits-in-november"
+    },
+    {
+      "id": "12631dc625600b17",
+      "title": "Komisi VIII Ingatkan Kemenhaj soal Risiko Rekening Penampungan Umrah",
+      "description": "JAKARTA -- Anggota Komisi VIII DPR RI, Maman Imanul Haq mengingatkan Kementerian Haji dan Umrah RI (Kemenhaj) agar mengkaji secara matang rencana penerapan escrow account atau rekening penampungan dana...",
+      "originalTitle": "Komisi VIII Ingatkan Kemenhaj soal Risiko Rekening Penampungan Umrah",
+      "originalDescription": "JAKARTA -- Anggota Komisi VIII DPR RI, Maman Imanul Haq mengingatkan Kementerian Haji dan Umrah RI (Kemenhaj) agar mengkaji secara matang rencana penerapan escrow account atau rekening penampungan dana...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/anggota-komisi-viii-dpr-ri-maman-imanul-haq-di_251007220102-678.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:20:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tps7gt430/komisi-viii-ingatkan-kemenhaj-soal-risiko-rekening-penampungan-umrah"
+    },
+    {
+      "id": "a964cc4f6c3bbb76",
+      "title": "Belgia menyelidiki penerbangan yang diduga digunakan oleh Inggris untuk mengirim pasokan militer ke Israel",
+      "description": "Belgium menyelidiki penerbangan yang diduga digunakan oleh Inggris untuk mengirimkan pasokan militer ke Israel Dikirim oleh Katherine Hearst pada Rabu, 09/12/2026 - 13:01 Pemerintah Belgia meneliti tuduhan “pidana” terkait penerbangan yang diambil dari wilayahnya yang berpotensi melanggar embargo senjata Sebuah foto handout dari tentara Israel yang dirilis pada Oktober 2024 menampilkan sebuah jet tempur Israel (handout tentara Israel/AFP) Off Belgium sedang menyelidiki laporan bahwa Inggris telah menggunakan penerbangan dari negara tersebut untuk mengirimkan pasokan militer ke Israel, meskipun ada embargo. Menurut laporan baru yang disusun oleh koalisi organisasi termasuk People’s Embargo for Palestine (PEP) dan Palestinian Youth Movement, pemerintah Inggris telah memfasilitasi ekspor militer ke Israel yang melanggar hukum Belgia. Berjudul “Arms through Belgium: How UK Military Shipments to Israel Violate Belgian Law”, laporan tersebut menyatakan telah ada 67 pelanggaran yang dikonfirmasi dan 159 kemungkinan pelanggaran sejak September 2025. Belgia melarang transit senjata ke Israel pada Mei 2024, diikuti dengan larangan barang militer untuk penggunaan Israel pada Januari 2026. Menteri Transportasi Belgia Jean‑Luc Crucke mengatakan Brussels akan meninjau “potensi proses pidana” jika penerbangan yang dilaporkan melanggar embargo. “Setelah menerima dua tabel yang mencantumkan nomor penerbangan yang dipertanyakan, kantor menteri meneruskannya ke penasihat hukum negara dengan instruksi untuk memberi tahu kantor kejaksaan publik sesegera mungkin,” kata kementerian dalam pernyataan yang dikirim ke Middle East Eye. “Hal ini akan dilakukan dalam waktu sangat singkat. Secara bersamaan, Kedutaan Besar Belgia di London akan meminta informasi dari otoritas bea cukai Inggris mengenai air waybill untuk penerbangan tersebut.” MEE menghubungi Foreign Office Inggris (FCDO) untuk pernyataan, tetapi tidak menerima respons pada saat publikasi. ‘Parlemen disesatkan’ Menurut laporan ters",
+      "originalTitle": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel",
+      "originalDescription": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel Submitted by Katherine Hearst on Wed, 12/09/2026 - 13:01 Belgian government looking into 'criminal' charges over flights taken from its territory in potential violation of arms embargo A handout picture from the Israeli army released in October 2024 shows an Israeli fighter jet (Israeli army handout/AFP) Off Belgium is investigating reports that the UK has been using flights from the country to send military supplies to Israel , despite an embargo. According to a new report produced by a coalition of organisations including the People’s Embargo for Palestine (PEP) and the Palestinian Youth Movement, the UK government has been facilitating military exports to Israel in violation of Belgium law. Titled \"Arms through Belgium: How UK Military Shipments to Israel Violate Belgian Law\", the report said there had been 67 confirmed and 159 possible breaches since September 2025. Belgium banned the transit of arms to Israel in May 2024, followed by a ban on military goods for Israeli use in January 2026. Belgian Transport Minister Jean-Luc Crucke said Brussels would look into “potential criminal proceedings” if the reported flights were in violation of the embargo. “After receiving two tables listing the flight numbers in question, the minister’s office forwarded them to the state’s legal counsel with instructions to notify the public prosecutor’s office as soon as possible,” the ministry said in a statement sent to Middle East Eye. “This will be done very shortly. Concurrently, the Belgian Embassy in London will request information from British customs authorities concerning the air waybills for these flights.” MEE contacted the UK Foreign Office (FCDO) for a statement, but received no response by the time of publication. 'Parliament was misled' According to the report, exports from UK subsidiaries of Israel's Elbit Systems and Moog Wolverhampton account for nearly 80 percent of all con",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP%20Israeli%20fighter%20jet.jpg.jpg?itok=mbCMyjOo",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T14:16:43+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/belgium-investigating-flights-allegedly-used-uk-military-supplies-israel"
+    },
+    {
+      "id": "7835abe7244ce3d5",
+      "title": "Kasus Bullying Malang, MUI Bedakan Usia Baligh dan Kematangan Akal",
+      "description": "JAKARTA -- Wakil Ketua Komisi Fatwa Majelis Ulama Indonesia (MUI), Prof KH Shofiyullah Muzammil, menjelaskan perbedaan konsep kedewasaan dalam perspektif Islam menyusul polemik penanganan para tersangka kasus pembunuhan terhadap...",
+      "originalTitle": "Kasus Bullying Malang, MUI Bedakan Usia Baligh dan Kematangan Akal",
+      "originalDescription": "JAKARTA -- Wakil Ketua Komisi Fatwa Majelis Ulama Indonesia (MUI), Prof KH Shofiyullah Muzammil, menjelaskan perbedaan konsep kedewasaan dalam perspektif Islam menyusul polemik penanganan para tersangka kasus pembunuhan terhadap...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/bullying_240221211813-371.png",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Dakwah dan Ulama"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:14:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tps7ae430/kasus-bullying-malang-mui-bedakan-usia-baligh-dan-kematangan-akal"
+    },
+    {
+      "id": "df0ec7958073262d",
+      "title": "Arab Saudi mengizinkan lembaga swasta dan nirlaba untuk membayar denda secara angsuran",
+      "description": "RIYADH — Kementerian Sumber Daya Manusia dan Pembangunan Sosial telah meluncurkan layanan yang memungkinkan entitas di sektor swasta dan nirlaba untuk membayar denda finansial yang terutang kepada negara secara angsuran. Kementerian tersebut menyatakan bahwa layanan ini bertujuan untuk membantu entitas mengelola kewajiban finansial mereka, meningkatkan stabilitas mereka, serta mendukung kelangsungan dan pertumbuhan bisnis di pasar tenaga kerja. Layanan ini diperkenalkan dalam rangka pelaksanaan Keputusan Kabinet No. 105, tertanggal 7 Juli 2026 (22 Muharram 1448 H), dan sesuai dengan aturan serta prosedur yang disetujui oleh Kementerian Keuangan. Permohonan angsuran dapat diajukan secara elektronik melalui platform Etimad, dengan permohonan yang memenuhi persyaratan kelayakan akan diteruskan ke Kementerian Keuangan untuk ditinjau dan diputuskan dalam batas waktu yang ditentukan oleh undang-undang. Kementerian tersebut mendesak entitas yang ingin memanfaatkan layanan ini untuk meninjau persyaratan yang berlaku dan mengajukan permohonan mereka melalui platform tersebut paling lambat 31 Desember 2026.",
+      "originalTitle": "Saudi Arabia allows private and nonprofit establishments to pay fines in installments",
+      "originalDescription": "RIYADH — The Ministry of Human Resources and Social Development has introduced a service allowing private and nonprofit sector establishments to pay financial penalties owed to the state in installments. The ministry said the service aims to help establishments manage their financial obligations, enhance their stability, and support business continuity and growth in the labor market. The service was introduced in implementation of Cabinet Resolution No. 105, dated July 7, 2026 (Muharram 22, 1448 AH), and in accordance with the rules and procedures approved by the Ministry of Finance. The installment applications can be submitted electronically through the Etimad platform, with applications that meet the eligibility requirements referred to the Ministry of Finance for review and decision within the prescribed statutory timeframes. It urged establishments wishing to benefit from the service to review the applicable requirements and submit their applications through the platform no later than December 31, 2026.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806766.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:09:59+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666845/saudi-arabia/saudi-arabia-allows-private-and-nonprofit-establishments-to-pay-fines-in-installments"
+    },
+    {
+      "id": "d9a72d8a0f9cee25",
+      "title": "Apakah Europe berada di ambang World War Three?",
+      "description": "Apakah Eropa berada di ambang Perang Dunia Ketiga? Diajukan oleh John Rees pada Senin, 12/07/2026 - 21:52 Di tengah upaya persenjataan kembali dan bentrokan anggaran, ketegangan meningkat di seluruh benua. Sebuah kapal kargo Rusia di Teluk Finlandia terbakar setelah serangan drone pada 21 November 2026 (Penjaga Perbatasan Finlandia/AFP) Pilihlah metafora Anda: “cakrawala sedang menggelap”, “awan badai berkumpul”, atau mungkin renungan Sir Edward Grey sebelum Perang Dunia Pertama - bahwa “lampu-lampu sedang padam di seluruh Eropa, kita tidak akan melihatnya menyala lagi dalam masa hidup kita”. Semuanya menggambarkan hal yang sama: dorongan yang tak terbantahkan menuju perang oleh kalangan politik Eropa. Perdana Menteri Inggris Andy Burnham telah memberi tahu 100.000 veteran militer untuk bersiap untuk dinas aktif. Dalam surat yang dikirim bulan lalu kepada mantan anggota angkatan bersenjata, pemerintah mendorong mereka untuk mendaftar sukarela untuk berpartisipasi dalam latihan dan pelatihan, serta memastikan detail kontak mereka selalu diperbarui. Panggilan wajib militer ini datang pada minggu yang sama ketika dinas intelijen Inggris mengeluarkan pernyataan peringatan bahwa perusahaan senjata yang berbasis di Inggris dan memasok senjata ke Ukraina mungkin terbuka terhadap pembalasan. Peringatan itu datang setelah terungkap bahwa perusahaan senjata Ukraina yang berbasis di Inggris, UForce, adalah pemasok yang kemungkinan besar menyediakan drone laut yang bertanggung jawab atas karamnya kapal perang Rusia di pelabuhan Benghazi, Libya. Serangan itu dikutuk sebagai pelanggaran integritas teritorial Libya oleh rezim yang didukung Barat di Tripoli dan rezim oposisi di Benghazi. Libya telah mengancam akan menyerang aset-aset Ukraina sebagai pembalasan. Titik panas Baltik Dalam serangan drone terpisah pada minggu yang sama dengan serangan di Libya, sebuah kapal kargo Rusia terkena di Teluk Finlandia, memicu operasi penyelamatan dan peningkatan keamanan. Moskow menuduh Kyiv ",
+      "originalTitle": "Is Europe on the brink of World War Three?",
+      "originalDescription": "Is Europe on the brink of World War Three? Submitted by John Rees on Mon, 12/07/2026 - 21:52 Amid rearmament drives and budget clashes, tensions are rising across the continent A Russian cargo ship in the Gulf of Finland caught fire after a drone attack on 21 November 2026 (Finnish Border Guard/AFP) Off Pick your metaphor: “the horizon is darkening”, “the storm clouds are gathering”, or perhaps Sir Edward Grey ’s pre-First World War musing - that “the lamps are going out all over Europe, we shall not see them lit again in our lifetime”. They all describe the same thing: the unmistakable drive to war by the European political establishment. UK Prime Minister Andy Burnham has told 100,000 military veterans to get ready for active service. In a letter sent last month to former armed service members, the government encouraged them to volunteer for participation in exercises and training, and to make sure their contact details were up to date. The call-up came in the same week that Britain’s intelligence service issued a statement warning that arms firms based in the UK that are supplying Ukraine with weapons might be open to reprisals. The warning came after it was revealed that a British-based Ukrainian arms firm, UForce, was the likely supplier of the sea drones responsible for sinking a Russian warship in the Libyan port of Benghazi. The attack was condemned as a violation of Libyan territorial integrity by both the western-backed regime in Tripoli and the opposition regime in Benghazi. Libya has threatened to attack Ukrainian assets in retaliation. Baltic flashpoint In a separate drone strike the same week as the attack in Libya, a Russian cargo vessel was hit in the Gulf of Finland, prompting a rescue operation and heightened security. Moscow has accused Kyiv of trying to expand the war into the Baltic Sea, while some Nato members have debated shipping restrictions and interceptions to target Russia’s “ shadow fleet ”. Ukrainian strikes on Russia’s St Petersburg ar",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/russian-ship-gulf-finland-fire-november-2026-finnish-border-guard-afp.jpg.jpg?itok=rFUmpjOH",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T14:05:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/europe-brink-world-war-three"
+    },
+    {
+      "id": "2163578e1fd3c55b",
+      "title": "MUI Sosialisasikan Fatwa Vape, Bandingkan dengan Dua Fatwa Lainnya",
+      "description": "JAKARTA -- Majelis Ulama Indonesia (MUI) memperkuat pemahaman dan penyamaan pandangan mengenai Fatwa Nomor 131 Tahun 2026 tentang Hukum Menggunakan Rokok Elektrik (REL)/Vape. Sosialisasi tersebut melibatkan pimpinan MUI bidang...",
+      "originalTitle": "MUI Sosialisasikan Fatwa Vape, Bandingkan dengan Dua Fatwa Lainnya",
+      "originalDescription": "JAKARTA -- Majelis Ulama Indonesia (MUI) memperkuat pemahaman dan penyamaan pandangan mengenai Fatwa Nomor 131 Tahun 2026 tentang Hukum Menggunakan Rokok Elektrik (REL)/Vape. Sosialisasi tersebut melibatkan pimpinan MUI bidang...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/rokok-ilegal-yang-dimusnahkan-bea_261204161751-756.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Dakwah dan Ulama"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T14:04:53+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tps745430/mui-sosialisasikan-fatwa-vape-bandingkan-dengan-dua-fatwa-lainnya"
+    },
+    {
+      "id": "d621f13b48fc1287",
+      "title": "Empat Ayat Alquran tentang Keutamaan Dzikir dan Mengingat Allah",
+      "description": "JAKARTA -- Dzikir merupakan salah satu amalan yang dianjurkan dalam Islam karena menjadi sarana bagi seorang Muslim untuk senantiasa mengingat Allah SWT. Keutamaan dzikir bahkan dijelaskan dalam empat ayat...",
+      "originalTitle": "Empat Ayat Alquran tentang Keutamaan Dzikir dan Mengingat Allah",
+      "originalDescription": "JAKARTA -- Dzikir merupakan salah satu amalan yang dianjurkan dalam Islam karena menjadi sarana bagi seorang Muslim untuk senantiasa mengingat Allah SWT. Keutamaan dzikir bahkan dijelaskan dalam empat ayat...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/berdzikir_200819235753-198.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T13:59:27+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tps6v3430/empat-ayat-alquran-tentang-keutamaan-dzikir-dan-mengingat-allah"
+    },
+    {
+      "id": "ba3acd790507c0e8",
+      "title": "Saudi Arabia mengubah peraturan pekerja domestik untuk memperkuat hak tenaga kerja dan perlindungan kontrak.",
+      "description": "RIYADH — Arab Saudi telah memperkenalkan amandemen terhadap Peraturan tentang Pekerja Rumah Tangga dan yang sejenisnya untuk memperkuat stabilitas kontrak serta melindungi hak-hak pemberi kerja dan pekerja rumah tangga. Kementerian Sumber Daya Manusia dan Pembangunan Sosial menyatakan bahwa amandemen tersebut bertujuan untuk memperjelas kewajiban kedua belah pihak serta tanggung jawab perusahaan dan agen perekrutan, sekaligus meningkatkan efisiensi dan kualitas layanan di sektor ini. Amandemen ini didasarkan pada ketentuan Undang-Undang Ketenagakerjaan dan mengikuti peninjauan praktik terbaik internasional di sektor tenaga kerja rumah tangga, serta konsultasi dengan otoritas terkait dan para penerima manfaat melalui platform konsultasi publik Istitlaa. Amandemen ini berupaya menjaga martabat pekerja rumah tangga, melindungi hak-hak finansial dan kontrak mereka, melarang kerja paksa dan diskriminasi, serta memastikan lingkungan kerja yang aman dan sehat. Amandemen ini juga menekankan kewajiban pekerja rumah tangga untuk melaksanakan tugas-tugas yang telah disepakati, menjaga harta benda pemberi kerja dan anggota keluarganya, menghormati privasi mereka, serta mematuhi hukum dan peraturan yang berlaku di Kerajaan.",
+      "originalTitle": "Saudi Arabia amends domestic worker regulations to strengthen labor rights and contractual protections",
+      "originalDescription": "RIYADH — Saudi Arabia has introduced amendments to the Regulations for Domestic Workers and the Like to strengthen contractual stability and protect the rights of employers and domestic workers. The Ministry of Human Resources and Social Development said the amendments aim to clarify the obligations of both parties and the responsibilities of recruitment companies and agencies, while improving the sector’s efficiency and service quality. The amendments are based on the provisions of the Labor Law and follow a review of international best practices in the domestic labor sector, as well as consultations with relevant authorities and beneficiaries through the Istitlaa public consultation platform. The amendments seek to safeguard the dignity of domestic workers, protect their financial and contractual rights, prohibit forced labor and discrimination, and ensure a safe and healthy working environment. They also emphasize domestic workers’ obligations to perform agreed-upon duties, safeguard the property of employers and their family members, respect their privacy, and comply with the Kingdom’s applicable laws and regulations.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806752.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T13:57:07+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666843/saudi-arabia/saudi-arabia-amends-domestic-worker-regulations-to-strengthen-labor-rights-and-contractual-protections"
+    },
     {
       "id": "09d8ae998c9df6f8",
       "title": "IRGC Iran menyatakan akan mempertahankan kendali atas Selat Hormuz",
@@ -440,7 +919,7 @@
     {
       "id": "0722b8eb6fd4ff83",
       "title": "Bahkan ketika BBC mengingat Gaza, mereka tetap memutihkan genosida Israel",
-      "description": "Meskipun BBC mengingat Gaza, ia menutupi genosida Israel  \nDikirim oleh Jonathan Cook pada Sel, 12/08/2026 - 17:06  \n\nSelama berbulan‑bulan, jaringan tersebut sebagian besar mengabaikan penderitaan Palestina, mengurangi tekanan pada pemerintah Inggris yang bersekongkol.  \n\nSeorang demonstran memegang papan dengan pesan anti‑BBC selama demonstrasi pro‑Palestina di pusat London pada 23 Maret 2025 (Benjamin Cremel/AFP)  \n\nOff  \nMudah, terutama bagi non‑jurnalis, untuk tidak menyadari bagaimana laporan BBC yang tampak simpatik tentang Gaza — seperti yang minggu ini ditayangkan pada berita malam, menampilkan penduduk enclave yang secara harfiah berendam setinggi pinggang dalam limbah di kota‑kemping tenda mereka — sebenarnya berfungsi sebagai propaganda untuk Israel. Kerangka dalam laporan Senin malam itu, sekali lagi, sepenuhnya mengabaikan konsensus hukum, hak asasi manusia, dan akademik bahwa Israel sedang melakukan genosida di Gaza, tepat sesuai dengan Konvensi Genosida.  \n\nOrang‑orang Gaza yang tenggelam dalam limbah bukanlah kegagalan Israel dalam menangani bencana kemanusiaan, seperti yang terus disarankan oleh reporter BBC Lucy Williamson. Itu adalah ciri khas bentuk genosida Israel, yang tercantum dalam salah satu dari lima tindakan genosida Konvensi: “Secara sengaja menimbulkan pada kelompok tersebut kondisi kehidupan yang dihitung untuk menyebabkan kehancuran fisiknya secara keseluruhan atau sebagian.”  \n\nBagi BBC, pertanyaan yang diajukan adalah apakah Israel sudah cukup melakukan sesuatu untuk mengatasi “bencana kemanusiaan” Gaza. Tetapi itu bukan masalahnya sama sekali. Israel merancang bencana ini melalui penenggelaman Gaza selama tiga tahun; penghancuran infrastruktur sipil enclave, termasuk rumah‑rumah, sekolah, rumah sakit, toko roti, kantor pemerintah, pembangkit listrik, dan sistem pembuangan limbah. Semua itu direncanakan dengan cermat. Itu bukan kecelakaan, begitu pula tekad Israel untuk terus memblokir bantuan yang dapat meringankan penderitaan Gaz",
+      "description": "Bahkan ketika BBC mengingat Gaza, itu menggelapkan pembantaian Israel Diberikan oleh Jonathan Cook pada Tue, 12 / 08 / 2026 - 17: 06 Selama berbulan-bulan, jaringan tersebut telah mengabaikan penderitaan Palestina, mengurangi tekanan pada pemerintahan Inggris yang terlibat Seorang demonstran mengangkat sebuah plakat dengan pesan anti- BBC selama demonstrasi di pusat London pada 23 Maret 2025 (Benjamin Cremel / AFP) Off Hal ini mudah, terutama bagi wartawan yang tidak sah, untuk melewatkan bagaimana laporan BBC yang tampaknya simpatik di Gaza - seperti satu minggu ini di berita malam, menunjukkan penduduk enclave secara harafiah mengarungi limbah di kota tenda mereka - sebenarnya berfungsi sebagai propaganda bagi Israel. Perbaikan dalam laporan Senin malam, sekali lagi, sepenuhnya mengabaikan hukum, hak asasi manusia dan konsensus ilmiah bahwa Israel melakukan genosida di Gaza, tepatnya sesuai dengan Konvensi Genosida. Orang-orang Gaza tenggelam dalam limbah bukanlah kegagalan Israel untuk mengatasi bencana kemanusiaan, sebagai reporter BBC Lucy Williamson terus menyarankan. Ini adalah ciri khas dari bentuk genosida Israel, dihitung dalam salah satu dari lima tindakan genosida Konvensi: \"sengaja menimbulkan kondisi masyarakat kehidupan dihitung untuk membawa kehancuran fisik secara keseluruhan atau sebagian\". Bagi BBC, pertanyaan yang diajukan adalah apakah Israel melakukan cukup untuk mengatasi \"bencana kemanusiaan\" Gaza. Tapi itu tidak masalah sama sekali. Israel merekayasa bencana ini melalui tiga tahun demi tahun demi tahun, penghancuran infrastruktur sipil di daerah itu, termasuk rumah, sekolah, rumah sakit, toko roti, kantor pemerintah, pembangkit listrik dan sistem pembuangan. Semua itu direncanakan dengan hati-hati. Itu bukan kecelakaan, juga bukan tekad Israel untuk terus memblokir bantuan yang mungkin meringankan penderitaan Gaza. Setelah menghancurkan infrastruktur enclave dan memaksa 1,4 juta orang ke tenda tipis, Israel sekarang dapat memasukkan hujan mu",
       "originalTitle": "Even when the BBC remembers Gaza, it whitewashes Israel's genocide",
       "originalDescription": "Even when the BBC remembers Gaza, it whitewashes Israel's genocide Submitted by Jonathan Cook on Tue, 12/08/2026 - 17:06 For months, the network has largely ignored Palestinian suffering, easing pressure on a complicit UK government A protester holds up a placard with an anti-BBC message during a pro-Palestinian demonstration in central London on 23 March 2025 (Benjamin Cremel/AFP) Off It is easy, especially for non-journalists, to miss how a seemingly sympathetic BBC report on Gaza - like one this week on the evening news, showing the enclave’s inhabitants literally wading waist-deep through sewage in their tent cities - actually serves as propaganda for Israel . The framing in Monday night’s report, once again, entirely ignored the legal, human rights and scholarly consensus that Israel is carrying out a genocide in Gaza , precisely in accordance with the Genocide Convention . Gaza’s people drowning in sewage isn’t a failure by Israel to address a humanitarian catastrophe, as BBC reporter Lucy Williamson kept suggesting. It is a distinctive feature of Israel’s form of genocide , enumerated in one of the Convention’s five acts of genocide : “Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part.” For the BBC, the question posed is whether Israel is doing enough to address Gaza’s “humanitarian catastrophe”. But that is not the issue at all. Israel engineered this catastrophe through its three-year levelling of Gaza; its destruction of the enclave’s civilian infrastructure, including its homes, schools, hospitals, bakeries, government offices, power stations and sewage systems. All of that was carefully planned. It was not an accident, nor is Israel’s determination to continue blocking aid that might alleviate Gaza’s suffering. Having destroyed the enclave’s infrastructure and forced 1.4 million people into flimsy tents, Israel can now incorporate winter rains into its genocidal war of attrition",
       "translated": true,
@@ -12324,481 +12803,6 @@
       "region": "",
       "publishedAt": "2026-12-07T09:58:18+00:00",
       "originalUrl": "https://www.arabnews.com/business/investors-will-inevitably-come-to-saudi-arabia-us-investment-tycoon-ken-fisher-tells-al-eqtisadiah-3015529"
-    },
-    {
-      "id": "9258927498884baf",
-      "title": "Bahas RUU Pengelolaan Keuangan Haji, Muhammadiyah Tekankan Perlindungan Dana Umat",
-      "description": "REPUBLIKA.CO.ID, JAKARTA -- Pimpinan Pusat (PP) Muhammadiyah melalui Lembaga Pembinaan Haji dan Umrah (LPHU) menghadiri Rapat Dengar Pendapat Umum (RDPU) bersama Panitia Kerja (Panja) Komisi VIII DPR RI di...",
-      "originalTitle": "Bahas RUU Pengelolaan Keuangan Haji, Muhammadiyah Tekankan Perlindungan Dana Umat",
-      "originalDescription": "REPUBLIKA.CO.ID, JAKARTA -- Pimpinan Pusat (PP) Muhammadiyah melalui Lembaga Pembinaan Haji dan Umrah (LPHU) menghadiri Rapat Dengar Pendapat Umum (RDPU) bersama Panitia Kerja (Panja) Komisi VIII DPR RI di...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207165459-797.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T09:56:35+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpo6ab484/bahas-ruu-pengelolaan-keuangan-haji-muhammadiyah-tekankan-perlindungan-dana-umat"
-    },
-    {
-      "id": "af8f29e0afef8ded",
-      "title": "Indonesia dan Qatar jajaki perluasan kerja sama keagamaan",
-      "description": "Kementerian Agama menjajaki perluasan kerja sama keagamaan dengan Pemerintah Qatar dalam memperkuat kualitas ...",
-      "originalTitle": "Indonesia dan Qatar jajaki perluasan kerja sama keagamaan",
-      "originalDescription": "Kementerian Agama menjajaki perluasan kerja sama keagamaan dengan Pemerintah Qatar dalam memperkuat kualitas ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/22095.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T09:53:44+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5904279/indonesia-dan-qatar-jajaki-perluasan-kerja-sama-keagamaan"
-    },
-    {
-      "id": "1df452e269f1e8ac",
-      "title": "Pengeboman Israel menewaskan anak Palestina yang mencari perawatan di Yordania.",
-      "description": "Pengeboman Israel menewaskan anak Palestina yang mencari perawatan di Yordania. Sebuah pengeboman Israel melukai secara fatal Hamza Sami Tabash, seorang anak Palestina dari Abadan al‑Kabira, timur Khan Younis di Gaza selatan. Dia meninggal di Yordania saat menerima perawatan atas lukanya, lapor agen berita Palestina Wafa. Terpisah tadi pagi, pesawat tempur Israel menyerang sebuah rumah di lingkungan Sheikh Radwan di Kota Gaza utara, menewaskan dua orang Palestina, termasuk seorang anak, dan melukai lainnya.",
-      "originalTitle": "Israeli bombing kills Palestinian child who sought treatment in Jordan",
-      "originalDescription": "Israeli bombing kills Palestinian child who sought treatment in Jordan An Israeli bombing fatally wounded Hamza Sami Tabash, a Palestinian child from Abasan al-Kabira, east of Khan Younis in southern Gaza. He died in Jordan while receiving treatment for his injuries, the Palestinian news agency Wafa reported. Seperately earlier this morning, Israeli warplanes struck a home in the Sheikh Radwan neighbourhood in northern Gaza City, killing two Palestinians, including a child, and wounding others.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T09:52:27+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombing-kills-palestinian-child-who-sought-treatment-jordan"
-    },
-    {
-      "id": "30f87be343c33218",
-      "title": "Arabian Dyar merayakan peluncuran Tahap 1 proyek Dyar Al-Haram di Makkah.",
-      "description": "Dalam kehadiran CEO Royal Commission for Makkah City and Holy Sites Saleh Al-Rasheed, Arabian Dyar Real Estate Development merayakan peresmian fase pertama proyek “Dyar Al-Haram 1” di Masar Destination di Makkah pada 2 Desember. Fase ini terdiri dari dua menara residensial, bagian dari 13 yang direncanakan untuk proyek yang selesai. Ini menjadikan perusahaan sebagai pengembang properti pertama yang menyelesaikan fase awal proyek residensial di destinasi tersebut. Pencapaian ini r",
-      "originalTitle": "Arabian Dyar celebrates inauguration of Phase 1 of Dyar Al-Haram project in Makkah",
-      "originalDescription": "In the presence of the CEO of the Royal Commission for Makkah City and Holy Sites Saleh Al-Rasheed, Arabian Dyar Real Estate Development celebrated the inauguration of the first phase of the “Dyar Al-Haram 1” project at Masar Destination in Makkah on Dec. 2. This phase comprises two residential towers, part of the 13 planned for the completed project. It makes the company the first real estate developer to complete the initial phase of a residential project at the destination. This achievement r",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796637099350-315499c162a3fbf3.jpeg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T09:40:33+00:00",
-      "originalUrl": "https://www.arabnews.com/corporate-and-sponsored-content/arabian-dyar-celebrates-inauguration-of-phase-1-of-dyar-al-haram-project-in-makkah-3015532"
-    },
-    {
-      "id": "f7d2919833c9dbfc",
-      "title": "Bahaya Hoaks di Era Digital: Mengapa Islam Memerintahkan Kita untuk Tabayyun?",
-      "description": "JAKARTA -- Di era digital, sebuah informasi dapat menyebar ke ribuan orang hanya dalam hitungan menit bahkan detik. Satu unggahan di media sosial bisa memancing kemarahan, membentuk opini, hingga...",
-      "originalTitle": "Bahaya Hoaks di Era Digital: Mengapa Islam Memerintahkan Kita untuk Tabayyun?",
-      "originalDescription": "JAKARTA -- Di era digital, sebuah informasi dapat menyebar ke ribuan orang hanya dalam hitungan menit bahkan detik. Satu unggahan di media sosial bisa memancing kemarahan, membentuk opini, hingga...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi_260113055252-150.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T09:29:04+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpo50g430/bahaya-hoaks-di-era-digital-mengapa-islam-memerintahkan-kita-untuk-tabayyun"
-    },
-    {
-      "id": "d426f4a77daf7d0f",
-      "title": "Begal Bersajam Beraksi di Cilincing, Warga Baru Pulang Kerja Jadi Korban",
-      "description": "Warga berinisial NM (25) menjadi korban begal di Jalan Rorotan IV, Cilincing, Jakarta Utara. Motor dan sejumlah barang korban dibawa kabur kelompok begal itu.",
-      "originalTitle": "Begal Bersajam Beraksi di Cilincing, Warga Baru Pulang Kerja Jadi Korban",
-      "originalDescription": "Warga berinisial NM (25) menjadi korban begal di Jalan Rorotan IV, Cilincing, Jakarta Utara. Motor dan sejumlah barang korban dibawa kabur kelompok begal itu.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/15/ilustrasi-pembegalan-1784104797218_169.png?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T09:27:33+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8787268/begal-bersajam-beraksi-di-cilincing-warga-baru-pulang-kerja-jadi-korban"
-    },
-    {
-      "id": "fae6ca859841089e",
-      "title": "Menteri Pertahanan Israel menuduh Eisenkot berusaha menghalangi serangan gabungan Amerika Serikat-Israel terhadap Iran",
-      "description": "Menteri Pertahanan Israel menuduh Eisenkot berusaha menghalangi serangan gabungan AS-Israel terhadap Iran. Menteri Pertahanan Israel, Israel Katz, mengklaim bahwa Gadi Eisenkot mengumumkan pembentukan pemerintah darurat “hanya untuk mencegah kemungkinan serangan gabungan Israel-Amerika terhadap Iran”. Katz menulis di platform X bahwa Eisenkot menerima penjelasan situasi minggu lalu “mengenai tingkat keparahan ancaman” dan bahwa presiden telah memintanya untuk menunda pembentukan pemerintah. Menteri pertahanan tersebut menyiratkan bahwa Eisenkot takut kehilangan dukungan dari warga negara Israel berkebangsaan Palestina jika Israel menyerang Iran. Katz juga mengklaim bahwa “dengan dilantiknya pemerintah yang akan bergantung pada partai-partai Arab yang mendukung terorisme, kemungkinan serangan terhadap Iran akan sepenuhnya dihapuskan”.",
-      "originalTitle": "Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran",
-      "originalDescription": "Israeli defence minister accuses Eisenkot of trying to block joint US-Israeli attack on Iran Israeli Defence Minister Israel Katz has claimed that Gadi Eisenkot announced an emergency government “solely to prevent the possibility of a joint Israeli-American attack on Iran”. Katz wrote on X that Eisenkot received a briefing last week “on the severity of the threats” and that the president asked him to hold off forming a government. The defence minister suggested Eisenkot feared losing the backing of Palestinian citizens of Israel if it attacked Iran. Katz also claimed that “with the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out”.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T09:25:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-ministe-accuses-eisenkot-trying-block-joint-us-israeli"
-    },
-    {
-      "id": "6ae99b80adbe1eec",
-      "title": "Tanpa jeda: Keluarga-keluarga Palestina bergulat saat hujan kembali membanjiri kamp-kamp di Gaza",
-      "description": "Gaza kembali dilanda hujan lebat, menyebabkan kamp-kamp dan tenda-tenda tergenang banjir.",
-      "originalTitle": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-      "originalDescription": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A9754-copy-1796631667.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T09:16:45+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again"
-    },
-    {
-      "id": "f02cf567c5469754",
-      "title": "Menara mercu tanda Riyadh diserang dron Houthi",
-      "description": "RIYADH: Kumpulan Houthi dari Yaman mengaku melancarkan serangan dron ke atas Menara Al Faisaliah, sebuah bangunan pencakar langit ikonik di tengah ibu negara Arab Saudi, Riyadh, pada Ahad.",
-      "originalTitle": "Menara mercu tanda Riyadh diserang dron Houthi",
-      "originalDescription": "RIYADH: Kumpulan Houthi dari Yaman mengaku melancarkan serangan dron ke atas Menara Al Faisaliah, sebuah bangunan pencakar langit ikonik di tengah ibu negara Arab Saudi, Riyadh, pada Ahad.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/bh7iko-o_BHfield_image_listing_featured_v2.var_1796605661.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T09:07:41+00:00",
-      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1747635/menara-mercu-tanda-riyadh-diserang-dron-houthi"
-    },
-    {
-      "id": "a7777046263feaeb",
-      "title": "Suspek serang MB Kelantan tiba di mahkamah untuk sambung reman",
-      "description": "PASIR MAS: Suspek yang dipercayai menyerang Menteri Besar Kelantan, Datuk Mohd Nassuruddin Daud ketika solat di sebuah masjid di Kampung Meranti, Khamis lalu, tiba di Mahkamah Majistret di sini, hari ini, untuk permohonan sambung reman.",
-      "originalTitle": "Suspek serang MB Kelantan tiba di mahkamah untuk sambung reman",
-      "originalDescription": "PASIR MAS: Suspek yang dipercayai menyerang Menteri Besar Kelantan, Datuk Mohd Nassuruddin Daud ketika solat di sebuah masjid di Kampung Meranti, Khamis lalu, tiba di Mahkamah Majistret di sini, hari ini, untuk permohonan sambung reman.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH7serangtiba-o_BHfield_image_listing_featured_v2.var_1796607868.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:59:21+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1747590/suspek-serang-mb-kelantan-tiba-di-mahkamah-untuk-sambung-reman"
-    },
-    {
-      "id": "c748be8d7f963123",
-      "title": "PMI non-minyak UAE naik ke puncak 32 bulan karena pesanan baru meningkat",
-      "description": "RIYADH: Indeks Manajer Pembelian (Purchasing Managers’ Index/PMI) sektor swasta non-minyak Uni Emirat Arab naik menjadi 56 pada November dari 54,8 pada Oktober, menjadi pembacaan tertinggi sejak Maret 2024, seiring pertumbuhan pesanan baru mencapai level tertinggi dalam hampir tiga tahun dan tekanan harga mereda. Menurut laporan terbaru S&P Global, permintaan yang lebih kuat membantu mempercepat aktivitas bisnis, dengan pertumbuhan output mencapai level tertinggi dalam sembilan bulan. Baik biaya input maupun harga jual meningkat dengan laju yang lebih lambat dibandingkan Oktober, menunjukkan moderasi dalam harga",
-      "originalTitle": "UAE non-oil PMI climbs to 32-month high as new orders accelerate",
-      "originalDescription": "RIYADH: The UAE’s non-oil private sector Purchasing Managers’ Index rose to 56 in November from 54.8 in October, its highest reading since March 2024, as new order growth hit a near three-year high and price pressures eased. According to the latest report by S&P Global, stronger demand helped accelerate business activity, with output growth reaching its highest level in nine months. Both input costs and selling prices increased at slower rates than in October, indicating a moderation in price",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796633902641-89539e7c4859b0be.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:58:55+00:00",
-      "originalUrl": "https://www.arabnews.com/business/uae-non-oil-pmi-climbs-to-32-month-high-as-new-orders-accelerate-3015521"
-    },
-    {
-      "id": "eff083e781a922b3",
-      "title": "Abdul Hadi dilantik Ketua Setiausaha KESUMA berkuat kuasa hari ini",
-      "description": "PUTRAJAYA: Datuk Abdul Hadi Omar dilantik sebagai Ketua Setiausaha Kementerian Sumber Manusia (KESUMA) yang baharu berkuat kuasa hari ini, umum Ketua Setiausaha Negara Tan Sri Dr Shamsul Azri Abu Bakar.",
-      "originalTitle": "Abdul Hadi dilantik Ketua Setiausaha KESUMA berkuat kuasa hari ini",
-      "originalDescription": "PUTRAJAYA: Datuk Abdul Hadi Omar dilantik sebagai Ketua Setiausaha Kementerian Sumber Manusia (KESUMA) yang baharu berkuat kuasa hari ini, umum Ketua Setiausaha Negara Tan Sri Dr Shamsul Azri Abu Bakar.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH7HADI-O_BHfield_image_listing_featured_v2.var_1796604812.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:53:33+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747588/abdul-hadi-dilantik-ketua-setiausaha-kesuma-berkuat-kuasa-hari-ini"
-    },
-    {
-      "id": "bb78fd0a52be761b",
-      "title": "Pemuda Lintas Iman Serukan Jaga Indonesia: Utamakan Persatuan, Setop Kekerasan",
-      "description": "Pemuda Lintas Iman menyerukan persatuan di tengah kerusuhan Papua. Mereka mengajak masyarakat menahan diri dan mengedepankan dialog untuk menjaga kedamaian.",
-      "originalTitle": "Pemuda Lintas Iman Serukan Jaga Indonesia: Utamakan Persatuan, Setop Kekerasan",
-      "originalDescription": "Pemuda Lintas Iman menyerukan persatuan di tengah kerusuhan Papua. Mereka mengajak masyarakat menahan diri dan mengedepankan dialog untuk menjaga kedamaian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/08/03/ilustrasi-bendera-indonesia_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:48:38+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8787176/pemuda-lintas-iman-serukan-jaga-indonesia-utamakan-persatuan-setop-kekerasan"
-    },
-    {
-      "id": "5f7fd9910f026d7e",
-      "title": "Lebih dari 99 Ribu Keluarga Saudi Tempati Rumah Pertama Sejak Awal 2026",
-      "description": "Kementerian Permukiman dan Perumahan Arab Saudi mengumumkan 99.700 keluarga telah menempati rumah pertama mereka sejak Januari hingga Oktober 2026 melalui Program Sakani.",
-      "originalTitle": "Lebih dari 99 Ribu Keluarga Saudi Tempati Rumah Pertama Sejak Awal 2026",
-      "originalDescription": "Kementerian Permukiman dan Perumahan Arab Saudi mengumumkan 99.700 keluarga telah menempati rumah pertama mereka sejak Januari hingga Oktober 2026 melalui Program Sakani.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796632231523-ztpfiQTB.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:46:43+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kmg6bkiym"
-    },
-    {
-      "id": "3da0318ff8ad1964",
-      "title": "Mengapa telekomunikasi begitu penting bagi Houthi di Yaman",
-      "description": "Di bawah kendali Houthi selama hampir 12 tahun, sektor telekomunikasi Yaman telah menjadi salah satu sumber dukungan paling penting bagi kelompok yang didukung Iran dalam perjuangannya melawan pasukan bersenjata Yaman yang didukung Saudi yang berbasis di Aden. Houthi merebut ibu kota, Sanaa, pada tahun 2014, dan menggunakan kendali terpusat mereka atas telekomunikasi dan internet untuk pengawasan, memotong komunikasi, dan memfasilitasi serangan militer. Hal ini terlihat jelas selama ofensif besar mereka yang baru-baru ini diluncurkan pada 3 September, yang...",
-      "originalTitle": "Why telecoms are so important to the Houthis in Yemen",
-      "originalDescription": "Under Houthi control for nearly 12 years, Yemen’s telecommunications sector has become one of the Iran-backed group’s most important sources of support in its fight against the Saudi-backed Yemeni armed forces based in Aden. The Houthis captured the capital, Sanaa, in 2014, and use their centralised control of telecoms and internet for surveillance, intercepting communications, and facilitating military attacks. This was evident during their recent major offensive, launched on 3 September, whic",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796632371063-a9959544634617b4.jpeg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:42:56+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/why-telecoms-are-so-important-to-the-houthis-in-yemen-3015524"
-    },
-    {
-      "id": "86c912ff1c50b760",
-      "title": "Sekjen PKS: Pertemuan dengan Sugiono berisi doa kesuksesan sahabat",
-      "description": "Sekretaris Jenderal Partai Keadilan Sejahtera (PKS) Muhammad Kholid mengatakan bahwa pertemuan para sekjen partai ...",
-      "originalTitle": "Sekjen PKS: Pertemuan dengan Sugiono berisi doa kesuksesan sahabat",
-      "originalDescription": "Sekretaris Jenderal Partai Keadilan Sejahtera (PKS) Muhammad Kholid mengatakan bahwa pertemuan para sekjen partai ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1001453339.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:42:28+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5903951/sekjen-pks-pertemuan-dengan-sugiono-berisi-doa-kesuksesan-sahabat"
-    },
-    {
-      "id": "2c00879d1702905b",
-      "title": "Persidangan Dewan Negara dijangka tumpu isu penguatkuasaan CCA 2025, giliran haji",
-      "description": "KUALA LUMPUR: Pelaksanaan penuh Akta Kredit Pengguna (CCA) 2025 dan kewajipan semakan rekod kredit bagi transaksi Buy Now, Pay Later (BNPL) antara isu yang dijangka menjadi tumpuan pada persidangan Dewan Negara hari ini.",
-      "originalTitle": "Persidangan Dewan Negara dijangka tumpu isu penguatkuasaan CCA 2025, giliran haji",
-      "originalDescription": "KUALA LUMPUR: Pelaksanaan penuh Akta Kredit Pengguna (CCA) 2025 dan kewajipan semakan rekod kredit bagi transaksi Buy Now, Pay Later (BNPL) antara isu yang dijangka menjadi tumpuan pada persidangan Dewan Negara hari ini.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH7HAJI_BHfield_image_listing_featured_v2.var_1796604128.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:42:09+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747582/persidangan-dewan-negara-dijangka-tumpu-isu-penguatkuasaan-cca-2025"
-    },
-    {
-      "id": "c1d5853fc0a08e27",
-      "title": "Bareskrim sita aset Rp1,5 triliun kasus NET89, setara kerugian korban",
-      "description": "Direktorat Tindak Pidana Ekonomi Khusus Bareskrim Polri telah menyita aset dalam kasus penipuan investasi bermodus ...",
-      "originalTitle": "Bareskrim sita aset Rp1,5 triliun kasus NET89, setara kerugian korban",
-      "originalDescription": "Direktorat Tindak Pidana Ekonomi Khusus Bareskrim Polri telah menyita aset dalam kasus penipuan investasi bermodus ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2025/01/22/Pengungkapan-kasus-investasi-bodong-Robot-Trading-Net89-220125-sth-14-1.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:28:07+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5903899/bareskrim-sita-aset-rp15-triliun-kasus-net89-setara-kerugian-korban"
-    },
-    {
-      "id": "5636260d832ad5f2",
-      "title": "Ide liburan Nataru anak sekolah yang seru dan tidak membosankan",
-      "description": "Libur Natal dan Tahun Baru (Nataru) menjadi salah satu momen yang dinantikan anak-anak untuk beristirahat setelah ...",
-      "originalTitle": "Ide liburan Nataru anak sekolah yang seru dan tidak membosankan",
-      "originalDescription": "Libur Natal dan Tahun Baru (Nataru) menjadi salah satu momen yang dinantikan anak-anak untuk beristirahat setelah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2025/12/28/kelas-kerajinan-tanah-liat-saat-liburan-di-jakarta-2697235.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T08:15:37+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5903843/ide-liburan-nataru-anak-sekolah-yang-seru-dan-tidak-membosankan"
     }
   ]
 }
