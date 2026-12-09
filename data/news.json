@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-09T00:16:49.597037+00:00",
+  "lastUpdated": "2026-12-09T01:40:04.638504+00:00",
   "total": 500,
-  "newArticles": 212,
+  "newArticles": 202,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 10,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 16,
-      "filtered": 34,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7918c5ea6cf0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 12,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,219 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 178,
+    "translatedArticles": 182,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2781
+    "cacheEntries": 2806
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "77c1f371805220c1",
+      "title": "Ratusan Calon Jamaah Gagal Berangkat, Menhaj Minta Pimpinan Ormas Waspada Pilih Travel Umrah",
+      "description": "JAKARTA — Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meminta pimpinan organisasi keagamaan Islam, khususnya di daerah, untuk berhati-hati dalam memilih dan menetapkan travel atau biro perjalanan umrah sebagai mitra keberangkatan. “Saya...",
+      "originalTitle": "Ratusan Calon Jamaah Gagal Berangkat, Menhaj Minta Pimpinan Ormas Waspada Pilih Travel Umrah",
+      "originalDescription": "JAKARTA — Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meminta pimpinan organisasi keagamaan Islam, khususnya di daerah, untuk berhati-hati dalam memilih dan menetapkan travel atau biro perjalanan umrah sebagai mitra keberangkatan. “Saya...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261206112242-260.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Nasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T01:35:11+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpr8en483/ratusan-calon-jamaah-gagal-berangkat-menhaj-minta-pimpinan-ormas-waspada-pilih-travel-umrah"
+    },
+    {
+      "id": "c6dcdd91b3326a87",
+      "title": "13 Orang Terluka dan Kerusakan Akibat Serangan Rudal Houthi ke Sebuah Menara di Riyadh",
+      "description": "Sebuah menara di Riyadh diserang rudal yang diluncurkan kelompok Houthi, menyebabkan 13 orang terluka dan kerusakan material.",
+      "originalTitle": "13 Orang Terluka dan Kerusakan Akibat Serangan Rudal Houthi ke Sebuah Menara di Riyadh",
+      "originalDescription": "Sebuah menara di Riyadh diserang rudal yang diluncurkan kelompok Houthi, menyebabkan 13 orang terluka dan kerusakan material.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796779937720-Z4kCFVbr.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T01:32:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2ssx4jc5y"
+    },
+    {
+      "id": "6bb8427660cf166f",
+      "title": "Ratusan Calon Jamaah Umrah Gagal Berangkat, Dirut Travel di Cirebon Ditangkap",
+      "description": "CIREBON – Polres Cirebon Kota (Ciko) berhasil menangkap Direktur Utama Biro Perjalanan Umroh TMB Tour and Travel berinisial T. Penangkapan itu menyusul gagalnya ratusan calon jamaah yang hendak umrah...",
+      "originalTitle": "Ratusan Calon Jamaah Umrah Gagal Berangkat, Dirut Travel di Cirebon Ditangkap",
+      "originalDescription": "CIREBON – Polres Cirebon Kota (Ciko) berhasil menangkap Direktur Utama Biro Perjalanan Umroh TMB Tour and Travel berinisial T. Penangkapan itu menyusul gagalnya ratusan calon jamaah yang hendak umrah...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-travel-umroh-dan-haji-_160310131059-906.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T01:23:54+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpr7p1483/ratusan-calon-jamaah-umrah-gagal-berangkat-dirut-travel-di-cirebon-ditangkap"
+    },
+    {
+      "id": "fbd5f9d8c994a24f",
+      "title": "Kelompok hak asasi manusia mengecam serangan AS terhadap kapal-kapal yang diduga terkait narkoba sebagai “pembunuhan massal”",
+      "description": "Para pendukung menyerukan akuntabilitas seiring dengan meningkatnya jumlah korban jiwa akibat serangan Amerika Serikat di lepas pantai Amerika Latin yang melampaui 250 orang.",
+      "originalTitle": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+      "originalDescription": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25309587742931-1796776690.jpg?resize=1920%2C1280&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T01:23:42+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder"
+    },
+    {
+      "id": "44ad03fc29622d02",
+      "title": "Ledakan mengguncang Riyadh saat Arab Saudi mencegat misil Houthi.",
+      "description": "Asap mengepul di atas Riyadh ketika koalisi yang dipimpin Arab Saudi menyatakan telah mencegat dua rudal Houthi yang diluncurkan dari Yaman.",
+      "originalTitle": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+      "originalDescription": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796778888.jpg?resize=1920%2C1080&quality=80",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T01:16:30+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles"
+    },
+    {
+      "id": "aa1dab43fead4c3f",
+      "title": "Cara cek NUPTK guru 2026 beserta syarat dan alur pengajuannya",
+      "description": "Nomor Unik Pendidik dan Tenaga Kependidikan (NUPTK) menjadi salah satu identitas penting bagi guru dan tenaga ...",
+      "originalTitle": "Cara cek NUPTK guru 2026 beserta syarat dan alur pengajuannya",
+      "originalDescription": "Nomor Unik Pendidik dan Tenaga Kependidikan (NUPTK) menjadi salah satu identitas penting bagi guru dan tenaga ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2023/09/25/4394E91C-0C8E-45A8-8C39-2270416254D5.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T01:14:04+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5908575/cara-cek-nuptk-guru-2026-beserta-syarat-dan-alur-pengajuannya"
+    },
+    {
+      "id": "61b899ad0567c3e3",
+      "title": "Putaran ke-14 Liga Divisi Satu Profesional Arab Saudi Berakhir",
+      "description": "Kompetisi putaran ke-14 Liga Divisi Satu Profesional Arab Saudi berakhir Selasa malam dengan kemenangan bagi Raed, Jabalain, dan Najma.",
+      "originalTitle": "Putaran ke-14 Liga Divisi Satu Profesional Arab Saudi Berakhir",
+      "originalDescription": "Kompetisi putaran ke-14 Liga Divisi Satu Profesional Arab Saudi berakhir Selasa malam dengan kemenangan bagi Raed, Jabalain, dan Najma.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796771648576-zyFZ18fo.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T00:56:10+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/j15gxmx1x"
+    },
+    {
+      "id": "8083aa58e5ed9415",
+      "title": "Koalisi mencegat dua rudal balistik Houthi yang menargetkan Riyadh; Kingdom Tower mengalami kerusakan.",
+      "description": "RIYADH — Pertahanan udara Arab Saudi berhasil mencegat dan menghancurkan dua rudal balistik yang diluncurkan oleh milisi Houthi teroris menuju Riyadh, demikian diumumkan oleh Koalisi untuk Memulihkan Legitimasi di Yaman pada awal Rabu. Koalisi tersebut menyatakan bahwa salah satu menara mengalami kerusakan material, yang sedang dinilai oleh otoritas terkait. Ketua Dewan Direksi Kingdom Holding Company, Pangeran Alwaleed bin Talal, mengonfirmasi bahwa Kingdom Tower telah menjadi sasaran serangan Houthi dan mengumumkan bahwa pekerjaan perbaikan akan dimulai keesokan harinya. “Mengikuti serangan Houthi terhadap Kingdom Tower, saya telah menginstruksikan agar pekerjaan perbaikan dimulai besok,” kata Pangeran Alwaleed. “Semoga Allah melindungi tanah air, kepemimpinan, dan rakyat kami, serta menjaga berkah keamanan dan keselamatan bagi kami,” tambahnya. Pangeran Alwaleed menutup pernyataannya dengan mengutip sebuah ayat dari Al-Qur’an: “Jika Allah menolong kamu, maka tidak ada seorang pun yang dapat mengalahkan kamu.”",
+      "originalTitle": "Coalition intercepts two Houthi ballistic missiles targeting Riyadh; Kingdom Tower sustains damage",
+      "originalDescription": "RIYADH — Saudi air defenses intercepted and destroyed two ballistic missiles launched by the terrorist Houthi militia toward Riyadh, the Coalition to Restore Legitimacy in Yemen announced early Wednesday.The Coalition said that one of the towers sustained material damage, which was being assessed by the relevant authorities.Kingdom Holding Company Chairman Prince Alwaleed bin Talal confirmed that Kingdom Tower had been subjected to a Houthi attack and announced that repair work would begin the following day. “Following the Houthi attack on Kingdom Tower, I have directed that repair work begin tomorrow,” Prince Alwaleed said.“May Allah protect our homeland, leadership and people, and preserve the blessings of security and safety upon us,” he added.Prince Alwaleed concluded his statement by quoting a verse from the Holy Qur’an: “If Allah helps you, none can defeat you.”",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806492.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T00:26:50+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666824/saudi-arabia/coalition-intercepts-two-houthi-missiles-targeting-riyadh-kingdom-tower-damaged"
+    },
     {
       "id": "d4b72ae4ac093e6d",
       "title": "Pali Rapala meninggal dunia ketika imamkan solat Zuhur di masjid",
@@ -286,6 +489,31 @@
       "region": "",
       "publishedAt": "2026-12-09T00:06:44+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1751005/pali-rapala-meninggal-dunia-ketika-imamkan-solat-zuhur-di-masjid"
+    },
+    {
+      "id": "e3810b15390695b6",
+      "title": "Perang Iran secara langsung: AS memperketat sanksi; Rudal Houthi menabrak menara di Riyadh",
+      "description": "AS menjatuhkan sanksi baru pada Iran saat Houthis menembakkan rudal balistik dan jelajah ke Arab Saudi, menabrak sebuah menara di Riyadh.",
+      "originalTitle": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+      "originalDescription": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261124__D8GC663__v4__HighRes__SaudiUrbanismRiyadh-1796275484.jpg?resize=1920%2C1440",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
     },
     {
       "id": "06778e81324a244d",
@@ -2564,32 +2792,6 @@
       "region": "",
       "publishedAt": "2026-12-08T12:47:22+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/emjrkfwrx"
-    },
-    {
-      "id": "91d35d1ff73ecbf7",
-      "title": "Menhaj minta pimpinan ormas Islam hati-hati pilih rekanan travel umrah",
-      "description": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meminta pimpinan organisasi keagamaan Islam, khususnya di ...",
-      "originalTitle": "Menhaj minta pimpinan ormas Islam hati-hati pilih rekanan travel umrah",
-      "originalDescription": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meminta pimpinan organisasi keagamaan Islam, khususnya di ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22200.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Nasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:37:51+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907635/menhaj-minta-pimpinan-ormas-islam-hati-hati-pilih-rekanan-travel-umrah"
     },
     {
       "id": "a191c841ca16389a",
@@ -12609,207 +12811,6 @@
       "region": "",
       "publishedAt": "2026-12-06T05:08:50+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8785509/2-korban-tewas-imbas-selasar-pasar-singosari-malang-ambruk"
-    },
-    {
-      "id": "12a9b322e85ef41a",
-      "title": "Kemenhaj Siapkan Asuransi untuk Petugas Haji Saat Bertugas di Saudi",
-      "description": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) sedang menyiapkan perlindungan asuransi bagi Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 M. Perlindungan tersebut diupayakan mencakup pelaksanaan tugas di Arab Saudi. Menteri...",
-      "originalTitle": "Kemenhaj Siapkan Asuransi untuk Petugas Haji Saat Bertugas di Saudi",
-      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) sedang menyiapkan perlindungan asuransi bagi Petugas Penyelenggara Ibadah Haji (PPIH) 1448 H/2027 M. Perlindungan tersebut diupayakan mencakup pelaksanaan tugas di Arab Saudi. Menteri...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/menteri-haji-dan-umrah-ri-mochamad-irfan-yusuf-memimpin_261206111534-663.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T04:24:56+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tplvks502/kemenhaj-siapkan-asuransi-untuk-petugas-haji-saat-bertugas-di-saudi"
-    },
-    {
-      "id": "03799cba1a2219c7",
-      "title": "Kapolda Aceh Minta Maaf ke Keluarga Korban Tewas Diduga Kena Tembak Oknum Brimob",
-      "description": "Bakhtiar (47) tewas diduga akibat ditembak oknum Brimob di Aceh. Kapolda Aceh Irjen Ruddi Setiawan beserta jajaran meminta maaf langsung ke keluarga korban.",
-      "originalTitle": "Kapolda Aceh Minta Maaf ke Keluarga Korban Tewas Diduga Kena Tembak Oknum Brimob",
-      "originalDescription": "Bakhtiar (47) tewas diduga akibat ditembak oknum Brimob di Aceh. Kapolda Aceh Irjen Ruddi Setiawan beserta jajaran meminta maaf langsung ke keluarga korban.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/kapolda-aceh-ruddi-setiawan-turut-mengantarkan-jenazah-warga-aceh-timur-yang-diduga-tewas-ditembak-anggota-brimob-dok-polda-ac-1796527719169_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T04:02:57+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8785393/kapolda-aceh-minta-maaf-ke-keluarga-korban-tewas-diduga-kena-tembak-oknum-brimob"
-    },
-    {
-      "id": "b0b96a3d40525fc1",
-      "title": "Heboh Akun Kemenag Pesibar Diduga Pakai Foto Bintang Porno, ASN Akui Lalai",
-      "description": "Kemenag Lampung menanggapi unggahan kontroversial akun Kemenag Pesibar menampilkan sosok diduga bintang film porno. ASN mengakui ada kelalaian.",
-      "originalTitle": "Heboh Akun Kemenag Pesibar Diduga Pakai Foto Bintang Porno, ASN Akui Lalai",
-      "originalDescription": "Kemenag Lampung menanggapi unggahan kontroversial akun Kemenag Pesibar menampilkan sosok diduga bintang film porno. ASN mengakui ada kelalaian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/akun-kemenag-pesisir-barat-posting-foto-artis-film-dewasa-1796460407021_169.jpeg?w=360&q=90",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T03:32:06+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8785343/heboh-akun-kemenag-pesibar-diduga-pakai-foto-bintang-porno-asn-akui-lalai"
-    },
-    {
-      "id": "b8b7fca9ae9ff2dc",
-      "title": "Guntur Romli PDIP soal Sosok Disegani Listyo Sigit: Salah Satunya Jokowi",
-      "description": "Guntur Romli PDIP menyebut sosok disegani Listyo Sigit dalam kasus makar mungkin Joko Widodo. Jokowi membantah keterlibatannya dalam isu penyadapan.",
-      "originalTitle": "Guntur Romli PDIP soal Sosok Disegani Listyo Sigit: Salah Satunya Jokowi",
-      "originalDescription": "Guntur Romli PDIP menyebut sosok disegani Listyo Sigit dalam kasus makar mungkin Joko Widodo. Jokowi membantah keterlibatannya dalam isu penyadapan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/20/politisi-pdip-guntur-romli_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T02:05:06+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8785255/guntur-romli-pdip-soal-sosok-disegani-listyo-sigit-salah-satunya-jokowi"
-    },
-    {
-      "id": "f82ae39cd4ac3120",
-      "title": "Pimpin Duta Santri Nasional 2026-2028, Fajar Amali Prioritaskan Program Berkelanjutan",
-      "description": "Fajar Amali prioritaskan program berkelanjutan, memperkuat kelembagaan Duta Santri Nasional. Ia mendorong kolaborasi dan pengabdian santri.",
-      "originalTitle": "Pimpin Duta Santri Nasional 2026-2028, Fajar Amali Prioritaskan Program Berkelanjutan",
-      "originalDescription": "Fajar Amali prioritaskan program berkelanjutan, memperkuat kelembagaan Duta Santri Nasional. Ia mendorong kolaborasi dan pengabdian santri.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/duta-santri-news-06122026_1796528585.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T02:00:34+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/pimpin-duta-santri-nasional-2026-2028-fajar-amali-prioritaskan-program-berkelanjutan-peXMm"
-    },
-    {
-      "id": "372747de1b0789a2",
-      "title": "Aurat Terlihat dari Bawah Sarung ketika Sujud, Sahkah Shalatnya?",
-      "description": "Apakah shalat tetap sah jika aurat terlihat dari bawah sarung saat sujud? Simak penjelasan fikih dan pandangan ulama.",
-      "originalTitle": "Aurat Terlihat dari Bawah Sarung ketika Sujud, Sahkah Shalatnya?",
-      "originalDescription": "Apakah shalat tetap sah jika aurat terlihat dari bawah sarung saat sujud? Simak penjelasan fikih dan pandangan ulama.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1628558470_1796384006.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T01:00:33+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/aurat-terlihat-dari-bawah-sarung-ketika-sujud-sahkah-shalatnya-GrsSK"
-    },
-    {
-      "id": "4b743dcf50b548cb",
-      "title": "Puasa Rajab: Bacaan niat, keutamaan, tata cara, dan waktunya",
-      "description": "Bulan Rajab merupakan salah satu bulan yang dimuliakan dalam Islam. Umat Muslim dianjurkan untuk memperbanyak ibadah, ...",
-      "originalTitle": "Puasa Rajab: Bacaan niat, keutamaan, tata cara, dan waktunya",
-      "originalDescription": "Bulan Rajab merupakan salah satu bulan yang dimuliakan dalam Islam. Umat Muslim dianjurkan untuk memperbanyak ibadah, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/02/26/jadwal-buka-puasa-di-gunung.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T23:36:36+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5901551/puasa-rajab-bacaan-niat-keutamaan-tata-cara-dan-waktunya"
-    },
-    {
-      "id": "ed1aa832af3daf90",
-      "title": "Adab Membangunkan Anggota Keluarga untuk Shalat",
-      "description": "Pelajari adab membangunkan anggota keluarga untuk shalat berdasarkan tuntunan Rasulullah dengan kelembutan, kesabaran, dan kasih sayang.",
-      "originalTitle": "Adab Membangunkan Anggota Keluarga untuk Shalat",
-      "originalDescription": "Pelajari adab membangunkan anggota keluarga untuk shalat berdasarkan tuntunan Rasulullah dengan kelembutan, kesabaran, dan kasih sayang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/images-36_1796379539.webp",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-05T20:30:56+00:00",
-      "originalUrl": "https://islam.nu.or.id/ilmu-hadits/adab-membangunkan-anggota-keluarga-untuk-shalat-i1bMR"
     }
   ]
 }
