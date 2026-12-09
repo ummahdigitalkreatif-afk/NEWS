@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-09T17:48:00.144554+00:00",
+  "lastUpdated": "2026-12-09T19:22:41.648856+00:00",
   "total": 500,
-  "newArticles": 244,
+  "newArticles": 245,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
-      "filteredFootball": 5,
+      "accepted": 6,
+      "filtered": 19,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 0,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 17,
+      "filtered": 3,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 12,
-      "filtered": 88,
+      "accepted": 11,
+      "filtered": 89,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 31,
-      "filtered": 19,
-      "filteredFootball": 8,
+      "accepted": 25,
+      "filtered": 25,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7d647f844440>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,268 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 320,
+    "translatedArticles": 318,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 3491
+    "cacheEntries": 3556
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "ec54dfc7d9b07c42",
+      "title": "US Secretary of State Rubio: America Will Fulfill All Commitments to Saudi Arabia",
+      "description": "U.S. Secretary of State Marco Rubio affirmed that the United States will fulfill all of its commitments to Saudi Arabia and will continue to coordinate on regional security.",
+      "originalTitle": "Menlu AS Rubio: Amerika Akan Penuhi Semua Komitmen ke Arab Saudi",
+      "originalDescription": "Menteri Luar Negeri Amerika Serikat Marco Rubio menegaskan AS akan memenuhi seluruh komitmennya kepada Arab Saudi dan terus berkoordinasi soal keamanan kawasan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796843211782-4atIuIQ1.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T19:13:52+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tisk6dtps"
+    },
+    {
+      "id": "10e9997e0a3a235e",
+      "title": "Syria Condemns Houthi Attacks on Saudi Arabia and the Targeting of Towers in Riyadh",
+      "description": "Syria strongly condemned the ongoing attacks by the Houthi militia on Saudi Arabian territory, including the assault on a tower in Riyadh, and expressed its full solidarity.",
+      "originalTitle": "Suriah Kecam Serangan Houthi ke Arab Saudi dan Penyerangan Menara di Riyadh",
+      "originalDescription": "Suriah mengutuk keras serangan berkelanjutan milisi Houthi ke wilayah Arab Saudi, termasuk penyerangan sebuah menara di Riyadh, serta menyatakan solidaritas penuh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796839252724-GapqarOR.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T19:02:26+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kfxg1ocwg"
+    },
+    {
+      "id": "230cf8638b1a9b93",
+      "title": "Energy Minister Awards Winners of the 2026 Energy Efficiency Awards",
+      "description": "Prince Abdulaziz bin Salman awarded the 2026 Energy Efficiency Awards to the winners at an event in Riyadh attended by various sectors.",
+      "originalTitle": "Menteri Energi Anugerahi Pemenang Penghargaan Efisiensi Energi 2026",
+      "originalDescription": "Pangeran Abdulaziz bin Salman memberikan penghargaan Efisiensi Energi 2026 kepada para pemenang dalam acara di Riyadh yang dihadiri berbagai sektor.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796841928048-X4S9KLKI.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T18:46:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/oes4pnufk"
+    },
+    {
+      "id": "74372acc3f103daa",
+      "title": "Mauritanian President Departs Madinah After Visiting the Prophet’s Mosque",
+      "description": "Mauritanian President Mohamed Ould Cheikh El Ghazouani left Madinah after visiting and praying at the Prophet’s Mosque.",
+      "originalTitle": "Presiden Mauritania Tinggalkan Madinah Usai Kunjungi Masjid Nabawi",
+      "originalDescription": "Presiden Mauritania, Mohamed Ould Cheikh El Ghazouani, meninggalkan Madinah setelah berkunjung dan berdoa di Masjid Nabawi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796841823336-e1rxcPaK.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T18:44:16+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/x3wx1pdxu"
+    },
+    {
+      "id": "0db884fcb6f8712a",
+      "title": "A 3.6-magnitude earthquake occurred 81 km south-southwest of Wadi Al-Dawasir",
+      "description": "The Saudi Geological Survey Authority reported that a 3.6-magnitude earthquake occurred on Wednesday night, 81 kilometers south-southwest of Wadi Al-Dawasir.",
+      "originalTitle": "Gempa Berkekuatan 3,6 SR Terjadi 81 Km Selatan - Selatan Barat Daya Wadi Al-Dawasir",
+      "originalDescription": "Otoritas Survei Geologi Arab Saudi melaporkan gempa berkekuatan 3,6 SR terjadi Rabu malam, 81 km selatan - selatan barat daya Wadi Al-Dawasir.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796841557678-FQ2SLKLl.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T18:41:12+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2hso5yqnz"
+    },
+    {
+      "id": "1b8244f7efb2e448",
+      "title": "Prince Qassim Awards Contributors to the Riyadh Al-Khubara Healthy City Program",
+      "description": "Prince Faisal bin Mishaal awarded the contributors for the success of the Riyadh Al-Khubara Healthy City Program as a form of appreciation for their efforts.",
+      "originalTitle": "Pangeran Qassim Beri Penghargaan kepada Kontributor Program Kota Sehat Riyadh Al-Khubara",
+      "originalDescription": "Pangeran Faisal bin Mishaal memberikan penghargaan kepada para kontributor atas keberhasilan Program Kota Sehat Riyadh Al-Khubara sebagai bentuk apresiasi atas upaya mereka.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796841262013-7D4kyHyW.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T18:41:01+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wqtn2ixzn"
+    },
+    {
+      "id": "c5d57bb16911fc8d",
+      "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+      "description": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
+      "originalTitle": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+      "originalDescription": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b198a23-1796835875.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T18:34:55+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza"
+    },
+    {
+      "id": "fdc4efcecda8dba9",
+      "title": "Israeli forces kill Palestinian in Khan Younis, report says",
+      "description": "Israeli forces kill Palestinian in Khan Younis, report says Israeli military fire killed a Palestinian in Khan Younis in southern Gaza, Al Jazeera reported, citing medical sources.",
+      "originalTitle": "Israeli forces kill Palestinian in Khan Younis, report says",
+      "originalDescription": "Israeli forces kill Palestinian in Khan Younis, report says Israeli military fire killed a Palestinian in Khan Younis in southern Gaza, Al Jazeera reported, citing medical sources.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T18:32:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-palestinian-khan-younis-report-says"
+    },
+    {
+      "id": "30e2cbaf2238c074",
+      "title": "China-Saudi Arabia Joint Military Committee Holds Seventh Meeting in China",
+      "description": "The China-Saudi Arabia Joint Military Committee held its seventh meeting in Zhuhai, China, discussing the strengthening of cooperation in the military and defense fields.",
+      "originalTitle": "Komite Militer Bersama China-Arab Saudi Gelar Pertemuan Ketujuh di China",
+      "originalDescription": "Komite Militer Bersama China-Arab Saudi mengadakan pertemuan ketujuh di Zhuhai, China, membahas penguatan kerja sama di bidang militer dan pertahanan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796836494447-fXDyKqm2.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T18:17:26+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k4pqlcf2s"
+    },
+    {
+      "id": "4c388f8b10537596",
+      "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
+      "description": "Activist Amani Al-Khatahtbeh is suing Elon Musk’s xAI and X Corp after Grok generated deepfakes of her without hijab.",
+      "originalTitle": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
+      "originalDescription": "Activist Amani Al-Khatahtbeh is suing Elon Musk’s xAI and X Corp after Grok generated deepfakes of her without hijab.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-17.52.12-1796838864.png?resize=1200%2C675",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T18:02:35+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab"
+    },
     {
       "id": "034805cd3b79de79",
       "title": "Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets",
@@ -313,6 +565,31 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-prime-minister-al-zaidi-holds-talks-irans-araghchi"
     },
     {
+      "id": "3a35562a42763e1a",
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+      "originalTitle": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "originalDescription": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1983782bbf-1796834168.jpg?resize=1920%2C1440",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T17:40:01+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+    },
+    {
       "id": "631f52f14ecf83ed",
       "title": "1 Rajab, Birth Date Alongside the Saudi Citizen Generation",
       "description": "For Saudi Arabian citizens, 1 Rajab is not merely the beginning of the Hijri month, but an official birth date that unites generations, even though their ages and birth years differ.",
@@ -336,6 +613,31 @@
       "region": "",
       "publishedAt": "2026-12-09T17:32:37+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/494zb68xs"
+    },
+    {
+      "id": "ba29c87e4dc6e74b",
+      "title": "Child among three killed in Israeli attacks on Gaza",
+      "description": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+      "originalTitle": "Child among three killed in Israeli attacks on Gaza",
+      "originalDescription": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19765c-1796830812.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T17:28:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
     },
     {
       "id": "10773f7f827e64c9",
@@ -12503,308 +12805,6 @@
       "region": "",
       "publishedAt": "2026-12-07T12:22:48+00:00",
       "originalUrl": "https://www.middleeasteye.net/opinion/can-azerbaijan-maintain-ties-israel-while-avoiding-iran-war"
-    },
-    {
-      "id": "b7391b99412aeb01",
-      "title": "Israel kills six and wounds 16 in Gaza in 24 hours",
-      "description": "Israel kills six and wounds 16 in Gaza in 24 hours Israeli attacks killed six Palestinians and wounded 16 in Gaza over the past 24 hours, the Palestinian ministry said said on Monday. The death toll since the \"ceasefire\" began on 11 October 2025 has risen to 1,745, with 6,307 people wounded as Israel continues t0 attack Palestinians on the besiged Strip on a almost daily basis. Teams have also recovered 859 bodies since the truce began. Israel’s genocide on Gaza has killed at least 74,818 Palestinians and wounded more than 176,448 since 7 October 2023.",
-      "originalTitle": "Israel kills six and wounds 16 in Gaza in 24 hours",
-      "originalDescription": "Israel kills six and wounds 16 in Gaza in 24 hours Israeli attacks killed six Palestinians and wounded 16 in Gaza over the past 24 hours, the Palestinian ministry said said on Monday. The death toll since the \"ceasefire\" began on 11 October 2025 has risen to 1,745, with 6,307 people wounded as Israel continues t0 attack Palestinians on the besiged Strip on a almost daily basis. Teams have also recovered 859 bodies since the truce began. Israel’s genocide on Gaza has killed at least 74,818 Palestinians and wounded more than 176,448 since 7 October 2023.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T12:20:26+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-and-wounds-16-gaza-24-hours"
-    },
-    {
-      "id": "3263179ae9251323",
-      "title": "General Statistics Agency Expands Economic Activity Details in GDP to 24 Sectors",
-      "description": "The Saudi General Statistics Authority will expand the details of economic activities in the quarterly GDP tables to 24 sectors starting from the third quarter of 2026.",
-      "originalTitle": "Badan Statistik Umum Perluas Rincian Aktivitas Ekonomi dalam PDB Jadi 24 Sektor",
-      "originalDescription": "Badan Statistik Umum Arab Saudi akan memperluas rincian aktivitas ekonomi dalam tabel PDB triwulanan menjadi 24 sektor mulai kuartal ketiga 2026.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796645858434-Q9W-U6AB.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T12:17:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/jt32fovo8"
-    },
-    {
-      "id": "efcb52af8b498c7e",
-      "title": "Two years to save RM15,000 to retain Hajj queue position",
-      "description": "KUALA LUMPUR: The 4.1 million depositors of the Pilgrims Fund Board (Tabung Haji) who have registered for the Hajj have until 31 December 2028 to ensure their respective savings meet the minimum requirement of RM15,000 in order to retain their original queue position for performing the pilgrimage.",
-      "originalTitle": "Dua tahun cukupkan simpanan RM15,000 untuk kekal giliran haji",
-      "originalDescription": "KUALA LUMPUR: Seramai 4.1 juta pendeposit Lembaga Tabung Haji (TH) yang mendaftar haji mempunyai tempoh hingga 31 Disember 2028 untuk mencukupkan simpanan masing-masing minimum RM15,000 bagi mengekalkan giliran asal menunaikan ibadah itu.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BHHAJIKA-O_BHfield_image_listing_featured_v2.var_1796617031.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T12:17:12+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747959/dua-tahun-cukupkan-simpanan-rm15000-untuk-kekal-giliran-haji"
-    },
-    {
-      "id": "c5bf060db6ecd27a",
-      "title": "BNPL transactions exceeding RM1,000 must undergo a borrowing capacity assessment",
-      "description": "KUALA LUMPUR: Buy Now Pay Later (BNPL) scheme providers are required to conduct an affordability assessment when the facility offered exceeds RM1,000 per borrower, taking into account the borrower’s financial position and existing credit commitments.",
-      "originalTitle": "BNPL lebih RM1,000 wajib melalui penilaian kemampuan berhutang",
-      "originalDescription": "KUALA LUMPUR: Penyedia skim Beli Sekarang Bayar Kemudian (BNPL) wajib menjalankan penilaian kemampuan berhutang apabila kemudahan yang ditawarkan melebihi RM1,000 bagi setiap peminjam, dengan mengambil kira kedudukan kewangan dan komitmen kredit sedia ada.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/chintong_BHfield_image_listing_featured_v2.var_1796616539.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T12:09:00+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1747955/bnpl-lebih-rm1000-wajib-melalui-penilaian-kemampuan-berhutang"
-    },
-    {
-      "id": "1038176f8a622a26",
-      "title": "More Than 130 Million Pilgrims Visited the Grand Mosque and the Prophet’s Mosque in the Second Quarter of 2026",
-      "description": "MAKKAH — More than 130.5 million pilgrims visited the Grand Mosque (Masjid al-Haram) in Mecca and the Prophet’s Mosque (Al-Masjid an-Nabawi) in Medina, Saudi Arabia, during the second quarter of 2026. This visitation was supported by...",
-      "originalTitle": "Lebih dari 130 Juta Orang Jamaah Mengunjungi Masjidil Haram dan Masjid Nabawi pada Kuartal II 2026",
-      "originalDescription": "MAKKAH — Lebih dari 130,5 juta orang jamaah mengunjungi Masjidil Haram di Makkah dan Masjid Nabawi di Madinah, Arab Saudi, selama kuartal kedua tahun 2026. Kunjungan ini didukung oleh...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/012963900-1781062288-830-556.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Hajj and Umrah",
-        "Mosques and Civilization"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T12:05:03+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpoc8f483/lebih-dari-130-juta-orang-jamaah-mengunjungi-masjidil-haram-dan-masjid-nabawi-pada-kuartal-ii-2026"
-    },
-    {
-      "id": "b353c4a9de1a5006",
-      "title": "Sources say all humanitarian flights to Sanaa have been suspended",
-      "description": "One source stated that all humanitarian flights to Sanaa, Yemen, have been suspended. A ...",
-      "originalTitle": "Sumber sebut semua penerbangan kemanusiaan ke Sanaa ditangguhkan",
-      "originalDescription": "Salah satu sumber menyebutkan bahwa semua penerbangan kemanusiaan ke Sanaa, Yaman ditangguhkan. Seorang ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/CjkinzN000011_20261207_CBMFN0A001.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T11:55:55+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5904723/sumber-sebut-semua-penerbangan-kemanusiaan-ke-sanaa-ditangguhkan"
-    },
-    {
-      "id": "ca6e792609ff910d",
-      "title": "Victim suffered Rp93 million in losses; BTS concert ticket fraudster arrested",
-      "description": "Police arrest a man with the initials DA (24), suspected of fraud using the method of offering K-Pop music concert tickets ...",
-      "originalTitle": "Rugikan korban Rp93 juta, pelaku penipuan tiket konser BTS diringkus",
-      "originalDescription": "Polisi menangkap pria berinisial DA (24), terduga pelaku penipuan bermodus penawaran tiket konser musik K-Pop ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_174602.v1.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T11:54:25+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5904715/rugikan-korban-rp93-juta-pelaku-penipuan-tiket-konser-bts-diringkus"
-    },
-    {
-      "id": "427f1c0e44b9ce21",
-      "title": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch",
-      "description": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch Submitted by Oscar Rickett on Mon, 12/07/2026 - 10:43 Rapid Support Forces officers and Colombian contractors detail direct instruction from the UAE Armed defectors from the Rapid Support Forces pictured in November 2026 (AFP) Off The UAE trained and gave instructions to Colombian mercenaries and Rapid Support Forces (RSF) officers in Sudan , Human Rights Watch (HRW) said on Monday. The New York-based organisation interviewed 11 former RSF officers and seven Colombian contractors as part of a new report detailing the direct link between Abu Dhabi and the war in Sudan, which began between the RSF and the Sudanese Armed Forces (SAF) in April 2023 and has led to the world’s largest humanitarian crisis. The interviews show that the UAE’s involvement in RSF operations is “far-reaching and deeper than has been commonly understood”, HRW said. Its new report found that both the RSF and Colombian fighters received military training at bases in the UAE from people who appeared to be Emirati military officers. Colombian fighters also received training from Emirati personnel on Turkish-made drones, the rights group said. Colombian contractors and RSF officers received instructions from UAE authorities and from a UAE-based former Colombian military officer through an encrypted messaging application, three former RSF officers and three Colombian fighters told Human Rights Watch. Human Rights Watch said it wrote to UAE authorities but received no response. The UAE has continued to deny arming and supplying the RSF in Sudan, despite mounting evidence. The new report builds on one released by HRW in May, which detailed the use of Global Security Services Group (GSSG) , an Emirati company with ties to the UAE’s senior leadership, to recruit Colombian mercenaries to fight in Sudan. The mercenaries transited through and trained at two UAE government bases: a military base in Ghayathi in the Emirate",
-      "originalTitle": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch",
-      "originalDescription": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch Submitted by Oscar Rickett on Mon, 12/07/2026 - 10:43 Rapid Support Forces officers and Colombian contractors detail direct instruction from the UAE Armed defectors from the Rapid Support Forces pictured in November 2026 (AFP) Off The UAE trained and gave instructions to Colombian mercenaries and Rapid Support Forces (RSF) officers in Sudan , Human Rights Watch (HRW) said on Monday. The New York-based organisation interviewed 11 former RSF officers and seven Colombian contractors as part of a new report detailing the direct link between Abu Dhabi and the war in Sudan, which began between the RSF and the Sudanese Armed Forces (SAF) in April 2023 and has led to the world’s largest humanitarian crisis. The interviews show that the UAE’s involvement in RSF operations is “far-reaching and deeper than has been commonly understood”, HRW said. Its new report found that both the RSF and Colombian fighters received military training at bases in the UAE from people who appeared to be Emirati military officers. Colombian fighters also received training from Emirati personnel on Turkish-made drones, the rights group said. Colombian contractors and RSF officers received instructions from UAE authorities and from a UAE-based former Colombian military officer through an encrypted messaging application, three former RSF officers and three Colombian fighters told Human Rights Watch. Human Rights Watch said it wrote to UAE authorities but received no response. The UAE has continued to deny arming and supplying the RSF in Sudan, despite mounting evidence. The new report builds on one released by HRW in May, which detailed the use of Global Security Services Group (GSSG) , an Emirati company with ties to the UAE’s senior leadership, to recruit Colombian mercenaries to fight in Sudan. The mercenaries transited through and trained at two UAE government bases: a military base in Ghayathi in the Emirate ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/RSf%20defectors%20afp.jpg.jpg?itok=hYugKU_y",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T11:48:05+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/uae-instructed-colombian-mercenaries-and-rsf-fighters-sudan-says-human-rights-watch"
-    },
-    {
-      "id": "2e67fba0d17ed91b",
-      "title": "King Abdulaziz Festival for Falconry 2026 Features Intense Competition with 838 Participants from 10 Countries",
-      "description": "The 2026 King Abdulaziz Falcon Festival in Mulham concluded successfully, with 838 participants from 10 countries competing for prizes worth more than 36 million Saudi riyals.",
-      "originalTitle": "Festival Raja Abdulaziz untuk Falcon 2026 Hadirkan Persaingan Ketat, 838 Peserta dari 10 Negara",
-      "originalDescription": "Festival Raja Abdulaziz untuk Falcon 2026 di Mulham berakhir sukses dengan 838 peserta dari 10 negara, memperebutkan hadiah lebih dari 36 juta riyal Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796643308460-EWUKZ0Vo.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T11:35:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/whmej1u8n"
-    },
-    {
-      "id": "52fa3f7309e6b563",
-      "title": "Hafiz Suip and Ajai recreate magic through Kita",
-      "description": "KUALA LUMPUR: The collaboration that previously produced several hit songs and elevated singer Hafiz Suip’s profile on the local music scene is recurring, as he teams up again with renowned composer Ajai for their latest single titled Kita.",
-      "originalTitle": "Hafiz Suip, Ajai kembali cipta magis menerusi Kita",
-      "originalDescription": "KUALA LUMPUR: Kerjasama yang pernah melahirkan beberapa lagu hit dan mengangkat nama penyanyi Hafiz Suip di persada muzik tempatan kembali berulang apabila beliau bergandingan semula dengan komposer terkenal, Ajai menerusi single terbaharu berjudul Kita.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/HafizsingleKitaONL_BHfield_image_listing_featured_v2.var_1796614224.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T11:30:25+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1747861/hafiz-suip-ajai-kembali-cipta-magis-menerusi-kita"
-    },
-    {
-      "id": "c85937c1bf16e140",
-      "title": "Indeed we belong to Allah, the head of Darul Amanah Kendal pesantren, KH Mas’ud Abdul Qodir, has died.",
-      "description": "KH Mas’ud Abdul Qodir, the head of the Darul Amanah Islamic boarding school in Sukorejo, Kendal, passed away at the age of 77.",
-      "originalTitle": "Innalillahi, Pimpinan Pesantren Darul Amanah Kendal KH Mas’ud Abdul Qodir Wafat",
-      "originalDescription": "KH Mas’ud Abdul Qodir, Pimpinan Pesantren Darul Amanah Sukorejo Kendal, wafat pada usia 77 tahun.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/img-20261207-105240-1_1796617632.webp",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T11:30:15+00:00",
-      "originalUrl": "https://www.nu.or.id/jateng/innalillahi-pimpinan-pesantren-darul-amanah-kendal-kh-masud-abdul-qodir-wafat-870OA"
-    },
-    {
-      "id": "a6d35d644c0cb974",
-      "title": "One of last WW2 Navajo Code Talkers dies",
-      "description": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-      "originalTitle": "One of last WW2 Navajo Code Talkers dies",
-      "originalDescription": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T11:16:10+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_campaign=rss&at_medium=RSS"
     }
   ]
 }
