@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-09T05:53:22.691179+00:00",
+  "lastUpdated": "2026-12-09T08:06:43.848404+00:00",
   "total": 500,
-  "newArticles": 225,
+  "newArticles": 224,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,9 +11,9 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 4,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 31,
-      "accepted": 0,
-      "filtered": 31,
+      "raw": 34,
+      "accepted": 2,
+      "filtered": 32,
       "filteredFootball": 1,
-      "translated": 31,
+      "translated": 34,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 12,
-      "filtered": 3,
+      "accepted": 13,
+      "filtered": 2,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 15,
-      "filtered": 34,
+      "raw": 50,
+      "accepted": 17,
+      "filtered": 33,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
-      "filteredFootball": 12,
+      "accepted": 21,
+      "filtered": 29,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x78d35b897770>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,542 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 184,
+    "translatedArticles": 179,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 2866
+    "cacheEntries": 2947
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d97ad70af0a427dc",
+      "title": "Presiden Jerman Prihatin Antisemitisme Meningkat, Ahed Abu Al-Ata Kaitkan dengan Tragedi Gaza",
+      "description": "JAKARTA -- Presiden Jerman, Frank Walter Steinmeier pada Ahad lalu menyayangkan kebangkitan antisemitisme di negaranya, seraya menyebutnya sebagai sesuatu yang “tidak tertahankan dan memalukan.\" Pernyataan tersebut disampaikan Presiden Steinmeier...",
+      "originalTitle": "Presiden Jerman Prihatin Antisemitisme Meningkat, Ahed Abu Al-Ata Kaitkan dengan Tragedi Gaza",
+      "originalDescription": "JAKARTA -- Presiden Jerman, Frank Walter Steinmeier pada Ahad lalu menyayangkan kebangkitan antisemitisme di negaranya, seraya menyebutnya sebagai sesuatu yang “tidak tertahankan dan memalukan.\" Pernyataan tersebut disampaikan Presiden Steinmeier...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/093214500-1781511260-830-556.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tprpnu430/presiden-jerman-prihatin-antisemitisme-meningkat-ahed-abu-alata-kaitkan-dengan-tragedi-gaza"
+    },
+    {
+      "id": "3fcb164cddff081e",
+      "title": "Arab Saudi dan Korea Selatan Bahas Perluasan Kemitraan dan Investasi Industri Pertahanan",
+      "description": "Menteri Negara Arab Saudi, Bandar Al-Khorayef, bertemu Menteri Korea Selatan Lee Young-chul untuk membahas penguatan kerja sama industri pertahanan.",
+      "originalTitle": "Arab Saudi dan Korea Selatan Bahas Perluasan Kemitraan dan Investasi Industri Pertahanan",
+      "originalDescription": "Menteri Negara Arab Saudi, Bandar Al-Khorayef, bertemu Menteri Korea Selatan Lee Young-chul untuk membahas penguatan kerja sama industri pertahanan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796802663781-AE4TGlQ5.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:57:42+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/y2do767bc"
+    },
+    {
+      "id": "758aff02803e364c",
+      "title": "Tarif dan Tabuk Catat Suhu Terendah Satu Derajat Celsius",
+      "description": "Pusat Meteorologi Nasional Arab Saudi melaporkan Tarif dan Tabuk mencatat suhu terendah di negara itu hari ini, yakni satu derajat Celsius.",
+      "originalTitle": "Tarif dan Tabuk Catat Suhu Terendah Satu Derajat Celsius",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi melaporkan Tarif dan Tabuk mencatat suhu terendah di negara itu hari ini, yakni satu derajat Celsius.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796801236337-p3OoNxUT.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:55:28+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wwllbz4gi"
+    },
+    {
+      "id": "0caa45b038ea8e91",
+      "title": "Lima Dampak Buruk Terlalu Sibuk Mengumpulkan Harta Menurut Rasulullah SAW",
+      "description": "JAKARTA -- Terlalu sibuk mengumpulkan harta dapat membawa seseorang pada berbagai perkara tercela, mulai dari melupakan Allah SWT hingga menjauh dari orang-orang saleh. Nabi Muhammad SAW mengingatkan lima dampak...",
+      "originalTitle": "Lima Dampak Buruk Terlalu Sibuk Mengumpulkan Harta Menurut Rasulullah SAW",
+      "originalDescription": "JAKARTA -- Terlalu sibuk mengumpulkan harta dapat membawa seseorang pada berbagai perkara tercela, mulai dari melupakan Allah SWT hingga menjauh dari orang-orang saleh. Nabi Muhammad SAW mengingatkan lima dampak...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-harta-yang_260501102854-796.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:52:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tprpgx430/lima-dampak-buruk-terlalu-sibuk-mengumpulkan-harta-menurut-rasulullah-saw"
+    },
+    {
+      "id": "3ae38cbe41653b18",
+      "title": "Yusril tegaskan pemulihan kerugian korban bagian penegakan hukum TPPU",
+      "description": "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra menegaskan pemulihan kerugian ...",
+      "originalTitle": "Yusril tegaskan pemulihan kerugian korban bagian penegakan hukum TPPU",
+      "originalDescription": "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra menegaskan pemulihan kerugian ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000688365.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:50:11+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909335/yusril-tegaskan-pemulihan-kerugian-korban-bagian-penegakan-hukum-tppu"
+    },
+    {
+      "id": "befc449eb0905fb2",
+      "title": "Ditjen Pesantren Siapkan Pendataan 6,2 Juta Santri",
+      "description": "BOGOR -- Direktorat Jenderal (Ditjen) Pesantren Kementerian Agama (Kemenag) memperluas cakupan pendataan santri dan peserta didik di lingkungan pesantren. Melalui Sistem Informasi Manajemen Pesantren (SIMTREN), jumlah peserta didik yang...",
+      "originalTitle": "Ditjen Pesantren Siapkan Pendataan 6,2 Juta Santri",
+      "originalDescription": "BOGOR -- Direktorat Jenderal (Ditjen) Pesantren Kementerian Agama (Kemenag) memperluas cakupan pendataan santri dan peserta didik di lingkungan pesantren. Melalui Sistem Informasi Manajemen Pesantren (SIMTREN), jumlah peserta didik yang...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/dirjen-pesantren-kementerian-agama-basnang_261209110307-595.jpeg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Pesantren dan Madrasah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:40:03+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tprpar430/ditjen-pesantren-siapkan-pendataan-62-juta-santri"
+    },
+    {
+      "id": "95e403307769b4ba",
+      "title": "Kuwait Kecam Serangan Houthi ke Gedung di Riyadh, Tegaskan Dukungan untuk Arab Saudi",
+      "description": "Kementerian Luar Negeri Kuwait mengecam keras serangan Houthi ke sebuah gedung di Riyadh yang menyebabkan korban luka dan kerusakan.",
+      "originalTitle": "Kuwait Kecam Serangan Houthi ke Gedung di Riyadh, Tegaskan Dukungan untuk Arab Saudi",
+      "originalDescription": "Kementerian Luar Negeri Kuwait mengecam keras serangan Houthi ke sebuah gedung di Riyadh yang menyebabkan korban luka dan kerusakan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796801023423-xPWq-6R_.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:37:39+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u6o6jcv16"
+    },
+    {
+      "id": "56fbe794c158b0b0",
+      "title": "Penjelasan Musaned soal Cara Mengurus Visa PRT bagi Penyandang Disabilitas",
+      "description": "Musaned memberikan penjelasan tentang tata cara pengurusan visa pekerja rumah tangga bagi penyandang disabilitas di Arab Saudi.",
+      "originalTitle": "Penjelasan Musaned soal Cara Mengurus Visa PRT bagi Penyandang Disabilitas",
+      "originalDescription": "Musaned memberikan penjelasan tentang tata cara pengurusan visa pekerja rumah tangga bagi penyandang disabilitas di Arab Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796801511093-K-FTP0pR.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:37:36+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/idzu1mm9u"
+    },
+    {
+      "id": "cf7da81890360576",
+      "title": "Kemenekraf dukung Jember Fashion Carnaval tembus pasar global",
+      "description": "Wakil Menteri Ekonomi Kreatif (Wamen Ekraf) Irene Umar mengatakan pihaknya mendukung komersialisasi Jember Fashion ...",
+      "originalTitle": "Kemenekraf dukung Jember Fashion Carnaval tembus pasar global",
+      "originalDescription": "Wakil Menteri Ekonomi Kreatif (Wamen Ekraf) Irene Umar mengatakan pihaknya mendukung komersialisasi Jember Fashion ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000686548.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:21:48+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909263/kemenekraf-dukung-jember-fashion-carnaval-tembus-pasar-global"
+    },
+    {
+      "id": "26dcf62bbf9aec35",
+      "title": "OJK sebut dana kelolaan reksa dana syariah capai Rp86,7 triliun",
+      "description": "Otoritas Jasa Keuangan (OJK) melaporkan nilai aktiva bersih (NAB) atau dana kelolaan reksa dana syariah mencapai Rp86,7 ...",
+      "originalTitle": "OJK sebut dana kelolaan reksa dana syariah capai Rp86,7 triliun",
+      "originalDescription": "Otoritas Jasa Keuangan (OJK) melaporkan nilai aktiva bersih (NAB) atau dana kelolaan reksa dana syariah mencapai Rp86,7 ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/WhatsApp-Image-2026-12-09-at-2.02.51-PM_1.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:16:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909243/ojk-sebut-dana-kelolaan-reksa-dana-syariah-capai-rp867-triliun"
+    },
+    {
+      "id": "a024ef8abb8c2bdf",
+      "title": "Sektor Pengiriman di Arab Saudi Catat 409,4 Juta Pesanan pada 2025",
+      "description": "Otoritas Umum Statistik mengumumkan sektor pengiriman di Arab Saudi mencatat 409,4 juta pesanan dan lebih dari 230 juta pengiriman pada 2025.",
+      "originalTitle": "Sektor Pengiriman di Arab Saudi Catat 409,4 Juta Pesanan pada 2025",
+      "originalDescription": "Otoritas Umum Statistik mengumumkan sektor pengiriman di Arab Saudi mencatat 409,4 juta pesanan dan lebih dari 230 juta pengiriman pada 2025.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796798309800-YLUGi4k8.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:15:43+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/39yuh1pww"
+    },
+    {
+      "id": "2f229739b58ca758",
+      "title": "Kejati Sumbar usut tiga dugaan korupsi masjid dan kredit bank",
+      "description": "Kejaksaan Tinggi Sumatera Barat (Kejati Sumbar) menangani tiga perkara dugaan korupsi yang saat ini berada pada tahap ...",
+      "originalTitle": "Kejati Sumbar usut tiga dugaan korupsi masjid dan kredit bank",
+      "originalDescription": "Kejaksaan Tinggi Sumatera Barat (Kejati Sumbar) menangani tiga perkara dugaan korupsi yang saat ini berada pada tahap ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1001448144.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:11:50+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909227/kejati-sumbar-usut-tiga-dugaan-korupsi-masjid-dan-kredit-bank"
+    },
+    {
+      "id": "7c31ac8ed6097854",
+      "title": "Jumlah Peti Kemas di Pelabuhan Arab Saudi Naik 23,12% pada November 2026",
+      "description": "Pelabuhan Arab Saudi mencatat kenaikan 23,12% dalam jumlah peti kemas yang ditangani pada November 2026, mencapai 872.321 unit.",
+      "originalTitle": "Jumlah Peti Kemas di Pelabuhan Arab Saudi Naik 23,12% pada November 2026",
+      "originalDescription": "Pelabuhan Arab Saudi mencatat kenaikan 23,12% dalam jumlah peti kemas yang ditangani pada November 2026, mencapai 872.321 unit.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796799530949-fg9x3IB6.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:10:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/uke0gmzwk"
+    },
+    {
+      "id": "b35bd477b65f8301",
+      "title": "KPK: APIP atau inspektorat jadi kunci kurangi OTT kepala daerah",
+      "description": "Komisi Pemberantasan Korupsi menyatakan aparat pengawas internal pemerintah (APIP) atau inspektorat menjadi salah satu ...",
+      "originalTitle": "KPK: APIP atau inspektorat jadi kunci kurangi OTT kepala daerah",
+      "originalDescription": "Komisi Pemberantasan Korupsi menyatakan aparat pengawas internal pemerintah (APIP) atau inspektorat menjadi salah satu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG_0927.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:05:11+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909203/kpk-apip-atau-inspektorat-jadi-kunci-kurangi-ott-kepala-daerah"
+    },
+    {
+      "id": "8d75bc272718dba6",
+      "title": "MPR Dorong Musyawarah Mufakat dalam Pemilihan Pengganti Wapres",
+      "description": "Musyawarah mufakat menjadi opsi utama dalam pemilihan wapres yang digelar MPR RI pada Sidang Paripurna pada Jumat, 11 Desember 2026.",
+      "originalTitle": "MPR Dorong Musyawarah Mufakat dalam Pemilihan Pengganti Wapres",
+      "originalDescription": "Musyawarah mufakat menjadi opsi utama dalam pemilihan wapres yang digelar MPR RI pada Sidang Paripurna pada Jumat, 11 Desember 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/musyawarah-pemilihan-wapres_1796800560.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T07:00:33+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/mpr-dorong-musyawarah-mufakat-dalam-pemilihan-pengganti-wapres-RyRUy"
+    },
+    {
+      "id": "36438e09b39b8d78",
+      "title": "Baznas gandeng HKTI entaskan kemiskinan lewat Program Lumbung Pangan",
+      "description": "Ketua Badan Amil Zakat Nasional (Baznas) RI Sodik Mudjahid menggandeng Himpunan Kerukunan Tani Indonesia (HKTI) dan ...",
+      "originalTitle": "Baznas gandeng HKTI entaskan kemiskinan lewat Program Lumbung Pangan",
+      "originalDescription": "Ketua Badan Amil Zakat Nasional (Baznas) RI Sodik Mudjahid menggandeng Himpunan Kerukunan Tani Indonesia (HKTI) dan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000591871.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T06:49:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909179/baznas-gandeng-hkti-entaskan-kemiskinan-lewat-program-lumbung-pangan"
+    },
+    {
+      "id": "79d6dc098dd2beec",
+      "title": "Suhu di Bawah Nol Derajat, Inilah Prakiraan Cuaca Arab Saudi Hari Ini",
+      "description": "Cuaca di Arab Saudi hari Rabu ini diperkirakan sangat dingin dengan suhu minimum turun di bawah nol derajat dan potensi embun beku di wilayah utara.",
+      "originalTitle": "Suhu di Bawah Nol Derajat, Inilah Prakiraan Cuaca Arab Saudi Hari Ini",
+      "originalDescription": "Cuaca di Arab Saudi hari Rabu ini diperkirakan sangat dingin dengan suhu minimum turun di bawah nol derajat dan potensi embun beku di wilayah utara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796796728333-W4oBZ_Ah.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T06:20:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/haszk2g9l"
+    },
+    {
+      "id": "8ac02b9e7901abf2",
+      "title": "2.000 Santri di Bulukumba Ikuti Makesta Raya, Pelajari Aswaja hingga Pemikiran Gus Dur",
+      "description": "Sebanyak 2.000 santri di Bulukumba mengikuti Makesta Raya dengan materi Aswaja, keorganisasian, Islam moderat, dan pemikiran Gus Dur.",
+      "originalTitle": "2.000 Santri di Bulukumba Ikuti Makesta Raya, Pelajari Aswaja hingga Pemikiran Gus Dur",
+      "originalDescription": "Sebanyak 2.000 santri di Bulukumba mengikuti Makesta Raya dengan materi Aswaja, keorganisasian, Islam moderat, dan pemikiran Gus Dur.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/makesta-raya_1796798222.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T06:00:43+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/2-000-santri-di-bulukumba-ikuti-makesta-raya-pelajari-aswaja-hingga-pemikiran-gus-dur-vEH2Y"
+    },
+    {
+      "id": "aeaf85154da6f9aa",
+      "title": "Khutbah Jumat: Merawat Kerukunan, Menjaga Persaudaraan",
+      "description": "Khutbah Pertama إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلَا هَادِيَ لَهُ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ عِبَادَ اللَّهِ، […] The post Khutbah Jumat: Merawat Kerukunan, Menjaga Persaudaraan appeared first on Muhammadiyah .",
+      "originalTitle": "Khutbah Jumat: Merawat Kerukunan, Menjaga Persaudaraan",
+      "originalDescription": "Khutbah Pertama إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلَا مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلَا هَادِيَ لَهُ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ عِبَادَ اللَّهِ، […] The post Khutbah Jumat: Merawat Kerukunan, Menjaga Persaudaraan appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2022/07/IMG-20220714-WA0030.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T05:58:54+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/khutbah-jumat-merawat-kerukunan-menjaga-persaudaraan"
+    },
+    {
+      "id": "fbabb4935b1e8851",
+      "title": "Perawat, penyelamat, dan seorang pustakawan: Melacak puluhan korban tewas dalam serangan Rusia di Ukraina",
+      "description": "Sebulan setelah serangan di Komyshuvakha, BBC telah berbicara dengan teman-teman dan kerabat para korban tewas.",
+      "originalTitle": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "originalDescription": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T05:54:58+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "2c5090405db27c7a",
+      "title": "Peluru Houthi menghantam gedung pencakar langit di Riyadh, melukai setidaknya 13 orang, menurut pejabat Arab Saudi",
+      "description": "Pemberontak Houthi di Yaman yang didukung Iran memperingatkan bahwa mereka sedang bersiap untuk menyerang Menara Kerajaan sebelum serangan pada Selasa malam.",
+      "originalTitle": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "originalDescription": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T05:46:52+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_campaign=rss&at_medium=RSS"
+    },
     {
       "id": "9b58f0a3f950d7fc",
       "title": "Penanganan kebakaran di kawasan pergudangan di Surabaya",
@@ -12283,532 +12809,6 @@
       "region": "",
       "publishedAt": "2026-12-06T15:44:23+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qt77yeei8"
-    },
-    {
-      "id": "498b6b9d87c6cf3b",
-      "title": "Verifikasi Paspor Jamaah Haji 2027 Capai 80 Persen, Pelunasan 69 Persen",
-      "description": "Verifikasi paspor jamaah haji 2027 mencapai 80 persen, sedangkan pelunasan tahap pertama 69 persen. Pemerintah mempercepat persiapan keberangkatan.",
-      "originalTitle": "Verifikasi Paspor Jamaah Haji 2027 Capai 80 Persen, Pelunasan 69 Persen",
-      "originalDescription": "Verifikasi paspor jamaah haji 2027 mencapai 80 persen, sedangkan pelunasan tahap pertama 69 persen. Pemerintah mempercepat persiapan keberangkatan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/menhaj-pelunasan-haji-2027-news-06122026_1796569943.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T15:00:45+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/verifikasi-paspor-jamaah-haji-2027-capai-80-persen-pelunasan-69-persen-Oi4mA"
-    },
-    {
-      "id": "0471b7a8cdf1e164",
-      "title": "1.036 hewan dilepaskan ke Cagar Kerajaan Prince Mohammed bin Salman",
-      "description": "RIYADH — National Center for Wildlife (NCW) telah melepaskan 1.036 hewan liar ke Cagar Kerajaan Prince Mohammed bin Salman. Hal ini dilakukan bekerja sama dengan Prince Mohammed bin Salman Royal Reserve Development Authority, dalam program untuk memperkenalkan kembali spesies asli yang terancam punah, memulihkan keseimbangan ekologi, dan memperkaya keanekaragaman hayati. Pelepasan tersebut mencakup 30 gazel pasir Arab (reem), empat ostrich leher merah, dua caracal, dan 1.000 burung partridge chukar, sebagai bagian dari upaya pusat untuk meningkatkan populasi satwa liar asli di habitat alami mereka dan mendukung stabilitas jangka panjangnya. **media[2805089]** Pelepasan caracal menandai tonggak penting bagi program pembiakan pusat. Betina yang dilepaskan merupakan yang pertama lahir dalam program pembiakan caracal yang diluncurkan pusat pada 2022 di Prince Saud Al-Faisal Wildlife Research Center di Taif, mencerminkan kemajuan dalam pembiakan predator asli serta pengembangan kemampuan ilmiah dan teknis yang diperlukan untuk membiakkan dan memperkenalkannya kembali. **media[2805091]** NCW, bekerja dengan entitas terkait, terus melaksanakan rencana strategisnya untuk memperluas program pembiakan dan reintroduksi serta mengembangkan kerangka kerja penelitian dan teknisnya. Upaya ini membantu memulihkan spesies satwa liar ke wilayah historisnya, membuat ekosistem lebih berkelanjutan, memenuhi target konservasi keanekaragaman hayati nasional, dan mendukung tujuan Saudi Green Initiative serta Saudi Vision 2030. **media[2805090]**",
-      "originalTitle": "1,036 animals released into Prince Mohammed bin Salman Royal Reserve",
-      "originalDescription": "RIYADH — The National Center for Wildlife (NCW) has released 1,036 wild animals into the Prince Mohammed bin Salman Royal Reserve. This was carried out, in cooperation with the Prince Mohammed bin Salman Royal Reserve Development Authority, under programs to reintroduce endangered native species, restore ecological balance, and enrich biodiversity. The release included 30 Arabian sand gazelles (reem), four red-necked ostriches, two caracals, and 1,000 chukar partridges, as part of the center's efforts to build up populations of native wildlife in their natural habitats and support their long-term stability. **media[2805089]** The release of the caracals marks a milestone for the center's breeding programs. The female released was the first born under the caracal breeding program the center launched in 2022 at the Prince Saud Al-Faisal Wildlife Research Center in Taif, reflecting progress in breeding native predators and in developing the scientific and technical capabilities needed to breed and reintroduce them. **media[2805091]** The NCW, working with relevant entities, continues to implement its strategic plans to expand breeding and reintroduction programs and develop its research and technical frameworks. These efforts help restore wildlife species to their historical ranges, make ecosystems more sustainable, meet national biodiversity conservation targets, and support the goals of the Saudi Green Initiative and Saudi Vision 2030. **media[2805090]**",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805092.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T14:52:42+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666768/saudi-arabia/1036-animals-released-into-prince-mohammed-bin-salman-royal-reserve"
-    },
-    {
-      "id": "5cb8141039c4a9f8",
-      "title": "Pria di Jakbar Tipu Tiket Konser BTS Rp 93 Juta, Duitnya Buat Main Judol",
-      "description": "Unit Reserse Kriminal Polsek Palmerah menangkap DA (24) terkait penipuan tiket konser BTS. Korban rugi Rp 93 juta, uang digunakan untuk judi dan utang.",
-      "originalTitle": "Pria di Jakbar Tipu Tiket Konser BTS Rp 93 Juta, Duitnya Buat Main Judol",
-      "originalDescription": "Unit Reserse Kriminal Polsek Palmerah menangkap DA (24) terkait penipuan tiket konser BTS. Korban rugi Rp 93 juta, uang digunakan untuk judi dan utang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/pria-di-jakbar-tipu-tiket-konser-bts-rp-93-juta-ditangkap-dok-istimewa-1796567974490_34.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T14:37:45+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8786205/pria-di-jakbar-tipu-tiket-konser-bts-rp-93-juta-duitnya-buat-main-judol"
-    },
-    {
-      "id": "e34662e535fbe749",
-      "title": "Negara-negara Islam utama menyerukan keamanan regional yang lebih kuat",
-      "description": "DOHA — Menteri Luar Negeri Pangeran Faisal bin Farhan menghadiri pertemuan dengan Perdana Menteri dan Menteri Luar Negeri Qatar serta menteri luar negeri Mesir, Pakistan, Türkiye, dan Iran di sela-sela Forum Doha ke-24 di Doha pada hari Sabtu. Para menteri bertukar pandangan tentang perkembangan regional dan implikasinya bagi wilayah tersebut. Mereka menekankan pentingnya memperkuat konsultasi, koordinasi, dan dialog. Para menteri juga menekankan perlunya memper intensifkan upaya diplomatik untuk mengatasi tantangan bersama dan meredakan ketegangan dengan cara yang berkontribusi pada mempromosikan perdamaian serta memperkuat keamanan dan stabilitas regional. Menteri luar negeri yang hadir dalam pertemuan tersebut meliputi Hakan Fidan (Turkiye), Badr Abdelatty (Mesir), Ishaq Dar (Pakistan), Abbas Araghchi (Iran), bersama Perdana Menteri dan Menteri Luar Negeri Qatar Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani.",
-      "originalTitle": "Major Islamic states call for stronger regional security",
-      "originalDescription": "DOHA — Minister of Foreign Affairs Prince Faisal bin Farhan attended a meeting with the Prime Minister and Minister of Foreign Affairs of Qatar and the foreign ministers of Egypt, Pakistan, Türkiye, and Iran on the sidelines of the 24th Doha Forum in Doha on Saturday. The ministers exchanged views on regional developments and their implications for the region. They stressed the importance of strengthening consultation, coordination, and dialogue. The ministers also emphasized the need to intensify diplomatic efforts to address shared challenges and de-escalate tensions in a manner that contributes to promoting peace and consolidating regional security and stability.The foreign ministers who attended the meeting included Hakan Fidan (Turkiye), Badr Abdelatty (Egypt), Ishaq Dar (Pakistan), Abbas Araghchi (Iran), along with Prime Minister and Foreign Minister of Qatar Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805061.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T14:14:36+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666767/saudi-arabia/major-islamic-states-call-for-stronger-regional-security"
-    },
-    {
-      "id": "9efb1d23460ee5cd",
-      "title": "Tim Balap Sepeda Saudi Raih Tujuh Medali dan Catat Rekor Asia",
-      "description": "Tim balap sepeda Arab Saudi menutup keikutsertaan di Piala Asia Trek 2026 di Tagaytay, Filipina, dengan tujuh medali dan rekor Arab baru.",
-      "originalTitle": "Tim Balap Sepeda Saudi Raih Tujuh Medali dan Catat Rekor Asia",
-      "originalDescription": "Tim balap sepeda Arab Saudi menutup keikutsertaan di Piala Asia Trek 2026 di Tagaytay, Filipina, dengan tujuh medali dan rekor Arab baru.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796565507985-Y261sGR5.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:58:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/1gd8tcsrm"
-    },
-    {
-      "id": "cb6219ccd675d6b1",
-      "title": "Menteri Dalam Negeri Saudi dan Irak bahas kerja sama keamanan dalam panggilan telepon",
-      "description": "RIYADH — Menteri Dalam Negeri Saudi, Pangeran Abdulaziz bin Saud bin Naif, menerima pada hari Minggu panggilan telepon dari Menteri Dalam Negeri Irak, Yasser Al-Maliki. Dalam panggilan tersebut, para menteri membahas perkembangan regional terkini dan cara‑cara untuk lebih memperkuat kerja sama keamanan antara kedua negara. Menteri Irak menegaskan bahwa keamanan Arab Saudi dan Irak tidak dapat dipisahkan, menekankan bahwa setiap agresi terhadap Kerajaan merupakan agresi terhadap Irak. Ia juga menyatakan solidaritas Irak dengan Kerajaan dalam semua langkah yang diambil untuk menjaga keamanannya dan mengatasi ancaman terhadap stabilitasnya. Al-Maliki lebih lanjut menekankan komitmen Irak untuk meningkatkan kerja sama keamanan dengan Kerajaan.",
-      "originalTitle": "Saudi, Iraqi interior ministers discuss security cooperation in phone call",
-      "originalDescription": "RIYADH — Saudi Minister of Interior Prince Abdulaziz bin Saud bin Naif received on Sunday a phone call from Iraqi Minister of Interior Yasser Al-Maliki. During the call, the ministers discussed the latest regional developments and ways to further strengthen security cooperation between the two countries. The Iraqi minister affirmed that the security of Saudi Arabia and Iraq is indivisible, stressing that any aggression against the Kingdom constitutes an aggression against Iraq. He also expressed Iraq’s solidarity with the Kingdom in all measures it takes to safeguard its security and counter threats to its stability. Al-Maliki further underscored Iraq’s commitment to enhancing security cooperation with the Kingdom.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2805057.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:36:28+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666766/saudi-arabia/saudi-iraqi-interior-ministers-discuss-security-cooperation-in-phone-call"
-    },
-    {
-      "id": "36369446c90b2148",
-      "title": "Bursa Saham Saudi Ditutup Turun ke 10.190 Poin dengan Transaksi 1,8 Miliar Riyal",
-      "description": "Indeks utama Bursa Saham Arab Saudi hari ini ditutup melemah 33,73 poin ke 10.190,03, dengan nilai transaksi mencapai 1,8 miliar riyal Saudi.",
-      "originalTitle": "Bursa Saham Saudi Ditutup Turun ke 10.190 Poin dengan Transaksi 1,8 Miliar Riyal",
-      "originalDescription": "Indeks utama Bursa Saham Arab Saudi hari ini ditutup melemah 33,73 poin ke 10.190,03, dengan nilai transaksi mencapai 1,8 miliar riyal Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796563828692-jZSyDRU0.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:31:17+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/spxtz642i"
-    },
-    {
-      "id": "7892890dd9ffb85b",
-      "title": "Arab Saudi Luncurkan Program Pelatihan untuk Kementerian Kehakiman Yaman",
-      "description": "Program Saudi untuk Pembangunan dan Rekonstruksi Yaman meluncurkan pelatihan khusus bagi Kementerian Kehakiman Yaman, bekerja sama dengan Pusat Pelatihan Kehakiman Saudi, selama 23 hari.",
-      "originalTitle": "Arab Saudi Luncurkan Program Pelatihan untuk Kementerian Kehakiman Yaman",
-      "originalDescription": "Program Saudi untuk Pembangunan dan Rekonstruksi Yaman meluncurkan pelatihan khusus bagi Kementerian Kehakiman Yaman, bekerja sama dengan Pusat Pelatihan Kehakiman Saudi, selama 23 hari.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796562464087-J5Rlpquh.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:25:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7izrr1url"
-    },
-    {
-      "id": "d882c04ced14a9dd",
-      "title": "Pelabuhan Jeddah Catat Rekor Bongkar Muat Kontainer Tertinggi pada 2026",
-      "description": "Pelabuhan Jeddah mencatat rekor bongkar muat kontainer pada Oktober 2026, memperkuat layanan logistik dan konektivitasnya ke pasar global.",
-      "originalTitle": "Pelabuhan Jeddah Catat Rekor Bongkar Muat Kontainer Tertinggi pada 2026",
-      "originalDescription": "Pelabuhan Jeddah mencatat rekor bongkar muat kontainer pada Oktober 2026, memperkuat layanan logistik dan konektivitasnya ke pasar global.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796562325114-JvqiP9aa.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:06:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/0pv6c0ziu"
-    },
-    {
-      "id": "6cfb2bc2b42f46cf",
-      "title": "3 Ayat Al-Qur’an tentang Perintah Menyayangi Hewan dan Menjaga Habitatnya",
-      "description": "3 ayat Al-Qur’an tentang perintah menyayangi hewan, melindungi habitat, dan menjaga keseimbangan alam sebagai wujud kasih sayang Islam.",
-      "originalTitle": "3 Ayat Al-Qur’an tentang Perintah Menyayangi Hewan dan Menjaga Habitatnya",
-      "originalDescription": "3 ayat Al-Qur’an tentang perintah menyayangi hewan, melindungi habitat, dan menjaga keseimbangan alam sebagai wujud kasih sayang Islam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gajak_1796560953.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:00:47+00:00",
-      "originalUrl": "https://islam.nu.or.id/tafsir/3-ayat-al-qur-an-tentang-perintah-menyayangi-hewan-dan-menjaga-habitatnya-Uaihr"
-    },
-    {
-      "id": "043d1d7bae58ab39",
-      "title": "Rasulullah SAW Tunjukkan Kecintaan Beliau kepada Al-Aqsa dalam 5 Wujud Berikut",
-      "description": "JAKARTA-Tanah Baitul Maqdis merupakan tanah yang diberkahi oleh Allah SWT. Keberkahan tersebut ditegaskan dalam firman-Nya: وَنَجَّيْنَاهُ وَلُوطًا إِلَى الْأَرْضِ الَّتِي بَارَكْنَا فِيهَا لِلْعَالَمِينَ “Dan Kami menyelamatkan dia (Ibrahim) dan Lut ke...",
-      "originalTitle": "Rasulullah SAW Tunjukkan Kecintaan Beliau kepada Al-Aqsa dalam 5 Wujud Berikut",
-      "originalDescription": "JAKARTA-Tanah Baitul Maqdis merupakan tanah yang diberkahi oleh Allah SWT. Keberkahan tersebut ditegaskan dalam firman-Nya: وَنَجَّيْنَاهُ وَلُوطًا إِلَى الْأَرْضِ الَّتِي بَارَكْنَا فِيهَا لِلْعَالَمِينَ “Dan Kami menyelamatkan dia (Ibrahim) dan Lut ke...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/064912200-1710509470-830-556.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T13:00:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tplseg320/rasulullah-saw-tunjukkan-kecintaan-beliau-kepada-alaqsa-dalam-5-wujud-berikut"
-    },
-    {
-      "id": "7ca42426b5fb21a7",
-      "title": "Pakar: Meningkatnya Daya Saing Riyadh Dorong Ekonomi dan Tarik Perusahaan",
-      "description": "Pakar keuangan menilai peningkatan daya saing Riyadh memperkuat ekonomi dan menarik perusahaan serta talenta global.",
-      "originalTitle": "Pakar: Meningkatnya Daya Saing Riyadh Dorong Ekonomi dan Tarik Perusahaan",
-      "originalDescription": "Pakar keuangan menilai peningkatan daya saing Riyadh memperkuat ekonomi dan menarik perusahaan serta talenta global.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1796560280954-L064XRdX.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:39:59+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/t6pxaws0a"
-    },
-    {
-      "id": "3a9d050a8e1c026d",
-      "title": "Dewan Syura Arab Saudi Bahas 18 Agenda Baru di Sidang Mendatang",
-      "description": "Dewan Syura Arab Saudi menggelar rapat kelima tahun ini di Riyadh dan memutuskan mengajukan 18 agenda untuk sidang mendatang.",
-      "originalTitle": "Dewan Syura Arab Saudi Bahas 18 Agenda Baru di Sidang Mendatang",
-      "originalDescription": "Dewan Syura Arab Saudi menggelar rapat kelima tahun ini di Riyadh dan memutuskan mengajukan 18 agenda untuk sidang mendatang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796560730108-CG_YKOo5.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:39:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k118xo91o"
-    },
-    {
-      "id": "f0a9c8709f3d15e1",
-      "title": "Kementerian Haji dan Umrah keluarkan panduan penting bagi jemaah umrah",
-      "description": "Kementerian Haji dan Umrah mengimbau jemaah umrah untuk menyimpan detail akomodasi dan data pemesanan demi memudahkan perjalanan mereka.",
-      "originalTitle": "Kementerian Haji dan Umrah keluarkan panduan penting bagi jemaah umrah",
-      "originalDescription": "Kementerian Haji dan Umrah mengimbau jemaah umrah untuk menyimpan detail akomodasi dan data pemesanan demi memudahkan perjalanan mereka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796560220953-GlJ15OrV.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:37:44+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/i6da2h1ee"
-    },
-    {
-      "id": "a826d2fd7e746f1c",
-      "title": "Kepala Intelijen Inggris (MI6) Mengutip Nabi Muhammad dalam Pidato di Forum Doha",
-      "description": "Kepala MI6, Blaise Metreweli, memperingatkan risiko senjata kimia, biologis, dan otonom di Forum Doha di Qatar, dengan mengutip Nabi Muhammad. Kepala Intelijen Inggris (MI6) Mengutip Nabi Muhammad dalam Pidato di Forum Doha. Warda Shahid.",
-      "originalTitle": "UK Intelligence (MI6) Chief Quotes Prophet Muhammad in Doha Forum Speech",
-      "originalDescription": "The Islamic Information UK Intelligence (MI6) Chief Quotes Prophet Muhammad in Doha Forum Speech MI6 chief Blaise Metreweli warned of chemical, biological and autonomous weapon risks at the Doha Forum in Qatar, quoting Prophet Muhammad. UK Intelligence (MI6) Chief Quotes Prophet Muhammad in Doha Forum Speech Warda Shahid .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2021/06/TII-LOGO-2021.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T12:36:12+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/uk-intelligence-mi6-chief-quotes-prophet-muhammad-in-doha-forum-speech"
-    },
-    {
-      "id": "af6c2fb18f895d41",
-      "title": "Menteri Dalam Negeri Irak: Keamanan Arab Saudi dan Irak Tak Terpisahkan",
-      "description": "Menteri Dalam Negeri Arab Saudi dan Irak membahas situasi regional dan memperkuat kerja sama keamanan dalam percakapan telepon.",
-      "originalTitle": "Menteri Dalam Negeri Irak: Keamanan Arab Saudi dan Irak Tak Terpisahkan",
-      "originalDescription": "Menteri Dalam Negeri Arab Saudi dan Irak membahas situasi regional dan memperkuat kerja sama keamanan dalam percakapan telepon.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796559940503-NdJu8u2v.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:30:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2utgligwg"
-    },
-    {
-      "id": "5d671051c1640afc",
-      "title": "Penulis: Masyarakat Arab Saudi Tunjukkan Solidaritas Hadapi Krisis",
-      "description": "Penulis Taghreed Al-Tasan menyatakan masyarakat Arab Saudi menunjukkan solidaritas dan kebersamaan dalam menghadapi krisis.",
-      "originalTitle": "Penulis: Masyarakat Arab Saudi Tunjukkan Solidaritas Hadapi Krisis",
-      "originalDescription": "Penulis Taghreed Al-Tasan menyatakan masyarakat Arab Saudi menunjukkan solidaritas dan kebersamaan dalam menghadapi krisis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1796558473913-EfeKBT0u.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:17:28+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9iijmuo0r"
-    },
-    {
-      "id": "947fb0eea7de0e6d",
-      "title": "Koalisi Intersep Empat Drone Houthi yang Diluncurkan ke Arah Riyadh dan Wilayah Selatan Arab Saudi",
-      "description": "RIYADH — Koalisi Pendukung Legitimasi di Yaman berhasil mengintersep dan menghancurkan empat drone yang diluncurkan oleh milisi teroris Houthi ke arah wilayah Riyadh dan wilayah selatan pada hari Minggu. Pada pagi hari Minggu, juru bicara Koalisi, Mayor Jenderal Turki Al-Malki, mengumumkan bahwa sistem pertahanan udara telah mengintersep dan menghancurkan satu drone yang diluncurkan oleh milisi teroris Houthi ke arah wilayah Riyadh. Pada pagi hari yang sama, Al-Malki mengumumkan pengintersepan dan penghancuran satu drone lain yang diluncurkan oleh milisi tersebut ke arah wilayah selatan Kerajaan. Pada sore harinya, Koalisi mengonfirmasi pengintersepan dan penghancuran dua drone tambahan yang diluncurkan oleh milisi teroris Houthi ke arah wilayah selatan.",
-      "originalTitle": "Coalition intercepts four Houthi drones launched toward Riyadh and southern Saudi Arabia",
-      "originalDescription": "RIYADH — The Coalition to Support Legitimacy in Yemen intercepted and destroyed four drones launched by the Houthi terrorist militia toward the Riyadh and southern regions on Sunday. On Sunday morning, Coalition spokesperson Maj. Gen. Turki Al-Malki announced that air defenses had intercepted and destroyed a drone launched by the Houthi terrorist militia toward the Riyadh region. Later that morning, Al-Malki announced the interception and destruction of another drone launched by the militia toward the Kingdom’s southern region. Later in the afternoon, the Coalition confirmed the interception and destruction of two additional drones launched by the Houthi terrorist militia toward the southern region.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/06/2804977.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:14:47+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666764/saudi-arabia/coalition-intercepts-four-houthi-drones-launched-toward-riyadh-and-southern-saudi-arabia"
-    },
-    {
-      "id": "5dd5263f0936b0aa",
-      "title": "Syeikh Abdullah Al-Juhany Menyelesaikan 20 Tahun sebagai Imam Masjidil Haram",
-      "description": "Syeikh Dr. Abdullah Awad Al-Juhany menyelesaikan 20 tahun sebagai Imam tetap Masjidil Haram. Dilantik pada tahun 1428 H (2007), beliau telah memimpin shalat di masjid paling suci dalam Islam selama dua dekade. Mohammad bin Abdullah.",
-      "originalTitle": "Sheikh Abdullah Al-Juhany Completes 20 Years as Imam of Masjid al-Haram",
-      "originalDescription": "The Islamic Information Sheikh Abdullah Al-Juhany Completes 20 Years as Imam of Masjid al-Haram Sheikh Dr. Abdullah Awad Al-Juhany completes 20 years as a permanent Imam of Masjid al-Haram. Appointed in 1428 AH (2007), he has led prayers at Islam’s holiest mosque for two decades. Sheikh Abdullah Al-Juhany Completes 20 Years as Imam of Masjid al-Haram Mohammad bin Abdullah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/Abdullah-Juhany.webp",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban",
-        "Haji dan Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T12:09:37+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/sheikh-abdullah-al-juhany-completes-20-years-as-imam-of-masjid-al-haram"
-    },
-    {
-      "id": "c12722e0d45511b3",
-      "title": "Kepala militer Hamas tewas dalam serangan Gaza dalam semalam, kata IDF",
-      "description": "Perdana Menteri Israel Benjamin Netanyahu menyatakan bahwa pemimpin sayap militer Hamas, Nafez Sabih, menjadi sasaran dalam operasi gabungan oleh IDF dan Shin Bet.",
-      "originalTitle": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "originalDescription": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c054/live/1012e590-f169-11f1-b77b-cf755c7e0b43.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T12:09:25+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "b976c066b29e2261",
-      "title": "Penjelasan Otoritas Sipil soal Syarat Foto untuk Perpanjangan KTP Nasional",
-      "description": "Otoritas Sipil Kementerian Dalam Negeri Arab Saudi menjelaskan syarat foto yang harus dipenuhi saat memperpanjang KTP nasional agar sesuai ketentuan.",
-      "originalTitle": "Penjelasan Otoritas Sipil soal Syarat Foto untuk Perpanjangan KTP Nasional",
-      "originalDescription": "Otoritas Sipil Kementerian Dalam Negeri Arab Saudi menjelaskan syarat foto yang harus dipenuhi saat memperpanjang KTP nasional agar sesuai ketentuan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796558114538-VBEavUvY.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T12:07:59+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/ohduraph4"
     }
   ]
 }
