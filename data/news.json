@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-09T10:09:44.884907+00:00",
+  "lastUpdated": "2026-12-09T11:55:52.235133+00:00",
   "total": 500,
-  "newArticles": 230,
+  "newArticles": 240,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
-      "filteredFootball": 2,
+      "accepted": 7,
+      "filtered": 18,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 34,
+      "raw": 37,
       "accepted": 3,
-      "filtered": 31,
+      "filtered": 34,
       "filteredFootball": 1,
-      "translated": 34,
+      "translated": 37,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
-      "filteredFootball": 9,
+      "accepted": 32,
+      "filtered": 18,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x75a490b0c4d0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,492 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 175,
+    "translatedArticles": 169,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 3046
+    "cacheEntries": 3105
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "db463e3cc0e74747",
+      "title": "Nilai Tukar Riyal Saudi terhadap Pound Mesir dan Mata Uang Arab Hari Ini, Rabu 29-6-1448",
+      "description": "Nilai tukar riyal Saudi terhadap sejumlah mata uang Arab bervariasi pada Rabu, 29-6-1448, dengan pound Mesir di posisi 0,0695 riyal dan dirham UEA stabil di 1,0209 riyal.",
+      "originalTitle": "Nilai Tukar Riyal Saudi terhadap Pound Mesir dan Mata Uang Arab Hari Ini, Rabu 29-6-1448",
+      "originalDescription": "Nilai tukar riyal Saudi terhadap sejumlah mata uang Arab bervariasi pada Rabu, 29-6-1448, dengan pound Mesir di posisi 0,0695 riyal dan dirham UEA stabil di 1,0209 riyal.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796674644216-u3Y9-iFj.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:53:43+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/swh5y2mmw"
+    },
+    {
+      "id": "4770f08bc3cff1d9",
+      "title": "Pemprov DKI pastikan anak korban kekerasan mendapat perlindungan",
+      "description": "Dinas Pemberdayaan, Perlindungan Anak, dan Pengendalian Penduduk (PPAPP) DKI Jakarta melalui Unit Pelaksana Teknis ...",
+      "originalTitle": "Pemprov DKI pastikan anak korban kekerasan mendapat perlindungan",
+      "originalDescription": "Dinas Pemberdayaan, Perlindungan Anak, dan Pengendalian Penduduk (PPAPP) DKI Jakarta melalui Unit Pelaksana Teknis ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000374146.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:51:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5910083/pemprov-dki-pastikan-anak-korban-kekerasan-mendapat-perlindungan"
+    },
+    {
+      "id": "1a1740c355b6d318",
+      "title": "Menag minta penghulu-penyuluh perkuat ketahanan keluarga dan kerukunan",
+      "description": "Menteri Agama (Menag) Nasaruddin Umar meminta penghulu dan penyuluh agama di seluruh Indonesia memperkuat ...",
+      "originalTitle": "Menag minta penghulu-penyuluh perkuat ketahanan keluarga dan kerukunan",
+      "originalDescription": "Menteri Agama (Menag) Nasaruddin Umar meminta penghulu dan penyuluh agama di seluruh Indonesia memperkuat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/22351.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:46:01+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5910059/menag-minta-penghulu-penyuluh-perkuat-ketahanan-keluarga-dan-kerukunan"
+    },
+    {
+      "id": "272172bab0ba5c98",
+      "title": "Otoritas Haramain Lanjutkan Layanan Penitipan Barang Gratis di Masjidil Haram",
+      "description": "Otoritas Pengelola Masjidil Haram dan Masjid Nabawi terus menyediakan layanan penitipan barang gratis bagi jemaah dan pengunjung Masjidil Haram di Mekkah.",
+      "originalTitle": "Otoritas Haramain Lanjutkan Layanan Penitipan Barang Gratis di Masjidil Haram",
+      "originalDescription": "Otoritas Pengelola Masjidil Haram dan Masjid Nabawi terus menyediakan layanan penitipan barang gratis bagi jemaah dan pengunjung Masjidil Haram di Mekkah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796816275200-bnPQBhZs.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:44:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/g7yy23ome"
+    },
+    {
+      "id": "2c02f6e7f056d0fe",
+      "title": "Arab Saudi revisi aturan pekerja rumah tangga untuk perkuat perlindungan",
+      "description": "Kementerian Sumber Daya Manusia Arab Saudi mengesahkan revisi aturan pekerja rumah tangga demi perlindungan hak dan peningkatan sektor, berlaku 90 hari lagi.",
+      "originalTitle": "Arab Saudi revisi aturan pekerja rumah tangga untuk perkuat perlindungan",
+      "originalDescription": "Kementerian Sumber Daya Manusia Arab Saudi mengesahkan revisi aturan pekerja rumah tangga demi perlindungan hak dan peningkatan sektor, berlaku 90 hari lagi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796816047424-Wr9KI0qm.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:37:40+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/yamfniypu"
+    },
+    {
+      "id": "db75c2a8c4cfd546",
+      "title": "Parlemen Arab Kecam Serangan Houthi ke Riyadh, Sebut Tindakan Teroris",
+      "description": "Parlemen Arab mengecam keras serangan terbaru kelompok Houthi ke Riyadh yang melukai sejumlah orang dan merusak properti.",
+      "originalTitle": "Parlemen Arab Kecam Serangan Houthi ke Riyadh, Sebut Tindakan Teroris",
+      "originalDescription": "Parlemen Arab mengecam keras serangan terbaru kelompok Houthi ke Riyadh yang melukai sejumlah orang dan merusak properti.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796815292713-8xvGW3Ss.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:36:49+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/51xonmyqk"
+    },
+    {
+      "id": "98f29165d6c6cce1",
+      "title": "Kemenhaj Ngawi imbau calon jemaah segera lunasi Bipih",
+      "description": "ANTARA - Sebanyak 208 calon jemaah haji Kabupaten Ngawi telah melunasi Biaya Perjalanan Ibadah Haji (Bipih) tahap ...",
+      "originalTitle": "Kemenhaj Ngawi imbau calon jemaah segera lunasi Bipih",
+      "originalDescription": "ANTARA - Sebanyak 208 calon jemaah haji Kabupaten Ngawi telah melunasi Biaya Perjalanan Ibadah Haji (Bipih) tahap ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Sequence-13.09_48_30_22.Still796.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:36:24+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5909951/kemenhaj-ngawi-imbau-calon-jemaah-segera-lunasi-bipih"
+    },
+    {
+      "id": "bfe4480bfbd2c52d",
+      "title": "Arab Saudi Raih Juara Dunia di Kompetisi WAICY 2026 untuk AI",
+      "description": "Arab Saudi meraih juara pertama dunia dalam Kompetisi WAICY 2026 untuk kecerdasan buatan, dengan 31 penghargaan, mempertahankan posisi puncak selama empat tahun berturut-turut.",
+      "originalTitle": "Arab Saudi Raih Juara Dunia di Kompetisi WAICY 2026 untuk AI",
+      "originalDescription": "Arab Saudi meraih juara pertama dunia dalam Kompetisi WAICY 2026 untuk kecerdasan buatan, dengan 31 penghargaan, mempertahankan posisi puncak selama empat tahun berturut-turut.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796813838944-06Fb12aH.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:27:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4bayz9p3z"
+    },
+    {
+      "id": "3dbb3886428ad95c",
+      "title": "Kemenag percepat transformasi KUA melalui revitalisasi dan kelembagaan",
+      "description": "Kementerian Agama menegaskan komitmennya untuk mempercepat transformasi Kantor Urusan Agama (KUA), baik dari aspek ...",
+      "originalTitle": "Kemenag percepat transformasi KUA melalui revitalisasi dan kelembagaan",
+      "originalDescription": "Kementerian Agama menegaskan komitmennya untuk mempercepat transformasi Kantor Urusan Agama (KUA), baik dari aspek ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/22348.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:26:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5910007/kemenag-percepat-transformasi-kua-melalui-revitalisasi-dan-kelembagaan"
+    },
+    {
+      "id": "30d911a4c96288cd",
+      "title": "Warga Saudi Dieksekusi di Mekkah karena Selundupkan Amfetamin",
+      "description": "Kementerian Dalam Negeri Arab Saudi mengeksekusi seorang warga di Mekkah setelah terbukti menyelundupkan pil amfetamin untuk diedarkan.",
+      "originalTitle": "Warga Saudi Dieksekusi di Mekkah karena Selundupkan Amfetamin",
+      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi seorang warga di Mekkah setelah terbukti menyelundupkan pil amfetamin untuk diedarkan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796814641881-NFb9AEs6.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:25:18+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kichdsipk"
+    },
+    {
+      "id": "673edb9360d4c68e",
+      "title": "Kunjungan Menteri Luar Negeri Iran Araghchi ke Irak untuk membahas perbatasan, minyak, dan kelompok-kelompok Kurdi",
+      "description": "Menteri Luar Negeri Irak sedang mengunjungi Baghdad dan Erbil untuk melakukan pembicaraan dengan para pejabat Irak dan Kurdi.",
+      "originalTitle": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+      "originalDescription": "Iraq's foreign minister is visiting Baghdad and Erbil for talks with Iraqi and Kurdish officials.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b192925d59b-1796811045.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T11:23:48+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups"
+    },
+    {
+      "id": "88f9dd3f42321cc1",
+      "title": "Kurs Riyal Saudi Hari Ini Rabu 29-6-1448 terhadap Dolar dan Mata Uang Asing",
+      "description": "Kurs riyal Saudi pada Rabu, 29-6-1448, bervariasi terhadap sejumlah mata uang asing; euro tercatat 4,0775 riyal, sementara dolar AS stabil di 3,7500 riyal.",
+      "originalTitle": "Kurs Riyal Saudi Hari Ini Rabu 29-6-1448 terhadap Dolar dan Mata Uang Asing",
+      "originalDescription": "Kurs riyal Saudi pada Rabu, 29-6-1448, bervariasi terhadap sejumlah mata uang asing; euro tercatat 4,0775 riyal, sementara dolar AS stabil di 3,7500 riyal.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796676108408-Ttrl-kc9.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T11:20:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/803kw7y4j"
+    },
+    {
+      "id": "29485cd683839c51",
+      "title": "Eisenkot Israel Hadapi Pemungutan Suara Kepercayaan pada Kamis",
+      "description": "Eisenkot Israel Hadapi Pemungutan Suara Kepercayaan pada Kamis\n\nParlemen Israel dijadwalkan akan melakukan pemungutan suara pada Kamis mengenai apakah akan menyetujui pemerintahan minoritas yang dipimpin oleh mantan kepala militer Gadi Eisenkot. Seorang anggota parlemen tunggal dapat menentukan apakah ia berhasil menggantikan Benjamin Netanyahu sebagai perdana menteri. Kantor Ketua Knesset Matan Kahana, dalam sebuah surat yang dipublikasikan oleh media Israel, menyatakan bahwa pemungutan suara akan berlangsung pada pukul 14.00 (12.00 GMT) jika komite yang menetapkan agenda parlemen memberikan persetujuannya.\n\nEisenkot mengumumkan pada Minggu bahwa ia dan para sekutunya telah membentuk pemerintahan minoritas. Blok politiknya memegang 47 dari 120 kursi di Knesset, sementara kubu Netanyahu memiliki 46 kursi. Eisenkot membutuhkan mayoritas sederhana dalam pemungutan suara kepercayaan tersebut. Partai-partai yang dipimpin oleh Palestina yang berupaya menggulingkan Netanyahu diperkirakan akan mendukung Eisenkot. Ia juga berpotensi mendapatkan dukungan dari sebuah partai Yahudi ultra-ortodoks yang sedang ia negosiasikan untuk kesepakatan koalisi.\n\nPemilu pada 27 Oktober membuat kedua kubu tidak mencapai mayoritas. Netanyahu berusaha menarik para anggota parlemen menjauh dari koalisi Eisenkot. Beberapa anggota blok Eisenkot sendiri mungkin akan abstain atau memberikan suara menentang pemerintahannya.",
+      "originalTitle": "Israel’s Eisenkot faces confidence vote on Thursday",
+      "originalDescription": "Israel’s Eisenkot faces confidence vote on Thursday Israel’s parliament is due to vote on Thursday on whether to approve a minority government led by former military chief Gadi Eisenkot. A single lawmaker could decide whether he succeeds Benjamin Netanyahu as prime minister. Knesset Speaker Matan Kahana’s office said in a letter published by Israeli media that the vote would take place at 2pm (12:00 GMT) if the committee that sets parliament’s agenda gives its approval. Eisenkot announced on Sunday that he and his allies had formed a minority government. His bloc holds 47 of the Knesset’s 120 seats, while Netanyahu’s camp has 46. Eisenkot needs a simple majority in the confidence vote. Palestinian-led parties seeking to oust Netanyahu are expected to back Eisenkot. He could also win support from an ultra-Orthodox Jewish party with which he has been negotiating a coalition deal. The 27 October election left both camps short of a majority. Netanyahu is trying to draw lawmakers away from Eisenkot’s coalition. Some members of Eisenkot’s own bloc may abstain or vote against his government.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T11:20:05+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-faces-confidence-vote-thursday"
+    },
+    {
+      "id": "e573bc6213ab18f0",
+      "title": "Wamenag: Pesantren mesti diperkuat dan dorong perlindungan santri",
+      "description": "Wakil Menteri Agama Romo Muhammad Syafi’i menyampaikan lima pesan strategis kepada jajarannya mulai dari ...",
+      "originalTitle": "Wamenag: Pesantren mesti diperkuat dan dorong perlindungan santri",
+      "originalDescription": "Wakil Menteri Agama Romo Muhammad Syafi’i menyampaikan lima pesan strategis kepada jajarannya mulai dari ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/22329.jpg",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T10:58:53+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5909907/wamenag-pesantren-mesti-diperkuat-dan-dorong-perlindungan-santri"
+    },
+    {
+      "id": "260836249677c393",
+      "title": "RSF memperingatkan bahwa angka kematian jurnalis terendah dalam 20 tahun terakhir menyembunyikan meningkatnya risiko global.",
+      "description": "Organisasi nonpemerintah (NGO) kebebasan pers menyatakan bahwa penurunan tersebut menyoroti jumlah jurnalis yang terbunuh di Gaza pada tahun-tahun sebelumnya yang 'menggemparkan'.",
+      "originalTitle": "RSF warns 20-year low in journalist deaths hides growing global risks",
+      "originalDescription": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18ffde1e-1796800478.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T10:49:38+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf"
+    },
+    {
+      "id": "c85ecf714b7452fc",
+      "title": "Ketika Sains dan Ajaran Islam Bertemu",
+      "description": "JAKARTA - - Perbincangan mengenai hubungan ilmu sains dan ajaran Islam warnai gelaran Islamic Book Fair (IBF) 2026 di Jakarta International Convention Center (JICC), Jakarta Pusat, Rabu (9/12/2026). Dalam...",
+      "originalTitle": "Ketika Sains dan Ajaran Islam Bertemu",
+      "originalDescription": "JAKARTA - - Perbincangan mengenai hubungan ilmu sains dan ajaran Islam warnai gelaran Islamic Book Fair (IBF) 2026 di Jakarta International Convention Center (JICC), Jakarta Pusat, Rabu (9/12/2026). Dalam...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/sains-islam-ilustrasi-_140113101524-508.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-09T10:47:30+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tprxz6430/ketika-sains-dan-ajaran-islam-bertemu"
+    },
+    {
+      "id": "e762e32b341c768c",
+      "title": "Kementerian Perdagangan lakukan lebih dari 27 ribu inspeksi usaha selama November",
+      "description": "Kementerian Perdagangan Arab Saudi menggelar lebih dari 27 ribu inspeksi terhadap usaha di seluruh wilayah selama November untuk memastikan ketersediaan barang dan transparansi harga.",
+      "originalTitle": "Kementerian Perdagangan lakukan lebih dari 27 ribu inspeksi usaha selama November",
+      "originalDescription": "Kementerian Perdagangan Arab Saudi menggelar lebih dari 27 ribu inspeksi terhadap usaha di seluruh wilayah selama November untuk memastikan ketersediaan barang dan transparansi harga.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796810723918-QFinKe5T.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T10:39:17+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ctquemk3w"
+    },
+    {
+      "id": "de559cf811a93414",
+      "title": "Hari Antikorupsi Internasional, Kementerian Pendidikan Tegaskan Komitmen Jaga Integritas",
+      "description": "Kementerian Pendidikan Arab Saudi menegaskan komitmennya memperkuat integritas, transparansi, dan akuntabilitas bertepatan dengan Hari Antikorupsi Internasional.",
+      "originalTitle": "Hari Antikorupsi Internasional, Kementerian Pendidikan Tegaskan Komitmen Jaga Integritas",
+      "originalDescription": "Kementerian Pendidikan Arab Saudi menegaskan komitmennya memperkuat integritas, transparansi, dan akuntabilitas bertepatan dengan Hari Antikorupsi Internasional.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796673490385-3ONewY9b.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-09T10:33:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/k4zj5h6ia"
+    },
+    {
+      "id": "0cbc7cfbe5f8fbf2",
+      "title": "Kerusakan terlihat di Menara Kerajaan Arab Saudi setelah serangan Houthi",
+      "description": "Menara Kerajaan (Kingdom Tower), ikon kota Riyadh, mengalami kerusakan akibat serangan rudal semalam yang dilancarkan oleh kelompok Houthi Yaman.",
+      "originalTitle": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+      "originalDescription": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796812415.jpg?resize=1920%2C1079&quality=80",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-09T10:33:41+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack"
+    },
     {
       "id": "5529332867ad0453",
       "title": "Film Dokumenter NAZA Ungkap Sistem AI Militer Israel di Gaza, Kini Bisa Ditonton Gratis",
@@ -831,7 +1307,8 @@
       ],
       "source": "Republika",
       "sources": [
-        "Republika"
+        "Republika",
+        "ANTARA Terkini"
       ],
       "country": "Indonesia",
       "sourceCountry": "Indonesia",
@@ -4677,31 +5154,6 @@
       "originalUrl": "https://www.middleeasteye.net/news/chilling-effect-uk-teachers-warn-clampdown-pro-palestine-speech-schools"
     },
     {
-      "id": "b00ede215ef99233",
-      "title": "Dua Warga Saudi Dieksekusi di Riyadh karena Edarkan Amfetamin",
-      "description": "Kementerian Dalam Negeri Arab Saudi mengeksekusi dua warga Saudi di Riyadh pada 8 Desember 2026 karena terbukti mengedarkan amfetamin.",
-      "originalTitle": "Dua Warga Saudi Dieksekusi di Riyadh karena Edarkan Amfetamin",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi dua warga Saudi di Riyadh pada 8 Desember 2026 karena terbukti mengedarkan amfetamin.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796731210032--1CLqunh.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:15:55+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ygb1qnx15"
-    },
-    {
       "id": "efca4103bb4fd8e0",
       "title": "Warga Ditangkap Usai Masuk Kawasan Lindung King Abdulaziz dengan Kendaraan",
       "description": "Seorang warga ditangkap karena melanggar aturan lingkungan dengan memasuki kawasan lindung King Abdulaziz menggunakan kendaraannya; denda bisa mencapai 2.000 riyal Saudi.",
@@ -5601,31 +6053,6 @@
       "region": "",
       "publishedAt": "2026-12-08T08:55:43+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5906787/pigai-minta-percepatan-inpres-pemulihan-korban-pelanggaran-ham-berat"
-    },
-    {
-      "id": "958502a713218ee3",
-      "title": "Nilai Tukar Mata Uang Arab terhadap Riyal Saudi Hari Ini, Selasa 28-6-1448",
-      "description": "Nilai tukar mata uang Arab terhadap riyal Saudi stabil di Bank Sentral pada Selasa, 28-6-1448, tanpa perubahan signifikan pada sebagian besar kurs.",
-      "originalTitle": "Nilai Tukar Mata Uang Arab terhadap Riyal Saudi Hari Ini, Selasa 28-6-1448",
-      "originalDescription": "Nilai tukar mata uang Arab terhadap riyal Saudi stabil di Bank Sentral pada Selasa, 28-6-1448, tanpa perubahan signifikan pada sebagian besar kurs.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796719548513-mp_ft8ZH.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T08:49:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/ebzmoose6"
     },
     {
       "id": "eccd2f1a5bc4cec0",
@@ -12382,433 +12809,6 @@
       "region": "",
       "publishedAt": "2026-12-07T00:53:49+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5902999/kemarin-protes-penghentian-mbg-hingga-bumbu-indonesia-untuk-haji-2027"
-    },
-    {
-      "id": "ccc942f6f4b4d07b",
-      "title": "Militer Amerika Serikat melancarkan serangan perahu lainnya di Laut Karibia, menewaskan dua orang",
-      "description": "Jumlah korban tewas dari kampanye serangan kapal Donald Trump telah meningkat menjadi lebih dari 250 sejak peluncurannya pada September 2025.",
-      "originalTitle": "US military launches another boat strike in Caribbean Sea, killing two",
-      "originalDescription": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T00:40:11+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two"
-    },
-    {
-      "id": "7e71fcaccd8511be",
-      "title": "Serangan Israel di Gaza menewaskan dua orang, melukai beberapa lainnya",
-      "description": "Serangan Israel di Gaza menewaskan dua orang, melukai beberapa lainnya. Setidaknya dua orang tewas dan beberapa lainnya terluka dalam serangan Israel yang menghantam apartemen hunian di lingkungan Sheikh Radwan di Kota Gaza utara pada awal Senin, menurut petugas medis di Rumah Sakit Al-Shifa kepada Reuters. Serangan ini terjadi sehari setelah militer Israel menyatakan telah membunuh kepala sayap bersenjata Hamas, Nafez Sbeih, dalam serangan udara di Kota Gaza yang menurut kelompok tersebut juga menewaskan tiga komandannya. Warga setempat mengatakan serangan semalam itu menghantam sebuah gedung apartemen di kota tersebut, dan pejabat kesehatan Palestina mengatakan dua anak termasuk di antara enam orang yang tewas, dengan 12 lainnya terluka. Kementerian Pendidikan Palestina di Gaza menyebutkan nama dua anak yang tewas, yaitu Elias Zughra berusia enam tahun dan Bilal Abu Shaaban berusia 17 tahun. Di Gaza, pemakaman diadakan untuk Sbeih dan komandan lainnya yang meninggal, jenazah mereka dibungkus kain kafan dan bendera Hamas. Warga Palestina menghadiri pemakaman Nafez Sbeih, kepala sayap militer Hamas, dan warga Palestina lainnya yang tewas dalam serangan Israel di Gaza pada 6 Desember 2026. (Reuters)",
-      "originalTitle": "Israeli strike on Gaza kills two, wounds several others",
-      "originalDescription": "Israeli strike on Gaza kills two, wounds several others At least two people were killed and several others wounded in an Israeli strike that hit a residential apartment in the Sheikh Radwan neighbourhood in northern Gaza City early on Monday, medics at Al-Shifa Hospital told Reuters. The strike comes a day after Israel's military said it had killed the head of Hamas' armed wing, Nafez Sbeih, in an air strike on Gaza City that the group said had also killed three of its commanders. Local residents said the overnight attack had struck an apartment building in the city, and Palestinian health officials said two children were among the six people killed, with 12 others injured. The Palestinian Education Ministry in Gaza named the two children who were killed as six-year-old Elias Zughra and 17-year-old Bilal Abu Shaaban. In Gaza, funeral was held for Sbeih and other deceased commanders, their bodies wrapped in shrouds and Hamas flags. Palestinians attend the funeral of Nafez Sbeih, head of Hamas’ military wing, and other Palestinians killed in an Israeli strike in Gaza on 6 December 2026. (Reuters)",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/abu.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T00:13:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others"
-    },
-    {
-      "id": "0a631841102e04eb",
-      "title": "Cak Fu Tekankan Pentingnya Fikih Disabilitas",
-      "description": "Wasekjen PBNU Bahrul Fuad soroti pentingnya fikih disabilitas. Ia mendorong masjid sediakan fasilitas ibadah ramah penyandang disabilitas.",
-      "originalTitle": "Cak Fu Tekankan Pentingnya Fikih Disabilitas",
-      "originalDescription": "Wasekjen PBNU Bahrul Fuad soroti pentingnya fikih disabilitas. Ia mendorong masjid sediakan fasilitas ibadah ramah penyandang disabilitas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/cak-fu-di-bojonegoro-news-07122026_1796603998.webp",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T00:00:59+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/cak-fu-tekankan-pentingnya-fikih-disabilitas-yMVir"
-    },
-    {
-      "id": "b61ed185b1ab610a",
-      "title": "Iran perang langsung: Amerika Serikat mengatakan F-16 diturunkan dekat Hormuz dipukul oleh pesawat AS lain.",
-      "description": "Militer AS menyatakan bahwa jet tempur tersebut ditembak jatuh akibat 'penargetan yang salah' oleh pesawat Amerika lainnya.",
-      "originalTitle": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "originalDescription": "US military says the fighter jet was shot down due to 'incorrect targeting' by another American aircraft.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T00:00:00+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
-    },
-    {
-      "id": "c04278f6b8d53976",
-      "title": "Pengawasan HAM mengatakan bahwa 295.000 rumah kosong membutuhkan bantuan untuk pengawasan musim hujan",
-      "description": "“Kami selamat dari perang, kini kami tenggelam dalam hujan”: Pengungsi Gaza menghadapi banjir musim dingin\n\nPengungsi Palestina lainnya, Abu Mohammed, berdiri di tengah air di samping kemahnya yang hampir sepenuhnya terendam. Air telah naik hingga lebih dari satu meter, merendam tepung dan kasur keluarganya. “Kami tenggelam dalam air. Kami membutuhkan tenda berkualitas baik, bukan tempat penampungan kain berkualitas buruk ini. Lihat, tenda saya berada di bawah air. Tepung putih dan kasur keluarga saya sepenuhnya terendam. Airnya dalam lebih dari satu meter,” katanya. “Kami adalah orang-orang biasa. Kami membutuhkan tenda yang dapat melindungi kami.”\n\nBaca selengkapnya: “Kami selamat dari perang, kini kami tenggelam dalam hujan”: Pengungsi Gaza menghadapi banjir musim dingin\n\nSeorang anak gemetar karena dingin setelah air hujan membanjiri tenda keluarganya di Gaza, 5 Desember 2026 (Hani Abu Rezeq/MEE)",
-      "originalTitle": "'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods",
-      "originalDescription": "'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods Another displaced Palestinian, Abu Mohammed, stood in water beside his almost completely submerged tent. The water had risen to more than a metre, soaking his family's flour and mattress. “We are drowning in water. We need good-quality tents, not these poor-quality fabric shelters. Look, my tent is under the water. My family's white flour and mattress are completely submerged. The water is more than a metre deep,” he said. “We are ordinary people. We need tents that can protect us.” Read more: 'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods A child shivers from the cold after rainwater floods his family's tent in Gaza, 5 December 2026 (Hani Abu Rezeq/MEE)",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/images-story/gaza%20flooding%20tent.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T23:48:06+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/we-survived-war-now-we-are-drowning-rain-gazas-displaced-face-winter"
-    },
-    {
-      "id": "fe6f1dbf6fc32d1f",
-      "title": "AS menyatakan F-16 kemungkinan ditembak jatuh akibat 'penargetan yang salah' di dekat Iran",
-      "description": "Penilaian awal Amerika Serikat mendukung klaim Iran bahwa pesawat militer AS lain menargetkan jet tempur tersebut.",
-      "originalTitle": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-      "originalDescription": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/rtrs-jet-1796592979.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T23:36:49+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
-    },
-    {
-      "id": "51b802360ebc2327",
-      "title": "Koalisi pimpinan Arab Saudi: Houthi serang pembangkit listrik Farasan",
-      "description": "Koalisi pimpinan Arab Saudi yang memerangi Houthi di Yaman mengatakan pada hari Minggu bahwa sebuah pembangkit listrik di Pulau Farasan, di lepas pantai Laut Merah Arab Saudi, diserang oleh Houthi Yaman yang didukung Iran. Mereka menyatakan tidak ada korban luka. Pada hari Sabtu, Houthi menyerang dermaga laut di pelabuhan Farasan dengan rudal balistik, menyebabkan kerusakan terbatas, kata koalisi tersebut, menambahkan bahwa mereka telah menggagalkan upaya serangan terhadap pembangkit listrik di pulau-pulau tersebut, di lepas pantai Jizan di bagian barat daya Arab Saudi.",
-      "originalTitle": "Saudi-led coalition says Houthis attacked Farasan power plant",
-      "originalDescription": "Saudi-led coalition says Houthis attacked Farasan power plant The Saudi-led coalition fighting Houthis in Yemen said on Sunday that a power generation plant on Farasan Island, off Saudi Arabia's Red Sea coast, was attacked by Yemen's Iran-aligned Houthis. It said there were no injuries. On Saturday, the Houthis struck a marine pier at Farasan port with a ballistic missile, causing limited damage, the coalition said, adding it had thwarted an attempted attack on the power generation plant on the islands, off the coast of Jizan in southwestern Saudi Arabia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Gadi%20Eisenkot%20gives%20a%20thumbs%20up%20following%20the%20exit%20polls%20at%20his%20party%20headquarters%2C%20on%20the%20evening%20of%20Israel%27s%20national%20election%2C%20in%20Tel%20Aviv%2C%20Israel%20October%2028%2C%202026.%20REUTERS.JPG",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T23:04:27+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-attacked-farasan-power-plant"
-    },
-    {
-      "id": "c26c20af24cd3942",
-      "title": "Presiden Chechnya Laksanakan Ibadah Umrah",
-      "description": "Presiden Chechnya Ramzan Kadyrov melaksanakan ibadah umrah hari ini dan disambut sejumlah pejabat di Mekkah.",
-      "originalTitle": "Presiden Chechnya Laksanakan Ibadah Umrah",
-      "originalDescription": "Presiden Chechnya Ramzan Kadyrov melaksanakan ibadah umrah hari ini dan disambut sejumlah pejabat di Mekkah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796594606015-UXnl9ARO.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T22:29:27+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ashoeii4s"
-    },
-    {
-      "id": "4491d1089025bb98",
-      "title": "PM Qatar: Keamanan Timur Tengah harus berasal dari dalam kawasan",
-      "description": "Syeikh Mohammed menyatakan bahwa pemulihan hak-hak rakyat Palestina adalah kunci stabilitas kawasan dan normalisasi hubungan dengan Israel.",
-      "originalTitle": "Qatar PM says Middle East security must come from within the region",
-      "originalDescription": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T22:19:56+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region"
-    },
-    {
-      "id": "2114eb1541ce8723",
-      "title": "Dorong Produk Lokal Masuk Rantai Pasok Haji, Menhaj Kenalkan Vendor RI ke Saudi",
-      "description": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) mendorong produk lokal masuk dalam rantai pasok penyelenggaraan ibadah haji agar manfaat ekonomi bisa dirasakan tidak hanya oleh Arab Saudi, tetapi juga...",
-      "originalTitle": "Dorong Produk Lokal Masuk Rantai Pasok Haji, Menhaj Kenalkan Vendor RI ke Saudi",
-      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) mendorong produk lokal masuk dalam rantai pasok penyelenggaraan ibadah haji agar manfaat ekonomi bisa dirasakan tidak hanya oleh Arab Saudi, tetapi juga...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/menteri-haji-dan-umrah-menhaj-mochamad-irfan-yusuf-buka_260508141001-926.jpeg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T22:17:02+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpn9we483/dorong-produk-lokal-masuk-rantai-pasok-haji-menhaj-kenalkan-vendor-ri-ke-saudi"
-    },
-    {
-      "id": "efc45f11be586cb2",
-      "title": "Liga Dunia Islam Kecam Serangan Houthi ke Pembangkit Listrik di Pulau Farasan",
-      "description": "Liga Dunia Islam mengecam keras serangan milisi Houthi ke pembangkit listrik di Pulau Farasan, Arab Saudi, tanpa korban jiwa.",
-      "originalTitle": "Liga Dunia Islam Kecam Serangan Houthi ke Pembangkit Listrik di Pulau Farasan",
-      "originalDescription": "Liga Dunia Islam mengecam keras serangan milisi Houthi ke pembangkit listrik di Pulau Farasan, Arab Saudi, tanpa korban jiwa.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796595369824-MpAHmArd.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T22:16:29+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/n9o7t2uxz"
-    },
-    {
-      "id": "0a5b349e8ef44f5c",
-      "title": "PM Qatar: Mengakhiri Kekerasan terhadap Palestina adalah Prioritas",
-      "description": "Perdana Menteri Qatar menyatakan bahwa Qatar 'akan mendukung' siapa pun yang dipilih oleh rakyat Palestina untuk memerintah mereka.",
-      "originalTitle": "Qatar’s PM says ending violence against Palestinians is a priority",
-      "originalDescription": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Gaza-Doha-pmfm-1796594822.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T22:07:48+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority"
-    },
-    {
-      "id": "6b781b1072a14282",
-      "title": "Menteri Pertahanan Arab Saudi dan Irak Bahas Peningkatan Kerja Sama Militer",
-      "description": "RIYADH — Menteri Pertahanan Arab Saudi Pangeran Khalid bin Salman menerima panggilan telepon pada hari Minggu dari Menteri Pertahanan Irak Nayef Al-Shammari. Selama panggilan tersebut, mereka meninjau cara-cara untuk lebih meningkatkan kerja sama militer dan pertahanan antara kedua negara. Para menteri membahas perkembangan regional dan mengoordinasikan upaya untuk memperkuat keamanan dan stabilitas kawasan. Isu-isu kepentingan bersama lainnya juga dibahas dalam panggilan mereka.",
-      "originalTitle": "Saudi, Iraqi defense ministers discuss enhancing military cooperation",
-      "originalDescription": "RIYADH — Saudi Minister of Defense Prince Khalid bin Salman received on Sunday a phone call from Iraqi Minister of Defense Nayef Al-Shammari. During the call, they reviewed ways to further enhance military and defense cooperation between the two countries. The ministers discussed regional developments and coordinated efforts to strengthen the region's security and stability. Other issues of common interest were also figured in their call.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805309.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette",
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T21:34:58+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666774/saudi-arabia/saudi-iraqi-defense-ministers-discuss-enhancing-military-cooperation"
-    },
-    {
-      "id": "bfbc8b648b8c2b45",
-      "title": "Jet F-16 jatuh akibat 'penargetan yang salah' oleh pesawat sekutu, kata militer AS",
-      "description": "Jet F-16 jatuh akibat 'penargetan yang salah' oleh pesawat sekutu, kata militer AS. Penilaian awal menunjukkan bahwa jet F-16 yang jatuh di dekat Selat Hormuz beberapa hari lalu ditargetkan secara keliru oleh pesawat sekutu, kata militer AS pada hari Minggu. Pilot Angkatan Udara dari F-16 tersebut melakukan ejeksi darurat pada hari Jumat setelah \"penargetan yang salah oleh pesawat AS lainnya\", menurut unggahan media sosial dari Komando Pusat. \"Insiden ini terjadi di lingkungan operasi yang sangat dinamis dan menyusul berbagai ancaman drone dan rudal udara yang diinisiasi oleh IRGC (Revolusi Garda Iran) yang diluncurkan ke arah pelayaran komersial dan pasukan Amerika di dalam dan dekat Selat Hormuz,\" tambah unggahan tersebut.",
-      "originalTitle": "F-16 jet went down after 'incorrect targeting' by friendly aircraft, US military says",
-      "originalDescription": "F-16 jet went down after 'incorrect targeting' by friendly aircraft, US military says Early assessments indicate that an F-16 jet that went down near the Strait of Hormuz days ago was wrongly targeted by friendly aircraft, the US military said on Sunday. The Air Force pilot of the F-16 conducted an emergency ejection on Friday after \"incorrect targeting by another U.S. aircraft\", according to a social media post from Central Command. \"The incident occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz,\" the post added.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/images-story/Gadi%20Eisenkot%20gives%20a%20thumbs%20up%20following%20the%20exit%20polls%20at%20his%20party%20headquarters%2C%20on%20the%20evening%20of%20Israel%27s%20national%20election%2C%20in%20Tel%20Aviv%2C%20Israel%20October%2028%2C%202026.%20REUTERS.JPG",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-06T21:27:33+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/f-16-jet-went-down-after-incorrect-targeting-friendly-aircraft-us"
-    },
-    {
-      "id": "99f0a58a4b2a4e6d",
-      "title": "Koalisi: Pembangkit Listrik di Pulau Farasan Diserang Houthi, Tidak Ada Korban",
-      "description": "Juru bicara Koalisi mengumumkan pembangkit listrik di Pulau Farasan diserang milisi Houthi pada Senin pagi, tanpa menimbulkan korban.",
-      "originalTitle": "Koalisi: Pembangkit Listrik di Pulau Farasan Diserang Houthi, Tidak Ada Korban",
-      "originalDescription": "Juru bicara Koalisi mengumumkan pembangkit listrik di Pulau Farasan diserang milisi Houthi pada Senin pagi, tanpa menimbulkan korban.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796591609332-7lN5thaL.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T21:13:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/yso7btra6"
-    },
-    {
-      "id": "acedf1ed3a07fadc",
-      "title": "Geger! Jasad Pria Ditemukan dalam Selokan Depan Musala di Padang",
-      "description": "Jasad seorang pria ditemukan dalam selokan depan masjid di Kurao Kapalo Banda, Padang. Polisi sedang menyelidiki penyebab kematian korban.",
-      "originalTitle": "Geger! Jasad Pria Ditemukan dalam Selokan Depan Musala di Padang",
-      "originalDescription": "Jasad seorang pria ditemukan dalam selokan depan masjid di Kurao Kapalo Banda, Padang. Polisi sedang menyelidiki penyebab kematian korban.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/07/personel-polresta-padang-melakukan-olah-tempat-kejadian-perkara-dalam-peristiwa-penemuan-mayat-di-daerah-kuranji-padang-minggu-1796590032177_169.jpeg?w=360&q=90",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-06T20:47:31+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8786306/geger-jasad-pria-ditemukan-dalam-selokan-depan-musala-di-padang"
-    },
-    {
-      "id": "e6b373a96a9aa220",
-      "title": "Presiden Somalia Bertemu Wakil Menteri Luar Negeri Arab Saudi di Forum Doha 2026",
-      "description": "Presiden Somalia Hassan Sheikh Mohamud bertemu Wakil Menteri Luar Negeri Arab Saudi Waleed Al-Khuraiji di sela-sela Forum Doha 2026 di Doha.",
-      "originalTitle": "Presiden Somalia Bertemu Wakil Menteri Luar Negeri Arab Saudi di Forum Doha 2026",
-      "originalDescription": "Presiden Somalia Hassan Sheikh Mohamud bertemu Wakil Menteri Luar Negeri Arab Saudi Waleed Al-Khuraiji di sela-sela Forum Doha 2026 di Doha.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796589320864-aZriKm9a.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-06T20:45:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6gqy5q634"
     }
   ]
 }
