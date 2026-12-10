@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-10T21:37:32.075205+00:00",
+  "lastUpdated": "2026-12-10T23:41:23.399108+00:00",
   "total": 500,
-  "newArticles": 231,
+  "newArticles": 204,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 35,
+      "raw": 36,
       "accepted": 3,
-      "filtered": 32,
+      "filtered": 33,
       "filteredFootball": 0,
-      "translated": 35,
+      "translated": 36,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 14,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 13,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 49,
-      "accepted": 18,
-      "filtered": 31,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x77fbab443aa0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 4,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,292 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 323,
+    "translatedArticles": 319,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4336
+    "cacheEntries": 4382
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "727df86804e87306",
+      "title": "Ustadz Syafiq Riza Basalamah’s Advice on the “In This Economy” Phenomenon",
+      "description": "JAKARTA -- The uncertain economic conditions often make people, especially the youth, feel anxious about the future. However, amidst economic pressures, Muslims are reminded not to forget...",
+      "originalTitle": "Nasihat Ustadz Syafiq Riza Basalamah tentang Fenomena \"In This Economy\"",
+      "originalDescription": "JAKARTA -- Kondisi ekonomi yang tidak menentu kerap membuat masyarakat, terutama anak muda, merasa khawatir terhadap masa depan. Namun, di tengah tekanan ekonomi, umat Islam diingatkan agar tidak melupakan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ustadz-syafiq-riza-basalamah-saat-menjadi-pembicara-dalam-talkshow_261211061130-600.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T23:12:19+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpur4j430/nasihat-ustadz-syafiq-riza-basalamah-tentang-fenomena-in-this-economy"
+    },
+    {
+      "id": "3de163f79850c065",
+      "title": "2026 Hajj Registrants Reach 564,000, the Highest in History",
+      "description": "JAKARTA -- The Hajj Financial Management Agency (BPKH) has recorded the highest-ever number of registered pilgrims in the institution’s history. As of December 2026, the number of registered pilgrims reached 564,911, or 423 percent...",
+      "originalTitle": "Pendaftar Haji 2026 Tembus 564 Ribu, Tertinggi Sepanjang Sejarah",
+      "originalDescription": "JAKARTA -- Badan Pengelola Keuangan Haji (BPKH) mencatat rekor penghimpunan pendaftar haji tertinggi sepanjang sejarah lembaga tersebut. Hingga Desember 2026, jumlah pendaftar haji mencapai 564.911 orang atau 423 persen...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/015924900-1706254300-830-556.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T22:59:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpuq3f430/pendaftar-haji-2026-tembus-564-ribu-tertinggi-sepanjang-sejarah"
+    },
+    {
+      "id": "de0ee114bb02cd3b",
+      "title": "A Mother’s Prayer Accompanies Her Child’s Steps",
+      "description": "JAKARTA -- The role of a mother’s prayers in her child’s life journey was one of the topics discussed during the book talk session titled “Embracing Grief Beneath a Mother’s Feet” at the Islamic Book...",
+      "originalTitle": "Doa Ibu Mengiringi Langkah Anak",
+      "originalDescription": "JAKARTA -- Peran doa seorang ibu dalam perjalanan hidup anak menjadi salah satu pembahan pada sesi book talk \"Memeluk Duka di Bawah Telapak Kaki Ibu\" dalam acara Islamic Book...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/sesi-book-talk-buku-memeluk-duka-di-bawah-telapak_261211054225-286.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T22:55:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpupwy430/doa-ibu-mengiringi-langkah-anak"
+    },
+    {
+      "id": "198edbdace4fd707",
+      "title": "Embracing Grief Beneath Mother’s Feet: A Reminder of the Importance of Being Filial to One’s Mother",
+      "description": "JAKARTA -- The importance of maintaining a relationship with one’s mother and not delaying the expression of affection was one of the messages highlighted in the book talk session for the book \"Embracing Grief Beneath the Soles...\"",
+      "originalTitle": "Memeluk Duka di Bawah Telapak Kaki Ibu: Ingatkan Pentingnya Berbakti kepada Ibu",
+      "originalDescription": "JAKARTA -- Pentingnya menjaga hubungan dengan ibu dan tidak menunda menyampaikan kasih sayang menjadi salah satu pesan yang diangkat dalam sesi book talk buku \"Memeluk Duka di Bawah Telapak...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/sesi-book-talk-buku-memeluk-duka-di-bawah-telapak_261211054225-286.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T22:43:28+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpupsg430/memeluk-duka-di-bawah-telapak-kaki-ibu-ingatkan-pentingnya-berbakti-kepada-ibu"
+    },
+    {
+      "id": "ca7022a5d9cb3da1",
+      "title": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature'",
+      "description": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature' Hamas said that the formation of a new Israeli government \"does not change Israel’s settler-colonial nature or absolve its leaders of responsibility for crimes”. “The steadfastness of the Palestinian people has thwarted the plans of the previous Israeli government and will defeat any schemes that infringe on their rights and national principles”, the group said in a statement. “The new government is required to fully comply with the requirements of the ceasefire, withdrawal and the entry of aid into Gaza.” Displaced Palestinian girls attempt to divert rainwater away from their shelter tent in a flooded alley in Nuseirat, in the central Gaza amid Israel's ongoing blockade on winter shelter supplies into the Strip, on 7 December 2026 (Reuters)",
+      "originalTitle": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature'",
+      "originalDescription": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature' Hamas said that the formation of a new Israeli government \"does not change Israel’s settler-colonial nature or absolve its leaders of responsibility for crimes”. “The steadfastness of the Palestinian people has thwarted the plans of the previous Israeli government and will defeat any schemes that infringe on their rights and national principles”, the group said in a statement. “The new government is required to fully comply with the requirements of the ceasefire, withdrawal and the entry of aid into Gaza.” Displaced Palestinian girls attempt to divert rainwater away from their shelter tent in a flooded alley in Nuseirat, in the central Gaza amid Israel's ongoing blockade on winter shelter supplies into the Strip, on 7 December 2026 (Reuters)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/Displaced%20Palestinian%20girls%20attempt%20to%20divert%20rainwater%20away%20from%20their%20shelter%20tent%20in%20a%20flooded%20alley%20in%20Nuseirat%2C%20in%20the%20central%20Gaza%20Strip%2C%20during%20stormy%20weather%20on%20December%207%2C%202026.%20reuters.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T22:34:10+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-says-new-government-doesnt-change-israels-settler-colonial-nature"
+    },
+    {
+      "id": "2d637662ca66c815",
+      "title": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place",
+      "description": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place The United States embassy in Israel congratulated Prime Minister Gadi Eisenkot and encouraged him to move forward with the \"20-Point Peace Plan for Gaza\". \"The United States looks forward to continuing to work closely with Israel and advancing our shared priorities and interests, including coordinating efforts to counter Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-Point Peace Plan for Gaza,\" the embassy said in a statement. The Abraham Accords refer to the normalisation of relations between Israel and three Arab countries in 2020: the United Arab Emirates, Bahrain, and Morocco.",
+      "originalTitle": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place",
+      "originalDescription": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place The United States embassy in Israel congratulated Prime Minister Gadi Eisenkot and encouraged him to move forward with the \"20-Point Peace Plan for Gaza\". \"The United States looks forward to continuing to work closely with Israel and advancing our shared priorities and interests, including coordinating efforts to counter Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-Point Peace Plan for Gaza,\" the embassy said in a statement. The Abraham Accords refer to the normalisation of relations between Israel and three Arab countries in 2020: the United Arab Emirates, Bahrain, and Morocco.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T22:22:01+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-congratulates-israels-eisenkot-and-seeks-progress-gaza-plan"
+    },
+    {
+      "id": "170b6e46f9df8154",
+      "title": "British prime minister says ready for ‘new phase’ of relations with Israel",
+      "description": "British prime minister says ready for ‘new phase’ of relations with Israel UK's Prime Minister Andy Burnham has sent his congratulations to Gadi Eisenkot on forming a new government. “Now is the time for change and the beginning of a new phase in UK-Israel relations and I will reach out to the new Prime Minister in that spirit,” said Burnham in a statement. “I hope this can be a moment that helps to reinvigorate the two-state solution, end the humanitarian crisis in Gaza and secure peace and security for both Israelis and Palestinians,” he added.",
+      "originalTitle": "British prime minister says ready for ‘new phase’ of relations with Israel",
+      "originalDescription": "British prime minister says ready for ‘new phase’ of relations with Israel UK's Prime Minister Andy Burnham has sent his congratulations to Gadi Eisenkot on forming a new government. “Now is the time for change and the beginning of a new phase in UK-Israel relations and I will reach out to the new Prime Minister in that spirit,” said Burnham in a statement. “I hope this can be a moment that helps to reinvigorate the two-state solution, end the humanitarian crisis in Gaza and secure peace and security for both Israelis and Palestinians,” he added.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T22:13:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel"
+    },
+    {
+      "id": "67aacb7840166c59",
+      "title": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible",
+      "description": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible Leader of Israel's Joint List Party Yousef Jabareen commented on Gadi Eisenkot's parliamentary approval for a new Israeli government, saying that \"without the historic vote by Arab citizens, this change would not have been possible\", referring to Palestinian citizens of Israel. “We brought this moment about with our own hands,\" Jabareen said in a post on X, adding that \"today we completed the process our community began\". “The challenges are great, and the struggle for equality and peace is at the heart of our path. Together with us, real change is certainly possible,\" he said. הבאנו במו ידינו את הרגע הזה. כי בלי ההצבעה ההיסטורית של האזרחים הערבים, השינוי הזה לא היה מתאפשר, והיום השלמנו את המהלך שהציבור שלנו התחיל. האתגרים גדולים, והמאבק למען שוויון ושלום הוא ביסוד דרכנו. יחד איתנו, השינוי האמיתי בהחלט אפשרי. — Yousef Jabareen (@DrJabareen) December 10, 2026",
+      "originalTitle": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible",
+      "originalDescription": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible Leader of Israel's Joint List Party Yousef Jabareen commented on Gadi Eisenkot's parliamentary approval for a new Israeli government, saying that \"without the historic vote by Arab citizens, this change would not have been possible\", referring to Palestinian citizens of Israel. “We brought this moment about with our own hands,\" Jabareen said in a post on X, adding that \"today we completed the process our community began\". “The challenges are great, and the struggle for equality and peace is at the heart of our path. Together with us, real change is certainly possible,\" he said. הבאנו במו ידינו את הרגע הזה. כי בלי ההצבעה ההיסטורית של האזרחים הערבים, השינוי הזה לא היה מתאפשר, והיום השלמנו את המהלך שהציבור שלנו התחיל. האתגרים גדולים, והמאבק למען שוויון ושלום הוא ביסוד דרכנו. יחד איתנו, השינוי האמיתי בהחלט אפשרי. — Yousef Jabareen (@DrJabareen) December 10, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T21:59:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-led-joint-list-leader-says-arab-citizens-historic-vote-made"
+    },
+    {
+      "id": "29628b9b85525781",
+      "title": "Siti Khadijah wins big, Ammar Haikal sweeps ABPBH 38",
+      "description": "KUALA LUMPUR: The double victory of Siti Khadijah Halim and the success of Ammar Haikal with the song \"Gila Bayang\" were among the most attention-grabbing moments during the early announcement of the results for six categories of the 38th Berita Harian Popular Star Awards (ABPBH) in the sensational program Melodi, broadcast on TV3 last night.",
+      "originalTitle": "Siti Khadijah menang berganda, Ammar Haikal gegar ABPBH 38",
+      "originalDescription": "KUALA LUMPUR: Kemenangan berganda Siti Khadijah Halim dan kejayaan Ammar Haikal menerusi lagu Gila Bayang menjadi antara detik paling mencuri perhatian pada pengumuman awal keputusan enam kategori Anugerah Bintang Popular Berita Harian (ABPBH) Ke-38 dalam program sensasi, Melodi yang disiarkan TV3, malam tadi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/MelodiPreludeLiner_BHfield_image_listing_featured_v2.var_1796910970.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-10T21:56:12+00:00",
+      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1754251/siti-khadijah-menang-berganda-ammar-haikal-gegar-abpbh-38"
+    },
+    {
+      "id": "4bc6696cad1e2f5f",
+      "title": "Coalition Denies Houthi Claims of Attack on Educational Facilities at Sana'a University",
+      "description": "The spokesperson for the Saudi-led coalition denied the Houthi group’s allegation that the coalition attacked educational facilities at Sanaa University.",
+      "originalTitle": "Koalisi Bantah Klaim Houthi Soal Serangan ke Fasilitas Pendidikan di Universitas Sana'a",
+      "originalDescription": "Juru bicara Koalisi Arab Saudi membantah tuduhan kelompok Houthi yang menyebut koalisi menyerang fasilitas pendidikan di Universitas Sana'a.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796939039776--Zpa0IYQ.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T21:44:08+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/iaf37nu0a"
+    },
+    {
+      "id": "c40a3c56708df73a",
+      "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+      "description": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
+      "originalTitle": "US Muslim group demands federal probe after emailed threats sent to mosques",
+      "originalDescription": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aeffa-1796927482.jpg?resize=1920%2C1440",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T21:36:58+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques"
+    },
     {
       "id": "ffcb195ed36e6ea0",
       "title": "Hajj Dam in Indonesia: How to Pay Online",
@@ -1022,6 +1298,31 @@
       "originalUrl": "https://www.middleeasteye.net/news/egyptian-women-dissidents-facing-gendered-harassment-exile"
     },
     {
+      "id": "043026ea08777d7b",
+      "title": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
+      "description": "On October 29th, 2026, Javits Frimpong, a beautiful, bright-eyed Ghanaian teen aged 15, was gunned down on his way to school – by other teenagers. Thomas Frimpong, his immigrant father, told many news outlets that his son had only been living in the United States for a year, during which Javits had been a victim […] The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org . The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org .",
+      "originalTitle": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
+      "originalDescription": "On October 29th, 2026, Javits Frimpong, a beautiful, bright-eyed Ghanaian teen aged 15, was gunned down on his way to school – by other teenagers. Thomas Frimpong, his immigrant father, told many news outlets that his son had only been living in the United States for a year, during which Javits had been a victim […] The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org . The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://muslimmatters.org/wp-content/uploads/94_5-3.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "MuslimMatters",
+      "sources": [
+        "MuslimMatters"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T16:32:32+00:00",
+      "originalUrl": "https://muslimmatters.org/2026/12/10/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools"
+    },
+    {
       "id": "27fdfb4994e5c8c0",
       "title": "House of Representatives leadership releases AMPG volunteers to assist disaster victims in Aceh",
       "description": "House of Representatives (DPR RI) Deputy Chairperson Sari Yuliati, in Jakarta on Thursday, saw off the departure of volunteers from the Central Executive Board of the Young Generation of ...",
@@ -1315,7 +1616,8 @@
       ],
       "source": "Middle East Eye",
       "sources": [
-        "Middle East Eye"
+        "Middle East Eye",
+        "Al Jazeera"
       ],
       "country": "International",
       "sourceCountry": "International",
@@ -1547,31 +1849,6 @@
       "region": "",
       "publishedAt": "2026-12-10T14:41:11+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5913447/bpkh-dorong-skema-cicilan-pelunasan-biaya-haji-masuk-dalam-revisi-uu"
-    },
-    {
-      "id": "562ea08074a277df",
-      "title": "Hajj registrants have reached 564,911 people, the highest in the history of the BPKH.",
-      "description": "The Head of the Executive Agency of the Hajj Financial Management Agency (BPKH), Fadlul Imansyah, stated that the number of Indonesian Hajj applicants is ...",
-      "originalTitle": "Pendaftar haji tembus 564.911 orang, tertinggi sepanjang sejarah BPKH",
-      "originalDescription": "Kepala Badan Pelaksana Badan Pengelola Keuangan Haji (BPKH) Fadlul Imansyah menyebut jumlah pendaftar haji Indonesia ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/22433.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T14:29:59+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913423/pendaftar-haji-tembus-564911-orang-tertinggi-sepanjang-sejarah-bpkh"
     },
     {
       "id": "47421906b305e654",
@@ -12548,283 +12825,6 @@
       "region": "",
       "publishedAt": "2026-12-08T12:47:22+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/emjrkfwrx"
-    },
-    {
-      "id": "a191c841ca16389a",
-      "title": "MPR urges political parties to develop the capacity of female cadres.",
-      "description": "Vice Chair of the Indonesian House of Representatives (MPR) Lestari Moerdijat urged political parties to invest resources in building the capacity of ...",
-      "originalTitle": "MPR dorong parpol wajib bina kapasitas kader perempuan",
-      "originalDescription": "Wakil Ketua MPR RI Lestari Moerdijat mendorong partai politik menginvestasikan sumber daya untuk membina kapasitas ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/08/19/1001315542.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:36:29+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907623/mpr-dorong-parpol-wajib-bina-kapasitas-kader-perempuan"
-    },
-    {
-      "id": "1d01d71406fe2ea5",
-      "title": "GASTAT: Non-oil activities post 2.8% growth in Q3 2026",
-      "description": "RIYADH — Saudi Arabia’s in non-oil activities recorded a growth of 2.8 percent compared to the same period in 2025, according to the General Authority for Statistics (GASTAT).The gross domestic product (GDP) bulletin for the third quarter of 2026, released by GASTAT, showed that the real GDP decreased by 3.2 percent in the third quarter of 2026 compared to the same quarter of 2025, due to a decline in oil activities. Meanwhile, seasonally adjusted real GDP posted a growth of 2.3 percent compared to the second quarter of the same year. GASTAT announced a more detailed breakdown in its quarterly GDP tables, increasing the number of economic activities from 16 to 24. The move aims to provide deeper insights into the performance of the national economy, help understand shifts, track growth trends, and monitor each activity's contribution to output.",
-      "originalTitle": "GASTAT: Non-oil activities post 2.8% growth in Q3 2026",
-      "originalDescription": "RIYADH — Saudi Arabia’s in non-oil activities recorded a growth of 2.8 percent compared to the same period in 2025, according to the General Authority for Statistics (GASTAT).The gross domestic product (GDP) bulletin for the third quarter of 2026, released by GASTAT, showed that the real GDP decreased by 3.2 percent in the third quarter of 2026 compared to the same quarter of 2025, due to a decline in oil activities. Meanwhile, seasonally adjusted real GDP posted a growth of 2.3 percent compared to the second quarter of the same year. GASTAT announced a more detailed breakdown in its quarterly GDP tables, increasing the number of economic activities from 16 to 24. The move aims to provide deeper insights into the performance of the national economy, help understand shifts, track growth trends, and monitor each activity's contribution to output.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806094.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:31:43+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666807/saudi-arabia/gastat-non-oil-activities-post-28-growth-in-q3-2026"
-    },
-    {
-      "id": "a1d12591d4316017",
-      "title": "National Working Conference at Kempek Islamic Boarding School in Cirebon: PBNU Prepares a 100-Year Program",
-      "description": "The National Executive Board of the Nahdlatul Ulama (PBNU) held its National Working Conference (Rakernas) at the KHAS Kempek Islamic Boarding School from December 15 to 17, 2026. The forum discussed the organization's direction for the next 100 years.",
-      "originalTitle": "Rakernas di Pesantren Kempek Cirebon, PBNU Siapkan Program 100 Tahun ke Depan",
-      "originalDescription": "PBNU menggelar Rakernas di Pesantren KHAS Kempek pada 15–17 Desember 2026. Forum ini membahas arah organisasi untuk 100 tahun mendatang ke depan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-ipul-aji_1796734379.webp",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:30:05+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/rakernas-di-pesantren-kempek-cirebon-pbnu-siapkan-program-100-tahun-ke-depan-JqQlG"
-    },
-    {
-      "id": "a878743a53070a77",
-      "title": "Why Do Hypocrites Distance Society from Goodness and Encourage Evil?",
-      "description": "JAKARTA— Among the wisdom of Allah SWT in testing His believing servants is placing people who obstruct humans from the path of goodness and invite them to another path. As Allah...",
-      "originalTitle": "Mengapa Orang Munafik Menjauhkan Masyarakat dari Kebaikan dan Mengajak kepada Keburukan?",
-      "originalDescription": "JAKARTA— Di antara hikmah Allah SWT dalam menguji hamba-hamba-Nya yang beriman adalah dengan menempatkan orang-orang yang menghalangi manusia dari jalan kebaikan dan mengajak mereka menuju jalan yang lain. Sebagaimana Allah...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-sifat_250930075754-964.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:30:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tppxw5320/mengapa-orang-munafik-menjauhkan-masyarakat-dari-kebaikan-dan-mengajak-kepada-keburukan"
-    },
-    {
-      "id": "e141e22a8071345a",
-      "title": "Chinese Company Nearly Fulfills Pavilion Quota at the World Defense Show 2028 Riyadh",
-      "description": "Interest from Chinese companies at the 2028 World Defense Show in Riyadh continues to grow, with nearly the entire Chinese pavilion area already filled.",
-      "originalTitle": "Perusahaan Tiongkok Hampir Penuhi Kuota Paviliun di World Defense Show 2028 Riyadh",
-      "originalDescription": "Minat perusahaan Tiongkok di World Defense Show 2028 Riyadh terus meningkat, dengan hampir seluruh area paviliun Tiongkok telah terisi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796732898446-MmiF7W7b.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:28:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/16meht21f"
-    },
-    {
-      "id": "cf6447ff5d77b282",
-      "title": "‘A chilling effect’: UK teachers warn of clampdown on pro-Palestine speech in schools",
-      "description": "‘A chilling effect’: UK teachers warn of clampdown on pro-Palestine speech in schools Submitted by Fleur Hargreaves on Tue, 12/08/2026 - 12:27 Unions and staff say the Bell review recommendations adopted by the British government risk silencing debate on Palestine by conflating criticism of Israel with antisemitism A child looks at soft toys representing children killed in Gaza, left at the gates of the Foreign Office at a protest organised by Parents for Palestine in London on 27 October 2023 (Daniel Leal/AFP) Off Teachers in the UK have told Middle East Eye of their fears that a government-backed review into antisemitism in schools will have a \"chilling effect\" on their freedom to express solidarity with Palestine , while many complained that they had already been targeted for their activism. In October, the UK Department of Education published the findings of an independent review into antisemitism in schools and colleges, led by Sir David Bell. The government accepted all 27 recommendations, recognising antisemitism as a “distinct form of racism” requiring a “clear and sustained response”. The report states “political identifiers do not have a place in our schools”, referencing Lord Mann’s review of antisemitism in the NHS, which recommended banning medical scrubs at protests and pro- Palestine symbols in the workplace. Although it does not suggest a blanket ban, the Bell review recommends school leaders “carefully consider the time, place and manner or political expression” when staff display political symbols, to ensure compliance with impartiality. It was welcomed by pro-Israel groups UK Lawyers for Israel (UKLFI) and Campaign Against Antisemitism (CAA), both of which said that the review adopted “major recommendations” they made. CAA is a lobbying group previously accused of improper political campaigning, Islamophobia and conflating criticism of Israel with antisemitism. Senior UKLFI barristers faced complaints to a legal regulator over alleged intimidation",
-      "originalTitle": "‘A chilling effect’: UK teachers warn of clampdown on pro-Palestine speech in schools",
-      "originalDescription": "‘A chilling effect’: UK teachers warn of clampdown on pro-Palestine speech in schools Submitted by Fleur Hargreaves on Tue, 12/08/2026 - 12:27 Unions and staff say the Bell review recommendations adopted by the British government risk silencing debate on Palestine by conflating criticism of Israel with antisemitism A child looks at soft toys representing children killed in Gaza, left at the gates of the Foreign Office at a protest organised by Parents for Palestine in London on 27 October 2023 (Daniel Leal/AFP) Off Teachers in the UK have told Middle East Eye of their fears that a government-backed review into antisemitism in schools will have a \"chilling effect\" on their freedom to express solidarity with Palestine , while many complained that they had already been targeted for their activism. In October, the UK Department of Education published the findings of an independent review into antisemitism in schools and colleges, led by Sir David Bell. The government accepted all 27 recommendations, recognising antisemitism as a “distinct form of racism” requiring a “clear and sustained response”. The report states “political identifiers do not have a place in our schools”, referencing Lord Mann’s review of antisemitism in the NHS, which recommended banning medical scrubs at protests and pro- Palestine symbols in the workplace. Although it does not suggest a blanket ban, the Bell review recommends school leaders “carefully consider the time, place and manner or political expression” when staff display political symbols, to ensure compliance with impartiality. It was welcomed by pro-Israel groups UK Lawyers for Israel (UKLFI) and Campaign Against Antisemitism (CAA), both of which said that the review adopted “major recommendations” they made. CAA is a lobbying group previously accused of improper political campaigning, Islamophobia and conflating criticism of Israel with antisemitism. Senior UKLFI barristers faced complaints to a legal regulator over alleged intimidation",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20231027__33Z79GM__v1__HighRes__BritainIsraelPalestiniansConflictGazaProtest.jpg.jpg?itok=v9Q-EgAm",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Muslim World",
-        "Islamophobia and Discrimination"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T12:27:33+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/chilling-effect-uk-teachers-warn-clampdown-pro-palestine-speech-schools"
-    },
-    {
-      "id": "efca4103bb4fd8e0",
-      "title": "Residents Arrested After Entering King Abdulaziz Protected Area with Vehicles",
-      "description": "A resident was arrested for violating environmental regulations by entering the King Abdulaziz Protected Area with a vehicle; the fine can reach 2,000 Saudi riyals.",
-      "originalTitle": "Warga Ditangkap Usai Masuk Kawasan Lindung King Abdulaziz dengan Kendaraan",
-      "originalDescription": "Seorang warga ditangkap karena melanggar aturan lingkungan dengan memasuki kawasan lindung King Abdulaziz menggunakan kendaraannya; denda bisa mencapai 2.000 riyal Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796719321697-0LIkmKc_.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:05:18+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mwgvhpei7"
-    },
-    {
-      "id": "b13539c8d25defaf",
-      "title": "Schedule for the Paper-Based Final Stage School Examination Registration 2027",
-      "description": "The Saudi Arabia Educational and Training Evaluation Authority has set the registration schedule for the 2027 paper-based final school exams in each region.",
-      "originalTitle": "Jadwal Pendaftaran Ujian Tahap Akhir Sekolah Berbasis Kertas 2027",
-      "originalDescription": "Otoritas Penilaian Pendidikan dan Pelatihan Arab Saudi menetapkan jadwal pendaftaran ujian tahap akhir sekolah berbasis kertas tahun 2027 di setiap wilayah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796730843473-xpjaxvFJ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T11:55:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/l4x4mfsv6"
-    },
-    {
-      "id": "07a26e1a36b5f036",
-      "title": "Madinah offers a 25-year investment opportunity for concrete and interlocking brick factories",
-      "description": "The Madinah Municipal Government has opened up investment opportunities for the construction and operation of a concrete and interlocking brick factory in Abu Markhah, under a 25-year contract.",
-      "originalTitle": "Madinah tawarkan peluang investasi pabrik beton dan batako selama 25 tahun",
-      "originalDescription": "Pemerintah Kota Madinah membuka peluang investasi pembangunan dan pengelolaan pabrik beton dan batako di Abu Markhah dengan kontrak 25 tahun.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796717621363-wLJv1pOT.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T11:47:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/8hny56mla"
-    },
-    {
-      "id": "fdac9e1d1606b536",
-      "title": "UN: Floods in Gaza increase the need for more durable shelter",
-      "description": "The United Nations Office for the Coordination of Humanitarian Affairs (OCHA) stated that the floods in Gaza, Palestine, have increased the need for ...",
-      "originalTitle": "PBB: Banjir di Gaza tingkatkan kebutuhan akan tempat penampungan yang lebih tahan lama",
-      "originalDescription": "Kantor PBB untuk Koordinasi Urusan Kemanusiaan (OCHA) mengatakan banjir di Gaza, Palestina meningkatkan kebutuhan akan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/CjkinzN000019_20261208_CBMFN0A001.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T11:46:59+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907411/pbb-banjir-di-gaza-tingkatkan-kebutuhan-akan-tempat-penampungan-yang-lebih-tahan-lama"
-    },
-    {
-      "id": "140946c47b4d65cd",
-      "title": "Ministry of Trade Conducts 1,840 Inspections of Household Heating Appliance Stores",
-      "description": "The Saudi Arabian Ministry of Commerce announced that it had conducted 1,840 inspections of shops selling household heating equipment to ensure compliance with standards and consumer protection.",
-      "originalTitle": "Kementerian Perdagangan Lakukan 1.840 Inspeksi ke Toko Alat Pemanas Rumah",
-      "originalDescription": "Kementerian Perdagangan Arab Saudi mengumumkan telah melakukan 1.840 inspeksi ke toko penjual alat pemanas rumah untuk memastikan kepatuhan terhadap standar dan perlindungan konsumen.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796728888292-Etpwa_Re.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T11:43:01+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hnvzfqjsa"
     }
   ]
 }
