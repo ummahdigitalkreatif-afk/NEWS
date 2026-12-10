@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-10T06:01:20.801196+00:00",
+  "lastUpdated": "2026-12-10T08:15:53.126180+00:00",
   "total": 500,
-  "newArticles": 234,
+  "newArticles": 224,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,9 +11,9 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 20,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 2,
       "filtered": 48,
-      "filteredFootball": 2,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 12,
-      "filtered": 88,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
+      "raw": 49,
       "accepted": 22,
-      "filtered": 26,
+      "filtered": 27,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 17,
-      "filtered": 33,
-      "filteredFootball": 14,
+      "accepted": 18,
+      "filtered": 32,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x78528e2c3920>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,542 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 337,
+    "translatedArticles": 338,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 3777
+    "cacheEntries": 3855
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "2b906f59b2577d67",
+      "title": "Building a Righteous Family through the Example of the Family of Imran",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Jannatul Husna, a member of the Tarjih and Tajdid Council of the Central Executive Board of Muhammadiyah, elaborated on the virtues of the family of Imran as one of the chosen families of Allah the Almighty, which can serve as a role model in building a pious family and an excellent generation. The story of the family of Imran in Surah Ali Imran, verses 33–40, demonstrates that the nobility of a family is grounded in piety, righteousness, and the continuity of values […] The post Building a Pious Family through the Example of the Family of Imran appeared first on Muhammadiyah.",
+      "originalTitle": "Membangun Keluarga Saleh melalui Keteladanan Keluarga Imran",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Anggota Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah Jannatul Husna menguraikan keutamaan keluarga Imran sebagai salah satu keluarga pilihan Allah Swt. yang dapat dijadikan teladan dalam membangun keluarga saleh dan generasi unggul. Kisah keluarga Imran dalam Surah Ali Imran ayat 33–40 menunjukkan bahwa kemuliaan keluarga bertumpu pada ketakwaan, kesalehan, dan kesinambungan nilai-nilai […] The post Membangun Keluarga Saleh melalui Keteladanan Keluarga Imran appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/05/Keluarga.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T08:13:11+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/membangun-keluarga-saleh-melalui-keteladanan-keluarga-imran"
+    },
+    {
+      "id": "c2c4e1ee04af2485",
+      "title": "SILQ raises 162 million riyals to expand business financial solutions",
+      "description": "SILQ, a Saudi Arabian integrated financial and business solutions company, announced the raising of 162 million riyals in December 2026 to support the expansion of its services.",
+      "originalTitle": "SILQ kumpulkan 162 juta riyal untuk perluas solusi keuangan bisnis",
+      "originalDescription": "SILQ, perusahaan solusi keuangan dan bisnis terintegrasi asal Arab Saudi, mengumumkan perolehan dana 162 juta riyal pada Desember 2026 untuk mendukung ekspansi layanannya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796890324772-3nG4W_uQ.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T08:13:06+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/wr3swwont"
+    },
+    {
+      "id": "0d2c42057fccb702",
+      "title": "Anwar Abbas: The Rise of the Muslim Ummah Must Begin with Preparing an Educated Generation",
+      "description": "MUHAMMADIYAH.OR.ID, KARANGANYAR – Anwar Abbas, Chairman of the Central Executive Board (PP) of Muhammadiyah, emphasized the importance of preparing a future generation with a strong religious foundation and mastery of science and knowledge as the capital for the revival of the Muslim ummah. Anwar delivered this message on Thursday (10/12) during the Muhammadiyah Study Session in Karanganyar, held in commemoration of the 114th Anniversary of Muhammadiyah. According to him, the revival of the Muslim ummah cannot be built on optimism alone, […] The post Anwar Abbas: The Revival of the Muslim Ummah Must Begin with Preparing a Knowledgeable Generation appeared first on Muhammadiyah.",
+      "originalTitle": "Anwar Abbas: Kebangkitan Umat Islam Harus Dimulai dari Menyiapkan Generasi Berilmu",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, KARANGANYAR – Ketua Pimpinan Pusat (PP) Muhammadiyah, Anwar Abbas, menekankan pentingnya menyiapkan generasi masa depan yang memiliki fondasi agama kuat dan penguasaan ilmu pengetahuan sebagai modal kebangkitan umat Islam. Pesan tersebut disampaikan Anwar pada Kamis (10/12) dalam Pengajian Muhammadiyah Karanganyar dalam rangka Milad ke-114 Muhammadiyah. Menurutnya, kebangkitan umat Islam tidak cukup dibangun melalui optimisme, […] The post Anwar Abbas: Kebangkitan Umat Islam Harus Dimulai dari Menyiapkan Generasi Berilmu appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/anwar-abbas-kebangkitan-umat-islam-harus-dimulai-dari-menyiapkan-generasi-berilmu.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T08:11:17+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/anwar-abbas-kebangkitan-umat-islam-harus-dimulai-dari-menyiapkan-generasi-berilmu"
+    },
+    {
+      "id": "34ad06c94e3de4ce",
+      "title": "Harbour City Partners with Artist b.wing to Present \"Cloverwood Christmas,\" Blending Art and Charity Activities",
+      "description": "The Christmas installation at Harbour City has once again become a major attraction for both local and international tourists. ...",
+      "originalTitle": "Harbour City Gandeng Seniman b.wing Hadirkan \"Cloverwood Christmas\", Padukan Seni dan Kegiatan Amal",
+      "originalDescription": "Instalasi Natal di Harbour City kembali menjadi salah satu daya tarik bagi wisatawan lokal maupun mancanegara. ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/Atrium-II-Gateway.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T08:06:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5912131/harbour-city-gandeng-seniman-bwing-hadirkan-cloverwood-christmas-padukan-seni-dan-kegiatan-amal"
+    },
+    {
+      "id": "189bc0a19e18ee18",
+      "title": "Israel’s new government: Five key ministers and their records on Palestine",
+      "description": "Israel’s new government: Five key ministers and their records on Palestine Submitted by Mera Aladam on Tue, 12/08/2026 - 10:07 Led by former army chief Gadi Eisenkot, Israel’s new coalition brings together political rivals united by their opposition to Benjamin Netanyahu - and their hawkish positions on Palestinians Gadi Eisenkot, leader of the Yashar party, participates in a session at the MUNI EXPO municipal conference, in Tel Aviv, Israel, 24 June 2026 (Nir Elias/Reuters) Off Israel is set to have a new government led by former army chief Gadi Eisenkot. The general-turned-politician succeeded in replacing Benjamin Netanyahu, Israel’s longest-serving prime minister, following tightly contested elections in October. Eisenkot, leader of the Yashar party, announced a rare emergency minority government, comprising 54 lawmakers in Israel’s 120-member parliament, the Knesset. He has vowed to expand his coalition to secure an absolute majority of at least 61 seats. For now, the government will rely on the support ir abstentions of Palestinian-led parties to survive. The coalition brings together an unlikely alliance of political forces that would normally be opposed to one another. Beyond their shared determination to oust Netanyahu, who has served as prime minister for a cumulative 18 years, the coalition partners have another thing in common: hawkish anti-Palestinian views and policies. Middle East Eye examines five key ministers-designate in the incoming government and some of their remarks about Palestinians. Gadi Eisenkot, prime minister-designate Gadi Eisenkot at the inauguration of Israel's 26th parliament, at the Knesset in Jerusalem, 10 November 2026 (Ronen Zvulun/Reuters) Born in 1960 in Tiberias to Moroccan Jewish immigrants, Eisenkot grew up in Eilat, Israel's southernmost city, before rising through the ranks to hold a series of senior military command positions. In 2003, during the Second Intifada, he commanded Israeli forces in the occupied West Bank befor",
+      "originalTitle": "Israel’s new government: Five key ministers and their records on Palestine",
+      "originalDescription": "Israel’s new government: Five key ministers and their records on Palestine Submitted by Mera Aladam on Tue, 12/08/2026 - 10:07 Led by former army chief Gadi Eisenkot, Israel’s new coalition brings together political rivals united by their opposition to Benjamin Netanyahu - and their hawkish positions on Palestinians Gadi Eisenkot, leader of the Yashar party, participates in a session at the MUNI EXPO municipal conference, in Tel Aviv, Israel, 24 June 2026 (Nir Elias/Reuters) Off Israel is set to have a new government led by former army chief Gadi Eisenkot. The general-turned-politician succeeded in replacing Benjamin Netanyahu, Israel’s longest-serving prime minister, following tightly contested elections in October. Eisenkot, leader of the Yashar party, announced a rare emergency minority government, comprising 54 lawmakers in Israel’s 120-member parliament, the Knesset. He has vowed to expand his coalition to secure an absolute majority of at least 61 seats. For now, the government will rely on the support ir abstentions of Palestinian-led parties to survive. The coalition brings together an unlikely alliance of political forces that would normally be opposed to one another. Beyond their shared determination to oust Netanyahu, who has served as prime minister for a cumulative 18 years, the coalition partners have another thing in common: hawkish anti-Palestinian views and policies. Middle East Eye examines five key ministers-designate in the incoming government and some of their remarks about Palestinians. Gadi Eisenkot, prime minister-designate Gadi Eisenkot at the inauguration of Israel's 26th parliament, at the Knesset in Jerusalem, 10 November 2026 (Ronen Zvulun/Reuters) Born in 1960 in Tiberias to Moroccan Jewish immigrants, Eisenkot grew up in Eilat, Israel's southernmost city, before rising through the ranks to hold a series of senior military command positions. In 2003, during the Second Intifada, he commanded Israeli forces in the occupied West Bank befor",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/gadi-eisenkot-november-2026-israel-elections-reuters.jpg.jpg?itok=CaCh9XDc",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T07:59:07+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israel-new-government-ministers-record-Palestine"
+    },
+    {
+      "id": "6b0e5631f174327f",
+      "title": "The Food and Drug Administration Prevented the Entry of 1,247 Tons of Contaminated Food in the Third Quarter of 2026",
+      "description": "The Saudi Food and Drug Authority prevented the entry of more than 1,247 tons of contaminated food into the country during the third quarter of 2026 and affirmed that oversight efforts continue.",
+      "originalTitle": "Badan Pangan dan Obat Cegah Masuknya 1.247 Ton Makanan Tercemar pada Kuartal III 2026",
+      "originalDescription": "Badan Pangan dan Obat Arab Saudi mencegah masuknya lebih dari 1.247 ton makanan tercemar ke dalam negeri pada kuartal ketiga 2026 dan menegaskan upaya pengawasan terus berlanjut.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796887996050-rAg-K1oR.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T07:42:36+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2jn85u631"
+    },
+    {
+      "id": "4b2a07d17bca84ec",
+      "title": "Saudi Arabia's Industrial Production Rises 2.1 Percent in October 2026",
+      "description": "The Saudi Arabian Statistics Authority reported that the industrial production index rose by 2.1 percent in October 2026 compared to the same period in the previous year.",
+      "originalTitle": "Produksi Industri Arab Saudi Naik 2,1 Persen pada Oktober 2026",
+      "originalDescription": "Badan Statistik Arab Saudi melaporkan indeks produksi industri naik 2,1 persen pada Oktober 2026 dibandingkan periode yang sama tahun sebelumnya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796885583721-SznBxO1D.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T07:32:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/l0zrtxher"
+    },
+    {
+      "id": "a4e3d2756369233b",
+      "title": "First Period Settlement of 2027 Hajj Costs Reaches 70.93 Percent",
+      "description": "A total of 144,217 prospective pilgrims have paid in full the 2027 Hajj departure fees. This figure is equivalent to 70.93 percent.",
+      "originalTitle": "Pelunasan Biaya Haji 2027 Periode Pertama Capai 70,93 Persen",
+      "originalDescription": "Sebanyak 144.217 calon jamaah telah melunasi biaya keberangkatan haji 2027. Agka ini setara 70,93 persen.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ketercapaian-pelunasan-haji-2027-news-10122026-naufa_1796886460.webp",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T07:30:20+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/pelunasan-biaya-haji-2027-periode-pertama-capai-70-93-persen-uN85H"
+    },
+    {
+      "id": "9f43eceb2be93e06",
+      "title": "A fire in the Pantai Indah Dadap warehouse area has consumed 20 warehouses.",
+      "description": "Firefighters sprayed water toward the fire that was burning one of the warehouses in the Pantai Warehouse Area ...",
+      "originalTitle": "Kebakaran kawasan pergudangan Pantai Indah Dadap telah melalap 20 gudang",
+      "originalDescription": "Petugas pemadam kebakaran menyemprotkan air ke arah api yang membakar salah satu gudang di kawasan Pergudangan Pantai ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/Penanganan-kebakaran-kawasan-pergudangan-Pantai-Indah-Dadap-101226-pma-3.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T07:28:48+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5912007/kebakaran-kawasan-pergudangan-pantai-indah-dadap-telah-melalap-20-gudang"
+    },
+    {
+      "id": "5fd645e5c30c7212",
+      "title": "Storms claim more victims as they batter Gaza’s displaced population",
+      "description": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
+      "originalTitle": "Storms claim more victims as they batter Gaza’s displaced population",
+      "originalDescription": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a1df2cf0f-1796873714.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T07:25:54+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
+    },
+    {
+      "id": "e282ceb96aed6bc5",
+      "title": "Friday Sermon: Preserving the Honor of the Month of Rajab through Righteous Deeds",
+      "description": "Friday Sermon on the virtues of the month of Rajab, the importance of guarding oneself from sin, and increasing righteous deeds to attain the pleasure of Allah.",
+      "originalTitle": "Khutbah Jumat: Menjaga Kemuliaan Bulan Rajab dengan Amal Saleh",
+      "originalDescription": "Khutbah Jumat tentang keutamaan bulan Rajab, pentingnya menjaga diri dari maksiat, dan memperbanyak amal saleh untuk meraih rida Allah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1106-1_1796884610.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T07:00:40+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-menjaga-kemuliaan-bulan-rajab-dengan-amal-saleh-iRqPq"
+    },
+    {
+      "id": "bad61daa1a793390",
+      "title": "When Israeli raids in occupied West Bank homes kill",
+      "description": "There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes.",
+      "originalTitle": "When Israeli raids in occupied West Bank homes kill",
+      "originalDescription": "There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ranias-husband-and-son-in-a-final-farewell-after-she-passed-away-during-an-Israeli-raid-to-her-house.-Photo-by-Mohamad-Turkman-1796718229.jpg?resize=1200%2C675",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T06:52:41+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill"
+    },
+    {
+      "id": "ac6ac85639c9665d",
+      "title": "Civil Defense Announces That Khomis Musayt, Jazan, and Abha Are Safe from Threats",
+      "description": "The Saudi Civil Defense General Directorate announced that the danger in Khomis Musayt, Jazan, and Abha has passed, following its earlier issuance of an emergency warning.",
+      "originalTitle": "Pertahanan Sipil Nyatakan Khomis Musyait, Jazan, dan Abha Aman dari Ancaman",
+      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di Khomis Musyait, Jazan, dan Abha telah berlalu setelah sebelumnya mengeluarkan peringatan darurat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796885364214-4Su-5_fA.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:48:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/olwvs8ssc"
+    },
+    {
+      "id": "05cece85d0c89f05",
+      "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+      "description": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
+      "originalTitle": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+      "originalDescription": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A7998-copy-1796847929.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T06:39:53+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time"
+    },
+    {
+      "id": "5d5a3497c1ac1e7c",
+      "title": "MPR Declares Plenary Session for the Election and Inauguration of Vice President Ready to Be Held Tomorrow",
+      "description": "The MPR stated that the plenary session for the election and inauguration of the vice president to replace Gibran is ready to be held on Friday (December 11, 2026) at 09:00 WIB.",
+      "originalTitle": "MPR Nyatakan Sidang Paripurna Pemilihan dan Pelantikan Wapres Siap Digelar Besok",
+      "originalDescription": "MPR menyatakan sidang paripurna pemilihan dan pelantikan wapres pengganti Gibran siap digelar Jumat (11/12/2026) pukul 09.00 WIB.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002799694_1796884404.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:30:54+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/mpr-nyatakan-sidang-paripurna-pemilihan-dan-pelantikan-wapres-siap-digelar-besok-qT3dK"
+    },
+    {
+      "id": "b2998494b8145d2a",
+      "title": "Haedar Nashir: Muhammadiyah Hospitals Are Built for the Health of the Nation and Humanity",
+      "description": "MUHAMMADIYAH.OR.ID, SIDOARJO – The Chairman of the Central Board (PP) of Muhammadiyah, Haedar Nashir, inaugurated the opening of services of the Muhammadiyah University of Sidoarjo General Hospital (Umsida) in a Grand Opening event at Umsida Campus I, Sidowayah, Mojopahit Street, Thursday (10/12). This hospital becomes the 131st Muhammadiyah hospital throughout Indonesia. In his speech, Haedar conveyed congratulations to the large Umsida family for […] The post Haedar Nashir: Muhammadiyah Hospital Built for the Nation’s Health and Humanity appeared first on Muhammadiyah.",
+      "originalTitle": "Haedar Nashir: Rumah Sakit Muhammadiyah Dibangun untuk Kesehatan Bangsa dan Kemanusiaan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, SIDOARJO – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah Haedar Nashir meresmikan pembukaan layanan Rumah Sakit Umum Universitas Muhammadiyah Sidoarjo (Umsida) dalam acara Grand Opening di Kampus I Umsida, Sidowayah, Jalan Mojopahit, Kamis (10/12). Rumah sakit ini menjadi rumah sakit Muhammadiyah ke-131 di seluruh Indonesia. Dalam sambutannya, Haedar menyampaikan selamat kepada keluarga besar Umsida atas […] The post Haedar Nashir: Rumah Sakit Muhammadiyah Dibangun untuk Kesehatan Bangsa dan Kemanusiaan appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/haedar-nashir-rumah-sakit-muhammadiyah-dibangun-untuk-kesehatan-bangsa-dan-kemanusiaan.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:16:25+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-rumah-sakit-muhammadiyah-dibangun-untuk-kesehatan-bangsa-dan-kemanusiaan"
+    },
+    {
+      "id": "962a99c2c9aef239",
+      "title": "Leaders Change, the Movement Keeps Moving: Governance Lessons from Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – The sustainability of an organization must not depend on the figure or charisma of a leader, but rather must be supported by systems, rules, and institutional mechanisms that operate consistently. This message was delivered by Muhammad Choirin on Thursday (10/12) while providing material to students of the Da'wah Management Study Program at the Faculty of Da'wah and Communication, Sunan Gunung Djati State Islamic University (UIN) Bandung, who are conducting […] The post Leaders Change, the Movement Continues: Governance Lessons from Muhammadiyah appeared first on Muhammadiyah.",
+      "originalTitle": "Pemimpin Berganti, Gerakan Tetap Berjalan: Pelajaran Tata Kelola dari Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Keberlangsungan organisasi tidak boleh bergantung pada sosok atau karisma seorang pemimpin, melainkan harus ditopang oleh sistem, aturan, dan mekanisme kelembagaan yang berjalan secara konsisten. Pesan tersebut disampaikan Muhammad Choirin pada Kamis (10/12) saat memberikan materi kepada Mahasiswa Program Studi Manajemen Dakwah Fakultas Dakwah dan Komunikasi UIN Sunan Gunung Djati Bandung yang melakukan […] The post Pemimpin Berganti, Gerakan Tetap Berjalan: Pelajaran Tata Kelola dari Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/pemimpin-berganti-gerakan-tetap-berjalan-pelajaran-tata-kelola-dari-muhammadiyah.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:13:09+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/pemimpin-berganti-gerakan-tetap-berjalan-pelajaran-tata-kelola-dari-muhammadiyah"
+    },
+    {
+      "id": "28000a5fa41a38f4",
+      "title": "Learning Dakwah Management, UIN Bandung Students Visit PP Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Students of the Da'wah Management Study Program at the Faculty of Da'wah and Communication, Sunan Gunung Djati State Islamic University (UIN) Bandung, studied da'wah management practices and Muhammadiyah organizational governance during an academic visit to the Central Executive Board (PP) of Muhammadiyah in Jakarta on Monday (10/12). The visit was received by the Da'wah Council of the PP Muhammadiyah, represented in this instance by a council member […] The post \"Learning Da'wah Management, UIN Bandung Students Visit PP Muhammadiyah\" appeared first on Muhammadiyah.",
+      "originalTitle": "Belajar Manajemen Dakwah, Mahasiswa UIN Bandung Kunjungi PP Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Mahasiswa Program Studi Manajemen Dakwah Fakultas Dakwah dan Komunikasi UIN Sunan Gunung Djati Bandung mempelajari praktik pengelolaan dakwah dan tata kelola organisasi Muhammadiyah melalui kunjungan akademik ke kantor Pimpinan Pusat (PP) Muhammadiyah Jakarta pada Senin (10/12). Kunjungan tersebut diterima oleh Majelis Tabligh PP Muhammadiyah yang dalam hal ini diwakili oleh anggota Majelis […] The post Belajar Manajemen Dakwah, Mahasiswa UIN Bandung Kunjungi PP Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/belajar-manajemen-dakwah-mahasiswa-uin-bandung-kunjungi-pp-muhammadiyah.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:09:13+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/belajar-manajemen-dakwah-mahasiswa-uin-bandung-kunjungi-pp-muhammadiyah"
+    },
+    {
+      "id": "e0b0e2a14f0eea61",
+      "title": "Through Rojolele Reborn 104, Muhammadiyah Promotes Farmer Self-Reliance",
+      "description": "MUHAMMADIYAH.OR.ID, KLATEN – The Community Empowerment Council (MPM) of the Central Executive Board (PP) collaborated with PT. Danone Indonesia, the Regional Executive Board of Muhammadiyah (PDM) MPM, and the Muhammadiyah Farmers’ Community (JATAM) to hold the Rojolele Reborn 104 Grand Harvest on Thursday (12/10) in Gempol District, Klaten. In his address, Ahmad Dahlan Rais, Chairman of the PP Muhammadiyah, expressed the hope that the JATAM movement would be replicated in various regions […] The post “Through Rojolele Reborn 104, Muhammadiyah Promotes Farmer Independence” appeared first on Muhammadiyah.",
+      "originalTitle": "Lewat Rojolele Reborn 104, Muhammadiyah Dorong Kemandirian Petani",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, KLATEN – Majelis Pemberdayaan Masyarakat (MPM) Pimpinan Pusat (PP) berkolaborasi dengan PT. Danone Indonesia, MPM Pimpinan Daerah Muhammadiyah (PDM), dan JATAM lakukan Panen Raya Rojolele Reborn 104 pada Kamis (10/12) di Kecamatan Gempol, Klaten. Dalam sambutannya, Ketua PP Muhammadiyah, Ahmad Dahlan Rais berharap gerakan Jamaah Tani Muhammadiyah (JATAM) diharapkan supaya direplikasi di berbagai daerah […] The post Lewat Rojolele Reborn 104, Muhammadiyah Dorong Kemandirian Petani appeared first on Muhammadiyah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/lewat-rojolele-reborn-104-muhammadiyah-dorong-kemandirian-petani.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:02:23+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/lewat-rojolele-reborn-104-muhammadiyah-dorong-kemandirian-petani"
+    },
+    {
+      "id": "c0bea670bb702efd",
+      "title": "Men of Fajr: The Distinctiveness of the Fajr Time in the Surahs Al-Fajr, At-Takwir, and Al-Mudassir",
+      "description": "Allah swears by the time of Fajr (dawn) in the Quran. What are the special virtues of the Fajr time and the meaning behind this oath according to the scholars of Quranic exegesis (tafsir)?",
+      "originalTitle": "Men of Fajr: Keistimewaan Waktu Subuh dalam Surat Al-Fajr, At-Takwir, dan Al-Mudassir",
+      "originalDescription": "Allah bersumpah dengan waktu Subuh dalamAl-Qur’an. Apa saja keistimewaan waktu Subuh dan makna di balik sumpah tersebut menurut para ulama tafsir?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/jkkhkhkjhkhk_1796872662.webp",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars",
+        "The Quran and Hadith"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T06:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/tafsir/men-of-fajr-keistimewaan-waktu-subuh-dalam-surat-al-fajr-at-takwir-dan-al-mudassir-hlsmv"
+    },
+    {
+      "id": "834bfa508b4b7f6e",
+      "title": "Israeli who lost parents on October 7 holds government accountable",
+      "description": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
+      "originalTitle": "Israeli who lost parents on October 7 holds government accountable",
+      "originalDescription": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796882130.jpg?resize=1620%2C1080&quality=80",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T05:57:38+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable"
+    },
     {
       "id": "a316ee05d681f92c",
       "title": "Islamic Boarding Schools (Pesantren) Are Considered a Key Pillar in Realizing the Vision of Golden Indonesia 2045",
@@ -12292,533 +12818,6 @@
       "region": "",
       "publishedAt": "2026-12-07T18:06:34+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748662/dua-jawatan-disandang-tak-menjadikan-pertuduhan-terhadap-muhyiddin"
-    },
-    {
-      "id": "f3aa7a3dec4d8212",
-      "title": "Guide to Saudi Arabia Passport Renewal via Absher with Express Delivery Service",
-      "description": "The Saudi Ministry of Interior’s Absher platform explained how to renew a passport online without visiting an immigration office, complete with a fast delivery service.",
-      "originalTitle": "Panduan Perpanjangan Paspor Arab Saudi Lewat Absher dengan Layanan Pengiriman Cepat",
-      "originalDescription": "Platform Absher Kementerian Dalam Negeri Arab Saudi menjelaskan cara perpanjangan paspor secara online tanpa perlu ke kantor imigrasi, lengkap dengan layanan pengiriman cepat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796664292897-OYGoUuj8.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:46:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/47d1yfno1"
-    },
-    {
-      "id": "0295af885380eba0",
-      "title": "Malaysia explores halal industry and TVET cooperation with Georgia and Macedonia",
-      "description": "DOHA: Malaysia is exploring opportunities for cooperation and new developments through bilateral meetings with North Macedonia and Georgia, particularly in the halal industry and Technical and Vocational Education and Training (TVET).",
-      "originalTitle": "Malaysia teroka kerjasama industri halal, TVET dengan Georgia, Macedonia",
-      "originalDescription": "DOHA: Malaysia meneroka peluang kerjasama serta kemajuan baharu menerusi pertemuan dua hala dengan Macedonia dan Georgia, khususnya dalam industri halal dan Pendidikan Latihan Teknikal dan Vokasional (TVET).",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH7ZAHIDHALAL-O_BHfield_image_listing_featured_v2.var_1796636716.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:45:17+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748646/malaysia-teroka-kerjasama-industri-halal-tvet-dengan-georgia"
-    },
-    {
-      "id": "3829144041385ddf",
-      "title": "One dead, several injured in Gaza after building damaged by Israeli bombardment collapses",
-      "description": "One dead, several injured in Gaza after building damaged by Israeli bombardment collapses A Palestinian woman died and several others were injured after a building, which had been previously compromised by Israeli bombardment, collapsed on refugees' tents in eastern Gaza City. The Israeli siege of the Strip deprives the refugees, whom Israel had displaced during the genocide, of access to sound shelters amid ongoing extreme winter conditions. The ceasefire agreement signed in October 2025 mandates unrestricted entry of humanitarian aid, including shelters. However, the four guarantors of the agreement, the US, Qatar, Egypt, and Turkey, have failed to halt the daily rise in the death toll caused by Israeli bombardment and siege.",
-      "originalTitle": "One dead, several injured in Gaza after building damaged by Israeli bombardment collapses",
-      "originalDescription": "One dead, several injured in Gaza after building damaged by Israeli bombardment collapses A Palestinian woman died and several others were injured after a building, which had been previously compromised by Israeli bombardment, collapsed on refugees' tents in eastern Gaza City. The Israeli siege of the Strip deprives the refugees, whom Israel had displaced during the genocide, of access to sound shelters amid ongoing extreme winter conditions. The ceasefire agreement signed in October 2025 mandates unrestricted entry of humanitarian aid, including shelters. However, the four guarantors of the agreement, the US, Qatar, Egypt, and Turkey, have failed to halt the daily rise in the death toll caused by Israeli bombardment and siege.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T17:40:37+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/one-dead-several-injured-gaza-after-building-damaged-israeli-bombardment"
-    },
-    {
-      "id": "6472da43ac85b4dc",
-      "title": "2,479 religious education teachers and Quran teachers in Penang received a token of appreciation",
-      "description": "BUTTERWORTH: A total of 2,479 religious teachers and Quran teachers in Penang received goodwill payments of RM1,000 and RM800 respectively, involving a total amount of RM2.048 million, in recognition of their contributions and roles.",
-      "originalTitle": "2,479 guru agama, guru al-Quran di Pulau Pinang terima sagu hati",
-      "originalDescription": "BUTTERWORTH: Seramai 2,479 guru agama dan guru al-Quran di Pulau Pinang menerima sagu hati masing-masing RM1,000 dan RM800, membabitkan jumlah keseluruhan RM2.048 juta bagi menghargai sumbangan dan peranan golongan itu.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH7SAGUHATI-O_BHfield_image_listing_featured_v2.var_1796636200.jpg",
-      "category": "The Quran and Hadith",
-      "tags": [
-        "The Quran and Hadith"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:36:42+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748642/2479-guru-agama-guru-al-quran-di-pulau-pinang-terima-sagu-hati"
-    },
-    {
-      "id": "18409f00f2ec1f47",
-      "title": "Immigration raids illegal migrant 'colony' in Skudai, 59 detained",
-      "description": "JOHOR BAHRU: A total of 59 foreigners were detained during an enforcement operation by the Johor Immigration Department at several shophouse units in the Skudai area here yesterday.",
-      "originalTitle": "Imigresen gempur 'koloni' pendatang haram di Skudai, 59 ditahan",
-      "originalDescription": "JOHOR BAHRU: Seramai 59 warga asing ditahan dalam operasi penguatkuasaan Jabatan Imigresen Johor di beberapa unit rumah kedai sekitar Skudai, di sini, semalam.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BHGOPO_BHfield_image_listing_featured_v2.var_1796635873.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:31:13+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748595/imigresen-gempur-koloni-pendatang-haram-di-skudai-59-ditahan"
-    },
-    {
-      "id": "ed3e48d7213ef133",
-      "title": "Drug smuggling syndicate: MACC sends investigators to TUDM Subang Air Base",
-      "description": "SUBANG: The Malaysian Anti-Corruption Commission (MACC) sent investigators to Subang Air Base last Thursday to examine governance and integrity aspects concerning a drug smuggling syndicate suspected of misusing Royal Malaysian Air Force (RMAF) assets for illicit activities.",
-      "originalTitle": "Sindiket seludup dadah: SPRM hantar pegawai penyiasat ke Pangkalan Udara TUDM Subang",
-      "originalDescription": "SUBANG: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) menghantar pegawai penyiasat ke Pangkalan Udara Subang, Khamis lalu, bagi meneliti aspek tadbir urus dan integriti berhubung sindiket penyeludupan dadah yang dipercayai menyalahgunakan aset Tentera Udara Diraja Malaysia (TUDM) untuk kegiatan haram.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH7SPRMSIASAT-O_BHfield_image_listing_featured_v2.var_1796635490.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:24:51+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748589/sindiket-seludup-dadah-sprm-hantar-pegawai-penyiasat-ke-pangkalan-udara"
-    },
-    {
-      "id": "79fd0e5b5dff838b",
-      "title": "\"Her husband ate extra asam pedas daging (sour-spicy meat dish), and it turned out to be his last meal.\"",
-      "description": "JASIN: It never crossed the mind of Kamariah Mohd Dali, 45, that the sour-spicy meat dish she cooked last Friday night would become the final meal for her beloved husband.",
-      "originalTitle": "'Suami makan asam pedas daging sampai bertambah, rupanya itu hidangan terakhir'",
-      "originalDescription": "JASIN: Tidak pernah terlintas di fikiran Kamariah Mohd Dali, 45, bahawa asam pedas daging dimasaknya pada malam Jumaat lalu menjadi hidangan terakhir buat suami tercinta.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BHAKIR_BHfield_image_listing_featured_v2.var_1796635217.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:20:18+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748586/suami-makan-asam-pedas-daging-sampai-bertambah-rupanya-itu-hidangan"
-    },
-    {
-      "id": "111647b4ba26add5",
-      "title": "Attorney General Launches the First Prosecution Strategy for 2027-2030",
-      "description": "Attorney General Dr. Khalid Al-Yusuf launched the Saudi Arabian Prosecution’s first strategy for 2027-2030 to enhance criminal justice and strengthen the rule of law.",
-      "originalTitle": "Jaksa Agung Luncurkan Strategi Pertama Kejaksaan 2027-2030",
-      "originalDescription": "Jaksa Agung Dr. Khalid Al-Yusuf meluncurkan strategi pertama Kejaksaan Arab Saudi 2027-2030 untuk meningkatkan keadilan pidana dan memperkuat supremasi hukum.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796663257586-jGDefmlI.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:07:57+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fayb2d8lh"
-    },
-    {
-      "id": "b240ae0bca6bc72a",
-      "title": "Offering sexual services on Michat, 'Sofea' jailed for one month, fined RM4,000",
-      "description": "KUALA TERENGGANU: A man using the MiChat account name ‘Sofea’ was sentenced to one month in prison and fined RM4,000 by the Syariah High Court here today, after being found guilty of encouraging sin.",
-      "originalTitle": "Tawar khidmat seks di Michat, 'Sofea' dipenjara sebulan, denda RM4,000",
-      "originalDescription": "KUALA TERENGGANU: Seorang lelaki yang menggunakan nama akaun MiChat ‘Sofea’ dijatuhi hukuman penjara sebulan dan denda RM4,000 oleh Mahkamah Tinggi Syariah, di sini, hari ini, selepas didapati bersalah menggalakkan maksiat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH7MICHAT_BHfield_image_listing_featured_v2.var_1796634531.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T17:06:49+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748574/tawar-khidmat-seks-di-michat-sofea-dipenjara-sebulan-denda-rm4000"
-    },
-    {
-      "id": "d06c9e7b12f957ed",
-      "title": "US$76 million returned; BERSAMA questions why the government has reconciled with an INTERPOL fugitive?",
-      "description": "KUALA LUMPUR: The Malaysia United Front (BERSAMA) questioned the decision of the authorities and the government regarding the handling of assets worth US$76 million (RM317.04 million) linked to a Chinese national wanted by INTERPOL for alleged involvement in an illegal online gambling syndicate in Cambodia and the Philippines.",
-      "originalTitle": "AS$76 juta dipulangkan, BERSAMA persoal mengapa kerajaan berdamai dengan buruan INTERPOL?",
-      "originalDescription": "KUALA LUMPUR: Parti Bersama Malaysia (BERSAMA) mempersoal keputusan pihak berkuasa dan kerajaan berhubung pengendalian aset bernilai AS$76 juta (RM317.04 juta) yang dikaitkan dengan seorang warga China yang diburu INTERPOL kerana dikatakan terbabit sindiket perjudian haram dalam talian di Kemboja dan Filipina.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BHBERSAMAK_BHfield_image_listing_featured_v2.var_1796633969.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:58:46+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748538/as76-juta-dipulangkan-bersama-persoal-mengapa-kerajaan-berdamai"
-    },
-    {
-      "id": "0d7a22e8346e4a0f",
-      "title": "JDT in action at Larkin Stadium for the remaining ACC match.",
-      "description": "JOHOR BAHRU: Johor Darul Ta’zim Football Club (JDT) announced that all remaining matches of the 2025/26 ASEAN Club Championship (ACC) will be held at the Tan Sri Dato’ Haji Hassan Yunos Stadium in Larkin, here.",
-      "originalTitle": "JDT beraksi di Stadium Larkin bagi baki perlawanan ACC",
-      "originalDescription": "JOHOR BAHRU: Kelab Bolasepak Johor Darul Ta’zim (JDT) mengumumkan kesemua baki perlawanan Kejohanan Kelab ASEAN (ACC) 2025/26, akan diadakan di Stadium Tan Sri Dato’ Haji Hassan Yunos, Larkin di sini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/jjj712_BHfield_image_listing_featured_v2.var_1796633923.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:58:45+00:00",
-      "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1748537/jdt-beraksi-di-stadium-larkin-bagi-baki-perlawanan-acc"
-    },
-    {
-      "id": "9ca563c0350b42c8",
-      "title": "Several Important Inputs for the Bill Amending the Law on the Management of Hajj Finance",
-      "description": "JAKARTA‑ Sejumlah ormas Islam menyampaikan masukan kepada Komisi VIII DPR RI dalam Rapat Dengar Pendapat Umum (RDPU), terkait Rancangan Undang‑Undang (RUU) tentang Perubahan atas Undang‑Undang Nomor 34 Tahun 2014...",
-      "originalTitle": "Sejumlah Masukan Penting untuk RUU Perubahan Atas UU Pengelolaan Keuangan Haji",
-      "originalDescription": "JAKARTA- Sejumlah ormas Islam menyampaikan masukan kepada Komisi VIII DPR RI dalam Rapat Dengar Pendapat Umum (RDPU), terkait Rancangan Undang-Undang (RUU) tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2014...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207234826-743.jpg",
-      "category": "National Islam",
-      "tags": [
-        "National Islam",
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:58:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpopdw320/sejumlah-masukan-penting-untuk-ruu-perubahan-atas-uu-pengelolaan-keuangan-haji"
-    },
-    {
-      "id": "a20afec4d18e2544",
-      "title": "Figures Who Completed the Recitation of the Quran in a Single Rak'ah (5-8): The Pious and Ascetic Scholars",
-      "description": "JAKARTA— The next figures who have completed the recitation of the Quran in a single rakaat come from the Salaf generation, among the ranks of scholars and Sufis. If the previous article has already explained four figures who once...",
-      "originalTitle": "Tokoh-tokoh yang Khatamkan Alquran dalam Satu Rakaat (5-8): Para Ulama Wara dan Zuhud",
-      "originalDescription": "JAKARTA— Tokoh-tokoh yang pernah mengkhatamkan Alquran dalam satu rakaat berikutnya berasal dari generasi salaf dari kalangan ulama dan kaum sufi. Jika pada artikel sebelumnya sudah dijelaskan empat tokoh yang pernah...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/095008800-1681240086-830-556.jpg",
-      "category": "Dakwah and Scholars",
-      "tags": [
-        "Dakwah and Scholars",
-        "The Quran and Hadith"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:32:31+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpoom7320/tokohtokoh-yang-khatamkan-alquran-dalam-satu-rakaat-58-para-ulama-wara-dan-zuhud"
-    },
-    {
-      "id": "9e025c1e965b68dd",
-      "title": "Yaqut Claims There Is The Invisible Hand Behind the Designation of Suspects in the Hajj Case.",
-      "description": "Former Minister of Religious Affairs Yaqut read his plea in the alleged corruption case involving the Hajj quota. He mentioned the existence of an invisible hand.",
-      "originalTitle": "Yaqut Klaim Ada The Invisible Hand di Balik Penetapan Tersangka Kasus Haji",
-      "originalDescription": "Mantan Menag Yaqut membacakan pleidoi dalam kasus dugaan korupsi kuota haji. Ia menyinggung ada the invisible hand.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/30/mantan-menteri-agama-yaqut-cholil-qoumas-1796050850731_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:27:27+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8787835/yaqut-klaim-ada-the-invisible-hand-di-balik-penetapan-tersangka-kasus-haji"
-    },
-    {
-      "id": "e99bdef24ffb36e7",
-      "title": "Border Guards foil major drug-smuggling attempt",
-      "description": "RIYADH — The General Directorate of Border Guards announced foiling of attempts to smuggle 2.2 tons of khat, 220 kilograms of hashish, 46,600 amphetamine tablets, and over 41,000 tablets of controlled prescription medications. The directorate stated that 92 individuals involved in smuggling these quantities were arrested for violating border security regulations between Yemen and Ethiopia. They were referred to the appropriate authorities after taking the necessary legal procedures.",
-      "originalTitle": "Border Guards foil major drug-smuggling attempt",
-      "originalDescription": "RIYADH — The General Directorate of Border Guards announced foiling of attempts to smuggle 2.2 tons of khat, 220 kilograms of hashish, 46,600 amphetamine tablets, and over 41,000 tablets of controlled prescription medications. The directorate stated that 92 individuals involved in smuggling these quantities were arrested for violating border security regulations between Yemen and Ethiopia. They were referred to the appropriate authorities after taking the necessary legal procedures.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805723.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:25:40+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666796/saudi-arabia/border-guards-foil-major-drug-smuggling-attempt"
-    },
-    {
-      "id": "b83f08b46f8177ff",
-      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-      "description": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
-      "originalTitle": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-      "originalDescription": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796659813.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T16:12:57+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power"
-    },
-    {
-      "id": "8b70eb69c6c91ef0",
-      "title": "Saudi Arabia reintroduces Arabian caracals to northwestern habitats after nearly three decades without recorded sightings",
-      "description": "TABUK — The National Center for Wildlife (NCW) has released a pair of Arabian caracals into the Prince Mohammed bin Salman Royal Reserve, marking significant progress in its efforts to breed and reintroduce native predators and restore endangered wildlife species. The release, conducted in cooperation with the reserve’s development authority, builds on the success of the caracal breeding program established in 2022 at the Prince Saud Al-Faisal Wildlife Research Center in Taif, which recorded its first births in 2024. The released pair includes the first female caracal born under the program, marking a step toward restoring the species to its historical habitats in the mountains and valleys of northwestern Saudi Arabia, where its presence had not been recorded for nearly three decades. The reintroduction process follows scientific and technical procedures, including assessing the animals’ health and behavioral readiness, preparing them to hunt and survive independently, and monitoring their gradual adaptation to natural habitats. Satellite tracking technologies are also being used to monitor their movements and behavioral patterns and assess the success of the reintroduction process. The restoration of predators plays a significant ecological role in regulating prey populations, distribution and behavior, stabilizing food webs, maintaining ecological balance and enhancing ecosystems’ capacity for regeneration. NCW CEO Dr. Mohammed Ali Qurban said the success of the caracal breeding program forms part of the center’s broader efforts to conserve native predators, including the Arabian wolf, cheetah and striped hyena. He explained that specialized breeding programs follow scientific methodologies that consider the biological characteristics of each species and the genetic diversity of breeding populations to support the establishment of sustainable wild populations. Qurban stressed that restoring predators is a strategic priority in rehabilitating ecosystems, highlighti",
-      "originalTitle": "Saudi Arabia reintroduces Arabian caracals to northwestern habitats after nearly three decades without recorded sightings",
-      "originalDescription": "TABUK — The National Center for Wildlife (NCW) has released a pair of Arabian caracals into the Prince Mohammed bin Salman Royal Reserve, marking significant progress in its efforts to breed and reintroduce native predators and restore endangered wildlife species. The release, conducted in cooperation with the reserve’s development authority, builds on the success of the caracal breeding program established in 2022 at the Prince Saud Al-Faisal Wildlife Research Center in Taif, which recorded its first births in 2024. The released pair includes the first female caracal born under the program, marking a step toward restoring the species to its historical habitats in the mountains and valleys of northwestern Saudi Arabia, where its presence had not been recorded for nearly three decades. The reintroduction process follows scientific and technical procedures, including assessing the animals’ health and behavioral readiness, preparing them to hunt and survive independently, and monitoring their gradual adaptation to natural habitats. Satellite tracking technologies are also being used to monitor their movements and behavioral patterns and assess the success of the reintroduction process. The restoration of predators plays a significant ecological role in regulating prey populations, distribution and behavior, stabilizing food webs, maintaining ecological balance and enhancing ecosystems’ capacity for regeneration. NCW CEO Dr. Mohammed Ali Qurban said the success of the caracal breeding program forms part of the center’s broader efforts to conserve native predators, including the Arabian wolf, cheetah and striped hyena. He explained that specialized breeding programs follow scientific methodologies that consider the biological characteristics of each species and the genetic diversity of breeding populations to support the establishment of sustainable wild populations. Qurban stressed that restoring predators is a strategic priority in rehabilitating ecosystems, highlighti",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805634.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:10:59+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666795/saudi-arabia/saudi-arabia-reintroduces-arabian-caracals-to-northwestern-habitats-after-nearly-three-decades-without-recorded-sightings"
-    },
-    {
-      "id": "faaaa762389aa642",
-      "title": "25 heirs of Nepal flood victims have yet to receive the special RM10,000 aid",
-      "description": "KUALA LUMPUR: 25 out of 54 families affected by the flood and landslide tragedy in Nepal have yet to receive the special assistance of RM10,000.",
-      "originalTitle": "25 waris mangsa banjir Nepal masih belum terima bantuan khas RM10,000",
-      "originalDescription": "KUALA LUMPUR: Seramai 25 daripada 54 keluarga mangsa tragedi banjir dan tanah runtuh di Nepal masih belum menerima bantuan khas sebanyak RM10,000.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH7WARISS-O_BHfield_image_listing_featured_v2.var_1796630947.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:09:09+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748468/25-waris-mangsa-banjir-nepal-masih-belum-terima-bantuan-khas-rm10000"
-    },
-    {
-      "id": "4e1cf177f1563b05",
-      "title": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff",
-      "description": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff Submitted by MEE correspondent on Mon, 12/07/2026 - 14:28 A week after the government referred a Hezbollah explosives case to the country’s top court, the group says protests are 'only the beginning' Hezbollah supporters during a protest against the government’s decision to refer an explosives case involving the group to the judiciary in Beirut, 5 December 2026 (Ibrahim Amro/AFP) Off A week into Hezbollah’s protest campaign against the Lebanese government, neither side is showing any sign of backing down, raising fears that the country is heading into a prolonged political crisis just as it pins its hopes on the holiday season to revive a battered economy. The protests erupted on 1 December, after the cabinet referred the case of a truck carrying explosives seized at a checkpoint in Dahr al-Baidar, east of Beirut, to the Judicial Council, Lebanon’s highest exceptional criminal court whose rulings cannot be appealed. The truck, stopped on 5 October, was carrying around 780kg of explosives, including TNT and C4. Hezbollah has acknowledged that the shipment was its own and said it was intended for use against Israeli forces occupying parts of southern Lebanon. The military judiciary has charged 13 people in the case. The referral, the first of its kind against the group, was approved despite a walkout by Hezbollah’s two ministers. Its ally, the Amal Movement, voted against the decision but did not leave the session or join the street protests. For Hezbollah, the case is no longer about a single shipment of explosives. According to a senior Hezbollah official, “the state had not understood, up until Naim Qassem’s speech, that the party had decided to overturn the status quo, and that the protests were only the beginning.\" How Israel's war on Lebanon's water has become existential Read More » In a televised speech on Saturday, Qassem announced what he called a movement “to defend our",
-      "originalTitle": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff",
-      "originalDescription": "Hezbollah’s street campaign enters second week as Lebanon braces for prolonged standoff Submitted by MEE correspondent on Mon, 12/07/2026 - 14:28 A week after the government referred a Hezbollah explosives case to the country’s top court, the group says protests are 'only the beginning' Hezbollah supporters during a protest against the government’s decision to refer an explosives case involving the group to the judiciary in Beirut, 5 December 2026 (Ibrahim Amro/AFP) Off A week into Hezbollah’s protest campaign against the Lebanese government, neither side is showing any sign of backing down, raising fears that the country is heading into a prolonged political crisis just as it pins its hopes on the holiday season to revive a battered economy. The protests erupted on 1 December, after the cabinet referred the case of a truck carrying explosives seized at a checkpoint in Dahr al-Baidar, east of Beirut, to the Judicial Council, Lebanon’s highest exceptional criminal court whose rulings cannot be appealed. The truck, stopped on 5 October, was carrying around 780kg of explosives, including TNT and C4. Hezbollah has acknowledged that the shipment was its own and said it was intended for use against Israeli forces occupying parts of southern Lebanon. The military judiciary has charged 13 people in the case. The referral, the first of its kind against the group, was approved despite a walkout by Hezbollah’s two ministers. Its ally, the Amal Movement, voted against the decision but did not leave the session or join the street protests. For Hezbollah, the case is no longer about a single shipment of explosives. According to a senior Hezbollah official, “the state had not understood, up until Naim Qassem’s speech, that the party had decided to overturn the status quo, and that the protests were only the beginning.\" How Israel's war on Lebanon's water has become existential Read More » In a televised speech on Saturday, Qassem announced what he called a movement “to defend our ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Hezbollah%20supporters%2C%20one%20wearing%20an%20Anonymous%20mask%2C%20hold%20the%20party%20flag%20near%20burning%20tyres%20during%20a%20protest.jpg.jpg?itok=pbT3SIZ8",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T16:07:55+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/hezbollah-street-campaign-enters-second-week-lebanon-braces-prolonged-standoff"
-    },
-    {
-      "id": "20c5366de206806e",
-      "title": "Boustead strengthens integrity, no compromise on anti-corruption practices",
-      "description": "KUALA LUMPUR: Boustead Group has reaffirmed its zero-tolerance stance towards corruption and misconduct, strengthening a culture of integrity and accountability across all levels of the organization through the implementation of the Boustead Integrity & Governance Day 2026.",
-      "originalTitle": "Boustead perkukuh integriti, tiada kompromi amalan rasuah",
-      "originalDescription": "KUALA LUMPUR: Boustead Group menegaskan pendirian sifar toleransi terhadap amalan rasuah dan salah laku, dengan memperkukuh budaya integriti serta akauntabiliti dalam setiap lapisan organisasi menerusi pelaksanaan Boustead Integrity & Governance Day 2026.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/boustead7dis_BHfield_image_listing_featured_v2.var_1796630637.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T16:04:00+00:00",
-      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1748445/boustead-perkukuh-integriti-tiada-kompromi-amalan-rasuah"
-    },
-    {
-      "id": "d5daf5d6f6d9e05f",
-      "title": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies",
-      "description": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies Submitted by Fayha Shalash on Mon, 12/07/2026 - 14:49 Basem Amair, a father of two, was due to be released next week. Instead his family learnt he had died in Israeli custody, days before his expected release Basem Amair, 32, died in Israeli custody after nearly a year in detention without charge or trial (X) Off Basem Amair’s family prepared a hall to celebrate his freedom from Israeli jail, which was expected on 12 December. They were shocked to be informed of his death in custody from untreated scabies last week, turning the release party into a funeral. \"We were devastated by the news,\" his brother Fadi Amair told Middle East Eye. \"We never imagined he would become one of the prisoners who died in custody, especially since we had received reassurances about his health on several occasions.\" Basem, 32, was a Palestinian husband and father of two from Bal'a, east of Tulkarm in the occupied West Bank. He was arrested in early December 2024 and placed under administrative detention, which can be extended indefinitely without charge or trial. His latest detention order was due to expire on 12 December - the day his family had hoped to welcome him home. Instead, a lawyer was informed of his death last week after submitting a request to the Israeli Supreme Court concerning his detention. His death was announced by the Commission of Detainees and Ex-Detainees Affairs (CDA) and the Palestinian Prisoners' Society (PPS) on Friday. 'We were hoping to welcome him home soon; now, we are left hoping only to receive his body' - Fadi Amair, brother The two prisoner advocacy groups did not specify when he died, but said the Israeli Prison Service (IPS) had failed to inform his family. \"The Israeli authorities intentionally concealed his death, failing to disclose his fate to his family or relevant organisations,\" they said in a statement. His body also underwent an autopsy without the family's knowled",
-      "originalTitle": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies",
-      "originalDescription": "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies Submitted by Fayha Shalash on Mon, 12/07/2026 - 14:49 Basem Amair, a father of two, was due to be released next week. Instead his family learnt he had died in Israeli custody, days before his expected release Basem Amair, 32, died in Israeli custody after nearly a year in detention without charge or trial (X) Off Basem Amair’s family prepared a hall to celebrate his freedom from Israeli jail, which was expected on 12 December. They were shocked to be informed of his death in custody from untreated scabies last week, turning the release party into a funeral. \"We were devastated by the news,\" his brother Fadi Amair told Middle East Eye. \"We never imagined he would become one of the prisoners who died in custody, especially since we had received reassurances about his health on several occasions.\" Basem, 32, was a Palestinian husband and father of two from Bal'a, east of Tulkarm in the occupied West Bank. He was arrested in early December 2024 and placed under administrative detention, which can be extended indefinitely without charge or trial. His latest detention order was due to expire on 12 December - the day his family had hoped to welcome him home. Instead, a lawyer was informed of his death last week after submitting a request to the Israeli Supreme Court concerning his detention. His death was announced by the Commission of Detainees and Ex-Detainees Affairs (CDA) and the Palestinian Prisoners' Society (PPS) on Friday. 'We were hoping to welcome him home soon; now, we are left hoping only to receive his body' - Fadi Amair, brother The two prisoner advocacy groups did not specify when he died, but said the Israeli Prison Service (IPS) had failed to inform his family. \"The Israeli authorities intentionally concealed his death, failing to disclose his fate to his family or relevant organisations,\" they said in a statement. His body also underwent an autopsy without the family's knowled",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/basem-amair-x.jpg.jpg?itok=obO12z5O",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T15:55:26+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israel-concealed-death-palestinian-prisoner-who-suffered-untreated-scabies"
     }
   ]
 }
