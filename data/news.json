@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-10T10:21:39.696652+00:00",
+  "lastUpdated": "2026-12-10T12:03:24.335043+00:00",
   "total": 500,
-  "newArticles": 229,
+  "newArticles": 232,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,9 +11,9 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
-      "filteredFootball": 3,
+      "accepted": 4,
+      "filtered": 21,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 36,
-      "accepted": 2,
+      "raw": 37,
+      "accepted": 3,
       "filtered": 34,
-      "filteredFootball": 1,
-      "translated": 36,
+      "filteredFootball": 0,
+      "translated": 37,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 47,
-      "accepted": 22,
+      "raw": 48,
+      "accepted": 23,
       "filtered": 25,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 19,
-      "filtered": 31,
-      "filteredFootball": 10,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 10,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7bbf83c37860>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,419 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 161,
+    "translatedArticles": 157,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 3884
+    "cacheEntries": 3957
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d6c6a7565039c3f1",
+      "title": "Khutbah Jumat: Menghidupkan Semangat Sedekah dan Kepedulian Sosial di Bulan Rajab",
+      "description": "Sedekah merupakan wujud nyata kepedulian sosial terhadap sesama. Bulan Rajab menjadi salah satu momentum memperbanyak sedekah dan menebar kebaikan.",
+      "originalTitle": "Khutbah Jumat: Menghidupkan Semangat Sedekah dan Kepedulian Sosial di Bulan Rajab",
+      "originalDescription": "Sedekah merupakan wujud nyata kepedulian sosial terhadap sesama. Bulan Rajab menjadi salah satu momentum memperbanyak sedekah dan menebar kebaikan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ilustrasi-nu-online1_1796895085.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T12:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-menghidupkan-semangat-sedekah-dan-kepedulian-sosial-di-bulan-rajab-bhEgS"
+    },
+    {
+      "id": "389013d5a2698c5d",
+      "title": "Kemenhaj Tekankan Kesiapan Petugas Hadapi Fase Armuzna",
+      "description": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI menekankan kesiapan calon petugas haji dalam menghadapi fase Arafah, Muzdalifah, dan Mina (Armuzna) pada penyelenggaraan ibadah haji 1448 H/2027 M. Fase...",
+      "originalTitle": "Kemenhaj Tekankan Kesiapan Petugas Hadapi Fase Armuzna",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI menekankan kesiapan calon petugas haji dalam menghadapi fase Arafah, Muzdalifah, dan Mina (Armuzna) pada penyelenggaraan ibadah haji 1448 H/2027 M. Fase...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207134742-817.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:49:01+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tptvhp430/kemenhaj-tekankan-kesiapan-petugas-hadapi-fase-armuzna"
+    },
+    {
+      "id": "e9b3974ad1e448d1",
+      "title": "Saudi keluarkan tiga peringatan potensi bahaya di wilayah barat daya",
+      "description": "Badan Pertahanan Sipil Arab Saudi pada Kamis mengeluarkan tiga peringatan terkait \"potensi bahaya\" di wilayah ...",
+      "originalTitle": "Saudi keluarkan tiga peringatan potensi bahaya di wilayah barat daya",
+      "originalDescription": "Badan Pertahanan Sipil Arab Saudi pada Kamis mengeluarkan tiga peringatan terkait \"potensi bahaya\" di wilayah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/25/IMG_20261025_212756.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:42:52+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5912895/saudi-keluarkan-tiga-peringatan-potensi-bahaya-di-wilayah-barat-daya"
+    },
+    {
+      "id": "0200d3666f50f683",
+      "title": "Orang yang Bangkrut Menurut Rasulullah dan Dosa Besar yang Sulit Diampuni",
+      "description": "JAKARTA -- Orang yang rajin melaksanakan sholat, zakat, dan puasa belum tentu terbebas dari kerugian di akhirat. Rasulullah SAW mengingatkan bahwa orang yang gemar mencaci, memfitnah, mengambil hak atau...",
+      "originalTitle": "Orang yang Bangkrut Menurut Rasulullah dan Dosa Besar yang Sulit Diampuni",
+      "originalDescription": "JAKARTA -- Orang yang rajin melaksanakan sholat, zakat, dan puasa belum tentu terbebas dari kerugian di akhirat. Rasulullah SAW mengingatkan bahwa orang yang gemar mencaci, memfitnah, mengambil hak atau...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-alam_241014185157-105.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah",
+        "Akhir zaman"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:34:43+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tptutv430/orang-yang-bangkrut-menurut-rasulullah-dan-dosa-besar-yang-sulit-diampuni"
+    },
+    {
+      "id": "c171e48f8a6a594a",
+      "title": "Kemen PU bangun jembatan Salah Sirong Bireuen usai diterjang banjir",
+      "description": "Kementerian Pekerjaan Umum (PU) melalui Balai Pelaksanaan Jalan Nasional (BPJN) Aceh mempercepat pembangunan jembatan ...",
+      "originalTitle": "Kemen PU bangun jembatan Salah Sirong Bireuen usai diterjang banjir",
+      "originalDescription": "Kementerian Pekerjaan Umum (PU) melalui Balai Pelaksanaan Jalan Nasional (BPJN) Aceh mempercepat pembangunan jembatan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/344991.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:28:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5912835/kemen-pu-bangun-jembatan-salah-sirong-bireuen-usai-diterjang-banjir"
+    },
+    {
+      "id": "c427a9ef1fa63d9a",
+      "title": "Harga Emas di Arab Saudi Hari Ini Kamis 1-7-1448 Setelah Turun Global",
+      "description": "Harga emas di Arab Saudi pada Kamis 1-7-1448 stabil, dengan emas 21 karat tercatat stagnan di tengah penurunan harga emas dunia.",
+      "originalTitle": "Harga Emas di Arab Saudi Hari Ini Kamis 1-7-1448 Setelah Turun Global",
+      "originalDescription": "Harga emas di Arab Saudi pada Kamis 1-7-1448 stabil, dengan emas 21 karat tercatat stagnan di tengah penurunan harga emas dunia.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796901205975-nGaXtQIM.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:27:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/u5bsz6gx3"
+    },
+    {
+      "id": "bf7b7da0120ac4c5",
+      "title": "Hari HAM Sedunia, Erdogan desak bantuan kemanusiaan Gaza tak terhambat",
+      "description": "Presiden Turkiye Recep Tayyip Erdogan menyerukan komunitas internasional untuk meningkatkan upaya ...",
+      "originalTitle": "Hari HAM Sedunia, Erdogan desak bantuan kemanusiaan Gaza tak terhambat",
+      "originalDescription": "Presiden Turkiye Recep Tayyip Erdogan menyerukan komunitas internasional untuk meningkatkan upaya ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/09/08/thumbs_b_c_a159a515753d8195e24cd5dd2d4be845.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:25:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5912827/hari-ham-sedunia-erdogan-desak-bantuan-kemanusiaan-gaza-tak-terhambat"
+    },
+    {
+      "id": "b419a35a74aefe00",
+      "title": "Al-Ula incar kemenangan ke-13 saat jamu Al-Jeel di Liga Yelo",
+      "description": "Al-Ula, pemuncak klasemen tanpa kekalahan musim ini, akan menghadapi Al-Jeel yang berjuang keluar dari zona degradasi Liga Yelo pada Jumat, 11 Desember.",
+      "originalTitle": "Al-Ula incar kemenangan ke-13 saat jamu Al-Jeel di Liga Yelo",
+      "originalDescription": "Al-Ula, pemuncak klasemen tanpa kekalahan musim ini, akan menghadapi Al-Jeel yang berjuang keluar dari zona degradasi Liga Yelo pada Jumat, 11 Desember.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1604024-pre-match-logo-2-1796888903455-d8wJRLX7.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:23:10+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/22wzlob9u"
+    },
+    {
+      "id": "16bd0cbfd3ffeb9c",
+      "title": "Bandara Sampit siapkan penerbangan ekstra jelang Natal-Tahun Baru",
+      "description": "Bandara Haji Asan Sampit, Kotawaringin Timur (Kotim), Kalimantan Tengah memastikan adanya penerbangan ekstra (tambahan) ...",
+      "originalTitle": "Bandara Sampit siapkan penerbangan ekstra jelang Natal-Tahun Baru",
+      "originalDescription": "Bandara Haji Asan Sampit, Kotawaringin Timur (Kotim), Kalimantan Tengah memastikan adanya penerbangan ekstra (tambahan) ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1002070774.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:16:02+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5912779/bandara-sampit-siapkan-penerbangan-ekstra-jelang-natal-tahun-baru"
+    },
+    {
+      "id": "bef8b9f17eaf4d65",
+      "title": "Program Citizen Account Salurkan 3,1 Miliar Riyal untuk Penerima Desember",
+      "description": "Program Citizen Account menyalurkan bantuan sebesar 3,1 miliar riyal Saudi untuk penerima manfaat Desember, dengan lebih dari 10 juta orang mendapat bantuan.",
+      "originalTitle": "Program Citizen Account Salurkan 3,1 Miliar Riyal untuk Penerima Desember",
+      "originalDescription": "Program Citizen Account menyalurkan bantuan sebesar 3,1 miliar riyal Saudi untuk penerima manfaat Desember, dengan lebih dari 10 juta orang mendapat bantuan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796898615143-QE5HhJCh.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:12:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tziuob3uf"
+    },
+    {
+      "id": "ae53a30fb4d082bb",
+      "title": "Hilal Incar Kemenangan untuk Kokoh di Puncak Liga Roshn saat Hadapi Khulood",
+      "description": "Khulood peringkat sembilan akan menjamu pemuncak klasemen Liga Roshn, Hilal, Jumat ini dalam laga panas dengan selisih 17 poin di antara keduanya.",
+      "originalTitle": "Hilal Incar Kemenangan untuk Kokoh di Puncak Liga Roshn saat Hadapi Khulood",
+      "originalDescription": "Khulood peringkat sembilan akan menjamu pemuncak klasemen Liga Roshn, Hilal, Jumat ini dalam laga panas dengan selisih 17 poin di antara keduanya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603103-pre-match-logo-2-1796888882916-HXR4mkBU.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T11:04:12+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/l86voei2c"
+    },
+    {
+      "id": "d1fa4545471c3c9a",
+      "title": "Syeikh Saleh Humaid Merekam Al-Qur'an Setelah 44 Tahun Melayani sebagai Imam di Masjidil Haram",
+      "description": "Informasi Islam: Syeikh Saleh Humaid Merekam Al-Qur'an Setelah 44 Tahun Menjadi Imam di Masjidil Haram. Syeikh Saleh bin Humaid telah mulai merekam Al-Qur'an di sebuah studio setelah 44 tahun menjabat sebagai imam di Masjidil Haram (Masjid Agung), dengan kehadiran Syeikh Al-Sudais. Mohammad bin Abdullah.",
+      "originalTitle": "Sheikh Saleh Humaid Records Quran After 44 Years as Imam at Masjid al-Haram",
+      "originalDescription": "The Islamic Information Sheikh Saleh Humaid Records Quran After 44 Years as Imam at Masjid al-Haram Sheikh Saleh bin Humaid has begun recording the Qur'an in a studio after 44 years as imam of Masjid al-Haram (Grand Mosque), with Sheikh Al-Sudais present. Sheikh Saleh Humaid Records Quran After 44 Years as Imam at Masjid al-Haram Mohammad bin Abdullah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/sheikh-sudais-listening-to-Saleh-Humaid-quran-recording.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Haji dan Umrah",
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T11:01:34+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/sheikh-saleh-humaid-records-quran-after-44-years"
+    },
+    {
+      "id": "32bd8ada8f5caef1",
+      "title": "Dua Warga Saudi Ditangkap di Jazan karena Angkut Pelanggar Imigrasi",
+      "description": "Patroli Keamanan di Al-Aridah, Jazan, menangkap dua warga Saudi yang mengangkut tiga pelanggar aturan perbatasan dalam satu kendaraan.",
+      "originalTitle": "Dua Warga Saudi Ditangkap di Jazan karena Angkut Pelanggar Imigrasi",
+      "originalDescription": "Patroli Keamanan di Al-Aridah, Jazan, menangkap dua warga Saudi yang mengangkut tiga pelanggar aturan perbatasan dalam satu kendaraan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796900276739-UWvEBd_h.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T10:58:46+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/osvf54eyj"
+    },
+    {
+      "id": "3f985b65c49d1c66",
+      "title": "Algeria Raih Juara Pertama di Kompetisi Al-Qur'an ke-33 Mesir",
+      "description": "Islamic Information Algeria Menang Tempat Pertama di Kompetisi Quran ke‑33 Mesir. Al‑Hussein Bouchiba dari Aljazair meraih tempat pertama dan EGP 1 juta di kategori utama Kompetisi Quran Internasional Suci ke‑33 Mesir. Aljazair Menang Tempat Pertama di Kompetisi Quran ke‑33 Mesir Maisah.",
+      "originalTitle": "Algeria Wins First Place at Egypt’s 33rd Quran Competition",
+      "originalDescription": "The Islamic Information Algeria Wins First Place at Egypt’s 33rd Quran Competition Al-Hussein Bouchiba of Algeria took first place and EGP 1 million in the main category of Egypt's 33rd International Holy Quran Competition. Algeria Wins First Place at Egypt’s 33rd Quran Competition Maisah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2021/06/TII-LOGO-2021.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T10:50:04+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/algeria-wins-first-place-at-egypts-33rd-quran-competition"
+    },
+    {
+      "id": "f72f3fda5d775da0",
+      "title": "Hujan Deras dan Banjir Bandang Rendam Ratusan Tenda Pengungsi Palestina di Khan Younis",
+      "description": "Banjir merendam tenda pengungsi di Khan Younis setelah hujan deras dan pipa air jebol. Sumber lokal menyebut lebih dari 120.000 tenda terdampak.",
+      "originalTitle": "Hujan Deras dan Banjir Bandang Rendam Ratusan Tenda Pengungsi Palestina di Khan Younis",
+      "originalDescription": "Banjir merendam tenda pengungsi di Khan Younis setelah hujan deras dan pipa air jebol. Sumber lokal menyebut lebih dari 120.000 tenda terdampak.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/banjir-gaza-palestina-wafa_1796898876.webp",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T10:30:01+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/hujan-deras-dan-banjir-bandang-rendam-ratusan-tenda-pengungsi-palestina-di-khan-younis-DtyOU"
+    },
+    {
+      "id": "df1802f5e1be39aa",
+      "title": "Jenazah-jenazah yang diberikan kepada buaya oleh geng narkoba Ekuador, kata para pejabat",
+      "description": "Pemerintah Ekuador meluncurkan operasi keamanan jangka panjang melawan geng-geng setelah angka pembunuhan melonjak tajam.",
+      "originalTitle": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "originalDescription": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T10:18:59+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_campaign=rss&at_medium=RSS"
+    },
     {
       "id": "969d1a57f5b63fa6",
       "title": "Dua anak di antara empat orang tewas saat badai menghantam bangunan-bangunan di Gaza yang sebelumnya menjadi sasaran serangan Israel",
@@ -616,9 +1019,9 @@
     {
       "id": "189bc0a19e18ee18",
       "title": "Pemerintah baru Israel: Lima menteri kunci dan rekam jejak mereka terkait Palestina",
-      "description": "Pemerintah baru Israel: Lima menteri kunci dan rekam jejak mereka terkait Palestina\n\nDiajukan oleh Mera Aladam pada Selasa, 12/08/2026 - 10:07\n\nDipimpin oleh mantan kepala staf militer Gadi Eisenkot, koalisi baru Israel menyatukan para rival politik yang bersatu dalam oposisi mereka terhadap Benjamin Netanyahu - dan posisi-posisi elang mereka terhadap rakyat Palestina.\n\nGadi Eisenkot, pemimpin partai Yashar, berpartisipasi dalam sesi konferensi municipal MUNI EXPO di Tel Aviv, Israel, 24 Juni 2026 (Nir Elias/Reuters)\n\nIsrael akan segera memiliki pemerintah baru yang dipimpin oleh mantan kepala staf militer Gadi Eisenkot. Jenderal yang beralih menjadi politisi ini berhasil menggantikan Benjamin Netanyahu, perdana menteri Israel dengan masa jabatan terlama, setelah pemilihan umum yang sangat ketat pada bulan Oktober.\n\nEisenkot, pemimpin partai Yashar, mengumumkan pemerintah minoritas darurat yang jarang terjadi, yang terdiri dari 54 anggota parlemen dalam parlemen Israel yang beranggotakan 120 orang, yaitu Knesset. Ia berjanji untuk memperluas koalisinya guna mengamankan mayoritas mutlak setidaknya 61 kursi.\n\nUntuk saat ini, pemerintah akan mengandalkan dukungan atau pengundian diri (abstain) dari partai-partai yang dipimpin oleh Palestina untuk bertahan.\n\nKoalisi ini menyatukan aliansi yang tidak mungkin antara kekuatan-kekuatan politik yang biasanya saling berseberangan. Di luar tekad bersama mereka untuk menggulingkan Netanyahu, yang telah menjabat sebagai perdana menteri selama total 18 tahun, para mitra koalisi memiliki satu kesamaan lainnya: pandangan dan kebijakan anti-Palestina yang bersifat elang (hawkish).\n\nMiddle East Eye meneliti lima menteri yang ditunjuk dalam pemerintah yang akan datang dan beberapa pernyataan mereka tentang rakyat Palestina.\n\nGadi Eisenkot, perdana menteri yang ditunjuk\n\nGadi Eisenkot pada pelantikan parlemen Israel ke-26, di Knesset di Yerusalem, 10 November 2026 (Ronen Zvulun/Reuters)\n\nLahir pada tahun 1960 di Tiberias dari imigran Y",
+      "description": "Pemerintahan baru Israel: Lima menteri kunci dan catatan mereka tentang Palestina\n\nDikirim oleh Mera Aladam pada Sel, 12/08/2026 - 10:07\n\nDipimpin oleh mantan kepala tentara Gadi Eisenkot, koalisi baru Israel menyatukan rival politik yang bersatu oleh penolakan mereka terhadap Benjamin Netanyahu—dan posisi hawkish mereka terhadap Palestina.\n\nGadi Eisenkot, pemimpin partai Yashar, berpartisipasi dalam sebuah sesi di konferensi municipal MUNI EXPO, di Tel Aviv, Israel, 24 Juni 2026 (Nir Elias/Reuters)\n\nIsrael akan memiliki pemerintahan baru yang dipimpin oleh mantan kepala tentara Gadi Eisenkot. Jenderal yang beralih menjadi politisi ini berhasil menggantikan Benjamin Netanyahu, perdana menteri terlama Israel, setelah pemilihan yang sangat ketat pada bulan Oktober. Eisenkot, pemimpin partai Yashar, mengumumkan pemerintahan minoritas darurat yang langka, yang terdiri dari 54 anggota legislatif di parlemen Israel yang beranggotakan 120 orang, Knesset. Ia berjanji akan memperluas koalisinya untuk memperoleh mayoritas mutlak setidaknya 61 kursi. Untuk saat ini, pemerintahan akan bergantung pada dukungan atau abstensi partai-partai yang dipimpin Palestina untuk bertahan. Koalisi ini menyatukan aliansi tak terduga dari kekuatan politik yang biasanya berlawanan satu sama lain. Selain tekad bersama mereka untuk menggulingkan Netanyahu, yang telah menjabat sebagai perdana menteri selama total 18 tahun, mitra koalisi memiliki satu kesamaan lain: pandangan dan kebijakan anti-Palestina yang hawkish. Middle East Eye meneliti lima menteri yang ditunjuk kunci dalam pemerintahan yang akan datang dan beberapa pernyataan mereka tentang Palestina.\n\n**Gadi Eisenkot, perdana menteri yang ditunjuk**  \nGadi Eisenkot pada pelantikan parlemen ke-26 Israel, di Knesset di Yerusalem, 10 November 2026 (Ronen Zvulun/Reuters)  \nLahir pada tahun 1960 di Tiberias dari imigran Yahudi Maroko, Eisenkot tumbuh di Eilat, kota paling selatan Israel, sebelum naik pangkat dan memegang serangkaian posisi koma",
       "originalTitle": "Israel’s new government: Five key ministers and their records on Palestine",
-      "originalDescription": "Israel’s new government: Five key ministers and their records on Palestine Submitted by Mera Aladam on Tue, 12/08/2026 - 10:07 Led by former army chief Gadi Eisenkot, Israel’s new coalition brings together political rivals united by their opposition to Benjamin Netanyahu - and their hawkish positions on Palestinians Gadi Eisenkot, leader of the Yashar party, participates in a session at the MUNI EXPO municipal conference, in Tel Aviv, Israel, 24 June 2026 (Nir Elias/Reuters) Off Israel is set to have a new government led by former army chief Gadi Eisenkot. The general-turned-politician succeeded in replacing Benjamin Netanyahu, Israel’s longest-serving prime minister, following tightly contested elections in October. Eisenkot, leader of the Yashar party, announced a rare emergency minority government, comprising 54 lawmakers in Israel’s 120-member parliament, the Knesset. He has vowed to expand his coalition to secure an absolute majority of at least 61 seats. For now, the government will rely on the support ir abstentions of Palestinian-led parties to survive. The coalition brings together an unlikely alliance of political forces that would normally be opposed to one another. Beyond their shared determination to oust Netanyahu, who has served as prime minister for a cumulative 18 years, the coalition partners have another thing in common: hawkish anti-Palestinian views and policies. Middle East Eye examines five key ministers-designate in the incoming government and some of their remarks about Palestinians. Gadi Eisenkot, prime minister-designate Gadi Eisenkot at the inauguration of Israel's 26th parliament, at the Knesset in Jerusalem, 10 November 2026 (Ronen Zvulun/Reuters) Born in 1960 in Tiberias to Moroccan Jewish immigrants, Eisenkot grew up in Eilat, Israel's southernmost city, before rising through the ranks to hold a series of senior military command positions. In 2003, during the Second Intifada, he commanded Israeli forces in the occupied West Bank befor",
+      "originalDescription": "Israel’s new government: Five key ministers and their records on Palestine Submitted by Mera Aladam on Tue, 12/08/2026 - 10:07 Led by former army chief Gadi Eisenkot, Israel’s new coalition brings together political rivals united by their opposition to Benjamin Netanyahu - and their hawkish positions on Palestinians Gadi Eisenkot, leader of the Yashar party, participates in a session at the MUNI EXPO municipal conference, in Tel Aviv, Israel, 24 June 2026 (Nir Elias/Reuters) Off Israel is set to have a new government led by former army chief Gadi Eisenkot. The general-turned-politician succeeded in replacing Benjamin Netanyahu, Israel’s longest-serving prime minister, following tightly contested elections in October. Eisenkot, leader of the Yashar party, announced a rare emergency minority government, comprising 54 lawmakers in Israel’s 120-member parliament, the Knesset. He has vowed to expand his coalition to secure an absolute majority of at least 61 seats. For now, the government will rely on the support or abstentions of Palestinian-led parties to survive. The coalition brings together an unlikely alliance of political forces that would normally be opposed to one another. Beyond their shared determination to oust Netanyahu, who has served as prime minister for a cumulative 18 years, the coalition partners have another thing in common: hawkish anti-Palestinian views and policies. Middle East Eye examines five key ministers-designate in the incoming government and some of their remarks about Palestinians. Gadi Eisenkot, prime minister-designate Gadi Eisenkot at the inauguration of Israel's 26th parliament, at the Knesset in Jerusalem, 10 November 2026 (Ronen Zvulun/Reuters) Born in 1960 in Tiberias to Moroccan Jewish immigrants, Eisenkot grew up in Eilat, Israel's southernmost city, before rising through the ranks to hold a series of senior military command positions. In 2003, during the Second Intifada, he commanded Israeli forces in the occupied West Bank befor",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "en",
@@ -12417,409 +12820,6 @@
       "region": "",
       "publishedAt": "2026-12-07T21:14:02+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy"
-    },
-    {
-      "id": "c6a41d4d5e92c523",
-      "title": "Pangeran Turki bin Talal Resmikan Pasar Selasa Bersejarah di Abha Usai Revitalisasi",
-      "description": "Pangeran Turki bin Talal meresmikan Pasar Selasa bersejarah di Abha setelah revitalisasi oleh perusahaan pengembangan milik Dana Investasi Publik Arab Saudi.",
-      "originalTitle": "Pangeran Turki bin Talal Resmikan Pasar Selasa Bersejarah di Abha Usai Revitalisasi",
-      "originalDescription": "Pangeran Turki bin Talal meresmikan Pasar Selasa bersejarah di Abha setelah revitalisasi oleh perusahaan pengembangan milik Dana Investasi Publik Arab Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796677700638-zq766FoZ.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T21:11:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l0tvyp3ny"
-    },
-    {
-      "id": "3c9e88379a43b235",
-      "title": "Koalisi pimpinan Arab Saudi menyatakan telah mencegat rudal Houthi yang menargetkan Riyadh.",
-      "description": "Koalisi pimpinan Arab Saudi menyatakan telah mencegat rudal Houthi yang menargetkan Riyadh. Koalisi pimpinan Arab Saudi mengatakan pada akhir Senin bahwa mereka telah mencegat dan menghancurkan rudal balistik Houthi yang menargetkan Riyadh.",
-      "originalTitle": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
-      "originalDescription": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh The Saudi-led coalition said late on Monday that it had intercepted and destroyed a Houthi ballistic missile targeting Riyadh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T21:02:48+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh"
-    },
-    {
-      "id": "942e25913d53a3e6",
-      "title": "Kotak tiket bioskop Arab Saudi melampaui 1 miliar riyal untuk pertama kalinya sejak pembukaan kembali bioskop",
-      "description": "RIYADH — Pendapatan box office Arab Saudi melampaui 1 miliar riyal (SR) pada tahun 2026 untuk pertama kalinya sejak bioskop-bioskop dibuka kembali di Kerajaan pada tahun 2018, demikian diumumkan oleh Komisi Film. Pencapaian tonggak sejarah ini tercapai sekitar tiga minggu sebelum akhir tahun, menyusul performa box office yang kuat dengan lebih dari 500 film lokal, Arab, dan internasional yang diputar di seluruh Arab Saudi. Angka-angka tersebut mencerminkan selera penonton yang semakin beragam serta kehadiran penonton bioskop yang berkelanjutan di berbagai wilayah negara. CEO Komisi Film, Abdullah Al-Qahtani, mengatakan bahwa melampaui 1 miliar riyal dalam pendapatan box office tahunan semakin mengukuhkan posisi Arab Saudi sebagai pasar bioskop terkemuka di Timur Tengah dari segi pendapatan. Ia menambahkan bahwa pencapaian ini menunjukkan daya tarik yang semakin besar dari pasar teater Kerajaan bagi distributor dan studio film internasional. “Angka ini adalah hasil dari upaya bersama operator bioskop, distributor, dan pembuat film, dan di atas segalanya, penonton yang terus hadir untuk menonton film di bioskop,” kata Al-Qahtani. “Fokus kami di fase berikutnya adalah memperkuat kehadiran film-film Saudi di pasar ini dan memperluas peluang bagi para pembuat film.” Film “The Odyssey” menduduki puncak peringkat box office tahun ini, menjual lebih dari 1,25 juta tiket dan menghasilkan pendapatan sebesar 76 juta riyal. Film-film Saudi juga mempertahankan kehadiran yang kuat, menghasilkan lebih dari 100 juta riyal dalam pendapatan box office gabungan. Judul-judul lokal terkemuka termasuk “7 Dogs”, “Shabab El Bomb 3”, “Aks Seir”, dan “The Watchful Eyes”. Tonggak sejarah box office ini datang saat infrastruktur bioskop Arab Saudi mencapai skala terbesarnya sejak bioskop dibuka kembali, dengan 70 bioskop yang mengoperasikan 647 layar di 20 kota. Komisi Film terus bekerja sama dengan mitra industri untuk mengembangkan pasar teater dan memperkuat kehadiran film-film Saudi di lay",
-      "originalTitle": "Saudi box office surpasses SR1 billion for first time since reopening cinemas",
-      "originalDescription": "RIYADH — Saudi Arabia’s box office revenues surpassed SR1 billion in 2026 for the first time since cinemas reopened in the Kingdom in 2018, the Film Commission announced. The milestone was reached around three weeks before the end of the year, following a strong box office performance that saw more than 500 local, Arab, and international films screened across Saudi Arabia. The figures reflect the increasingly diverse tastes of moviegoers and sustained cinema attendance across the country’s regions. Film Commission CEO Abdullah Al-Qahtani said surpassing SR1 billion in annual box office revenues further cements Saudi Arabia’s position as the Middle East’s leading cinema market in terms of revenue. He added that the achievement demonstrates the growing appeal of the Kingdom’s theatrical market to international distributors and film studios. “This figure is the result of joint efforts by cinema operators, distributors and filmmakers, and above all, an audience that continues to turn out for cinema screenings,” Al-Qahtani said. “Our focus in the next phase is to strengthen the presence of Saudi films in this market and expand opportunities for the filmmakers.” “The Odyssey” topped the year’s box office rankings, selling more than 1.25 million tickets and generating SR76 million in revenue. Saudi films also maintained a strong presence, generating more than SR100 million in combined box office revenues. Leading local titles included “7 Dogs,” “Shabab El Bomb 3,” “Aks Seir,” and “The Watchful Eyes.” The box office milestone comes as Saudi Arabia’s cinema infrastructure reaches its largest scale since cinemas reopened, with 70 cinemas operating 647 screens across 20 cities. The Film Commission continues to work with industry partners to develop the theatrical market and strengthen the presence of Saudi films on cinema screens, in line with the National Culture Strategy under Saudi Vision 2030.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805852.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T20:44:00+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666800/saudi-arabia/saudi-box-office-surpasses-sr1-billion-for-first-time-since-reopening-cinemas"
-    },
-    {
-      "id": "944a2af5cda7dd7f",
-      "title": "Pertahanan Sipil Arab Saudi: Bahaya telah berlalu di Riyadh",
-      "description": "Pertahanan Sipil Arab Saudi: Bahaya telah berlalu di Riyadh\n\nPertahanan Sipil Arab Saudi menyatakan bahwa ancaman udara di atas ibu kota Arab Saudi, Riyadh, telah berlalu. Laporan lokal menyebutkan bahwa terdengar ledakan. Belum diketahui apakah ledakan tersebut disebabkan oleh upaya intersepsi atau hantaman langsung.",
-      "originalTitle": "Saudi Civil Defence: Danger passed in Riyadh",
-      "originalDescription": "Saudi Civil Defence: Danger passed in Riyadh Saudi Civil Defence said the aerial threat over the Saudi capital, Riyadh, had passed. Local reports said an explosion was heard. It remains unknown whether the explosion was due to interception or a direct hit.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T20:43:37+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defense-danger-passed-riyadh"
-    },
-    {
-      "id": "8394b341ce197148",
-      "title": "Khabib tegas pertahan maruah Islam",
-      "description": "LONDON: Bekas juara seni bela diri campuran (MMA), Khabib Nurmagomedov menegaskan beliau boleh memaafkan kritikan yang ditujukan kepadanya secara peribadi, namun tidak akan sesekali bertolak ansur terhadap penghinaan kepada Islam.",
-      "originalTitle": "Khabib tegas pertahan maruah Islam",
-      "originalDescription": "LONDON: Bekas juara seni bela diri campuran (MMA), Khabib Nurmagomedov menegaskan beliau boleh memaafkan kritikan yang ditujukan kepadanya secara peribadi, namun tidak akan sesekali bertolak ansur terhadap penghinaan kepada Islam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/poy712_BHfield_image_listing_featured_v2.var_1796647211.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T20:40:12+00:00",
-      "originalUrl": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1748943/khabib-tegas-pertahan-maruah-islam"
-    },
-    {
-      "id": "012f1a7d3d3bcf55",
-      "title": "Peningkatan Tata Kota dan Kualitas Hidup Jadi Prioritas Proyek Infrastruktur Riyadh",
-      "description": "Juru bicara Pusat Proyek Infrastruktur Riyadh menegaskan peningkatan tata kota dan kualitas hidup sebagai tujuan utama lembaga tersebut.",
-      "originalTitle": "Peningkatan Tata Kota dan Kualitas Hidup Jadi Prioritas Proyek Infrastruktur Riyadh",
-      "originalDescription": "Juru bicara Pusat Proyek Infrastruktur Riyadh menegaskan peningkatan tata kota dan kualitas hidup sebagai tujuan utama lembaga tersebut.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1796675732861-9DUH3No0.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T20:37:33+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/66isd9ycp"
-    },
-    {
-      "id": "8250ca8f2c315f26",
-      "title": "Sirine berbunyi di Riyadh",
-      "description": "Sirine berbunyi di Riyadh. Pertahanan Sipil Arab Saudi telah mengeluarkan peringatan terkait ancaman udara di ibu kota Arab Saudi, Riyadh.",
-      "originalTitle": "Sirens sound in Riyadh",
-      "originalDescription": "Sirens sound in Riyadh Saudi Civil Defence has issued an alert for an aerial threat in the Saudi capital, Riyadh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T20:33:52+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/sirens-sound-riyadh"
-    },
-    {
-      "id": "77c57df773d0466a",
-      "title": "BCG mempromosikan Arab Saudi sebagai alternatif dari Uni Emirat Arab dengan kenaikan gaji dan perekrutan baru: Laporan",
-      "description": "BCG mempromosikan Arab Saudi sebagai alternatif dari Uni Emirat Arab dengan kenaikan gaji dan perekrutan baru: Laporan\n\nDiajukan oleh staf MEE pada Senin, 12/07/2026 - 20:02\n\nKelompok konsultan mengaitkan “progresi karier” dengan relokasi ke Arab Saudi dari Dubai, serta mengurangi staf di UAE melalui pengurangan alami (attrition)\n\nFoto siaran pers ini menunjukkan Presiden UAE Sheikh Mohamed bin Zayed al-Nahyan, di sebelah kanan, bertemu dengan Pangeran Mahkota Arab Saudi Mohammed bin Salman di Qasr al-Rawdha di Abu Dhabi, pada 1 Desember 2024 (Abdulla al-Bedwawi/istana kepresidenan UAE/AFP)\n\nBoston Consulting Group (BCG) berusaha menarik staf dari Uni Emirat Arab (UAE) ke Arab Saudi dengan janji kenaikan gaji dan promosi, yang menegaskan bagaimana firma konsultan global ini bertaruh pada kerajaan tersebut meskipun adanya serangan terbaru oleh Houthi.\n\nBCG, salah satu firma konsultan strategi terbesar di dunia, secara spesifik mengaitkan “progresi karier” bagi staf di Dubai dengan relokasi ke Arab Saudi, serta mengurangi stafnya di Dubai melalui pengurangan alami (attrition).\n\nKetika staf meninggalkan Dubai, perusahaan tersebut merekrut pengganti di Riyadh, sebagaimana dilaporkan Financial Times pada Senin.\n\nLangkah ini bisa menjadi sinyal kepercayaan diri di Riyadh, bahkan ketika kelompok Houthi di Yaman menyerang kerajaan tersebut dengan rudal dan drone.\n\nSerangan Houthi telah menyebabkan pembatalan forum-forum bisnis dan membatasi perjalanan luar negeri.\n\nArab Saudi mulai memperketat aturan bagi perusahaan multinasional pada tahun 2024, mewajibkan mereka memiliki kantor pusat regional di kerajaan tersebut untuk dapat mengajukan penawaran pekerjaan pemerintah.\n\nMulai April 2027, firma konsultan tidak akan memenuhi syarat untuk mengajukan penawaran kontrak senilai $2,7 juta atau lebih kecuali mereka membuktikan bahwa 30 persen dari kontribusi mereka masuk ke ekonomi kerajaan.\n\nUpaya Arab Saudi untuk menarik perusahaan multinasional menempatkan Dubai dalam sorotan.\n\n",
-      "originalTitle": "BCG promotes Saudi Arabia as alternative to UAE with pay rises and new hiring: Report",
-      "originalDescription": "BCG promotes Saudi Arabia as alternative to UAE with pay rises and new hiring: Report Submitted by MEE staff on Mon, 12/07/2026 - 20:02 Consulting group linking 'career progression' to relocation in Saudi Arabia from Dubai, as well as reducing UAE staff through attrition This handout picture shows UAE President Sheikh Mohamed bin Zayed al-Nahyan, right, meeting with Saudi Crown Prince Mohammed bin Salman at Qasr al-Rawdha in Abu Dhabi, on 1 December 2024 (Abdulla al-Bedwawi/UAE presidential court/AFP) Off Boston Consulting Group (BCG) is trying to entice staff away from the United Arab Emirates (UAE) to Saudi Arabia with promises of pay rises and promotions, underscoring how the global consulting firm is betting on the kingdom despite recent Houthi attacks. BCG, one of the world’s largest strategy consultancies, is specifically linking “career progression” for staff in Dubai to relocation to Saudi Arabia, as well as reducing its Dubai staff through attrition. When staff leave Dubai, the company is hiring replacements in Riyadh, the Financial Times reported on Monday. The move could signal a show of confidence in Riyadh even as the Houthis in Yemen attack the kingdom with missiles and drones. The Houthi strikes have led to the cancellation of business forums and curbed foreign travel. Saudi Arabia began tightening rules for multinationals in 2024, requiring them to have a regional headquarters in the kingdom to bid on government work. Starting in April 2027, consulting firms will be ineligible to bid on contracts worth $2.7m or more unless they prove that 30 percent of their contributions go to the kingdom’s economy. Saudi Arabia’s push to attract multinationals puts Dubai in the crosshairs. Dubai's claim to fame is to be a free-wheeling business hub for the region. A key element of its success was serving as a hub for foreign workers, particularly from the West, whose companies have served other Gulf states. Saudi Arabia is trying to diversify its economy away from ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/MBS-MBZ-Meet-AFP_0.jpg.jpg?itok=TSimFJJn",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T20:33:46+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/bcg-promotes-saudi-arabia-alternative-uae-pay-rises-and-new-hiring-report"
-    },
-    {
-      "id": "45f6b1d2908e71d8",
-      "title": "UKMTO: Tangki LNG tertabrak 'proyektil tak dikenal' di Selat Hormuz",
-      "description": "UKMTO: Tangki LNG tertembak 'proyektil tak dikenal' di Selat Hormuz\n\nOperasi Perdagangan Maritim Inggris (UKMTO) menyatakan bahwa sebuah tangki LNG tertembak proyektil tak dikenal dan terbakar di dekat Oman saat melintasi Selat Hormuz. Tidak ada laporan korban jiwa atau kerusakan lingkungan, namun kebakaran yang melanda tangki gas tersebut belum sepenuhnya terkendali, menurut UKMTO.",
-      "originalTitle": "UKMTO: LNG tanker hit by 'unknown projectile' in Hormuz",
-      "originalDescription": "UKMTO: LNG tanker hit by 'unknown projectile' in Hormuz The United Kingdom Maritime Trade Operations (UKMTO) said that an LNG tanker had been hit by an unknown projectile and caught fire near Oman while transiting through the Strait of Hormuz. No casualties or environmental damage was reported, but the fire caught by the gas tanker had not been fully contained yet, according to the UKMTO.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T20:21:47+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz"
-    },
-    {
-      "id": "7c91d50037ae758b",
-      "title": "Polis gempur aktiviti maksiat, 591 GRO warga asing antara ditahan seluruh negara",
-      "description": "KUALA LUMPUR: Polis menahan 954 individu dalam operasi besar-besaran seluruh negara bagi membanteras kegiatan maksiat, pelacuran dan pusat hiburan haram.",
-      "originalTitle": "Polis gempur aktiviti maksiat, 591 GRO warga asing antara ditahan seluruh negara",
-      "originalDescription": "KUALA LUMPUR: Polis menahan 954 individu dalam operasi besar-besaran seluruh negara bagi membanteras kegiatan maksiat, pelacuran dan pusat hiburan haram.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/bhgrokba_BHfield_image_listing_featured_v2.var_1796645456.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T20:10:57+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1748890/polis-gempur-aktiviti-maksiat-591-gro-warga-asing-antara-ditahan"
-    },
-    {
-      "id": "7a993da07cead65a",
-      "title": "Attorney General meluncurkan Strategi pertama Public Prosecution untuk 2027 hingga 2030, menandai era baru keadilan pidana.",
-      "description": "RIYADH — Jaksa Agung dan Ketua Dewan Kejaksaan Publik, Dr. Khalid Al-Yousef, meluncurkan Strategi Kejaksaan Publik pertama untuk periode 2027-2030 dalam sebuah upacara yang diselenggarakan di Riyadh pada hari Senin dengan tema “Keadilan yang Berkembang, Membentuk Masa Depan”. Strategi ini membuka fase baru transformasi kelembagaan, yang bertujuan untuk memajukan sistem peradilan pidana, meningkatkan kualitas praktik kejaksaan, melindungi hak-hak, dan memperkuat supremasi hukum. Strategi ini berupaya memajukan sistem peradilan pidana, meningkatkan standar praktik kejaksaan, melindungi hak-hak, dan mengukuhkan supremasi hukum. Peluncurannya dibangun di atas dukungan yang murah hati dan perhatian yang tak tergoyahkan yang diberikan kepada sistem peradilan oleh Penjaga Dua Masjid Suci, Raja Salman, serta Pangeran Mahkota dan Perdana Menteri Mohammed bin Salman. Hal ini juga mencerminkan aspirasi kepemimpinan untuk sistem peradilan yang maju, yang ditandai oleh efisiensi dan efektivitas, serta selaras dengan tujuan Visi Saudi 2030. Di inti strategi ini terdapat visi tentang sistem peradilan pidana yang perintis, yang melindungi hak-hak, meningkatkan efisiensi dan kepercayaan, serta mencapai hasil yang dimaksud. Misi strategi ini berfokus pada penyediaan keadilan pidana yang tepat waktu dan andal melalui pelaksanaan fungsi kejaksaan secara independen dan profesional. Strategi ini juga menekankan perlindungan hak-hak, pengembangan kapabilitas, pemanfaatan teknologi modern, dan penguatan integrasi kelembagaan untuk menegakkan supremasi hukum dan memperkuat kepercayaan publik. Empat pilar utama menopang strategi ini: keadilan preventif yang tepat waktu, kesadaran akan hak-hak hukum dan pengalaman penerima manfaat, keunggulan kejaksaan, serta penyelidikan, penuntutan, dan penegakan hukum yang efektif. Bersama-sama, pilar-pilar ini membentuk kerangka kelembagaan terintegrasi untuk memajukan pekerjaan kejaksaan dan meningkatkan praktiknya. Terdiri dari enam dimensi, 12 tujuan s",
-      "originalTitle": "Attorney General launches Public Prosecution’s first Strategy for 2027 to 2030, ushering in new era of criminal justice",
-      "originalDescription": "RIYADH — Attorney General and Chairman of the Public Prosecution Council Dr. Khalid Al-Yousef launched Public Prosecution’s first-ever Strategy for 2027-2030 at a ceremony held under the theme “Evolving Justice, Shaping the Future” in Riyadh on Monday. The strategy ushers in a new phase of institutional transformation, aimed at advancing the criminal justice system, enhancing the quality of prosecutorial practices, safeguarding rights, and reinforcing the rule of law. The strategy seeks to advance the criminal justice system, raise the standards of prosecutorial practice, protect rights, and entrench the rule of law. Its launch builds on the generous support and unwavering attention extended to the judicial system by Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman. It also reflects the leadership's aspirations for an advanced judicial system distinguished by efficiency and effectiveness and aligned with the objectives of Saudi Vision 2030. At the heart of the strategy is a vision of a pioneering criminal justice system that safeguards rights, enhances efficiency and trust, and achieves its intended outcomes. Its mission focuses on delivering timely and reliable criminal justice through the independent and professional exercise of prosecutorial functions. It also emphasizes safeguarding rights, developing capabilities, leveraging modern technologies, and strengthening institutional integration to uphold the rule of law and reinforce public trust.Four key pillars underpin the strategy: timely preventive justice, legal rights awareness and beneficiary experience, prosecutorial excellence, and effective investigation, prosecution, and enforcement. Together, they form an integrated institutional framework for advancing prosecutorial work and improving its practices. Comprising six dimensions, 12 strategic objectives, 38 initiatives, and 46 performance indicators, the strategy seeks to uphold the integrity of prosecuto",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805839.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Haji dan Umrah",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:59:55+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666799/saudi-arabia/attorney-general-launches-public-prosecutions-first-strategy-for-2027-to-2030-ushering-in-new-era-of-criminal-justice"
-    },
-    {
-      "id": "0cf30f6a2ff3a144",
-      "title": "Ancaman bom dilaporkan dalam penerbangan Turkish Airlines di Lapangan Terbang Zagreb",
-      "description": "ZAGREB: Lapangan Terbang Antarabangsa Franjo Tudjman di Zagreb, Croatia ditutup sementara pada Isnin susulan laporan ancaman bom membabitkan sebuah pesawat Turkish Airlines yang berlepas dari Istanbul, lapor Xinhua.",
-      "originalTitle": "Ancaman bom dilaporkan dalam penerbangan Turkish Airlines di Lapangan Terbang Zagreb",
-      "originalDescription": "ZAGREB: Lapangan Terbang Antarabangsa Franjo Tudjman di Zagreb, Croatia ditutup sementara pada Isnin susulan laporan ancaman bom membabitkan sebuah pesawat Turkish Airlines yang berlepas dari Istanbul, lapor Xinhua.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BHBUMB_BHfield_image_listing_featured_v2.var_1796644719.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:58:40+00:00",
-      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1748835/ancaman-bom-dilaporkan-dalam-penerbangan-turkish-airlines-di-lapangan"
-    },
-    {
-      "id": "45b54bbdb0489805",
-      "title": "Otoritas Jeddah ungkap kronologi penyerangan petugas pengawas di Abhur Utara",
-      "description": "Otoritas Jeddah mengonfirmasi seorang petugas pengawas diserang saat menjalankan tugas di Abhur Utara pada Senin, terkait pelanggaran penimbunan dan penjualan tanah tanpa izin.",
-      "originalTitle": "Otoritas Jeddah ungkap kronologi penyerangan petugas pengawas di Abhur Utara",
-      "originalDescription": "Otoritas Jeddah mengonfirmasi seorang petugas pengawas diserang saat menjalankan tugas di Abhur Utara pada Senin, terkait pelanggaran penimbunan dan penjualan tanah tanpa izin.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796673277804-tY1L1JtC.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:55:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2owg7xnwh"
-    },
-    {
-      "id": "6547ae1700da9fae",
-      "title": "MIXUE Malaysia ukir nama dalam Malaysia Book of Records, 349 cawangan dapat sijil halal",
-      "description": "KUALA LUMPUR: MIXUE Malaysia terus mengukuhkan kedudukannya dalam industri makanan dan minuman apabila berjaya mencipta rekod dalam Malaysia Book of Records (MBOR) menerusi pengiktirafan ‘Most Halal-Certified Ice Cream Outlets’ dengan jumlah keseluruhan 349 cawangan yang memperoleh pensijilan halal setakat 2026.",
-      "originalTitle": "MIXUE Malaysia ukir nama dalam Malaysia Book of Records, 349 cawangan dapat sijil halal",
-      "originalDescription": "KUALA LUMPUR: MIXUE Malaysia terus mengukuhkan kedudukannya dalam industri makanan dan minuman apabila berjaya mencipta rekod dalam Malaysia Book of Records (MBOR) menerusi pengiktirafan ‘Most Halal-Certified Ice Cream Outlets’ dengan jumlah keseluruhan 349 cawangan yang memperoleh pensijilan halal setakat 2026.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/mixue7dis_BHfield_image_listing_featured_v2.var_1796644240.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:51:31+00:00",
-      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1748831/mixue-malaysia-ukir-nama-dalam-malaysia-book-records-349-cawangan"
-    },
-    {
-      "id": "d4982894fcdb2b10",
-      "title": "Mayat bayi perempuan baru lahir ditemukan dalam tandas surau di Selayang",
-      "description": "KUALA LUMPUR: Polis sedang menyiasat penemuan mayat seorang bayi perempuan yang baru dilahirkan dalam sebuah tandas surau di Selayang pada petang semalam.",
-      "originalTitle": "Mayat bayi perempuan baru lahir ditemukan dalam tandas surau di Selayang",
-      "originalDescription": "KUALA LUMPUR: Polis sedang menyiasat penemuan mayat seorang bayi perempuan yang baru dilahirkan dalam sebuah tandas surau di Selayang pada petang semalam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BHMANYA_BHfield_image_listing_featured_v2.var_1796644093.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:48:13+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1748829/mayat-bayi-perempuan-baru-lahir-ditemukan-dalam-tandas-surau-di-selayang"
-    },
-    {
-      "id": "045ab43a7488c504",
-      "title": "Cara Menghubungi Kementerian Haji dan Umrah, Ini Nomor untuk Jemaah Umrah",
-      "description": "Kementerian Haji dan Umrah Arab Saudi menyediakan saluran komunikasi bagi jemaah umrah untuk menjawab pertanyaan dan memberikan dukungan selama perjalanan ibadah.",
-      "originalTitle": "Cara Menghubungi Kementerian Haji dan Umrah, Ini Nomor untuk Jemaah Umrah",
-      "originalDescription": "Kementerian Haji dan Umrah Arab Saudi menyediakan saluran komunikasi bagi jemaah umrah untuk menjawab pertanyaan dan memberikan dukungan selama perjalanan ibadah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796671698917-aQoy869f.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T19:31:09+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/cgb9pryw4"
     }
   ]
 }
