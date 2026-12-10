@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-10T17:55:22.543632+00:00",
+  "lastUpdated": "2026-12-10T19:48:13.879723+00:00",
   "total": 500,
-  "newArticles": 231,
+  "newArticles": 227,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
+      "accepted": 1,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 14,
+      "filtered": 6,
       "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 4,
+      "filtered": 96,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 29,
-      "filtered": 21,
-      "filteredFootball": 9,
+      "accepted": 25,
+      "filtered": 25,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -161,7 +161,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x77e37ceff0b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7efce85a2300>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,269 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 167,
+    "translatedArticles": 171,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4213
+    "cacheEntries": 4267
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d9d64acb8fbca6fb",
+      "title": "Doa Muhammad Firdaus Hong selama 6 tahun ibu bapa peluk Islam akhirnya termakbul",
+      "description": "KUBANG PASU: Doa berterusan seorang remaja selama enam tahun supaya kedua-dua ibu bapanya mendapat hidayah akhirnya termakbul apabila pasangan berkenaan memeluk Islam pada 26 Mei 2024.",
+      "originalTitle": "Doa Muhammad Firdaus Hong selama 6 tahun ibu bapa peluk Islam akhirnya termakbul",
+      "originalDescription": "KUBANG PASU: Doa berterusan seorang remaja selama enam tahun supaya kedua-dua ibu bapanya mendapat hidayah akhirnya termakbul apabila pasangan berkenaan memeluk Islam pada 26 Mei 2024.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh10hong-o_BHfield_image_listing_featured_v2.var_1796902736.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-10T19:38:57+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1754047/doa-muhammad-firdaus-hong-selama-6-tahun-ibu-bapa-peluk-islam"
+    },
+    {
+      "id": "4a013884765ebb17",
+      "title": "Lima orang meninggal dunia akibat hujan deras dan cuaca dingin ekstrem di Gaza",
+      "description": "Lima orang tewas akibat hujan lebat dan cuaca dingin ekstrem di Gaza. Lima warga Palestina, termasuk seorang bayi, tewas dan 14 lainnya terluka pada hari Kamis akibat longsor yang dipicu oleh hujan lebat dan angin kencang di Gaza, menurut dinas pertahanan sipil di wilayah yang dilanda perang tersebut. Kementerian Kesehatan di Gaza mengumumkan kematian seorang bayi berusia 11 hari di sebuah rumah sakit di Khan Younis, Jalur Gaza selatan, setelah suhu tubuhnya turun akibat gelombang dingin yang parah. Dinas pertahanan sipil mengumumkan pencatatan \"dua insiden terpisah (...) akibat sistem tekanan rendah\" di Kota Gaza di bagian utara Jalur Gaza.",
+      "originalTitle": "Five people died due to heavy rains and severe cold in Gaza",
+      "originalDescription": "Five people died due to heavy rains and severe cold in Gaza Five Palestinians, including an infant, were killed and 14 others were injured on Thursday in landslides triggered by heavy rain and strong winds in Gaza, according to the civil defence in the war-torn territory. The Ministry of Health in Gaza announced the death of an 11-day-old infant in a hospital in Khan Younis, southern Gaza Strip, after his body temperature dropped due to the severe cold wave. The civil defence announced the recording of \"two separate incidents (...) due to the low-pressure system\" in Gaza City in the northern Palestinian Strip.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinians%20search%20for%20missing%20people%20beneath%20the%20rubble%20of%20a%20war-damaged%20residential%20building%20that%20collapsed%20amid%20heavy%20rain%2C%20according%20to%20Gaza%27s%20Civil%20Defence%2C%20in%20Gaza%20City%2C%2010%20December%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T19:14:25+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/five-people-died-due-heavy-rains-and-severe-cold-gaza"
+    },
+    {
+      "id": "4b89b2db73d966d0",
+      "title": "Pengadilan Afrika Selatan menguatkan 'Resolusi Gaza' Universitas Cape Town untuk memutus hubungan dengan tentara Israel",
+      "description": "Pengadilan Afrika Selatan memertahankan 'Resolusi Gaza' Universitas Cape Town untuk memutus hubungan dengan tentara Israel\n\nDiajukan oleh Azad Essa pada Kamis, 12/10/2026 - 14:12\n\nPutusan ini dipandang sebagai kasus bersejarah bagi para pendukung yang berupaya menurunkan hubungan institusional dengan Israel\n\nUniversitas Cape Town (Ashraf Hendricks/GroundUp)\n\nPengadilan Tinggi Western Cape telah memertahankan keputusan Universitas Cape Town (UCT) untuk membatasi hubungan penelitian dengan kelompok-kelompok yang terkait dengan militer Israel, dalam apa yang digambarkan sebagai putusan bersejarah bagi para pendukung yang berupaya menurunkan hubungan institusional dengan Israel.\n\nDalam putusannya pada hari Kamis, pengadilan juga memertahankan resolusi kedua yang telah menolak penyamaan antara kritik terhadap Israel dan Zionisme dengan antisemitisme berdasarkan definisi International Holocaust Remembrance Alliance (IHRA).\n\nPengadilan menyatakan bahwa resolusi-resolusi tersebut konsisten dengan Undang-Undang Pendidikan Tinggi dan Konstitusi, serta mematuhi \"prinsip legalitas\".\n\nKasus ini berasal dari tantangan yang diajukan oleh profesor UCT Adam Mendelsohn terhadap dua resolusi yang disahkan oleh Senat universitas—badan perwakilan untuk staf akademik UCT—pada April 2024 dan diadopsi oleh dewan universitas pada bulan Juni tahun itu.\n\nMendelsohn, direktur Kaplan Centre for Jewish Studies dan mantan kepala departemen studi sejarah UCT, berargumen bahwa dewan telah gagal mempertimbangkan risiko keuangan dan reputasi sebelum mengadopsi resolusi-resolusi tersebut.\n\nIa juga berargumen bahwa membatasi hubungan dengan kelompok penelitian yang terkait militer Israel akan membatasi kebebasan akademik.\n\nIa menantang perspektif dewan tentang definisi IHRA yang sering digunakan di Barat untuk melemahkan aktivisme pro-Palestina.\n\nPada hari Kamis, putusan mayoritas pengadilan menolak permohonan tersebut secara keseluruhan.\n\n'Resolusi Gaza'\n\nResolusi-resolusi universitas, yang umum diseb",
+      "originalTitle": "South African court upholds University of Cape Town's 'Gaza Resolutions' to cut ties with Israeli army",
+      "originalDescription": "South African court upholds University of Cape Town's 'Gaza Resolutions' to cut ties with Israeli army Submitted by Azad Essa on Thu, 12/10/2026 - 14:12 Judgment is viewed as a landmark case for advocates looking to downgrade institutional ties with Israel The University of Cape Town (Ashraf Hendricks/GroundUp) Off The Western Cape High Court has upheld the University of Cape Town’s (UCT) decision to restrict research ties with groups linked to the Israeli military, in what is being described as a landmark judgement for advocates looking to downgrade institutional ties with Israel . In its ruling on Thursday , the court also upheld a second resolution that had rejected the conflation of criticism of Israel and Zionism with antisemitism under the International Holocaust Remembrance Alliance's (IHRA) definition. The court said the resolutions were consistent with the Higher Education Act and the Constitution and that they complied with \"the principle of legality\". The case stemmed from a challenge by UCT professor Adam Mendelsohn to two resolutions passed by the university’s Senate - UCT's representative body for academic staff - in April 2024 and adopted by its council that June. Mendelsohn, the director of the Kaplan Centre for Jewish Studies and then head of UCT’s department of historical studies, argued that the council had failed to weigh the financial and reputational risks before adopting the resolutions. He also argued that restricting ties with Israeli military-linked research groups would limit academic freedom. He challenged the council's perspective on the IHRA definition frequently used in the West to undermine pro-Palestine activism. On Thursday, the court's majority judgment dismissed the application in its entirety. 'Gaza resolutions' The university's resolutions, commonly referred to as the \"Gaza Resolutions\", condemned the destruction of the education sector in Gaza and the murder of university staff. They also expressed their \"opposition to any atte",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/uct-ab.png.jpg?itok=eZPMplKH",
+      "category": "Palestina",
+      "tags": [
+        "Palestina",
+        "Dunia Muslim",
+        "Islamofobia dan Diskriminasi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T19:11:37+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/south-african-court-upholds-university-cape-town-resolutions-cut-ties-israeli-army"
+    },
+    {
+      "id": "edaba8bf514377fd",
+      "title": "Rumah Sakit Amad Gelar Acara 'Atsar' di Jalur Olahraga untuk Peringati Hari Disabilitas Internasional",
+      "description": "Rumah Sakit Amad mengadakan acara 'Atsar' di jalur olahraga kawasan Hittin, Riyadh, untuk memperingati Hari Disabilitas Internasional dengan melibatkan berbagai lembaga.",
+      "originalTitle": "Rumah Sakit Amad Gelar Acara 'Atsar' di Jalur Olahraga untuk Peringati Hari Disabilitas Internasional",
+      "originalDescription": "Rumah Sakit Amad mengadakan acara 'Atsar' di jalur olahraga kawasan Hittin, Riyadh, untuk memperingati Hari Disabilitas Internasional dengan melibatkan berbagai lembaga.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796929052849-mVtb5Pxf.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T18:58:34+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zb32v0wmt"
+    },
+    {
+      "id": "3b747d6049b16e67",
+      "title": "Majoriti waris 54 rakyat Malaysia hilang kemukakan permohonan secara individu - MASFIH",
+      "description": "KUALA LUMPUR: Majoriti waris kepada 54 rakyat Malaysia yang hilang dalam kejadian banjir dan tanah runtuh di Nepal menyuarakan hasrat untuk mengemukakan permohonan rasmi secara individu kepada Kedutaan Malaysia di Kathmandu, susulan keperluan tambahan yang dimaklumkan oleh Kementerian Luar (KLN).",
+      "originalTitle": "Majoriti waris 54 rakyat Malaysia hilang kemukakan permohonan secara individu - MASFIH",
+      "originalDescription": "KUALA LUMPUR: Majoriti waris kepada 54 rakyat Malaysia yang hilang dalam kejadian banjir dan tanah runtuh di Nepal menyuarakan hasrat untuk mengemukakan permohonan rasmi secara individu kepada Kedutaan Malaysia di Kathmandu, susulan keperluan tambahan yang dimaklumkan oleh Kementerian Luar (KLN).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH10MANIGANAI_BHfield_image_listing_featured_v2.var_1796900194.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-10T18:52:48+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1753947/majoriti-waris-54-rakyat-malaysia-hilang-kemukakan-permohonan-secara"
+    },
+    {
+      "id": "2c4245548e6cd7bd",
+      "title": "Janji investasi Saudi Arabia sebesar $1 triliun di AS bentrok dengan perang dan kekurangan likuiditas.",
+      "description": "Arab Saudi $1 triliun investasi AS bentrokan dengan perang dan krisis likuiditas Diserahkan oleh Sean Mathews pada Wed, 12 / 09 / 2026 - 21: 25 Yang terdekat Saudi Arabia telah datang ke pertemuan pengeluaran nya adalah pertahanan, tetapi bahkan dengan pembelian F-35, itu tertinggal di belakang Saudi Putra Muhammad bin Salman mendengarkan Presiden AS Donald Trump menyampaikan komentar di Kennedy Center di Washington, DC, pada 19 November 2025 (Win McNamee / Getty Gambar / AFP) Off Saudi Arabia berjanji untuk menginvestasikan $1 triliun dalam ekonomi AS sebelum Perang Iran-Israel mengalahkan perekonomian Teluk. Diplomat dan analis mengatakan Riyadh lebih mungkin kehabisan waktu pada masa Presiden Donald Trump di kantor daripada memenuhi janjinya. Melacak penawaran investasi Saudi Arabia yang berkembang pesat berapa banyak wilayah yang telah berubah sejak Trump mengunjungi kerajaan pada bulan Mei 2025 dan memuji \"menara bercahaya\" di Teluk. Dia kemudian menjadi tuan rumah Putra Mahkota Mohammed bin Salman untuk kunjungan negara yang berlebihan pada bulan November 2025. Sekarang, mahkota pangeran Saudi diharapkan untuk menyampaikan menghadiri Konferensi G-20 di Florida minggu depan, seorang diplomat di Teluk akrab dengan pertimbangan mengatakan Mata Timur Tengah. \"Trump dan Teluk sedang berjalan di atas air ketika Arab Saudi berjanji untuk berinvestasi $600bn di AS dan kemudian hampir dua kali lipat menjadi $1 triliun pada kunjungan Gedung Putih\", Kristian Coates Ulrichsen, seorang ahli Gulf di Rice University Baker Institute, mengatakan kepada MeE. \"Hari-hari itu berakhir\". Menanggapi serangan AS-Israel terhadap Iran pada bulan Februari 2026, Republik Islam menghantam daerah Teluk dengan rudal dan serangan pesawat tak berawak. Arab Saudi mengalami masa-masa awal perang Amerika-Israel terhadap Iran lebih baik daripada tetangga Teluk yang lebih kecil, namun kembali berperang dengan Houthis di Yaman telah melihat serangan tanpa henti di ibukota Saudi dan infrastruktur en",
+      "originalTitle": "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch",
+      "originalDescription": "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch Submitted by Sean Mathews on Wed, 12/09/2026 - 21:25 The closest Saudi Arabia has come to meeting its spending pledge is in defence, but even with F-35 purchase, it lags behind Saudi Crown Prince Mohammed bin Salman listens to US President Donald Trump deliver remarks at the Kennedy Center in Washington, DC, on 19 November 2025 (Win McNamee/Getty Images/AFP) Off Saudi Arabia pledged to invest $1 trillion in the US economy before the US-Israeli war on Iran upended the Gulf region's economy. Diplomats and analysts say Riyadh is more likely to run out the clock on President Donald Trump's time in office than meet its pledge. Tracking Saudi Arabia’s whopping investment offer underscores how much the region has changed since Trump visited the kingdom in May 2025 and praised the Gulf's “gleaming towers”. He then hosted Crown Prince Mohammed bin Salman for an extravagant state visit in November 2025. Now, the Saudi crown prince is expected to pass on attending the G-20 Summit in Florida next week, a diplomat in the Gulf familiar with the deliberations told Middle East Eye. “Trump and the Gulf were walking on water when Saudi Arabia pledged to invest $600bn in the US and then nearly doubled it to $1 trillion at the White House visit,” Kristian Coates Ulrichsen, a Gulf expert at Rice University’s Baker Institute, told MEE. “Those days are over.” In response to the US-Israeli attack on Iran in February 2026, the Islamic Republic pummelled Gulf states with missile and drone strikes. Saudi Arabia weathered the early days of the US-Israeli war on Iran better than its smaller Gulf neighbours, but a return to war with the Houthis in Yemen has seen relentless attacks on the Saudi capital and energy infrastructure. Riyadh's civilian airport has been targeted at least 20 times with at least 17 people killed. In the last month alone, the Houthis have bombed four landmark skyscrapers in Riyadh, includ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/MBS-investment-US-Nov-2025-AFP_5.jpg.jpg?itok=vEnjHpE2",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T18:42:17+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/saudi-arabia-1-trillion-us-investment-pledge-clashes-with-war-liquidity-crunch"
+    },
+    {
+      "id": "5c870e5e647750ef",
+      "title": "Analis: Dukungan Senat AS untuk Kesepakatan Nuklir Cerminkan Keberhasilan Diplomasi Saudi",
+      "description": "Analis Faisal Al-Shamri menyebut dukungan Senat AS terhadap kerja sama nuklir sipil dengan Arab Saudi menunjukkan keberhasilan diplomasi Riyadh.",
+      "originalTitle": "Analis: Dukungan Senat AS untuk Kesepakatan Nuklir Cerminkan Keberhasilan Diplomasi Saudi",
+      "originalDescription": "Analis Faisal Al-Shamri menyebut dukungan Senat AS terhadap kerja sama nuklir sipil dengan Arab Saudi menunjukkan keberhasilan diplomasi Riyadh.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796927655970-niL7PIUQ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T18:39:43+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jickpzfcp"
+    },
+    {
+      "id": "7c7df2aaa5fae48f",
+      "title": "Arabia Saudi meluncurkan subsidi bahan bakar senilai 150 juta dolar AS untuk meningkatkan kinerja pembangkit listrik di Yaman",
+      "description": "RIYADH — Arab Saudi dan Yaman telah menandatangani perjanjian untuk hibah senilai 150 juta dolar AS berupa produk turunan minyak bumi guna mendukung operasional pembangkit listrik di seluruh Yaman. Upacara penandatanganan tersebut dihadiri oleh Menteri Listrik dan Energi Yaman, Insinyur Adnan Al-Kaf, Menteri Minyak dan Mineral, Dr. Mohammed Bamaqa, Wakil Pengawas Umum Program Pembangunan dan Rekonstruksi Arab Saudi untuk Yaman (SDRPY), Insinyur Hassan Al-Attas, serta Manajer Umum Eksekutif PetroMasila, Mohammed bin Sumait, di Riyadh pada hari Kamis. Hibah ini diberikan oleh Arab Saudi melalui SDRPY kepada Kementerian Listrik dan Energi Yaman. Dukungan bahan bakar, yang terdiri dari diesel dan mazut, akan memasok lebih dari 70 pembangkit listrik di berbagai provinsi Yaman, membantu menstabilkan layanan listrik dan memastikan kelangsungan operasinya. Dukungan ini juga akan menopang sektor-sektor vital dan layanan publik yang bergantung pada listrik, memperkuat peran lembaga-lembaga nasional dan perusahaan-perusahaan Yaman, serta membantu mempertahankan operasional PetroMasila yang dimiliki negara sambil meningkatkan kinerja dan kapabilitas operasionalnya, sehingga berkontribusi pada upaya pembangunan komprehensif di Yaman. Hibah ini merupakan kelanjutan dari upaya Arab Saudi untuk mendukung rakyat Yaman dan meringankan penderitaan kemanusiaan mereka. Hibah ini juga diharapkan dapat membantu merangsang aktivitas komersial, menciptakan lapangan kerja, dan mendukung pemulihan ekonomi di Yaman. Dukungan ini diberikan di bawah kerangka tata kelola komprehensif untuk memastikan bahwa bantuan tersebut sampai kepada penerima manfaat yang dituju. Sebuah komite tertinggi yang berafiliasi dengan perdana menteri Yaman terdiri dari beberapa entitas Yaman yang ditugaskan untuk mengawasi dan memantau distribusi produk turunan minyak bumi ke pembangkit listrik sesuai dengan kebutuhan spesifik mereka di seluruh provinsi negara tersebut. Sejak 2018, Arab Saudi telah memberikan dukungan",
+      "originalTitle": "Saudi Arabia rolls out $150 million fuel grant to boost Yemen's power plants",
+      "originalDescription": "RIYADH — Saudi Arabia and Yemen have signed an agreement for a $150 million grant of petroleum derivatives to support the operation of power generation plants across Yemen.The signing ceremony was attended by Yemen’s Minister of Electricity and Energy Eng. Adnan Al-Kaf, Minister of Oil and Minerals Dr. Mohammed Bamaqa, Assistant Supervisor General of the Saudi Development and Reconstruction Program for Yemen (SDRPY) Eng. Hassan Al-Attas, and Executive General Manager of PetroMasila Mohammed bin Sumait in Riyadh on Thursday. The grant is provided by Saudi Arabia through the SDRPY to the Yemeni Ministry of Electricity and Energy.The fuel support, comprising diesel and mazut, will supply more than 70 power generation plants across Yemeni governorates, helping stabilize electricity services and ensure their continued operation. It will also support vital sectors and public services that rely on electricity, strengthen the role of Yemeni national institutions and companies, and help sustain the operations of state-owned PetroMasila while improving its performance and operational capabilities, contributing to comprehensivedevelopment efforts in Yemen.The grant builds on Saudi Arabia’s efforts to support the Yemeni people and alleviate their humanitarian suffering. It is also expected to help stimulate commercial activity, create jobs, and support economic recovery in Yemen.The support is being provided under a comprehensivegovernance framework to ensure that it reaches the intended beneficiaries. A supreme committee affiliated with the Yemeni prime minister comprises several Yemeni entities tasked with overseeing and monitoring the distribution of petroleum derivatives to power plants according to their specific needs across the country’s governorates. Since 2018, Saudi Arabia has provided petroleum derivatives support to Yemen through SDRPY under six grants. The first, worth $180 million, was provided in 2018, followed by a $422 million grant in 2021 and a $200 million g",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807602.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T18:26:06+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666884/saudi-arabia/saudi-arabia-rolls-out-150-million-fuel-grant-to-boost-yemens-power-plants"
+    },
+    {
+      "id": "c2cfabc4a1887d4c",
+      "title": "Para pejabat Gaza menyatakan bahwa tembakan Israel menewaskan dua orang, termasuk seorang anak berusia tiga tahun.",
+      "description": "Para pejabat Gaza menyatakan tembakan Israel menewaskan dua orang, termasuk seorang anak berusia tiga tahun. Tembakan Israel menewaskan seorang anak berusia tiga tahun dan seorang petugas anti-narkoba dalam dua insiden terpisah di Gaza pada Kamis, menurut petugas tanggap darurat, sebuah rumah sakit, dan sebuah kementerian pemerintah, sebagaimana disampaikan kepada AFP. Mahmoud Bassal, juru bicara lembaga pertahanan sipil Gaza, mengatakan kepada AFP bahwa anak tersebut tewas akibat tembakan Israel di kota Beit Lahia di bagian utara Gaza. Rumah sakit Shifa yang berdekatan di Kota Gaza mengonfirmasi kematian tersebut dalam sebuah pernyataan, menambahkan bahwa anak tersebut berusia tiga tahun.",
+      "originalTitle": "Gaza officials say Israeli fire kills two people, including three-year-old",
+      "originalDescription": "Gaza officials say Israeli fire kills two people, including three-year-old Israeli fire killed a three-year-old child and an anti-drug officer in separate incidents in Gaza on Thursday, first responders, a hospital and a government ministry told AFP. Mahmoud Bassal, spokesman for Gaza's civil defence agency, told the agency that the child was killed by Israeli gunfire in the north Gaza city of Beit Lahia. Nearby Shifa hospital in Gaza City confirmed the death in a statement, adding the child was aged three.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Palestinians%20search%20for%20missing%20people%20beneath%20the%20rubble%20of%20a%20war-damaged%20residential%20building%20that%20collapsed%20amid%20heavy%20rain%2C%20according%20to%20Gaza%27s%20Civil%20Defence%2C%20in%20Gaza%20City%2C%2010%20December%202026%20%28Reuters%29.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-10T18:05:07+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-officials-say-israeli-fire-kills-two-people-including-3-year-old"
+    },
+    {
+      "id": "cacfb8e9298a8254",
+      "title": "Pusat Kedokteran Virtual untuk Kesehatan Lapas Dibuka di Riyadh",
+      "description": "Kementerian Dalam Negeri Arab Saudi meresmikan Pusat Kedokteran Virtual di Riyadh guna memperluas akses layanan kesehatan spesialis bagi narapidana.",
+      "originalTitle": "Pusat Kedokteran Virtual untuk Kesehatan Lapas Dibuka di Riyadh",
+      "originalDescription": "Kementerian Dalam Negeri Arab Saudi meresmikan Pusat Kedokteran Virtual di Riyadh guna memperluas akses layanan kesehatan spesialis bagi narapidana.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796925339565-1_V5mnho.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T17:55:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/cs2dror8f"
+    },
     {
       "id": "8cf5508df6a6144c",
       "title": "Ketua Majelis Syura: Perdamaian Abadi Tak Mungkin Tanpa Negara Palestina Merdeka",
@@ -491,7 +744,7 @@
     {
       "id": "5a81b80df37f99aa",
       "title": "'Kami akan memukuli Anda': Dissiden perempuan Mesir menghadapi pelecehan terus‑menerus dalam pengasingan",
-      "description": "‘Kami akan memukuli Anda’: Dissiden perempuan Mesir menghadapi pelecehan terus‑menerus dalam pengasingan  \n\nDikirim oleh Alex MacDonald pada Kam, 12/10/2026 – 10:42  \n\nSeorang dissiden Mesir yang melarikan diri ke Inggris menceritakan kepada MEE tentang kekerasan yang dilakukan terhadap keluarganya di rumah.  \n\nPerempuan Mesir yang memprotes pembunuhan Shaima al‑Sabbagh pada Januari 2015 (AFP)  \n\nDi luar, dissiden perempuan Mesir yang tinggal di luar negeri mengalami pelecehan “berbasis gender” oleh pihak berwenang sementara kerabat mereka menjadi target di dalam negeri, menurut sebuah laporan baru. Yayasan Dukungan Hukum dan Demokrasi (Law and Democracy Support Foundation – LDSF) yang berbasis di Berlin telah mendokumentasikan setidaknya 100 insiden yang menargetkan dissiden perempuan, termasuk serangan fisik, pengawasan dan pelacakan, ancaman, pembekuan aset, serta penolakan layanan konsuler.  \n\nSejak kudeta 2013 yang membawa Abdel Fattah el‑Sisi ke tampuk kekuasaan, Presiden Mesir tersebut telah mengawasi penindasan yang menempatkan puluhan ribu kritikus dan aktivis di penjara dan memaksa banyak lainnya mengungsi, termasuk ke Eropa.  \n\nLaporan LDSF yang berjudul *Exile Does Not End Violence: Gendered Dimensions of Transnational Repression Against Egyptian Women* merinci pengalaman 13 perempuan Mesir dan satu orang non‑biner dalam pengasingan, serta 11 perempuan di dalam Mesir yang menjadi target karena hubungan mereka dengan kerabat di luar negeri. Salah satu yang didokumentasikan adalah Mona el‑Shazly, seorang kritikus Sisi yang kini berdomisili di Inggris.  \n\n**Keluarga yang menjadi target dan menghilang**  \n\nPada 19 Mei, sebuah pasukan keamanan menggerebek rumah keluarganya di Alexandria, menyerang ibunya yang sudah lanjut usia dan menangkap saudara laki‑lakinya, Hassan dan Eid el‑Shazly, yang kemudian menghilang secara paksa selama lima hari sebelum dimasukkan ke dalam sebuah kasus kriminal. Sepupu mereka, Saber Mohamed Eid Hassan el‑Shazly, juga ditangkap da",
+      "description": "\"Kami akan mencambuk Anda\": Para pembangkang Mesir menghadapi gangguan konstan dalam pengasingan Dipersembahkan oleh Alex MacDonald pada Thu, 12 / 10 / 2026 - 10: 42 Salah satu pembangkang Mesir, yang melarikan diri ke Inggris, memberitahu MEE tentang kekerasan yang ditimbulkan pada keluarganya di rumah Mesir perempuan memprotes pembunuhan Shaima al- Sabbagh pada Januari 2015 (AFP) perempuan para pembangkang Mesir yang tinggal di luar negeri mengalami pelecehan \"genored\" oleh pihak berwenang sementara kerabat mereka ditargetkan di rumah, menurut laporan baru. Berlin- berbasis Hukum dan Yayasan Dukungan Demokrasi (LDSF) telah mendokumentasikan setidaknya 100 insiden yang menargetkan para pembangkang wanita termasuk penyerangan fisik, pengawasan dan pelacakan, ancaman, pembekuan aset dan penolakan layanan konsuler. Sejak kudeta 2013 yang membawanya ke kekuasaan, Presiden Mesir Abdel Fattah el- Siri telah mengawasi sebuah aksi yang telah menempatkan puluhan ribu kritikus dan aktivis di penjara dan memaksa lebih banyak lagi ke pengasingan, termasuk di Eropa. Laporan LDSF, berjudul Exile Does Not End Violence: Dimensions Gendered of Transnational Repression Against Egypt Women, rincian tentang 13 wanita Mesir dan satu orang yang tidak biner dalam pengasingan, serta 11 wanita di dalam Mesir yang menjadi target karena hubungan mereka dengan kerabat di luar negeri. Salah satu dokumen itu adalah Mona El- Shazly, seorang kritikus Siri sekarang berbasis di Inggris. Keluarga ditargetkan dan menghilang pada 19 Mei, pasukan keamanan menyerbu rumah keluarganya di Alexandria, menyerang ibunya yang tua dan menangkap saudara-saudaranya Hassan dan Eid el- Shazly, secara paksa menghilang mereka selama lima hari sebelum menambahkan mereka ke kasus kriminal. Sepupu mereka Saber Mohamed Eid Hassan El- Shazly juga ditangkap dan tetap secara paksa menghilang. 'Di luar teror yang saya rasakan untuk keluarga saya, saya sekarang hidup dalam ketakutan akan keselamatan saya sendiri dan anak-anak",
       "originalTitle": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile",
       "originalDescription": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile Submitted by Alex MacDonald on Thu, 12/10/2026 - 10:42 One Egyptian dissident, who fled to the UK, tells MEE about the violence inflicted on her family at home Egyptian women protesting the killing of Shaima al-Sabbagh in January 2015 (AFP) Off Egyptian women dissidents living abroad are being subjected to \"gendered\" harassment by the authorities while their relatives are targeted at home, according to a new report. The Berlin-based Law and Democracy Support Foundation (LDSF) has documented at least 100 incidents targeting female dissidents including physical assault, surveillance and tracking, threats, freezing of assets and denial of consular services. Since the 2013 coup that brought him to power, Egyptian President Abdel Fattah el-Sisi has overseen a crackdown that has put tens of thousands of critics and activists in jail and forced many more into exile, including in Europe. The LDSF report, titled Exile Does Not End Violence: Gendered Dimensions of Transnational Repression Against Egyptian Women, details the experiences of 13 Egyptian women and one non-binary person in exile, as well as 11 women inside Egypt who were targeted because of their ties to relatives abroad. One of those documented is Mona el-Shazly, a Sisi critic now based in the UK . Families targeted and disappeared On 19 May, a security force raided her family home in Alexandria, assaulted her elderly mother and arrested her brothers Hassan and Eid el-Shazly, forcibly disappearing them for five days before adding them to a criminal case. Their cousin Saber Mohamed Eid Hassan el-Shazly was also arrested and remains forcibly disappeared. 'Beyond the terror I feel for [my family], I am now living in fear for my own safety and that of my children here in the UK' - Mona el-Shazly, Egyptian dissident Mona also received voice and text messages from accounts bearing the logo of Egypt’s Ministry of Interior containing death th",
       "translated": true,
@@ -12567,257 +12820,6 @@
       "region": "",
       "publishedAt": "2026-12-08T10:34:28+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8788944/satgas-prr-targetkan-warga-terdampak-bencana-sumatera-jalani-natal-dengan-lancar"
-    },
-    {
-      "id": "ec4ae77e0dffe9cc",
-      "title": "Lebih dari 92 Ribu Warga Saudi Terima Layanan Kesehatan Rumah pada 2026",
-      "description": "Jaringan layanan kesehatan Arab Saudi memberikan perawatan kesehatan rumah kepada lebih dari 92 ribu penerima manfaat sepanjang 2026 melalui 21 layanan berbeda.",
-      "originalTitle": "Lebih dari 92 Ribu Warga Saudi Terima Layanan Kesehatan Rumah pada 2026",
-      "originalDescription": "Jaringan layanan kesehatan Arab Saudi memberikan perawatan kesehatan rumah kepada lebih dari 92 ribu penerima manfaat sepanjang 2026 melalui 21 layanan berbeda.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796727504203-WLs0bUGE.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T10:34:11+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/dx9duj05g"
-    },
-    {
-      "id": "ebcce616ee4887b4",
-      "title": "Guru di Kemenag Banjarnegara kuasai AI tanpa tinggalkan adat ketimuran",
-      "description": "ANTARA - Kantor Kementerian Agama Kabupaten Banjarnegara, Jawa Tengah, mendorong para guru madrasah memanfaatkan ...",
-      "originalTitle": "Guru di Kemenag Banjarnegara kuasai AI tanpa tinggalkan adat ketimuran",
-      "originalDescription": "ANTARA - Kantor Kementerian Agama Kabupaten Banjarnegara, Jawa Tengah, mendorong para guru madrasah memanfaatkan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/GURU-DI-KEMENAG-BANJARNEGARA-KUASAI-AI-TANPA-TINGGALKAN-ADAT-KETIMURAN.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Pendidikan Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T10:30:43+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5907107/guru-di-kemenag-banjarnegara-kuasai-ai-tanpa-tinggalkan-adat-ketimuran"
-    },
-    {
-      "id": "a3b7b68aad890def",
-      "title": "Kemenhub kawal asuransi pelaut RI yang wafat saat bertugas di Afsel",
-      "description": "Kementerian Perhubungan (Kemenhub) memfasilitasi penyerahan asuransi kepada ahli waris pelaut Indonesia almarhum Hodik, ...",
-      "originalTitle": "Kemenhub kawal asuransi pelaut RI yang wafat saat bertugas di Afsel",
-      "originalDescription": "Kementerian Perhubungan (Kemenhub) memfasilitasi penyerahan asuransi kepada ahli waris pelaut Indonesia almarhum Hodik, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/D97D6387-587B-40AF-B772-69F5945FCE1D.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T10:26:46+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907167/kemenhub-kawal-asuransi-pelaut-ri-yang-wafat-saat-bertugas-di-afsel"
-    },
-    {
-      "id": "0592d52d5f80666f",
-      "title": "Wanita Palestina tewas setelah dinding yang diterjang badai runtuh menimpa tenda-tenda di Gaza",
-      "description": "Seorang wanita Palestina tewas setelah dinding yang diterjang badai runtuh menimpa tenda di Gaza\n\nDiajukan oleh Mera Aladam pada Selasa, 12/08/2026 - 08:15\n\nPetugas penyelamat mengatakan empat orang lainnya terluka dalam insiden runtuhnya dinding tersebut saat badai musim dingin yang parah menghantam Jalur Gaza yang dikepung, membanjiri kamp-kamp pengungsian dan memaparkan ribuan orang pada bahaya lebih lanjut.\n\nSeorang wanita Palestina duduk di antara reruntuhan bangunan yang dihancurkan oleh Israel, di tengah kondisi musim dingin yang keras di Kota Gaza, 7 Desember 2026 (Dawoud Abu Alkas/Reuters)\n\nSeorang wanita Palestina tewas setelah sebuah dinding runtuh menimpa tenda-tenda yang menaungi orang-orang yang mengungsi di Gaza selama badai musim dingin yang parah pada hari Senin.\n\nPertahanan Sipil Palestina, sebuah lembaga pencarian dan penyelamatan, mengatakan setidaknya empat orang lainnya terluka setelah dinding runtuh di bagian timur Kota Gaza.\n\nBadai musim dingin yang parah telah menghantam Jalur Gaza dalam beberapa hari terakhir, membawa hujan deras dan angin kencang yang membanjiri kamp-kamp pengungsian di seluruh wilayah tersebut.\n\nLebih dari 103.000 tenda di seluruh Gaza telah rusak atau terendam banjir, sementara ribuan rumah yang sudah rusak sebelumnya telah dibanjiri air dan layanan di rumah sakit lapangan serta klinik terganggu, menurut laporan kantor berita Palestina Wafa.\n\nSekitar 2.000 rumah dan struktur yang rusak akibat serangan Israel berisiko runtuh di seluruh Gaza.\n\nBanjir telah memperburuk situasi kemanusiaan yang sudah sangat parah di kamp-kamp pengungsian akibat pengepungan Israel.\n\nDengan otoritas Israel terus memblokir masuknya pasokan tempat penampungan yang menyelamatkan nyawa ke Gaza, Badan PBB untuk Pengungsi Palestina (Unrwa) mengatakan pada akhir November bahwa diperkirakan 94 persen populasi sudah membutuhkan bantuan tempat penampungan dan bantuan non-makanan.\n\n“Anak-anak di sini menggigil karena dingin yang ekstrem.”\n\nFotografer jur",
-      "originalTitle": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza",
-      "originalDescription": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza Submitted by Mera Aladam on Tue, 12/08/2026 - 08:15 Rescuers say four others injured in the collapse as severe winter storms batter the besieged Strip, flooding displacement camps and exposing thousands to further danger A Palestinian woman sits amid the rubble of a building destroyed by Israel, amid harsh winter conditions in Gaza City, 7 December 2026 (Dawoud Abu Alkas/Reuters) Off A Palestinian woman has been killed after a wall collapsed on to tents sheltering displaced people in Gaza during severe winter storms on Monday. The Palestinian Civil Defence, a search and rescue agency, said at least four others were injured following the wall collapse in eastern Gaza City. Severe winter storms have battered the Gaza Strip in recent days, bringing torrential rain and strong winds that have flooded displacement camps across the territory. More than 103,000 tents across Gaza have been damaged or flooded, while thousands of already damaged homes have been inundated with flood water and care at field hospitals and clinics disrupted, the Palestinian news agency Wafa reported. Around 2,000 homes and structures damaged by Israeli attacks are at risk of collapse across Gaza. The floods have worsened an already dire humanitarian situation across displacement camps caused by Israel’s siege. With Israeli authorities continuing to block the entry of life-saving shelter supplies into Gaza, the United Nations Relief and Works Agency for Palestine Refugees (Unrwa) said in late November that an estimated 94 percent of the population already needed shelter and non-food assistance. “The children here are shivering from the extreme cold.” Palestinian photojournalist Ahmed Kaheel shared a video of displaced children shivering in freezing conditions while their parents struggle against severe storms and the risk of heavy rains flooding their makeshift tents. Kaheel called on international mediators and organisations to ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-displaced-rubble-gaza-storms-winter-7-december-2026-reuters.jpg.jpg?itok=pSFZaIGN",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T10:24:04+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/wall-collapses-gaza-tents-amid-heavy-storms-killing-palestinian-woman"
-    },
-    {
-      "id": "5be719c8fb6222d0",
-      "title": "Amran dan Sugiono Bakal Sampaikan Kesiapan Jadi Wapres Jumat Pagi di MPR",
-      "description": "Anggota MPR Sarifuddin Sudding mengatakan cawapres Andi Amran Sulaiman dan Sugiono akan hadir dalam sidang paripurna untuk menyampaikan kesiapan.",
-      "originalTitle": "Amran dan Sugiono Bakal Sampaikan Kesiapan Jadi Wapres Jumat Pagi di MPR",
-      "originalDescription": "Anggota MPR Sarifuddin Sudding mengatakan cawapres Andi Amran Sulaiman dan Sugiono akan hadir dalam sidang paripurna untuk menyampaikan kesiapan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/mpr-tetapkan-amran-dan-sugiono-sebagai-cawapres-tanpa-visi-misi-1796206227573_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T10:13:40+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8788899/amran-dan-sugiono-bakal-sampaikan-kesiapan-jadi-wapres-jumat-pagi-di-mpr"
-    },
-    {
-      "id": "138f489f4bee5d20",
-      "title": "ABG di Kalideres Diperkosa Ayah Tiri Berkali-kali Usai Ibunda Meninggal",
-      "description": "Remaja wanita di Jakbar diperkosa ayah tirinya berkali-kali. Ibu korban diketahui telah meninggal dunia sejak 2023 karena sakit.",
-      "originalTitle": "ABG di Kalideres Diperkosa Ayah Tiri Berkali-kali Usai Ibunda Meninggal",
-      "originalDescription": "Remaja wanita di Jakbar diperkosa ayah tirinya berkali-kali. Ibu korban diketahui telah meninggal dunia sejak 2023 karena sakit.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/c3ad05bf-33ea-42ee-a74b-4d5dc3786f54_169.jpg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T10:01:46+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8788875/abg-di-kalideres-diperkosa-ayah-tiri-berkali-kali-usai-ibunda-meninggal"
-    },
-    {
-      "id": "7c587459cecc8b34",
-      "title": "Kementerian Pertahanan Umumkan Lulusan Kelima Pengoperasian Sistem Rudal THAAD",
-      "description": "Kementerian Pertahanan mengumumkan Angkatan Pertahanan Udara Arab Saudi telah meluluskan angkatan kelima yang terlatih mengoperasikan sistem pertahanan rudal THAAD.",
-      "originalTitle": "Kementerian Pertahanan Umumkan Lulusan Kelima Pengoperasian Sistem Rudal THAAD",
-      "originalDescription": "Kementerian Pertahanan mengumumkan Angkatan Pertahanan Udara Arab Saudi telah meluluskan angkatan kelima yang terlatih mengoperasikan sistem pertahanan rudal THAAD.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796719631706-qAz72tSd.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T09:51:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/90df61xzw"
-    },
-    {
-      "id": "4951f39441443a6a",
-      "title": "Kompleks Raja Fahd di Madinah Terima Hampir 250 Ribu Pengunjung pada November",
-      "description": "Kompleks Raja Fahd untuk Pencetakan Al-Qur'an di Madinah menerima hampir 250 ribu pengunjung selama November 2026, menegaskan posisinya di dunia Islam.",
-      "originalTitle": "Kompleks Raja Fahd di Madinah Terima Hampir 250 Ribu Pengunjung pada November",
-      "originalDescription": "Kompleks Raja Fahd untuk Pencetakan Al-Qur'an di Madinah menerima hampir 250 ribu pengunjung selama November 2026, menegaskan posisinya di dunia Islam.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796723134100-Z0vFCJTd.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T09:51:10+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1kix9v0p7"
-    },
-    {
-      "id": "6a7cfb44744f6f9f",
-      "title": "195 Jemaah di Cirebon Gagal Umrah Usai Uang Rp 6 M Ditilap Bos Travel",
-      "description": "Sebanyak 195 calon jemaah umrah gagal berangkat ke Tanah Suci setelah uang pembayaran perjalanan lebih dari Rp6 miliar diduga disalahgunakan pengelola travel.",
-      "originalTitle": "195 Jemaah di Cirebon Gagal Umrah Usai Uang Rp 6 M Ditilap Bos Travel",
-      "originalDescription": "Sebanyak 195 calon jemaah umrah gagal berangkat ke Tanah Suci setelah uang pembayaran perjalanan lebih dari Rp6 miliar diduga disalahgunakan pengelola travel.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/kasus-penipuan-umrah-di-cirebon-1796720037593_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T09:46:00+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8788858/195-jemaah-di-cirebon-gagal-umrah-usai-uang-rp-6-m-ditilap-bos-travel"
-    },
-    {
-      "id": "0930b5398e9c6c63",
-      "title": "Ayah Tiri di Kalideres Diduga Perkosa Anak 3 Kali, Korban Diancam",
-      "description": "Seorang pria berinisial K ditangkap karena diduga memperkosa anak tirinya yang berusia 17 tahun di Kalideres. Kasus terungkap setelah korban cerita ke kakaknya.",
-      "originalTitle": "Ayah Tiri di Kalideres Diduga Perkosa Anak 3 Kali, Korban Diancam",
-      "originalDescription": "Seorang pria berinisial K ditangkap karena diduga memperkosa anak tirinya yang berusia 17 tahun di Kalideres. Kasus terungkap setelah korban cerita ke kakaknya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/12/02/ilustrasi-pemerkosaan-1_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T09:38:31+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8788836/ayah-tiri-di-kalideres-diduga-perkosa-anak-3-kali-korban-diancam"
     }
   ]
 }
