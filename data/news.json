@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-10T01:58:38.293560+00:00",
+  "lastUpdated": "2026-12-10T03:57:16.222891+00:00",
   "total": 500,
-  "newArticles": 217,
+  "newArticles": 223,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
-      "filteredFootball": 2,
+      "accepted": 3,
+      "filtered": 22,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
+      "raw": 47,
       "accepted": 21,
-      "filtered": 27,
+      "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 13,
-      "filtered": 37,
+      "accepted": 14,
+      "filtered": 36,
       "filteredFootball": 14,
       "translated": 0,
       "translationPartial": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x70e0fa31be90>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 8,
+      "accepted": 9,
+      "filtered": 41,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,266 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 180,
+    "translatedArticles": 171,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 3666
+    "cacheEntries": 3687
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d4f9ff45c9d548ab",
+      "title": "Wujudkan asa rakyat kecil lewat program Bedah Rumah dan Rumah Subsidi",
+      "description": "Perumahan yang layak merupakan hak asasi warga negara yang wajib diwujudkan pemerintah sesuai amanah Pasal 28H ayat (1) ...",
+      "originalTitle": "Wujudkan asa rakyat kecil lewat program Bedah Rumah dan Rumah Subsidi",
+      "originalDescription": "Perumahan yang layak merupakan hak asasi warga negara yang wajib diwujudkan pemerintah sesuai amanah Pasal 28H ayat (1) ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/WhatsApp-Image-2026-12-10-at-09.30.29.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T03:47:54+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5911395/wujudkan-asa-rakyat-kecil-lewat-program-bedah-rumah-dan-rumah-subsidi"
+    },
+    {
+      "id": "e304d7ddd423096d",
+      "title": "KH Said bin Armia Tegal, Penulis Kitab Ta'limul Mubtadiin Aqaid Sewidak Sekawan",
+      "description": "Dari KH Armia hingga KH Said dan para penerusnya, estafet ilmu dijaga tanpa putus. Setiap langkah kecil mereka menyalakan obor tauhid lintas generasi.",
+      "originalTitle": "KH Said bin Armia Tegal, Penulis Kitab Ta'limul Mubtadiin Aqaid Sewidak Sekawan",
+      "originalDescription": "Dari KH Armia hingga KH Said dan para penerusnya, estafet ilmu dijaga tanpa putus. Setiap langkah kecil mereka menyalakan obor tauhid lintas generasi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kiai-said-tegal-1_1796873366.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T03:40:19+00:00",
+      "originalUrl": "https://www.nu.or.id/tokoh/kh-said-bin-armia-tegal-penulis-kitab-ta-limul-mubtadiin-aqaid-sewidak-sekawan-Na2Cm"
+    },
+    {
+      "id": "dbad539ee3792116",
+      "title": "Doa Bulan Rajab Lengkap dengan Arab, Latin dan Artinya",
+      "description": "Umat Islam mulai memasuki bulan Rajab 1448 Hijriah pada Kamis, 10 Desember 2026. Penetapan tersebut mengacu pada Kalender Hijriah Indonesia terbitan Kementerian Agama dan Kalender Hijriah Global Tunggal (KHGT)...",
+      "originalTitle": "Doa Bulan Rajab Lengkap dengan Arab, Latin dan Artinya",
+      "originalDescription": "Umat Islam mulai memasuki bulan Rajab 1448 Hijriah pada Kamis, 10 Desember 2026. Penetapan tersebut mengacu pada Kalender Hijriah Indonesia terbitan Kementerian Agama dan Kalender Hijriah Global Tunggal (KHGT)...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/infografis-lima-peristiwa-besar-di-bulan_230217103055-669.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T03:34:03+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpt8kr483/doa-bulan-rajab-lengkap-dengan-arab-latin-dan-artinya"
+    },
+    {
+      "id": "7a41fa132fdbab54",
+      "title": "Polisi selidiki dugaan kesengajaan kebakaran rumah di Lenteng Agung",
+      "description": "Kepolisian menyelidiki penyebab dugaan kesengajaan kebakaran rumah tinggal di Jalan Raya Lenteng Agung, Blok Haji ...",
+      "originalTitle": "Polisi selidiki dugaan kesengajaan kebakaran rumah di Lenteng Agung",
+      "originalDescription": "Kepolisian menyelidiki penyebab dugaan kesengajaan kebakaran rumah tinggal di Jalan Raya Lenteng Agung, Blok Haji ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1001197630.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T03:22:23+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5911363/polisi-selidiki-dugaan-kesengajaan-kebakaran-rumah-di-lenteng-agung"
+    },
+    {
+      "id": "31ef4e65d049c3cf",
+      "title": "Kapan 1 Rajab Versi NU dan Muhammadiyah? Ini Perbedaannya",
+      "description": "JAKARTA -- Awal bulan Rajab 1448 Hijriyah versi Nahdlatul Ulama (NU) dan Muhammadiyah tahun ini berbeda satu hari. Lembaga Falakiyah Pengurus Besar Nahdlatul Ulama (LF PBNU) menetapkan 1 Rajab...",
+      "originalTitle": "Kapan 1 Rajab Versi NU dan Muhammadiyah? Ini Perbedaannya",
+      "originalDescription": "JAKARTA -- Awal bulan Rajab 1448 Hijriyah versi Nahdlatul Ulama (NU) dan Muhammadiyah tahun ini berbeda satu hari. Lembaga Falakiyah Pengurus Besar Nahdlatul Ulama (LF PBNU) menetapkan 1 Rajab...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/074325400-1742294349-830-556.jpg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T03:04:24+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpt77c366/kapan-1-rajab-versi-nu-dan-muhammadiyah-ini-perbedaannya"
+    },
+    {
+      "id": "f46f06587410e409",
+      "title": "Dua korban longsor di Ciamis masih dalam pencarian",
+      "description": "Anggota Tim SAR gabungan melakukan pencarian korban tertimbun longsor di Desa Mekarsari, Kecamatan Cipaku, Kabupaten ...",
+      "originalTitle": "Dua korban longsor di Ciamis masih dalam pencarian",
+      "originalDescription": "Anggota Tim SAR gabungan melakukan pencarian korban tertimbun longsor di Desa Mekarsari, Kecamatan Cipaku, Kabupaten ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/Pencarian-korban-longsor-di-Ciamis-091226-adb-10.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T02:29:59+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5911287/dua-korban-longsor-di-ciamis-masih-dalam-pencarian"
+    },
+    {
+      "id": "bad7575095f86e0f",
+      "title": "Tips menjaga visibilitas berkendara saat hujan",
+      "description": "Memasuki musim penghujan, menjaga visibilitas kendaraan menjadi salah satu hal penting yang perlu diperhatikan oleh ...",
+      "originalTitle": "Tips menjaga visibilitas berkendara saat hujan",
+      "originalDescription": "Memasuki musim penghujan, menjaga visibilitas kendaraan menjadi salah satu hal penting yang perlu diperhatikan oleh ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2020/12/23/WhatsApp-Image-2020-12-23-at-20.10.18.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T02:28:50+00:00",
+      "originalUrl": "https://otomotif.antaranews.com/berita/5911283/tips-menjaga-visibilitas-berkendara-saat-hujan"
+    },
+    {
+      "id": "b64f460246760e09",
+      "title": "Pemkot Riyadh Tingkatkan Kualitas Jalan Lewat Perbaikan Menyeluruh",
+      "description": "Pemerintah Kota Riyadh terus meningkatkan kualitas jalan di ibu kota melalui program perbaikan dan pemeliharaan selama November 2026.",
+      "originalTitle": "Pemkot Riyadh Tingkatkan Kualitas Jalan Lewat Perbaikan Menyeluruh",
+      "originalDescription": "Pemerintah Kota Riyadh terus meningkatkan kualitas jalan di ibu kota melalui program perbaikan dan pemeliharaan selama November 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796852465215-Dw_GBwjl.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-10T02:18:52+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/z903sed6d"
+    },
+    {
+      "id": "bdd4eb0d370dfaa0",
+      "title": "15 unit gudang terbakar di pergudangan Pantai Indah Dadap",
+      "description": "Warga melihat proses penanganan pemadaman api saat kebakaran di salah satu gudang kawasan Pergudangan Pantai Indah ...",
+      "originalTitle": "15 unit gudang terbakar di pergudangan Pantai Indah Dadap",
+      "originalDescription": "Warga melihat proses penanganan pemadaman api saat kebakaran di salah satu gudang kawasan Pergudangan Pantai Indah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/Kebakaran-kawasan-pergudangan-Pantai-Indah-Dadap-91226-pma-3.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T02:16:06+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5911263/15-unit-gudang-terbakar-di-pergudangan-pantai-indah-dadap"
+    },
+    {
+      "id": "ebf8064d8e194934",
+      "title": "Khutbah Jumat: Menjaga Lisan dan Hati, Amalan Mulia di Bulan Rajab",
+      "description": "Khutbah Jumat tentang pentingnya menjaga lisan dan membersihkan hati dari penyakit batin sebagai wujud memuliakan bulan Rajab.",
+      "originalTitle": "Khutbah Jumat: Menjaga Lisan dan Hati, Amalan Mulia di Bulan Rajab",
+      "originalDescription": "Khutbah Jumat tentang pentingnya menjaga lisan dan membersihkan hati dari penyakit batin sebagai wujud memuliakan bulan Rajab.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/21219-1_1796850396.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T02:00:40+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/khutbah-jumat-menjaga-lisan-dan-hati-amalan-mulia-di-bulan-rajab-psYZx"
+    },
     {
       "id": "b4673bff335826d6",
       "title": "Penipuan Dam Marak Terjadi, Bagaimana Hukum Haji Para Korban?",
@@ -12566,256 +12816,6 @@
       "region": "",
       "publishedAt": "2026-12-07T14:28:33+00:00",
       "originalUrl": "https://www.arabnews.com/finance/closing-bell-saudi-arabias-tadawul-rebounds-to-close-at-10220-3015557"
-    },
-    {
-      "id": "711d9c853ab5e4db",
-      "title": "Dalam 24 jam, enam warga sipil Palestina tewas akibat serangan Israel",
-      "description": "Enam warga sipil tewas dan 16 lainnya terluka akibat serangan Israel di Jalur Gaza dalam 24 jam terakhir, menurut ...",
-      "originalTitle": "Dalam 24 jam, enam warga sipil Palestina tewas akibat serangan Israel",
-      "originalDescription": "Enam warga sipil tewas dan 16 lainnya terluka akibat serangan Israel di Jalur Gaza dalam 24 jam terakhir, menurut ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/AA-20261206-43279317-43279294-HEAVY_RAINS_FLOOD_TENT_CAMPS_IN_GAZA.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-07T14:24:17+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5905123/dalam-24-jam-enam-warga-sipil-palestina-tewas-akibat-serangan-israel"
-    },
-    {
-      "id": "52f9063e4fd12c29",
-      "title": "Menteri Luar Negeri Norwegia: Pemerintah Israel menciptakan “lingkungan yang permisif” untuk perang di Gaza",
-      "description": "Menteri Luar Negeri Norwegia, Espen Barth Eide, menyatakan bahwa pemerintah Israel telah melemahkan penghormatan terhadap hukum internasional.",
-      "originalTitle": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-      "originalDescription": "Norway’s Foreign Minister Espen Barth Eide says Israel's government has undermined respect for international law.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796653420.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T14:23:52+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war"
-    },
-    {
-      "id": "450480e7080e9d82",
-      "title": "Arabia Saudi menjadi tuan rumah peluncuran rencana aksi regional untuk memajukan pemberdayaan ekonomi dan sosial perempuan Arab",
-      "description": "RIYADH — Arab Saudi, yang diwakili oleh Dewan Urusan Keluarga, pada Senin menjadi tuan rumah peluncuran resmi Rencana Aksi Eksekutif untuk Program Regional Pemberdayaan Ekonomi dan Sosial Perempuan Arab (2025–2028). Acara virtual tingkat tinggi ini diselenggarakan bekerja sama dengan Sekretariat Jenderal Liga Negara-Negara Arab dan berkoordinasi dengan Kantor Regional UN Women untuk Negara-Negara Arab, yang mempertemukan para menteri Arab yang bertanggung jawab atas urusan perempuan, pejabat senior, serta perwakilan organisasi regional dan internasional. Rencana ini dibangun di atas upaya bersama Arab untuk memajukan pemberdayaan ekonomi dan sosial perempuan. Rencana ini diadopsi berdasarkan Resolusi No. 96 yang diterbitkan pada Puncak Pembangunan Ekonomi dan Sosial Arab kelima, yang diselenggarakan di Baghdad pada Mei 2025. Sekretaris Jenderal Dewan Urusan Keluarga, Dr. Maimoonah bint Khalil Al-Khalil, menekankan pentingnya rencana ini dalam memperkuat aksi bersama Arab dan kerja sama regional dalam pemberdayaan perempuan, dengan mempertimbangkan prioritas nasional dan aspirasi pembangunan negara-negara Arab. Acara tersebut meninjau pilar-pilar utama rencana, jalur implementasi, dan langkah-langkah regional mendatang, serta inisiatif dan pengalaman nasional untuk memfasilitasi pertukaran pengetahuan dan memperkuat kerja sama antara upaya nasional dan regional. Sebuah sesi berjudul “Kesehatan Perempuan: Fondasi Pemberdayaan Mereka” menyoroti hubungan antara kesehatan fisik dan mental perempuan dengan pemberdayaan ekonomi dan sosial mereka, serta menekankan pentingnya hal tersebut dalam memastikan partisipasi mereka yang efektif dan berkelanjutan dalam pembangunan. Sesi tersebut juga membahas kesadaran, pencegahan, dan deteksi dini kanker, serta pentingnya dukungan psikologis dan sosial serta perlindungan sosial bagi perempuan yang terkena kanker. Diskusi dibangun di atas “Deklarasi Riyadh tentang Kesehatan Perempuan Arab: Menuju Peta Jalan untuk Mengaktifkan Inisiat",
-      "originalTitle": "Saudi Arabia hosts launch of regional action plan to advance Arab women’s economic and social empowerment",
-      "originalDescription": "RIYADH — Saudi Arabia, represented by the Family Affairs Council, hosted on Monday the official launch of the Executive Action Plan for the Regional Program for the Economic and Social Empowerment of Arab Women (2025–2028). The high-level virtual event was held in partnership with the General Secretariat of the League of Arab States and in cooperation with UN Women’s Regional Office for the Arab States, bringing together Arab ministers responsible for women’s affairs, senior officials and representatives of regional and international organizations. The plan builds on joint Arab efforts to advance women’s economic and social empowerment. It was adopted under Resolution No. 96 issued at the fifth Arab Economic and Social Development Summit, held in Baghdad in May 2025. Family Affairs Council Secretary-General Dr. Maimoonah bint Khalil Al-Khalil emphasized the importance of the plan in strengthening joint Arab action and regional cooperation in women’s empowerment, while taking into account the national priorities and development aspirations of Arab countries. The event reviewed the plan’s main pillars, implementation tracks and upcoming regional steps, alongside national initiatives and experiences to facilitate knowledge exchange and strengthen cooperation between national and regional efforts. A session titled “Women’s Health: The Foundation of Their Empowerment” highlighted the link between women’s physical and mental health and their economic and social empowerment, emphasizing its importance in ensuring their effective and sustainable participation in development. The session also addressed cancer awareness, prevention and early detection, as well as the importance of psychological and social support and social protection for women affected by cancer. Discussions built on the “Riyadh Declaration on Arab Women’s Health: Towards a Roadmap for Activating the Pink Portfolio Initiative,” issued in October 2023, to strengthen the link between women’s health and empower",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805632.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T14:23:50+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666791/saudi-arabia/saudi-arabia-hosts-launch-of-regional-action-plan-to-advance-arab-womens-economic-and-social-empowerment"
-    },
-    {
-      "id": "65c3572ab51aca25",
-      "title": "JIAT menemukan bahwa pasukan Koalisi tidak menargetkan dua rumah di Aden, Yaman, pada tahun 2015",
-      "description": "RIYADH — Tim Penilaian Insiden Gabungan (JIAT) menyimpulkan bahwa pasukan Koalisi tidak menargetkan dua rumah di desa Al‑Falaheen di distrik Dar Saad, Provinsi Aden, pada 21 Juni 2015, seperti yang dituduhkan. Penyelidikan tersebut mengikuti tuduhan yang diajukan oleh Komisi Nasional Yaman untuk Menyelidiki Dugaan Pelanggaran Hak Asasi Manusia bahwa pasukan Koalisi telah menargetkan dua rumah di desa itu, yang mengakibatkan penghancurannya. JIAT melakukan penyelidikan komprehensif, meninjau catatan misi udara, prosedur operasional, rekaman video, citra satelit, sumber terbuka, laporan kunjungan lapangan, aturan keterlibatan (rules of engagement) Koalisi, serta prinsip‑prinsip dan ketentuan hukum humaniter internasional serta aturan kebiasaan yang mengaturnya. Tim menemukan bahwa pasukan Koalisi telah melaksanakan misi udara pada 21 Juni 2015, terhadap target militer di area yang bebas bangunan, sekitar 1.200 meter dari dua rumah yang disebutkan dalam tuduhan. JIAT menentukan bahwa rumah‑rumah tersebut berada pada jarak aman di luar jangkauan efek samping bom, sementara rekaman video menunjukkan bahwa target militer terkena secara akurat dan langsung. Penyelidikan juga mengidentifikasi ketidaksesuaian antara lokasi dan waktu yang disebutkan dalam tuduhan dengan lokasi serta waktu misi udara yang dilaksanakan oleh pasukan Koalisi. Tinjauan terhadap catatan operasional menemukan bahwa pasukan Koalisi tidak melaksanakan misi udara apa pun di distrik Dar Saad pada 20 Juni atau 22 Juni 2015, hari‑hari sebelum dan sesudah insiden yang dituduhkan. JIAT menyatakan bahwa pemeriksaan citra satelit dan inspeksi lapangan tidak menemukan jejak penargetan udara terhadap dua rumah tersebut. Saksi‑saksi memberi tahu tim penyelidikan bahwa milisi Houthi bersenjata telah masuk dan menguasai desa serta penduduknya telah dipindahkan. JIAT juga menemukan melalui tinjauan sumber terbuka bahwa milisi Houthi bersenjata telah menembaki lingkungan pemukiman di Provinsi Aden pada tanggal insid",
-      "originalTitle": "JIAT finds Coalition forces did not target two houses in Yemen’s Aden in 2015",
-      "originalDescription": "RIYADH — The Joint Incidents Assessment Team (JIAT) concluded that Coalition forces did not target two houses in Al-Falaheen village in Dar Saad district, Aden Governorate, on June 21, 2015, as alleged. The investigation followed allegations submitted by Yemen’s National Commission to Investigate Alleged Violations of Human Rights that Coalition forces had targeted two houses in the village, resulting in their destruction. JIAT conducted a comprehensive investigation, reviewing air mission records, operational procedures, video recordings, satellite imagery, open sources, a field visit report, the Coalition’s rules of engagement, and the principles and provisions of international humanitarian law and its customary rules. The team found that Coalition forces had conducted an air mission on June 21, 2015, against a military target in an area free of buildings, approximately 1,200 meters from the two houses cited in the allegation. JIAT determined that the houses were at a safe distance beyond the range of the bombs’ collateral effects, while video recordings showed that the military target was struck accurately and directly. The investigation also identified discrepancies between the location and timing cited in the allegation and those of the air mission conducted by Coalition forces. A review of operational records found that Coalition forces had not conducted any air missions in Dar Saad district on June 20 or June 22, 2015, the days preceding and following the alleged incident. JIAT said its examination of satellite imagery and field inspections revealed no traces of aerial targeting ofthe two houses. Witnesses told the investigation team that the armed Houthi militia had entered and seized control of the village and that its residents had been displaced. JIAT also found through its review of open sources that the armed Houthi militia had shelled residential neighborhoods in Aden Governorate on the date of the alleged incident.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805629.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T14:17:58+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666790/saudi-arabia/jiat-finds-coalition-forces-did-not-target-two-houses-in-yemens-aden-in-2015"
-    },
-    {
-      "id": "f1b540f96fe89930",
-      "title": "Arab Saudi dan Tiongkok menjajaki kerja sama industri militer serta transfer teknologi",
-      "description": "ZHUHAI, Tiongkok — Menteri Negara Arab Saudi Bandar Alkhorayef bertemu dengan Guan Jun, Wakil Direktur Departemen Pengembangan Peralatan Komisi Militer Pusat Tiongkok, untuk membahas kerja sama di sektor industri militer. Pertemuan antara Alkhorayef, yang juga menjabat sebagai anggota Kabinet dan Pelaksana Tugas Gubernur Otoritas Umum Industri Militer (GAMI), dengan Guan berlangsung sebagai bagian dari kegiatan paviliun Arab Saudi di Pameran Penerbangan dan Antariksa Internasional Tiongkok 2026 di Zhuhai, Tiongkok. Selama pertemuan tersebut, kedua belah pihak menjajaki peluang kerja sama di sektor industri militer untuk memfasilitasi pertukaran keahlian, transfer teknologi, dan pengembangan kapabilitas nasional. **media[2805591]**",
-      "originalTitle": "Saudi Arabia, China explore military industries cooperation and technology transfer",
-      "originalDescription": "ZHUHAI, China — Saudi Minister of State Bandar Alkhorayef met with Guan Jun, Deputy Director of the Equipment Development Department of China’s Central Military Commission, to discuss cooperation in the military industries sector. The meeting between Alkhorayef, who also serves as a Cabinet member and Acting Governor of the General Authority for Military Industries (GAMI), and Guan took place as part of the Saudi pavilion’s activities at the China International Aviation and Aerospace Exhibition 2026 in Zhuhai, China. During the meeting, the two sides explored opportunities for cooperation in the military industries sector to facilitate the exchange of expertise, technology transfer and the development of national capabilities. **media[2805591]**",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805592.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T14:13:50+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666789/saudi-arabia/saudi-arabia-china-explore-military-industries-cooperation-and-technology-transfer"
-    },
-    {
-      "id": "ac20c6a7d1b99121",
-      "title": "Basta Riyadh kembali untuk musim ketujuh di enam lokasi",
-      "description": "RIYADH: Musim ketujuh Basta Riyadh diluncurkan pada hari Sabtu di Prince Mohammed bin Abdulaziz Road (Tahlia Street), menyediakan para wirausahawan, usaha rumahan, dan merek lokal dengan ruang untuk memamerkan dan menjual produk mereka secara langsung kepada publik. Acara ini diselenggarakan oleh Riyadh Municipality bekerja sama dengan Saudi Benchmark, lapor Aleqtisadiah. Inisiatif ini bertujuan mendukung bisnis lokal dan memperkuat ikatan komunitas dengan mengubah taman, jalur pejalan kaki, dan fasilitas publik di seluruh",
-      "originalTitle": "Basta Riyadh returns for seventh season across six locations",
-      "originalDescription": "RIYADH: The seventh season of Basta Riyadh launched on Saturday on Prince Mohammed bin Abdulaziz Road (Tahlia Street), providing entrepreneurs, home-based businesses and local brands with spaces to showcase and sell their products directly to the public. The event is organized by Riyadh Municipality in partnership with Saudi Benchmark, Aleqtisadiah reported. The initiative aims to support local businesses and strengthen community ties by transforming parks, walkways and public facilities across",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796646183057-83fc8b61f4099781.jpeg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T14:11:38+00:00",
-      "originalUrl": "https://www.arabnews.com/saudi-arabia/basta-riyadh-returns-for-seventh-season-across-six-locations-3015551"
-    },
-    {
-      "id": "496a53b661994705",
-      "title": "Kepala PBB memperingatkan dunia menghadapi 'serangan skala penuh' terhadap hukum kemanusiaan",
-      "description": "Dari Gaza hingga Ukraina, Guterres mengecam pengabaian terhadap hukum yang melindungi warga sipil dalam konflik di seluruh dunia.",
-      "originalTitle": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-      "originalDescription": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1690768522-1796640886.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T14:09:42+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief"
-    },
-    {
-      "id": "0a22dd56e5f9e8d0",
-      "title": "Paviliun Arab Saudi dibuka di Pameran Penerbangan dan Antariksa Internasional Tiongkok",
-      "description": "RIYADH: Paviliun Arab Saudi, yang didirikan oleh Otoritas Umum Industri Militer (GAMI), dibuka pada Senin di ajang Pameran Penerbangan dan Antariksa Internasional Tiongkok, yang berlangsung dari 7 hingga 13 Desember di Zhuhai. Bandar Alkhorayef, menteri negara dan pelaksana tugas gubernur GAMI, meresmikan paviliun tersebut di hadapan Wakil Menteri Garda Nasional Nasser Al-Daoud, bersama para pejabat senior serta perwakilan dari sektor publik dan swasta, demikian dilaporkan oleh Kantor Berita Arab Saudi.",
-      "originalTitle": "Saudi pavilion opens at China International Aviation and Aerospace Exhibition",
-      "originalDescription": "RIYADH: Saudi Arabia’s pavilion, set up by the General Authority for Military Industries, opened on Monday at the China International Aviation and Aerospace Exhibition, which is taking place from Dec. 7 to 13 in Zhuhai. Bandar Alkhorayef, minister of state and acting governor of GAMI, inaugurated the pavilion in the presence of Vice Minister of the National Guard Nasser Al-Daoud, alongside senior officials and representatives from the public and private sectors, the Saudi Press Agency reported.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796649522775-93939db219efdacb.jfif",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T14:00:29+00:00",
-      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-pavilion-opens-at-china-international-aviation-and-aerospace-exhibition-3015554"
-    },
-    {
-      "id": "87cc645f8438520d",
-      "title": "Dewan Ekonomi Optimis Seiring Meningkatnya Keyakinan terhadap Iklim Investasi Arab Saudi",
-      "description": "RIYADH — Dewan Urusan Ekonomi dan Pembangunan, yang mengadakan pertemuan pada hari Senin melalui konferensi video, menyoroti bahwa pertumbuhan berkelanjutan dalam arus investasi asing mencerminkan meningkatnya kepercayaan para investor lokal dan internasional terhadap lingkungan investasi Kerajaan. Hal ini menyusul diskusi dewan mengenai presentasi Kementerian Investasi tentang lanskap investasi Kerajaan dari tahun 2017 hingga paruh pertama tahun 2026. Diskusi tersebut mencakup analisis rinci tentang iklim investasi saat ini dan kemajuan dalam beberapa indikator kinerja: pertumbuhan investasi domestik secara tahunan pada paruh pertama tahun 2026, ekspansi investasi sektor swasta dan peningkatan pangsa investasinya terhadap total investasi domestik, pertumbuhan arus masuk investasi langsung asing (FDI) pada tahun 2025, serta stok FDI pada akhir kuartal kedua tahun 2026. Pertemuan dewan juga meninjau laporan kuartal ketiga Kementerian Ekonomi dan Perencanaan mengenai kinerja ekonomi nasional dan prospek pertumbuhannya. Laporan tersebut menyoroti ketahanan ekonomi, khususnya dalam perdagangan luar negeri, yang didukung oleh nilai ekspor minyak dan non-minyak yang lebih tinggi, mencerminkan peningkatan aktivitas ekonomi meskipun terdapat tantangan regional dan global. Dewan mengambil keputusan-keputusan yang diperlukan dan memberikan rekomendasi setelah meninjau topik-topik tersebut.",
-      "originalTitle": "Economic Council upbeat as confidence in Saudi Arabia’s investment climate deepens",
-      "originalDescription": "RIYADH — The Council of Economic and Development Affairs, which met on Monday via videoconference, highlighted that the sustained growth in foreign investment flows reflects deepening confidence among local and international investors in the Kingdom's investment environment.This follows the council’s discussion of a Ministry of Investment presentation on the Kingdom's investment landscape from 2017 through the first half of 2026. The discussion included a detailed analysis of the current investment climate and progress on several performance indicators: year-on-year growth in domestic investment in the first half of 2026, the expansion of private sector investment and its rising share of total domestic investment, growth in foreign direct investment (FDI) inflows in 2025, and the FDI stock at the end of the second quarter of 2026. The council meeting also reviewed the Ministry of Economy and Planning's third-quarter report on the performance of the national economy and its growth outlook. The report highlighted the economy's resilience, particularly in foreign trade, supported by higher oil and non-oil export values, reflecting improved economic activity despite regional and global challenges. The council took the necessary decisions and made recommendations after reviewing these topics.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805588.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-07T13:47:14+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666788/saudi-arabia/economic-council-upbeat-as-confidence-in-saudi-arabias-investment-climate-deepens"
-    },
-    {
-      "id": "7a9556950905c927",
-      "title": "Eisenkot memberitahu ketua parlemen Israel bahwa ia telah membentuk pemerintahan.",
-      "description": "Eisenkot memberitahu Ketua Parlemen Israel bahwa ia telah membentuk pemerintahan. Gadi Eisenkot telah menyerahkan pemberitahuan resmi kepada Ketua Knesset Matan Kahana bahwa ia telah menyusun sebuah pemerintahan. Kahana akan menginformasikan hal ini kepada para legislator dalam sesi pleno hari ini, yang menandai dimulainya masa tujuh hari bagi pemerintahan baru untuk dilantik. Media Israel melaporkan bahwa para legislator dapat melakukan pemungutan suara mengenai pemerintahan tersebut selambat-lambatnya pada hari Rabu.",
-      "originalTitle": "Eisenkot tells Israeli parliament speaker he has formed a government",
-      "originalDescription": "Eisenkot tells Israeli parliament speaker he has formed a government Gadi Eisenkot has submitted formal notice to Knesset Speaker Matan Kahana that he has put together a government. Kahana will inform lawmakers at today’s plenary session, starting the seven-day period for the new government to take office. Israeli media report that lawmakers could vote on the government as soon as Wednesday.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-07T13:46:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-tells-israeli-parliament-speaker-he-has-formed-government"
     }
   ]
 }
