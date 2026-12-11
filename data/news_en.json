@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-11T19:44:48.156721+00:00",
+  "lastUpdated": "2026-12-11T21:27:52.503407+00:00",
   "total": 500,
-  "newArticles": 232,
+  "newArticles": 225,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
-      "filteredFootball": 5,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 7,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
-      "filteredFootball": 2,
+      "accepted": 9,
+      "filtered": 41,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 18,
-      "filtered": 2,
-      "filteredFootball": 1,
+      "accepted": 17,
+      "filtered": 3,
+      "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 22,
-      "filtered": 28,
+      "accepted": 24,
+      "filtered": 26,
       "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 4,
-      "filtered": 6,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7606f2ee9b50>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,341 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 328,
+    "translatedArticles": 331,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 5029
+    "cacheEntries": 5079
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "1c0e1d9369f7d8f4",
+      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday",
+      "description": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday A Palestinian national basketball player was among at least 10 people killed by Israeli air strikes across Gaza on Friday, Palestinian health officials said. Medics said Musa Khaled Musa, who also played for the local Khadamat Al-Maghazi basketball team in Gaza, was killed in an air strike in the Maghazi refugee camp in the central Gaza Strip. Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began to 1,023, the Palestine Olympic Committee said. Palestinian national basketball team star Musa Khaled Musa (Photo: X/@MosabAbuToha)",
+      "originalTitle": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday",
+      "originalDescription": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday A Palestinian national basketball player was among at least 10 people killed by Israeli air strikes across Gaza on Friday, Palestinian health officials said. Medics said Musa Khaled Musa, who also played for the local Khadamat Al-Maghazi basketball team in Gaza, was killed in an air strike in the Maghazi refugee camp in the central Gaza Strip. Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began to 1,023, the Palestine Olympic Committee said. Palestinian national basketball team star Musa Khaled Musa (Photo: X/@MosabAbuToha)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/Palestinian%20National%20Basketball%20team%20star%20musa.png",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T21:22:06+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza"
+    },
+    {
+      "id": "25782fc8e6393419",
+      "title": "Punch, the viral monkey that hugged an orangutan statue, dies at a Japanese zoo",
+      "description": "TOKYO: A Japanese monkey named Punch, who once sparked an internet phenomenon, died on Friday after suffering from health issues for several days, according to the zoo where the animal was housed.",
+      "originalTitle": "Punch, anak monyet viral memeluk patung orang utan, mati di Zoo Jepun",
+      "originalDescription": "TOKYO: Monyet Jepun diberi nama Punch yang pernah mencetuskan fenomena internet, mati pada Jumaat selepas beberapa hari mengalami masalah kesihatan, menurut zoo tempat haiwan itu ditempatkan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHPUNCH_BHfield_image_listing_featured_v2.var_1796995026.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-11T21:13:15+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1755728/punch-anak-monyet-viral-memeluk-patung-orang-utan-mati-di-zoo-jepun"
+    },
+    {
+      "id": "930fa1f9862b0305",
+      "title": "Two ballistic missiles targeting Riyadh were successfully destroyed",
+      "description": "The Saudi Coalition announced that its air defense systems successfully intercepted and destroyed two ballistic missiles fired by the Houthi militia toward Riyadh.",
+      "originalTitle": "Dua Rudal Balistik yang Mengarah ke Riyadh Berhasil Dihancurkan",
+      "originalDescription": "Koalisi Arab Saudi mengumumkan pertahanan udara berhasil mencegat dan menghancurkan dua rudal balistik yang ditembakkan milisi Houthi ke arah Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797023091962-NJvH4hWO.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T21:04:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r0oigjxmt"
+    },
+    {
+      "id": "a42356a54f1378d3",
+      "title": "Civil Defense Declares Riyadh Safe from Threats",
+      "description": "Saudi Arabia’s Civil Defense announced that the danger in Riyadh has passed and urged residents to continue following instructions for their safety.",
+      "originalTitle": "Pertahanan Sipil Nyatakan Riyadh Aman dari Ancaman",
+      "originalDescription": "Pertahanan Sipil Arab Saudi menyatakan bahaya di Riyadh telah berlalu dan mengimbau warga tetap mengikuti arahan demi keselamatan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797022815757-NtnYUgse.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T21:02:26+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fetdvxf2q"
+    },
+    {
+      "id": "5a159e769a6d7ab4",
+      "title": "Flynas launches two new routes from Tirana to Madinah and Jeddah starting December 16",
+      "description": "Flynas Airlines announced the launch of direct flights from Tirana to Saudi Arabia, with routes to Jeddah and Madinah, starting December 16.",
+      "originalTitle": "Flynas buka dua rute baru dari Tirana ke Madinah dan Jeddah mulai 16 Desember",
+      "originalDescription": "Maskapai Flynas mengumumkan peluncuran penerbangan langsung dari Tirana ke Arab Saudi dengan rute menuju Jeddah dan Madinah mulai 16 Desember.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797022628691-sS7ZByJI.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T20:59:59+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/yi1ra1b4w"
+    },
+    {
+      "id": "d3a9b029bade83d4",
+      "title": "Report immediately if any party distributes pamphlets of deviant teachings – Johor EXCO",
+      "description": "JOHOR BAHRU: The Muslim community in the state is urged to immediately report to the District Qadi’s Office any pamphlets, printed materials, or suspicious individuals spreading deviant teachings.",
+      "originalTitle": "Lapor segera jika ada pihak sebar risalah ajaran sesat - EXCO Johor",
+      "originalDescription": "JOHOR BAHRU: Masyarakat Islam di negeri ini digesa melaporkan segera kepada Pejabat Kadi Daerah jika ada sebarang risalah, edaran bercetak atau individu mencurigakan yang menyebarkan ajaran sesat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BHLAMPO_BHfield_image_listing_featured_v2.var_1796993537.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-11T20:52:18+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1755672/lapor-segera-jika-ada-pihak-sebar-risalah-ajaran-sesat-exco-johor"
+    },
+    {
+      "id": "deeaccc060099e48",
+      "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+      "description": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Iran will close public institutions and schools on Saturday, after similar closures on Wednesday, to curb energy consumption and try to halt the spread of influenza, as the country grapples with gas shortages exacerbated by war damage and US sanctions. Government spokesperson Fatemeh Mohajerani announced the Saturday shutdown, saying a 20 percent cut in energy consumption was necessary to prevent supply disruptions, especially in northern Iran, state media reported on Friday. Schools in Tehran and most of Iran’s provinces will remain closed and hold online classes until 21 December, the end of the current Iranian month, the state media reports said. Students at Tehran University protested the closures, which also included shutting dormitories, Iranian news agencies reported. Science Minister Hossein Simaei Sarraf addressed students and said doctoral students could stay in dormitories and promised to seek a similar solution for masters students, the state news agency IRNA reported.",
+      "originalTitle": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+      "originalDescription": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Iran will close public institutions and schools on Saturday, after similar closures on Wednesday, to curb energy consumption and try to halt the spread of influenza, as the country grapples with gas shortages exacerbated by war damage and US sanctions. Government spokesperson Fatemeh Mohajerani announced the Saturday shutdown, saying a 20 percent cut in energy consumption was necessary to prevent supply disruptions, especially in northern Iran, state media reported on Friday. Schools in Tehran and most of Iran’s provinces will remain closed and hold online classes until 21 December, the end of the current Iranian month, the state media reports said. Students at Tehran University protested the closures, which also included shutting dormitories, Iranian news agencies reported. Science Minister Hossein Simaei Sarraf addressed students and said doctoral students could stay in dormitories and promised to seek a similar solution for masters students, the state news agency IRNA reported.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E29Y3HL__v3__MidRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T20:32:13+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread"
+    },
+    {
+      "id": "b6ee8fb43d601a47",
+      "title": "Police responding to shooting at Milwaukee Islamic centre in US",
+      "description": "Associated press reports two dead in attack at Islamic Dawa Center in Wisconsin.",
+      "originalTitle": "Police responding to shooting at Milwaukee Islamic centre in US",
+      "originalDescription": "Associated press reports two dead in attack at Islamic Dawa Center in Wisconsin.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T203949Z_2058570724_RC2P5PAE3FOV_RTRMADP_3_USA-SHOOTING-MILWAUKEE-1797022435.jpg?resize=1920%2C1440",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T20:32:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+    },
+    {
+      "id": "6ed207c0da9809a3",
+      "title": "Bursa Malaysia closed lower in line with regional markets",
+      "description": "KUALA LUMPUR: Bursa Malaysia extended its decline when it closed on Friday, amid regional market weakness following heavy selling on Wall Street overnight.",
+      "originalTitle": "Bursa Malaysia ditutup rendah seiring pasaran serantau",
+      "originalDescription": "KUALA LUMPUR: Bursa Malaysia melanjutkan penurunan ketika ditutup pada Jumaat, seiring kelemahan pasaran serantau susulan aksi jualan besar-besaran di Wall Street semalaman.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BIZH-BSKL11_BHfield_image_listing_featured_v2.var_1796992061.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-11T20:27:42+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/pasaran/2026/12/1755660/bursa-malaysia-ditutup-rendah-seiring-pasaran-serantau"
+    },
+    {
+      "id": "c4450576e2456dc0",
+      "title": "King Salman Global Center Opens Registration for General Arabic Language Program in Riyadh",
+      "description": "The King Salman Global Center for Arabic Language has opened registration for its general Arabic language learning program for foreign residents in Riyadh.",
+      "originalTitle": "King Salman Global Center Buka Pendaftaran Program Bahasa Arab Umum di Riyadh",
+      "originalDescription": "King Salman Global Center for Arabic Language membuka pendaftaran program pembelajaran bahasa Arab umum bagi warga asing di Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797009034401-wqfgCp8X.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T20:26:35+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/dpr2zrodm"
+    },
+    {
+      "id": "872fe394979afb39",
+      "title": "Bangladeshi National Arrested in Medina for Distributing Methamphetamine",
+      "description": "Madinah police arrested a Bangladeshi national on suspicion of distributing methamphetamine (crystal meth).",
+      "originalTitle": "Warga Bangladesh Ditangkap di Madinah karena Edarkan Sabu",
+      "originalDescription": "Polisi Madinah menangkap seorang warga negara Bangladesh atas dugaan mengedarkan narkotika jenis metamfetamin (sabu).",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797016426413-coyNya2L.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T20:17:53+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/welqpfo9l"
+    },
+    {
+      "id": "9f1bde55cb0cd45e",
+      "title": "Publishers Must Deposit Works with the National Library Within 90 Days",
+      "description": "The official newspaper Um Al-Qura published the decision of the Board of Directors of the King Fahd National Library regarding the implementation rules for the deposit system, including provisions for the registration and submission of works.",
+      "originalTitle": "Penerbit Wajib Setor Karya ke Perpustakaan Nasional dalam 90 Hari",
+      "originalDescription": "Surat kabar resmi Um Al-Qura menerbitkan keputusan Dewan Pengawas Perpustakaan Nasional Raja Fahd tentang aturan pelaksanaan sistem deposit, termasuk ketentuan pendaftaran dan penyetoran karya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797004668251-WB2v3Tzp.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T20:09:39+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/v7gswb4ta"
+    },
+    {
+      "id": "bff5fbccea92e798",
+      "title": "Qassim University Achieves Top Ranking in the 2026 Nursing Licensure Examination",
+      "description": "Qassim University ranked first in the nursing field in the results of the 2026 Saudi Health Professional Licensing Examination and maintained its fourth-place ranking in the “leadership” category.",
+      "originalTitle": "Universitas Qassim Raih Peringkat Tertinggi Uji Lisensi Keperawatan 2026",
+      "originalDescription": "Universitas Qassim menempati posisi pertama bidang keperawatan pada hasil Uji Lisensi Profesi Kesehatan Saudi 2026, dan tetap di peringkat keempat kategori 'kepeloporan'.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797017600838-ELazEmY4.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T19:54:04+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ma7wss7sb"
+    },
     {
       "id": "354ce3668406c86a",
       "title": "Friday death toll from Israeli strikes on Gaza rises to ten",
@@ -12499,332 +12824,6 @@
       "region": "",
       "publishedAt": "2026-12-09T08:55:01+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8790396/dicari-keluarga-driver-taksi-online-meninggal-di-mobil-dekat-soetta"
-    },
-    {
-      "id": "7affb1b9863cdd72",
-      "title": "Minister of Religious Affairs Recounts How PTKN Graduates Were Rejected for Civil Servant Positions Due to Mismatched Study Program Names",
-      "description": "Minister of Religion Nasaruddin Umar revealed the issue of State Islamic College (PTKN) alumni being rejected as Civil Servant Candidates (CPNS) due to nomenclature discrepancies. The Ministry of Religion is coordinating with the Ministry of Administrative and Bureaucratic Reform (KemenPAN-RB).",
-      "originalTitle": "Menag Cerita Lulusan PTKN Ditolak CPNS gegara Beda Nama Prodi",
-      "originalDescription": "Menteri Agama Nasaruddin Umar mengungkap masalah alumni PTKN ditolak CPNS karena perbedaan nomenklatur. Kemenag berkoordinasi KemenPAN-RB",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/rapat-antara-menag-dengan-komisi-viii-dpr-adrial-akbardetikcom-1796806410519_169.jpeg?w=360&q=90",
-      "category": "National Islam",
-      "tags": [
-        "National Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:53:52+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8790395/menag-cerita-lulusan-ptkn-ditolak-cpns-gegara-beda-nama-prodi"
-    },
-    {
-      "id": "e4cd422560847b57",
-      "title": "How Iranians view the prospect of a new Israeli prime minister",
-      "description": "How Iranians view the prospect of a new Israeli prime minister Submitted by MEE correspondent on Wed, 12/09/2026 - 08:40 Iranians have welcomed the prospect of Benjamin Netanyahu leaving office, but remain divided over whether Gadi Eisenkot would take a different approach towards Tehran A banner depicting US President Donald Trump, Israeli Prime Minister Benjamin Netanyahu, Israel's National Security Minister Itamar Ben-Gvir, US Secretary of Defense Pete Hegseth and Israeli Defence Minister Israel Katz, on a street in Tehran, Iran, on 20 November 2026 (West Asia News Agency via Reuters) Off Iranians have reacted with a mixture of hope and apprehension to the prospect of Benjamin Netanyahu leaving office, with some welcoming the departure of the Israeli prime minister responsible for several ruinous wars, while others warning his potential successor could take an equally hard line towards Tehran and its allies. Gadi Eisenkot, a former Israeli military chief who leads the Yashar party, announced late on Sunday that he had formed an \"emergency government\" which he would put to a vote in the Knesset this week. The announcement came after Israel's inconclusive October election, in which neither Netanyahu's bloc nor the opposition secured a majority. So far, Eisenkot's Yashar party has signed coalition agreements with Avigdor Lieberman’s right-wing Yisrael Beiteinu, Yair Golan’s left-wing Democrats, former Prime Minister Yair Lapid’s Yesh Atid and all six members of former Prime Minister Naftali Bennett’s party. However, with his coalition only having 47 seats in the 120-member Knesset, well short of the 61 needed for a majority, he may need the support or abstentions from Arab-led parties, which hold 19 seats. Iranian Foreign Minister Abbas Araghchi has sought to play down the significance of Netanyahu's possible departure, telling Al Jazeera at the Doha Forum that Tehran \"did not care who's running Israel.\" In a subsequent interview with the US commentator Tucker Carlso",
-      "originalTitle": "How Iranians view the prospect of a new Israeli prime minister",
-      "originalDescription": "How Iranians view the prospect of a new Israeli prime minister Submitted by MEE correspondent on Wed, 12/09/2026 - 08:40 Iranians have welcomed the prospect of Benjamin Netanyahu leaving office, but remain divided over whether Gadi Eisenkot would take a different approach towards Tehran A banner depicting US President Donald Trump, Israeli Prime Minister Benjamin Netanyahu, Israel's National Security Minister Itamar Ben-Gvir, US Secretary of Defense Pete Hegseth and Israeli Defence Minister Israel Katz, on a street in Tehran, Iran, on 20 November 2026 (West Asia News Agency via Reuters) Off Iranians have reacted with a mixture of hope and apprehension to the prospect of Benjamin Netanyahu leaving office, with some welcoming the departure of the Israeli prime minister responsible for several ruinous wars, while others warning his potential successor could take an equally hard line towards Tehran and its allies. Gadi Eisenkot, a former Israeli military chief who leads the Yashar party, announced late on Sunday that he had formed an \"emergency government\" which he would put to a vote in the Knesset this week. The announcement came after Israel's inconclusive October election, in which neither Netanyahu's bloc nor the opposition secured a majority. So far, Eisenkot's Yashar party has signed coalition agreements with Avigdor Lieberman’s right-wing Yisrael Beiteinu, Yair Golan’s left-wing Democrats, former Prime Minister Yair Lapid’s Yesh Atid and all six members of former Prime Minister Naftali Bennett’s party. However, with his coalition only having 47 seats in the 120-member Knesset, well short of the 61 needed for a majority, he may need the support or abstentions from Arab-led parties, which hold 19 seats. Iranian Foreign Minister Abbas Araghchi has sought to play down the significance of Netanyahu's possible departure, telling Al Jazeera at the Doha Forum that Tehran \"did not care who's running Israel.\" In a subsequent interview with the US commentator Tucker Carlso",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/iran-tehran-billboard-us-israeli-politicians-20-nov-2026-reuters.jpg.jpg?itok=Be7cIxdS",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T08:50:09+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/how-iranians-view-prospect-new-israeli-prime-minister"
-    },
-    {
-      "id": "935ab0d300fce0d0",
-      "title": "Jombang WBS Strengthens the Fortress of Terrorism Prevention in the Digital and Gaming Era",
-      "description": "WONOSALAM — The Wonosalam Boarding School (WBS) Islamic boarding school in Jombang, East Java, affirmed the active role of Islamic boarding school educational institutions in shielding the younger generation from extremist and terrorist ideologies through a seminar titled \"Prevention...\"",
-      "originalTitle": "WBS Jombang Perkuat Benteng Pencegahan Terorisme di Era Digital dan Gim",
-      "originalDescription": "​WONOSALAM — Pesantren Wonosalam Boarding School (WBS), Jombang Jawa Timur menegaskan peran aktif lembaga pendidikan pesantren dalam membentengi generasi muda dari paham ekstremisme dan terorisme melalui seminar bertajuk \"Pencegahan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/seminar-bertajuk-pencegahan-terorisme-di-era-media-digital-dan_261209154352-593.jpg",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:47:05+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tprseh430/wbs-jombang-perkuat-benteng-pencegahan-terorisme-di-era-digital-dan-gim"
-    },
-    {
-      "id": "5dc47cd36c02b897",
-      "title": "Saudi Cybersecurity Warns of Highly Dangerous Vulnerability in Adobe Products",
-      "description": "The Saudi National Cybersecurity Center issued a very high-level warning regarding a security vulnerability in Adobe products.",
-      "originalTitle": "Keamanan Siber Saudi Peringatkan Celah Sangat Berbahaya di Produk Adobe",
-      "originalDescription": "Pusat Nasional Keamanan Siber Arab Saudi mengeluarkan peringatan tingkat sangat tinggi terkait celah keamanan pada produk Adobe.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796802765406-VKe1Hcm4.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:35:33+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2ve1i3xoy"
-    },
-    {
-      "id": "c09c4bfdb22cd26e",
-      "title": "Inna lillahi wa inna ilayhi raji'un, Senior Imam of Al-Aqsa Mosque, Sheikh Muhammad Battikh, Has Passed Away",
-      "description": "Senior Imam of the Al-Aqsa Mosque, Sheikh Muhammad Juma'a Suleiman Battikh, passed away at the age of 78 after 47 years of service at Al-Aqsa.",
-      "originalTitle": "Innalillahi, Imam Senior Masjid Al-Aqsa Syekh Muhammad Battikh Wafat",
-      "originalDescription": "Imam senior Masjid Al-Aqsa, Syekh Muhammad Juma'a Suleiman Battikh, wafat pada usia 78 tahun setelah 47 tahun mengabdi di Al-Aqsa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002796265_1796805963.webp",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Mosques and Civilization"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:30:49+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/innalillahi-imam-senior-masjid-al-aqsa-syekh-muhammad-battikh-wafat-5Bddm"
-    },
-    {
-      "id": "c6c5611c694fe598",
-      "title": "Netanyahu’s toxic legacy will haunt Israel for years to come",
-      "description": "From the rise of the far right to the genocide inflicted on Gaza, Netanyahu leaves behind a country profoundly changed",
-      "originalTitle": "Netanyahu’s toxic legacy will haunt Israel for years to come",
-      "originalDescription": "From the rise of the far right to the genocide inflicted on Gaza, Netanyahu leaves behind a country profoundly changed",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26336494694626-1796603150.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T08:26:31+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come"
-    },
-    {
-      "id": "c5e19d32255f3e78",
-      "title": "Victim’s Father Disappointed by Lack of Good Faith from Erica Outlander Maut’s Family",
-      "description": "Sunarto, the father of Rachmad Praditya Kusuma, said he has not received compensation nor the arrival of Erica Natasha Risakotta’s family, the driver of the fatal Mitsubishi Outlander.",
-      "originalTitle": "Ayah Korban Kecewa Tak Ada Iktikad Baik dari Keluarga Erica Outlander Maut",
-      "originalDescription": "Sunarto, ayah Rachmad Praditya Kusuma mengaku belum menerima kompensasi maupun kedatangan keluarga Erica Natasha Risakotta, sopir Mitsubishi Outlander maut.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/erica-natasha-risakotta-1796717724535_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:24:21+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8790330/ayah-korban-kecewa-tak-ada-iktikad-baik-dari-keluarga-erica-outlander-maut"
-    },
-    {
-      "id": "351dc280afe41c0e",
-      "title": "Gulf Cooperation Council: Houthi Attacks on Civilian Facilities in Saudi Arabia Are War Crimes",
-      "description": "The Secretary-General of the Gulf Cooperation Council strongly condemned the Houthi attacks on civilian facilities in Saudi Arabia and demanded accountability from the perpetrators.",
-      "originalTitle": "Dewan Kerja Sama Teluk: Serangan Houthi ke Fasilitas Sipil di Saudi Adalah Kejahatan Perang",
-      "originalDescription": "Sekjen Dewan Kerja Sama Teluk mengecam keras serangan Houthi ke fasilitas sipil di Arab Saudi dan menuntut pertanggungjawaban pelaku.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796803725961-y4GGpi8a.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:19:05+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ibeibusvz"
-    },
-    {
-      "id": "1b0d1d5321b5122c",
-      "title": "UK targets 7 promising sectors to strengthen investment ties with Saudi Arabia",
-      "description": "RIYADH: Saudi Arabia and the UK are moving to expand their investment partnership by focusing on seven promising sectors including financial services, infrastructure, and artificial intelligence. Energy and clean technology, digital innovation, healthcare and advanced manufacturing are also among the targeted sectors, according to Al-Eqtisadiah. The shift aims to move economic relations from trade agreements toward institutional investment and long-term partnerships. A British government spokesp",
-      "originalTitle": "UK targets 7 promising sectors to strengthen investment ties with Saudi Arabia",
-      "originalDescription": "RIYADH: Saudi Arabia and the UK are moving to expand their investment partnership by focusing on seven promising sectors including financial services, infrastructure, and artificial intelligence. Energy and clean technology, digital innovation, healthcare and advanced manufacturing are also among the targeted sectors, according to Al-Eqtisadiah. The shift aims to move economic relations from trade agreements toward institutional investment and long-term partnerships. A British government spokesp",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796804030142-274c9ccb12c75ccd.png",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:15:56+00:00",
-      "originalUrl": "https://www.arabnews.com/business/uk-targets-7-promising-sectors-to-strengthen-investment-ties-with-saudi-arabia-3015755"
-    },
-    {
-      "id": "f8cac43d7601c1cd",
-      "title": "Huda El-Mufti fronts Dolce & Gabbana Beauty’s festive campaign",
-      "description": "DUBAI: Egyptian actress Huda El-Mufti, Dolce & Gabbana’s regional ambassador for the Middle East, is the face of the Italian label’s 2026 festive beauty campaign. The brand released the images on Instagram over the past few days. The campaign was shot by Italian photographer Nima Benati. In one portrait, set against a deep red backdrop, the actress wore a black top woven with gold brocade and ruby-toned drop earrings, her hair parted in the center and swept back. Her makeup featured gold eyeshad",
-      "originalTitle": "Huda El-Mufti fronts Dolce & Gabbana Beauty’s festive campaign",
-      "originalDescription": "DUBAI: Egyptian actress Huda El-Mufti, Dolce & Gabbana’s regional ambassador for the Middle East, is the face of the Italian label’s 2026 festive beauty campaign. The brand released the images on Instagram over the past few days. The campaign was shot by Italian photographer Nima Benati. In one portrait, set against a deep red backdrop, the actress wore a black top woven with gold brocade and ruby-toned drop earrings, her hair parted in the center and swept back. Her makeup featured gold eyeshad",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796803735119-7bc46cd79b0c945f.png",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:10:38+00:00",
-      "originalUrl": "https://www.arabnews.com/fashion/huda-el-mufti-fronts-dolce-gabbana-beautys-festive-campaign-3015751"
-    },
-    {
-      "id": "9bf6c38f166404aa",
-      "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-      "description": "British Palestinian filmmaker Said Zagha dedicated the Best British Short Film award for Coyotes at the BIFA.",
-      "originalTitle": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-      "originalDescription": "British Palestinian filmmaker Said Zagha dedicated the Best British Short Film award for Coyotes at the BIFA.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796803463.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T08:09:37+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza"
-    },
-    {
-      "id": "958641d7c8e831a0",
-      "title": "Saudi Arabia’s fixed investment rises 3.9% in Q3",
-      "description": "RIYADH: Saudi Arabia’s gross fixed capital formation rose 3.9 percent year on year to SR361.9 billion ($96.5 billion) in the third quarter of 2026, as growth in non-government investment offset a decline in state spending, official data showed. According to the latest report released by the Ministry of Investment, non-government gross fixed capital formation increased 7 percent to SR316.6 billion, accounting for 87.5 percent of total investment during the quarter. Government GFCF, by contrast,",
-      "originalTitle": "Saudi Arabia’s fixed investment rises 3.9% in Q3",
-      "originalDescription": "RIYADH: Saudi Arabia’s gross fixed capital formation rose 3.9 percent year on year to SR361.9 billion ($96.5 billion) in the third quarter of 2026, as growth in non-government investment offset a decline in state spending, official data showed. According to the latest report released by the Ministry of Investment, non-government gross fixed capital formation increased 7 percent to SR316.6 billion, accounting for 87.5 percent of total investment during the quarter. Government GFCF, by contrast,",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796803394909-c4ee6b8e7c6dc4f0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:06:40+00:00",
-      "originalUrl": "https://www.arabnews.com/business/saudi-arabias-fixed-investment-rises-39-in-q3-3015743"
-    },
-    {
-      "id": "d844cb8bde2aa402",
-      "title": "Number of Logistics Hubs in Saudi Arabia Rises to 24 in 2025",
-      "description": "2025 statistics show that the number of active logistics centers in Saudi Arabia has increased to 24 centers, with a total area of 34.7 million square meters.",
-      "originalTitle": "Jumlah Pusat Logistik di Arab Saudi Naik Jadi 24 pada 2025",
-      "originalDescription": "Statistik 2025 menunjukkan jumlah pusat logistik aktif di Arab Saudi meningkat menjadi 24 pusat dengan luas total 34,7 juta meter persegi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796803534582-tsl4fxMi.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:05:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/drjwfsnhl"
     }
   ]
 }
