@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-11T15:53:47.612218+00:00",
+  "lastUpdated": "2026-12-11T17:50:41.327974+00:00",
   "total": 500,
-  "newArticles": 238,
+  "newArticles": 220,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 2,
+      "accepted": 8,
+      "filtered": 17,
+      "filteredFootball": 5,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -45,39 +45,39 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "success",
-      "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7958c8035e80>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "ANTARA Dunia",
-      "status": "success",
-      "raw": 20,
-      "accepted": 3,
-      "filtered": 17,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7958c804dbb0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "success",
-      "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7958c804cd10>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Middle East Eye",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 12,
-      "filtered": 38,
+      "accepted": 13,
+      "filtered": 37,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
-      "filteredFootball": 12,
+      "accepted": 23,
+      "filtered": 27,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 5,
-      "filtered": 5,
+      "accepted": 4,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -252,10 +252,10 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 341,
+    "translatedArticles": 335,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4937
+    "cacheEntries": 4978
   },
   "images": {
     "found": 500,
@@ -263,11 +263,186 @@
   },
   "articles": [
     {
+      "id": "64fb11c89cf982a5",
+      "title": "Israeli ambassador to Washington resigns after change of government",
+      "description": "Israeli ambassador to Washington resigns after change of government Israel’s ambassador to the US has tendered his resignation in a letter to the country’s new prime minister, Gadi Eisenkot. Yechiel Leiter, who was appointed to the role by former Prime Minister Benjamin Netanyahu, informed Eisenkot on Friday that he would step down in the coming weeks.",
+      "originalTitle": "Israeli ambassador to Washington resigns after change of government",
+      "originalDescription": "Israeli ambassador to Washington resigns after change of government Israel’s ambassador to the US has tendered his resignation in a letter to the country’s new prime minister, Gadi Eisenkot. Yechiel Leiter, who was appointed to the role by former Prime Minister Benjamin Netanyahu, informed Eisenkot on Friday that he would step down in the coming weeks.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20drone%20view%20shows%20vessels%20in%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%20June%2015%2C%202026.%20Reuters.JPG",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T17:39:15+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-washington-resigns-after-change-government"
+    },
+    {
+      "id": "4732a998716974df",
+      "title": "Hezbollah escalates as Amal closes ranks, upending Beirut’s bet on its isolation",
+      "description": "Hezbollah escalates as Amal closes ranks, upending Beirut’s bet on its isolation Submitted by MEE correspondent on Fri, 12/11/2026 - 15:55 Hezbollah supporters blocked roads in central Beirut, forcing cabinet session postponement A supporter waves a Hezbollah flag as demonstrators block a road leading to the government palace during an anti-government protest in Beirut on 10 December 2026 (AFP) Off Hezbollah has escalated its standoff with the Lebanese government, preventing ministers from reaching a cabinet session in central Beirut, in a move that coincided with a significant shift by its ally, the Amal Movement. The session at the Grand Serail, scheduled for Thursday, was the first since the government decided on 1 December to refer the case of a truck carrying Hezbollah explosives, seized at Dahr al-Baidar in October, to the Judicial Council, Lebanon’s highest court for crimes against state security. Ahead of the meeting, Hezbollah called on its supporters to take part in what it described as “a day of popular protest against the authorities and their unjust decisions against their own people and their resistance”. Protesters gathered in Riad al-Solh Square, opposite the Serail, and blocked the surrounding roads with burning tyres and trucks. Prime Minister Nawaf Salam was forced to call off the meeting. \"It is regrettable that the continued blocking of roads in the capital has prevented a number of ministers from attending the cabinet session scheduled for 3pm today, which has made it necessary to postpone it until next week,” he said in a statement. The session had been due to discuss a Qatari initiative to support Lebanon’s electricity sector, as well as public sector reforms. Amal changes course More significant than the roadblocks was the decision by Amal, led by Parliament Speaker Nabih Berri, to join Hezbollah in boycotting the session. Since the case referral, Amal had kept its distance from Hezbollah’s street campaign. Its two ministers voted against th",
+      "originalTitle": "Hezbollah escalates as Amal closes ranks, upending Beirut’s bet on its isolation",
+      "originalDescription": "Hezbollah escalates as Amal closes ranks, upending Beirut’s bet on its isolation Submitted by MEE correspondent on Fri, 12/11/2026 - 15:55 Hezbollah supporters blocked roads in central Beirut, forcing cabinet session postponement A supporter waves a Hezbollah flag as demonstrators block a road leading to the government palace during an anti-government protest in Beirut on 10 December 2026 (AFP) Off Hezbollah has escalated its standoff with the Lebanese government, preventing ministers from reaching a cabinet session in central Beirut, in a move that coincided with a significant shift by its ally, the Amal Movement. The session at the Grand Serail, scheduled for Thursday, was the first since the government decided on 1 December to refer the case of a truck carrying Hezbollah explosives, seized at Dahr al-Baidar in October, to the Judicial Council, Lebanon’s highest court for crimes against state security. Ahead of the meeting, Hezbollah called on its supporters to take part in what it described as “a day of popular protest against the authorities and their unjust decisions against their own people and their resistance”. Protesters gathered in Riad al-Solh Square, opposite the Serail, and blocked the surrounding roads with burning tyres and trucks. Prime Minister Nawaf Salam was forced to call off the meeting. \"It is regrettable that the continued blocking of roads in the capital has prevented a number of ministers from attending the cabinet session scheduled for 3pm today, which has made it necessary to postpone it until next week,” he said in a statement. The session had been due to discuss a Qatari initiative to support Lebanon’s electricity sector, as well as public sector reforms. Amal changes course More significant than the roadblocks was the decision by Amal, led by Parliament Speaker Nabih Berri, to join Hezbollah in boycotting the session. Since the case referral, Amal had kept its distance from Hezbollah’s street campaign. Its two ministers voted against th",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/hezbollah-protest-beirut-10-dec-2026-afp.jpg.jpg?itok=DzrQKqzJ",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T17:12:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/hezbollah-escalates-amal-closes-ranks-upending-beiruts-bet-groups-isolation"
+    },
+    {
+      "id": "5c35559712fec412",
+      "title": "Saudi Ministry of Interior Wins Prince Naif Award for Security Media Innovation",
+      "description": "The Saudi Arabian Ministry of Interior won first place in the Prince Naif Award for Arab Security 2025 in the security media innovation category.",
+      "originalTitle": "Kementerian Dalam Negeri Arab Saudi Raih Penghargaan Pangeran Naif untuk Inovasi Media Keamanan",
+      "originalDescription": "Kementerian Dalam Negeri Arab Saudi meraih juara pertama Penghargaan Pangeran Naif untuk Keamanan Arab 2025 pada kategori inovasi media keamanan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797002813743-gnX7rjwS.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T17:07:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/dwlfo3w4n"
+    },
+    {
+      "id": "adf553043739f929",
+      "title": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
+      "description": "Foreign Minister Sergey Lavrov argues that trusting the West has not worked for Russians.",
+      "originalTitle": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
+      "originalDescription": "Foreign Minister Sergey Lavrov argues that trusting the West has not worked for Russians.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797005024.jpg?resize=1920%2C1080&quality=80",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T17:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine"
+    },
+    {
+      "id": "0d64b035380cfd6d",
+      "title": "Israeli air strikes kill four, injure 12, in Gaza since dawn",
+      "description": "Israeli air strikes kill four, injure 12, in Gaza since dawn Multiple Israeli air strikes across several parts of the Gaza Strip have killed at least four people and wounded 12 others since dawn, Al Jazeera reported, citing hospital sources. Israel’s war on Gaza has killed at least 74,826 people and wounded 176,485 others since 7 October 2023, according to the latest tally from health officials in the Strip.",
+      "originalTitle": "Israeli air strikes kill four, injure 12, in Gaza since dawn",
+      "originalDescription": "Israeli air strikes kill four, injure 12, in Gaza since dawn Multiple Israeli air strikes across several parts of the Gaza Strip have killed at least four people and wounded 12 others since dawn, Al Jazeera reported, citing hospital sources. Israel’s war on Gaza has killed at least 74,826 people and wounded 176,485 others since 7 October 2023, according to the latest tally from health officials in the Strip.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20drone%20view%20shows%20vessels%20in%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%20June%2015%2C%202026.%20Reuters.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T16:59:27+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-kill-injure-12-gaza-dawn"
+    },
+    {
+      "id": "a017f20d0c50d9a1",
+      "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+      "description": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "originalTitle": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+      "originalDescription": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-16.37.14-1797007163.png?resize=1200%2C675",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T16:54:56+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot"
+    },
+    {
+      "id": "9f8a71469e1715f2",
+      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+      "description": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
+      "originalTitle": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+      "originalDescription": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797006100.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T16:22:34+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226"
+    },
+    {
       "id": "77960fd2fafb9c27",
       "title": "Turkey reinstates two Kurdish mayors after years of state-appointed administration",
-      "description": "Turkey reinstates two Kurdish mayors after years of state-appointed administration Submitted by Alex MacDonald on Fri, 12/11/2026 - 14:20 Reinstatement of Mardin Mayor Ahmet Turk and Siirt's Sofya Alagas marks an apparent thaw, though dozens of authorities remain under administration Co-leaders of pro-Kurdish Peoples’ Equality and Democracy Party (DEM Party) Tuncer Bakirhan (2nd R) and Tulay Hatimogullari (2nd L) and mayor of Mardin Ahmet Turk (L), pictured in January 2026 (Ilyas Akengin / AFP) Off Turkey has reinstated two Kurdish mayors in an apparently unprecedented move following years of state-appointed administration. Mayor of Mardin Ahmet Turk and Siirt's Mayor Sofya Alagas were both re-elected in May 2024, but were suspended several months later and replaced with \"trustees\" after \"terrorism\" investigations were opened against them. On Thursday, the interior ministry said the mayors had resumed their duties because the law requires that suspension decisions be reviewed every two months and lifted if their continued suspension was no longer deemed to serve the public interest. Turk, a veteran politician who was first elected as an MP in 1973 and became mayor of Mardin in 2014, welcomed the move, calling it a \"promising step towards the advancement of the peace and democratic society process\". He said he would resume his duties on Friday morning. While Turk has been dismissed from his role as mayor three times, this is the first time he's been reinstated. \"Our struggle for a just, equal and free life, which we have advocated for years, will continue with the same determination. This process will reach its goal through the collective efforts of all of us,\" he wrote on X. He also suggested the interior ministry was ending the practice of imposing trustees on local authorities, which has primarily been used since 2014 to target the pro-Kurdish Peoples' Democracy Party (HDP) and its successor, the Peoples' Equality and Democracy (DEM) Party. However, five cities an",
+      "description": "Turkey reinstates two Kurdish mayors after years of state-appointed administration Submitted by Alex MacDonald on Fri, 12/11/2026 - 14:20 Reinstatement of Mardin's Ahmet Turk and Siirt's Sofya Alagas marks an apparent thaw, though dozens of municipalities remain under control of state-appointed trustees Co-leaders of pro-Kurdish Peoples’ Equality and Democracy Party (DEM Party) Tuncer Bakirhan (2nd R) and Tulay Hatimogullari (2nd L) and mayor of Mardin Ahmet Turk (L), pictured in January 2026 (Ilyas Akengin / AFP) Off Turkey has reinstated two Kurdish mayors in an apparently unprecedented move following years of state-appointed administration. Mayor of Mardin Ahmet Turk and Siirt's Mayor Sofya Alagas were both re-elected in May 2024, but were suspended several months later and replaced with \"trustees\" after \"terrorism\" investigations were opened against them. On Thursday, the interior ministry said the mayors had resumed their duties because the law requires that suspension decisions be reviewed every two months and lifted if their continued suspension was no longer deemed to serve the public interest. Turk, a veteran politician who was first elected as an MP in 1973 and became mayor of Mardin in 2014, welcomed the move, calling it a \"promising step towards the advancement of the peace and democratic society process\". He said he would resume his duties on Friday morning. While Turk has been dismissed from his role as mayor three times, this is the first time he's been reinstated. \"Our struggle for a just, equal and free life, which we have advocated for years, will continue with the same determination. This process will reach its goal through the collective efforts of all of us,\" he wrote on X. He also suggested the interior ministry was ending the practice of imposing trustees on local authorities, which has primarily been used since 2014 to target the pro-Kurdish Peoples' Democracy Party (HDP) and its successor, the Peoples' Equality and Democracy (DEM) Party. How",
       "originalTitle": "Turkey reinstates two Kurdish mayors after years of state-appointed administration",
-      "originalDescription": "Turkey reinstates two Kurdish mayors after years of state-appointed administration Submitted by Alex MacDonald on Fri, 12/11/2026 - 14:20 Reinstatement of Mardin Mayor Ahmet Turk and Siirt's Sofya Alagas marks an apparent thaw, though dozens of authorities remain under administration Co-leaders of pro-Kurdish Peoples’ Equality and Democracy Party (DEM Party) Tuncer Bakirhan (2nd R) and Tulay Hatimogullari (2nd L) and mayor of Mardin Ahmet Turk (L), pictured in January 2026 (Ilyas Akengin / AFP) Off Turkey has reinstated two Kurdish mayors in an apparently unprecedented move following years of state-appointed administration. Mayor of Mardin Ahmet Turk and Siirt's Mayor Sofya Alagas were both re-elected in May 2024, but were suspended several months later and replaced with \"trustees\" after \"terrorism\" investigations were opened against them. On Thursday, the interior ministry said the mayors had resumed their duties because the law requires that suspension decisions be reviewed every two months and lifted if their continued suspension was no longer deemed to serve the public interest. Turk, a veteran politician who was first elected as an MP in 1973 and became mayor of Mardin in 2014, welcomed the move, calling it a \"promising step towards the advancement of the peace and democratic society process\". He said he would resume his duties on Friday morning. While Turk has been dismissed from his role as mayor three times, this is the first time he's been reinstated. \"Our struggle for a just, equal and free life, which we have advocated for years, will continue with the same determination. This process will reach its goal through the collective efforts of all of us,\" he wrote on X. He also suggested the interior ministry was ending the practice of imposing trustees on local authorities, which has primarily been used since 2014 to target the pro-Kurdish Peoples' Democracy Party (HDP) and its successor, the Peoples' Equality and Democracy (DEM) Party. However, five cities an",
+      "originalDescription": "Turkey reinstates two Kurdish mayors after years of state-appointed administration Submitted by Alex MacDonald on Fri, 12/11/2026 - 14:20 Reinstatement of Mardin's Ahmet Turk and Siirt's Sofya Alagas marks an apparent thaw, though dozens of municipalities remain under control of state-appointed trustees Co-leaders of pro-Kurdish Peoples’ Equality and Democracy Party (DEM Party) Tuncer Bakirhan (2nd R) and Tulay Hatimogullari (2nd L) and mayor of Mardin Ahmet Turk (L), pictured in January 2026 (Ilyas Akengin / AFP) Off Turkey has reinstated two Kurdish mayors in an apparently unprecedented move following years of state-appointed administration. Mayor of Mardin Ahmet Turk and Siirt's Mayor Sofya Alagas were both re-elected in May 2024, but were suspended several months later and replaced with \"trustees\" after \"terrorism\" investigations were opened against them. On Thursday, the interior ministry said the mayors had resumed their duties because the law requires that suspension decisions be reviewed every two months and lifted if their continued suspension was no longer deemed to serve the public interest. Turk, a veteran politician who was first elected as an MP in 1973 and became mayor of Mardin in 2014, welcomed the move, calling it a \"promising step towards the advancement of the peace and democratic society process\". He said he would resume his duties on Friday morning. While Turk has been dismissed from his role as mayor three times, this is the first time he's been reinstated. \"Our struggle for a just, equal and free life, which we have advocated for years, will continue with the same determination. This process will reach its goal through the collective efforts of all of us,\" he wrote on X. He also suggested the interior ministry was ending the practice of imposing trustees on local authorities, which has primarily been used since 2014 to target the pro-Kurdish Peoples' Democracy Party (HDP) and its successor, the Peoples' Equality and Democracy (DEM) Party. How",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -689,6 +864,31 @@
       "originalUrl": "https://saudigazette.com.sa/article/666904/saudi-arabia/coalition-intercepts-three-houthi-drones-launched-toward-saudi-arabia-destroys-training-camp"
     },
     {
+      "id": "b991326f867b8801",
+      "title": "NU Banjar’s Falakiyah Institute Trains Young NU Cadres in the Theory and Practice of Islamic Astronomy",
+      "description": "LFNU Banjar held a seminar and practical training on Islamic astronomy to cultivate cadres who will serve as a reference for the community in matters of worship.",
+      "originalTitle": "Lembaga Falakiyah PCNU Banjar Latih Kader Muda NU Pelajari Ilmu Falak Teori dan Praktik",
+      "originalDescription": "LFNU Banjar menggelar seminar dan praktik ilmu falak untuk mencetak kader yang menjadi rujukan umat dalam persoalan ibadah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/falak-banjar_1797001704.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T14:30:19+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/lembaga-falakiyah-pcnu-banjar-latih-kader-muda-nu-pelajari-ilmu-falak-teori-dan-praktik-qveMV"
+    },
+    {
       "id": "b230edd4ed2a8db6",
       "title": "Crown Prince Cancels Attendance at G20 Summit, Foreign Minister to Represent Saudi Arabia",
       "description": "Crown Prince Mohammed bin Salman canceled his attendance at next week’s G20 Summit in order to oversee the security of citizens and residents in Saudi Arabia.",
@@ -812,6 +1012,31 @@
       "region": "",
       "publishedAt": "2026-12-11T14:10:52+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8794390/4-fakta-kakek-di-bekasi-tikam-tetangga-gara-gara-berisik"
+    },
+    {
+      "id": "3573f32abce1e7cd",
+      "title": "Saudi coalition shoots down Houthi drone in the western region.",
+      "description": "The spokesperson of the Saudi Arabian Coalition in Yemen announced that the air defense system successfully intercepted and destroyed a Houthi drone heading toward the west of the kingdom.",
+      "originalTitle": "Koalisi Arab Saudi Tembak Jatuh Drone Houthi di Wilayah Barat",
+      "originalDescription": "Juru bicara Koalisi Arab Saudi di Yaman mengumumkan sistem pertahanan udara berhasil mencegat dan menghancurkan drone Houthi yang mengarah ke barat kerajaan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796997128409-oNKEmzKN.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T14:00:20+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gjm3f4y9q"
     },
     {
       "id": "f86e8e994077d89c",
@@ -1242,9 +1467,9 @@
     {
       "id": "09616f50e96d0541",
       "title": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy",
-      "description": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy Submitted by Lubna Masarwa on Thu, 12/10/2026 - 18:42 Eisenkot's cabinet was sworn in as the government of change. However, when it comes to Gaza, this change is merely cosmetic, allowing western leaders to look away while genocide grinds A Palestinian man carries a toddler as he walks through floodwaters past flooded tents in Gaza City on 5 December, 2026 (Omar Al-Qatta/AFP) Off A mother half-submerged in floodwater holds her head in despair. Mattresses, shoes and kitchen pots are floating, amid a desperate scramble to save the canned food. Another woman holds two children as she tries to get out of the swamp that destroyed her tent in Gaza. “Where should we go? Where should we go?” she shouts with despair. “We can’t handle this anymore.” Two-year-olds and three-year-olds are shaking from the cold. One child is wrapped in a plastic bag for protection from the driving winter storm. In the background, there are sounds of shooting and bombing. Three children who have become numb to these conditions don’t even stop as they drag their jerrycans, which are almost as heavy as they are. One man thought he had prepared for this, with a door to the family’s tent, a wardrobe, mattresses, and a bed for their new baby. “Look at how everything has been submerged and destroyed by the floodwater,” he said. “We survived the killing during the war and were displaced from one place to another. Now we are drowning in rainwater.” Another displaced Palestinian told Middle East Eye: “This is only the beginning of winter, and the tents have already been destroyed.What is the world waiting to see?” Deadly storms Thirteen people have died as a result of severe weather conditions over the past month, according to Gaza’s health ministry. Ten of those deaths were caused by extreme cold: one child died of exposure, and nine from pneumonia and acute respiratory diseases. Seven of the 10 were elderly people. The remaining cases include",
+      "description": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy Submitted by Lubna Masarwa on Thu, 12/10/2026 - 18:42 Eisenkot's cabinet was sworn in as the government of change. However, when it comes to Gaza, this is cosmetic, allowing western leaders to look away while genocide grinds on A Palestinian man carries a toddler as he walks through floodwaters past flooded tents in Gaza City on 5 December, 2026 (Omar Al-Qatta/AFP) Off A mother half-submerged in floodwater holds her head in despair. Mattresses, shoes and kitchen pots are floating, amid a desperate scramble to save the canned food. Another woman holds two children as she tries to get out of the swamp that destroyed her tent in Gaza. “Where should we go? Where should we go?” she shouts in despair. “We can’t handle this anymore.” Two-year-olds and three-year-olds are shaking from the cold. One child is wrapped in a plastic bag for protection from the driving winter storm. In the background, there are sounds of shooting and bombing. Three children who have become numb to these conditions don’t even stop as they drag their jerrycans, which are almost as heavy as they are. One man thought he had prepared for this, with a door to the family’s tent, a wardrobe, mattresses, and a bed for their new baby. “Look at how everything has been submerged and destroyed by the floodwater,” he said. “We survived the killing during the war and were displaced from one place to another. Now we are drowning in rainwater.” Another displaced Palestinian told Middle East Eye: “This is only the beginning of winter, and the tents have already been destroyed. What is the world waiting to see?” Deadly storms Thirteen people died as a result of severe weather conditions over the past month, according to Gaza’s health ministry. Ten of those deaths were caused by extreme cold: one child died of exposure, and nine from pneumonia and acute respiratory diseases. Seven of the 10 were elderly people. The remaining cases included a child who dro",
       "originalTitle": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy",
-      "originalDescription": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy Submitted by Lubna Masarwa on Thu, 12/10/2026 - 18:42 Eisenkot's cabinet was sworn in as the government of change. However, when it comes to Gaza, this change is merely cosmetic, allowing western leaders to look away while genocide grinds A Palestinian man carries a toddler as he walks through floodwaters past flooded tents in Gaza City on 5 December, 2026 (Omar Al-Qatta/AFP) Off A mother half-submerged in floodwater holds her head in despair. Mattresses, shoes and kitchen pots are floating, amid a desperate scramble to save the canned food. Another woman holds two children as she tries to get out of the swamp that destroyed her tent in Gaza. “Where should we go? Where should we go?” she shouts with despair. “We can’t handle this anymore.” Two-year-olds and three-year-olds are shaking from the cold. One child is wrapped in a plastic bag for protection from the driving winter storm. In the background, there are sounds of shooting and bombing. Three children who have become numb to these conditions don’t even stop as they drag their jerrycans, which are almost as heavy as they are. One man thought he had prepared for this, with a door to the family’s tent, a wardrobe, mattresses, and a bed for their new baby. “Look at how everything has been submerged and destroyed by the floodwater,” he said. “We survived the killing during the war and were displaced from one place to another. Now we are drowning in rainwater.” Another displaced Palestinian told Middle East Eye: “This is only the beginning of winter, and the tents have already been destroyed.What is the world waiting to see?” Deadly storms Thirteen people have died as a result of severe weather conditions over the past month, according to Gaza’s health ministry. Ten of those deaths were caused by extreme cold: one child died of exposure, and nine from pneumonia and acute respiratory diseases. Seven of the 10 were elderly people. The remaining cases include",
+      "originalDescription": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy Submitted by Lubna Masarwa on Thu, 12/10/2026 - 18:42 Eisenkot's cabinet was sworn in as the government of change. However, when it comes to Gaza, this is cosmetic, allowing western leaders to look away while genocide grinds on A Palestinian man carries a toddler as he walks through floodwaters past flooded tents in Gaza City on 5 December, 2026 (Omar Al-Qatta/AFP) Off A mother half-submerged in floodwater holds her head in despair. Mattresses, shoes and kitchen pots are floating, amid a desperate scramble to save the canned food. Another woman holds two children as she tries to get out of the swamp that destroyed her tent in Gaza. “Where should we go? Where should we go?” she shouts in despair. “We can’t handle this anymore.” Two-year-olds and three-year-olds are shaking from the cold. One child is wrapped in a plastic bag for protection from the driving winter storm. In the background, there are sounds of shooting and bombing. Three children who have become numb to these conditions don’t even stop as they drag their jerrycans, which are almost as heavy as they are. One man thought he had prepared for this, with a door to the family’s tent, a wardrobe, mattresses, and a bed for their new baby. “Look at how everything has been submerged and destroyed by the floodwater,” he said. “We survived the killing during the war and were displaced from one place to another. Now we are drowning in rainwater.” Another displaced Palestinian told Middle East Eye: “This is only the beginning of winter, and the tents have already been destroyed. What is the world waiting to see?” Deadly storms Thirteen people died as a result of severe weather conditions over the past month, according to Gaza’s health ministry. Ten of those deaths were caused by extreme cold: one child died of exposure, and nine from pneumonia and acute respiratory diseases. Seven of the 10 were elderly people. The remaining cases included a child who dro",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -12603,231 +12828,6 @@
       "region": "",
       "publishedAt": "2026-12-09T07:21:48+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5909263/kemenekraf-dukung-jember-fashion-carnaval-tembus-pasar-global"
-    },
-    {
-      "id": "26dcf62bbf9aec35",
-      "title": "OJK states that the assets under management of Sharia mutual funds have reached IDR 86.7 trillion",
-      "description": "The Financial Services Authority (OJK) reported that the net asset value (NAV) or managed funds of Sharia mutual funds reached IDR 86.7 ...",
-      "originalTitle": "OJK sebut dana kelolaan reksa dana syariah capai Rp86,7 triliun",
-      "originalDescription": "Otoritas Jasa Keuangan (OJK) melaporkan nilai aktiva bersih (NAB) atau dana kelolaan reksa dana syariah mencapai Rp86,7 ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/WhatsApp-Image-2026-12-09-at-2.02.51-PM_1.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:16:09+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5909243/ojk-sebut-dana-kelolaan-reksa-dana-syariah-capai-rp867-triliun"
-    },
-    {
-      "id": "a024ef8abb8c2bdf",
-      "title": "Saudi Arabia’s Delivery Sector Records 409.4 Million Orders in 2025",
-      "description": "The General Authority for Statistics announced that the delivery sector in Saudi Arabia recorded 409.4 million orders and more than 230 million deliveries in 2025.",
-      "originalTitle": "Sektor Pengiriman di Arab Saudi Catat 409,4 Juta Pesanan pada 2025",
-      "originalDescription": "Otoritas Umum Statistik mengumumkan sektor pengiriman di Arab Saudi mencatat 409,4 juta pesanan dan lebih dari 230 juta pengiriman pada 2025.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796798309800-YLUGi4k8.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:15:43+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/39yuh1pww"
-    },
-    {
-      "id": "2f229739b58ca758",
-      "title": "West Sumatra Provincial Prosecutor's Office Investigates Three Suspected Corruption Cases Involving a Mosque and Bank Loans",
-      "description": "The West Sumatra High Prosecutor’s Office (Kejati Sumbar) is handling three alleged corruption cases currently at the stage of ...",
-      "originalTitle": "Kejati Sumbar usut tiga dugaan korupsi masjid dan kredit bank",
-      "originalDescription": "Kejaksaan Tinggi Sumatera Barat (Kejati Sumbar) menangani tiga perkara dugaan korupsi yang saat ini berada pada tahap ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1001448144.jpg",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:11:50+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5909227/kejati-sumbar-usut-tiga-dugaan-korupsi-masjid-dan-kredit-bank"
-    },
-    {
-      "id": "7c31ac8ed6097854",
-      "title": "The number of shipping containers at Saudi Arabian ports rose by 23.12% in November 2026",
-      "description": "Saudi Arabia’s ports recorded a 23.12% increase in the number of containers handled in November 2026, reaching 872,321 units.",
-      "originalTitle": "Jumlah Peti Kemas di Pelabuhan Arab Saudi Naik 23,12% pada November 2026",
-      "originalDescription": "Pelabuhan Arab Saudi mencatat kenaikan 23,12% dalam jumlah peti kemas yang ditangani pada November 2026, mencapai 872.321 unit.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796799530949-fg9x3IB6.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:10:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/uke0gmzwk"
-    },
-    {
-      "id": "b35bd477b65f8301",
-      "title": "KPK: APIP or inspectorates are the key to reducing surprise operations against regional heads",
-      "description": "The Corruption Eradication Commission stated that the government’s internal supervisory apparatus (APIP) or inspectorates have become one of the ...",
-      "originalTitle": "KPK: APIP atau inspektorat jadi kunci kurangi OTT kepala daerah",
-      "originalDescription": "Komisi Pemberantasan Korupsi menyatakan aparat pengawas internal pemerintah (APIP) atau inspektorat menjadi salah satu ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG_0927.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:05:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5909203/kpk-apip-atau-inspektorat-jadi-kunci-kurangi-ott-kepala-daerah"
-    },
-    {
-      "id": "8d75bc272718dba6",
-      "title": "MPR Urges Consensus-Based Deliberation in the Selection of a Vice Presidential Successor",
-      "description": "Consensus-based deliberation (musyawarah mufakat) is the primary option in the vice-presidential election held by the Indonesian People's Consultative Assembly (MPR RI) during the Plenary Session on Friday, December 11, 2026.",
-      "originalTitle": "MPR Dorong Musyawarah Mufakat dalam Pemilihan Pengganti Wapres",
-      "originalDescription": "Musyawarah mufakat menjadi opsi utama dalam pemilihan wapres yang digelar MPR RI pada Sidang Paripurna pada Jumat, 11 Desember 2026.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/musyawarah-pemilihan-wapres_1796800560.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:00:33+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/mpr-dorong-musyawarah-mufakat-dalam-pemilihan-pengganti-wapres-RyRUy"
-    },
-    {
-      "id": "36438e09b39b8d78",
-      "title": "Baznas partners with HKTI to eradicate poverty through the Food Barn Program.",
-      "description": "Chairman of the National Zakat Management Agency (Baznas) of the Republic of Indonesia, Sodik Mudjahid, partners with the Indonesian Farmers' Harmony Association (HKTI) and ...",
-      "originalTitle": "Baznas gandeng HKTI entaskan kemiskinan lewat Program Lumbung Pangan",
-      "originalDescription": "Ketua Badan Amil Zakat Nasional (Baznas) RI Sodik Mudjahid menggandeng Himpunan Kerukunan Tani Indonesia (HKTI) dan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000591871.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T06:49:21+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5909179/baznas-gandeng-hkti-entaskan-kemiskinan-lewat-program-lumbung-pangan"
-    },
-    {
-      "id": "79d6dc098dd2beec",
-      "title": "Sub-Zero Temperatures: Here Is Saudi Arabia’s Weather Forecast for Today",
-      "description": "The weather in Saudi Arabia this Wednesday is expected to be very cold with the minimum temperature dropping below zero degrees and a potential for frost in the northern region.",
-      "originalTitle": "Suhu di Bawah Nol Derajat, Inilah Prakiraan Cuaca Arab Saudi Hari Ini",
-      "originalDescription": "Cuaca di Arab Saudi hari Rabu ini diperkirakan sangat dingin dengan suhu minimum turun di bawah nol derajat dan potensi embun beku di wilayah utara.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796796728333-W4oBZ_Ah.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T06:20:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/haszk2g9l"
-    },
-    {
-      "id": "8ac02b9e7901abf2",
-      "title": "2,000 students in Bulukumba participate in Makesta Raya, study Aswaja up to the thoughts of Gus Dur.",
-      "description": "A total of 2,000 santri in Bulukumba participated in the Grand Makesta, with materials covering Aswaja, organizational skills, moderate Islam, and Gus Dur’s thought.",
-      "originalTitle": "2.000 Santri di Bulukumba Ikuti Makesta Raya, Pelajari Aswaja hingga Pemikiran Gus Dur",
-      "originalDescription": "Sebanyak 2.000 santri di Bulukumba mengikuti Makesta Raya dengan materi Aswaja, keorganisasian, Islam moderat, dan pemikiran Gus Dur.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/makesta-raya_1796798222.webp",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T06:00:43+00:00",
-      "originalUrl": "https://www.nu.or.id/daerah/2-000-santri-di-bulukumba-ikuti-makesta-raya-pelajari-aswaja-hingga-pemikiran-gus-dur-vEH2Y"
     }
   ]
 }
