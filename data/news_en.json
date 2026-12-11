@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-11T01:59:35.943413+00:00",
+  "lastUpdated": "2026-12-11T03:56:49.180056+00:00",
   "total": 500,
-  "newArticles": 238,
+  "newArticles": 229,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 36,
-      "accepted": 3,
-      "filtered": 33,
+      "accepted": 2,
+      "filtered": 34,
       "filteredFootball": 0,
       "translated": 36,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 12,
-      "filtered": 38,
-      "filteredFootball": 2,
+      "accepted": 9,
+      "filtered": 41,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 4,
+      "filtered": 96,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x782d7c268cb0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 6,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "success",
-      "raw": 10,
-      "accepted": 10,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
     },
     {
       "name": "Muslim World League",
@@ -252,16 +252,467 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 321,
+    "translatedArticles": 328,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4441
+    "cacheEntries": 4502
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "0a83e89a9e83534c",
+      "title": "Several political parties hope the elected Vice President will strengthen the President’s performance.",
+      "description": "ANTARA - The Democratic Party and the National Mandate Party (PAN) expressed hope on Friday (12/11) that the incoming Vice President will be able to synergize with ...",
+      "originalTitle": "Sejumlah parpol harap Wapres terpilih perkuat kinerja Presiden",
+      "originalDescription": "ANTARA - Partai Demokrat dan PAN, Jumat (11/12), berharap Wakil Presiden terpilih nantinya mampu bersinergi dengan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/aym_SEJUMLAH-PARPOL-HARAP-WAPRES_1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:52:00+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5914199/sejumlah-parpol-harap-wapres-terpilih-perkuat-kinerja-presiden"
+    },
+    {
+      "id": "f6af5dc157b47049",
+      "title": "The prices of Galeri24, Antam, and UBS gold at Pegadaian all fell simultaneously on Friday.",
+      "description": "Gold prices on the Pegadaian website, as quoted from Jakarta at 10:38 a.m. WIB on Friday, show the brands Galeri24, Antam, and ...",
+      "originalTitle": "Harga emas Galeri24-Antam-UBS di Pegadaian serempak turun pada Jumat",
+      "originalDescription": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat pukul 10.38 WIB, menunjukkan jenama emas Galeri24, Antam, dan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/09/layanan-atm-emas-di-medan-2902807.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:47:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914215/harga-emas-galeri24-antam-ubs-di-pegadaian-serempak-turun-pada-jumat"
+    },
+    {
+      "id": "9f23cc752c0e00d6",
+      "title": "Indonesia's National Zakat Agency (Baznas RI) supports the \"One Data for Indonesian Mosques\" initiative to expand the benefits of zakat.",
+      "description": "The National Zakat Collection Agency (Baznas) of the Republic of Indonesia welcomes the launch of iUmmah, iMasjid Connecting, and Satu Data Masjid ...",
+      "originalTitle": "Baznas RI dukung Satu Data Masjid Indonesia guna perluas manfaat zakat",
+      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI menyambut baik peluncuran iUmmah, iMasjid Connecting, dan Satu Data Masjid ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1000593357.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics",
+        "Mosques and Civilization"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:37:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914187/baznas-ri-dukung-satu-data-masjid-indonesia-guna-perluas-manfaat-zakat"
+    },
+    {
+      "id": "54ba24843f0cda2f",
+      "title": "Friday Sermon Script: Treading the Path to Salvation",
+      "description": "Sermon I: All praise is due to Allah, who has opened the door of repentance for sinners and promised a good outcome for the truthful. I bear witness that there is no god but Allah, alone, without partner, the True and Manifest King. And I bear witness that Muhammad is His servant and His Messenger...",
+      "originalTitle": "Naskah Khutbah Jumat: Meniti Jalan Keselamatan",
+      "originalDescription": "Khutbah I اَلْحَمْدُ لِلّٰهِ فَتَحَ بَابَ التَّوْبَةِ لِلْمُذْنِبِيْنَ، وَوَعَدَ بِحُسْنِ الْعَاقِبَةِ لِلصَّادِقِيْنَ، وَأَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيْكَ لَهُ الْمَلِكُ الْحَقُّ الْمُبِيْنُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/038466800-1787903510-830-556.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:19:44+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpv2kw366/naskah-khutbah-jumat-meniti-jalan-keselamatan"
+    },
+    {
+      "id": "80acf74be889b326",
+      "title": "Retelling the Story of Umar bin Khattab, Feri Amsari Reminds Rulers Not to Turn a Blind Eye to the People’s Complaints",
+      "description": "JAKARTA -- The story of Umar bin Khattab personally intervening in the suffering experienced by his people serves as an illustration of a leader's responsibility. This was stated by constitutional law expert Feri...",
+      "originalTitle": "Angkat Kisah Umar bin Khattab, Feri Amsari Ingatkan Penguasa tak Tutup Mata soal Keluhan Rakyat",
+      "originalDescription": "JAKARTA -- Kisah Umar bin Khattab yang turun langsung terhadap penderitaan yang dialami rakyatnya menjadi ilustrasi tanggung jawab bagi seorang pemimpin. Hal itu disampaikan pakar hukum tata negara, Feri...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/gelaran-islamic-book-fair-ibf-2026-di-jakarta-international_261211100444-884.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:16:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpv24w430/angkat-kisah-umar-bin-khattab-feri-amsari-ingatkan-penguasa-tak-tutup-mata-soal-keluhan-rakyat"
+    },
+    {
+      "id": "d75458ef023ed951",
+      "title": "Muzani: Since the Era of Reform, This Is the First Time the MPR Has Held a Vice Presidential Election",
+      "description": "Members of the House of Representatives and the People's Consultative Assembly arrived at the Jakarta Parliament Complex on Friday (12/11/2026). For the first time, the People's Consultative Assembly held a historic session to elect the vice president.",
+      "originalTitle": "Muzani: Sejak Era Reformasi, Baru Kali Ini MPR Gelar Pemilihan Wapres",
+      "originalDescription": "Anggota DPR-MPR tiba di Kompleks Parlemen Jakarta, Jumat (11/12/2026). Untuk pertama kalinya MPR gelar sidang bersejarah memilih wakil presiden.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/muazani-buka-sidang-1786674107_1796959717.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:15:24+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/muzani-sejak-era-reformasi-baru-kali-ini-mpr-gelar-pemilihan-wapres-Rb5Pj"
+    },
+    {
+      "id": "70848670dd996284",
+      "title": "Amran Sapa Sugiono Nearest Neighbor, Cites Hadith Narrated by Imam Bukhari",
+      "description": "Vice Presidential Candidate Andi Amran Sulaiman greeted his fellow Vice Presidential Candidate, Sugiono, by quoting a hadith of Prophet Muhammad SAW.",
+      "originalTitle": "Amran Sapa Sugiono Tetangga Terdekat, Kutip Hadis Riwayat Imam Bukhari",
+      "originalDescription": "Calon Wakil Presiden (Cawapres), Andi Amran Sulaiman menyapa rekannya Cawapres Sugiono dengan menyitir hadis Nabi Muhammad SAW.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/calon-wakil-presiden-cawapres-andi-amran-sulaiman-1796958713193_169.png?w=360&q=90",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:12:47+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8793039/amran-sapa-sugiono-tetangga-terdekat-kutip-hadis-riwayat-imam-bukhari"
+    },
+    {
+      "id": "8f888da9a304f5ad",
+      "title": "The rupiah is under pressure amid rising demand for the US dollar",
+      "description": "The exchange rate of the rupiah against the US dollar at the opening of Friday’s trading moved 20 points or 0.11 percent weaker ...",
+      "originalTitle": "Rupiah tertekan di tengah meningkatnya permintaan terhadap dolar AS",
+      "originalDescription": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak melemah 20 poin atau 0,11 persen ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915383.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:12:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914107/rupiah-tertekan-di-tengah-meningkatnya-permintaan-terhadap-dolar-as"
+    },
+    {
+      "id": "64813445a57ad46a",
+      "title": "The Tradition of Islamic Thought and Scholars’ Criticism of Rulers",
+      "description": "JAKARTA -- The Islamic Book Fair (IBF) 2026, held at the Jakarta International Convention Center (JICC) in Central Jakarta on Thursday (December 10, 2026), featured a book discussion session titled \"The Politics of the Oppressed: How Islam Fights...\"",
+      "originalTitle": "Tradisi Pemikiran Islam dan Kritik Ulama terhadap Penguasa",
+      "originalDescription": "JAKARTA -- Gelaran Islamic Book Fair (IBF) 2026 di Jakarta International Convention Center (JICC), Jakarta Pusat, Kamis (10/12/2026), menghadirkan sesi bedah buku berjudul \"Politik Kaum Tertindas: Bagaimana Islam Melawan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/gelaran-islamic-book-fair-ibf-2026-di-jakarta-international_261211100444-884.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:06:17+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpv1yh430/tradisi-pemikiran-islam-dan-kritik-ulama-terhadap-penguasa"
+    },
+    {
+      "id": "ee548fe3109c8fa8",
+      "title": "Two Houthi Drones Shot Down in Riyadh and Southern Saudi Arabia",
+      "description": "The Saudi-led coalition announced that two Houthi drones targeting Riyadh and the southern region were successfully destroyed on Friday morning.",
+      "originalTitle": "Dua Drone Houthi Ditembak Jatuh di Riyadh dan Selatan Arab Saudi",
+      "originalDescription": "Koalisi Arab Saudi menyatakan dua drone Houthi yang mengarah ke Riyadh dan wilayah selatan berhasil dihancurkan pada Jumat pagi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796958278973-hN3HMK1N.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:04:43+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u364qyllb"
+    },
+    {
+      "id": "2a6d027b6d8de9f8",
+      "title": "Why Did the Prophet Muhammad Dislike Staying Up Late After the Isha Prayer?",
+      "description": "The Prophet Muhammad (peace be upon him) did not like staying up late after the Isha prayer. What is the wisdom behind this, and under what conditions is staying up late still permissible?",
+      "originalTitle": "Mengapa Rasulullah Tidak Menyukai Begadang setelah Shalat Isya?",
+      "originalDescription": "Rasulullah saw tidak menyukai begadang setelah shalat Isya. Apa hikmah di baliknya dan dalam kondisi apa begadang tetap diperbolehkan?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsulahh_1796952511.webp",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T03:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/ilmu-hadits/mengapa-rasulullah-tidak-menyukai-begadang-setelah-shalat-isya-C7KLx"
+    },
+    {
+      "id": "f465864b773cfb23",
+      "title": "Sohibul Iman: PKS is united in its stance, but will not reveal its chosen vice presidential candidate",
+      "description": "Sohibul Iman, Chairman of the Shura Council of the Prosperous Justice Party (PKS), stated that his party has already taken a stance regarding ...",
+      "originalTitle": "Sohibul Iman: PKS satu suara, tapi tak akan bocorkan wapres pilihan",
+      "originalDescription": "Ketua Majelis Syura Partai Keadilan Sejahtera (PKS) Sohibul Iman mengatakan partainya telah memiliki sikap terkait ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/19/rapat-ad-hoc-mpr-terkait-pengisian-kekosongan-jabatan-wapres-2910039.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T02:59:54+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914087/sohibul-iman-pks-satu-suara-tapi-tak-akan-bocorkan-wapres-pilihan"
+    },
+    {
+      "id": "812b5652fb4a372a",
+      "title": "Netanyahu is out. So what’s next for Palestinians?",
+      "description": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+      "originalTitle": "Netanyahu is out. So what’s next for Palestinians?",
+      "originalDescription": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1-1796958084.png?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T02:45:56+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians"
+    },
+    {
+      "id": "00175942bb07f2f3",
+      "title": "The IHSG weakened as the market watched the vice-presidential selection process in the MPR",
+      "description": "The Jakarta Composite Index (IHSG) of the Indonesia Stock Exchange (IDX) moved lower on Friday morning as market participants...",
+      "originalTitle": "IHSG melemah seiring pasar cermati proses pemilihan wapres di MPR",
+      "originalDescription": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Jumat pagi bergerak melemah seiring pelaku pasar ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/29/ihsg-ditutup-melemah-2895691.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T02:39:35+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914043/ihsg-melemah-seiring-pasar-cermati-proses-pemilihan-wapres-di-mpr"
+    },
+    {
+      "id": "12110d306e0e7274",
+      "title": "144,217 Pilgrims Have Paid Their Hajj Fees",
+      "description": "JAKARTA — The Ministry of Hajj and Umrah (Kemenhaj) recorded that 144,217 Indonesian prospective pilgrims have paid in full the cost of the Hajj pilgrimage (Bipih) for the first period, which ran from November 10 to 10...",
+      "originalTitle": "144.217 Calhaj Lunasi Biaya Haji",
+      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) mencatat sebanyak 144.217 calon jamaah haji Indonesia telah melunasi biaya perjalanan ibadah haji (Bipih) periode pertama yang berlangsung sejak 10 November hingga 10...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261210122923-543.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T02:29:18+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpv08u483/144217-calhaj-lunasi-biaya-haji"
+    },
+    {
+      "id": "4c4671be4ac80e66",
+      "title": "Antam gold prices plunged by Rp45,000 on Friday to Rp2.485 million per gram",
+      "description": "The price of Antam gold, as monitored on the Logam Mulia website in Jakarta on Friday at 09:17 WIB, plunged by Rp45,000 from its previous level of ...",
+      "originalTitle": "Harga emas Antam pada Jumat anjlok Rp45.000 jadi Rp2,485 juta per gram",
+      "originalDescription": "Harga emas Antam yang dipantau dari laman Logam Mulia di Jakarta, Jumat, pukul 09.17 WIB, anjlok Rp45.000 dari semula ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/03/31/WhatsApp-Image-2026-03-31-at-16.09.30.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T02:27:00+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914035/harga-emas-antam-pada-jumat-anjlok-rp45000-jadi-rp2485-juta-per-gram"
+    },
+    {
+      "id": "2cf604cec69fd9ef",
+      "title": "The rupiah on Friday morning weakened to Rp18,409 per US dollar.",
+      "description": "The exchange rate of the rupiah against the US dollar at the opening of Friday’s trading moved 20 points or 0.11 percent weaker ...",
+      "originalTitle": "Rupiah pada Jumat pagi melemah jadi Rp18.409 per dolar AS",
+      "originalDescription": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak melemah 20 poin atau 0,11 persen ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/nilai-tukar-rupiah-melemah-115-poin-2788415.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T02:22:49+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914031/rupiah-pada-jumat-pagi-melemah-jadi-rp18409-per-dolar-as"
+    },
+    {
+      "id": "3243b929e4700f0d",
+      "title": "IHSG Friday opened weaker by 39.88 points to 5,272.",
+      "description": "The Composite Stock Price Index (IHSG) of the Indonesia Stock Exchange (BEI) on Friday morning opened weaker by 39.88 points or 0.75 ...",
+      "originalTitle": "IHSG Jumat dibuka melemah 39,88 poin ke posisi 5.272",
+      "originalDescription": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Jumat pagi dibuka melemah 39,88 poin atau 0,75 ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/16/Ihsg-Dibuka-Melemah-161026-IES-10.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T02:21:28+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914027/ihsg-jumat-dibuka-melemah-3988-poin-ke-posisi-5272"
+    },
     {
       "id": "af88091183b6ef63",
       "title": "BPKH Pushes Installment Scheme for Hajj Fee Settlement into the Revision of the Hajj Financial Management Law",
@@ -389,6 +840,32 @@
       "originalUrl": "https://www.antaranews.com/berita/5913947/jumat-bmkg-prakirakan-cuaca-sebagian-besar-wilayah-indonesia-hujan"
     },
     {
+      "id": "916a2a2b7ead8205",
+      "title": "Land from Waqf Excavation: Is It Permissible to Utilize It Outside the Waqf Location?",
+      "description": "The construction of a mosque on waqf land sometimes leaves behind excavated soil. May that soil be utilized outside the waqf location?",
+      "originalTitle": "Tanah Hasil Galian Wakaf, Bolehkah Dimanfaatkan di Luar Lokasi Wakaf?",
+      "originalDescription": "Pembangunan masjid di atas tanah wakaf terkadang menyisakan tanah hasil galian. Bolehkah tanah tersebut dimanfaatkan di luar lokasi wakaf?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-11t085946717_1796954672.webp",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics",
+        "Mosques and Civilization"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T01:30:56+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/tanah-hasil-galian-wakaf-bolehkah-dimanfaatkan-di-luar-lokasi-wakaf-75R8U"
+    },
+    {
       "id": "fb6000e5743d1a89",
       "title": "Forgot your KK number? Here are 3 ways to check it online using your NIK",
       "description": "The Family Card (KK) is one of the important civil registration documents for various administrative purposes. ...",
@@ -413,6 +890,31 @@
       "region": "",
       "publishedAt": "2026-12-11T00:58:50+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5913915/lupa-nomor-kk-ini-3-cara-cek-online-menggunakan-nik"
+    },
+    {
+      "id": "2971e2dff381730a",
+      "title": "Shock Over Man’s Corpse in Selokan Lumbir, Banyumas, Face Disfigured Unrecognizable",
+      "description": "Residents of Karanggayam Village found a man's corpse in a drainage ditch along the Yogyakarta‑Bandung route. The condition of the face is difficult to recognize, and the victim's identity is still unknown.",
+      "originalTitle": "Geger Mayat Pria di Selokan Lumbir Banyumas, Wajah Rusak Tak Dikenali",
+      "originalDescription": "Warga Desa Karanggayam temukan mayat pria di selokan tepi jalur Yogyakarta-Bandung. Kondisi wajah sulit dikenali, identitas korban masih belum diketahui.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/evakuasi-jenazah-di-lumbir-banyumas-1796907945846_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:31:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8792812/geger-mayat-pria-di-selokan-lumbir-banyumas-wajah-rusak-tak-dikenali"
     },
     {
       "id": "b4b6ea934d5c0891",
@@ -842,6 +1344,31 @@
       "region": "",
       "publishedAt": "2026-12-10T22:13:17+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel"
+    },
+    {
+      "id": "bacc68418fe53375",
+      "title": "Body of Pilot from Helicopter Crash in Jayawijaya Forest Evacuated to Wamena",
+      "description": "SAR team successfully evacuated the body of helicopter pilot Edwin in Jayawijaya, Papua. Three passengers survived, the search for the other victim is still ongoing.",
+      "originalTitle": "Jenazah Pilot Heli yang Jatuh di Hutan Jayawijaya Dievakuasi ke Wamena",
+      "originalDescription": "Tim SAR berhasil evakuasi jenazah pilot helikopter Edwin di Jayawijaya, Papua. Tiga penumpang selamat, pencarian satu korban lainnya masih berlanjut.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/tim-sar-gabungan-mengevakuasi-jenazah-pilot-helikopter-yang-jatuh-di-jayawijaya-1796901579074_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T22:01:03+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8792766/jenazah-pilot-heli-yang-jatuh-di-hutan-jayawijaya-dievakuasi-ke-wamena"
     },
     {
       "id": "67aacb7840166c59",
@@ -6838,31 +7365,6 @@
       "originalUrl": "https://www.middleeasteye.net/news/belgium-investigating-flights-allegedly-used-uk-military-supplies-israel"
     },
     {
-      "id": "860477bcdcd37241",
-      "title": "3 Survivors of Helicopter Crash in Jayawijaya Forest Safe, 1 Person Still Missing",
-      "description": "The SAR team successfully evacuated three victims of a helicopter crash in Jayawijaya, Papua. One victim is still missing, while another has died.",
-      "originalTitle": "3 Korban Heli Jatuh di Hutan Jayawijaya Selamat, 1 Orang Masih Dicari",
-      "originalDescription": "Tim SAR berhasil evakuasi tiga korban helikopter jatuh di Jayawijaya, Papua. Satu korban masih dicari, sementara satu lainnya meninggal dunia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/tim-sar-gabungan-berhasil-evakuasi-tiga-korban-selamat-dari-jatuhnya-helikopter-bell-206l-di-jayawijaya-1796821342586_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T14:16:22+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8790929/3-korban-heli-jatuh-di-hutan-jayawijaya-selamat-1-orang-masih-dicari"
-    },
-    {
       "id": "7835abe7244ce3d5",
       "title": "Malang Bullying Case: MUI Distinguishes Between Age of Puberty and Intellectual Maturity",
       "description": "JAKARTA -- Vice Chairman of the Fatwa Commission of the Indonesian Ulema Council (MUI), Prof. KH Shofiyullah Muzammil, explained the differences in the concept of maturity from an Islamic perspective following the controversy over the handling of suspects in the murder case against...",
@@ -12329,507 +12831,6 @@
       "region": "",
       "publishedAt": "2026-12-08T15:37:01+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/jake-tapper-pitches-muhammad-care-abdul-el-sayed"
-    },
-    {
-      "id": "67c1b668c2428efa",
-      "title": "10 Real Estate Offices in Riyadh Shut Down for Operating Without a License",
-      "description": "Ten property offices in southern Riyadh were shut down after being found to have conducted property sales and rentals without business licenses, following a joint government crackdown.",
-      "originalTitle": "10 Kantor Properti di Riyadh Ditutup karena Beroperasi Tanpa Izin",
-      "originalDescription": "Sepuluh kantor properti di selatan Riyadh ditutup setelah kedapatan melakukan jual beli dan sewa properti tanpa izin usaha, hasil razia gabungan pemerintah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796742708015-ShHXz2Oc.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T15:14:29+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ihly75hj1"
-    },
-    {
-      "id": "e3bad349551441b9",
-      "title": "Mohammed bin Salman City Holds First Saudi Purebred Horse Conference",
-      "description": "The Mohammed bin Salman City in Riyadh will host the first Saudi Arabian Purebred Horse Conference on December 16, 2026, under the supervision of the King Abdulaziz Center.",
-      "originalTitle": "Kota Mohammed bin Salman Gelar Konferensi Perdana Kuda Asli Saudi",
-      "originalDescription": "Kota Mohammed bin Salman di Riyadh akan menjadi tuan rumah konferensi pertama kuda asli Saudi pada 16 Desember 2026, di bawah pengawasan Pusat Raja Abdulaziz.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796742740215-nypUfDDu.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T15:13:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r3tvjyfoj"
-    },
-    {
-      "id": "1946278791258818",
-      "title": "US senator condemns NBA over ties to UAE",
-      "description": "US senator condemns NBA over ties to UAE US Senator Jeff Merkley has condemned the National Basketball Association for its ties to the United Arab Emirates through the annual Emirates NBA Cup. In a forthcoming letter, part of which was seen by Middle East Eye, Merkley writes: “The NBA should not be in the business of laundering the reputation of a government credibly accused of financing and arming a genocidal campaign. \"No sponsorship deal, however lucrative, should come at the expense of fuelling genocide.” The Democrat from Oregon was writing to draw attention to the UAE's role in supporting the Rapid Support Forces, which has been found by UN experts to have committed genocide in Darfur, western Sudan. The Emirates NBA Cup - the NBA's annual in-season tournament – is one of professional basketball’s most high-profile spectacles. The championship game will be played on Friday at Butler University’s Hinkle Fieldhouse in Indianapolis, Indiana. The NBA has a lucrative sponsorship deal with Emirates, the UAE's state-owned airline, and additional commercial partnerships with Abu Dhabi government entities.",
-      "originalTitle": "US senator condemns NBA over ties to UAE",
-      "originalDescription": "US senator condemns NBA over ties to UAE US Senator Jeff Merkley has condemned the National Basketball Association for its ties to the United Arab Emirates through the annual Emirates NBA Cup. In a forthcoming letter, part of which was seen by Middle East Eye, Merkley writes: “The NBA should not be in the business of laundering the reputation of a government credibly accused of financing and arming a genocidal campaign. \"No sponsorship deal, however lucrative, should come at the expense of fuelling genocide.” The Democrat from Oregon was writing to draw attention to the UAE's role in supporting the Rapid Support Forces, which has been found by UN experts to have committed genocide in Darfur, western Sudan. The Emirates NBA Cup - the NBA's annual in-season tournament – is one of professional basketball’s most high-profile spectacles. The championship game will be played on Friday at Butler University’s Hinkle Fieldhouse in Indianapolis, Indiana. The NBA has a lucrative sponsorship deal with Emirates, the UAE's state-owned airline, and additional commercial partnerships with Abu Dhabi government entities.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T15:11:31+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-nba-over-ties-uae"
-    },
-    {
-      "id": "55ac99d85c67e3ff",
-      "title": "Child Protection Bill Becomes a DPR Initiative; PDIP Highlights the Dangers of Child Grooming",
-      "description": "The revision of the Child Protection Law officially became a DPR initiative proposal. It focuses on child protection in the digital space and the strengthening of restitution rights for victims.",
-      "originalTitle": "RUU Perlindungan Anak Jadi Usul Inisiatif DPR, PDIP Soroti Bahaya Child Grooming",
-      "originalDescription": "Revisi UU Perlindungan Anak resmi jadi usul inisiatif DPR. Fokus pada perlindungan anak di ruang digital dan penguatan hak restitusi bagi korban.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/24/anggota-komisi-viii-dpr-ri-selly-andriany-gantina-adrialdetikcom-1756026293480_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:56:26+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8789320/ruu-perlindungan-anak-jadi-usul-inisiatif-dpr-pdip-soroti-bahaya-child-grooming"
-    },
-    {
-      "id": "62fe1ffa0739bc33",
-      "title": "Al-Baha Airport to debut distinctive Sarawat Mountains architectural design",
-      "description": "AL-BAHA — The Saudi Architecture Steering Committee has approved applying the “Sarawat Mountains Architecture” guidelines to the development of King Saud bin Abdulaziz International Airport in Al-Baha region, making it the first aviation hub to adopt the style. The milestone reflects joint efforts by Cluster2 Airports Company and the Strategic Office for Developing Al-Baha Region. The project builds on the support and follow-up of Emir of Al-Baha Region and Chairman of the Office’s Supervisory Committee Prince Dr. Hussam bin Saud to advance development initiatives, accommodate growing air traffic, boost tourism and economic growth, and strengthen Al-Baha’s position as a destination for visitors. The design reflects the region’s mountainous environment and rich heritage, drawing inspiration from the gateways of its traditional urban fabric. The Al-Baha Design Studio helped align the project with local heritage while integrating traditional architecture with modern design requirements. The airport will accommodate approximately 1.6 million passengers annually. It will feature three main floors, 11 gates, 20 check-in counters, four baggage claim belts, electronic check-in gates, and more than 500 parking spaces. Officials highlighted the project’s role in preserving architectural identity, improving operational efficiency, developing airport infrastructure, and enhancing passenger experience through advanced technical standards and facilities.",
-      "originalTitle": "Al-Baha Airport to debut distinctive Sarawat Mountains architectural design",
-      "originalDescription": "AL-BAHA — The Saudi Architecture Steering Committee has approved applying the “Sarawat Mountains Architecture” guidelines to the development of King Saud bin Abdulaziz International Airport in Al-Baha region, making it the first aviation hub to adopt the style. The milestone reflects joint efforts by Cluster2 Airports Company and the Strategic Office for Developing Al-Baha Region. The project builds on the support and follow-up of Emir of Al-Baha Region and Chairman of the Office’s Supervisory Committee Prince Dr. Hussam bin Saud to advance development initiatives, accommodate growing air traffic, boost tourism and economic growth, and strengthen Al-Baha’s position as a destination for visitors. The design reflects the region’s mountainous environment and rich heritage, drawing inspiration from the gateways of its traditional urban fabric. The Al-Baha Design Studio helped align the project with local heritage while integrating traditional architecture with modern design requirements. The airport will accommodate approximately 1.6 million passengers annually. It will feature three main floors, 11 gates, 20 check-in counters, four baggage claim belts, electronic check-in gates, and more than 500 parking spaces. Officials highlighted the project’s role in preserving architectural identity, improving operational efficiency, developing airport infrastructure, and enhancing passenger experience through advanced technical standards and facilities.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806265.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:53:42+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666811/saudi-arabia/al-baha-airport-to-debut-distinctive-sarawat-mountains-architectural-design"
-    },
-    {
-      "id": "d0d1d087b7051cf8",
-      "title": "Pertamina affirms its commitment to optimizing the oil and gas potential of the Cepu Block",
-      "description": "PT Pertamina (Persero) reaffirmed its commitment to supporting the realization of the government’s energy security targets, among other things ...",
-      "originalTitle": "Pertamina tegaskan komitmen mengoptimalkan potensi migas Blok Cepu",
-      "originalDescription": "PT Pertamina (Persero) menegaskan komitmen dalam mendukung realisasi target ketahanan energi pemerintah, salah satunya ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2025/06/26/WhatsApp-Image-2025-06-26-at-14.50.45_1.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:43:19+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5908023/pertamina-tegaskan-komitmen-mengoptimalkan-potensi-migas-blok-cepu"
-    },
-    {
-      "id": "98334b9c2b068747",
-      "title": "Umrah Guarantee Bank Expected to Be Expanded to Saudi Arabia",
-      "description": "JAKARTA – The plan by the Ministry of Hajj and Umrah (Kemenhaj) to mandate a Rp 1 billion bank guarantee for umrah travel agencies is considered necessary to be developed through bilateral cooperation between Indonesia and Saudi Arabia. An economic observer...",
-      "originalTitle": "Bank Garansi Umrah Diharapkan dapat Diperluas hingga Arab Saudi",
-      "originalDescription": "JAKARTA – Rencana Kementerian Haji dan Umrah (Kemenhaj) mewajibkan bank garansi Rp 1 miliar bagi travel umrah dinilai perlu dikembangkan melalui kerja sama bilateral Indonesia dan Arab Saudi. Pengamat ekonomi...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/jamaah-umrah_241230142509-519.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:42:38+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpqe72456/bank-garansi-umrah-diharapkan-dapat-diperluas-hingga-arab-saudi"
-    },
-    {
-      "id": "6d139c2bab33655f",
-      "title": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
-      "description": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov't",
-      "originalTitle": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
-      "originalDescription": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov't",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796740440.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T14:34:18+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-govt"
-    },
-    {
-      "id": "f6f852938668556f",
-      "title": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in",
-      "description": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in Submitted by Sebastian Shehadi on Tue, 12/08/2026 - 12:32 Approval of controversial bond sales comes after pressure by pro-Palestinian campaigners forced Ireland and Luxembourg to give up regulatory responsibility Protesters campaign against the sale of Israel war bonds outside Ireland's Central Bank in May 2025 (Reuters) Off Germany's financial regulator has approved a new prospectus allowing Israel to sell government bonds across the European Union, reopening a route that had closed after Ireland and Luxembourg both refused to facilitate the sales. The Federal Financial Supervisory Authority (BaFin) announced last week that it had approved a base prospectus submitted by Israel, certifying that it meets the requirements of the EU Prospectus Regulation . The approval runs for one year. It marks the third EU home for the controversial bond programme in under two years, and reopens a financing channel for Israel that campaigners had fought for more than a year to shut down. How Israel got back in Under EU rules, a country outside the bloc must have its bond prospectus approved by a single member state - its \"home member state\" - in order for its bonds to be sold anywhere in the EU. ‘Illegal and immoral’: How Luxembourg became the EU hub for Israeli war bonds Read More » London had long been the regulatory home of the bonds - but following the UK's exit from the EU, Israel designated Ireland as its home member state in 2021. Facing sustained pressure by campaigners, Dublin forced the Central Bank of Ireland to stop approving the prospectus in September 2025, and a one-off transfer to Luxembourg followed. In July, Luxembourg's regulator also declined to renew , and Israel's prospectus duly expired in early September. That should have left Israel without a route into the EU market. Instead, it restructured the offering. The new bonds carry a minimum denomination of €1,000 ($1,083) p",
-      "originalTitle": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in",
-      "originalDescription": "Israeli war bonds are back on sale in the EU after Germany's financial regulator steps in Submitted by Sebastian Shehadi on Tue, 12/08/2026 - 12:32 Approval of controversial bond sales comes after pressure by pro-Palestinian campaigners forced Ireland and Luxembourg to give up regulatory responsibility Protesters campaign against the sale of Israel war bonds outside Ireland's Central Bank in May 2025 (Reuters) Off Germany's financial regulator has approved a new prospectus allowing Israel to sell government bonds across the European Union, reopening a route that had closed after Ireland and Luxembourg both refused to facilitate the sales. The Federal Financial Supervisory Authority (BaFin) announced last week that it had approved a base prospectus submitted by Israel, certifying that it meets the requirements of the EU Prospectus Regulation . The approval runs for one year. It marks the third EU home for the controversial bond programme in under two years, and reopens a financing channel for Israel that campaigners had fought for more than a year to shut down. How Israel got back in Under EU rules, a country outside the bloc must have its bond prospectus approved by a single member state - its \"home member state\" - in order for its bonds to be sold anywhere in the EU. ‘Illegal and immoral’: How Luxembourg became the EU hub for Israeli war bonds Read More » London had long been the regulatory home of the bonds - but following the UK's exit from the EU, Israel designated Ireland as its home member state in 2021. Facing sustained pressure by campaigners, Dublin forced the Central Bank of Ireland to stop approving the prospectus in September 2025, and a one-off transfer to Luxembourg followed. In July, Luxembourg's regulator also declined to renew , and Israel's prospectus duly expired in early September. That should have left Israel without a route into the EU market. Instead, it restructured the offering. The new bonds carry a minimum denomination of €1,000 ($1,083) p",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/ireland-bonds-protest-dublin-2025-reuters.jpg.jpg?itok=JUMpHnvV",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T14:28:13+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israeli-war-bonds-are-back-sale-eu-after-german-financial-regulator-steps"
-    },
-    {
-      "id": "abb65d22574fa209",
-      "title": "Culture minister tours Riyadh University of Arts campus",
-      "description": "RIYADH — Minister of Culture and Chairman of the Board of Trustees of the Riyadh University of Arts (RUA) Prince Badr bin Abdullah visited the new university campus in Irqah on Monday. The minister toured its colleges and educational facilities, and met with its faculty members and students. **media[2806212]**Prince Badr reviewed ongoing work to prepare the main campus for the launch of several colleges in the upcoming admission and registration cycle, ensuring that it meets the highest standards and best practices to provide students with an innovative learning environment. During the visit, the minister commended the efforts of faculty and administrative staff and met with several members of the inaugural cohort at the Kingdom's first cultural university. He praised their creativity, which will help shape a cultural future that inspires the world and is worthy of national ambitions. **media[2806213]** Since its launch in March 2026, RUA has aspired to become a leading academic institution in Saudi Arabia and one of the foremost in the Middle East specializing in arts and culture. The Irqah campus opened in September to welcome its first students.",
-      "originalTitle": "Culture minister tours Riyadh University of Arts campus",
-      "originalDescription": "RIYADH — Minister of Culture and Chairman of the Board of Trustees of the Riyadh University of Arts (RUA) Prince Badr bin Abdullah visited the new university campus in Irqah on Monday. The minister toured its colleges and educational facilities, and met with its faculty members and students. **media[2806212]**Prince Badr reviewed ongoing work to prepare the main campus for the launch of several colleges in the upcoming admission and registration cycle, ensuring that it meets the highest standards and best practices to provide students with an innovative learning environment. During the visit, the minister commended the efforts of faculty and administrative staff and met with several members of the inaugural cohort at the Kingdom's first cultural university. He praised their creativity, which will help shape a cultural future that inspires the world and is worthy of national ambitions. **media[2806213]** Since its launch in March 2026, RUA has aspired to become a leading academic institution in Saudi Arabia and one of the foremost in the Middle East specializing in arts and culture. The Irqah campus opened in September to welcome its first students.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806209.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:20:26+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666810/saudi-arabia/culture-minister-tours-riyadh-university-of-arts"
-    },
-    {
-      "id": "2a3304b2c560c684",
-      "title": "Why Does Allah SWT Provide Different Sustenance to Humans? Here Is the Wisdom Behind It",
-      "description": "JAKARTA— Allah SWT has perfect wisdom in creation, in the determination of destiny, in the narrowing of sustenance for His servants, and in granting ease to them. Likewise, Allah has perfect wisdom in establishing…",
-      "originalTitle": "Mengapa Allah SWT Memberikan Rezeki yang Berbeda-Beda kepada Manusia? Ini Hikmahnya",
-      "originalDescription": "JAKARTA— Allah SWT memiliki hikmah yang sempurna dalam penciptaan, penetapan takdir, penyempitan rezeki bagi hamba-Nya, maupun dalam memberikan kemudahan kepada mereka. Demikian pula, Allah memiliki hikmah yang sempurna dalam menetapkan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/berbagi-rezeki-ilustrasi-_160526145715-405.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:20:02+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpqd5e320/mengapa-allah-swt-memberikan-rezeki-yang-berbedabeda-kepada-manusia-ini-hikmahnya"
-    },
-    {
-      "id": "4bec167543db6da0",
-      "title": "Kemenag achieves first rank in information openness 2026.",
-      "description": "The Ministry of Religious Affairs secured the first place among public bodies in the Ministry and Agency (K/L) category with the rating of ...",
-      "originalTitle": "Kemenag raih peringkat pertama keterbukaan informasi 2026",
-      "originalDescription": "Kementerian Agama meraih peringkat pertama badan publik kategori Kementerian dan Lembaga (K/L) dengan predikat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22241.jpg",
-      "category": "National Islam",
-      "tags": [
-        "National Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:16:47+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907947/kemenag-raih-peringkat-pertama-keterbukaan-informasi-2026"
-    },
-    {
-      "id": "705fefd37109a8de",
-      "title": "BPKH and the DPD RI agree to promote strengthening of Hajj financial governance.",
-      "description": "The Hajj Financial Management Agency (BPKH) together with Committee III of the Regional Representative Council (DPD) of the Republic of Indonesia agreed to promote strengthening ...",
-      "originalTitle": "BPKH dan DPD RI sepakat dorong penguatan tata kelola keuangan haji",
-      "originalDescription": "Badan Pengelola Keuangan Haji (BPKH) bersama Komite III Dewan Perwakilan Daerah (DPD) RI sepakat mendorong penguatan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22231.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:11:57+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907919/bpkh-dan-dpd-ri-sepakat-dorong-penguatan-tata-kelola-keuangan-haji"
-    },
-    {
-      "id": "fae6b50418ea281f",
-      "title": "Jayapura Rumah Zakat Sets Up Fresh Water Points and Distributes Superqurban at Displacement Camps",
-      "description": "JAKARTA – Rumah Zakat has established a Pos Segar (Fresh Supply Point) for residents at the evacuation center, located on Jeruk Nipis Street, Tongkonan Toraja, Kotaraja, Jayapura City, Papua. Pos Segar is an activity providing...",
-      "originalTitle": "Rumah Zakat Jayapura Hadirkan Pos Segar dan Salurkan Superqurban di Posko Pengungsian",
-      "originalDescription": "JAKARTA – Rumah Zakat menghadirkan Pos Segar bagi masyarakat yang berada di posko pengungsian, berlokasi di Jalan Jeruk Nipis, Tongkonan Toraja, Kotaraja, Kota Jayapura, Papua. Pos Segar merupakan kegiatan penyediaan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/rumah-zakat-berharap-kehadiran-pos-segar-dan-penyaluran-superqurban_261208211101-864.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:11:56+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpqcrw430/rumah-zakat-jayapura-hadirkan-pos-segar-dan-salurkan-superqurban-di-posko-pengungsian"
-    },
-    {
-      "id": "c64b5b69fd00d45a",
-      "title": "Syrians celebrate anniversary of Assad’s toppling",
-      "description": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime.",
-      "originalTitle": "Syrians celebrate anniversary of Assad’s toppling",
-      "originalDescription": "Syrian President led prayers at a mosque in Homs to commemorate two years since the fall of Bashar al-Assad's regime.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1796738841.jpg?resize=1920%2C1080&quality=80",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T14:07:50+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling"
-    },
-    {
-      "id": "bdeb992414cc4f5c",
-      "title": "Prices on the Banner Are Cheap, But Expensive When Purchased: What Is the Ruling?",
-      "description": "The price of goods on the banner differs from the price at the cashier? Learn about Islamic law regarding price changes, the buyer’s rights, and honesty in sales transactions.",
-      "originalTitle": "Harga di Spanduk Murah, Tapi Saat Dibeli Mahal: Bagaimana Hukumnya?",
-      "originalDescription": "Harga barang di spanduk berbeda dengan kasir? Simak hukum Islam tentang perubahan harga, hak pembeli, dan kejujuran dalam transaksi jual beli.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2151529995_1796738267.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:00:45+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/harga-di-spanduk-murah-tapi-saat-dibeli-mahal-bagaimana-hukumnya-RTYZW"
-    },
-    {
-      "id": "f03b0de30e4b2837",
-      "title": "Infrastructure-related Saudi commercial registrations surge 40% in 2026",
-      "description": "RIYADH — The Ministry of Commerce said commercial registrations for infrastructure-related activities recorded a huge increase in 2026, driven by efforts to improve service quality and efficiency for citizens across sectors. Active commercial registrations for the construction of port docks and marine facilities grew 40 percent to 23,105 at the end of the third quarter of 2026, from 16,489 a year earlier, the ministry said. Registrations for bridge and tunnel construction rose 34 percent to 46,073, from 34,312, while those for building water distribution stations and main pipelines grew 33 percent to 41,715, from 31,231. Registrations for railway infrastructure increased 31 percent to 5,419, from 4,117.",
-      "originalTitle": "Infrastructure-related Saudi commercial registrations surge 40% in 2026",
-      "originalDescription": "RIYADH — The Ministry of Commerce said commercial registrations for infrastructure-related activities recorded a huge increase in 2026, driven by efforts to improve service quality and efficiency for citizens across sectors. Active commercial registrations for the construction of port docks and marine facilities grew 40 percent to 23,105 at the end of the third quarter of 2026, from 16,489 a year earlier, the ministry said. Registrations for bridge and tunnel construction rose 34 percent to 46,073, from 34,312, while those for building water distribution stations and main pipelines grew 33 percent to 41,715, from 31,231. Registrations for railway infrastructure increased 31 percent to 5,419, from 4,117.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806208.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T14:00:01+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666809/saudi-arabia/infrastructure-related-saudi-commercial-registrations-surge-40-in-2026"
-    },
-    {
-      "id": "4d7d11d86afc3a65",
-      "title": "Sinergi Foundation Distributes Clean Water to Gaza from the Donations’ Trust of the “From History to Solidarity” Event",
-      "description": "GAZA -- The availability of clean water has become one of the most urgent needs for the Palestinian people amid the ongoing humanitarian crisis. In response to this need, Sinergi Foundation has distributed donated funds...",
-      "originalTitle": "Sinergi Foundation Salurkan Air Bersih untuk Gaza dari Amanah Donasi Acara “From History to Solidari",
-      "originalDescription": "GAZA -- Ketersediaan air bersih menjadi salah satu kebutuhan paling mendesak bagi masyarakat Palestina di tengah krisis kemanusiaan yang masih berlangsung. Menjawab kebutuhan tersebut, Sinergi Foundation menyalurkan amanah donasi...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/sinergi-foundation-menyalurkan-amanah-donasi-masyarakat-yang-dihimpun-melalui_261208205555-378.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T13:56:27+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpqc23430/sinergi-foundation-salurkan-air-bersih-untuk-gaza-dari-amanah-donasi-acara-from-history-to-solidari"
-    },
-    {
-      "id": "22614877f3afb222",
-      "title": "Losses Exceeding IDR 7.5 Billion: 250 Umrah Pilgrims in Cirebon Fail to Depart",
-      "description": "250 prospective Umrah pilgrims in Cirebon failed to depart, suffering losses exceeding IDR 7.5 billion. The Minister of Religious Affairs called on mass organizations to be selective in choosing travel partners.",
-      "originalTitle": "Rugi Lebih dari Rp7,5 Miliar, 250 Calon Jamaah Umrah di Cirebon Gagal Berangkat",
-      "originalDescription": "250 calon jamaah umrah di Cirebon gagal berangkat dengan kerugian lebih dari Rp7,5 miliar. Menhaj menyerukan ormas selektif memilih mitra travel.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-irfan-di-cirebon_1796742266.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T13:30:00+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/rugi-lebih-dari-rp7-5-miliar-250-calon-jamaah-umrah-di-cirebon-gagal-berangkat-AtZFo"
-    },
-    {
-      "id": "083f855065e11c45",
-      "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
-      "description": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art.",
-      "originalTitle": "Gaza’s people with disabilities fight Israel’s genocide through art",
-      "originalDescription": "Gaza's people with disabilities have survived a genocide and looking to express their experiences through art.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A0187-copy-1796728211.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T13:28:26+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art"
     }
   ]
 }
