@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-11T17:50:41.327974+00:00",
+  "lastUpdated": "2026-12-11T19:44:48.156721+00:00",
   "total": 500,
-  "newArticles": 220,
+  "newArticles": 232,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 8,
-      "filtered": 17,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 5,
       "translated": 25,
       "translationPartial": 0,
@@ -45,47 +45,47 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 10,
+      "filtered": 40,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7958c8035e80>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Dunia",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 3,
+      "filtered": 17,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7958c804dbb0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 11,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7958c804cd10>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
-      "filteredFootball": 2,
+      "accepted": 18,
+      "filtered": 2,
+      "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
-      "filteredFootball": 11,
+      "accepted": 22,
+      "filtered": 28,
+      "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,191 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 335,
+    "translatedArticles": 328,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4978
+    "cacheEntries": 5029
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "354ce3668406c86a",
+      "title": "Friday death toll from Israeli strikes on Gaza rises to ten",
+      "description": "Friday death toll from Israeli strikes on Gaza rises to ten We earlier reported that Israeli strikes killed eight people in Gaza. The death toll from the Israeli attacks across the Strip increased to 10, according to AFP, citing Gaza's civil defence agency. Among the dead was a child, identified by Nasser hospital as a six-year-old girl, killed in a drone strike on a tent in Al-Mawasi in the south, civil defence spokesman Mahmoud Bassal told the news agency. Bassal said that two people were separately killed in a nighttime Israeli drone strike on a tent in northern Gaza's Al-Zeytoun neighbourhood. Gaza City's Al-Shifa hospital confirmed receiving the bodies of the deceased, whom it identified as Abdullah Malaka and his wife Aya Karim. The seven other deaths included two brothers killed by a drone strike in northern Gaza City and two people who were killed by an Israeli strike on a school sheltering displaced people in Gaza City, Bassal and hospital officials said. People carry the body of a Palestinian killed in an Israeli strike in Jabalia in the northern Gaza Strip on 11 December 2026 (AFP)",
+      "originalTitle": "Friday death toll from Israeli strikes on Gaza rises to ten",
+      "originalDescription": "Friday death toll from Israeli strikes on Gaza rises to ten We earlier reported that Israeli strikes killed eight people in Gaza. The death toll from the Israeli attacks across the Strip increased to 10, according to AFP, citing Gaza's civil defence agency. Among the dead was a child, identified by Nasser hospital as a six-year-old girl, killed in a drone strike on a tent in Al-Mawasi in the south, civil defence spokesman Mahmoud Bassal told the news agency. Bassal said that two people were separately killed in a nighttime Israeli drone strike on a tent in northern Gaza's Al-Zeytoun neighbourhood. Gaza City's Al-Shifa hospital confirmed receiving the bodies of the deceased, whom it identified as Abdullah Malaka and his wife Aya Karim. The seven other deaths included two brothers killed by a drone strike in northern Gaza City and two people who were killed by an Israeli strike on a school sheltering displaced people in Gaza City, Bassal and hospital officials said. People carry the body of a Palestinian killed in an Israeli strike in Jabalia in the northern Gaza Strip on 11 December 2026 (AFP)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/People%20carry%20the%20body%20of%20a%20Palestinian%20killed%20in%20an%20Israeli%20strike%20in%20Jabalia%20in%20the%20northern%20Gaza%20Strip%20on%20December%2011%2C%202026.afp_.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T19:31:16+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/friday-death-toll-israeli-strikes-gaza-rises-nine"
+    },
+    {
+      "id": "2b27517ef9db12b5",
+      "title": "US tells Cuban officials to flee in exile to Turkey or face invasion: Report",
+      "description": "US tells Cuban officials to flee in exile to Turkey or face invasion: Report Submitted by MEE staff on Fri, 12/11/2026 - 18:17 Trump administration suggests Cuban officials, including 95-year-old Raul Castro, could be abducted if they don't flee to Turkey Handout picture released by Estudios Revolucion via Cuba's presidency shows former Cuban President Raul Castro (L) receiving a recognition award during a celebration event for the National Directorate of Personal Security in Havana, on 5 September 2026 Off The Trump administration is pressuring the leaders of Cuba, the blockaded Caribbean island, to give up power for exile in Turkey, as the US threatens a potential military invasion similar to its attack on Venezuela. The Trump administration has told up to six members of Cuba’s government and ruling elite that they should flee Cuba for Turkey in order to prevent a US attack on the island similar to what the Trump administration conducted against Venezuela in early 2026, The New York Times reported on Friday. The US told Cuban President Miguel Diaz-Canel, Raul Castro, the former president who is under US indictment, and Raul Guillermo Rodriguez Castro, the oldest grandson of Raul Castro and a key government official, to go into exile. Raul Castro, 95, is the younger brother of Fidel Castro, the communist revolutionary who overthrew the US-backed government of Fulgencio Batista in 1959. The US has spent half a century trying to oust the Castros from power. The US launched a failed invasion of Cuba in 1961 - the Bay of Pigs Operation - and tried at least eight times to assassinate Fidel, according to the US Congress. According to Cuban official estimates, the attempts to assassinate Fidel went well over the 600 mark. Cuba has been under US sanctions since 1960. At the beginning of this year, the Trump administration tightened sanctions on Cuba, including a fuel and oil blockade. The island nation is deeply impoverished with regular blackouts and food shortages. Raul",
+      "originalTitle": "US tells Cuban officials to flee in exile to Turkey or face invasion: Report",
+      "originalDescription": "US tells Cuban officials to flee in exile to Turkey or face invasion: Report Submitted by MEE staff on Fri, 12/11/2026 - 18:17 Trump administration suggests Cuban officials, including 95-year-old Raul Castro, could be abducted if they don't flee to Turkey Handout picture released by Estudios Revolucion via Cuba's presidency shows former Cuban President Raul Castro (L) receiving a recognition award during a celebration event for the National Directorate of Personal Security in Havana, on 5 September 2026 Off The Trump administration is pressuring the leaders of Cuba, the blockaded Caribbean island, to give up power for exile in Turkey, as the US threatens a potential military invasion similar to its attack on Venezuela. The Trump administration has told up to six members of Cuba’s government and ruling elite that they should flee Cuba for Turkey in order to prevent a US attack on the island similar to what the Trump administration conducted against Venezuela in early 2026, The New York Times reported on Friday. The US told Cuban President Miguel Diaz-Canel, Raul Castro, the former president who is under US indictment, and Raul Guillermo Rodriguez Castro, the oldest grandson of Raul Castro and a key government official, to go into exile. Raul Castro, 95, is the younger brother of Fidel Castro, the communist revolutionary who overthrew the US-backed government of Fulgencio Batista in 1959. The US has spent half a century trying to oust the Castros from power. The US launched a failed invasion of Cuba in 1961 - the Bay of Pigs Operation - and tried at least eight times to assassinate Fidel, according to the US Congress. According to Cuban official estimates, the attempts to assassinate Fidel went well over the 600 mark. Cuba has been under US sanctions since 1960. At the beginning of this year, the Trump administration tightened sanctions on Cuba, including a fuel and oil blockade. The island nation is deeply impoverished with regular blackouts and food shortages. Raul ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/US-Cuba-2026-AFP.jpg.jpg?itok=bX97TDEL",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T19:09:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/us-tells-cuban-officials-flee-exile-turkey-or-face-invasion-report"
+    },
+    {
+      "id": "1bad60943044b852",
+      "title": "Israeli attacks kill eight Palestinians in Gaza today",
+      "description": "Israeli attacks kill eight Palestinians in Gaza today Israeli attacks on Gaza have killed eight people, including a young girl, and wounded 18 others since dawn on Friday, Al Jazeera reported, citing sources at hospitals in the Strip. As we reported earlier, some of the casualties came from Israeli attacks on the Remal neighbourhood in Gaza City and a strike on the Nuseirat refugee camp in central Gaza.",
+      "originalTitle": "Israeli attacks kill eight Palestinians in Gaza today",
+      "originalDescription": "Israeli attacks kill eight Palestinians in Gaza today Israeli attacks on Gaza have killed eight people, including a young girl, and wounded 18 others since dawn on Friday, Al Jazeera reported, citing sources at hospitals in the Strip. As we reported earlier, some of the casualties came from Israeli attacks on the Remal neighbourhood in Gaza City and a strike on the Nuseirat refugee camp in central Gaza.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20drone%20view%20shows%20vessels%20in%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%20June%2015%2C%202026.%20Reuters.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T19:09:24+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-eight-palestinians-gaza-today"
+    },
+    {
+      "id": "308315d41515dda7",
+      "title": "Miliband has a real opportunity to shift Israeli policy. He must seize it",
+      "description": "Miliband has a real opportunity to shift Israeli policy. He must seize it Submitted by David Hearst on Fri, 12/11/2026 - 17:35 Far from congratulating Eisenkot and lauding a 'new chapter', western nations should apply serious pressure on the incoming government to secure a Palestinian state British Foreign Secretary Ed Miliband gives a news conference with his German counterpart in Berlin, on 3 December 2026 (Tobias Schwarz/AFP) Off The biggest mistake a British foreign secretary could make right now would be to treat the incoming government of Gadi Eisenkot as Britain ’s get-out-of-jail card with Israel. And yet this is what Ed Miliband, who can rightly claim to be the most principled foreign secretary Labour has had since Robin Cook, could very well decide to do. Let’s be clear about Eisenkot. His principal attraction lies not in who we imagine him to be, but in who he is not. He is not Benjamin Netanyahu. After three years of war in Gaza and nearly one year in Iran , both prolonged or started by Netanyahu for personal political gain, I grant you that alone is some achievement. But it is not enough. The contrast between the two men in the speeches they delivered to the Knesset before Thursday night’s vote could not have been clearer. One promised to unify, the other to divide. One promised an Israel for all its citizens; the other branded the Palestinian members of the Knesset who support Eisenkot as “the Muslim Brotherhood”, intent on destroying Israel as a Jewish state. Miliband can also safely assume that Eisenkot is genuine about his desire to crack down on settlers attacking Palestinians in the occupied West Bank. Eisenkot is the former army chief of staff who insisted on the prosecution of Elor Azaria , the soldier who killed a wounded Palestinian. Azaria became a cause celebre for the religious Zionist right, and was pardoned by Israeli President Isaac Herzog after serving only nine months of his 18-month sentence. Here lies the first trap that awaits Milib",
+      "originalTitle": "Miliband has a real opportunity to shift Israeli policy. He must seize it",
+      "originalDescription": "Miliband has a real opportunity to shift Israeli policy. He must seize it Submitted by David Hearst on Fri, 12/11/2026 - 17:35 Far from congratulating Eisenkot and lauding a 'new chapter', western nations should apply serious pressure on the incoming government to secure a Palestinian state British Foreign Secretary Ed Miliband gives a news conference with his German counterpart in Berlin, on 3 December 2026 (Tobias Schwarz/AFP) Off The biggest mistake a British foreign secretary could make right now would be to treat the incoming government of Gadi Eisenkot as Britain ’s get-out-of-jail card with Israel. And yet this is what Ed Miliband, who can rightly claim to be the most principled foreign secretary Labour has had since Robin Cook, could very well decide to do. Let’s be clear about Eisenkot. His principal attraction lies not in who we imagine him to be, but in who he is not. He is not Benjamin Netanyahu. After three years of war in Gaza and nearly one year in Iran , both prolonged or started by Netanyahu for personal political gain, I grant you that alone is some achievement. But it is not enough. The contrast between the two men in the speeches they delivered to the Knesset before Thursday night’s vote could not have been clearer. One promised to unify, the other to divide. One promised an Israel for all its citizens; the other branded the Palestinian members of the Knesset who support Eisenkot as “the Muslim Brotherhood”, intent on destroying Israel as a Jewish state. Miliband can also safely assume that Eisenkot is genuine about his desire to crack down on settlers attacking Palestinians in the occupied West Bank. Eisenkot is the former army chief of staff who insisted on the prosecution of Elor Azaria , the soldier who killed a wounded Palestinian. Azaria became a cause celebre for the religious Zionist right, and was pardoned by Israeli President Isaac Herzog after serving only nine months of his 18-month sentence. Here lies the first trap that awaits Milib",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/uk-miliband-berlin-december-2026-tobias-schwarz-afp.jpg.jpg?itok=H1kwXaFR",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T19:02:29+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/miliband-has-real-opportunity-shift-israeli-policy-he-must-seize-it"
+    },
+    {
+      "id": "ff904c55e57352ba",
+      "title": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas",
+      "description": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas Saudi-led coalition warplanes have launched 108 air strikes targeting civilian areas across Yemen over the past day, Houthi military spokesman Yahya Saree has said. The strikes targeted the capital, Sanaa, along with al-Jawf, Taiz, Amran, Lahij, Saada, Marib, Dhamar, Hodeidah and Hajjah governorates. The attacks “resulted in civilian casualties”, Saree alleged, including women and children.",
+      "originalTitle": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas",
+      "originalDescription": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas Saudi-led coalition warplanes have launched 108 air strikes targeting civilian areas across Yemen over the past day, Houthi military spokesman Yahya Saree has said. The strikes targeted the capital, Sanaa, along with al-Jawf, Taiz, Amran, Lahij, Saada, Marib, Dhamar, Hodeidah and Hajjah governorates. The attacks “resulted in civilian casualties”, Saree alleged, including women and children.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20drone%20view%20shows%20vessels%20in%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%20June%2015%2C%202026.%20Reuters.JPG",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T18:50:01+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-launching-more-100-strikes-civilian-areas"
+    },
+    {
+      "id": "7181b4a78a4029a2",
+      "title": "Saudi air strikes on detention centre kill 28 people in Yemen's Saada, report says",
+      "description": "Saudi air strikes on detention centre kill 28 people in Yemen's Saada, report says Saudi air strikes on a security and intelligence detention centre killed 28 people and injured 23 others in Saada city, north Yemen, according to Hussain Albukhaiti, a Yemeni journalist based in Sanaa. The journalist said American weapons, a Paveway IV laser-guided bomb kit fitted onto a 500-pound MK 82 general-purpose bomb, were used by the Saudi-led coalition in the attack.",
+      "originalTitle": "Saudi air strikes on detention centre kill 28 people in Yemen's Saada, report says",
+      "originalDescription": "Saudi air strikes on detention centre kill 28 people in Yemen's Saada, report says Saudi air strikes on a security and intelligence detention centre killed 28 people and injured 23 others in Saada city, north Yemen, according to Hussain Albukhaiti, a Yemeni journalist based in Sanaa. The journalist said American weapons, a Paveway IV laser-guided bomb kit fitted onto a 500-pound MK 82 general-purpose bomb, were used by the Saudi-led coalition in the attack.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20drone%20view%20shows%20vessels%20in%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%20June%2015%2C%202026.%20Reuters.JPG",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T18:48:15+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-detention-centre-kill-28-people-yemens-saada-report"
+    },
+    {
+      "id": "f6105aa4ef54f3f1",
+      "title": "The Trial Of The Whisper – On The Incident Of Ifk, And What A City Revealed About Itself",
+      "description": "Arabic has a good many words for a lie. The name the Quran gave to what was said about Aisha (may Allah be pleased with her) is not the plainest of them. It is ifk, from a root that means to turn a thing over, away from the face it ought to have. A bowl […] The post The Trial Of The Whisper – On The Incident Of Ifk, And What A City Revealed About Itself appeared first on MuslimMatters.org . The post The Trial Of The Whisper – On The Incident Of Ifk, And What A City Revealed About Itself appeared first on MuslimMatters.org .",
+      "originalTitle": "The Trial Of The Whisper – On The Incident Of Ifk, And What A City Revealed About Itself",
+      "originalDescription": "Arabic has a good many words for a lie. The name the Quran gave to what was said about Aisha (may Allah be pleased with her) is not the plainest of them. It is ifk, from a root that means to turn a thing over, away from the face it ought to have. A bowl […] The post The Trial Of The Whisper – On The Incident Of Ifk, And What A City Revealed About Itself appeared first on MuslimMatters.org . The post The Trial Of The Whisper – On The Incident Of Ifk, And What A City Revealed About Itself appeared first on MuslimMatters.org .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://muslimmatters.org/wp-content/plugins/islamic-graphics/img/black/png/ranha.png",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "MuslimMatters",
+      "sources": [
+        "MuslimMatters"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T18:27:35+00:00",
+      "originalUrl": "https://muslimmatters.org/2026/12/11/the-trial-of-the-whisper-on-the-incident-of-ifk-and-what-a-city-revealed-about-itself"
+    },
     {
       "id": "64fb11c89cf982a5",
       "title": "Israeli ambassador to Washington resigns after change of government",
@@ -413,6 +588,81 @@
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot"
     },
     {
+      "id": "d8b2c96a660d1fd3",
+      "title": "Human Rights Minister facilitates mediation between community leaders from Southeast Sulawesi and Papua",
+      "description": "ANTARA - Minister of Human Rights (HAM) Natalius Pigai stated on Friday (12/11) that he would facilitate ...",
+      "originalTitle": "Menteri HAM fasilitasi mediasi tokoh masyarakat Sultra-Papua",
+      "originalDescription": "ANTARA - Menteri Hak Asasi Manusia (HAM) Natalius Pigai, Jumat (11/12), menyebut akan memfasilitasi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_MENTERI-HAM-FASILITASI-MEDIASI-TOKOH-MASYARAKAT-SULTRA-PAPUA.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:46:28+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5916391/menteri-ham-fasilitasi-mediasi-tokoh-masyarakat-sultra-papua"
+    },
+    {
+      "id": "a734f32285a1424c",
+      "title": "Egyptian Embassy congratulates elected Vice President Amran",
+      "description": "The Embassy of the Arab Republic of Egypt in Jakarta conveyed its congratulations to Vice President ... on Friday.",
+      "originalTitle": "Kedubes Mesir ucapkan selamat kepada Wapres terpilih Amran",
+      "originalDescription": "Kedutaan Besar Republik Arab Mesir di Jakarta, Jumat, menyampaikan ucapan selamat kepada Wakil Presiden ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1476.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:39:38+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5916395/kedubes-mesir-ucapkan-selamat-kepada-wapres-terpilih-amran"
+    },
+    {
+      "id": "b5f90513c5d34464",
+      "title": "Prabowo reprimands officials over village funds, reminds them to fulfill infrastructure needs",
+      "description": "ANTARA - President Prabowo Subianto, during the full cabinet meeting in Jakarta on Friday (12/11), refuted the allegations ...",
+      "originalTitle": "Prabowo tegur pejabat soal dana desa, ingatkan pemenuhan infrastruktur",
+      "originalDescription": "ANTARA - Presiden Prabowo Subianto dalam sidang kabinet paripurna di Jakarta, Jumat (11/12), membantah tudingan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/SANS_PRABOWO-TEGUR-PEJABAT-SOAL-DANA-DESA-INGATKAN-PEMENUHAN-INFRASTRUKTUR.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:25:37+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5916363/prabowo-tegur-pejabat-soal-dana-desa-ingatkan-pemenuhan-infrastruktur"
+    },
+    {
       "id": "9f8a71469e1715f2",
       "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
       "description": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
@@ -436,6 +686,106 @@
       "region": "",
       "publishedAt": "2026-12-11T16:22:34+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226"
+    },
+    {
+      "id": "47da34174f505ba9",
+      "title": "Security measures have begun at the residence of Vice President Andi Amran.",
+      "description": "ANTARA - The residence of Vice President Andi Amran Sulaiman in South Jakarta was bustling with several personnel on Friday (12/11).",
+      "originalTitle": "Kediaman Wapres Andi Amran mulai dilakukan pengamanan",
+      "originalDescription": "ANTARA - Kediaman Wakil Presiden Andi Amran Sulaiman di Jakarta Selatan, Jumat (11/12), diramaikan sejumlah personel ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_KEDIAMAN-WAPRES-ANDI-AMRAN-MULAI-DILAKUKAN-PENGAMANAN.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:19:48+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5916359/kediaman-wapres-andi-amran-mulai-dilakukan-pengamanan"
+    },
+    {
+      "id": "cf24a675e4998b05",
+      "title": "215 refugees from North Sumatra, victims of the Wamena riots, arrived at Kualanamu",
+      "description": "A total of 215 residents, including 15 toddlers, who are refugees from North Sumatra (Sumut) and victims of the riots in Wamena, ...",
+      "originalTitle": "215 pengungsi asal Sumut korban kerusuhan Wamena tiba di Kualanamu",
+      "originalDescription": "Sebanyak 215 warga beserta 15 balita pengungsi asal Sumatera Utara (Sumut) yang menjadi korban kerusuhan di Wamena, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1001221431.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:08:11+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5916347/215-pengungsi-asal-sumut-korban-kerusuhan-wamena-tiba-di-kualanamu"
+    },
+    {
+      "id": "1c94bb1d69602bd2",
+      "title": "Pekalongan’s legendary Taoto: cuisine and nostalgia in one place",
+      "description": "ANTARA - Haji Samsudin’s Tauto Soto Stall in Pekalongan City, Central Java, offers a distinctive tauto culinary experience in an atmosphere of ...",
+      "originalTitle": "Taoto legendaris Pekalongan, kuliner dan nostalgia dalam satu tempat",
+      "originalDescription": "ANTARA - Warung Soto Tauto Haji Samsudin di Kota Pekalongan, Jawa Tengah, menawarkan kuliner khas taoto dengan suasana ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/TAOTO-LEGENDARIS-PEKALONGAN-KULINER-DAN-NOSTALGIA-DALAM-SATU-TEMPAT.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:08:04+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5916259/taoto-legendaris-pekalongan-kuliner-dan-nostalgia-dalam-satu-tempat"
+    },
+    {
+      "id": "f405afabec9f472d",
+      "title": "Tulungagung Social Services Agency provides support to victims of the Papua conflict",
+      "description": "The Tulungagung Regency Social Service in East Java provided support to the families of victims of the conflict in Papua ...",
+      "originalTitle": "Dinsos Tulungagung beri pendampingan korban konflik Papua",
+      "originalDescription": "Dinas Sosial Kabupaten Tulungagung, Jawa Timur memberikan pendampingan kepada keluarga korban konflik di Papua ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/941764.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T16:01:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5916339/dinsos-tulungagung-beri-pendampingan-korban-konflik-papua"
     },
     {
       "id": "77960fd2fafb9c27",
@@ -12475,359 +12825,6 @@
       "region": "",
       "publishedAt": "2026-12-09T08:05:51+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/drjwfsnhl"
-    },
-    {
-      "id": "d97ad70af0a427dc",
-      "title": "German President Expresses Concern Over Rising Antisemitism; Ahed Abu Al-Ata Links It to the Gaza Tragedy",
-      "description": "JAKARTA -- German President Frank-Walter Steinmeier expressed regret on Sunday over the resurgence of antisemitism in his country, describing it as “unbearable and shameful.” President Steinmeier made the statement...",
-      "originalTitle": "Presiden Jerman Prihatin Antisemitisme Meningkat, Ahed Abu Al-Ata Kaitkan dengan Tragedi Gaza",
-      "originalDescription": "JAKARTA -- Presiden Jerman, Frank Walter Steinmeier pada Ahad lalu menyayangkan kebangkitan antisemitisme di negaranya, seraya menyebutnya sebagai sesuatu yang “tidak tertahankan dan memalukan.\" Pernyataan tersebut disampaikan Presiden Steinmeier...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/093214500-1781511260-830-556.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T08:00:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tprpnu430/presiden-jerman-prihatin-antisemitisme-meningkat-ahed-abu-alata-kaitkan-dengan-tragedi-gaza"
-    },
-    {
-      "id": "3fcb164cddff081e",
-      "title": "Saudi Arabia and South Korea Discuss Expansion of Partnership and Defense Industry Investment",
-      "description": "Saudi Arabia’s Minister of State, Bandar Al-Khorayef, met with South Korean Minister Lee Young-chul to discuss strengthening defense industry cooperation.",
-      "originalTitle": "Arab Saudi dan Korea Selatan Bahas Perluasan Kemitraan dan Investasi Industri Pertahanan",
-      "originalDescription": "Menteri Negara Arab Saudi, Bandar Al-Khorayef, bertemu Menteri Korea Selatan Lee Young-chul untuk membahas penguatan kerja sama industri pertahanan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796802663781-AE4TGlQ5.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:57:42+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/y2do767bc"
-    },
-    {
-      "id": "758aff02803e364c",
-      "title": "Tarif and Tabuk Record Lowest Temperature of One Degree Celsius",
-      "description": "The Saudi Arabia National Meteorology Center reported that Tarif and Tabuk recorded the country’s lowest temperature today, at one degree Celsius.",
-      "originalTitle": "Tarif dan Tabuk Catat Suhu Terendah Satu Derajat Celsius",
-      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi melaporkan Tarif dan Tabuk mencatat suhu terendah di negara itu hari ini, yakni satu derajat Celsius.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1796801236337-p3OoNxUT.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:55:28+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wwllbz4gi"
-    },
-    {
-      "id": "0caa45b038ea8e91",
-      "title": "Five Negative Impacts of Being Too Busy Accumulating Wealth According to the Prophet Muhammad (peace be upon him)",
-      "description": "JAKARTA -- Being overly busy with the accumulation of wealth can lead a person to various blameworthy matters, ranging from forgetting Allah SWT to distancing oneself from the righteous. Prophet Muhammad SAW warned of five impacts...",
-      "originalTitle": "Lima Dampak Buruk Terlalu Sibuk Mengumpulkan Harta Menurut Rasulullah SAW",
-      "originalDescription": "JAKARTA -- Terlalu sibuk mengumpulkan harta dapat membawa seseorang pada berbagai perkara tercela, mulai dari melupakan Allah SWT hingga menjauh dari orang-orang saleh. Nabi Muhammad SAW mengingatkan lima dampak...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi-harta-yang_260501102854-796.jpg",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:52:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tprpgx430/lima-dampak-buruk-terlalu-sibuk-mengumpulkan-harta-menurut-rasulullah-saw"
-    },
-    {
-      "id": "3ae38cbe41653b18",
-      "title": "Yusril affirms that the recovery of victims' losses is part of the enforcement of money laundering laws",
-      "description": "Coordinating Minister for Law, Human Rights, Immigration, and Corrections Yusril Ihza Mahendra emphasized the recovery of losses ...",
-      "originalTitle": "Yusril tegaskan pemulihan kerugian korban bagian penegakan hukum TPPU",
-      "originalDescription": "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra menegaskan pemulihan kerugian ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000688365.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:50:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5909335/yusril-tegaskan-pemulihan-kerugian-korban-bagian-penegakan-hukum-tppu"
-    },
-    {
-      "id": "befc449eb0905fb2",
-      "title": "Directorate General of Islamic Boarding Schools Prepares Registration of 6.2 Million Students",
-      "description": "BOGOR -- The Directorate General of Islamic Boarding Schools (Pesantren) under the Ministry of Religious Affairs (Kemenag) has expanded the scope of data collection for students and learners in the pesantren environment. Through the Pesantren Management Information System (SIMTREN), the number of learners who...",
-      "originalTitle": "Ditjen Pesantren Siapkan Pendataan 6,2 Juta Santri",
-      "originalDescription": "BOGOR -- Direktorat Jenderal (Ditjen) Pesantren Kementerian Agama (Kemenag) memperluas cakupan pendataan santri dan peserta didik di lingkungan pesantren. Melalui Sistem Informasi Manajemen Pesantren (SIMTREN), jumlah peserta didik yang...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/dirjen-pesantren-kementerian-agama-basnang_261209110307-595.jpeg",
-      "category": "National Islam",
-      "tags": [
-        "National Islam",
-        "Pesantren and Madrasah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika",
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:40:03+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tprpar430/ditjen-pesantren-siapkan-pendataan-62-juta-santri"
-    },
-    {
-      "id": "a3c6677413db3d02",
-      "title": "Gerindra City Bogor DPC Office Fire, Fire Originated from Warehouse",
-      "description": "A fire broke out at the Gerindra Party’s Bogor District Executive Committee (DPC) office, reportedly originating from an egg warehouse. There were no fatalities.",
-      "originalTitle": "Kantor DPC Gerindra Kota Bogor Kebakaran, Api Berasal dari Gudang",
-      "originalDescription": "Kebakaran melanda kantor DPC Partai Gerindra di Bogor, diduga berasal dari gudang telur. Tidak ada korban jiwa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/kantor-dpc-gerindra-kota-bogor-kebakaran-1796801897480_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:39:03+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8790232/kantor-dpc-gerindra-kota-bogor-kebakaran-api-berasal-dari-gudang"
-    },
-    {
-      "id": "117e25dcf799ce22",
-      "title": "Bogor Transportation Department Coordinates with Public Works and Housing on Dark Roads Causing Motorcyclist Injuries",
-      "description": "Bogor Transportation Department will inspect the road lighting after a motorcycle collided with a stalled truck on Kemang Raya Road. The victim sustained injuries.",
-      "originalTitle": "Dishub Bogor Koordinasi ke PUPR soal Jalan Gelap Bikin Pemotor Celaka",
-      "originalDescription": "Dinas Perhubungan Bogor akan cek penerangan jalan setelah kecelakaan motor menabrak truk mogok di Jalan Raya Kemang. Korban mengalami luka-luka.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/05/15/ilustrasi-kecelakaan_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:38:38+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8790230/dishub-bogor-koordinasi-ke-pupr-soal-jalan-gelap-bikin-pemotor-celaka"
-    },
-    {
-      "id": "95e403307769b4ba",
-      "title": "Kuwait Condemns Houthi Attack on Building in Riyadh, Reaffirms Support for Saudi Arabia",
-      "description": "The Kuwaiti Ministry of Foreign Affairs strongly condemned the Houthi attack on a building in Riyadh that resulted in casualties and damage.",
-      "originalTitle": "Kuwait Kecam Serangan Houthi ke Gedung di Riyadh, Tegaskan Dukungan untuk Arab Saudi",
-      "originalDescription": "Kementerian Luar Negeri Kuwait mengecam keras serangan Houthi ke sebuah gedung di Riyadh yang menyebabkan korban luka dan kerusakan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796801023423-xPWq-6R_.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:37:39+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u6o6jcv16"
-    },
-    {
-      "id": "56fbe794c158b0b0",
-      "title": "Musaned’s Explanation on How to Process Domestic Worker Visas for Persons with Disabilities",
-      "description": "Musaned provided an explanation on the procedures for processing domestic worker visas for persons with disabilities in Saudi Arabia.",
-      "originalTitle": "Penjelasan Musaned soal Cara Mengurus Visa PRT bagi Penyandang Disabilitas",
-      "originalDescription": "Musaned memberikan penjelasan tentang tata cara pengurusan visa pekerja rumah tangga bagi penyandang disabilitas di Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796801511093-K-FTP0pR.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:37:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/idzu1mm9u"
-    },
-    {
-      "id": "8e2baa68a4c93be9",
-      "title": "Saudi Requests 2027 Hajj Fees to Be Paid Before Year-End; Ministry of Hajj Awaits Funds from BPKH",
-      "description": "JAKARTA — The Government of the Kingdom of Saudi Arabia requests that the payment for the service of organizing the Hajj pilgrimage 1448 H/2027 M be completed before the end of 2026. Facing that deadline, Kementerian Haji dan Umrah (Kemenhaj) RI...",
-      "originalTitle": "Saudi Minta Biaya Haji 2027 Dibayar Sebelum Akhir Tahun, Kemenhaj Tunggu Dana BPKH",
-      "originalDescription": "JAKARTA — Pemerintah Kerajaan Arab Saudi meminta pembayaran layanan penyelenggaraan ibadah haji 1448 H/2027 M diselesaikan sebelum akhir tahun 2026. Menghadapi tenggat tersebut, Kementerian Haji dan Umrah (Kemenhaj) RI...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/012963900-1781062288-830-556.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:36:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tprp40483/saudi-minta-biaya-haji-2027-dibayar-sebelum-akhir-tahun-kemenhaj-tunggu-dana-bpkh"
-    },
-    {
-      "id": "eb2544cca5c44820",
-      "title": "Collaboration Between LAZISNU Nganjuk, East Java, and LAZISNU West Kalimantan Distributes Water Tanks to a Pesantren in Landak",
-      "description": "NU Care-LAZISNU of West Kalimantan and Nganjuk collaborated to distribute water tanks. The aid supports the clean water needs of students at Al-Latif Islamic Boarding School in Landak.",
-      "originalTitle": "Kolaborasi LAZISNU Nganjuk Jatim dan LAZISNU Kalbar Salurkan Tandon Air ke Pesantren di Landak",
-      "originalDescription": "NU Care-LAZISNU Kalbar dan Nganjuk berkolaborasi salurkan tandon air. Bantuan itu menunjang kebutuhan air bersih santri di Pesantren Al-Latif, Landak.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/tandon-air-lazisnu-ke-landak-kalbar-news-09122026_1796803628.webp",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:30:16+00:00",
-      "originalUrl": "https://www.nu.or.id/daerah/kolaborasi-lazisnu-nganjuk-jatim-dan-lazisnu-kalbar-salurkan-tandon-air-ke-pesantren-di-landak-loZXc"
-    },
-    {
-      "id": "438f6c46c0163bc0",
-      "title": "Gresik Police Station Wins First Place in East Java, Becoming an Important Legacy of AKBP Ramadhan Nasution",
-      "description": "Gresik Police Residency won first place for best performance at the 2026 East Java Regional Police and Affiliated Police Residencies Operational Review.",
-      "originalTitle": "Polres Gresik Juara 1 Se-Jatim, Jadi Warisan Penting AKBP Ramadhan Nasution",
-      "originalDescription": "Polres Gresik meraih juara 1 kinerja terbaik dalam ajang Gelar Operasional Polda Jawa Timur dan Polres Jajaran Tahun 2026.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/polres-gresik-meraih-juara-1-kinerja-terbaik-dalam-ajang-gelar-operasional-polda-jawa-timur-dan-polres-jajaran-tahun-2026-dok--1796801272089_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:28:44+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8790205/polres-gresik-juara-1-se-jatim-jadi-warisan-penting-akbp-ramadhan-nasution"
-    },
-    {
-      "id": "cf7da81890360576",
-      "title": "The Ministry of Creative Economy supports Jember Fashion Carnaval in breaking into the global market",
-      "description": "Deputy Minister of Creative Economy (Wamen Ekraf) Irene Umar stated that her side supports the commercialization of Jember Fashion ...",
-      "originalTitle": "Kemenekraf dukung Jember Fashion Carnaval tembus pasar global",
-      "originalDescription": "Wakil Menteri Ekonomi Kreatif (Wamen Ekraf) Irene Umar mengatakan pihaknya mendukung komersialisasi Jember Fashion ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000686548.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-09T07:21:48+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5909263/kemenekraf-dukung-jember-fashion-carnaval-tembus-pasar-global"
     }
   ]
 }
