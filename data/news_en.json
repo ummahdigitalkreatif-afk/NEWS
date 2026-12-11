@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-10T23:41:23.399108+00:00",
+  "lastUpdated": "2026-12-11T01:59:35.943413+00:00",
   "total": 500,
-  "newArticles": 204,
+  "newArticles": 238,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 14,
+      "accepted": 12,
+      "filtered": 38,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 10,
-      "filtered": 10,
+      "accepted": 11,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 49,
+      "accepted": 19,
+      "filtered": 30,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 3,
+      "filtered": 7,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x77fbab443aa0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 5,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,396 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 319,
+    "translatedArticles": 321,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4382
+    "cacheEntries": 4441
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "af88091183b6ef63",
+      "title": "BPKH Pushes Installment Scheme for Hajj Fee Settlement into the Revision of the Hajj Financial Management Law",
+      "description": "JAKARTA — The Hajj Financial Management Agency (BPKH) is pushing for the implementation of an installment scheme for the full payment of Hajj costs through the ongoing revision of the Hajj Financial Management Law, aimed at assisting prospective pilgrims who...",
+      "originalTitle": "BPKH Dorong Skema Cicilan Pelunasan Biaya Haji Masuki Revisi UU Pengelolaan Keuangan Haji",
+      "originalDescription": "JAKARTA — Badan Pengelola Keuangan Haji (BPKH) mendorong penerapan skema cicilan setoran pelunasan biaya haji lewat revisi Undang-undang Pengelolaan Keuangan Haji yang tengah bergulir guna membantu calon jamaah yang...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ketua-bpkh-fadlul-imansyah-di-acara-milad-bpkh-ke-8_251212202117-473.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T01:55:29+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpuyoh483/bpkh-dorong-skema-cicilan-pelunasan-biaya-haji-masuki-revisi-uu-pengelolaan-keuangan-haji"
+    },
+    {
+      "id": "2ec3282cedef9772",
+      "title": "Bank BSN partners with UAI to expand the Islamic finance ecosystem",
+      "description": "PT Bank Syariah Nasional (Bank BSN) has established a cooperation with Al-Azhar Indonesia University (UAI) to enhance ...",
+      "originalTitle": "Bank BSN gandeng UAI perluas ekosistem keuangan syariah",
+      "originalDescription": "PT Bank Syariah Nasional (Bank BSN) menjalin kerja sama dengan Universitas Al-Azhar Indonesia (UAI) untuk meningkatkan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/rilis-bank-bsi.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T01:54:25+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913967/bank-bsn-gandeng-uai-perluas-ekosistem-keuangan-syariah"
+    },
+    {
+      "id": "8a2188c42b67560d",
+      "title": "Amran and Sugiono arrived at the MPR Building to attend the vice-presidential election session",
+      "description": "Vice presidential candidates number 1, Andi Amran Sulaiman, and number 2, Sugiono, arrived at the parliamentary complex on Friday for ...",
+      "originalTitle": "Amran dan Sugiono tiba di Gedung MPR ikuti sidang pemilihan wapres",
+      "originalDescription": "Calon wakil presiden nomor urut 1 Andi Amran Sulaiman dan nomor urut 2 Sugiono tiba di kompleks parlemen, Jumat, untuk ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/IMG_9680.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T01:48:25+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913959/amran-dan-sugiono-tiba-di-gedung-mpr-ikuti-sidang-pemilihan-wapres"
+    },
+    {
+      "id": "7755e2a4a88cd8d9",
+      "title": "Deputy Minister of Manpower: Vocational training opens the way to the world of work and entrepreneurship",
+      "description": "Deputy Minister of Manpower Afriansyah Noor emphasized that vocational training is one of the efforts to ...",
+      "originalTitle": "Wamenaker: Pelatihan vokasi buka jalan ke dunia kerja dan wirausaha",
+      "originalDescription": "Wakil Menteri Ketenagakerjaan (Wamenaker) Afriansyah Noor menegaskan pelatihan vokasi menjadi salah satu upaya ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/95f25ec3-d937-4024-ade1-c5c8b2d4a991.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T01:46:45+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913951/wamenaker-pelatihan-vokasi-buka-jalan-ke-dunia-kerja-dan-wirausaha"
+    },
+    {
+      "id": "5028b933372bbe53",
+      "title": "Friday, the Indonesian Agency for Meteorology, Climatology, and Geophysics (BMKG) forecasts rain in most areas of Indonesia.",
+      "description": "The Agency for Meteorology, Climatology, and Geophysics (BMKG) forecasts that the weather in most regions of Indonesia has the potential to ...",
+      "originalTitle": "Jumat, BMKG prakirakan cuaca sebagian besar wilayah Indonesia hujan",
+      "originalDescription": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memprakirakan cuaca sebagian besar wilayah di Indonesia berpotensi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/Prediksi-puncak-musim-hujan-di-Banten-25112024-pma-2.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T01:43:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913947/jumat-bmkg-prakirakan-cuaca-sebagian-besar-wilayah-indonesia-hujan"
+    },
+    {
+      "id": "fb6000e5743d1a89",
+      "title": "Forgot your KK number? Here are 3 ways to check it online using your NIK",
+      "description": "The Family Card (KK) is one of the important civil registration documents for various administrative purposes. ...",
+      "originalTitle": "Lupa nomor KK? Ini 3 cara cek online menggunakan NIK",
+      "originalDescription": "Kartu Keluarga (KK) merupakan salah satu dokumen kependudukan yang penting untuk berbagai keperluan administrasi. ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2021/08/28/22.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:58:50+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913915/lupa-nomor-kk-ini-3-cara-cek-online-menggunakan-nik"
+    },
+    {
+      "id": "b4b6ea934d5c0891",
+      "title": "Today, the MPR Plenary Session is being held to elect a new vice president.",
+      "description": "The People's Consultative Assembly of the Republic of Indonesia (MPR RI) held a Plenary Session of the MPR RI on Friday (12/11) with ...",
+      "originalTitle": "Hari ini Sidang Paripurna MPR digelar untuk hasilkan wapres baru",
+      "originalDescription": "Majelis Permusyawaratan Rakyat Republik Indonesia (MPR RI) pada Jumat (11/12) menggelar Sidang Paripurna MPR RI dengan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/Penetapan-nomor-urut-cawapres-di-MPR-021226-RIV-1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:25:15+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913883/hari-ini-sidang-paripurna-mpr-digelar-untuk-hasilkan-wapres-baru"
+    },
+    {
+      "id": "7b51a1a415a39ab9",
+      "title": "Coalition rejects claims of targeting Sanaa University, warns Houthis against attacks on Saudi civilian facilities",
+      "description": "RIYADH — The Coalition to Restore Legitimacy in Yemen has denied claims circulated by accounts and media outlets affiliated with the terrorist Houthi militia that the Coalition targeted educational facilities at Sanaa University.Coalition spokesperson Maj. Gen. Turki Al-Maliki said on Friday the claims were completely false, stressing that neither the university nor its educational facilities had been targeted by the Coalition.Al-Maliki explained that the circulation of such claims by Houthi-affiliated accounts was merely an attempt to justify attacks on civilian objects and fabricate baseless pretexts for the militia’s continued targeting of civilians and civilian objects.He warned that any attempt to carry out a hostile act against a civilian facility in Saudi Arabia would have repercussions for which the Houthi militia would bear responsibility.Al-Maliki reaffirmed that the Coalition’s strikes are publicly announced and conducted in accordance with international humanitarian law and its customary rules.",
+      "originalTitle": "Coalition rejects claims of targeting Sanaa University, warns Houthis against attacks on Saudi civilian facilities",
+      "originalDescription": "RIYADH — The Coalition to Restore Legitimacy in Yemen has denied claims circulated by accounts and media outlets affiliated with the terrorist Houthi militia that the Coalition targeted educational facilities at Sanaa University.Coalition spokesperson Maj. Gen. Turki Al-Maliki said on Friday the claims were completely false, stressing that neither the university nor its educational facilities had been targeted by the Coalition.Al-Maliki explained that the circulation of such claims by Houthi-affiliated accounts was merely an attempt to justify attacks on civilian objects and fabricate baseless pretexts for the militia’s continued targeting of civilians and civilian objects.He warned that any attempt to carry out a hostile act against a civilian facility in Saudi Arabia would have repercussions for which the Houthi militia would bear responsibility.Al-Maliki reaffirmed that the Coalition’s strikes are publicly announced and conducted in accordance with international humanitarian law and its customary rules.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/11/2807669.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:17:27+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666888/saudi-arabia/coalition-denies-targeting-sanaa-university-warns-houthis-against-civilian-attacks"
+    },
+    {
+      "id": "cece4623c0a8e9ae",
+      "title": "Has the 2026 PIP fund not yet been credited to your account? Here are 6 reasons why",
+      "description": "The Smart Indonesia Program (PIP) is one of the government's educational assistance programs aimed at helping ...",
+      "originalTitle": "Dana PIP 2026 belum masuk rekening? Ini 6 penyebabnya",
+      "originalDescription": "Program Indonesia Pintar (PIP) merupakan salah satu bantuan pendidikan dari pemerintah yang ditujukan untuk membantu ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2022/07/28/20220611_110233.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:13:02+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913871/dana-pip-2026-belum-masuk-rekening-ini-6-penyebabnya"
+    },
+    {
+      "id": "e526ffbf12f97f23",
+      "title": "Why is Rajab called a sacred month? This is its meaning and virtues",
+      "description": "The month of Rajab is one of the months in the Hijri calendar that holds a special status in Islamic teachings.",
+      "originalTitle": "Mengapa Rajab disebut bulan haram? Ini pengertian dan keutamaannya",
+      "originalDescription": "Bulan Rajab merupakan salah satu bulan dalam kalender Hijriah yang memiliki kedudukan istimewa dalam ajaran Islam. ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/01/26/Labuhan-Keraton-Yogyakarta-Di-Parangkusumo-190125-8-1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:09:08+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913863/mengapa-rajab-disebut-bulan-haram-ini-pengertian-dan-keutamaannya"
+    },
+    {
+      "id": "c26956ebff4f34b7",
+      "title": "How to book free Ancol tickets for the 2026/2027 Christmas and New Year holiday",
+      "description": "Jakarta has become one of the chosen destinations for spending the Christmas and New Year (Nataru) holidays in 2026/2027. Various ...",
+      "originalTitle": "Cara pesan tiket gratis Ancol untuk libur Nataru 2026/2027",
+      "originalDescription": "Jakarta menjadi salah satu pilihan destinasi untuk menghabiskan libur Natal dan Tahun Baru (Nataru) 2026/2027. Berbagai ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/06/22/program-tiket-wisata-gratis-peringati-hut-dki-jakarta-2810107.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:06:26+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913859/cara-pesan-tiket-gratis-ancol-untuk-libur-nataru-2026-2027"
+    },
+    {
+      "id": "b990be1d52479a7a",
+      "title": "Mobile SIM services are available at five locations in Jakarta on Friday",
+      "description": "The Traffic Directorate of the Metro Jaya Regional Police has opened the location for the Mobile Driver’s License (SIM) service for the public who ...",
+      "originalTitle": "SIM keliling hadir di lima lokasi Jakarta pada Jumat",
+      "originalDescription": "Direktorat Lalu Lintas Polda Metro Jaya membuka lokasi layanan Surat Izin Mengemudi (SIM) Keliling bagi masyarakat yang ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/SIM-Keliling-11122026_1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:05:11+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913851/sim-keliling-hadir-di-lima-lokasi-jakarta-pada-jumat"
+    },
+    {
+      "id": "e30e0fe4dd71f287",
+      "title": "More reactions to Eisenkot’s election success in Israel",
+      "description": "More reactions to Eisenkot’s election success in Israel The Palestinian Authority (PA) said Thursday that it hoped new Israeli Prime Minister Gadi Eisenkot would be a \"genuine partner\" for peace between Israelis and Palestinians based on a two-state solution. France's President Emmanuel Macron sent \"warm congratulations\" to Israel's new Prime Minister Gadi Eisenkot on Thursday and said he hoped for a \"new chapter in relations between France and Israel, in the service of peace and security for all\". German Chancellor Friedrich Merz said Thursday he looked forward to working with Israel's new Prime Minister Gadi Eisenkot to renew ties between the staunch allies. New Zealand's Foreign Minister Winston Peters on Friday congratulated Israel's new Prime Minister Gadi Eisenkot, adding he hoped the incoming leader would push for peace in the Middle East. India's Prime Minister Narendra Modi on Friday congratulated Israel's new Prime Minister Gadi Eisenkot, highlighting the two countries' \"enduring friendship.\"",
+      "originalTitle": "More reactions to Eisenkot’s election success in Israel",
+      "originalDescription": "More reactions to Eisenkot’s election success in Israel The Palestinian Authority (PA) said Thursday that it hoped new Israeli Prime Minister Gadi Eisenkot would be a \"genuine partner\" for peace between Israelis and Palestinians based on a two-state solution. France's President Emmanuel Macron sent \"warm congratulations\" to Israel's new Prime Minister Gadi Eisenkot on Thursday and said he hoped for a \"new chapter in relations between France and Israel, in the service of peace and security for all\". German Chancellor Friedrich Merz said Thursday he looked forward to working with Israel's new Prime Minister Gadi Eisenkot to renew ties between the staunch allies. New Zealand's Foreign Minister Winston Peters on Friday congratulated Israel's new Prime Minister Gadi Eisenkot, adding he hoped the incoming leader would push for peace in the Middle East. India's Prime Minister Narendra Modi on Friday congratulated Israel's new Prime Minister Gadi Eisenkot, highlighting the two countries' \"enduring friendship.\"",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-11T00:01:46+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/more-reactions-eisenkots-election-success-israel"
+    },
+    {
+      "id": "4de1c56e2ed91501",
+      "title": "Mobile vehicle tax offices were available at 13 locations in the Greater Jakarta area on Friday.",
+      "description": "The Jakarta Metropolitan Police (Polda Metro Jaya) provides a Mobile Integrated One-Stop Administration System (Samsat Keliling) service to assist ...",
+      "originalTitle": "Samsat keliling ada di 13 titik Jadetabek pada Jumat",
+      "originalDescription": "Polda Metro Jaya menyediakan layanan Sistem Administrasi Manunggal Satu Atap (Samsat) Keliling untuk membantu para ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/SAMSAT-Keliling-11122026.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:00:53+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5913843/samsat-keliling-ada-di-13-titik-jadetabek-pada-jumat"
+    },
+    {
+      "id": "e4443d73905fd3fd",
+      "title": "Health Capability Determines Hajj Departure, Not the Minister’s Authority",
+      "description": "The determination of health-related istitha'ah (capability) is the authority of the medical team. The Indonesian Ulema Council (MUI) emphasized that health determines the ability of prospective pilgrims to perform Hajj.",
+      "originalTitle": "Istitha'ah Kesehatan Tentukan Keberangkatan Haji, Bukan Kewenangan Menteri",
+      "originalDescription": "Penetapan istitha'ah kesehatan menjadi kewenangan tim medis. MUI menegaskan kesehatan menentukan kemampuan berhaji calon jamaah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/haji-news-gus-irfan-11122026_1796947580.webp",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Hajj and Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T00:00:51+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/istitha-ah-kesehatan-tentukan-keberangkatan-haji-bukan-kewenangan-menteri-luLky"
+    },
     {
       "id": "727df86804e87306",
       "title": "Ustadz Syafiq Riza Basalamah’s Advice on the “In This Economy” Phenomenon",
@@ -286,6 +666,31 @@
       "region": "",
       "publishedAt": "2026-12-10T23:12:19+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tpur4j430/nasihat-ustadz-syafiq-riza-basalamah-tentang-fenomena-in-this-economy"
+    },
+    {
+      "id": "f8cc46bdde0f96b6",
+      "title": "World Human Rights Day and the NU National Conference’s View on Human Rights",
+      "description": "NU views human rights as a gift from Allah that must be protected, but their exercise remains bound by the provisions of Islamic Sharia.",
+      "originalTitle": "Hari HAM Sedunia dan Pandangan Munas NU tentang Hak Asasi Manusia",
+      "originalDescription": "NU memandang hak asasi manusia sebagai anugerah Allah yang wajib dilindungi, tetapi penggunaannya tetap terikat oleh ketentuan syariat Islam",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-10t103243509_1796893725.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-10T23:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/hari-ham-sedunia-dan-pandangan-munas-nu-tentang-hak-asasi-manusia-jEukZ"
     },
     {
       "id": "3de163f79850c065",
@@ -1824,31 +2229,6 @@
       "region": "",
       "publishedAt": "2026-12-10T14:46:46+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous"
-    },
-    {
-      "id": "0cd3cdb459b561fc",
-      "title": "BPKH pushes for the inclusion of an installment payment scheme for settling Hajj costs in the revision of the Law.",
-      "description": "The Hajj Financial Management Agency (BPKH) is pushing for the implementation of an installment scheme for the full payment of Hajj costs through a revision of ...",
-      "originalTitle": "BPKH dorong skema cicilan pelunasan biaya haji masuk dalam revisi UU",
-      "originalDescription": "Badan Pengelola Keuangan Haji (BPKH) mendorong penerapan skema cicilan setoran pelunasan biaya haji lewat revisi ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/22433.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T14:41:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913447/bpkh-dorong-skema-cicilan-pelunasan-biaya-haji-masuk-dalam-revisi-uu"
     },
     {
       "id": "47421906b305e654",
@@ -12450,381 +12830,6 @@
       "region": "",
       "publishedAt": "2026-12-08T13:28:26+00:00",
       "originalUrl": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art"
-    },
-    {
-      "id": "cb673a71f1e91943",
-      "title": "Saudi Immigration urges Yemeni residents to regularize their legal status within two months",
-      "description": "Direktorat Jenderal Imigrasi Arab Saudi urges Yemeni citizens who are residing illegally to regularize their status within two months starting from 30 Rabiulakhir 1448 H.",
-      "originalTitle": "Imigrasi Saudi imbau warga Yaman urus legalitas dalam dua bulan",
-      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengimbau warga Yaman yang tinggal secara ilegal untuk memperbaiki status mereka dalam dua bulan mulai 30 Rabiulakhir 1448 H.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796735497329-yft3OzIW.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T13:26:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ue7kqy71x"
-    },
-    {
-      "id": "f788a74e5a8ed382",
-      "title": "KemenHAM pushes for accelerated regulation for victims of severe human rights violations.",
-      "description": "The Ministry of Human Rights (KemenHAM) is pushing for the accelerated ratification of four strategic regulations to strengthen ...",
-      "originalTitle": "KemenHAM dorong percepatan regulasi untuk korban pelanggaran HAM berat",
-      "originalDescription": "Kementerian Hak Asasi Manusia (KemenHAM) mendorong percepatan pengesahan empat regulasi strategis untuk memperkuat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/12/aksi-kamisan-ke-933-di-jakarta-2905779.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T13:18:28+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907759/kemenham-dorong-percepatan-regulasi-untuk-korban-pelanggaran-ham-berat"
-    },
-    {
-      "id": "93ffc9521b9aecb1",
-      "title": "Sudan war: A chemical-weapons probe is needed, but a truce must come first",
-      "description": "Sudan war: A chemical-weapons probe is needed, but a truce must come first Submitted by Osama Abuzaid on Mon, 12/07/2026 - 16:37 With the country on the brink of famine, the most urgent necessity is to ensure civilians have access to clean water, food and fuel A Sudanese mother and her children sit on the ground at a camp for internally displaced persons in northern Darfur, on 21 January 2025 (AFP) Off A drone last week struck a guesthouse in Nyala, Sudan , while United Nations and NGO staff were inside. Earlier, the UN secretary general told reporters that the warning signs of famine in the country were “flashing red”. These developments coincided with the UAE withdrawing from the Quad mediation group , Washington restricting aid to the Sudanese government, and Sudan losing its seat on the executive council of the Organisation for the Prohibition of Chemical Weapons (OPCW). None of the three decisions advances a truce, and none places food or clean water within reach of a single family. Accountability, alliances and sanctions are advancing briskly; peace is not. The cost of that imbalance falls on people who have never been admitted to any of these rooms. A short video clip, geolocated to the Garri military base in September 2024, shows a yellow-green plume rising from a barrel dropped by a warplane. It anchors the gravest allegation of this war: that the Sudanese Armed Forces (SAF) dropped chlorine gas. Washington determined in May 2025 that Sudanese forces had used chemical weapons. By September of this year , leaked files shared with the New York Times and Washington Post, including around 150 documents and officers’ text messages, described desert tests and an alleged order from the army chief to “erase all traces”. Forensic specialists commissioned by one newspaper found no sign that key images or videos had been manipulated. If proven, this is no technicality. The Chemical Weapons Convention , to which Sudan is a party, bans use outright and obliges members t",
-      "originalTitle": "Sudan war: A chemical-weapons probe is needed, but a truce must come first",
-      "originalDescription": "Sudan war: A chemical-weapons probe is needed, but a truce must come first Submitted by Osama Abuzaid on Mon, 12/07/2026 - 16:37 With the country on the brink of famine, the most urgent necessity is to ensure civilians have access to clean water, food and fuel A Sudanese mother and her children sit on the ground at a camp for internally displaced persons in northern Darfur, on 21 January 2025 (AFP) Off A drone last week struck a guesthouse in Nyala, Sudan , while United Nations and NGO staff were inside. Earlier, the UN secretary general told reporters that the warning signs of famine in the country were “flashing red”. These developments coincided with the UAE withdrawing from the Quad mediation group , Washington restricting aid to the Sudanese government, and Sudan losing its seat on the executive council of the Organisation for the Prohibition of Chemical Weapons (OPCW). None of the three decisions advances a truce, and none places food or clean water within reach of a single family. Accountability, alliances and sanctions are advancing briskly; peace is not. The cost of that imbalance falls on people who have never been admitted to any of these rooms. A short video clip, geolocated to the Garri military base in September 2024, shows a yellow-green plume rising from a barrel dropped by a warplane. It anchors the gravest allegation of this war: that the Sudanese Armed Forces (SAF) dropped chlorine gas. Washington determined in May 2025 that Sudanese forces had used chemical weapons. By September of this year , leaked files shared with the New York Times and Washington Post, including around 150 documents and officers’ text messages, described desert tests and an alleged order from the army chief to “erase all traces”. Forensic specialists commissioned by one newspaper found no sign that key images or videos had been manipulated. If proven, this is no technicality. The Chemical Weapons Convention , to which Sudan is a party, bans use outright and obliges members t",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/sudan-displaced-darfur-january-2025-afp.jpg.jpg?itok=L49cujO0",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T13:15:58+00:00",
-      "originalUrl": "https://www.middleeasteye.net/opinion/sudan-war-chemical-weapons-probe-needed-truce-must-come-first"
-    },
-    {
-      "id": "e65008489e23d006",
-      "title": "Israeli government rushes through settlement changes to entrench occupation",
-      "description": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts.",
-      "originalTitle": "Israeli government rushes through settlement changes to entrench occupation",
-      "originalDescription": "Israel approves 10 West Bank settlement jurisdictions in a push to lock in annexation beyond political shifts.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-09-30T122620Z_1663633799_RC2KTNA9H4SR_RTRMADP_3_ISRAEL-PALESTINIANS-WEST-BANK-SETTLERS-1794323277.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T13:13:31+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation"
-    },
-    {
-      "id": "9beb8f1e119c4e55",
-      "title": "Most Germans reject treating Israel’s security as a ‘reason of state’, poll finds",
-      "description": "Most Germans reject treating Israel’s security as a ‘reason of state’, poll finds Submitted by Elis Gjevori on Tue, 12/08/2026 - 11:34 A WDR poll finds that 53 percent of respondents consider Germany’s commitment to Israel’s security unjustified The flags of Israel and Germany fly at the German air force's Annaburger Heide airbase in Schoenewalde, 3 December 2025 (AFP) Off A majority of Germans oppose their government’s foreign policy principle that ensuring Israel’s security is part of Germany ’s reason of state. Around 53 percent of those surveyed consider the statement \"The security of Israel is part of Germany's raison d'etat\" to be \"rather not justified\" (29 percent) or even \"definitely not justified\" (24 percent). Infratest dimap conducted the survey, which West German Broadcasting (WDR) published on Monday . The results show that German public opinion continues to turn against Israel , even as the country's political establishment continues to support Israel's genocide in Gaza , apartheid system and accelerating ethnic cleansing in the occupied West Bank. WDR has asked the same question since 2023. Support for the notion that backing Israel is part of Germany’s “reason of state”, or what Germans call Staatsrason, fell from 42.9 percent in autumn 2023 to 27 percent in May 2026. In 2023, opposition to Staatsrason stood at around 40 percent, a rise of about 14 percentage points over the past three years. Former German chancellor Angela Merkel made Staatsrason a defining principle of the country’s foreign policy in a 2008 speech to Israel’s parliament. In her address, she asked, “How do we deal with it when polls show a clear majority of respondents in Europe saying that the greater threat to the world comes from Israel? \"How do we react when surveys show that a clear majority of European respondents say that Israel is a bigger threat to the world than Iran?\" Her answer was that Germany's commitment to Israel's security would remain non-negotiable, regardless of",
-      "originalTitle": "Most Germans reject treating Israel’s security as a ‘reason of state’, poll finds",
-      "originalDescription": "Most Germans reject treating Israel’s security as a ‘reason of state’, poll finds Submitted by Elis Gjevori on Tue, 12/08/2026 - 11:34 A WDR poll finds that 53 percent of respondents consider Germany’s commitment to Israel’s security unjustified The flags of Israel and Germany fly at the German air force's Annaburger Heide airbase in Schoenewalde, 3 December 2025 (AFP) Off A majority of Germans oppose their government’s foreign policy principle that ensuring Israel’s security is part of Germany ’s reason of state. Around 53 percent of those surveyed consider the statement \"The security of Israel is part of Germany's raison d'etat\" to be \"rather not justified\" (29 percent) or even \"definitely not justified\" (24 percent). Infratest dimap conducted the survey, which West German Broadcasting (WDR) published on Monday . The results show that German public opinion continues to turn against Israel , even as the country's political establishment continues to support Israel's genocide in Gaza , apartheid system and accelerating ethnic cleansing in the occupied West Bank. WDR has asked the same question since 2023. Support for the notion that backing Israel is part of Germany’s “reason of state”, or what Germans call Staatsrason, fell from 42.9 percent in autumn 2023 to 27 percent in May 2026. In 2023, opposition to Staatsrason stood at around 40 percent, a rise of about 14 percentage points over the past three years. Former German chancellor Angela Merkel made Staatsrason a defining principle of the country’s foreign policy in a 2008 speech to Israel’s parliament. In her address, she asked, “How do we deal with it when polls show a clear majority of respondents in Europe saying that the greater threat to the world comes from Israel? \"How do we react when surveys show that a clear majority of European respondents say that Israel is a bigger threat to the world than Iran?\" Her answer was that Germany's commitment to Israel's security would remain non-negotiable, regardless of ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/000_86XV86V.jpg.jpg?itok=mlWdQsJ-",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T13:01:45+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/most-germans-reject-treating-israels-security-reason-state-poll-finds"
-    },
-    {
-      "id": "f257d2511b1e88b6",
-      "title": "MPR Amended 2 Vice Presidential Candidates Since the Start of Friday Morning Session, Prabowo During Inauguration",
-      "description": "The two vice-presidential candidates will be present from the beginning of the election session on Friday, December 11. Prabowo is expected to be present at the inauguration.",
-      "originalTitle": "MPR Undang 2 Cawapres Sejak Awal Sidang Jumat Pagi, Prabowo Saat Pelantikan",
-      "originalDescription": "Dua cawapres akan hadir sejak awal di sidang pemilihan Jumat 11 Desember. Prabowo diadwalkan hadir saat pelantikan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/08/konferensi-pers-di-gedung-mpr-senayan-jakarta-selasa-8122026-1796731569699_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:57:04+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8789184/mpr-undang-2-cawapres-sejak-awal-sidang-jumat-pagi-prabowo-saat-pelantikan"
-    },
-    {
-      "id": "f5b223ba4f114380",
-      "title": "4-Year-Old Child with Special Needs Drowns in a Digging Pit at a Project Site in South Tangerang",
-      "description": "A 4-year-old boy was found dead after drowning in a housing project excavation site in South Tangerang. The victim was a child with special needs.",
-      "originalTitle": "Bocah 4 Tahun Berkebutuhan Khusus Tewas Tenggelam di Galian Proyek Tangsel",
-      "originalDescription": "Seorang bocah berusia 4 tahun ditemukan tewas tenggelam di galian proyek perumahan di Tangerang Selatan. Korban adalah anak berkebutuhan khusus.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2021/04/01/ilustrasi-garis-polisi-1_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:55:48+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8789182/bocah-4-tahun-berkebutuhan-khusus-tewas-tenggelam-di-galian-proyek-tangsel"
-    },
-    {
-      "id": "958a66813470cbe1",
-      "title": "Muhammadiyah’s Three Principles of Financial Oversight: Marpuji Ali Emphasizes a Humanistic Approach",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – The arrangement and management of finances within the Muhammadiyah Association show increasingly positive development. This achievement needs to be continuously strengthened through a supervision system that is not only oriented toward administrative compliance, but also prioritizes humanistic development. This was conveyed by the Treasurer of the Central Leadership (PP) of Muhammadiyah, Marpuji Ali, in the National Working Meeting of the Institute for Development and Supervision […] The post Three Principles of Muhammadiyah Financial Supervision, Marpuji Ali Emphasizes a Humanistic Approach appeared first on Muhammadiyah.",
-      "originalTitle": "Tiga Prinsip Pengawasan Keuangan Muhammadiyah, Marpuji Ali Tekankan Pendekatan Humanis",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Penataan dan pengelolaan keuangan di lingkungan Persyarikatan Muhammadiyah menunjukkan perkembangan yang semakin baik. Capaian tersebut perlu terus diperkuat melalui sistem pengawasan yang tidak hanya berorientasi pada kepatuhan administrasi, tetapi juga mengedepankan pembinaan secara humanis. Hal tersebut disampaikan Bendahara Pimpinan Pusat (PP) Muhammadiyah, Marpuji Ali, dalam Rapat Kerja Nasional Lembaga Pembinaan dan Pengawasan […] The post Tiga Prinsip Pengawasan Keuangan Muhammadiyah, Marpuji Ali Tekankan Pendekatan Humanis appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/tiga-prinsip-pengawasan-keuangan-muhammadiyah-marpuji-ali-tekankan-pendekatan-humanis.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:55:34+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/tiga-prinsip-pengawasan-keuangan-muhammadiyah-marpuji-ali-tekankan-pendekatan-humanis"
-    },
-    {
-      "id": "bcc3472feb1b5bf8",
-      "title": "Menhaj: The health istithaah examination for Hajj is objective and free from intervention",
-      "description": "Minister of Hajj and Umrah (Menhaj) Mochamad Irfan Yusuf said that the implementation of strict health fitness requirements, ...",
-      "originalTitle": "Menhaj: Pemeriksaan istithaah kesehatan haji objektif tanpa intervensi",
-      "originalDescription": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf mengatakan penerapan syarat istithaah kesehatan secara ketat, ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/22203.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:55:24+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5907687/menhaj-pemeriksaan-istithaah-kesehatan-haji-objektif-tanpa-intervensi"
-    },
-    {
-      "id": "16a109ba85545ef1",
-      "title": "Are Juice and Carbonated Drinks Exempt from Import Duty? Tax Authority Answers",
-      "description": "Saudi Arabia’s tax authorities have clarified that juices and carbonated beverages are not exempt from customs duties, and the amount of tax depends on the sugar content.",
-      "originalTitle": "Apakah Jus dan Minuman Bersoda Bebas Bea Masuk? Otoritas Pajak Menjawab",
-      "originalDescription": "Otoritas Pajak Arab Saudi menegaskan jus dan minuman bersoda tidak bebas bea masuk, dan besaran pajak bergantung pada kadar gula.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796728593820-yh7sOHxs.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:53:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/g7qi416t2"
-    },
-    {
-      "id": "b8e9930ba1bf5c51",
-      "title": "Blue Nile Shipping Service Adds Jeddah–India Maritime Connection",
-      "description": "The Saudi Arabian Ports Authority has added Blue Nile shipping services at Jeddah Port to strengthen maritime connectivity with India and global markets.",
-      "originalTitle": "Layanan Pengiriman Blue Nile Tambah Koneksi Maritim Jeddah–India",
-      "originalDescription": "Otoritas Pelabuhan Arab Saudi menambah layanan pengiriman Blue Nile di Pelabuhan Jeddah untuk memperkuat konektivitas maritim dengan India dan pasar global.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796729692516--pruxJ6d.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:52:27+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/0zakoypcd"
-    },
-    {
-      "id": "be8c41ada220f228",
-      "title": "Three Saudi Nationals and Two Foreigners Arrested for Drug Distribution in Medina and Hail",
-      "description": "The Saudi Arabia General Directorate of Narcotics arrested three Saudi nationals and two foreign nationals from Jordan and Ethiopia in connection with the distribution of cannabis and prohibited pills in Madinah and Hail.",
-      "originalTitle": "Tiga Warga Saudi dan Dua WNA Ditangkap karena Edarkan Narkoba di Madinah dan Hail",
-      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap tiga warga Saudi dan dua WNA asal Yordania dan Ethiopia terkait peredaran ganja dan pil terlarang di Madinah dan Hail.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796722608275-r-a7cxW_.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:51:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hkp21z1ci"
-    },
-    {
-      "id": "0295913b4ed28c22",
-      "title": "Saudi Arabia Immigration Explains the Benefits and How to Use the Electronic Gate",
-      "description": "Direktorat Jenderal Imigrasi Arab Saudi presents the advantages and procedures for utilizing electronic gates that enable travelers to manage immigration independently.",
-      "originalTitle": "Imigrasi Arab Saudi jelaskan manfaat dan cara pakai gerbang elektronik",
-      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi memaparkan keunggulan dan tata cara pemanfaatan gerbang elektronik yang memungkinkan pelancong mengurus keimigrasian secara mandiri.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796726264878-DQEAX_V7.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:49:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/g5v7t5d27"
-    },
-    {
-      "id": "ed47652508e97baa",
-      "title": "Khamis Mushait gas station attack sparks fire, injures 4 workers",
-      "description": "KHAMIS MUSHAIT — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait in the southern Asir region, on Tuesday. According to an official source at the Ministry of Energy, a private gas station in Khamis Mushait came under attack on Tuesday, triggering a fire that was subsequently brought under control. Some operations were temporarily suspended as a precautionary measure, while services continued without interruption.The source said that four workers sustained injuries, ranging from critical to moderate in the attack. They are receiving the necessary medical care, the source said while wishing for their speedy recovery.The source further noted that the relevant authorities are continuing their efforts to assess the damage and take all necessary measures to safeguard workers and facilities, as well as facilitate the resumption of suspended operations.Earlier on the day, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, disclosed about the Houthi drone attack on the gas station. He also stated that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
-      "originalTitle": "Khamis Mushait gas station attack sparks fire, injures 4 workers",
-      "originalDescription": "KHAMIS MUSHAIT — Four people were injured when a drone launched by the terrorist Houthi militia targeted a private gas station in Khamis Mushait in the southern Asir region, on Tuesday. According to an official source at the Ministry of Energy, a private gas station in Khamis Mushait came under attack on Tuesday, triggering a fire that was subsequently brought under control. Some operations were temporarily suspended as a precautionary measure, while services continued without interruption.The source said that four workers sustained injuries, ranging from critical to moderate in the attack. They are receiving the necessary medical care, the source said while wishing for their speedy recovery.The source further noted that the relevant authorities are continuing their efforts to assess the damage and take all necessary measures to safeguard workers and facilities, as well as facilitate the resumption of suspended operations.Earlier on the day, Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, disclosed about the Houthi drone attack on the gas station. He also stated that Saudi air defenses had intercepted and destroyed another drone launched by the Houthi militia toward the western region.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806309.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:48:44+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666808/saudi-arabia/4-injured-in-houthi-drone-attack-on-khamis-mushait-gas-station"
-    },
-    {
-      "id": "1d8a643bcec9de2a",
-      "title": "417 Participants Attend the Closing Ceremony of the Third National Quran Memorization Competition in Thailand",
-      "description": "The Saudi Ministry of Islamic Affairs closed the third national Al-Qur'an memorization competition in Thailand, which was attended by 417 participants.",
-      "originalTitle": "417 Peserta Ikuti Penutupan Lomba Nasional Hafalan Al-Qur'an Ketiga di Thailand",
-      "originalDescription": "Kementerian Urusan Islam Arab Saudi menutup lomba nasional hafalan Al-Qur'an ketiga di Thailand dengan partisipasi 417 peserta.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796732989176-1LuSWsje.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T12:47:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/emjrkfwrx"
     }
   ]
 }
