@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-11T05:58:39.474588+00:00",
+  "lastUpdated": "2026-12-11T08:06:43.427974+00:00",
   "total": 500,
-  "newArticles": 239,
+  "newArticles": 231,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 36,
-      "accepted": 2,
-      "filtered": 34,
+      "raw": 31,
+      "accepted": 1,
+      "filtered": 30,
       "filteredFootball": 0,
-      "translated": 36,
+      "translated": 31,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 5,
-      "filtered": 95,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 17,
+      "raw": 50,
+      "accepted": 18,
       "filtered": 32,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 10,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 0,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,417 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 331,
+    "translatedArticles": 340,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 4575
+    "cacheEntries": 4627
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "8b2f42f20bb09fc2",
+      "title": "Inclusive Madrasah Teachers' Competencies Are Uneven; Ministry of Religion Proposes Allowances and Scholarships",
+      "description": "The Ministry of Religious Affairs is preparing affirmative action programs for teachers and inclusive madrasas, including proposals for allowances and facility assistance. Teacher training will also be expanded.",
+      "originalTitle": "Kompetensi Guru Madrasah Inklusi Belum Merata, Kemenag Usulkan Tunjangan hingga Beasiswa",
+      "originalDescription": "Kemenag menyiapkan afirmasi bagi guru dan madrasah inklusif, termasuk usulan tunjangan dan bantuan fasilitas. Pelatihan guru juga akan diperluas.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/sekolah-rakyat-witno-4_1796973957.webp",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Islamic Education"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T08:00:01+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/kompetensi-guru-madrasah-inklusi-belum-merata-kemenag-usulkan-tunjangan-hingga-beasiswa-K9hfo"
+    },
+    {
+      "id": "e2572d371924b05b",
+      "title": "Saudi Arabia provides fuel grant to support power plants in Yemen",
+      "description": "Saudi Arabia and Yemen signed an agreement on Thursday regarding a new grant of petroleum‑derived products ...",
+      "originalTitle": "Arab Saudi beri hibah bahan bakar dukung pembangkit listrik di Yaman",
+      "originalDescription": "Arab Saudi dan Yaman menandatangani perjanjian pada hari Kamis terkait hibah baru berupa produk turunan minyak bumi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/CjkinzN000008_20261211_CBMFN0A001.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:55:08+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914811/arab-saudi-beri-hibah-bahan-bakar-dukung-pembangkit-listrik-di-yaman"
+    },
+    {
+      "id": "597bfa38039f0d16",
+      "title": "Members of the House of Representatives’ Commission VIII highlight unpaid salaries of madrasah teachers",
+      "description": "Mahdalena, a member of the House of Representatives (DPR) Commission VIII, highlighted the outstanding salary arrears for madrasah teachers in several regions that ...",
+      "originalTitle": "Anggota Komisi VIII DPR soroti tunggakan gaji guru madrasah",
+      "originalDescription": "Anggota Komisi VIII DPR RI Mahdalena menyoroti tunggakan gaji guru madrasah di sejumlah daerah yang ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/21/guru-dan-siswa.jpeg",
+      "category": "Islamic Education",
+      "tags": [
+        "Islamic Education"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:51:05+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914799/anggota-komisi-viii-dpr-soroti-tunggakan-gaji-guru-madrasah"
+    },
+    {
+      "id": "fdd12fe0be568d0c",
+      "title": "Deputy Minister of Religious Affairs: Mini RAS can be developed in pesantren, schools and villages.",
+      "description": "Deputy Minister of Marine Affairs and Fisheries Didit Herdiawan Ashaf stated that the mini-based fish farming facility...",
+      "originalTitle": "Wamen KP: Mini RAS bisa dikembangkan di pesantren, sekolah dan desa",
+      "originalDescription": "Wakil Menteri Kelautan dan Perikanan (Wamen KP) Didit Herdiawan Ashaf mengatakan fasilitas budi daya ikan berbasis Mini ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1000245353.jpg",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:48:54+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914787/wamen-kp-mini-ras-bisa-dikembangkan-di-pesantren-sekolah-dan-desa"
+    },
+    {
+      "id": "891cb7e01978de31",
+      "title": "UI Academic: Decent Work Is Crucial to Address the Trend of Delayed Marriage",
+      "description": "Diahhadi Setyonaluri, an academic and researcher at the Faculty of Economics and Business, University of Indonesia (FEB UI) ...",
+      "originalTitle": "Akademisi UI: Pekerjaan layak penting atasi tren tunda nikah",
+      "originalDescription": "Akademisi sekaligus peneliti di Fakultas Ekonomi dan Bisnis Universitas Indonesia (FEB UI) Diahhadi Setyonaluri ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/20261211_113745.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:48:05+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914783/akademisi-ui-pekerjaan-layak-penting-atasi-tren-tunda-nikah"
+    },
+    {
+      "id": "9104ded8fad49bf7",
+      "title": "Technical Training Official: Innovation Exhibition Showcases Technology Projects to Drive Talent",
+      "description": "The Deputy Governor of the Saudi Technical and Vocational Training Institute stated that the innovation exhibition showcases technology projects aimed at supporting innovation and nurturing talent.",
+      "originalTitle": "Pejabat Pelatihan Teknis: Pameran Inovasi Tampilkan Proyek Teknologi Dorong Talenta",
+      "originalDescription": "Wakil Gubernur Pelatihan di Lembaga Pelatihan Teknis dan Kejuruan Arab Saudi menyatakan pameran inovasi menampilkan proyek teknologi untuk mendukung inovasi dan mendorong bakat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796966986979-i2EXv7Rv.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:29:10+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hc64993r7"
+    },
+    {
+      "id": "d81a9c65e1ebe5c9",
+      "title": "New Zealand's central bank shuts down website following cyber threat",
+      "description": "The New Zealand central bank disabled its website on Friday after detecting a potential cybersecurity threat, ...",
+      "originalTitle": "Bank sentral Selandia Baru tutup situs imbas ancaman siber",
+      "originalDescription": "Bank sentral Selandia Baru menonaktifkan situs webnya pada Jumat setelah terdeteksinya potensi ancaman keamanan siber, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/06/ilustrasi-serangan-siber.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:23:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914723/bank-sentral-selandia-baru-tutup-situs-imbas-ancaman-siber"
+    },
+    {
+      "id": "144437c19cf80d29",
+      "title": "Wamenikraf: Brand identity boosts UMKM competitiveness in the global market",
+      "description": "Deputy Minister of Creative Economy (Wamen Ekraf) Irene Umar said, micro, small, and medium enterprises (MSMEs) need ...",
+      "originalTitle": "Wamenekraf: Identitas merek tingkatkan daya saing UMKM di pasar global",
+      "originalDescription": "Wakil Menteri Ekonomi Kreatif (Wamen Ekraf) Irene Umar mengatakan, pelaku usaha mikro, kecil, dan menengah (UMKM) perlu ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1000687667.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:17:35+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5914711/wamenekraf-identitas-merek-tingkatkan-daya-saing-umkm-di-pasar-global"
+    },
+    {
+      "id": "142f7a0dcfa13267",
+      "title": "Stage 1 Settlement Closed; 2,823 Regular and Special Pilgrims Declared Not to Meet the Istithaah Requirements",
+      "description": "JAKARTA — A total of 2,823 regular and special pilgrim candidates were recorded as not istithaah, or not meeting the health requirements, to depart for the Holy Land during the 1448 AH Hajj season...",
+      "originalTitle": "Pelunasan Tahap 1 Ditutup, 2.823 Calon Jamaah Haji Reguler dan Khusus Dinyatakan Tidak Istithaah",
+      "originalDescription": "JAKARTA — Sebanyak 2.823 calon jamaah haji reguler dan khusus tercatat dalam kategori tidak istithaah atau tidak memenuhi persyaratan kesehatan untuk berangkat ke Tanah Suci pada musim haji 1448...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261210122923-543.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T07:10:57+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpvda9502/pelunasan-tahap-1-ditutup-2823-calon-jamaah-haji-reguler-dan-khusus-dinyatakan-tidak-istithaah"
+    },
+    {
+      "id": "c76fcef143e15fcc",
+      "title": "PPIH Arab Saudi 2027 Is Asked to Ensure Pilgrims Receive Raudhah Visit Services",
+      "description": "The 2027 Saudi Arabia Hajj Coordination and Supervisory Committee (PPIH) is requested to ensure pilgrim services, including facilitating permits to enter the Raudhah. Personnel must understand pilgrim mobilization.",
+      "originalTitle": "PPIH Arab Saudi 2027 Diminta Pastikan Jamaah Mendapatkan Layanan Ziarah Raudhah",
+      "originalDescription": "PPIH Arab Saudi 2027 diminta pastikan pelayanan jamaah, termasuk fasilitasi izin masuk Raudhah. Petugas harus paham mobilisasi jamaah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/khalilirrahman-kemenhaj-2027-news-11122026_1796972752.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:45:56+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/ppih-arab-saudi-2027-diminta-pastikan-jamaah-mendapatkan-layanan-ziarah-raudhah-Iohmf"
+    },
+    {
+      "id": "945a5d9bad50ec41",
+      "title": "Researcher: US Political Dynamics Will Not Disrupt Nuclear Cooperation with Saudi Arabia",
+      "description": "International relations researcher Dr. Ali Al-Anzi assessed that political dynamics in the United States will not hinder the nuclear cooperation agreement with Saudi Arabia.",
+      "originalTitle": "Peneliti: Dinamika Politik AS Tak Akan Ganggu Kerja Sama Nuklir dengan Arab Saudi",
+      "originalDescription": "Peneliti hubungan internasional Dr. Ali Al-Anzi menilai dinamika politik di Amerika Serikat tidak akan menghambat perjanjian kerja sama nuklir dengan Arab Saudi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796969203960-RjBJKwW_.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:38:45+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/d8usnj93d"
+    },
+    {
+      "id": "8c33bd66e7aa5c1d",
+      "title": "Global Oil Prices Fall in Friday Trading",
+      "description": "Global oil prices fell in Friday trading, with Brent crude down 1.29% to $89.02 and West Texas Intermediate down 1.44% to $80.73 per barrel.",
+      "originalTitle": "Harga Minyak Dunia Turun pada Perdagangan Jumat",
+      "originalDescription": "Harga minyak dunia turun pada perdagangan Jumat, dengan Brent melemah 1,29% ke 89,02 dolar dan West Texas Intermediate turun 1,44% ke 80,73 dolar per barel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796970758314-l7ZE_JBt.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:33:04+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/udezwg2ia"
+    },
+    {
+      "id": "0fa89b67f2ef6717",
+      "title": "Senator Filep Wamafma Criticizes MPR Plenary Session for Failing to Address Conflict and Casualties in Papua",
+      "description": "Filep Wamafma criticized the MPR session that did not address the Papua conflict. He urged the government to prioritize justice for all Papuan citizens as well.",
+      "originalTitle": "Senator Filep Wamafma Kritik Sidang Paripurna MPR yang Tak Singgung Konflik dan Korban Jiwa di Papua",
+      "originalDescription": "Filep Wamafma mengkritik sidang MPR yang tak menyinggung konflik Papua. Ia mendesak pemerintah mengedepankan keadilan bagi semua warga Papua pun.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/sidang-paripurna-mpr-2026_1796971603.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:30:09+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/senator-filep-wamafma-kritik-sidang-paripurna-mpr-yang-tak-singgung-konflik-dan-korban-jiwa-di-papua-2wTzH"
+    },
+    {
+      "id": "b0d8c08dd6a270b5",
+      "title": "Analyst: Sports Academy with Clear Rules Is the Key to Prepare Saudi Players for 2030 and 2034",
+      "description": "Sports observer Hamdan Al-Ghamdi emphasized that the establishment of sports academies with clear regulations and the development of training schools are essential foundations for preparing Saudi players for the 2030 and 2034 events.",
+      "originalTitle": "Pengamat: Akademi Olahraga dengan Aturan Jelas Kunci Siapkan Pemain Saudi untuk 2030 dan 2034",
+      "originalDescription": "Pengamat olahraga Hamdan Al-Ghamdi menegaskan pembentukan akademi olahraga dengan aturan jelas dan pengembangan sekolah pelatihan menjadi fondasi penting menyiapkan pemain Saudi untuk ajang 2030 dan 2034.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796936270089-g23X2ygi.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:13:30+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/0m7ti67py"
+    },
+    {
+      "id": "707708a7ec0f0b0d",
+      "title": "Strong Winds and Light Rain Likely to Continue in Several Regions of Saudi Arabia",
+      "description": "Pusat Meteorologi Nasional predicts strong winds accompanied by dust as well as a chance of light rain and fog in several regions of Arab Saudi today.",
+      "originalTitle": "Angin Kencang dan Peluang Hujan Ringan Berlanjut di Sejumlah Wilayah Arab Saudi",
+      "originalDescription": "Pusat Meteorologi Nasional memprediksi angin kencang disertai debu serta peluang hujan ringan dan kabut di beberapa wilayah Arab Saudi hari ini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796969551253-SjdDnNMx.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:12:46+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/57giqip1i"
+    },
+    {
+      "id": "73c8ed1a7d5a1192",
+      "title": "Learning Calmness and Wisdom from the Companion Al-Asyajj",
+      "description": "Amidst a fast-paced life, the story of Al-Asyajj, a close companion of the Prophet, teaches the importance of tranquility and wisdom, two qualities beloved by Allah.",
+      "originalTitle": "Belajar Ketenangan dan Kebijaksanaan dari Sahabat Al-Asyajj",
+      "originalDescription": "Di tengah kehidupan yang serba cepat, kisah sahabat Al-Asyajj mengajarkan pentingnya ketenangan dan kebijaksanaan, dua sifat yang dicintai Allah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-11t083834951_1796953706.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-11T06:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/shalawat-wirid/belajar-ketenangan-dan-kebijaksanaan-dari-sahabat-al-asyajj-Zl0hd"
+    },
     {
       "id": "dfbde7800aa55ee3",
       "title": "The government is drafting a roadmap for the development of Muslim-friendly tourism.",
@@ -12429,407 +12830,6 @@
       "region": "",
       "publishedAt": "2026-12-08T19:48:28+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/aoc-announces-senate-bid-schumer-says-he-will-not-seek-reelection"
-    },
-    {
-      "id": "ceed30cdb768e73f",
-      "title": "IRGC says 91 US-owned drones downed or captured to date",
-      "description": "IRGC says 91 US-owned drones downed or captured to date Spokesperson for Iran's Islamic Revolutionary Guard Corps (IRGC) Hossein Mohebbi said on Tuesday that 91 US-owned drones have been shot down or captured since the US and Israel launched their war on Iran on 28 February. Speaking to the Fars news agency, Mohebbi said that 59 MQ-9- and 21 MQ-1-type drones were shot down, while 11 MQM-170-type ones were recovered intact and captured. He added that the IRGC response to any new attack would be “asymmetric, crushing, and wide-ranging - spanning various domains and directions - without regard for geographical boundaries”.",
-      "originalTitle": "IRGC says 91 US-owned drones downed or captured to date",
-      "originalDescription": "IRGC says 91 US-owned drones downed or captured to date Spokesperson for Iran's Islamic Revolutionary Guard Corps (IRGC) Hossein Mohebbi said on Tuesday that 91 US-owned drones have been shot down or captured since the US and Israel launched their war on Iran on 28 February. Speaking to the Fars news agency, Mohebbi said that 59 MQ-9- and 21 MQ-1-type drones were shot down, while 11 MQM-170-type ones were recovered intact and captured. He added that the IRGC response to any new attack would be “asymmetric, crushing, and wide-ranging - spanning various domains and directions - without regard for geographical boundaries”.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T19:43:56+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-91-us-owned-drones-downed-or-captured-date"
-    },
-    {
-      "id": "57a8f3417122b947",
-      "title": "Norreen Iman lost 92kg without any shortcuts",
-      "description": "KUALA LUMPUR: Actress Norreen Iman successfully reduced her weight from 175 kilograms (kg) to 83kg over a period of three years through consistent changes in her dietary patterns and lifestyle.",
-      "originalTitle": "Norreen Iman hilang 92kg tanpa jalan pintas",
-      "originalDescription": "KUALA LUMPUR: Pelakon Norreen Iman berjaya menurunkan berat badan daripada 175 kilogram (kg) kepada 83kg dalam tempoh tiga tahun menerusi perubahan corak pemakanan dan gaya hidup secara konsisten.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/NorreenkirusONL_BHfield_image_listing_featured_v2.var_1796729151.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-08T19:25:52+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1750586/norreen-iman-hilang-92kg-tanpa-jalan-pintas"
-    },
-    {
-      "id": "fbcb682985e032af",
-      "title": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
-      "description": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower Yemen's Houthis have issued an evacuation warning for Saudi Arabia's Kingdom Tower in the country's capital city Riyadh. This comes after the spokesman for Saudi-led coalition in Yemen, Turki al-Maliki, said the coalition forces destroyed a Houthi ballistic missile launch platform in northwest Yemen’s Saada city used to attack the Jazan region earlier on Tuesday.",
-      "originalTitle": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower",
-      "originalDescription": "Yemen's Houthis issue evacuation warning for Saudi Arabia's Kingdom Tower Yemen's Houthis have issued an evacuation warning for Saudi Arabia's Kingdom Tower in the country's capital city Riyadh. This comes after the spokesman for Saudi-led coalition in Yemen, Turki al-Maliki, said the coalition forces destroyed a Houthi ballistic missile launch platform in northwest Yemen’s Saada city used to attack the Jazan region earlier on Tuesday.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T19:17:43+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower"
-    },
-    {
-      "id": "c412a8bd23ce9fab",
-      "title": "Iran’s Araghchi arrives in Baghdad for talks",
-      "description": "Iran’s Araghchi arrives in Baghdad for talks Iranian Foreign Minister Abbas Araghchi has arrived in Iraq’s capital Baghdad to meet senior Iraqi government officials in order to discuss bilateral relations and regional developments. Iran’s ISNA news agency reported earlier that Araghchi is also due to visit the Kurdish region of the country and speak with senior officials there.",
-      "originalTitle": "Iran’s Araghchi arrives in Baghdad for talks",
-      "originalDescription": "Iran’s Araghchi arrives in Baghdad for talks Iranian Foreign Minister Abbas Araghchi has arrived in Iraq’s capital Baghdad to meet senior Iraqi government officials in order to discuss bilateral relations and regional developments. Iran’s ISNA news agency reported earlier that Araghchi is also due to visit the Kurdish region of the country and speak with senior officials there.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T18:59:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-araghchi-arrives-baghdad-talks"
-    },
-    {
-      "id": "5c47c26e36c9764a",
-      "title": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station",
-      "description": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station Egypt, the United Arab Emirates and Kuwait issued statements on Tuesday condemning a Houthi attack on a Saudi petrol station. Egypt said the strike threatened the “stability and the safety of civilians and economic facilities”, while the UAE denounced what it described as a “flagrant violation” of Saudi Arabia’s sovereignty and Kuwait condemned the attack as a breach of international law.",
-      "originalTitle": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station",
-      "originalDescription": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station Egypt, the United Arab Emirates and Kuwait issued statements on Tuesday condemning a Houthi attack on a Saudi petrol station. Egypt said the strike threatened the “stability and the safety of civilians and economic facilities”, while the UAE denounced what it described as a “flagrant violation” of Saudi Arabia’s sovereignty and Kuwait condemned the attack as a breach of international law.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T18:57:23+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-uae-kuwait-denounce-houthi-attack-saudi-gas-station"
-    },
-    {
-      "id": "5f6f40aa5b92a26c",
-      "title": "UN Warns of Worsening Humanitarian Crisis in Gaza, Attacks on Water Facilities in the West Bank",
-      "description": "The UN Office for the Coordination of Humanitarian Affairs warned of increasing needs in Gaza due to flooding and displacement, as well as settler attacks on water facilities in the West Bank.",
-      "originalTitle": "PBB Peringatkan Krisis Kemanusiaan Memburuk di Gaza, Serangan ke Fasilitas Air di Tepi Barat",
-      "originalDescription": "Kantor PBB urusan kemanusiaan memperingatkan meningkatnya kebutuhan di Gaza akibat banjir dan pengungsian, serta serangan pemukim ke fasilitas air di Tepi Barat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796756004309-j5pqUJgU.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T18:53:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2ix4t780v"
-    },
-    {
-      "id": "af14117bd0b7d234",
-      "title": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
-      "description": "Saudi-led coalition says Houthis carried out a missile attack on Jazan The Saudi-led coalition’s spokesman, Turki al-Maliki, said on Tuesday that the Houthis launched a missile attack on Saudi Arabia's Jazan region. “No injuries were reported as a result of the attack, and the relevant authorities have begun work at the site,” he added in a post on X. This comes after Houthi spokesman Yahya Saree said the Saudi-led coalition carried out 133 raids targeting civilian sites over the past 24 hours, adding that aircraft took off from the Khamis Mushait and Taif air bases, while additional missile strikes were launched from Jazan. In a statement, Saree said that Saudi F-15, F-16 and Typhoon warplanes, along with missiles, targeted the capital Sanaa, as well as Taiz, Lahij, Saada, Hodeidah, al-Bayda, al-Jawf, al-Dhale and Hajjah, resulting in civilian deaths and injuries. Earlier, Yemen’s Saudi-backed government forces said that they carried out a wave of attacks against the Houthis with air support from the Saudi-led coalition. التحالف: - دمرنا منصة لإطلاق الصواريخ الباليستية في صعدة. - الميليشيا الحوثية الإرهابية استخدمت المنصة في اعتدائها على منطقة جازان اليوم. https://t.co/IdtRd9BhZF — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) December 8, 2026",
-      "originalTitle": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
-      "originalDescription": "Saudi-led coalition says Houthis carried out a missile attack on Jazan The Saudi-led coalition’s spokesman, Turki al-Maliki, said on Tuesday that the Houthis launched a missile attack on Saudi Arabia's Jazan region. “No injuries were reported as a result of the attack, and the relevant authorities have begun work at the site,” he added in a post on X. This comes after Houthi spokesman Yahya Saree said the Saudi-led coalition carried out 133 raids targeting civilian sites over the past 24 hours, adding that aircraft took off from the Khamis Mushait and Taif air bases, while additional missile strikes were launched from Jazan. In a statement, Saree said that Saudi F-15, F-16 and Typhoon warplanes, along with missiles, targeted the capital Sanaa, as well as Taiz, Lahij, Saada, Hodeidah, al-Bayda, al-Jawf, al-Dhale and Hajjah, resulting in civilian deaths and injuries. Earlier, Yemen’s Saudi-backed government forces said that they carried out a wave of attacks against the Houthis with air support from the Saudi-led coalition. التحالف: - دمرنا منصة لإطلاق الصواريخ الباليستية في صعدة. - الميليشيا الحوثية الإرهابية استخدمت المنصة في اعتدائها على منطقة جازان اليوم. https://t.co/IdtRd9BhZF — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) December 8, 2026",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T18:39:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-carried-out-missile-attack-jazan"
-    },
-    {
-      "id": "9910020b2d601150",
-      "title": "Yusril targets the presidential instruction on victims of serious human rights violations to be signed by the President in 2027",
-      "description": "Coordinating Minister for Legal Affairs, Human Rights, Immigration, and Corrections (Kumham Imipas) Yusril Ihza Mahendra targets ...",
-      "originalTitle": "Yusril targetkan inpres korban HAM berat diteken Presiden pada 2027",
-      "originalDescription": "Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Kumham Imipas) Yusril Ihza Mahendra menargetkan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/1000687490.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T17:53:08+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5908443/yusril-targetkan-inpres-korban-ham-berat-diteken-presiden-pada-2027"
-    },
-    {
-      "id": "e03ddea404b00ac1",
-      "title": "تُبرِزُ رابطة العالم الإسلامي قُدراتِ المكفوفين في حِفظ القرآن الكريم وإتقان تلاوتِه، مِن خلال مسابقاتِها القرآنية الدولية",
-      "description": "The Muslim World League (MWL) showcases the abilities of blind individuals in memorizing the Holy Quran and mastering its recitation through its international Quran competitions. These competitions aim to foster a spirit of competition among Quran memorizers, enhance their memorization and Tajweed skills, and strengthen their confidence in their abilities, thereby contributing to their empowerment and expanding their active participation in their communities. Post date 12/08/2026 - 22:50",
-      "originalTitle": "تُبرِزُ رابطة العالم الإسلامي قُدراتِ المكفوفين في حِفظ القرآن الكريم وإتقان تلاوتِه، مِن خلال مسابقاتِها القرآنية الدولية",
-      "originalDescription": "The Muslim World League (MWL) showcases the abilities of blind individuals in memorizing the Holy Quran and mastering its recitation through its international Quran competitions. These competitions aim to foster a spirit of competition among Quran memorizers, enhance their memorization and Tajweed skills, and strengthen their confidence in their abilities, thereby contributing to their empowerment and expanding their active participation in their communities. Post date 12/08/2026 - 22:50",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://themwl.org/sites/default/files/styles/image_800x600_/public/video_thumbnails/1253670609.jpg?itok=dcRLvU-T",
-      "category": "The Quran and Hadith",
-      "tags": [
-        "The Quran and Hadith",
-        "International Islam"
-      ],
-      "source": "Muslim World League",
-      "sources": [
-        "Muslim World League"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T17:49:30+00:00",
-      "originalUrl": "https://themwl.org/ar/tubrizu-rabtt-alalm-alaslamy-qudrati-almkfwfyn-fy-hifz-alqran-alkrym-watqan-tlawtih-min-khlal"
-    },
-    {
-      "id": "718fe8d293329fbb",
-      "title": "Coalition: Jazan faces threat of missile and Houthi attacks; no casualties reported",
-      "description": "The Coalition spokesperson announced that Jazan was subjected to missile threats and Houthi attacks, with no casualties reported.",
-      "originalTitle": "Koalisi: Jazan Terancam Serangan Rudal dan Serangan Houthi, Tidak Ada Korban",
-      "originalDescription": "Juru bicara Koalisi mengumumkan Jazan mendapat ancaman rudal dan serangan Houthi, tanpa korban jiwa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796752157478-8HEXdxyb.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T17:49:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ppkpf07zu"
-    },
-    {
-      "id": "a134ab7516ddb49f",
-      "title": "Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours",
-      "description": "Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours Iran's navy said on Tuesday that two more oil tankers have been struck by a naval mine in an area to the east of the Strait of Hormuz. “In the past few hours, two oil tankers, which were in violation of regulations, encountered naval mines in the eastern part of the Strait of Hormuz, resulting in powerful explosions and fires that brought them to a halt,” it said in a statement carried by Iranian media, adding that “escort provided by American fighter jets could not prevent” the incidents. This comes after an earlier statement from the Iranian navy that an oil tanker caught fire after hitting a naval mine in a prohibited area east of the Strait of Hormuz. “Violating oil tankers should know that the Strait of Hormuz is not an unconditional passage route; all vessels are required to comply with maritime laws and regulations for safe passage,” the statement said. An Iranian attack also targeted a tanker belonging to Qatar on Monday, receiving condemnations from the Gulf Cooperation Council, Qatar and Saudi Arabia.",
-      "originalTitle": "Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours",
-      "originalDescription": "Iran’s navy says two oil tankers hit naval mines in Hormuz in last few hours Iran's navy said on Tuesday that two more oil tankers have been struck by a naval mine in an area to the east of the Strait of Hormuz. “In the past few hours, two oil tankers, which were in violation of regulations, encountered naval mines in the eastern part of the Strait of Hormuz, resulting in powerful explosions and fires that brought them to a halt,” it said in a statement carried by Iranian media, adding that “escort provided by American fighter jets could not prevent” the incidents. This comes after an earlier statement from the Iranian navy that an oil tanker caught fire after hitting a naval mine in a prohibited area east of the Strait of Hormuz. “Violating oil tankers should know that the Strait of Hormuz is not an unconditional passage route; all vessels are required to comply with maritime laws and regulations for safe passage,” the statement said. An Iranian attack also targeted a tanker belonging to Qatar on Monday, receiving condemnations from the Gulf Cooperation Council, Qatar and Saudi Arabia.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T17:44:03+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-two-oil-tankers-hit-naval-mines-hormuz-last-few-hours"
-    },
-    {
-      "id": "79ab2a2753ea03b3",
-      "title": "US imposes more Iran-related sanctions",
-      "description": "US imposes more Iran-related sanctions The US issued new Iran-related sanctions, targeting dozens of people, entities and vessels, according to an update on the US Treasury Department website on Tuesday. Among those affected were several entities based in the UK, Moldova and Hong Kong, along with three Ukrainian nationals. US Treasury Secretary Scott Bessent threatened a “devastating response” if Iran attacks Washington’s forces or regional allies in response to his country’s tightening web of sanctions on Tehran. “Make no mistake: a rabid, cornered, and badly wounded animal is dangerous. If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response,” Bessent told reporters in Washington. He also told reporters that the collapse of Iran’s economy is in “an acceleration phase”, adding that its GDP will be down by 25 percent in the year to March next year. This comes after the US Treasury Department removed nine tankers linked to Iran or Iran-aligned groups from its sanctions list as part of a broader review launched in May, and 63 individuals, entities and vessels on Monday, according to the Iranian Wana news agency.",
-      "originalTitle": "US imposes more Iran-related sanctions",
-      "originalDescription": "US imposes more Iran-related sanctions The US issued new Iran-related sanctions, targeting dozens of people, entities and vessels, according to an update on the US Treasury Department website on Tuesday. Among those affected were several entities based in the UK, Moldova and Hong Kong, along with three Ukrainian nationals. US Treasury Secretary Scott Bessent threatened a “devastating response” if Iran attacks Washington’s forces or regional allies in response to his country’s tightening web of sanctions on Tehran. “Make no mistake: a rabid, cornered, and badly wounded animal is dangerous. If the Iranians want to lash out at our US forces or our allies, that will be met with a devastating response,” Bessent told reporters in Washington. He also told reporters that the collapse of Iran’s economy is in “an acceleration phase”, adding that its GDP will be down by 25 percent in the year to March next year. This comes after the US Treasury Department removed nine tankers linked to Iran or Iran-aligned groups from its sanctions list as part of a broader review launched in May, and 63 individuals, entities and vessels on Monday, according to the Iranian Wana news agency.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T17:30:17+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-imposes-more-iran-related-sanctions"
-    },
-    {
-      "id": "efb55c5ff15f3db5",
-      "title": "Qatar condemns Iran’s targeting of gas tanker",
-      "description": "Qatar condemns Iran’s targeting of gas tanker Qatar’s Foreign Ministry issued a condemnation on Tuesday, one day after Iran targeted its tanker “Um Salal”, calling it a flagrant violation of international law. “The Ministry demands that the Islamic Republic of Iran immediately cease all hostile acts targeting neighbouring countries, their resources, and their interests,” the ministry’s statement said. Gulf Cooperation Council (GCC) Secretary-General Jasem al-Budaiwi also condemned the attack, describing the incident as “a blatant act of aggression and a direct threat to maritime security and global energy supplies”. Qatar’s Gas Transport Company (Nakilat) said an unidentified object struck the LNG carrier while it was sailing in the Gulf on Monday and the extent of the damage was being assessed, adding that it was coordinating with the relevant authorities as well as the crew on board.",
-      "originalTitle": "Qatar condemns Iran’s targeting of gas tanker",
-      "originalDescription": "Qatar condemns Iran’s targeting of gas tanker Qatar’s Foreign Ministry issued a condemnation on Tuesday, one day after Iran targeted its tanker “Um Salal”, calling it a flagrant violation of international law. “The Ministry demands that the Islamic Republic of Iran immediately cease all hostile acts targeting neighbouring countries, their resources, and their interests,” the ministry’s statement said. Gulf Cooperation Council (GCC) Secretary-General Jasem al-Budaiwi also condemned the attack, describing the incident as “a blatant act of aggression and a direct threat to maritime security and global energy supplies”. Qatar’s Gas Transport Company (Nakilat) said an unidentified object struck the LNG carrier while it was sailing in the Gulf on Monday and the extent of the damage was being assessed, adding that it was coordinating with the relevant authorities as well as the crew on board.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-07T075807Z_909650893_RC2T2PAXZUQA_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-08T17:23:44+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-irans-targeting-gas-tanker"
-    },
-    {
-      "id": "e0c72cf315835219",
-      "title": "The Constitutional Court urges victim-friendly justice for severe and systemic human rights violations to become the standard in Indonesia",
-      "description": "Deputy Chair of the Judicial Commission (KY) Desmihardi urged the establishment of a victim-friendly judiciary for sexual violence crimes to become ...",
-      "originalTitle": "KY dorong peradilan ramah korban TPKS jadi standar baku di Indonesia",
-      "originalDescription": "Wakil Ketua Komisi Yudisial (KY) Desmihardi mendorong peradilan ramah korban tindak pidana kekerasan seksual menjadi ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/1000014277.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-08T17:16:51+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5908411/ky-dorong-peradilan-ramah-korban-tpks-jadi-standar-baku-di-indonesia"
-    },
-    {
-      "id": "3de895290bfa09c5",
-      "title": "Tawakkalna App Launches 42 New Digital Services in November",
-      "description": "The Tawakkalna app added 42 new digital services in November 2026, the result of a collaboration between 17 government and private sector entities in Saudi Arabia.",
-      "originalTitle": "Aplikasi Tawakkalna Luncurkan 42 Layanan Digital Baru pada November",
-      "originalDescription": "Aplikasi Tawakkalna menambah 42 layanan digital baru pada November 2026, hasil kolaborasi 17 lembaga pemerintah dan swasta di Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796750095220-oYJslr1Y.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T17:15:39+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l6cbz2o88"
-    },
-    {
-      "id": "b147f745388ec239",
-      "title": "Civil Defense Announces That the Danger in Jazan Has Passed Following the Emergency Alert",
-      "description": "The Saudi Arabian Civil Defense announced that the alert status in Jazan has ended and urged residents to continue complying with safety guidelines.",
-      "originalTitle": "Pertahanan Sipil Nyatakan Bahaya di Jazan Telah Berlalu Usai Peringatan Darurat",
-      "originalDescription": "Pertahanan Sipil Arab Saudi menyatakan status waspada di Jazan telah berakhir dan meminta warga tetap mematuhi imbauan keselamatan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796748876774-HWY-YedO.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-08T17:07:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/7lzjrxbdp"
     }
   ]
 }
