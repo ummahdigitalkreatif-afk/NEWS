@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-12T09:41:26.916539+00:00",
+  "lastUpdated": "2026-12-12T11:24:05.580177+00:00",
   "total": 500,
-  "newArticles": 240,
+  "newArticles": 223,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 10,
+      "filtered": 15,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 17,
-      "filtered": 33,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 10,
+      "accepted": 26,
+      "filtered": 24,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,347 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 343,
+    "translatedArticles": 346,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 5469
+    "cacheEntries": 5527
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "3a5c244de215f031",
+      "title": "The Ancient Lempur Mudik Mosque in Kerinci Regency has been designated as a cultural heritage site.",
+      "description": "Caretaker Alek Sander cleans the ancient Lempur Mudik Mosque on Mount Raya, Kerinci, Jambi, on Saturday (12/12/2026). ...",
+      "originalTitle": "Masjid Kuno Lempur Mudik di Kabupaten Kerinci jadi cagar budaya",
+      "originalDescription": "Juru pelihara, Alek Sander membersihkan Masjid Kuno Lempur Mudik di Gunung Raya, Kerinci, Jambi, Sabtu (12/12/2026). ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/Masjid-Kuno-Lempur-Mudik-ditetapkan-sebagai-CBPN-121226-ws-1.jpg",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-12T11:16:13+00:00",
+      "originalUrl": "https://ramadhan.antaranews.com/foto/5917383/masjid-kuno-lempur-mudik-di-kabupaten-kerinci-jadi-cagar-budaya"
+    },
+    {
+      "id": "0c61ae55365df961",
+      "title": "Saman Dance Enlivens the \"JALINAN 50\" Concert in the United Arab Emirates",
+      "description": "Saman Dance, a traditional dance art from Aceh, added to the vibrancy of the \"JALINAN 50\" cultural concert in Abu Dhabi on Friday...",
+      "originalTitle": "Tari Saman meriahkan konser \"JALINAN 50\" di Uni Emirat Arab",
+      "originalDescription": "Tari Saman, kesenian tari asal Aceh, turut memeriahkan konser budaya \"JALINAN 50\" di Abu Dhabi, Jumat ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/Indonesian-Ambassador-Adorns-the-Guest-of-Honour-with-Traditional-Indonesian-Textile.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-12T11:10:02+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5917371/tari-saman-meriahkan-konser-jalinan-50-di-uni-emirat-arab"
+    },
+    {
+      "id": "1d95425db45e6075",
+      "title": "Zakat Authority Explains the Mechanism for Assessing Customs Duties and Import Taxes on Vehicles",
+      "description": "The Saudi Arabian Zakat, Tax and Customs Authority explained that the assessment of customs duties and import taxes on vehicles is based on invoices, with specific provisions applying if the invoice is not deemed credible.",
+      "originalTitle": "Otoritas Zakat Jelaskan Mekanisme Penilaian Bea Masuk dan Pajak Impor Mobil",
+      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menjelaskan penilaian bea masuk dan pajak impor mobil didasarkan pada faktur, dengan ketentuan khusus jika faktur tidak diyakini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797072205014-CvZ_BeLj.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics",
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-12T10:56:50+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/qkhb2gctp"
+    },
+    {
+      "id": "c9bae29e0af5e612",
+      "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+      "description": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+      "originalTitle": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+      "originalDescription": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1cd9922ee8-1797052818.jpg?resize=1920%2C1440",
+      "category": "International Islam",
+      "tags": [
+        "International Islam",
+        "Muslim World"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-12T10:42:58+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero"
+    },
+    {
+      "id": "82ec93c5d350384d",
+      "title": "8,797 Violators of Residence, Work, and Border Security Permits Arrested in One Week in Saudi Arabia",
+      "description": "The Saudi Arabian Ministry of Interior arrested 8,797 violators of residence permits, work permits, and border security regulations during a one-week operation, and warned of severe penalties for violators.",
+      "originalTitle": "8.797 Pelanggar Izin Tinggal, Kerja, dan Keamanan Perbatasan Ditangkap dalam Sepekan di Arab Saudi",
+      "originalDescription": "Kementerian Dalam Negeri Arab Saudi menangkap 8.797 pelanggar izin tinggal, kerja, dan keamanan perbatasan dalam operasi sepekan, serta mengingatkan sanksi berat bagi pelanggar.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797072053940-x9DzAQRH.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-12T10:41:06+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sb2mim0zd"
+    },
+    {
+      "id": "ed51e332afc18bdd",
+      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+      "description": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+      "originalTitle": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+      "originalDescription": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ce1885e6c-1797054856.jpg?resize=1920%2C1440",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization",
+        "Muslim World",
+        "Islamophobia and Discrimination"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-12T10:40:43+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate"
+    },
+    {
+      "id": "b8cdd9d196454e4c",
+      "title": "Mecca Records Highest Temperature of 32°C, Arar the Lowest",
+      "description": "The National Meteorological Center forecasts that Mecca will record the highest temperature of 32°C, while Arar will be the coldest city at 5°C in Saudi Arabia.",
+      "originalTitle": "Mekkah Catat Suhu Tertinggi 32°C, Arar Terendah",
+      "originalDescription": "Pusat Meteorologi Nasional memprakirakan Mekkah mencatat suhu tertinggi 32°C, sementara Arar menjadi kota terendah dengan 5°C di Arab Saudi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797070071561-LBaU16wK.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-12T10:40:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ww1u6l84s"
+    },
+    {
+      "id": "b2f20363f04ca83d",
+      "title": "Von der Leyen states that EU envoys have agreed on the 22nd sanctions package against Russia",
+      "description": "Ambassadors from the European Union (EU) member states agreed on Friday (12/11) to the 22nd sanctions package against ...",
+      "originalTitle": "Von der Leyen sebut utusan EU sepakati paket sanksi ke-22 untuk Rusia",
+      "originalDescription": "Para duta besar dari negara-negara anggota Uni Eropa (EU) pada Jumat (11/12) menyepakati paket sanksi ke-22 terhadap ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/CjkinzN000017_20261212_CBMFN0A001.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-12T10:32:50+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5917327/von-der-leyen-sebut-utusan-eu-sepakati-paket-sanksi-ke-22-untuk-rusia"
+    },
+    {
+      "id": "185babed471f3a47",
+      "title": "Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels",
+      "description": "The Islamic Information Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Hotels in Makkah and Madinah now face a dedicated penalty schedule for the Hajj season, covering contracts, utilities, room use, maintenance and paperwork, with the heaviest breaches costing operators their licenses. Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Mohammad bin Abdullah .",
+      "originalTitle": "Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels",
+      "originalDescription": "The Islamic Information Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Hotels in Makkah and Madinah now face a dedicated penalty schedule for the Hajj season, covering contracts, utilities, room use, maintenance and paperwork, with the heaviest breaches costing operators their licenses. Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Mohammad bin Abdullah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/HOTEL-IN-MAKKAH-2026.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Hajj and Umrah"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-12T10:10:53+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/hajj-2027-season-fines"
+    },
+    {
+      "id": "a80fc184144d5824",
+      "title": "Civil Defense issued an early warning in Farsan regarding potential hazards.",
+      "description": "The Saudi Arabian Civil Defense issued an early warning in Farsan County on Saturday, urging residents to remain calm and follow official instructions.",
+      "originalTitle": "Pertahanan Sipil keluarkan peringatan dini di Farsan terkait potensi bahaya",
+      "originalDescription": "Pertahanan Sipil Arab Saudi mengeluarkan peringatan dini di Kabupaten Farsan pada Sabtu, mengimbau warga untuk tetap tenang dan mengikuti instruksi resmi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797070262223-3IVpjvw5.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-12T10:10:01+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/vrqc9bm7b"
+    },
+    {
+      "id": "5f3731a26d883ec4",
+      "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+      "description": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+      "originalTitle": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+      "originalDescription": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-12T10:02:37+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+    },
+    {
+      "id": "a08074950ff20803",
+      "title": "Viral monkey Punch in Japan dies from intestinal infection",
+      "description": "Punch, a Japanese monkey that once became an internet sensation, died on Friday (11/12) ...",
+      "originalTitle": "Monyet viral di Jepang, Punch mati karena infeksi usus",
+      "originalDescription": "Punch, seekor monyet asal Jepang yang sempat menjadi sensasi di dunia maya, mati pada Jumat (11/12) ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/Punch_the_Monkey_Ichikawa_City_Zoo_2026_9x.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-12T09:50:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5917267/monyet-viral-di-jepang-punch-mati-karena-infeksi-usus"
+    },
+    {
+      "id": "108c18dbf7e2f817",
+      "title": "Kemeng Achieves \"Good\" Rating in KPAI Award for Data Contribution",
+      "description": "The Directorate General of Islamic Boarding Schools (Pesantren) under the Ministry of Religious Affairs was the largest contributor of data behind the Ministry of Religious Affairs’ achievements...",
+      "originalTitle": "Kemeng raih predikat Baik Anugerah KPAI atas sumbangan data",
+      "originalDescription": "Direktorat Jenderal Pesantren Kementerian Agama menjadi penyumbang data terbesar di balik capaian Kementerian Agama ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/22663.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Pesantren and Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-12T09:44:49+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5917259/kemeng-raih-predikat-baik-anugerah-kpai-atas-sumbangan-data"
+    },
     {
       "id": "8af586b1603b786e",
       "title": "‘Left to our own fate’: Elderly Algerians battle red tape and hardship",
@@ -540,9 +871,9 @@
     {
       "id": "8284679392a4aa97",
       "title": "Morning recap",
-      "description": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Saudi-led coalition forces say that their air defences intercepted and destroyed two Houthi missiles and two drones targeting the capital, Riyadh. *Israeli airstrikes since Friday have killed at least 14 Palestinians, including a pregnant woman and her husband in Gaza. *Hamas has accused Israel’s new government of a “significant escalation in the targeting operations” on its first day in office. *A tanker was struck by an unknown projectile while sailing outbound in the Strait of Hormuz on Friday, the United Kingdom Maritime ⁠Trade Operations (UKMTO) said. *US President Donald Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access US civil nuclear technology. *A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has left the imam's 21-year-old son dead. *The United States Central Command (Centcom) has claimed that it has redirected 170 commercial vessels since reimposing its naval blockade of Iran on 14 July. *Yemeni government-run Saba news agency reports that Houthi attacks killed at least four civilians, including a young girl, in Taiz province. *US President Donald Trump-chaired Board of Peace says an eight-member Liberian military delegation visited the headquarters of the International Stabilisation Force (ISF) and the International Gaza Support Centre (IGSC) in Kiryat Gat, Israel. *The United Nations has warned that Israel's unilateral military actions in Syria risk reigniting conflict and undermining Syria’s stability. *Benjamin Netanyahu pressed new Israeli Prime Minister Gadi Eisenkot to strike Iran immediately during a two-hour handover meeting on Friday, Israel's Channel 12 (N12) has reported.",
+      "description": "Morning recap Good morning, Middle East Eye readers, If you are just joining us, here are the key developments from across the region and beyond: * Saudi-led coalition forces say that their air defences intercepted and destroyed two Houthi missiles and two drones targeting the capital, Riyadh. * Israeli air strikes since Friday have killed at least 14 Palestinians, including a pregnant woman and her husband in Gaza. * Hamas has accused Israel’s new government of a “significant escalation in the targeting operations” on its first day in office. * A tanker was struck by an unknown projectile while sailing outbound in the Strait of Hormuz on Friday, the United Kingdom Maritime ⁠Trade Operations (UKMTO) said. * US President Donald Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access US civil nuclear technology. * A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has left the imam's 21-year-old son dead. * The United States Central Command (Centcom) has claimed that it has redirected 170 commercial vessels since reimposing its naval blockade of Iran on 14 July. * Yemeni government-run Saba news agency reports that Houthi attacks killed at least four civilians, including a young girl, in Taiz province. * The Donald Trump-chaired Board of Peace says an eight-member Liberian military delegation visited the headquarters of the International Stabilisation Force (ISF) and the International Gaza Support Centre (IGSC) in Kiryat Gat, Israel. * The United Nations has warned that Israel's unilateral military actions in Syria risk reigniting conflict and undermining Syria’s stability. * Benjamin Netanyahu pressed new Israeli Prime Minister Gadi Eisenkot to strike Iran immediately during a two-hour handover meeting on Friday, Israel's Channel 12 (N12) has reported.",
       "originalTitle": "Morning recap",
-      "originalDescription": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Saudi-led coalition forces say that their air defences intercepted and destroyed two Houthi missiles and two drones targeting the capital, Riyadh. *Israeli airstrikes since Friday have killed at least 14 Palestinians, including a pregnant woman and her husband in Gaza. *Hamas has accused Israel’s new government of a “significant escalation in the targeting operations” on its first day in office. *A tanker was struck by an unknown projectile while sailing outbound in the Strait of Hormuz on Friday, the United Kingdom Maritime ⁠Trade Operations (UKMTO) said. *US President Donald Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access US civil nuclear technology. *A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has left the imam's 21-year-old son dead. *The United States Central Command (Centcom) has claimed that it has redirected 170 commercial vessels since reimposing its naval blockade of Iran on 14 July. *Yemeni government-run Saba news agency reports that Houthi attacks killed at least four civilians, including a young girl, in Taiz province. *US President Donald Trump-chaired Board of Peace says an eight-member Liberian military delegation visited the headquarters of the International Stabilisation Force (ISF) and the International Gaza Support Centre (IGSC) in Kiryat Gat, Israel. *The United Nations has warned that Israel's unilateral military actions in Syria risk reigniting conflict and undermining Syria’s stability. *Benjamin Netanyahu pressed new Israeli Prime Minister Gadi Eisenkot to strike Iran immediately during a two-hour handover meeting on Friday, Israel's Channel 12 (N12) has reported.",
+      "originalDescription": "Morning recap Good morning, Middle East Eye readers, If you are just joining us, here are the key developments from across the region and beyond: * Saudi-led coalition forces say that their air defences intercepted and destroyed two Houthi missiles and two drones targeting the capital, Riyadh. * Israeli air strikes since Friday have killed at least 14 Palestinians, including a pregnant woman and her husband in Gaza. * Hamas has accused Israel’s new government of a “significant escalation in the targeting operations” on its first day in office. * A tanker was struck by an unknown projectile while sailing outbound in the Strait of Hormuz on Friday, the United Kingdom Maritime ⁠Trade Operations (UKMTO) said. * US President Donald Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access US civil nuclear technology. * A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has left the imam's 21-year-old son dead. * The United States Central Command (Centcom) has claimed that it has redirected 170 commercial vessels since reimposing its naval blockade of Iran on 14 July. * Yemeni government-run Saba news agency reports that Houthi attacks killed at least four civilians, including a young girl, in Taiz province. * The Donald Trump-chaired Board of Peace says an eight-member Liberian military delegation visited the headquarters of the International Stabilisation Force (ISF) and the International Gaza Support Centre (IGSC) in Kiryat Gat, Israel. * The United Nations has warned that Israel's unilateral military actions in Syria risk reigniting conflict and undermining Syria’s stability. * Benjamin Netanyahu pressed new Israeli Prime Minister Gadi Eisenkot to strike Iran immediately during a two-hour handover meeting on Friday, Israel's Channel 12 (N12) has reported.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -1093,9 +1424,9 @@
     {
       "id": "58e99c81af9947ca",
       "title": "Ending Gaza genocide more important than change in leadership, Mamdani says",
-      "description": "Ending Gaza genocide more important than change in leadership, Mamdani says New York City Mayor Mamdani has said he welcomed any Israeli government not led by Prime Minister Benjamin Netanyahu, but stressed that ending ongoing genocide in Gaza was more important than a change in leadership. “I'm thankful for any government that isn't headed by prime minister Benjamin Netanyahu,” Mamdani said at a news conference. He emphasised the need for “compliance with international law.” \"I hope, and I also know that hope, as (activist) Mariame Kaba reminds us, is a discipline. It's one that we have to work and fulfill and enact every single day. Because we want to see a future that's very different than the present, very different than the past,” he added. Mamdani said he was thankful for any government that isn't headed by Benjamin Netanyahu. (AFP)",
+      "description": "Ending Gaza genocide more important than change in leadership, Mamdani says New York City Mayor Zohran Mamdani has said he welcomed any Israeli government not led by Prime Minister Benjamin Netanyahu, but stressed that ending the ongoing genocide in Gaza was more important than a change in leadership. “I'm thankful for any government that isn't headed by Prime Minister Benjamin Netanyahu,” Mamdani said at a news conference. He emphasised the need for “compliance with international law”. \"I hope, and I also know that hope, as (activist) Mariame Kaba reminds us, is a discipline. It's one that we have to work and fulfil and enact every single day. Because we want to see a future that's very different than the present, very different than the past,” he added. Mamdani said he was thankful for any government that isn't headed by Benjamin Netanyahu. (AFP)",
       "originalTitle": "Ending Gaza genocide more important than change in leadership, Mamdani says",
-      "originalDescription": "Ending Gaza genocide more important than change in leadership, Mamdani says New York City Mayor Mamdani has said he welcomed any Israeli government not led by Prime Minister Benjamin Netanyahu, but stressed that ending ongoing genocide in Gaza was more important than a change in leadership. “I'm thankful for any government that isn't headed by prime minister Benjamin Netanyahu,” Mamdani said at a news conference. He emphasised the need for “compliance with international law.” \"I hope, and I also know that hope, as (activist) Mariame Kaba reminds us, is a discipline. It's one that we have to work and fulfill and enact every single day. Because we want to see a future that's very different than the present, very different than the past,” he added. Mamdani said he was thankful for any government that isn't headed by Benjamin Netanyahu. (AFP)",
+      "originalDescription": "Ending Gaza genocide more important than change in leadership, Mamdani says New York City Mayor Zohran Mamdani has said he welcomed any Israeli government not led by Prime Minister Benjamin Netanyahu, but stressed that ending the ongoing genocide in Gaza was more important than a change in leadership. “I'm thankful for any government that isn't headed by Prime Minister Benjamin Netanyahu,” Mamdani said at a news conference. He emphasised the need for “compliance with international law”. \"I hope, and I also know that hope, as (activist) Mariame Kaba reminds us, is a discipline. It's one that we have to work and fulfil and enact every single day. Because we want to see a future that's very different than the present, very different than the past,” he added. Mamdani said he was thankful for any government that isn't headed by Benjamin Netanyahu. (AFP)",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -1244,9 +1575,9 @@
     {
       "id": "4bfd52e527e2ee61",
       "title": "Brazil ready to resume dialogue with Israel, backs two-state solution",
-      "description": "Brazil ready to resume dialogue with Israel, backs two-state solution The government of Brazil has signalled readiness to \"resume dialogue\" with Israel under new Prime Minister Gadi Eisenkot and move past tensions with his predecessor Benjamin Netanyahu. \"We hope this moment will usher in a new chapter in relations between Brazil and Israel, marked by the resumption of dialogue and closer cooperation,\" Brazil's foreign ministry said in a statement. In a speech at last week's Mercosur summit, Brazil's leftist President Luiz Inacio Lula da Silva, recently reelected to a fourth, nonconsecutive term, said he was very happy that Netanyahu was defeated in Israel. The Brazilian president has repeatedly accused Netanyahu's government of committing \"genocide\" in Gaza and was in turn declared \"persona non grata\" by Israel. \"The Brazilian government hopes that the new Israeli government will engage constructively in efforts to establish a just and lasting peace in the Middle East, which depends on the implementation of the two-state solution,\" the foreign ministry said in its statement Friday. (Report by AFP)",
+      "description": "Brazil ready to resume dialogue with Israel, backs two-state solution The government of Brazil has signalled readiness to \"resume dialogue\" with Israel under new Prime Minister Gadi Eisenkot and move past tensions with his predecessor, Benjamin Netanyahu. \"We hope this moment will usher in a new chapter in relations between Brazil and Israel, marked by the resumption of dialogue and closer cooperation,\" Brazil's foreign ministry said in a statement. In a speech at last week's Mercosur summit, Brazil's leftist President Luiz Inacio Lula da Silva, recently reelected to a fourth, nonconsecutive term, said he was very happy that Netanyahu was defeated in Israel. The Brazilian president has repeatedly accused Netanyahu's government of committing \"genocide\" in Gaza and was in turn declared \"persona non grata\" by Israel. \"The Brazilian government hopes that the new Israeli government will engage constructively in efforts to establish a just and lasting peace in the Middle East, which depends on the implementation of the two-state solution,\" the foreign ministry said in its statement on Friday. Report by AFP",
       "originalTitle": "Brazil ready to resume dialogue with Israel, backs two-state solution",
-      "originalDescription": "Brazil ready to resume dialogue with Israel, backs two-state solution The government of Brazil has signalled readiness to \"resume dialogue\" with Israel under new Prime Minister Gadi Eisenkot and move past tensions with his predecessor Benjamin Netanyahu. \"We hope this moment will usher in a new chapter in relations between Brazil and Israel, marked by the resumption of dialogue and closer cooperation,\" Brazil's foreign ministry said in a statement. In a speech at last week's Mercosur summit, Brazil's leftist President Luiz Inacio Lula da Silva, recently reelected to a fourth, nonconsecutive term, said he was very happy that Netanyahu was defeated in Israel. The Brazilian president has repeatedly accused Netanyahu's government of committing \"genocide\" in Gaza and was in turn declared \"persona non grata\" by Israel. \"The Brazilian government hopes that the new Israeli government will engage constructively in efforts to establish a just and lasting peace in the Middle East, which depends on the implementation of the two-state solution,\" the foreign ministry said in its statement Friday. (Report by AFP)",
+      "originalDescription": "Brazil ready to resume dialogue with Israel, backs two-state solution The government of Brazil has signalled readiness to \"resume dialogue\" with Israel under new Prime Minister Gadi Eisenkot and move past tensions with his predecessor, Benjamin Netanyahu. \"We hope this moment will usher in a new chapter in relations between Brazil and Israel, marked by the resumption of dialogue and closer cooperation,\" Brazil's foreign ministry said in a statement. In a speech at last week's Mercosur summit, Brazil's leftist President Luiz Inacio Lula da Silva, recently reelected to a fourth, nonconsecutive term, said he was very happy that Netanyahu was defeated in Israel. The Brazilian president has repeatedly accused Netanyahu's government of committing \"genocide\" in Gaza and was in turn declared \"persona non grata\" by Israel. \"The Brazilian government hopes that the new Israeli government will engage constructively in efforts to establish a just and lasting peace in the Middle East, which depends on the implementation of the two-state solution,\" the foreign ministry said in its statement on Friday. Report by AFP",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -1344,9 +1675,9 @@
     {
       "id": "ca9e92d61ac8b894",
       "title": "Israeli drone strike on tents sheltering people displaced in Gaza kills two",
-      "description": "Israeli drone strike on tents sheltering people displaced in Gaza kills two The death toll in an Israeli drone attack on tents sheltering displaced people in the al-Mawasi area of Gaza’s Khan Younis has risen to two, after Al Jazeera reported anothe casualty, citing medics at the Nasser Medical Complex. Severa other people have been injured in the attack, according to Quds News Network.",
+      "description": "Israeli drone strike on tents sheltering people displaced in Gaza kills two The death toll in an Israeli drone attack on tents sheltering displaced people in the al-Mawasi area of Gaza’s Khan Younis has risen to two, after Al Jazeera reported another casualty, citing medics at the Nasser Medical Complex. Several other people have been injured in the attack, according to Quds News Network.",
       "originalTitle": "Israeli drone strike on tents sheltering people displaced in Gaza kills two",
-      "originalDescription": "Israeli drone strike on tents sheltering people displaced in Gaza kills two The death toll in an Israeli drone attack on tents sheltering displaced people in the al-Mawasi area of Gaza’s Khan Younis has risen to two, after Al Jazeera reported anothe casualty, citing medics at the Nasser Medical Complex. Severa other people have been injured in the attack, according to Quds News Network.",
+      "originalDescription": "Israeli drone strike on tents sheltering people displaced in Gaza kills two The death toll in an Israeli drone attack on tents sheltering displaced people in the al-Mawasi area of Gaza’s Khan Younis has risen to two, after Al Jazeera reported another casualty, citing medics at the Nasser Medical Complex. Several other people have been injured in the attack, according to Quds News Network.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -12513,332 +12844,6 @@
       "region": "",
       "publishedAt": "2026-12-09T17:41:31+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/turkey-nears-deal-sell-russian-s-400s-it-eyes-us-f-35-jets"
-    },
-    {
-      "id": "ff9486f19c6fd740",
-      "title": "Iraqi Prime Minister al-Zaidi holds talks with Iran's Araghchi",
-      "description": "Iraqi Prime Minister al-Zaidi holds talks with Iran's Araghchi Iraqi Prime Minister Ali al-Zaidi and Foreign Minister Abbas Araghchi discussed bilateral relations and ways to strengthen cooperation across various fields in the mutual interests of the two friendly peoples during a meeting in Baghdad. According to a statement from the Iraqi prime minister’s office, the meeting also addressed developments in light of the current circumstances in the region. “Both sides emphasised the need to pursue dialogue as a means of resolving outstanding issues and work to spare the countries of the region the repercussions of the current crisis,\" the statement said.",
-      "originalTitle": "Iraqi Prime Minister al-Zaidi holds talks with Iran's Araghchi",
-      "originalDescription": "Iraqi Prime Minister al-Zaidi holds talks with Iran's Araghchi Iraqi Prime Minister Ali al-Zaidi and Foreign Minister Abbas Araghchi discussed bilateral relations and ways to strengthen cooperation across various fields in the mutual interests of the two friendly peoples during a meeting in Baghdad. According to a statement from the Iraqi prime minister’s office, the meeting also addressed developments in light of the current circumstances in the region. “Both sides emphasised the need to pursue dialogue as a means of resolving outstanding issues and work to spare the countries of the region the repercussions of the current crisis,\" the statement said.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T17:40:18+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-prime-minister-al-zaidi-holds-talks-irans-araghchi"
-    },
-    {
-      "id": "3a35562a42763e1a",
-      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-      "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
-      "originalTitle": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-      "originalDescription": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1983782bbf-1796834168.jpg?resize=1920%2C1440",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T17:40:01+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
-    },
-    {
-      "id": "631f52f14ecf83ed",
-      "title": "1 Rajab, Birth Date Alongside the Saudi Citizen Generation",
-      "description": "For Saudi Arabian citizens, 1 Rajab is not merely the beginning of the Hijri month, but an official birth date that unites generations, even though their ages and birth years differ.",
-      "originalTitle": "1 Rajab, Tanggal Lahir Bersama Generasi Warga Saudi",
-      "originalDescription": "Bagi warga Arab Saudi, 1 Rajab bukan sekadar awal bulan hijriah, melainkan tanggal lahir resmi yang menyatukan generasi meski usia dan tahun kelahiran mereka berbeda.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796837118223-XJ5NtErK.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T17:32:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/494zb68xs"
-    },
-    {
-      "id": "ba29c87e4dc6e74b",
-      "title": "Child among three killed in Israeli attacks on Gaza",
-      "description": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
-      "originalTitle": "Child among three killed in Israeli attacks on Gaza",
-      "originalDescription": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19765c-1796830812.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T17:28:18+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
-    },
-    {
-      "id": "10773f7f827e64c9",
-      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
-      "description": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded Submitted by MEE staff on Wed, 12/09/2026 - 15:44 The Houthis issued an evacuation notice for the Kingdom Tower and still managed to bypass Riyadh's air defences This photo, taken on 9 December 2026, shows damage to the Kingdom Tower, one of the tallest skyscrapers in Riyadh (AFP) Off Yemen' s Houthis struck one of the Saudi capital's tallest skyscrapers on Wednesday, wounding at least 13 people and causing serious structural damage to a landmark building. The attack is the fifth by the Houthis, as they try to puncture the kingdom's aura of safety and wealth by targeting major commercial centres. Since early November, the Houthis have bombed Aramco Tower, the Public Investment Fund's office, Taawanyah Tower, and Al Faisaliah Tower. Police cordoned off the 99-storey Kingdom Tower in Riyadh on Wednesday morning, but photographs from the site showed the windows of at least half a dozen floors blown out, twisted metal and a gaping hole. The Kingdom Tower is one of Riyadh's tallest skyscrapers and home to a shopping centre, a mosque and the Four Seasons hotel, whose entrance appeared badly damaged, the AFP reported. The tower also houses offices of the International Monetary Fund and the consultancy McKinsey. The Houthis and Saudi Arabia resumed fighting in Yemen in July after years of an uneasy ceasefire. The conflict is raging on the ground in Yemen and in the sky, with the Houthis launching missiles and drones at commercial, military and energy facilities in Saudi Arabia. The Houthis have made significant gains, reaching Yemen's southern coastline and securing their hold on the Bab al-Mandab waterway, which connects the Gulf of Aden to the Red Sea. Control of the waterway gives Yemen's Houthi-led Sanaa government a foothold in shipping traffic heading to Egypt's Suez Canal. Saudi Arabia has been bombing Houthi-controlled territory in Yemen as part of the conflict. Experts say that Saudi Arabia is intercep",
-      "originalTitle": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
-      "originalDescription": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded Submitted by MEE staff on Wed, 12/09/2026 - 15:44 The Houthis issued an evacuation notice for the Kingdom Tower and still managed to bypass Riyadh's air defences This photo, taken on 9 December 2026, shows damage to the Kingdom Tower, one of the tallest skyscrapers in Riyadh (AFP) Off Yemen' s Houthis struck one of the Saudi capital's tallest skyscrapers on Wednesday, wounding at least 13 people and causing serious structural damage to a landmark building. The attack is the fifth by the Houthis, as they try to puncture the kingdom's aura of safety and wealth by targeting major commercial centres. Since early November, the Houthis have bombed Aramco Tower, the Public Investment Fund's office, Taawanyah Tower, and Al Faisaliah Tower. Police cordoned off the 99-storey Kingdom Tower in Riyadh on Wednesday morning, but photographs from the site showed the windows of at least half a dozen floors blown out, twisted metal and a gaping hole. The Kingdom Tower is one of Riyadh's tallest skyscrapers and home to a shopping centre, a mosque and the Four Seasons hotel, whose entrance appeared badly damaged, the AFP reported. The tower also houses offices of the International Monetary Fund and the consultancy McKinsey. The Houthis and Saudi Arabia resumed fighting in Yemen in July after years of an uneasy ceasefire. The conflict is raging on the ground in Yemen and in the sky, with the Houthis launching missiles and drones at commercial, military and energy facilities in Saudi Arabia. The Houthis have made significant gains, reaching Yemen's southern coastline and securing their hold on the Bab al-Mandab waterway, which connects the Gulf of Aden to the Red Sea. Control of the waterway gives Yemen's Houthi-led Sanaa government a foothold in shipping traffic heading to Egypt's Suez Canal. Saudi Arabia has been bombing Houthi-controlled territory in Yemen as part of the conflict. Experts say that Saudi Arabia is intercep",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Saudi-Kingdom-tower-December-2026.jpg.jpg?itok=wCIta5HX",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Mosques and Civilization"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T17:24:07+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded"
-    },
-    {
-      "id": "8d747ff65d3af470",
-      "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
-      "description": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears Submitted by Elis Gjevori on Wed, 12/09/2026 - 15:57 A deal with ultra-orthodox party boosts Eisenkot’s chances in Thursday’s vote, while Netanyahu's camp presses MPs to defect Israeli Prime Minister Benjamin Netanyahu delivers remarks on the day of the inauguration of Israel's 26th parliament, at the Knesset in Jerusalem, 10 November 2026 (Reuters) Off Israel’s former military chief Gadi Eisenkot looked set to oust Prime Minister Benjamin Netanyahu on Wednesday after reaching a deal with an ultra-Orthodox Jewish party to join his coalition. The agreement with United Torah Judaism (UTJ) could give Eisenkot the votes he needs to win Thursday’s confidence vote and replace Netanyahu’s far-right alliance. Eisenkot, who served as an observer in Netanyahu’s war cabinet from October 2023 to June 2024, during the first eight months of Israel’s genocide in Gaza , could still stumble as Netanyahu’s coalition presses Israeli lawmakers to defect. Even with UTJ’s seven seats, Eisenkot falls short of the 61 seats needed for an outright majority in the 120-member parliament. However, he appears to have as many as 54 votes, compared with Netanyahu’s 46, enough to form a minority government and take office on Thursday if more lawmakers vote in favour of his government than against. Meanwhile, Netanyahu’s coalition is looking for potential defectors in Eisenkot’s camp as part of an aggressive campaign to hobble the incoming government. In ultra-Orthodox neighbourhoods and media outlets, Netanyahu is pushing the message that the new coalition threatens the “destruction” of their way of life. Netanyahu, who has served as prime minister on and off for nearly 20 years over the past three decades, said on Tuesday: “We must do everything we can to stop this.” “I’m not giving up. I will fight until the end,” he added. Israel’s far-right national security minister, Itamar Ben Gvir, told the pro-Netanyahu Israeli bro",
-      "originalTitle": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
-      "originalDescription": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears Submitted by Elis Gjevori on Wed, 12/09/2026 - 15:57 A deal with ultra-orthodox party boosts Eisenkot’s chances in Thursday’s vote, while Netanyahu's camp presses MPs to defect Israeli Prime Minister Benjamin Netanyahu delivers remarks on the day of the inauguration of Israel's 26th parliament, at the Knesset in Jerusalem, 10 November 2026 (Reuters) Off Israel’s former military chief Gadi Eisenkot looked set to oust Prime Minister Benjamin Netanyahu on Wednesday after reaching a deal with an ultra-Orthodox Jewish party to join his coalition. The agreement with United Torah Judaism (UTJ) could give Eisenkot the votes he needs to win Thursday’s confidence vote and replace Netanyahu’s far-right alliance. Eisenkot, who served as an observer in Netanyahu’s war cabinet from October 2023 to June 2024, during the first eight months of Israel’s genocide in Gaza , could still stumble as Netanyahu’s coalition presses Israeli lawmakers to defect. Even with UTJ’s seven seats, Eisenkot falls short of the 61 seats needed for an outright majority in the 120-member parliament. However, he appears to have as many as 54 votes, compared with Netanyahu’s 46, enough to form a minority government and take office on Thursday if more lawmakers vote in favour of his government than against. Meanwhile, Netanyahu’s coalition is looking for potential defectors in Eisenkot’s camp as part of an aggressive campaign to hobble the incoming government. In ultra-Orthodox neighbourhoods and media outlets, Netanyahu is pushing the message that the new coalition threatens the “destruction” of their way of life. Netanyahu, who has served as prime minister on and off for nearly 20 years over the past three decades, said on Tuesday: “We must do everything we can to stop this.” “I’m not giving up. I will fight until the end,” he added. Israel’s far-right national security minister, Itamar Ben Gvir, told the pro-Netanyahu Israeli bro",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/netanyahu-knesset-2026-11-10-reuters.jpg.jpg?itok=c2j29Ybw",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T17:21:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/ben-gvir-vows-protests-steroids-eisenkot-nears-netanyahu-ouster"
-    },
-    {
-      "id": "8ced38b790e3f29f",
-      "title": "Ministry of Information Launches 'Yaqeen' Account to Combat Hoaxes and Correct Misleading Information",
-      "description": "The Saudi Arabian Ministry of Information launched the “Yaqeen” account on the X platform to enhance information reliability, combat hoaxes, and strengthen a culture of verification.",
-      "originalTitle": "Kementerian Informasi Luncurkan Akun 'Yaqeen' untuk Lawan Hoaks dan Koreksi Informasi Menyesatkan",
-      "originalDescription": "Kementerian Informasi Arab Saudi meluncurkan akun 'Yaqeen' di platform X untuk meningkatkan keandalan informasi, melawan hoaks, dan memperkuat budaya verifikasi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796835350180-EZL0079Q.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T17:09:30+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mdxho383k"
-    },
-    {
-      "id": "037f94e3a7df9edd",
-      "title": "The 1980s in the Arab World: Politics, Economy and Society",
-      "description": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
-      "originalTitle": "The 1980s in the Arab World: Politics, Economy and Society",
-      "originalDescription": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796739961.jpg?resize=1920%2C1080&quality=80",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society"
-    },
-    {
-      "id": "cecf830549b4dd3b",
-      "title": "Saudi Arabia’s Foreign Minister Discusses Food Security Efforts with WFP Executive Director",
-      "description": "Saudi Arabia’s Foreign Minister, Prince Faisal bin Farhan, received a phone call from the Executive Director of the UN World Food Programme (WFP), Luke G. Lindberg, to discuss food security efforts.",
-      "originalTitle": "Menlu Arab Saudi Bahas Upaya Ketahanan Pangan dengan Direktur Eksekutif WFP",
-      "originalDescription": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, menerima telepon dari Direktur Eksekutif WFP PBB, Luke G. Lindberg, membahas upaya ketahanan pangan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796834400367-_ceJyr-Z.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T16:41:38+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k7np9vxxi"
-    },
-    {
-      "id": "9a72cb8bb15f147b",
-      "title": "Jannat Properties Auctions 6 Assets at Asil Auction in Riyadh",
-      "description": "Jannat Properti will auction six property assets in Riyadh and Diriyah through Lelang Asil Riyadh, supervised by Pusat Penugasan dan Likuidasi Enfadz, on December 14-16, 2026.",
-      "originalTitle": "Jannat Properti Lelang 6 Aset di Lelang Asil Riyadh",
-      "originalDescription": "Jannat Properti akan melelang enam aset properti di Riyadh dan Diriyah melalui Lelang Asil Riyadh, diawasi oleh Pusat Penugasan dan Likuidasi Enfadz, pada 14-16 Desember 2026.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1796833858354-FUZMCHbB.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T16:33:19+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/4pr3ed5l5"
-    },
-    {
-      "id": "4433e929f91d8c48",
-      "title": "Riyadh Deputy Emir inspects towers struck in Houthi terrorist attacks",
-      "description": "RIYADH — Deputy Emir of Riyadh Prince Mohammed bin Abdulrahman inspected on Wednesday the towers in Riyadh that were targeted in heinous attacks carried out by the Houthi terrorist militia. The visit was aimed at assessing the damage inflicted on civilian infrastructure by the attacks, Okaz newspaper reported. **media[2806931]** The deputy emir stressed that these heinous attacks by the Houthi terrorist militia reaffirm what the Kingdom has consistently underscored about the militia’s modus operandi and its deliberate targeting of civilian infrastructure. He also commended the efforts of all personnel across the civilian, military, and security sectors in confronting the attacks. **media[2806929]** During the visit, the deputy emir was briefed on the measures undertaken by the relevant authorities at the towers and in the surrounding area. He directed that all necessary resources be made available to facilitate the smooth work of the tower personnel and that all approved procedures and measures be implemented to address such incidents, while ensuring the safety of lives and property. **media[2806930]** Prince Mohammed also lauded the efforts of the Saudi leadership in safeguarding the Kingdom’s security and stability. He highlighted the noble sentiments, strong national cohesion, and unwavering readiness of the brave men of the Saudi forces to confront any threat to the Kingdom’s security. He prayed to Almighty God to preserve the Kingdom’s security, stability, and prosperity.",
-      "originalTitle": "Riyadh Deputy Emir inspects towers struck in Houthi terrorist attacks",
-      "originalDescription": "RIYADH — Deputy Emir of Riyadh Prince Mohammed bin Abdulrahman inspected on Wednesday the towers in Riyadh that were targeted in heinous attacks carried out by the Houthi terrorist militia. The visit was aimed at assessing the damage inflicted on civilian infrastructure by the attacks, Okaz newspaper reported. **media[2806931]** The deputy emir stressed that these heinous attacks by the Houthi terrorist militia reaffirm what the Kingdom has consistently underscored about the militia’s modus operandi and its deliberate targeting of civilian infrastructure. He also commended the efforts of all personnel across the civilian, military, and security sectors in confronting the attacks. **media[2806929]** During the visit, the deputy emir was briefed on the measures undertaken by the relevant authorities at the towers and in the surrounding area. He directed that all necessary resources be made available to facilitate the smooth work of the tower personnel and that all approved procedures and measures be implemented to address such incidents, while ensuring the safety of lives and property. **media[2806930]** Prince Mohammed also lauded the efforts of the Saudi leadership in safeguarding the Kingdom’s security and stability. He highlighted the noble sentiments, strong national cohesion, and unwavering readiness of the brave men of the Saudi forces to confront any threat to the Kingdom’s security. He prayed to Almighty God to preserve the Kingdom’s security, stability, and prosperity.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/09/2806932.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T16:33:18+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666851/saudi-arabia/riyadh-deputy-emir-inspects-towers-struck-in-houthi-terrorist-attacks"
-    },
-    {
-      "id": "06c8009a62949886",
-      "title": "Arab Parliament Condemns Houthi Terrorist Attacks Against Saudi Arabia",
-      "description": "The Arab Parliament strongly condemned the repeated terrorist attacks by the Houthi militia against Saudi Arabia, including the latest attack in Riyadh that resulted in casualties and damage.",
-      "originalTitle": "Parlemen Arab Kecam Serangan Teroris Houthi Terhadap Arab Saudi",
-      "originalDescription": "Parlemen Arab mengecam keras serangan teroris berulang oleh milisi Houthi terhadap Arab Saudi, termasuk serangan terbaru di Riyadh yang menyebabkan korban luka dan kerusakan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796829634417-nOqiq5ue.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T16:31:20+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/t1i8j2k1w"
-    },
-    {
-      "id": "73caf40e490117fa",
-      "title": "Bahrain Condemns Houthi Attacks and Strike on One of Riyadh’s Towers",
-      "description": "Bahrain strongly condemned the repeated attacks by the Houthi group on Saudi Arabia, including the latest attack on one of the towers in Riyadh that resulted in casualties.",
-      "originalTitle": "Bahrain Kecam Serangan Houthi dan Serangan ke Salah Satu Menara di Riyadh",
-      "originalDescription": "Bahrain mengecam keras serangan berulang kelompok Houthi ke Arab Saudi, termasuk serangan terbaru ke salah satu menara di Riyadh yang menyebabkan korban luka.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796832043367-k487V1Bt.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-09T16:30:40+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/rt3v358b9"
     }
   ]
 }
