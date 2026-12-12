@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-12T19:31:02.235139+00:00",
+  "lastUpdated": "2026-12-12T21:24:57.526759+00:00",
   "total": 500,
-  "newArticles": 228,
+  "newArticles": 207,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 2,
+      "accepted": 2,
+      "filtered": 23,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
+      "raw": 30,
       "accepted": 4,
-      "filtered": 25,
+      "filtered": 26,
       "filteredFootball": 0,
-      "translated": 28,
+      "translated": 29,
       "translationPartial": 1,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 11,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
+      "accepted": 13,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 12,
-      "filtered": 88,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 15,
-      "filtered": 35,
-      "filteredFootball": 23,
+      "accepted": 12,
+      "filtered": 38,
+      "filteredFootball": 28,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,91 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 332,
+    "translatedArticles": 331,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 5798
+    "cacheEntries": 5829
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "936a16101c1002e2",
+      "title": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline",
+      "description": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline Yemen's Houthis said on Saturday they had carried out five operations against Saudi targets, including Jeddah's port, a financial centre in Riyadh and a pumping station on the kingdom's East-West oil pipeline, the Houthi-run Saba news agency reported. According to the statement, which was issued by the Houthi military, another of the operations targeted the Gasco gas plant, which it said supplies the Saudi capital. The strike was \"precise\" and caused a fire, the statement added. There was no immediate comment from Saudi Arabia. The Houthis have previously claimed attacks on Saudi infrastructure amid escalating tit-for-tat strikes. The East-West pipeline carries crude oil from Saudi Arabia's eastern oilfields to the Red Sea port of Yanbu, bypassing the Strait of Hormuz.",
+      "originalTitle": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline",
+      "originalDescription": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline Yemen's Houthis said on Saturday they had carried out five operations against Saudi targets, including Jeddah's port, a financial centre in Riyadh and a pumping station on the kingdom's East-West oil pipeline, the Houthi-run Saba news agency reported. According to the statement, which was issued by the Houthi military, another of the operations targeted the Gasco gas plant, which it said supplies the Saudi capital. The strike was \"precise\" and caused a fire, the statement added. There was no immediate comment from Saudi Arabia. The Houthis have previously claimed attacks on Saudi infrastructure amid escalating tit-for-tat strikes. The East-West pipeline carries crude oil from Saudi Arabia's eastern oilfields to the Red Sea port of Yanbu, bypassing the Strait of Hormuz.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-12T21:02:13+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline"
+    },
+    {
+      "id": "52f283cab223f522",
+      "title": "How to Change Vehicle License Plates via the Absher Platform",
+      "description": "The Saudi Arabian Traffic Authority explained the steps for replacing vehicle license plates through the Absher platform without the need to visit a traffic police office.",
+      "originalTitle": "Cara Mengganti Plat Nomor Kendaraan Lewat Platform Absher",
+      "originalDescription": "Otoritas Lalu Lintas Arab Saudi menjelaskan langkah-langkah penggantian plat nomor kendaraan melalui platform Absher tanpa perlu ke kantor polisi lalu lintas.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797108120709-TXiV6Jek.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-12T20:45:58+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/q3oqakkky"
+    },
+    {
+      "id": "1a5e6d0d4f0b92cf",
+      "title": "Saudi Arabia’s Minister of Defense Discusses Regional Developments and Strategic Partnership with the President of Turkey",
+      "description": "Saudi Arabia’s Minister of Defense, Prince Khalid bin Salman, met with Turkish President Recep Tayyip Erdogan in Istanbul to discuss bilateral relations and regional issues.",
+      "originalTitle": "Menteri Pertahanan Arab Saudi Bahas Perkembangan Regional dan Kemitraan Strategis dengan Presiden Turki",
+      "originalDescription": "Menteri Pertahanan Arab Saudi, Pangeran Khalid bin Salman, bertemu Presiden Turki Recep Tayyip Erdogan di Istanbul untuk membahas hubungan bilateral dan isu regional.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797107719439-oGsItLtM.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-12T20:45:37+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/yifpj3qcr"
+    },
     {
       "id": "4b909d1d4717b612",
       "title": "Normalisation with Israel not part of US nuclear deal, Saudi source says",
@@ -290,14 +365,14 @@
     {
       "id": "d50c39991a70d68b",
       "title": "Palestinian killed by Israeli shelling in Gaza",
-      "description": "Palestinian killed by Israeli shelling in Gaza A Palestinian died of wounds sustained in Israeli shelling in the Jabalia al-Nazla area of the northern Gaza Strip on Saturday evening, Wafa news agency reported. It said this brought Saturday's death toll in Gaza to 10, with Israeli forces killing nine other Palestinians in airstrikes and gunfire across the territory since dawn.",
+      "description": "Palestinian killed by Israeli shelling in Gaza A Palestinian died of wounds sustained in Israeli shelling in the Jabalia al-Nazla area of the northern Gaza Strip on Saturday evening, Wafa news agency reported. It said this brought Saturday's death toll in Gaza to 10, with Israeli forces killing nine other Palestinians in air strikes and gunfire across the territory since dawn.",
       "originalTitle": "Palestinian killed by Israeli shelling in Gaza",
-      "originalDescription": "Palestinian killed by Israeli shelling in Gaza A Palestinian died of wounds sustained in Israeli shelling in the Jabalia al-Nazla area of the northern Gaza Strip on Saturday evening, Wafa news agency reported. It said this brought Saturday's death toll in Gaza to 10, with Israeli forces killing nine other Palestinians in airstrikes and gunfire across the territory since dawn.",
+      "originalDescription": "Palestinian killed by Israeli shelling in Gaza A Palestinian died of wounds sustained in Israeli shelling in the Jabalia al-Nazla area of the northern Gaza Strip on Saturday evening, Wafa news agency reported. It said this brought Saturday's death toll in Gaza to 10, with Israeli forces killing nine other Palestinians in air strikes and gunfire across the territory since dawn.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
       "category": "Palestine",
       "tags": [
         "Palestine"
@@ -390,9 +465,9 @@
     {
       "id": "c43352fde96a277f",
       "title": "Saudi strikes kill 55 in Yemen, Houthi media says",
-      "description": "Saudi strikes kill 55 in Yemen, Houthi media says At least 55 people were killed and 27 injured in Saudi airstrikes on Friday that targeted a detention facility of the Houthi security and intelligence service in the northern city of Saada, the Houthi-run Saba news agency said on Saturday. Meanwhile, forces of Yemen's internationally recognised government said on Saturday they carried out 854 strikes over the past few hours, adding that Houthi attacks on Taiz had killed six civilians, among them a woman and a girl. Hostilities have been escalating between Saudi Arabia and the Houthis, who control much of northern Yemen. The Houthis have stepped up missile and drone attacks on Saudi territory, while Riyadh has responded with airstrikes in Yemen. Over the past three days, Yemeni government forces have intercepted two ships they suspect of smuggling Iranian weapons to the Houthis. Following the interceptions, the Houthis targeted the Yemeni Coast Guard headquarters in Aden, causing injuries, according to Yemeni government sources. Rescuers carry an injured person recovered from under the debris following a strike on a Houthi facility in Saada, Yemen, 11 December 2026 (Al Masirah TV/Handout via Reuters)",
+      "description": "Saudi strikes kill 55 in Yemen, Houthi media says At least 55 people were killed and 27 injured in Saudi air strikes on Friday that targeted a detention facility of the Houthi security and intelligence service in the northern city of Saada, the Houthi-run Saba news agency said on Saturday. Meanwhile, forces of Yemen's internationally recognised government said on Saturday they carried out 854 strikes over the past few hours, adding that Houthi attacks on Taiz had killed six civilians, among them a woman and a girl. Hostilities have been escalating between Saudi Arabia and the Houthis, who control much of northern Yemen. The Houthis have stepped up missile and drone attacks on Saudi territory, while Riyadh has responded with air strikes in Yemen. Over the past three days, Yemeni government forces have intercepted two ships they suspect of smuggling Iranian weapons to the Houthis. Following the interceptions, the Houthis targeted the Yemeni Coast Guard headquarters in Aden, causing injuries, according to Yemeni government sources. Rescuers carry an injured person recovered from under the debris following a strike on a Houthi facility in Saada, Yemen, 11 December 2026 (Al Masirah TV/Handout via Reuters)",
       "originalTitle": "Saudi strikes kill 55 in Yemen, Houthi media says",
-      "originalDescription": "Saudi strikes kill 55 in Yemen, Houthi media says At least 55 people were killed and 27 injured in Saudi airstrikes on Friday that targeted a detention facility of the Houthi security and intelligence service in the northern city of Saada, the Houthi-run Saba news agency said on Saturday. Meanwhile, forces of Yemen's internationally recognised government said on Saturday they carried out 854 strikes over the past few hours, adding that Houthi attacks on Taiz had killed six civilians, among them a woman and a girl. Hostilities have been escalating between Saudi Arabia and the Houthis, who control much of northern Yemen. The Houthis have stepped up missile and drone attacks on Saudi territory, while Riyadh has responded with airstrikes in Yemen. Over the past three days, Yemeni government forces have intercepted two ships they suspect of smuggling Iranian weapons to the Houthis. Following the interceptions, the Houthis targeted the Yemeni Coast Guard headquarters in Aden, causing injuries, according to Yemeni government sources. Rescuers carry an injured person recovered from under the debris following a strike on a Houthi facility in Saada, Yemen, 11 December 2026 (Al Masirah TV/Handout via Reuters)",
+      "originalDescription": "Saudi strikes kill 55 in Yemen, Houthi media says At least 55 people were killed and 27 injured in Saudi air strikes on Friday that targeted a detention facility of the Houthi security and intelligence service in the northern city of Saada, the Houthi-run Saba news agency said on Saturday. Meanwhile, forces of Yemen's internationally recognised government said on Saturday they carried out 854 strikes over the past few hours, adding that Houthi attacks on Taiz had killed six civilians, among them a woman and a girl. Hostilities have been escalating between Saudi Arabia and the Houthis, who control much of northern Yemen. The Houthis have stepped up missile and drone attacks on Saudi territory, while Riyadh has responded with air strikes in Yemen. Over the past three days, Yemeni government forces have intercepted two ships they suspect of smuggling Iranian weapons to the Houthis. Following the interceptions, the Houthis targeted the Yemeni Coast Guard headquarters in Aden, causing injuries, according to Yemeni government sources. Rescuers carry an injured person recovered from under the debris following a strike on a Houthi facility in Saada, Yemen, 11 December 2026 (Al Masirah TV/Handout via Reuters)",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
@@ -12753,81 +12828,6 @@
       "region": "",
       "publishedAt": "2026-12-10T05:18:07+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8791517/komnas-ham-desak-pemulihan-korban-terdampak-gejolak-di-aceh-dan-papua"
-    },
-    {
-      "id": "3ef21b8096fdec14",
-      "title": "Saudi Arabia Weather on Thursday: Extreme Cold and Strong Dusty Winds in Several Regions",
-      "description": "The National Meteorological Agency forecasts cold to very cold weather in several regions, accompanied by strong winds carrying dust and sand.",
-      "originalTitle": "Cuaca Arab Saudi Kamis: Dingin Ekstrem dan Angin Kencang Berdebu di Sejumlah Wilayah",
-      "originalDescription": "Badan Meteorologi Nasional memperkirakan cuaca dingin hingga sangat dingin melanda sejumlah wilayah, disertai angin kencang yang membawa debu dan pasir.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796879646076-zloSp5ff.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T05:14:39+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1dstrar86"
-    },
-    {
-      "id": "8616540c0f839e87",
-      "title": "Sempol Vendor in Bandung Found Dead and Decomposed; Turns Out He Was Murdered by a Fellow Vendor",
-      "description": "A sempol vendor identified by the initials MF (16) was found dead in a ditch in Baleendah, Bandung Regency. The victim was found with stab wounds in several parts of their body.",
-      "originalTitle": "Penjual Sempol di Bandung Tewas Membusuk, Ternyata Dibunuh Sesama Pedagang",
-      "originalDescription": "Pedagang sempol inisial MF (16) ditemukan tewas di dalam parit di Baleendah, Kabupaten Bandung. Korban ditemukan dengan luka tusuk di beberapa bagian tubuhnya.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/pelaku-pembunuhan-inisial-nb-20-saat-diamankan-di-mapolresta-bandung-soreang-rabu-9122026-1796818736393_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T05:10:43+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8791510/penjual-sempol-di-bandung-tewas-membusuk-ternyata-dibunuh-sesama-pedagang"
-    },
-    {
-      "id": "16bc81945bcaf334",
-      "title": "Gus Irfan Reveals That 2027 Hajj Installment Payments Have Not Yet Reached 80 Percent; Here Are the Reasons",
-      "description": "JAKARTA — Minister of Hajj and Umrah Irfan Yusuf stated that 144,217 Indonesian prospective pilgrims had paid in full the cost of the Hajj pilgrimage (Bipih) by the final day of the first payment phase,...",
-      "originalTitle": "Gus Irfan Ungkap Pelunasan Haji 2027 Belum Capai 80 Persen, Ini Penyebabnya",
-      "originalDescription": "JAKARTA — Menteri Haji dan Umrah (Menhaj) Irfan Yusuf menyampaikan sebanyak 144.217 calon jamaah haji Indonesia telah melunasi biaya perjalanan ibadah haji (Bipih) hingga hari terakhir pelunasan tahap pertama,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261210120737-245.png",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T05:09:49+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tptci7502/gus-irfan-ungkap-pelunasan-haji-2027-belum-capai-80-persen-ini-penyebabnya"
     }
   ]
 }
