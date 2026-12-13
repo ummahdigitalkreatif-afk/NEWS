@@ -1645,7 +1645,9 @@ FOOTBALL_DIRECT_KEYWORDS = [
     "tendangan bebas",
     "tendangan sudut",
     "kartu merah",
-    "kartu kuning"
+    "kartu kuning",
+    "olahraga",
+    "olah raga"
 ]
 
 FOOTBALL_TEAM_KEYWORDS = [
@@ -1778,7 +1780,11 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "mma",
     "championship",
     "bursa saham",
-    "bursa"
+    "bursa",
+    "olympiade",
+    "olahraga",
+    "olah raga",
+    "olimpiade"
     
 ]
 
