@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-13T05:07:18.232441+00:00",
+  "lastUpdated": "2026-12-13T07:18:19.756936+00:00",
   "total": 500,
-  "newArticles": 215,
+  "newArticles": 223,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
-      "filteredFootball": 2,
+      "accepted": 8,
+      "filtered": 17,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 31,
-      "accepted": 5,
-      "filtered": 26,
+      "raw": 32,
+      "accepted": 4,
+      "filtered": 28,
       "filteredFootball": 0,
-      "translated": 31,
+      "translated": 32,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 2,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
+      "accepted": 16,
+      "filtered": 4,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 17,
-      "filtered": 33,
+      "accepted": 19,
+      "filtered": 31,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
-      "filteredFootball": 27,
+      "accepted": 12,
+      "filtered": 38,
+      "filteredFootball": 24,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7a233e5d3ef0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 7,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -203,8 +203,8 @@
       "name": "MuslimMatters",
       "status": "success",
       "raw": 10,
-      "accepted": 7,
-      "filtered": 3,
+      "accepted": 6,
+      "filtered": 4,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -252,16 +252,341 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 183,
+    "translatedArticles": 185,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 5963
+    "cacheEntries": 6019
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "9550f930b3939355",
+      "title": "Seorang warga Palestina yang terluka akibat tembakan Israel di Gaza meninggal dunia",
+      "description": "Seorang warga Palestina yang terluka akibat tembakan Israel di kawasan al-Mawasi, Gaza, pada Minggu pagi meninggal dunia akibat lukanya, demikian dilaporkan Al Jazeera, mengutip pejabat di Kompleks Medis Nasser. Secara terpisah, Rumah Sakit Syuhada Al-Aqsa menyatakan bahwa dua orang lainnya terluka akibat tembakan Israel di Gaza tengah, menurut laporan tersebut. Korban-korban ini terjadi sehari setelah 11 warga Palestina tewas dan beberapa lainnya terluka, termasuk seorang wanita hamil dan suaminya, dalam serangan Israel di Gaza.",
+      "originalTitle": "Palestinian injured in Israeli gunfire in Gaza succumbs",
+      "originalDescription": "Palestinian injured in Israeli gunfire in Gaza succumbs A Palestinian person injured in Israeli gunfire in al-Mawasi area of Gaza on Sunday morning succumbed to his wounds, Al Jazeera reported, citing officials at the Nasser Medical Complex. Separately, the Al Aqsa Martyrs Hospital says two others have been wounded by Israeli gunfire in central Gaza, the report said. The casualties came a day after 11 Palestinians were killed and several others injured, including a pregnant woman and her husband, in Israeli strikes on Gaza.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T07:12:18+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-israeli-gunfire-gaza-succumbs"
+    },
+    {
+      "id": "70be3de320dd8b7b",
+      "title": "Nof Al-Dosari Masuk Daftar 50 Guru Terbaik Dunia, Ingin Bagikan Pengalaman ke Dunia",
+      "description": "Guru Nof Al-Dosari, yang terpilih sebagai salah satu dari 50 guru terbaik dunia, mengaku bangga dan ingin membawa pengalaman pendidikan Saudi ke tingkat global.",
+      "originalTitle": "Nof Al-Dosari Masuk Daftar 50 Guru Terbaik Dunia, Ingin Bagikan Pengalaman ke Dunia",
+      "originalDescription": "Guru Nof Al-Dosari, yang terpilih sebagai salah satu dari 50 guru terbaik dunia, mengaku bangga dan ingin membawa pengalaman pendidikan Saudi ke tingkat global.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797140551365-OY7B66r0.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T07:05:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k0kch6y3z"
+    },
+    {
+      "id": "abbb8013ce7bf3f6",
+      "title": "BNPT gandeng Uhamka perkuat ketahanan mahasiswa cegah ekstremisme",
+      "description": "Badan Nasional Penanggulangan Terorisme (BNPT) menggandeng Universitas Muhammadiyah Prof. Dr. Hamka untuk memperkuat ...",
+      "originalTitle": "BNPT gandeng Uhamka perkuat ketahanan mahasiswa cegah ekstremisme",
+      "originalDescription": "Badan Nasional Penanggulangan Terorisme (BNPT) menggandeng Universitas Muhammadiyah Prof. Dr. Hamka untuk memperkuat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/BNPT-Uhamka.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T07:03:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918107/bnpt-gandeng-uhamka-perkuat-ketahanan-mahasiswa-cegah-ekstremisme"
+    },
+    {
+      "id": "593a5abc6f184bc6",
+      "title": "Serangan Israel melukai warga Palestina di Gaza, sementara delapan orang ditahan di Tepi Barat",
+      "description": "Api Israel melukai warga Palestina di Gaza, delapan orang ditahan di Tepi Barat\n\nPasukan Israel menembak dan melukai seorang warga Palestina di wilayah Khan Younis, Gaza, menurut laporan Al Jazeera yang mengutip keterangan para medis. Sementara itu, pasukan Israel menahan delapan warga Palestina pada awal hari Minggu selama penggerebekan di kota Qalqilia dan kota-kota terdekat Azzun serta Kafr Thulth di Tepi Barat yang diduduki, menurut laporan Wafa.",
+      "originalTitle": "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
+      "originalDescription": "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank Israeli forces have shot and wounded a Palestinian in Khan Younis area of Gaza, Al Jazeera reported, citing medics. Meanwhile, Israeli forces detained eight Palestinians on early Sunday during raids on Qalqilia city and the nearby towns of Azzun and Kafr Thulth in the occupied West Bank, Wafa reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T07:01:20+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-palestinian-gaza-eight-detained-west-bank"
+    },
+    {
+      "id": "1d0149474033dbfa",
+      "title": "'Atmosfer berbahaya': Daftar Bersama mengecam slogan-slogan rasis dalam protes di Israel",
+      "description": "“Suasana berbahaya”: Daftar Gabungan mengecam slogan-slogan rasis dalam protes di Israel\n\nDaftar Gabungan Israel, sebuah aliansi yang dipimpin oleh warga Palestina dan memainkan peran penting dalam mengakhiri jabatan Perdana Menteri Benjamin Netanyahu, mengecam slogan-slogan rasis dalam protes sayap kanan di Tel Aviv pada malam hari, dengan menyatakan bahwa terdapat “suasana rasis yang berbahaya”. Para pengunjuk rasa meneriakkan “kematian bagi orang Arab”, slogan anti-Arab yang rasis “semoga desamu terbakar”, serta “Ahmad Tibi telah mati”, sebuah referensi kepada pemimpin veteran Daftar Gabungan. Selain itu, puluhan perusuh menyerang sebuah mobil setelah mengidentifikasi pengemudi dan seorang penumpang sebagai orang Arab, sebagaimana dilaporkan oleh Times of Israel. “Ini bukan insiden yang terisolasi dari realitas politik, melainkan ekspresi dari suasana rasis yang berbahaya, di mana hasutan terhadap kekerasan terhadap warga Arab semakin meningkat, dan upaya-upaya dilakukan untuk menormalisasi kebencian serta merugikan kemitraan politik,” kata Daftar Gabungan.",
+      "originalTitle": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests",
+      "originalDescription": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests Israel's Joint List, a Palestinian-led alliance that played a pivotal role in ending Benjamin Netanyahu's premiership, condemned racist slogans at the right-wing protest in Tel Aviv last night, saying there is a “dangerous, racist atmosphere”. The protesters shouted “death to Arabs,” the racist anti-Arab slogan “may your village burn,” and “Ahmad Tibi is dead,” a reference to the veteran Joint List leader. Also, dozens of rioters attacked a car after identifying the driver and a passenger as Arabs, the Times of Israel started. “This is not an incident that is isolated from the political reality, but rather an expression of a dangerous racist atmosphere, in which incitement to violence against Arab citizens is increasing, and attempts are being made to normalise hatred and harm political partnership,” the Joint List said.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T06:40:59+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/dangerous-atmosphere-joint-list-condemns-racist-slogans-israel-protests"
+    },
+    {
+      "id": "ff3985cca89ac2e3",
+      "title": "Transformasi Layanan Jamaah di Balik Rekor Pendaftar Haji",
+      "description": "JAKARTA — Animo masyarakat Indonesia untuk menunaikan ibadah ke Tanah Suci mencatatkan rekor tertinggi sepanjang sejarah. Data Badan Pengelola Keuangan Haji (BPKH) mencatat, jumlah pendaftar haji hingga Desember 2026...",
+      "originalTitle": "Transformasi Layanan Jamaah di Balik Rekor Pendaftar Haji",
+      "originalDescription": "JAKARTA — Animo masyarakat Indonesia untuk menunaikan ibadah ke Tanah Suci mencatatkan rekor tertinggi sepanjang sejarah. Data Badan Pengelola Keuangan Haji (BPKH) mencatat, jumlah pendaftar haji hingga Desember 2026...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/000685200-1781062284-830-556.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T06:29:09+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpx05r483/transformasi-layanan-jamaah-di-balik-rekor-pendaftar-haji"
+    },
+    {
+      "id": "60aea38ebdd5b747",
+      "title": "Pemerintah baru Israel mengunci pengucilan warga Palestina",
+      "description": "Sekarang sudah jelas bahwa apa pun konsesi yang dilakukan oleh rakyat Palestina, mereka tidak akan diizinkan memiliki akses ke kekuasaan di Israel.",
+      "originalTitle": "Israel’s new government seals the exclusion of Palestinian citizens",
+      "originalDescription": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26314425793122-1797143015.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T06:24:40+00:00",
+      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens"
+    },
+    {
+      "id": "9078ca94efa8ba63",
+      "title": "Huckabee: Warga Palestina menyebabkan lebih banyak kekerasan daripada warga Israel di Tepi Barat",
+      "description": "Duta Besar Amerika Serikat untuk Israel, Mike Huckabee, mengklaim bahwa warga Palestina melakukan lebih banyak kekerasan dibandingkan warga Israel di Tepi Barat yang diduduki.",
+      "originalTitle": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+      "originalDescription": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797141863.jpg?resize=1620%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T06:06:10+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie"
+    },
+    {
+      "id": "767c73809a02ceca",
+      "title": "Arab Saudi Raih 5 Medali di Olimpiade Robot Dunia",
+      "description": "Direktur Kompetisi Ilmiah Moheba menyebut pencapaian 5 medali di Olimpiade Robot Dunia mencerminkan kemajuan pembinaan talenta di Arab Saudi.",
+      "originalTitle": "Arab Saudi Raih 5 Medali di Olimpiade Robot Dunia",
+      "originalDescription": "Direktur Kompetisi Ilmiah Moheba menyebut pencapaian 5 medali di Olimpiade Robot Dunia mencerminkan kemajuan pembinaan talenta di Arab Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797140819459-Mc3AlsqO.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T06:03:53+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/09yua8ha9"
+    },
+    {
+      "id": "c19b8698ac01cf3f",
+      "title": "Para penyintas ledakan pager di Lebanon menemukan suara melalui pertunjukan teater",
+      "description": "Para penyintas ledakan pager di Lebanon menemukan suara melalui pertunjukan teater. Buta, tuli, atau ditinggalkan dengan amputasi, para penyintas serangan Israel terhadap perangkat Hezbollah dua tahun lalu menceritakan kisah mereka di panggung Beirut dalam sebuah produksi yang memadukan drama dan komedi gelap. Sebelum melancarkan perang berdurasi dua bulan terhadap kelompok yang didukung Iran tersebut, Israel meledakkan pager dan walkie-talkie yang digunakan oleh ratusan anggota Hezbollah di seluruh Lebanon pada September 2024, menewaskan 39 orang dan melukai hampir 3.000 orang. Sara Kassir, 41 tahun, sutradara \"Regardless\", mengatakan kepada AFP bahwa ia terinspirasi untuk menciptakan pertunjukan tersebut setelah melihat begitu banyak korban, \"kerusakan besar dan tak terhitung banyaknya tragedi\". \"Saya bertanya pada diri sendiri, apa yang bisa saya lakukan? Bagaimana saya bisa membantu para korban?\"\n\nPara korban pager tampil selama pertunjukan \"Beghad el Nazar\" atau \"Memalingkan Mata\" di teater Masrah al-Madina di Beirut. Sebagian besar korban adalah pejuang Hezbollah dan anggota sipil kelompok tersebut atau karyawan di institusinya, tetapi juga perempuan dan anak-anak. Didukung oleh Uni Eropa, pertunjukan ini menampilkan 10 aktor non-profesional -- delapan pria, seorang wanita berusia 20-an, dan seorang anak -- tujuh di antaranya terluka dalam ledakan tersebut. Di atas panggung di sebuah teater di distrik Hamra pusat Beirut, mereka menceritakan bagaimana mereka terluka dan perjuangan mereka untuk membangun kembali kehidupan mereka.\n\nSara Kassir, direktur seni (ketiga dari kiri), memberi hormat kepada penonton di akhir pertunjukan. Kassir mengatakan ia mengumpulkan kisah-kisah mereka untuk menyampaikan pesan ketangguhan yang kuat. Para penyintas, banyak yang cacat atau cacat rupa, telah \"memutuskan untuk tertawa atas rasa sakit mereka\", mengubah pertunjukan tersebut menjadi bentuk terapi drama, tambahnya.\n\n'Kepercayaan'\n\"Saya mengubah drama menjadi komedi agar mere",
+      "originalTitle": "Lebanon's pager blast survivors find voice in stage play",
+      "originalDescription": "Lebanon's pager blast survivors find voice in stage play Blinded, deafened or left with amputations, survivors of Israel's attacks on Hezbollah devices two years ago are telling their stories on a Beirut stage in a production blending drama and dark comedy. Before launching a two-month war on the Iran-backed group, Israel detonated pagers and walkie-talkies used by hundreds of Hezbollah members across Lebanon in September 2024, killing 39 people and wounding nearly 3,000. Sara Kassir, 41, director of \"Regardless\", told AFP she was inspired to create the play after seeing so many casualties, \"great destruction and countless tragedies\". \"I asked myself, what can I do? How can I help the victims?\" Pager victims perform during the play \"Beghad el Nazar\" or \"Turning a Blind Eye\" at the Masrah al-Madina theatre in Beirut. Most of the casualties were Hezbollah fighters and civilian members of the group or employees in its institutions, but also women and children. Supported by the European Union, the play features 10 non-professional actors -- eight men, a woman in her 20s and a child -- seven of whom were wounded in the explosions. Onstage at a theatre in Beirut's central Hamra district, they recount how they were hurt and their struggles to rebuild their lives. Art director Sara Kassir (3rd L) salutes the audience at the end of the play. Kassir said she brought their stories together to deliver a powerful message of resilience. The survivors, many disabled or disfigured, have \"decided to laugh at their pain\", turning the performance into a form of drama therapy, she added. 'Trust' \"I turned the drama into a comedy so that they (the actors) would be stronger as they tell their stories,\" the director said. \"Most of the actors are blind and some cannot hear, so we rely on touch or audio cues so the audience doesn't notice,\" she added. As the play opens, actors writhe beneath a white sheet as if fighting against death, before emerging with scarred bodies and faces. People wh",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/AFP__20261212__D9MZ2AU__v1__MidRes__LebanonIsraelConflictCultureTheater.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T06:01:50+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanons-pager-blast-survivors-find-voice-stage-play"
+    },
+    {
+      "id": "d1e4178e0f47433f",
+      "title": "Apa yang akan Dirasakan Tubuh Manusia Jika Rutin Konsumsi 5 Buah Disebutkan Alquran Ini?",
+      "description": "JAKARTA — Buah zaitun, delima, anggur, tin, dan kurma merupakan buah-buahan yang disebutkan dalam Alquran. Selain memiliki nilai gizi yang tinggi, kelima buah tersebut juga mengandung berbagai senyawa bioaktif yang...",
+      "originalTitle": "Apa yang akan Dirasakan Tubuh Manusia Jika Rutin Konsumsi 5 Buah Disebutkan Alquran Ini?",
+      "originalDescription": "JAKARTA — Buah zaitun, delima, anggur, tin, dan kurma merupakan buah-buahan yang disebutkan dalam Alquran. Selain memiliki nilai gizi yang tinggi, kelima buah tersebut juga mengandung berbagai senyawa bioaktif yang...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kurma-ilustrasi-_150530162700-672.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T05:40:05+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpyyet320/apa-yang-akan-dirasakan-tubuh-manusia-jika-rutin-konsumsi-5-buah-disebutkan-alquran-ini"
+    },
+    {
+      "id": "a5bbd4973aaf8c6b",
+      "title": "Drone yang ditembakkan oleh Houthi menuju Riyadh berhasil dicegat, kata koalisi yang dipimpin Saudi.",
+      "description": "Drone yang ditembakkan oleh Houthis menuju Riyadh dicegat, kata koalisi yang dipimpin Saudi. Pertahanan udara koalisi yang dipimpin Saudi berhasil mencegat dan menghancurkan sebuah drone yang ditembakkan oleh pejuang Houthi menuju wilayah Riyadh di Arab Saudi, kata Turki al-Maliki, juru bicara koalisi yang dipimpin Saudi, di X.",
+      "originalTitle": "Drone fired by Houthis towards Riyadh intercepted, Saudi-led coalition says",
+      "originalDescription": "Drone fired by Houthis towards Riyadh intercepted, Saudi-led coalition says Saudi-led coalition air defences intercepted and destroyed a drone fired by Houthi fighters towards the Riyadh region of Saudi Arabia, Turki al-Maliki, spokesman for the Saudi-led coalition, said on X.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T05:30:37+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-fired-houthis-towards-riyadh-intercepted-saudi-led-coalition-says"
+    },
+    {
+      "id": "9ad0bf7d87dfb4ae",
+      "title": "Situs web melacak korban Palestina sejak Eisenkot menjabat.",
+      "description": "Situs web melacak korban Palestina sejak Eisenkot menjabat\n\nSebuah situs web baru, eisenkot.website, melacak setiap orang Palestina yang tewas atau terluka akibat tindakan pasukan Israel sejak pukul 22:38 pada 10 Desember 2026, ketika Gadi Eisenkot mulai menjabat sebagai perdana menteri Israel. Situs web tersebut mengklaim bahwa angka-angka tersebut berasal dari laporan lapangan oleh agensi berita dan koresponden, yang “dihilangkan duplikasinya dan dicocokkan dengan angka-angka dari Kementerian Kesehatan Gaza ketika angka-angka tersebut dipublikasikan”. Lingkaran-lingkaran pada “Peta Syuhada” interaktif menunjukkan jumlah kematian di setiap lokasi, yang bersifat perkiraan, pada tingkat lingkungan atau kamp.\n\nEisenkot menjadi perdana menteri Israel pada hari Kamis, menggantikan Benjamin Netanyahu setelah pemungutan suara parlemen mengakhiri masa jabatan terakhir Netanyahu di pemerintahan. Namun, bagi rakyat Palestina, pergantian kepemimpinan di puncak pemerintahan Israel tidak membawa kelegaan segera dari kekerasan genosida. Pada hari Jumat, hari kerja penuh pertama Eisenkot di kantor, serangan Israel menewaskan setidaknya 10 orang Palestina di seluruh Jalur Gaza, menurut pejabat kesehatan Palestina yang dikutip oleh Reuters.\n\nSebagai mantan kepala staf Israel, Eisenkot mengawasi tentara selama protes “Barisan Besar Kembali” (Great March of Return) di Gaza pada tahun 2018, di mana 189 orang Palestina tewas akibat tindakan pasukan Israel. Pada hari Jumat, hari kerja penuh pertama Eisenkot di kantor, serangan Israel menewaskan setidaknya 10 orang Palestina di seluruh Jalur Gaza.",
+      "originalTitle": "Website tracks Palestinian casualties since Eisenkot took office",
+      "originalDescription": "Website tracks Palestinian casualties since Eisenkot took office A new website, eisenkot.website , tracks every Palestinian killed or injured by Israeli forces since 10:38 pm on 10 December 2026, when Gadi Eisenkot took office as prime minister of Israel. The website claims that figures come from field reports by news agencies and correspondents, \"deduplicated and checked against Gaza Ministry of Health figures when they are published\". Circles on an interactive \"Martyrs map\" shows the number of deaths at each location, which are approximate, at neighbourhood or camp level. Eisenkot became Israel’s prime minister on Thursday, replacing Benjamin Netanyahu after a parliamentary vote ended the latter’s latest tenure in power. But for Palestinians, the change at the top of the Israeli government brought no immediate respite from the genocidal violence. On Friday, Eisenkot’s first full day in office, Israeli strikes killed at least 10 Palestinians across the Gaza Strip, according to Palestinian health officials cited by Reuters. As Israel’s former chief of staff, Eisenkot oversaw the army during the 2018 Great March of Return protests in Gaza, in which 189 Palestinians were killed by Israeli forces. On Friday, Eisenkot’s first full day in office, Israeli strikes killed at least 10 Palestinians across the Gaza Strip.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/Screenshot%202026-12-13%20102655.png",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T05:04:41+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/website-tracks-palestinian-casualties-eisenkot-took-office"
+    },
     {
       "id": "825ba0639633d11a",
       "title": "Ke Mana dan Apa yang akan Terjadi terhadap Matahari Kelak Hari Kiamat?",
@@ -415,6 +740,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5917963/benarkah-tidur-miring-ke-kiri-berbahaya-bagi-jantung-ini-faktanya"
     },
     {
+      "id": "e3d43ebbf95bf253",
+      "title": "Fatayat NU-Kemenag Siapkan Kader Penggerak Keluarga Sakinah",
+      "description": "Fatayat NU dan Kemenag adakan pelatihan dan pendampingan masyarakat. Program ini memperkuat ketahanan keluarga hingga membangun generasi berkualitas.",
+      "originalTitle": "Fatayat NU-Kemenag Siapkan Kader Penggerak Keluarga Sakinah",
+      "originalDescription": "Fatayat NU dan Kemenag adakan pelatihan dan pendampingan masyarakat. Program ini memperkuat ketahanan keluarga hingga membangun generasi berkualitas.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/fatayat-nu-dan-kemenag-keluarga-sakinah-news-13122026_1797138852.webp",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T04:00:53+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/fatayat-nu-kemenag-siapkan-kader-penggerak-keluarga-sakinah-YMk60"
+    },
+    {
       "id": "dcec5d55fa9ce661",
       "title": "Benarkah potong rambut bikin cepat panjang? Ini faktanya",
       "description": "Memotong rambut secara rutin sering dianggap sebagai salah satu cara agar rambut tumbuh lebih cepat, panjang, dan ...",
@@ -539,6 +889,31 @@
       "region": "",
       "publishedAt": "2026-12-13T03:08:31+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tpyre7320/apa-jadinya-jika-allah-swt-tak-tunddukan-matahari-untuk-manusia-ini-jawaban-alquran"
+    },
+    {
+      "id": "6ead69206c617ccc",
+      "title": "Menag Nasaruddin Umar Dorong Kopri PMII Turut Berkontribusi dalam Kepemimpinan Islam",
+      "description": "Menag Nasaruddin Umar soroti keberagaman kader Kopri PMII dan perkembangan ekspresi keislaman. Ia mendorong kader berkontribusi dalam kepemimpinan.",
+      "originalTitle": "Menag Nasaruddin Umar Dorong Kopri PMII Turut Berkontribusi dalam Kepemimpinan Islam",
+      "originalDescription": "Menag Nasaruddin Umar soroti keberagaman kader Kopri PMII dan perkembangan ekspresi keislaman. Ia mendorong kader berkontribusi dalam kepemimpinan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/menag-for-kopri-pmii-news-13122026_1797137791.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T03:00:05+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/menag-nasaruddin-umar-dorong-kopri-pmii-turut-berkontribusi-dalam-kepemimpinan-islam-E4KHv"
     },
     {
       "id": "c9178aafcf12cb82",
@@ -778,7 +1153,8 @@
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1920%2C1440",
       "category": "Palestina",
       "tags": [
-        "Palestina"
+        "Palestina",
+        "Arab Saudi"
       ],
       "source": "Al Jazeera",
       "sources": [
@@ -12454,383 +12830,6 @@
       "region": "",
       "publishedAt": "2026-12-10T11:25:51+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5912827/hari-ham-sedunia-erdogan-desak-bantuan-kemanusiaan-gaza-tak-terhambat"
-    },
-    {
-      "id": "b419a35a74aefe00",
-      "title": "Al-Ula incar kemenangan ke-13 saat jamu Al-Jeel di Liga Yelo",
-      "description": "Al-Ula, pemuncak klasemen tanpa kekalahan musim ini, akan menghadapi Al-Jeel yang berjuang keluar dari zona degradasi Liga Yelo pada Jumat, 11 Desember.",
-      "originalTitle": "Al-Ula incar kemenangan ke-13 saat jamu Al-Jeel di Liga Yelo",
-      "originalDescription": "Al-Ula, pemuncak klasemen tanpa kekalahan musim ini, akan menghadapi Al-Jeel yang berjuang keluar dari zona degradasi Liga Yelo pada Jumat, 11 Desember.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1604024-pre-match-logo-2-1796888903455-d8wJRLX7.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T11:23:10+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/22wzlob9u"
-    },
-    {
-      "id": "d8009701f78262fd",
-      "title": "PUI Dukung Imbauan Kapolri soal 'Jaga Jempol' demi Hindari Hoax",
-      "description": "Ketua Umum Dewan Pengurus Pusat Persatuan Ummat Islam (DPP PUI) Raizal Arifin mendukung penuh seruan Kapolri soal jaga jempol.",
-      "originalTitle": "PUI Dukung Imbauan Kapolri soal 'Jaga Jempol' demi Hindari Hoax",
-      "originalDescription": "Ketua Umum Dewan Pengurus Pusat Persatuan Ummat Islam (DPP PUI) Raizal Arifin mendukung penuh seruan Kapolri soal jaga jempol.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/27/kapolri-jenderal-suyudi-ario-seto-meluncurkan-blue-policing-sebagai-benteng-penjaga-maritim-dan-nelayan-1795778142766_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T11:16:04+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8792367/pui-dukung-imbauan-kapolri-soal-jaga-jempol-demi-hindari-hoax"
-    },
-    {
-      "id": "16bd0cbfd3ffeb9c",
-      "title": "Bandara Sampit siapkan penerbangan ekstra jelang Natal-Tahun Baru",
-      "description": "Bandara Haji Asan Sampit, Kotawaringin Timur (Kotim), Kalimantan Tengah memastikan adanya penerbangan ekstra (tambahan) ...",
-      "originalTitle": "Bandara Sampit siapkan penerbangan ekstra jelang Natal-Tahun Baru",
-      "originalDescription": "Bandara Haji Asan Sampit, Kotawaringin Timur (Kotim), Kalimantan Tengah memastikan adanya penerbangan ekstra (tambahan) ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1002070774.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T11:16:02+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5912779/bandara-sampit-siapkan-penerbangan-ekstra-jelang-natal-tahun-baru"
-    },
-    {
-      "id": "570c77e25fec56ec",
-      "title": "West Bank: Pemukim Israel membunuh pria Palestina saat dia berada dalam tahanan militer.",
-      "description": "West Bank: Pengawas Yahudi membunuh warga Palestina Rani Yousef Ibrahim Shtat saat ia sedang di kuasa militer Israel.\n\nRani Yousef Ibrahim Shtat, seorang warga Palestina yang berumur 33 tahun, dibunuh oleh pengawas Yahudi saat ia sedang di kuasa militer Israel. Pengawas Yahudi mengatakan bahwa Shtat menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di kawasan Efrat. Tetapi, keluarga Shtat menyatakan bahwa kendaraan militer Israel membawa Rani ke tempat pengawasan militer Israel di kawasan Efrat.\n\nKeluarga Shtat mengatakan bahwa kendaraan militer Israel membawa Rani ke tempat pengawasan militer Israel di kawasan Efrat. Tetapi, pengawas Yahudi mengatakan bahwa Rani menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di kawasan Efrat.\n\nKeluarga Shtat mengatakan bahwa Rani diambil ke tempat pengawasan militer Israel di kawasan Efrat. Tetapi, pengawas Yahudi mengatakan bahwa Rani menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di kawasan Efrat.\n\nKeluarga Shtat mengatakan bahwa Rani diambil ke tempat pengawasan militer Israel di kawasan Efrat. Tetapi, pengawas Yahudi mengatakan bahwa Rani menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di kawasan Efrat.\n\nKeluarga Shtat mengatakan bahwa Rani diambil ke tempat pengawasan militer Israel di kawasan Efrat. Tetapi, pengawas Yahudi mengatakan bahwa Rani menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di kawasan Efrat.\n\nKeluarga Shtat mengatakan bahwa Rani diambil ke tempat pengawasan militer Israel di kawasan Efrat. Tetapi, pengawas Yahudi mengatakan bahwa Rani menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di kawasan Efrat.\n\nKeluarga Shtat mengatakan bahwa Rani diambil ke tempat pengawasan militer Israel di kawasan Efrat. Tetapi, pengawas Yahudi mengatakan bahwa Rani menggunakan batu besar (iron bar) untuk menghancurkan kendaraan militer Israel di ka",
-      "originalTitle": "West Bank: Israeli settler kills Palestinian man while he was in army custody",
-      "originalDescription": "West Bank: Israeli settler kills Palestinian man while he was in army custody Submitted by Sari Jaradat on Thu, 12/10/2026 - 09:13 Settler shoots dead 33-year-old Rani Yousef Ibrahim Shtat as he is transported in an Israeli military vehicle near Hebron Rani Yousef Ibrahim Shtat was shot dead by Israeli settlers near the Efrat settlement (X/screenshot) Off An Israeli settler killed a Palestinian man while he was in Israeli army custody in the occupied West Bank on Wednesday. The man, identified as 33-year-old Rani Yousef Ibrahim Shtat, was shot while being transported in an Israeli military vehicle, following his arrest in his home town of Beit Ummar, north of Hebron, on Tuesday. Palestinian media said the circumstances surrounding Shtat's death remained unclear. His body has since been taken into custody by Israel. His father, Yousef Ibrahim Shtat, told Middle East Eye that the family was initially shocked at the large-scale Israeli raid that took place in their neighbourhood. \"They raided a number of homes and began searching them, damaging the houses and destroying the furniture,\" he recalled. \"They asked for my son Rani and detained him. They severely assaulted him. I could hear his screams as they beat and abused him,\" Yousef said, adding that the rest of the family was crowded into one room and locked up. As the troops attempted to search their home for weapons, which Yousef indicated that they did not own, he said they continued their harsh assault on his son, before shackling and taking him into custody. Yousef said they spoke to their lawyer following the arrest, where they were assured that Shtat would be taken to court on Thursday. They later received the news of his killing. Israeli police claimed that Shtat was being transported by soldiers near the settlement of Efrat when he used an \"iron bar\" to attack a soldier sitting beside him, before fleeing the vehicle. An armed Israeli who was \"passing by\" witnessed the incident and opened fire on Shtat as he f",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/rani-shtat.jpg.jpg?itok=_afAkZE8",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T11:13:15+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/palestinian-man-killed-settler-while-israeli-custody"
-    },
-    {
-      "id": "bef8b9f17eaf4d65",
-      "title": "Program Citizen Account Salurkan 3,1 Miliar Riyal untuk Penerima Desember",
-      "description": "Program Citizen Account menyalurkan bantuan sebesar 3,1 miliar riyal Saudi untuk penerima manfaat Desember, dengan lebih dari 10 juta orang mendapat bantuan.",
-      "originalTitle": "Program Citizen Account Salurkan 3,1 Miliar Riyal untuk Penerima Desember",
-      "originalDescription": "Program Citizen Account menyalurkan bantuan sebesar 3,1 miliar riyal Saudi untuk penerima manfaat Desember, dengan lebih dari 10 juta orang mendapat bantuan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796898615143-QE5HhJCh.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T11:12:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tziuob3uf"
-    },
-    {
-      "id": "ae53a30fb4d082bb",
-      "title": "Hilal Incar Kemenangan untuk Kokoh di Puncak Liga Roshn saat Hadapi Khulood",
-      "description": "Khulood peringkat sembilan akan menjamu pemuncak klasemen Liga Roshn, Hilal, Jumat ini dalam laga panas dengan selisih 17 poin di antara keduanya.",
-      "originalTitle": "Hilal Incar Kemenangan untuk Kokoh di Puncak Liga Roshn saat Hadapi Khulood",
-      "originalDescription": "Khulood peringkat sembilan akan menjamu pemuncak klasemen Liga Roshn, Hilal, Jumat ini dalam laga panas dengan selisih 17 poin di antara keduanya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603103-pre-match-logo-2-1796888882916-HXR4mkBU.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T11:04:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/l86voei2c"
-    },
-    {
-      "id": "d1fa4545471c3c9a",
-      "title": "Syeikh Saleh Humaid Merekam Al-Qur'an Setelah 44 Tahun Melayani sebagai Imam di Masjidil Haram",
-      "description": "Informasi Islam: Syeikh Saleh Humaid Merekam Al-Qur'an Setelah 44 Tahun Menjadi Imam di Masjidil Haram. Syeikh Saleh bin Humaid telah mulai merekam Al-Qur'an di sebuah studio setelah 44 tahun menjabat sebagai imam di Masjidil Haram (Masjid Agung), dengan kehadiran Syeikh Al-Sudais. Mohammad bin Abdullah.",
-      "originalTitle": "Sheikh Saleh Humaid Records Quran After 44 Years as Imam at Masjid al-Haram",
-      "originalDescription": "The Islamic Information Sheikh Saleh Humaid Records Quran After 44 Years as Imam at Masjid al-Haram Sheikh Saleh bin Humaid has begun recording the Qur'an in a studio after 44 years as imam of Masjid al-Haram (Grand Mosque), with Sheikh Al-Sudais present. Sheikh Saleh Humaid Records Quran After 44 Years as Imam at Masjid al-Haram Mohammad bin Abdullah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/sheikh-sudais-listening-to-Saleh-Humaid-quran-recording.webp",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban",
-        "Haji dan Umrah",
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T11:01:34+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/sheikh-saleh-humaid-records-quran-after-44-years"
-    },
-    {
-      "id": "32bd8ada8f5caef1",
-      "title": "Dua Warga Saudi Ditangkap di Jazan karena Angkut Pelanggar Imigrasi",
-      "description": "Patroli Keamanan di Al-Aridah, Jazan, menangkap dua warga Saudi yang mengangkut tiga pelanggar aturan perbatasan dalam satu kendaraan.",
-      "originalTitle": "Dua Warga Saudi Ditangkap di Jazan karena Angkut Pelanggar Imigrasi",
-      "originalDescription": "Patroli Keamanan di Al-Aridah, Jazan, menangkap dua warga Saudi yang mengangkut tiga pelanggar aturan perbatasan dalam satu kendaraan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796900276739-UWvEBd_h.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T10:58:46+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/osvf54eyj"
-    },
-    {
-      "id": "3f985b65c49d1c66",
-      "title": "Algeria Raih Juara Pertama di Kompetisi Al-Qur'an ke-33 Mesir",
-      "description": "Islamic Information Algeria Menang Tempat Pertama di Kompetisi Quran ke‑33 Mesir. Al‑Hussein Bouchiba dari Aljazair meraih tempat pertama dan EGP 1 juta di kategori utama Kompetisi Quran Internasional Suci ke‑33 Mesir. Aljazair Menang Tempat Pertama di Kompetisi Quran ke‑33 Mesir Maisah.",
-      "originalTitle": "Algeria Wins First Place at Egypt’s 33rd Quran Competition",
-      "originalDescription": "The Islamic Information Algeria Wins First Place at Egypt’s 33rd Quran Competition Al-Hussein Bouchiba of Algeria took first place and EGP 1 million in the main category of Egypt's 33rd International Holy Quran Competition. Algeria Wins First Place at Egypt’s 33rd Quran Competition Maisah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2021/06/TII-LOGO-2021.jpg",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T10:50:04+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/algeria-wins-first-place-at-egypts-33rd-quran-competition"
-    },
-    {
-      "id": "f72f3fda5d775da0",
-      "title": "Hujan Deras dan Banjir Bandang Rendam Ratusan Tenda Pengungsi Palestina di Khan Younis",
-      "description": "Banjir merendam tenda pengungsi di Khan Younis setelah hujan deras dan pipa air jebol. Sumber lokal menyebut lebih dari 120.000 tenda terdampak.",
-      "originalTitle": "Hujan Deras dan Banjir Bandang Rendam Ratusan Tenda Pengungsi Palestina di Khan Younis",
-      "originalDescription": "Banjir merendam tenda pengungsi di Khan Younis setelah hujan deras dan pipa air jebol. Sumber lokal menyebut lebih dari 120.000 tenda terdampak.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/banjir-gaza-palestina-wafa_1796898876.webp",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T10:30:01+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/hujan-deras-dan-banjir-bandang-rendam-ratusan-tenda-pengungsi-palestina-di-khan-younis-DtyOU"
-    },
-    {
-      "id": "df1802f5e1be39aa",
-      "title": "Jenazah-jenazah yang diberikan kepada buaya oleh geng narkoba Ekuador, kata para pejabat",
-      "description": "Pemerintah Ekuador meluncurkan operasi keamanan jangka panjang melawan geng-geng setelah angka pembunuhan melonjak tajam.",
-      "originalTitle": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "originalDescription": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T10:18:59+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "969d1a57f5b63fa6",
-      "title": "Dua anak di antara empat orang tewas saat badai menghantam bangunan-bangunan di Gaza yang sebelumnya menjadi sasaran serangan Israel",
-      "description": "Dua anak di antara empat orang tewas saat badai menghantam bangunan-bangunan di Gaza yang telah dihantam Israel\n\nDiajukan oleh Mera Aladam pada Kamis, 12/10/2026 - 08:15\n\nHujan lebat dan angin kencang meruntuhkan tempat penampungan yang sudah melemah, sementara warga Palestina yang mengungsi menghadapi kondisi yang semakin memburuk\n\nWarga Palestina mencari orang-orang yang hilang di antara puing-puing di Kota Gaza, 10 Desember 2026 (Mahmoud Issa/Reuters)\n\nDua anak Palestina termasuk di antara empat orang yang tewas pada hari Kamis ketika struktur-struktur runtuh menimpa keluarga-keluarga yang mengungsi di seluruh Jalur Gaza di tengah hujan lebat dan angin kencang, menurut para penyelamat.\n\nSebuah dinding runtuh menimpa tenda yang menaungi orang-orang yang mengungsi di lingkungan Rimal, sebelah barat Kota Gaza, menewaskan Uday Mohammad al-Deeb yang berusia 14 tahun.\n\nSementara itu, langit-langit sebuah apartemen di gedung yang sebelumnya dihantam Israel runtuh menimpa keluarga-keluarga, menewaskan tiga orang, termasuk seorang wanita lanjut usia.\n\nSetidaknya 40 orang berhasil dievakuasi dari bawah struktur yang runtuh tersebut, menurut Pertahanan Sipil Palestina, lembaga pencarian dan penyelamatan.\n\nKeluarga-keluarga lain yang berlindung di gedung tersebut dievakuasi.\n\nLembaga tersebut memperingatkan bahwa 10 bangunan di area sekitarnya berisiko runtuh.\n\nPertahanan Sipil mengatakan telah menerima ratusan panggilan darurat di seluruh Jalur Gaza, karena bangunan dan struktur yang sudah rusak akibat lebih dari tiga tahun pengeboman Israel menjadi semakin rentan terhadap banjir, angin kencang, dan hujan lebat.\n\nRafah, Khan Younis, dan Kota Gaza, serta area-area di bagian utara dan tengah enklave tersebut, termasuk di antara wilayah yang paling parah terdampak badai, kata juru bicara Pertahanan Sipil.\n\nLebih dari 2.000 bangunan di seluruh Jalur Gaza berisiko runtuh.\n\nDirektur Pertahanan Sipil memperingatkan bahwa kemampuan lembaga tersebut untuk merespons panggilan darurat",
-      "originalTitle": "Two children among four killed as storms batter Gaza buildings hit by Israel",
-      "originalDescription": "Two children among four killed as storms batter Gaza buildings hit by Israel Submitted by Mera Aladam on Thu, 12/10/2026 - 08:15 Heavy rain and strong winds collapse already weakened shelters, as displaced Palestinians face worsening conditions Palestinians search for missing people in the rubble in Gaza City, 10 December 2026 (Mahmoud Issa/Reuters) Off Two Palestinian children were among four people killed on Thursday when structures collapsed on displaced families across the Gaza Strip amid heavy rainfall and strong winds, according to rescuers. A wall collapsed onto a tent sheltering displaced people in the Rimal neighbourhood, west of Gaza City, killing 14-year-old Uday Mohammad al-Deeb. Meanwhile, the ceiling of an apartment in a building previously struck by Israel collapsed onto families, killing three people, including an elderly woman. At least 40 people were recovered from beneath the collapsed structure, according to the Palestinian Civil Defence, the search and rescue agency. Other families sheltering in the building were evacuated. The agency warned that 10 buildings in the surrounding area were at risk of collapse. The Civil Defence said it had received hundreds of distress calls across the Strip as buildings and structures already damaged by more than three years of Israeli bombardment became increasingly vulnerable to flooding, strong winds and heavy rain. Rafah, Khan Younis and Gaza City, as well as areas in the northern and central parts of the enclave, were among the worst affected by the storms, a Civil Defence spokesperson said. More than 2,000 buildings across the Gaza Strip are at risk of collapse. The Civil Defence director warned that the agency's ability to respond to emergency calls was severely hampered by a critical shortage of rescue equipment amid the Israeli siege, as well as the harsh weather. The Winter Emergency Committee in the Gaza Strip said approximately 50,000 families and more than 36,000 tents had been affected by storms in ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinians-search-missing-rubble-winter-storms-gaza-10-december-2026-reuters.jpg.jpg?itok=hO5rwUOh",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T10:09:27+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/palestinian-child-elderly-woman-killed-collapsing-structures-gaza-city"
-    },
-    {
-      "id": "89c6f4f05774ddcc",
-      "title": "Eksklusif: Negara-negara anggota ICC menggagalkan upaya 'penyesuaian' oleh sekutu AS dalam sidang tahunan",
-      "description": "Ekslusif: ICC menyatakan menggagalkan 'peredaan' didorong oleh sekutu AS pada perakitan tahunan Dibatalkan oleh Sondos Asem di Wed, 12 / 09 / 2026 - 12: 14 Anggota negara bagian yang didukung oleh keamanan yang lebih kuat untuk pengadilan kejahatan perang sebagai alat pelontar sanksi Washington, Majelis Partai Amerika Serikat menyimpulkan sesi ini di The Hague World Forum pada 7 Desember 2026 (ICC gallery / Flirr) Off Media State of the International Crime Court (ICC) telah secara bulat menyetujui menyetujui sebuah resolusi yang mendorong kembali terhadap tekanan yang dibawa oleh pemerintahan Trump yang bertujuan untuk membatasi kemampuan pengadilan untuk menuntut warga Israel dan AS. Sesi ini adalah yang pertama sejak Washington sanksi pengadilan pada 9 Oktober, menambahkan untuk mengukur sudah menargetkan hakim individu, jaksa dan presiden. AS menawarkan periode rahmat enam bulan untuk negara anggota untuk mengambil tindakan untuk mencegah sanksi, yang berpotensi melumpuhkan untuk pekerjaan pengadilan, sebelum mereka berlaku pada 7 April. Pada hari Senin, Majelis Partai Amerika (ASP), badan pengawas dan pengawas pengadilan, diadopsi oleh persetujuan resolusi yang menekankan kebutuhan mendesak untuk perlindungan pengadilan daripada mengakui setiap dasar kepada minoritas negara anggota yang telah mendesak pengadilan untuk terlibat dengan tuntutan AS. draft pertama dari resolusi berpusat pada dialog dengan keadaan bukan anggota. Selama seminggu, beberapa delegasi didorong untuk bahasa yang lebih tegas yang menekankan dialog sebagai sarana untuk melindungi pengadilan dan membuatnya lebih tabah dalam menghadapi sanksi dan ancaman dari negara bagian non-anggota seperti AS dan Rusia. Bahasa terakhir kurang dari apa yang delegasi telah mencari, tapi jauh lebih kuat daripada draf awal, beberapa sumber akrab dengan negosiasi, termasuk peserta, mengatakan MEE. Para pejabat Sanctioned berbicara kepada MEE awal bulan ini dikritik proposal ditujukan untuk mengajukan permohonan ",
-      "originalTitle": "Exclusive: ICC states thwart ‘appeasement’ push by US allies at annual assembly",
-      "originalDescription": "Exclusive: ICC states thwart ‘appeasement’ push by US allies at annual assembly Submitted by Sondos Asem on Wed, 12/09/2026 - 12:14 Member states instead backed stronger safeguards for the war crimes court as Washington’s sanctions loom The Assembly of States Parties concludes its session in The Hague World Forum on 7 December 2026 (ICC gallery/Flikr) Off Member states of the International Criminal Court (ICC) have unanimously approved a resolution that pushes back against pressure brought by the Trump administration which aimed to limit the court’s ability to prosecute Israeli and US nationals. The session was the first since Washington sanctioned the court on 9 October, adding to measures already targeting individual judges, prosecutors and its president. The US offered a grace period of six months for member states to take action to avert the sanctions, which are potentially crippling for the court’s work, before they take effect on 7 April. On Monday, the Assembly of States Parties (ASP), the court’s governing and oversight body, adopted by consensus a resolution that emphasised the urgent need for the court’s protection rather than conceding any ground to a minority of member states who had urged the court to engage with US demands. The first draft of the resolution centred on dialogue with non-member states. Over the week, some delegations pushed for more assertive language which emphasised dialogue as a means to protect the court and make it more resilient in the face of sanctions and threats from non-member states like the US and Russia. The final language fell short of what those delegations had sought, but was considerably stronger than early drafts, several sources familiar with the negotiations, including participants, told MEE. Sanctioned officials speaking to MEE earlier this month criticised proposals aimed at appeasing the US. “Dialogue must be among equals,” ICC Judge Luz Ibanez Carranza, sanctioned by the US for authorising the ICC’s Afghanistan wa",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/asp-final-session-7-dec-2026-flikr-icc.jpg.jpg?itok=FhFHDUZJ",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T10:07:28+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/exclusive-icc-states-thwart-appeasement-push-us-allies-assembly-states-parties"
-    },
-    {
-      "id": "97874bf7aea92c96",
-      "title": "Eksekusi Hukuman Mati terhadap Warga Benin di Mekkah karena Selundupkan Kokain",
-      "description": "Kementerian Dalam Negeri Arab Saudi mengeksekusi hukuman mati terhadap seorang warga Benin di Mekkah setelah terbukti menyelundupkan kokain ke Kerajaan.",
-      "originalTitle": "Eksekusi Hukuman Mati terhadap Warga Benin di Mekkah karena Selundupkan Kokain",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi hukuman mati terhadap seorang warga Benin di Mekkah setelah terbukti menyelundupkan kokain ke Kerajaan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796896105045-xRZsaUI9.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T10:06:43+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/cx5bnrum7"
-    },
-    {
-      "id": "3c87723939f84552",
-      "title": "Waspadai Penipuan Berkedok Haji Gratis",
-      "description": "Menhaj mengingatkan masyarakat mewaspadai penipuan haji gratis di media sosial dan mengungkap 250 calon jamaah umrah di Cirebon gagal berangkat.",
-      "originalTitle": "Waspadai Penipuan Berkedok Haji Gratis",
-      "originalDescription": "Menhaj mengingatkan masyarakat mewaspadai penipuan haji gratis di media sosial dan mengungkap 250 calon jamaah umrah di Cirebon gagal berangkat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002800079_1796891164.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T10:00:51+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/waspadai-penipuan-berkedok-haji-gratis-8puBv"
     }
   ]
 }
