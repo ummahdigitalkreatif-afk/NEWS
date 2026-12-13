@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-13T13:46:33.800483+00:00",
+  "lastUpdated": "2026-12-13T15:27:15.329721+00:00",
   "total": 500,
-  "newArticles": 246,
+  "newArticles": 256,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 20,
+      "filteredFootball": 4,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 4,
+      "accepted": 8,
+      "filtered": 42,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 8,
+      "accepted": 26,
+      "filtered": 24,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 4,
+      "filtered": 6,
+      "filteredFootball": 1,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7a96663d6120>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,316 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 320,
+    "translatedArticles": 321,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6238
+    "cacheEntries": 6303
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f9de743647628e51",
+      "title": "Getting to Know the Types of Bicycle Brakes, from Rim Brakes to Disc Brakes",
+      "description": "The brake is one of the most important components of a bicycle because it functions to regulate speed while also helping ...",
+      "originalTitle": "Mengenal jenis-jenis rem sepeda, dari rim brake hingga disc brake",
+      "originalDescription": "Rem merupakan salah satu komponen paling penting pada sepeda karena berfungsi mengatur kecepatan sekaligus membantu ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2021/04/03/Kemenperin-Tingkatkan-Pasar-Sepeda-Lokal-030421-ol-1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:53:35+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918675/mengenal-jenis-jenis-rem-sepeda-dari-rim-brake-hingga-disc-brake"
+    },
+    {
+      "id": "a850924b828492d7",
+      "title": "Here are the differences between aluminum, carbon, and steel frames on bicycles",
+      "description": "The frame is one of the main components that determine the character of a bicycle. In addition to serving as the ...",
+      "originalTitle": "Ini bedanya frame aluminium, carbon, dan steel pada sepeda",
+      "originalDescription": "Frame atau rangka merupakan salah satu komponen utama yang menentukan karakter sebuah sepeda. Selain menjadi tempat ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2022/04/01/IMG-20220330-WA0000.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:46:04+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918663/ini-bedanya-frame-aluminium-carbon-dan-steel-pada-sepeda"
+    },
+    {
+      "id": "be7b9c3fbd93fdc8",
+      "title": "The Ministry of Foreign Affairs confirms that 40 Indonesian citizens were victims of a massive factory explosion in Serbia.",
+      "description": "The Indonesian Ministry of Foreign Affairs (Kemlu) confirmed that approximately 40 Indonesian citizens (WNI) were victims of the explosion ...",
+      "originalTitle": "Kemlu benarkan 40 WNI jadi korban ledakan dahsyat pabrik di Serbia",
+      "originalDescription": "Kementerian Luar Negeri (Kemlu) RI memastikan ada sekitar 40 warga negara Indonesia (WNI) yang menjadi korban ledakan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/thumbs_b_c_793156cb6719d174dab336e6532d9967.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:45:28+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918659/kemlu-benarkan-40-wni-jadi-korban-ledakan-dahsyat-pabrik-di-serbia"
+    },
+    {
+      "id": "298a903f7b163154",
+      "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+      "description": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
+      "originalTitle": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+      "originalDescription": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797172783.jpg?resize=1626%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T14:41:10+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security"
+    },
+    {
+      "id": "3e842b399126a1f7",
+      "title": "AlUla Habitat Restoration bolsters Saudi Arabia’s drive to protect Arabian oryx",
+      "description": "ALULA — The Royal Commission for AlUla, in partnership with the National Center for Wildlife (NCW), is spearheading an ambitious drive to revive natural habitats, restore ecological balance and reintroduce native wildlife. These concerted efforts are strengthening Saudi Arabia’s wildlife conservation initiatives and advancing the protection and preservation of the Arabian oryx. **media[2808860]** Sharaan National Park has reported positive signs of successful reintroduction and breeding of the species in its natural habitat, demonstrating the effectiveness of ecosystem restoration and vegetation development programs. These achievements align with the International Union for Conservation of Nature (IUCN) reclassifying the Arabian oryx on its Red List from \"Endangered\" to \"Near Threatened,\" marking an improvement of four conservation status categories since the species' extinction in the wild in 1972. **media[2808862]** Sharaan National Park has seen the release of 1,449 wild animals, with Arabian oryx accounting for 340, or about 23.5 percent. The oryx population in AlUla's reserves has now surpassed 400, up from none in 2019, and there are encouraging indications of natural reproduction. These results stem from the collaboration between the Royal Commission for AlUla and NCW, which included the transfer of 94 Arabian oryx to the commission. Habitat restoration efforts have also involved planting around 640,000 native trees and shrubs across AlUla, including 540,000 seedlings of 60 species in the park, with a survival rate exceeding 90 percent. Furthermore, approximately 5,100 hectares of natural rangelands have been rehabilitated. **media[2808859]** These initiatives are part of the commission’s strategy to preserve natural heritage, restore ecological balance, and promote biodiversity, supporting the Saudi Green Initiative and Saudi Vision 2030.",
+      "originalTitle": "AlUla Habitat Restoration bolsters Saudi Arabia’s drive to protect Arabian oryx",
+      "originalDescription": "ALULA — The Royal Commission for AlUla, in partnership with the National Center for Wildlife (NCW), is spearheading an ambitious drive to revive natural habitats, restore ecological balance and reintroduce native wildlife. These concerted efforts are strengthening Saudi Arabia’s wildlife conservation initiatives and advancing the protection and preservation of the Arabian oryx. **media[2808860]** Sharaan National Park has reported positive signs of successful reintroduction and breeding of the species in its natural habitat, demonstrating the effectiveness of ecosystem restoration and vegetation development programs. These achievements align with the International Union for Conservation of Nature (IUCN) reclassifying the Arabian oryx on its Red List from \"Endangered\" to \"Near Threatened,\" marking an improvement of four conservation status categories since the species' extinction in the wild in 1972. **media[2808862]** Sharaan National Park has seen the release of 1,449 wild animals, with Arabian oryx accounting for 340, or about 23.5 percent. The oryx population in AlUla's reserves has now surpassed 400, up from none in 2019, and there are encouraging indications of natural reproduction. These results stem from the collaboration between the Royal Commission for AlUla and NCW, which included the transfer of 94 Arabian oryx to the commission. Habitat restoration efforts have also involved planting around 640,000 native trees and shrubs across AlUla, including 540,000 seedlings of 60 species in the park, with a survival rate exceeding 90 percent. Furthermore, approximately 5,100 hectares of natural rangelands have been rehabilitated. **media[2808859]** These initiatives are part of the commission’s strategy to preserve natural heritage, restore ecological balance, and promote biodiversity, supporting the Saudi Green Initiative and Saudi Vision 2030.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808861.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:31:51+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666927/saudi-arabia/alula-habitat-restoration-bolsters-saudi-arabias-drive-to-protect-arabian-oryx"
+    },
+    {
+      "id": "f3b06d91246fefe9",
+      "title": "Want to get married but afraid of commitment? Here are 8 reasons why",
+      "description": "Marriage is one of the major decisions in a person's life. For some people, building a household ...",
+      "originalTitle": "Ingin menikah tetapi takut berkomitmen? Ini 8 penyebabnya",
+      "originalDescription": "Menikah merupakan salah satu keputusan besar dalam kehidupan seseorang. Bagi sebagian orang, membangun rumah tangga ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/04/02/Pernikahan-Dude-Alyssa-220314-adm-2.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:29:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918639/ingin-menikah-tetapi-takut-berkomitmen-ini-8-penyebabnya"
+    },
+    {
+      "id": "b52484fa202a4e45",
+      "title": "Bicycle frame size based on height: here is the guide",
+      "description": "Choosing a bicycle is not sufficient by considering only the design, price, or the type of components used. One of the things ...",
+      "originalTitle": "Ukuran frame sepeda berdasarkan tinggi badan, ini panduannya",
+      "originalDescription": "Memilih sepeda tidak cukup hanya mempertimbangkan desain, harga, atau jenis komponen yang digunakan. Salah satu hal ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2020/09/13/antarafoto-generasi-terbaru-patrol-130920-adm-4.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:19:39+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918627/ukuran-frame-sepeda-berdasarkan-tinggi-badan-ini-panduannya"
+    },
+    {
+      "id": "3ce49200e6a60946",
+      "title": "Saudi Stock Index Closed Down at 10,110.56 Points, with Transactions Worth IDR 1.6 Trillion",
+      "description": "The main index of the Saudi Stock Exchange closed down 35.37 points, while the parallel market index rose 18.87 points, according to a daily economic report.",
+      "originalTitle": "Indeks Saham Saudi Ditutup Turun ke 10.110,56 Poin, Transaksi Rp1,6 Triliun",
+      "originalDescription": "Indeks utama Bursa Saham Arab Saudi ditutup melemah 35,37 poin, sementara indeks pasar paralel naik 18,87 poin, menurut laporan ekonomi harian.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797171318512-Y2Ylf73w.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:15:37+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/01db5d2ar"
+    },
+    {
+      "id": "4a8a02ed8f5d006c",
+      "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
+      "description": "Within hours of Friday's shooting, attacker's video was seen millions of times on Elon Musk's X platform.",
+      "originalTitle": "How X amplified Milwaukee mosque shooter’s video, manifesto",
+      "originalDescription": "Within hours of Friday's shooting, attacker's video was seen millions of times on Elon Musk's X platform.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ce18b732d-1797054859.jpg?resize=1920%2C1440",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T14:10:35+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto"
+    },
+    {
+      "id": "18dd357a48717920",
+      "title": "On the Instruction of the Minister of Home Affairs, 1,649 Saudi Civil Defense Personnel Promoted",
+      "description": "A total of 1,649 Saudi Civil Defense personnel received promotions by the directive of the Minister of Interior, Prince Abdulaziz bin Saud bin Naif.",
+      "originalTitle": "Atas Arahan Menteri Dalam Negeri, 1.649 Anggota Pertahanan Sipil Arab Saudi Naik Pangkat",
+      "originalDescription": "Sebanyak 1.649 anggota Pertahanan Sipil Arab Saudi mendapat kenaikan pangkat atas arahan Menteri Dalam Negeri, Pangeran Abdulaziz bin Saud bin Naif.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797169298113-4JaVUUGk.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T14:10:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/f1zxtzthj"
+    },
+    {
+      "id": "7e9619e0f2404f77",
+      "title": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift",
+      "description": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift Submitted by MEE staff on Sun, 12/13/2026 - 09:25 Middle East Eye had earlier reported that Emmanuel Macron overruled foreign minister to change France’s position French President Emmanuel Macron reviews troops during an operational briefing on efforts to combat drug trafficking in Fort-de-France, Martinique, 11 December 2026 (Ludovic Marin/AFP) Off French President Emmanuel Macron has held a private meeting with the United Arab Emirates ’ candidate for United Nations secretary-general, Lana Nusseibeh, in a move that has exposed divisions within the French government over her controversial bid for the top diplomatic post. The meeting took place at the Elysee Palace in Paris late last week and was not on Macron’s public schedule, according to an investigation by French newspaper Le Monde. The French presidency did not confirm Nusseibeh's visit until after the paper had published the French version of its report, but did not deny it either. The disclosure comes after France dropped its opposition to Nusseibeh during a United Nations Security Council straw poll on 30 November, switching to “no opinion” after previously voting against her candidacy. Middle East Eye reported on 5 December that Macron overruled the foreign ministry's opposition to the change in position. The Le Monde report adds detail to the internal disagreement, saying the French mission to the UN was caught by surprise by the Elysee’s instruction for the November vote. The Le Monde report said French diplomats were concerned that Macron’s approach risked undermining France’s credibility with other countries, especially Latin American states, at a time when the next UN secretary-general is expected to come from the region under an informal principle of geographical rotation. Exclusive: Macron overruled French foreign ministry to drop objection to Lana Nusseibeh Read More » The French foreign ministry has also",
+      "originalTitle": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift",
+      "originalDescription": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift Submitted by MEE staff on Sun, 12/13/2026 - 09:25 Middle East Eye had earlier reported that Emmanuel Macron overruled foreign minister to change France’s position French President Emmanuel Macron reviews troops during an operational briefing on efforts to combat drug trafficking in Fort-de-France, Martinique, 11 December 2026 (Ludovic Marin/AFP) Off French President Emmanuel Macron has held a private meeting with the United Arab Emirates ’ candidate for United Nations secretary-general, Lana Nusseibeh, in a move that has exposed divisions within the French government over her controversial bid for the top diplomatic post. The meeting took place at the Elysee Palace in Paris late last week and was not on Macron’s public schedule, according to an investigation by French newspaper Le Monde. The French presidency did not confirm Nusseibeh's visit until after the paper had published the French version of its report, but did not deny it either. The disclosure comes after France dropped its opposition to Nusseibeh during a United Nations Security Council straw poll on 30 November, switching to “no opinion” after previously voting against her candidacy. Middle East Eye reported on 5 December that Macron overruled the foreign ministry's opposition to the change in position. The Le Monde report adds detail to the internal disagreement, saying the French mission to the UN was caught by surprise by the Elysee’s instruction for the November vote. The Le Monde report said French diplomats were concerned that Macron’s approach risked undermining France’s credibility with other countries, especially Latin American states, at a time when the next UN secretary-general is expected to come from the region under an informal principle of geographical rotation. Exclusive: Macron overruled French foreign ministry to drop objection to Lana Nusseibeh Read More » The French foreign ministry has also",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/French%20President%20Emmanuel%20Macron%20reviews%20troops%20during%20an%20operational%20briefing%20on%20efforts%20to%20combat%20drug%20trafficking%20in%20Fort-de-France%2C%20Martinique%2C%2011%20December%202026%20%28Ludovic%20Marin%20AFP%29.jpg.jpg?itok=dLFTNwuT",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T14:08:42+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/macron-secretly-met-uaes-lana-nusseibeh-frances-support-un-bid-sparks-diplomatic-rift"
+    },
+    {
+      "id": "2674b0301a39f99d",
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+      "description": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+      "originalTitle": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+      "originalDescription": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e78563e8f-1797158998.jpg?resize=1920%2C1440",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T13:54:56+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
+    },
     {
       "id": "8946b32de300fdf5",
       "title": "Huawei Unveils Eight New Products at Global Launch Event, Delivering a More Innovative Smart Experience",
@@ -365,9 +665,9 @@
     {
       "id": "67cfb040d681a74c",
       "title": "Explanation by the Zakat and Customs Authorities Regarding Personal Import Regulations",
-      "description": "Saudi Arabia’s Zakat and Customs Authority emphasized that personal imports from abroad must be in reasonable quantities for personal use, not for commercial purposes.",
+      "description": "The Saudi Arabia Zakat and Customs Authority clarified the rules for importing personal goods from abroad, emphasizing that the quantity must be for personal use and not for commercial purposes.",
       "originalTitle": "Penjelasan Otoritas Zakat dan Bea Cukai soal Aturan Impor Pribadi",
-      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan impor pribadi dari luar negeri harus dalam jumlah wajar untuk keperluan pribadi, bukan komersial.",
+      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menjelaskan aturan impor barang pribadi dari luar negeri, menegaskan bahwa jumlahnya harus bersifat pribadi, bukan untuk tujuan komersial.",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "id",
@@ -12528,307 +12828,6 @@
       "region": "",
       "publishedAt": "2026-12-10T17:20:26+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/wdtwyjjnp"
-    },
-    {
-      "id": "922bf4c9dd42094a",
-      "title": "Saudi Arabia Provides $150 Million Fuel Grant for Electricity Operations in Yemen",
-      "description": "Saudi Arabia signed a grant agreement worth 150 million dollars to support the operation of power plants in Yemen through the Saudi Program for Development and Reconstruction of Yemen.",
-      "originalTitle": "Arab Saudi Berikan Hibah BBM Senilai 150 Juta Dolar untuk Operasi Listrik di Yaman",
-      "originalDescription": "Arab Saudi menandatangani perjanjian hibah senilai 150 juta dolar untuk mendukung pengoperasian pembangkit listrik di Yaman melalui Program Saudi untuk Pembangunan dan Rekonstruksi Yaman.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796922101808-TyWcQSuq.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T17:02:45+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/2mtthxemr"
-    },
-    {
-      "id": "d1dda0b39c535a94",
-      "title": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize?",
-      "description": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize? Submitted by Sondos Asem on Thu, 12/10/2026 - 15:13 From apartheid to the UN inquiry that found Israel guilty of genocide in Gaza, the 85-year-old jurist has spent six decades pursuing accountability for the gravest crimes Judge Navi Pillay at the 2026 Nobel Peace Prize ceremony in Oslo, Norway, on 10 December 2026. (Reuters/Leonhard Foeger) Off When Navi Pillay wanted to study law in apartheid South Africa, her family could not afford it. So her schoolteachers went door to door through Clairwood, a poor suburb of Durban, asking neighbours to chip in. \"The poor community of Clairwood, a suburb outside Durban, raised funds to send me to university,\" Pillay told Middle East Eye in October 2025. \"My teachers told them, 'We have a young girl who has the potential to do something in life.'\" On Thursday, Pillay, now 85, received the 2026 Nobel Peace Prize in Oslo for \"her efforts to promote peace and international law\". Pillay is a woman of many legal firsts. She sat on the bench that delivered the first genocide conviction by an international court, chaired the first UN-mandated inquiry to establish that Israel was committing genocide in Gaza, and most recently was among the majority of judges at the International Court of Justice (ICJ) who for the first time found a state, Myanmar , responsible for genocide. Born in Durban in 1941, Pillay is the granddaughter of indentured labourers brought to South Africa from India by the British to work the sugar cane fields. Her father was a bus driver and her mother a homemaker. \"We did not have much, but we had values,\" she said. Pillay enrolled at the University of Natal in 1959, where students of colour were taught in separate classes from white students. She later entered the university's segregated law school under an exception. \"I grew up in a country where simply because of the colour of my skin I was treated as a lesser human being,\" she said in her",
-      "originalTitle": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize?",
-      "originalDescription": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize? Submitted by Sondos Asem on Thu, 12/10/2026 - 15:13 From apartheid to the UN inquiry that found Israel guilty of genocide in Gaza, the 85-year-old jurist has spent six decades pursuing accountability for the gravest crimes Judge Navi Pillay at the 2026 Nobel Peace Prize ceremony in Oslo, Norway, on 10 December 2026. (Reuters/Leonhard Foeger) Off When Navi Pillay wanted to study law in apartheid South Africa, her family could not afford it. So her schoolteachers went door to door through Clairwood, a poor suburb of Durban, asking neighbours to chip in. \"The poor community of Clairwood, a suburb outside Durban, raised funds to send me to university,\" Pillay told Middle East Eye in October 2025. \"My teachers told them, 'We have a young girl who has the potential to do something in life.'\" On Thursday, Pillay, now 85, received the 2026 Nobel Peace Prize in Oslo for \"her efforts to promote peace and international law\". Pillay is a woman of many legal firsts. She sat on the bench that delivered the first genocide conviction by an international court, chaired the first UN-mandated inquiry to establish that Israel was committing genocide in Gaza, and most recently was among the majority of judges at the International Court of Justice (ICJ) who for the first time found a state, Myanmar , responsible for genocide. Born in Durban in 1941, Pillay is the granddaughter of indentured labourers brought to South Africa from India by the British to work the sugar cane fields. Her father was a bus driver and her mother a homemaker. \"We did not have much, but we had values,\" she said. Pillay enrolled at the University of Natal in 1959, where students of colour were taught in separate classes from white students. She later entered the university's segregated law school under an exception. \"I grew up in a country where simply because of the colour of my skin I was treated as a lesser human being,\" she said in her ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/navi-pillay-nobel-prize-winner-10-dec-2026.jpg.jpg?itok=7fBJdtqU",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T16:57:35+00:00",
-      "originalUrl": "https://www.middleeasteye.net/profile/who-navi-pillay-south-african-judge-awarded-nobel-peace-prize"
-    },
-    {
-      "id": "5b6890dadd32e4e0",
-      "title": "New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority",
-      "description": "New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority Submitted by Heba Nasser on Thu, 12/10/2026 - 16:04 Eisenkot's coalition maintains Israel's 'total military supremacy and freedom of action' over Palestinians Gadi Eisenkot (C) is greeted by lawmakers after his speech at the Israeli parliament (Knesset) in Jerusalem 10 December 2026 (AFP) Off Israel ’s incoming government, led by former army chief Gadi Eisenkot, has outlined a political and security agenda in a coalition agreement that offers little fundamental change for Palestinians . The agreement, published on Wednesday, places the destruction of Hamas, the consolidation of Israeli settlements, the containment of Iran and its regional allies, and the preservation of Israel’s Jewish majority at the centre of its programme. While Eisenkot has previously vowed to dismantle unauthorised settler outposts, the coalition does not have plans to freeze settlement construction or evacuate existing settlements. Instead, its policy guidelines commit to strengthening settlements and expanding Israel’s presence and military dominance throughout the occupied territory. \"The State of Israel regards settlement as a fundamental Zionist value,\" the agreement says, adding that it will work to \"establish settlements on a firm footing\". Around 3,464,000 Palestinians live in the West Bank, according to the Palestinian Central Bureau of Statistics , alongside more than 500,000 Israelis living in settlements that are illegal under international law. On the administrative front, the incoming government pledges to return civilian affairs in the West Bank to the military, reversing a system introduced by far-right Finance Minister Bezalel Smotrich, himself a settler, who established a settler-led administration overseeing matters such as land use and planning. It also promises to combat what it describes as \"nationalist crime\" in the West Bank, referring to settler violence against Palestinians that h",
-      "originalTitle": "New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority",
-      "originalDescription": "New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority Submitted by Heba Nasser on Thu, 12/10/2026 - 16:04 Eisenkot's coalition maintains Israel's 'total military supremacy and freedom of action' over Palestinians Gadi Eisenkot (C) is greeted by lawmakers after his speech at the Israeli parliament (Knesset) in Jerusalem 10 December 2026 (AFP) Off Israel ’s incoming government, led by former army chief Gadi Eisenkot, has outlined a political and security agenda in a coalition agreement that offers little fundamental change for Palestinians . The agreement, published on Wednesday, places the destruction of Hamas, the consolidation of Israeli settlements, the containment of Iran and its regional allies, and the preservation of Israel’s Jewish majority at the centre of its programme. While Eisenkot has previously vowed to dismantle unauthorised settler outposts, the coalition does not have plans to freeze settlement construction or evacuate existing settlements. Instead, its policy guidelines commit to strengthening settlements and expanding Israel’s presence and military dominance throughout the occupied territory. \"The State of Israel regards settlement as a fundamental Zionist value,\" the agreement says, adding that it will work to \"establish settlements on a firm footing\". Around 3,464,000 Palestinians live in the West Bank, according to the Palestinian Central Bureau of Statistics , alongside more than 500,000 Israelis living in settlements that are illegal under international law. On the administrative front, the incoming government pledges to return civilian affairs in the West Bank to the military, reversing a system introduced by far-right Finance Minister Bezalel Smotrich, himself a settler, who established a settler-led administration overseeing matters such as land use and planning. It also promises to combat what it describes as \"nationalist crime\" in the West Bank, referring to settler violence against Palestinians that h",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/israel-eisenkot-knesset-10-12-2026-afp.jpg.jpg?itok=jIkQN4xM",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T16:56:04+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority"
-    },
-    {
-      "id": "79de6c83f9f8df82",
-      "title": "Coalition Announces Destruction of Houthi Training Camp and Operational Post in Yemen",
-      "description": "The Saudi‑led coalition announced the destruction of the training camp and operational posts of the Houthi militia in Yemen, according to an official statement.",
-      "originalTitle": "Koalisi Umumkan Penghancuran Kamp Pelatihan dan Pos Operasi Houthi di Yaman",
-      "originalDescription": "Koalisi pimpinan Arab Saudi mengumumkan penghancuran kamp pelatihan dan pos operasi milisi Houthi di Yaman, menurut pernyataan resmi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796921445354-jhoUZ8kk.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T16:50:56+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/32weyhem3"
-    },
-    {
-      "id": "08b34696336f7436",
-      "title": "Riyadh Air Announces Cancellations and Rescheduling of Several Flights",
-      "description": "Riyadh Air has announced the cancellation and rescheduling of several flights to a number of destinations in the near term as part of its route network restructuring.",
-      "originalTitle": "Riyadh Air Umumkan Pembatalan dan Penjadwalan Ulang Sejumlah Penerbangan",
-      "originalDescription": "Maskapai Riyadh Air mengumumkan pembatalan dan penjadwalan ulang beberapa penerbangan ke sejumlah tujuan dalam waktu dekat sebagai bagian dari restrukturisasi jaringan rutenya.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796920684393-aPW8bSTd.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T16:38:11+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/tobut0vjf"
-    },
-    {
-      "id": "5a81b80df37f99aa",
-      "title": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile",
-      "description": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile Submitted by Alex MacDonald on Thu, 12/10/2026 - 10:42 One Egyptian dissident, who fled to the UK, tells MEE about the violence inflicted on her family at home Egyptian women protesting the killing of Shaima al-Sabbagh in January 2015 (AFP) Off Egyptian women dissidents living abroad are being subjected to \"gendered\" harassment by the authorities while their relatives are targeted at home, according to a new report. The Berlin-based Law and Democracy Support Foundation (LDSF) has documented at least 100 incidents targeting female dissidents including physical assault, surveillance and tracking, threats, freezing of assets and denial of consular services. Since the 2013 coup that brought him to power, Egyptian President Abdel Fattah el-Sisi has overseen a crackdown that has put tens of thousands of critics and activists in jail and forced many more into exile, including in Europe. The LDSF report, titled Exile Does Not End Violence: Gendered Dimensions of Transnational Repression Against Egyptian Women, details the experiences of 13 Egyptian women and one non-binary person in exile, as well as 11 women inside Egypt who were targeted because of their ties to relatives abroad. One of those documented is Mona el-Shazly, a Sisi critic now based in the UK . Families targeted and disappeared On 19 May, a security force raided her family home in Alexandria, assaulted her elderly mother and arrested her brothers Hassan and Eid el-Shazly, forcibly disappearing them for five days before adding them to a criminal case. Their cousin Saber Mohamed Eid Hassan el-Shazly was also arrested and remains forcibly disappeared. 'Beyond the terror I feel for [my family], I am now living in fear for my own safety and that of my children here in the UK' - Mona el-Shazly, Egyptian dissident Mona also received voice and text messages from accounts bearing the logo of Egypt’s Ministry of Interior containing death th",
-      "originalTitle": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile",
-      "originalDescription": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile Submitted by Alex MacDonald on Thu, 12/10/2026 - 10:42 One Egyptian dissident, who fled to the UK, tells MEE about the violence inflicted on her family at home Egyptian women protesting the killing of Shaima al-Sabbagh in January 2015 (AFP) Off Egyptian women dissidents living abroad are being subjected to \"gendered\" harassment by the authorities while their relatives are targeted at home, according to a new report. The Berlin-based Law and Democracy Support Foundation (LDSF) has documented at least 100 incidents targeting female dissidents including physical assault, surveillance and tracking, threats, freezing of assets and denial of consular services. Since the 2013 coup that brought him to power, Egyptian President Abdel Fattah el-Sisi has overseen a crackdown that has put tens of thousands of critics and activists in jail and forced many more into exile, including in Europe. The LDSF report, titled Exile Does Not End Violence: Gendered Dimensions of Transnational Repression Against Egyptian Women, details the experiences of 13 Egyptian women and one non-binary person in exile, as well as 11 women inside Egypt who were targeted because of their ties to relatives abroad. One of those documented is Mona el-Shazly, a Sisi critic now based in the UK . Families targeted and disappeared On 19 May, a security force raided her family home in Alexandria, assaulted her elderly mother and arrested her brothers Hassan and Eid el-Shazly, forcibly disappearing them for five days before adding them to a criminal case. Their cousin Saber Mohamed Eid Hassan el-Shazly was also arrested and remains forcibly disappeared. 'Beyond the terror I feel for [my family], I am now living in fear for my own safety and that of my children here in the UK' - Mona el-Shazly, Egyptian dissident Mona also received voice and text messages from accounts bearing the logo of Egypt’s Ministry of Interior containing death th",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Egyptian%20women%20AFP.jpg.jpg?itok=d5DuuYvv",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T16:37:41+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/egyptian-women-dissidents-facing-gendered-harassment-exile"
-    },
-    {
-      "id": "043026ea08777d7b",
-      "title": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
-      "description": "On October 29th, 2026, Javits Frimpong, a beautiful, bright-eyed Ghanaian teen aged 15, was gunned down on his way to school – by other teenagers. Thomas Frimpong, his immigrant father, told many news outlets that his son had only been living in the United States for a year, during which Javits had been a victim […] The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org . The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org .",
-      "originalTitle": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
-      "originalDescription": "On October 29th, 2026, Javits Frimpong, a beautiful, bright-eyed Ghanaian teen aged 15, was gunned down on his way to school – by other teenagers. Thomas Frimpong, his immigrant father, told many news outlets that his son had only been living in the United States for a year, during which Javits had been a victim […] The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org . The post Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools appeared first on MuslimMatters.org .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://muslimmatters.org/wp-content/uploads/94_5-3.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "MuslimMatters",
-      "sources": [
-        "MuslimMatters"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T16:32:32+00:00",
-      "originalUrl": "https://muslimmatters.org/2026/12/10/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools"
-    },
-    {
-      "id": "27fdfb4994e5c8c0",
-      "title": "House of Representatives leadership releases AMPG volunteers to assist disaster victims in Aceh",
-      "description": "House of Representatives (DPR RI) Deputy Chairperson Sari Yuliati, in Jakarta on Thursday, saw off the departure of volunteers from the Central Executive Board of the Young Generation of ...",
-      "originalTitle": "Pimpinan DPR lepas relawan AMPG bantu korban bencana di Aceh",
-      "originalDescription": "Wakil Ketua DPR RI Sari Yuliati di Jakarta, Kamis, melepas keberangkatan relawan Pengurus Pusat Angkatan Muda ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/1000685465.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T16:31:19+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913647/pimpinan-dpr-lepas-relawan-ampg-bantu-korban-bencana-di-aceh"
-    },
-    {
-      "id": "902368ad96c80e84",
-      "title": "Saudi FM, Palestinian VP discuss latest developments in phone call",
-      "description": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan held on Thursday a phone call with Palestinian Vice President Hussein Al-Sheikh. During the call, they discussed the latest developments in Palestine as well as efforts to deliver humanitarian and relief aid to those affected.Prince Faisal and Al-Sheikh also reviewed the support for efforts to achieve a just and comprehensive peace that guarantees the legitimate rights of the Palestinian people.",
-      "originalTitle": "Saudi FM, Palestinian VP discuss latest developments in phone call",
-      "originalDescription": "RIYADH — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan held on Thursday a phone call with Palestinian Vice President Hussein Al-Sheikh. During the call, they discussed the latest developments in Palestine as well as efforts to deliver humanitarian and relief aid to those affected.Prince Faisal and Al-Sheikh also reviewed the support for efforts to achieve a just and comprehensive peace that guarantees the legitimate rights of the Palestinian people.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807545.webp",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T16:26:50+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666883/saudi-arabia/saudi-fm-palestinian-vp-discuss-latest-developments-in-phone-call"
-    },
-    {
-      "id": "7085e7b06e3e09e8",
-      "title": "New Moon of Early Rajab 1448 Seen Earlier in Tayma",
-      "description": "The crescent of the month of Rajab 1448 H was observed in the sky of Taylu, Saudi Arabia, only 38 hours after conjunction, according to the Jeddah Astronomy Association.",
-      "originalTitle": "Hilal Awal Rajab 1448 Terlihat Lebih Awal di Tayma",
-      "originalDescription": "Hilal bulan Rajab 1448 H terpantau di langit Tayma, Arab Saudi, hanya 38 jam setelah konjungsi, menurut keterangan Asosiasi Astronomi Jeddah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796919637433-12axqQra.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T16:25:53+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ru33qb4ai"
-    },
-    {
-      "id": "b9d964b6cecded96",
-      "title": "Saudi Arabia Aims to Become an Industrial Hub Supported by Logistics Services",
-      "description": "Supply chain expert Khaled Al-Ghamdi emphasized that Saudi Arabia does not merely want to be a transit route for goods, but also a logistics-based industrial hub.",
-      "originalTitle": "Arab Saudi Incar Jadi Pusat Industri Didukung Layanan Logistik",
-      "originalDescription": "Pakar rantai pasok Khaled Al-Ghamdi menegaskan Arab Saudi tak sekadar ingin jadi jalur transit barang, tapi juga pusat industri berbasis logistik.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796917059944-5ZjfxAEE.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T16:25:21+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bp3mu9a7p"
-    },
-    {
-      "id": "4289ea1cfc82dbcf",
-      "title": "Eisenkot vows to stop Iran from acquiring nuclear capabilities",
-      "description": "Eisenkot vows to stop Iran from acquiring nuclear capabilities Gadi Eisenkot, who is on course to soon become Israel's next prime minister, pledged on Thursday to stop Iran from acquiring nuclear capabilities, and to disarm Hamas in Gaza. \"Within five months, the government will approve a security strategy... We will prevent the Iranian regime from acquiring nuclear capability\" and disarm Hamas, Eisenkot told parliament before a vote of confidence on the government he has proposed.",
-      "originalTitle": "Eisenkot vows to stop Iran from acquiring nuclear capabilities",
-      "originalDescription": "Eisenkot vows to stop Iran from acquiring nuclear capabilities Gadi Eisenkot, who is on course to soon become Israel's next prime minister, pledged on Thursday to stop Iran from acquiring nuclear capabilities, and to disarm Hamas in Gaza. \"Within five months, the government will approve a security strategy... We will prevent the Iranian regime from acquiring nuclear capability\" and disarm Hamas, Eisenkot told parliament before a vote of confidence on the government he has proposed.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Hezbollah%20protests%20Beirut%20Reuters.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T16:21:56+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-vows-stop-iran-acquiring-nuclear-capabilities"
     }
   ]
 }
