@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-13T10:44:31.165439+00:00",
+  "lastUpdated": "2026-12-13T12:18:48.281702+00:00",
   "total": 500,
-  "newArticles": 222,
+  "newArticles": 235,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
-      "filteredFootball": 0,
+      "accepted": 4,
+      "filtered": 21,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 32,
+      "raw": 29,
       "accepted": 4,
-      "filtered": 28,
+      "filtered": 25,
       "filteredFootball": 0,
-      "translated": 32,
+      "translated": 29,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 1,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 15,
+      "filtered": 85,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 18,
+      "raw": 50,
+      "accepted": 19,
       "filtered": 31,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 22,
-      "filtered": 28,
-      "filteredFootball": 12,
+      "accepted": 21,
+      "filtered": 29,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
+      "filtered": 10,
+      "filteredFootball": 3,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7665a815e600>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,192 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 312,
+    "translatedArticles": 320,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6123
+    "cacheEntries": 6202
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "c4e6927222ab710e",
+      "title": "Update on the Victims of the Indonesian Army Helicopter Crash in Ciwidey, Bandung: 6 Soldiers Killed",
+      "description": "A Bell-412EP helicopter belonging to the Indonesian National Armed Forces Air Force Command (Puspenerbad) crashed in Ciwidey, Bandung. Six Indonesian National Armed Forces (TNI) soldiers were reported killed.",
+      "originalTitle": "Update Korban Heli TNI AD Jatuh di Ciwidey Bandung: 6 Prajurit Meninggal",
+      "originalDescription": "Helikopter Bell-412EP milik Puspenerbad jatuh di Ciwidey, Bandung. Enam prajurit TNI dilaporkan meninggal dunia.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/02/57efc5c4-818a-4e25-9935-6dc21a17f9d0_169.jpg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T11:43:22+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796475/update-korban-heli-tni-ad-jatuh-di-ciwidey-bandung-6-prajurit-meninggal"
+    },
+    {
+      "id": "0006bca0a53c9bcc",
+      "title": "The film “Ni'am,” created by a Gontor student, wins 5 awards at Sanffest 2026",
+      "description": "Students of Pondok Modern Darussalam Gontor (PMDG) won five awards at the Santri Film Festival (Sanffest) 2026 ...",
+      "originalTitle": "Film “Ni'am” karya santri Gontor raih 5 penghargaan Sanffest 2026",
+      "originalDescription": "Santri Pondok Modern Darussalam Gontor (PMDG) meraih lima penghargaan dalam Santri Film Festival (Sanffest) 2026 ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/946371.jpg",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T11:39:04+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5918451/film-niam-karya-santri-gontorraih-5-penghargaan-sanffest-2026"
+    },
+    {
+      "id": "3b66e6cc2f7ad86f",
+      "title": "Police Officer in Palembang Shot by Unknown Suspects While Riding Motorcycle with Wife and Child; Perpetrators Being Sought",
+      "description": "A police officer in Palembang was shot after a dispute with two men. The perpetrators have been identified, and an investigation is underway. The victim's family remains traumatized.",
+      "originalTitle": "Polisi di Palembang Ditembak OTK saat Bonceng Istri dan Anak, Pelaku Diburu",
+      "originalDescription": "Seorang polisi di Palembang ditembak setelah cekcok dengan dua pria. Pelaku diketahui dan penyelidikan sedang berlangsung. Keluarga korban masih trauma.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/petugas-melakukan-olah-tkp-polisi-ditembak-empat-kali-oleh-otk-saat-bonceng-anak-dan-istri-1797057159489_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T11:29:52+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796469/polisi-di-palembang-ditembak-otk-saat-bonceng-istri-dan-anak-pelaku-diburu"
+    },
+    {
+      "id": "962de60ca58804e6",
+      "title": "Saudi Arabia’s Immigration Authority advises foreign residents to check travel requirements before leaving the country.",
+      "description": "The Saudi Arabia General Directorate of Immigration has reminded foreign residents to ensure that all travel requirements are met before leaving the country.",
+      "originalTitle": "Imigrasi Arab Saudi imbau warga asing cek syarat perjalanan sebelum keluar negeri",
+      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengingatkan warga asing untuk memastikan seluruh persyaratan perjalanan telah dipenuhi sebelum meninggalkan negara itu.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797159094781-BfDuWkLH.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T11:28:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/v0jw7hju1"
+    },
+    {
+      "id": "7edad006b6c65407",
+      "title": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
+      "description": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government Submitted by Nadav Rapaport on Sun, 12/13/2026 - 10:13 Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government Demonstrators destroy a car while blocking a highway during a right-wing protest against Israel’s new government in Tel Aviv, 12 December 2026 (Ilia Yefimovich/AFP) Off Thousands of Israelis took to the streets of Tel Aviv on Saturday night against the new Israeli government, with right-wing protesters chanting \"death to Arabs\" and demonstrating against the newly elected prime minister, Gadi Eisenkot , while left-wing demonstrators showed their support for the new government. According to the Israeli news website Ynet, a few thousand Israelis answered former prime minister Benjamin Netanyahu's call to gather in central Tel Aviv, just hundreds of metres from the left-wing demonstration, to voice their rejection of the newly elected government because of the backing it received from the Palestinian -led parties. Former national security minister, Itamar Ben Gvir, former education minister, Yoav Kisch, and other far-right Knesset members joined the protesters, while the organisers screened a video message from Netanyahu, who again did not show up for a demonstration he called for, citing security reasons. Netanyahu, who was ousted from power on Thursday after four years, told his supporters that Eisenkot's government \"is the most dangerous government\" in Israeli history. He then repeated the racist trope that Palestinian Knesset members from the Joint List and Ra'am are the ones who actually steer the new government. \"History will record that for the first time, a government was formed without a Jewish majority,\" Netanyahu said, referring to Thursday's confidence vote in the new government, which passed the Knesset with the support of Ra'am and the abstention of the Joint List.",
+      "originalTitle": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
+      "originalDescription": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government Submitted by Nadav Rapaport on Sun, 12/13/2026 - 10:13 Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government Demonstrators destroy a car while blocking a highway during a right-wing protest against Israel’s new government in Tel Aviv, 12 December 2026 (Ilia Yefimovich/AFP) Off Thousands of Israelis took to the streets of Tel Aviv on Saturday night against the new Israeli government, with right-wing protesters chanting \"death to Arabs\" and demonstrating against the newly elected prime minister, Gadi Eisenkot , while left-wing demonstrators showed their support for the new government. According to the Israeli news website Ynet, a few thousand Israelis answered former prime minister Benjamin Netanyahu's call to gather in central Tel Aviv, just hundreds of metres from the left-wing demonstration, to voice their rejection of the newly elected government because of the backing it received from the Palestinian -led parties. Former national security minister, Itamar Ben Gvir, former education minister, Yoav Kisch, and other far-right Knesset members joined the protesters, while the organisers screened a video message from Netanyahu, who again did not show up for a demonstration he called for, citing security reasons. Netanyahu, who was ousted from power on Thursday after four years, told his supporters that Eisenkot's government \"is the most dangerous government\" in Israeli history. He then repeated the racist trope that Palestinian Knesset members from the Joint List and Ra'am are the ones who actually steer the new government. \"History will record that for the first time, a government was formed without a Jewish majority,\" Netanyahu said, referring to Thursday's confidence vote in the new government, which passed the Knesset with the support of Ra'am and the abstention of the Joint List.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20destroy%20a%20car%20while%20blocking%20a%20highway%20during%20a%20right-wing%20protest%20against%20Israel%E2%80%99s%20new%20government%20in%20Tel%20Aviv%2C%2012%20December%202026%20%28Ilia%20Yefimovich%20AFP%29.jpg.jpg?itok=4IhGb3s_",
+      "category": "Palestine",
+      "tags": [
+        "Palestine",
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T11:04:30+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government"
+    },
+    {
+      "id": "2e232f63ad26ed4a",
+      "title": "Nataru Holiday: Do Not Turn the Vacation into an Opportunity for Adultery",
+      "description": "The Christmas and New Year holiday is an opportunity for enjoyment. However, how does Islam remind its followers to guard themselves against the act of fornication?",
+      "originalTitle": "Libur Nataru: Jangan Jadikan Liburan sebagai Momen Berbuat Zina",
+      "originalDescription": "Libur Nataru menjadi kesempatan bersenang-senang. Namun, bagaimana Islam mengingatkan umatnya untuk menjaga diri dari perbuatan zina?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2149275772_1797149057.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T11:00:17+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/libur-nataru-jangan-jadikan-liburan-sebagai-momen-berbuat-zina-ILAkz"
+    },
+    {
+      "id": "de3cacf74a97f073",
+      "title": "Mendes Yandri Wins Award Thanks to the 12 Actions to Build the Village Program",
+      "description": "Mendes PDT Yandri Susanto was awarded “Inspirational Public Leader” for the program “12 Aksi Bangun Desa”. The award was presented in Jakarta, Friday night.",
+      "originalTitle": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa",
+      "originalDescription": "Mendes PDT Yandri Susanto dianugerahi 'Pemimpin Publik Inspiratif' atas program '12 Aksi Bangun Desa'. Penghargaan diserahkan di Jakarta, Jumat malam.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/kemendes-1797158794415_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T10:46:45+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796403/mendes-yandri-raih-penghargaan-berkat-program-12-aksi-bangun-desa"
+    },
     {
       "id": "8ebf4ce34113ea50",
       "title": "Civil Defense Announces That the Threat in Najran Has Passed",
@@ -338,6 +514,56 @@
       "originalUrl": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints"
     },
     {
+      "id": "c17219e82e258f19",
+      "title": "Driver Who Let His Girlfriend Die in a Truck in North Jakarta Detained by Police",
+      "description": "The body of a woman identified by the initials NM was found in the cabin of a truck in North Jakarta. The driver, identified by the initials E, was detained by police after leaving the victim unattended without filing a report.",
+      "originalTitle": "Sopir yang Biarkan Pacar Meninggal dalam Truk di Jakut Diamankan Polisi",
+      "originalDescription": "Mayat wanita berinisial NM ditemukan di kabin truk di Jakarta Utara. Sopir inisial E diamankan polisi setelah membiarkan korban tanpa melapor.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-wanita-duduk-di-melaya_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T10:12:57+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796364/sopir-yang-biarkan-pacar-meninggal-dalam-truk-di-jakut-diamankan-polisi"
+    },
+    {
+      "id": "9c7aedd0becb0dc0",
+      "title": "2-Year-Old Child Killed by Car in Cimahi Mosque Parking Lot",
+      "description": "A two-year-old toddler died after being run over by a car in the parking lot of Nurul Huda Mosque in Cimahi.",
+      "originalTitle": "Bocah 2 Tahun Tewas Terlindas Mobil di Parkiran Masjid Cimahi",
+      "originalDescription": "Seorang balita 2 tahun meninggal setelah terlindas mobil di parkiran Masjid Nurul Huda, Cimahi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/c3ad05bf-33ea-42ee-a74b-4d5dc3786f54_169.jpg?w=360&q=90",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T10:02:39+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796352/bocah-2-tahun-tewas-terlindas-mobil-di-parkiran-masjid-cimahi"
+    },
+    {
       "id": "adbf597809f3a914",
       "title": "Public Property Authority Begins Registration of 201,136 Land Parcels in Three Regions",
       "description": "The Saudi General Real Estate Authority has opened property registration for 201,136 land plots in Riyadh, Mecca, and Medina, running from December 27, 2026, to April 1, 2027.",
@@ -361,6 +587,31 @@
       "region": "",
       "publishedAt": "2026-12-13T09:56:07+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/hj6d7ik65"
+    },
+    {
+      "id": "db7c98c9b20b51a5",
+      "title": "Body Covered in Banana Leaves Found in Pandeglang Plantation; Police Investigate",
+      "description": "The corpse was found in the plantation of Kampung Cilancar Satu, Pandeglang. Police are investigating the injuries on the corpse and ask the public not to speculate.",
+      "originalTitle": "Mayat Tertutup Daun Pisang Ditemukan di Perkebunan Pandeglang, Polisi Selidiki",
+      "originalDescription": "Mayat ditemukan di perkebunan Kampung Cilancar Satu, Pandeglang. Polisi menyelidiki luka-luka pada jenazah dan meminta masyarakat tidak berspekulasi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-perempuan-duduk-di-melaya_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T09:55:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796345/mayat-tertutup-daun-pisang-ditemukan-di-perkebunan-pandeglang-polisi-selidiki"
     },
     {
       "id": "ca9f4f905cce83d1",
@@ -388,6 +639,31 @@
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/w798a35bw"
     },
     {
+      "id": "5f64769f0c00b809",
+      "title": "Bereaved parents reject school’s account of fatal Riyadh tragedy",
+      "description": "RIYADH — The families of Ahmed Al-Dhaheri and Sultan Al-Ahmari, the two students who lost their lives after plunging into an elevator shaft at a private school in Riyadh, have strongly challenged the school administration’s account of the tragedy, expressing deep outrage over its official statement. In exclusive comments to Okaz newspaper, the bereaved families said the statement bore little resemblance to the actual circumstances of the incident, questioning the adequacy of safety measures, the school’s handling of the tragedy, the manner in which the parents were notified, and the decision to issue a statement while the investigation is still underway. Abdulaziz Al-Ahmari, Sultan’s father, said that his demand for the school’s statement to be withdrawn was rejected. He said school officials sought to justify its issuance by claiming that the institution had come under criticism from some parents of other students who had failed to pay their tuition fees. Al-Ahmari said he contacted the school principal immediately after coming across the statement, which had deeply angered him. The principal subsequently gave him the telephone number of the general supervisor of the schools, whom he asked to have the statement removed. However, the supervisor refused to comply. “Their graves haven’t even dried yet”Sultan’s father strongly condemned the school’s attempt to justify the criticism directed at it by linking the controversy to financial disputes with the parents of other students, particularly in the wake of an incident that claimed the lives of two children. “We are talking about victims whose graves haven’t even dried yet, and you are justifying the attack on the school by claiming that some people have not paid their tuition fees?” he said. He expressed dismay at what he regarded as an attempt to exploit the tragedy to counter criticism of the school, disregarding the grief and anguish of the two bereaved families. He also disclosed that the school’s owner had not co",
+      "originalTitle": "Bereaved parents reject school’s account of fatal Riyadh tragedy",
+      "originalDescription": "RIYADH — The families of Ahmed Al-Dhaheri and Sultan Al-Ahmari, the two students who lost their lives after plunging into an elevator shaft at a private school in Riyadh, have strongly challenged the school administration’s account of the tragedy, expressing deep outrage over its official statement. In exclusive comments to Okaz newspaper, the bereaved families said the statement bore little resemblance to the actual circumstances of the incident, questioning the adequacy of safety measures, the school’s handling of the tragedy, the manner in which the parents were notified, and the decision to issue a statement while the investigation is still underway. Abdulaziz Al-Ahmari, Sultan’s father, said that his demand for the school’s statement to be withdrawn was rejected. He said school officials sought to justify its issuance by claiming that the institution had come under criticism from some parents of other students who had failed to pay their tuition fees. Al-Ahmari said he contacted the school principal immediately after coming across the statement, which had deeply angered him. The principal subsequently gave him the telephone number of the general supervisor of the schools, whom he asked to have the statement removed. However, the supervisor refused to comply. “Their graves haven’t even dried yet”Sultan’s father strongly condemned the school’s attempt to justify the criticism directed at it by linking the controversy to financial disputes with the parents of other students, particularly in the wake of an incident that claimed the lives of two children. “We are talking about victims whose graves haven’t even dried yet, and you are justifying the attack on the school by claiming that some people have not paid their tuition fees?” he said. He expressed dismay at what he regarded as an attempt to exploit the tragedy to counter criticism of the school, disregarding the grief and anguish of the two bereaved families. He also disclosed that the school’s owner had not co",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808648.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T09:46:28+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666920/saudi-arabia/bereaved-parents-reject-schools-account-of-fatal-riyadh-tragedy"
+    },
+    {
       "id": "4f428c71a173b4ed",
       "title": "Collaboration Between Doctors and Pharmacists Enhances the Quality of Healthcare Services",
       "description": "The Chair of the Scientific Committee of the Pharmacy and Medicine Conference in Madinah emphasized the importance of collaboration between doctors and pharmacists to improve the quality of healthcare services.",
@@ -413,6 +689,56 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sb7666zuf"
     },
     {
+      "id": "d1140cbba0a395fc",
+      "title": "Must Watch! #DemiIndonesia Equitable Prosperity Discusses Education and Health",
+      "description": "The #DemiIndonesia “Setara Sejahtera” Forum will be held on 14 December 2026. A discussion on the right to education and health for the welfare of the community.",
+      "originalTitle": "Wajib Simak! #DemiIndonesia Setara Sejahtera Bahas Pendidikan dan Kesehatan",
+      "originalDescription": "Forum #DemiIndonesia 'Setara Sejahtera' akan digelar 14 Desember 2026. Diskusi tentang hak pendidikan dan kesehatan untuk kesejahteraan masyarakat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/demi-indonesia-1797066489212_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T09:26:59+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796319/wajib-simak-demiindonesia-setara-sejahtera-bahas-pendidikan-dan-kesehatan"
+    },
+    {
+      "id": "d5debd75644435fb",
+      "title": "3 Fathers in Pekanbaru Receive Umrah Prize, 1,734 Couples Break Record",
+      "description": "The Pekanbaru City Government honored three extraordinary fathers with an Umrah pilgrimage prize. This Father’s Day commemoration encourages the role of fathers in children’s education and family life.",
+      "originalTitle": "3 Ayah di Pekanbaru Dapat Hadiah Umrah, 1.734 Pasangan Pecahkan Rekor",
+      "originalDescription": "Pemko Pekanbaru menghargai tiga ayah luar biasa dengan hadiah umrah. Peringatan Hari Ayah ini dorong peran ayah dalam pendidikan anak dan keluarga.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/pemko-pekanbaru-1797153823827_169.jpeg?w=360&q=90",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T09:24:02+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796316/3-ayah-di-pekanbaru-dapat-hadiah-umrah-1-734-pasangan-pecahkan-rekor"
+    },
+    {
       "id": "474ac13f1295775b",
       "title": "Musaned’s Explanation on the Payment Method for Domestic Worker Visa Fees",
       "description": "Musaned explained the procedure for paying the domestic worker visa issuance fee in Saudi Arabia through the official payment service.",
@@ -436,6 +762,56 @@
       "region": "",
       "publishedAt": "2026-12-13T09:18:06+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/hr27isvby"
+    },
+    {
+      "id": "ca086a0795a3b76a",
+      "title": "Indonesian Army Investigates Cause of Helicopter Crash in Ciwidey, Bandung",
+      "description": "Two Indonesian National Armed Forces (TNI) soldiers were killed in a helicopter crash in Ciwidey, Bandung. An investigation into the cause of the accident is underway, with victim evacuation being the priority.",
+      "originalTitle": "TNI AD Selidiki Penyebab Heli Jatuh di Ciwidey Bandung",
+      "originalDescription": "Dua prajurit TNI gugur dalam insiden helikopter jatuh di Ciwidey, Bandung. Investigasi penyebab kecelakaan sedang dilakukan, evakuasi korban menjadi prioritas.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/helikopter-jatuh-di-ciwidey-kabupaten-bandung-1797150503895_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T09:10:47+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796286/tni-ad-selidiki-penyebab-heli-jatuh-di-ciwidey-bandung"
+    },
+    {
+      "id": "b873773a54a4a17e",
+      "title": "Psychologist Reveals Three Signs That a Child Is Experiencing Mental Stress; Parents Need to Be Vigilant",
+      "description": "The public needs to recognize the signs of psychological pressure on children resulting from bullying. The support of victims, perpetrators, and witnesses requires the involvement of families and schools.",
+      "originalTitle": "Psikolog Ungkap Tiga Tanda Anak Alami Tekanan Mental, Orang Tua Perlu Waspada",
+      "originalDescription": "Masyarakat perlu kenali tanda tekanan psikologis anak akibat perundungan. Pendampingan korban, pelaku, saksi perlu keterlibatan keluarga dan sekolah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/psikologi-news-13122026_1797158304.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T09:00:37+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/psikolog-ungkap-tiga-tanda-anak-alami-tekanan-mental-orang-tua-perlu-waspada-K3SWq"
     },
     {
       "id": "9f8bd7551ec2eea2",
@@ -966,6 +1342,31 @@
       "originalUrl": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens"
     },
     {
+      "id": "907f2e4d8de816f5",
+      "title": "Bareskrim Seizes 23 Assets Worth Rp 10 Billion Related to Dana Syariah Indonesia in Bogor",
+      "description": "The Special Crime Investigation Directorate of the National Police Criminal Investigation Bureau seized assets worth IDR 10.02 billion in connection with the case involving PT Dana Syariah Indonesia. The investigation continues to ensure justice for the victims.",
+      "originalTitle": "Bareskrim Sita 23 Aset Rp 10 Miliar Terkait Dana Syariah Indonesia di Bogor",
+      "originalDescription": "Dittipideksus Bareskrim Polri menyita aset Rp 10,02 miliar terkait kasus PT Dana Syariah Indonesia. Penyidikan terus berlanjut untuk keadilan korban.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/bareskrim-sita-23-aset-rp-10-miliar-terkait-dana-syariah-indonesia-di-bogor-1797142523099_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T06:16:52+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796050/bareskrim-sita-23-aset-rp-10-miliar-terkait-dana-syariah-indonesia-di-bogor"
+    },
+    {
       "id": "9078ca94efa8ba63",
       "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
       "description": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
@@ -1089,6 +1490,31 @@
       "region": "",
       "publishedAt": "2026-12-13T05:30:37+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-fired-houthis-towards-riyadh-intercepted-saudi-led-coalition-says"
+    },
+    {
+      "id": "0d41bc980ee6fb8c",
+      "title": "Silva's case hearing will be closed, DPR member mentions threat of the death penalty.",
+      "description": "Golkar legislator Tandra stated that the Third Commission will oversee the trial of the Silva murder case. His side is demanding justice for the victim.",
+      "originalTitle": "Sidang Kasus Silva Bakal Tertutup, Anggota DPR Singgung Ancaman Hukuman Mati",
+      "originalDescription": "Legislator Golkar, Tandra, mengatakan Komisi III akan mengawal persidangan kasus pembunuhan Silva. Pihaknya menuntut keadilan bagi korban.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/makam-silva-dan-snack-serta-susu-kemasan-favorit-diatas-pusara-1796371535097_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T05:27:04+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8795982/sidang-kasus-silva-bakal-tertutup-anggota-dpr-singgung-ancaman-hukuman-mati"
     },
     {
       "id": "9ad0bf7d87dfb4ae",
@@ -1293,6 +1719,31 @@
       "originalUrl": "https://www.nu.or.id/nasional/fatayat-nu-kemenag-siapkan-kader-penggerak-keluarga-sakinah-YMk60"
     },
     {
+      "id": "6f0f49779d4042d4",
+      "title": "IPB University Student, Victim of a High-Speed Motorcycle Collision in Bogor, Passes Away",
+      "description": "An accident in Bogor involving two motorcycles resulted in the death of an IPB University student. The IPB University Student Executive Board (BEM IPB) expressed deep condolences over the incident.",
+      "originalTitle": "Mahasiswi IPB Korban Ditabrak Motor Kebut-kebutan di Bogor Meninggal Dunia",
+      "originalDescription": "Kecelakaan di Bogor melibatkan dua motor, mengakibatkan seorang mahasiswi IPB meninggal dunia. BEM IPB menyampaikan duka mendalam atas kejadian ini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/06/ilustrasi-karangan-bunga_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T03:35:18+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8795883/mahasiswi-ipb-korban-ditabrak-motor-kebut-kebutan-di-bogor-meninggal-dunia"
+    },
+    {
       "id": "dcec5d55fa9ce661",
       "title": "Is it true that cutting your hair makes it grow faster? Here are the facts",
       "description": "Regularly cutting hair is often considered one of the ways to make hair grow faster, longer, and ...",
@@ -1444,6 +1895,31 @@
       "originalUrl": "https://www.nu.or.id/nasional/menag-nasaruddin-umar-dorong-kopri-pmii-turut-berkontribusi-dalam-kepemimpinan-islam-E4KHv"
     },
     {
+      "id": "a6754ba3f9d37260",
+      "title": "The Terror of a Major City Destroyed by a Sea Storm",
+      "description": "The night of February 16–17, 1962, became one of the darkest records for the city of Hamburg, Germany. The city was struck by a storm.",
+      "originalTitle": "Ngerinya Kota Besar Hancur Diterjang Badai Laut",
+      "originalDescription": "Malam 16 hingga 17 Februari 1962 menjadi salah satu catatan terkelam bagi Kota Hamburg, Jerman. Kota itu dihantam badai.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/09/30/awan-badai-1_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T02:46:05+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8795840/ngerinya-kota-besar-hancur-diterjang-badai-laut"
+    },
+    {
       "id": "c9178aafcf12cb82",
       "title": "Execution of Muslim mutineer Hasan quenches Hegseth bloodlust",
       "description": "The United States military last week executed Nidal Hasan, a Muslim-American soldier who had admitted responsibility for a mutiny in November 2009 that killed a dozen soldiers and a civilian at the army’s Fort Hood base in Killeen. An army medic who had been in the military since his teens in the late 1980s, Hasan’s […] The post Execution of Muslim mutineer Hasan quenches Hegseth bloodlust appeared first on MuslimMatters.org . The post Execution of Muslim mutineer Hasan quenches Hegseth bloodlust appeared first on MuslimMatters.org .",
@@ -1467,6 +1943,56 @@
       "region": "",
       "publishedAt": "2026-12-13T02:19:50+00:00",
       "originalUrl": "https://muslimmatters.org/2026/12/12/execution-of-muslim-mutineer-hasan-quenches-hegseth-bloodlust"
+    },
+    {
+      "id": "c53a08b94dc94fdd",
+      "title": "Three People in Lahat Die in a Well After Suspected Exposure to Toxic Gas",
+      "description": "Three people died in a well in Lahat, South Sumatra, after allegedly inhaling toxic gas. The victims experienced difficulty breathing inside the well.",
+      "originalTitle": "3 Orang di Lahat Tewas dalam Sumur Usai Diduga Terpapar Gas Beracun",
+      "originalDescription": "Tiga orang tewas di sumur di Lahat, Sumsel, setelah diduga menghirup gas beracun. Korban mengalami sesak napas di dalam sumur.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/tim-gabungan-mengevakuasi-jenazah-ketiga-korban-dari-dalam-sumur-1797074104600_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T02:19:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8795800/3-orang-di-lahat-tewas-dalam-sumur-usai-diduga-terpapar-gas-beracun"
+    },
+    {
+      "id": "b3e16ba09b6f106e",
+      "title": "These Items Were Found Near the Human Skeleton Discovery in Semarang",
+      "description": "Police found a skull and a human skeleton in Dusun Losari, Semarang, along with belongings belonging to the victim. The victim's identity is still under investigation.",
+      "originalTitle": "Barang-barang Ini Ditemukan di Dekat Temuan Kerangka Manusia di Semarang",
+      "originalDescription": "Polisi menemukan tengkorak dan kerangka manusia di Dusun Losari, Semarang, bersama barang-barang milik korban. Identitas korban masih dalam penyelidikan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/tkp-penemuan-kerangka-manusia-oleh-anjing-pemburu-di-losari-patemon-tengaran-kabupaten-semarang-jumat-11122026-1797062687475_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-13T02:04:55+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8795776/barang-barang-ini-ditemukan-di-dekat-temuan-kerangka-manusia-di-semarang"
     },
     {
       "id": "2e7905013c4b0eb7",
@@ -12304,534 +12830,6 @@
       "region": "",
       "publishedAt": "2026-12-10T14:53:47+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/njztl4v10"
-    },
-    {
-      "id": "70aed1d9ebddac44",
-      "title": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
-      "description": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom.",
-      "originalTitle": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
-      "originalDescription": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a93e0f1b4-1796903905-1-1796912035.jpg?resize=1200%2C630",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T14:46:46+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous"
-    },
-    {
-      "id": "47421906b305e654",
-      "title": "Israel has turned aid into a 'system of control' in Gaza, says new report",
-      "description": "Israel has turned aid into a 'system of control' in Gaza, says new report Israel is \"transforming humanitarian aid into a system of control in Gaza\", according to a report released on Thursday by the Association of International Development Agencies (Aida). The Palestine-based grouping of organisations has examined what it calls the \"systematic erosion of independent humanitarian action in Gaza and the dangerous precedent it sets for humanitarian responses in conflicts worldwide\" in its report. “For three years, Israel has made Palestinians’ access to the most basic necessities of life in Gaza – food, water and medicine – contingent on political outcomes,\" Athena Rayburn, executive director of Aida, said in a statement sent to Middle East Eye. \"The world has watched as they have been bombarded, starved and repeatedly displaced into ever-shrinking areas of their own land. \"This report names what we have witnessed in Gaza for what it is: a system designed to exert control and extract political concessions, regardless of the cost to civilian lives. \"We now risk seeing that same system entrenched through Gaza’s reconstruction. If donors fund this model without challenge, they will not be rebuilding Gaza; they will be financing the machinery of its control.”",
-      "originalTitle": "Israel has turned aid into a 'system of control' in Gaza, says new report",
-      "originalDescription": "Israel has turned aid into a 'system of control' in Gaza, says new report Israel is \"transforming humanitarian aid into a system of control in Gaza\", according to a report released on Thursday by the Association of International Development Agencies (Aida). The Palestine-based grouping of organisations has examined what it calls the \"systematic erosion of independent humanitarian action in Gaza and the dangerous precedent it sets for humanitarian responses in conflicts worldwide\" in its report. “For three years, Israel has made Palestinians’ access to the most basic necessities of life in Gaza – food, water and medicine – contingent on political outcomes,\" Athena Rayburn, executive director of Aida, said in a statement sent to Middle East Eye. \"The world has watched as they have been bombarded, starved and repeatedly displaced into ever-shrinking areas of their own land. \"This report names what we have witnessed in Gaza for what it is: a system designed to exert control and extract political concessions, regardless of the cost to civilian lives. \"We now risk seeing that same system entrenched through Gaza’s reconstruction. If donors fund this model without challenge, they will not be rebuilding Gaza; they will be financing the machinery of its control.”",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Hezbollah%20protests%20Beirut%20Reuters.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T14:27:19+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-has-turned-aid-system-control-gaza-says-new-report"
-    },
-    {
-      "id": "e3db102d59f85e1b",
-      "title": "Saudi, Syrian culture ministers tour Riyadh Book Fair; discuss strengthening cultural cooperation",
-      "description": "RIYADH — Minister of Culture and Chairman of the Board of Directors of the Literature, Publishing and Translation Commission Prince Badr bin Abdullah and Syrian Minister of Culture Dr. Mohammad Yassin Al-Saleh visited on Thursday the Riyadh International Book Fair 2026. They were received by CEO of the Commission Abdullatif Alwasel. The festival is organized by the Literature, Publishing and Translation Commission on the campus of King Saud University. Prince Badr and Al-Saleh began their tour with a visit to the pavilion of Syria, the Guest of Honor at this year's edition of the fair. They watched the pavilion's collection of heritage artifacts and literary and intellectual publications, as well as its cultural and artistic activities highlighting Syria's civilizational and literary heritage and reflecting the depth of the shared historical and cultural ties between the two countries. The tour also included visits to several national pavilions, cultural institutions, and local, Arab and international publishing houses representing 27 countries, as well as interactive areas for visitors, the Saudi author corner and the children's zone. Alwasel provided an overview of the key features of this year's edition and the accompanying knowledge-based initiatives and programs. During the visit, the ministers discussed ways to strengthen cultural cooperation, broaden the scope of partnership in literature, publishing and translation, and exchange expertise between cultural institutions in Saudi Arabia and Syria, thereby enriching the Arab cultural landscape. Prince Badr bin Abdullah and Dr. Mohammad Yassin Al-Saleh held talks on the sidelines of the Riyadh International Book Fair 2026. Prince Badr congratulated the Syrian minister on his country's Liberation Day anniversary, wishing the Syrian Arab Republic, its government, and its people continued progress and prosperity. He praised Syria's participation in this edition of the fair and its showcase of Syrian culture to visit",
-      "originalTitle": "Saudi, Syrian culture ministers tour Riyadh Book Fair; discuss strengthening cultural cooperation",
-      "originalDescription": "RIYADH — Minister of Culture and Chairman of the Board of Directors of the Literature, Publishing and Translation Commission Prince Badr bin Abdullah and Syrian Minister of Culture Dr. Mohammad Yassin Al-Saleh visited on Thursday the Riyadh International Book Fair 2026. They were received by CEO of the Commission Abdullatif Alwasel. The festival is organized by the Literature, Publishing and Translation Commission on the campus of King Saud University. Prince Badr and Al-Saleh began their tour with a visit to the pavilion of Syria, the Guest of Honor at this year's edition of the fair. They watched the pavilion's collection of heritage artifacts and literary and intellectual publications, as well as its cultural and artistic activities highlighting Syria's civilizational and literary heritage and reflecting the depth of the shared historical and cultural ties between the two countries. The tour also included visits to several national pavilions, cultural institutions, and local, Arab and international publishing houses representing 27 countries, as well as interactive areas for visitors, the Saudi author corner and the children's zone. Alwasel provided an overview of the key features of this year's edition and the accompanying knowledge-based initiatives and programs. During the visit, the ministers discussed ways to strengthen cultural cooperation, broaden the scope of partnership in literature, publishing and translation, and exchange expertise between cultural institutions in Saudi Arabia and Syria, thereby enriching the Arab cultural landscape. Prince Badr bin Abdullah and Dr. Mohammad Yassin Al-Saleh held talks on the sidelines of the Riyadh International Book Fair 2026. Prince Badr congratulated the Syrian minister on his country's Liberation Day anniversary, wishing the Syrian Arab Republic, its government, and its people continued progress and prosperity. He praised Syria's participation in this edition of the fair and its showcase of Syrian culture to visit",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807359.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T14:23:12+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666879/saudi-arabia/saudi-syrian-culture-ministers-tour-riyadh-book-fair-discuss-strengthening-cultural-cooperation"
-    },
-    {
-      "id": "d63e5e6c6b8833b5",
-      "title": "Can You Cross a Customs Post with an Expired Driver’s License? Here Is the Authority’s Explanation",
-      "description": "The Saudi Arabian Zakat, Tax, and Customs Authority emphasized that driver’s licenses and vehicle registration certificates must be valid to cross border checkpoints.",
-      "originalTitle": "Bisakah Melintas di Pos Bea Cukai dengan SIM Kedaluwarsa? Ini Penjelasan Otoritas",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menegaskan SIM dan STNK harus masih berlaku untuk melintas di pos perbatasan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796911609447-fOmtLh2h.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T14:21:42+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/ssec9a9kj"
-    },
-    {
-      "id": "e67a94abed75d3f2",
-      "title": "Crocodiles used to ‘disappear’ victims recovered in Ecuador",
-      "description": "Police in Ecuador have recovered around 10 crocodiles from a property linked to the criminal gang Las Aguilas in Milagro",
-      "originalTitle": "Crocodiles used to ‘disappear’ victims recovered in Ecuador",
-      "originalDescription": "Police in Ecuador have recovered around 10 crocodiles from a property linked to the criminal gang Las Aguilas in Milagro",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796911184.jpg?resize=1920%2C1080&quality=80",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T13:59:58+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/10/crocodiles-used-to-disappear-victims-recovered-in-ecuador"
-    },
-    {
-      "id": "9b57aa1a2c4fd1d4",
-      "title": "Madrasah Teachers Reminded Not to Rely Solely on AI for Religious Matters",
-      "description": "BOGOR – The utilization of artificial intelligence (AI) in madrasah education needs to be balanced with the ability to verify information and understand the limitations of technology. After all, AI does not always produce accurate information,...",
-      "originalTitle": "Guru Madrasah Diingatkan Tak Jadikan AI sebagai Rujukan Tunggal Persoalan Keagamaan",
-      "originalDescription": "BOGOR – Pemanfaatan kecerdasan buatan atau artificial intelligence (AI) dalam pendidikan madrasah perlu diimbangi kemampuan memverifikasi informasi dan memahami keterbatasan teknologi. Pasalnya, AI tidak selalu menghasilkan informasi yang akurat,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/mts-multimedia-pps-bekerja-sama-dengan-compass-indonesiatama-foundation_261210180049-938.jpeg",
-      "category": "Islamic Education",
-      "tags": [
-        "Islamic Education"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:59:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tptt9s522/guru-madrasah-diingatkan-tak-jadikan-ai-sebagai-rujukan-tunggal-persoalan-keagamaan"
-    },
-    {
-      "id": "eef65ad225061524",
-      "title": "Listen Masjid an Nabawi Friday Khutbah in Different Languages (11 December, 2026)",
-      "description": "The Islamic Information Listen Masjid an Nabawi Friday Khutbah in Different Languages (11 December, 2026) Friday Khutbah (Sermon) from Prohet's Mosque in Arabic, English, Urdu, French, Farsi, Malay, Indonesian, Hausa, Turkish, Russian, Hindi and Chinese. Listen Masjid an Nabawi Friday Khutbah in Different Languages (11 December, 2026) Zahra Ashfaq .",
-      "originalTitle": "Listen Masjid an Nabawi Friday Khutbah in Different Languages (11 December, 2026)",
-      "originalDescription": "The Islamic Information Listen Masjid an Nabawi Friday Khutbah in Different Languages (11 December, 2026) Friday Khutbah (Sermon) from Prohet's Mosque in Arabic, English, Urdu, French, Farsi, Malay, Indonesian, Hausa, Turkish, Russian, Hindi and Chinese. Listen Masjid an Nabawi Friday Khutbah in Different Languages (11 December, 2026) Zahra Ashfaq .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/07/Friday-sermon-jummah-khutbah-masjid-an-nabawi-e1785486244923.webp",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization",
-        "Hajj and Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T13:58:43+00:00",
-      "originalUrl": "https://theislamicinformation.com/more/listen-masjid-an-nabawi-friday-khutbah"
-    },
-    {
-      "id": "655bc01bdd552790",
-      "title": "Saudi Arabia enables direct booking of Umrah packages through Nusuk app",
-      "description": "MAKKAH — The Ministry of Hajj and Umrah has announced that Umrah packages are now available for booking through the Nusuk app under the Direct Umrah Program, alongside existing services offered through approved international travel platforms. The ministry explained that pilgrims can book packages by downloading the Nusuk app, selecting the “Umrah Packages” service, and specifying their destination, departure airport, and travel dates. Pilgrims can then add travelers, complete their personal information, and verify their eligibility for visa processing in coordination with the Ministry of Foreign Affairs. They can subsequently book flights, accommodation and ground services, complete visa application procedures where required, and track their bookings and visa application status through the app. The Direct Umrah Program offers a range of services tailored to pilgrims’ needs, including electronic visa processing and issuance in coordination with the Ministry of Foreign Affairs, flights, accommodation in Makkah and Madinah, catering, intercity transportation, visits to Al-Rawdah Al-Sharifah, and tours of heritage and cultural sites. The program gives pilgrims greater flexibility in planning their journeys, selecting suitable services and completing all booking procedures electronically through Nusuk. The service aims to simplify travel planning and provide reliable booking options while expanding access to Umrah services for pilgrims worldwide. The initiative forms part of the ministry’s efforts to advance digital services, facilitate pilgrims’ journeys and enrich their religious and cultural experiences. Further information on approved international travel platforms and service providers is available through the ministry’s official website.",
-      "originalTitle": "Saudi Arabia enables direct booking of Umrah packages through Nusuk app",
-      "originalDescription": "MAKKAH — The Ministry of Hajj and Umrah has announced that Umrah packages are now available for booking through the Nusuk app under the Direct Umrah Program, alongside existing services offered through approved international travel platforms. The ministry explained that pilgrims can book packages by downloading the Nusuk app, selecting the “Umrah Packages” service, and specifying their destination, departure airport, and travel dates. Pilgrims can then add travelers, complete their personal information, and verify their eligibility for visa processing in coordination with the Ministry of Foreign Affairs. They can subsequently book flights, accommodation and ground services, complete visa application procedures where required, and track their bookings and visa application status through the app. The Direct Umrah Program offers a range of services tailored to pilgrims’ needs, including electronic visa processing and issuance in coordination with the Ministry of Foreign Affairs, flights, accommodation in Makkah and Madinah, catering, intercity transportation, visits to Al-Rawdah Al-Sharifah, and tours of heritage and cultural sites. The program gives pilgrims greater flexibility in planning their journeys, selecting suitable services and completing all booking procedures electronically through Nusuk. The service aims to simplify travel planning and provide reliable booking options while expanding access to Umrah services for pilgrims worldwide. The initiative forms part of the ministry’s efforts to advance digital services, facilitate pilgrims’ journeys and enrich their religious and cultural experiences. Further information on approved international travel platforms and service providers is available through the ministry’s official website.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807339.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:56:06+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666878/saudi-arabia/saudi-arabia-enables-direct-booking-of-umrah-packages-through-nusuk-app"
-    },
-    {
-      "id": "23dafd524bb3b602",
-      "title": "Bank Mega Syariah has collected retail CWLS SWR007 orders totaling IDR 329.3 billion.",
-      "description": "PT Bank Mega Syariah recorded that the marketing of the Retail Cash Waqf Linked Sukuk (CWLS) series SWR007 achieved a total nominal value of ...",
-      "originalTitle": "Bank Mega Syariah himpun pemesanan CWLS Ritel SWR007 Rp329,3 miliar",
-      "originalDescription": "PT Bank Mega Syariah mencatat pemasaran Cash Waqf Linked Sukuk (CWLS) Ritel seri SWR007 membukukan total nominal ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/Bank-Mega-syariah-2.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:55:05+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913311/bank-mega-syariah-himpun-pemesanan-cwls-ritel-swr007-rp3293-miliar"
-    },
-    {
-      "id": "91590c9fdf5e14b9",
-      "title": "GASTAT: Industrial Production Index rises 2.1% in October",
-      "description": "RIYADH — Saudi Arabia’s Industrial Production Index (IPI) recorded an increase of 2.1 percent in October 2026 compared to the same month of 2025, according to preliminary results issued by the General Authority for Statistics (GASTAT).The increase was driven by the mining and quarrying activity, electricity, gas, steam and air conditioning supply activity, and water supply, sewerage, and waste management and remediation activities. On a monthly basis, the index increased by 17.2 percent. The sub-index of mining and quarrying activity rose 5.6 percent year on year and 30.4 percent on a monthly basis. The sub-index of water supply, sewerage, and waste management and remediation activities rose 9.1 percent year on year and 2.5 percent on a monthly basis. The sub-index of electricity, gas, steam and air conditioning supply activity increased by 5.4 percent year on year and decreased by 6.6 percent on a monthly basis. The index of oil activities rose 2.9 percent year on year and 26.9 percent on a monthly basis, while the index of non-oil activities increased by 0.1 percent year on year and decreased by 1.6 percent on a monthly basis.",
-      "originalTitle": "GASTAT: Industrial Production Index rises 2.1% in October",
-      "originalDescription": "RIYADH — Saudi Arabia’s Industrial Production Index (IPI) recorded an increase of 2.1 percent in October 2026 compared to the same month of 2025, according to preliminary results issued by the General Authority for Statistics (GASTAT).The increase was driven by the mining and quarrying activity, electricity, gas, steam and air conditioning supply activity, and water supply, sewerage, and waste management and remediation activities. On a monthly basis, the index increased by 17.2 percent. The sub-index of mining and quarrying activity rose 5.6 percent year on year and 30.4 percent on a monthly basis. The sub-index of water supply, sewerage, and waste management and remediation activities rose 9.1 percent year on year and 2.5 percent on a monthly basis. The sub-index of electricity, gas, steam and air conditioning supply activity increased by 5.4 percent year on year and decreased by 6.6 percent on a monthly basis. The index of oil activities rose 2.9 percent year on year and 26.9 percent on a monthly basis, while the index of non-oil activities increased by 0.1 percent year on year and decreased by 1.6 percent on a monthly basis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807326.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:46:56+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666877/saudi-arabia/gastat-industrial-production-index-rises-21-in-october"
-    },
-    {
-      "id": "4ef12d95e8280796",
-      "title": "Bang Onim Remembers Ramadan in Gaza, Breaks Fast with Bread Until a Bomb Threat",
-      "description": "JAKARTA -- Soon, Muslims around the world will once again observe the fasting of Ramadan. However, not every place can experience the festivities of this holy month for Muslims. Ramadan in...",
-      "originalTitle": "Bang Onim Kenang Ramadhan di Gaza, Buka Puasa dengan Roti hingga Ancaman Bom",
-      "originalDescription": "JAKARTA -- Sebentar lagi umat Islam di seluruh dunia akan kembali menjalankan ibadah puasa Ramadhan. Namun, tidak semua tempat bisa merasakan kemeriahan bulan suci umat Islam ini. Ramadhan di...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/009476300-1700919248-830-556.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:45:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpu0fc430/bang-onim-kenang-ramadhan-di-gaza-buka-puasa-dengan-roti-hingga-ancaman-bom"
-    },
-    {
-      "id": "4d8c41a45d8375c1",
-      "title": "Rumah Zakat Distributes Aid and Psychosocial Services to Survivors of the Unrest in Papua",
-      "description": "JAKARTA -- Rumah Zakat continues to distribute humanitarian aid and provide psychosocial support services to communities affected by the unrest in Papua. The assistance reaches several areas, including Jayapura City, ...",
-      "originalTitle": "Rumah Zakat Salurkan Bantuan dan Layanan Psikososial bagi Penyintas Kerusuhan di Papua",
-      "originalDescription": "JAKARTA -- Rumah Zakat terus menyalurkan bantuan kemanusiaan dan memberikan layanan dukungan psikososial bagi masyarakat terdampak kerusuhan di Papua. Bantuan tersebut menjangkau sejumlah wilayah, antara lain Kota Jayapura, Kabupaten...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261207124555-549.png",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:41:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpu09g430/rumah-zakat-salurkan-bantuan-dan-layanan-psikososial-bagi-penyintas-kerusuhan-di-papua"
-    },
-    {
-      "id": "4395fb3e6edc14ff",
-      "title": "Second Edition of the Financial Oversight Forum Held on December 20 in Riyadh",
-      "description": "The second edition of the Financial Oversight Forum will be held in Riyadh on December 20, bringing together leaders of Saudi Arabia’s public financial sector.",
-      "originalTitle": "Edisi Kedua Forum Pengawasan Keuangan Digelar 20 Desember di Riyadh",
-      "originalDescription": "Forum Pengawasan Keuangan edisi kedua akan digelar di Riyadh pada 20 Desember, menghadirkan para pemimpin sektor keuangan publik Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796909833994-Hoc4bSlT.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:38:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/3wz1ygoke"
-    },
-    {
-      "id": "a6a5eae73e8b39f3",
-      "title": "Through Water Stewardship, Unilever Pushes for Smarter Water Use",
-      "description": "Unilever Indonesia launches the Water Stewardship program for sustainable water management, including rainwater harvesting and the recycling of wudhu water in mosques.",
-      "originalTitle": "Lewat Water Stewardship, Unilever Dorong Pemanfaatan Air Lebih Bijak",
-      "originalDescription": "Unilever Indonesia meluncurkan program Water Stewardship untuk pengelolaan air berkelanjutan, termasuk pemanenan air hujan dan daur ulang air wudhu di masjid.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/unilever-indonesia-1796909426449_169.png?w=360&q=90",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:33:52+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8792582/lewat-water-stewardship-unilever-dorong-pemanfaatan-air-lebih-bijak"
-    },
-    {
-      "id": "353031f9feecedca",
-      "title": "QS Al-Baqarah Verse 268: Satan Frightens Humans to Be Stingy and Miserly",
-      "description": "JAKARTA -- Satan has various ways to prevent humans from doing good, one of which is by frightening them that they will become poor if they spend a portion of their wealth. However, Allah SWT promises forgiveness and...",
-      "originalTitle": "QS Al-Baqarah Ayat 268: Setan Menakut-nakuti Manusia agar Kikir dan Pelit",
-      "originalDescription": "JAKARTA -- Setan memiliki berbagai cara untuk menghalangi manusia berbuat kebaikan, salah satunya dengan menakut-nakuti mereka akan jatuh miskin jika menginfakkan sebagian hartanya. Padahal, Allah SWT menjanjikan ampunan dan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/pelit-dan-mabuk-harta_220622075306-178.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:29:24+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpu050430/qs-albaqarah-ayat-268-setan-menakutnakuti-manusia-agar-kikir-dan-pelit"
-    },
-    {
-      "id": "3f965263b55ca185",
-      "title": "Welcoming the year-end holidays, Magetan tidies up Sarangan Lake",
-      "description": "ANTARA - Welcoming the Christmas and New Year holiday season, Magetan Regency is finalizing the readiness of tourist destinations, one ...",
-      "originalTitle": "Sambut libur akhir tahun, Magetan benahi telaga Sarangan",
-      "originalDescription": "ANTARA - Menyambut masa liburan natal dan tahun baru, Kabupaten Magetan mematangkan kesiapan destinasi wisata, salah ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-10-200651.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:21:52+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5913199/sambut-libur-akhir-tahun-magetan-benahi-telaga-sarangan"
-    },
-    {
-      "id": "e8e61e179934461e",
-      "title": "Changi Airport hit by cyberattack; data of 1.7 million passengers leaked",
-      "description": "Singapore’s Changi International Airport fell victim to a cyberattack that resulted in a data breach of ...",
-      "originalTitle": "Bandara Changi kena serangan siber, data 1,7 juta penumpang bocor",
-      "originalDescription": "Bandara Internasional Changi Singapura menjadi korban serangan siber yang menyebabkan kebocoran ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2025/10/04/CjkinzN000010_20251004_CBMFN0A001.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:20:31+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913211/bandara-changi-kena-serangan-siber-data-17-juta-penumpang-bocor"
-    },
-    {
-      "id": "ea25aa8761743604",
-      "title": "The Importance of Tahqiq: Preserving the Purity of the Classical Book Heritage",
-      "description": "JAKARTA -- The importance of the process of authenticating classical texts was one of the topics discussed during the Tahqiq Turats (Classical Text Authentication) Discussion at the 2026 Islamic Book Fair (IBF) held at the Jakarta International Convention Center (JICC) in Jakarta...",
-      "originalTitle": "Pentingnya Tahqiq, Menjaga Kemurnian Warisan Kitab Klasik",
-      "originalDescription": "JAKARTA -- Pentingnya proses mentahqiq kitab klasis menjadi salah satu pembahasan dalam Diskusi Tahqiq Turats pada gelaran Islamic Book Fair (IBF) 2026 di Jakarta International Convention Center (JICC), Jakarta...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/penguatan-tradisi-tahqiq-terhadap-kitab-klasik-islam-menjadi-salah_261210200221-888.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:17:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tptz36430/pentingnya-tahqiq-menjaga-kemurnian-warisan-kitab-klasik"
-    },
-    {
-      "id": "82967475bf372165",
-      "title": "At least four killed in building collapses after rain in Gaza",
-      "description": "At least four killed in building collapses after rain in Gaza",
-      "originalTitle": "At least four killed in building collapses after rain in Gaza",
-      "originalDescription": "At least four killed in building collapses after rain in Gaza",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796908603.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T13:17:00+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza"
-    },
-    {
-      "id": "2484eed6a03d093c",
-      "title": "27 countries take center stage as Riyadh International Book Fair 2026 opens",
-      "description": "RIYADH — The Literature, Publishing and Translation Commission launched the Riyadh International Book Fair 2026 activities on Thursday at King Saud University, with participation from 27 countries. The book fair, which runs through Dec. 19, features more than 200 events across its cultural program and children's area, with more than 240 speakers participating. These include panel discussions, poetry evenings, workshops and artistic activities.The fair welcomes visitors daily from 11 a.m. to midnight, except on Fridays, when opening hours are from 2 p.m. to midnight. **media[2807307]** The Literature, Publishing and Translation Commission CEO Abdullatif Alwasel welcomed Syria as this year's Guest of Honor, saying its selection reflects the depth of the cultural and historical ties between the two countries. Alwasel said the occasion offers an opportunity to celebrate Syria's civilizational heritage and literary and intellectual output, and to showcase the experiences of its creative figures through a cultural program featuring meetings, seminars, literary evenings, and poetry recitals, with the participation of prominent Syrian intellectuals, thinkers, and publishers. **media[2807306]** Alwasel said that this year's edition of the fair features several new initiatives, most notably a museum documenting historical evidence of the care of Al Saud family members for science, books and knowledge. The fair will also host the sixth edition of the Riyadh International Philosophy Conference on December 13-14, featuring discussions on the intellectual and ethical dimensions of artificial intelligence, Alwasel noted. **media[2807308]** He said the fair will also launch the Saudi Dictionaries project and its digital platform, showcasing its achievements in supporting the translation, knowledge, and cultural sectors. Alwasel stressed that the commission continues to support Saudi authors through the Saudi author corner at the fair.",
-      "originalTitle": "27 countries take center stage as Riyadh International Book Fair 2026 opens",
-      "originalDescription": "RIYADH — The Literature, Publishing and Translation Commission launched the Riyadh International Book Fair 2026 activities on Thursday at King Saud University, with participation from 27 countries. The book fair, which runs through Dec. 19, features more than 200 events across its cultural program and children's area, with more than 240 speakers participating. These include panel discussions, poetry evenings, workshops and artistic activities.The fair welcomes visitors daily from 11 a.m. to midnight, except on Fridays, when opening hours are from 2 p.m. to midnight. **media[2807307]** The Literature, Publishing and Translation Commission CEO Abdullatif Alwasel welcomed Syria as this year's Guest of Honor, saying its selection reflects the depth of the cultural and historical ties between the two countries. Alwasel said the occasion offers an opportunity to celebrate Syria's civilizational heritage and literary and intellectual output, and to showcase the experiences of its creative figures through a cultural program featuring meetings, seminars, literary evenings, and poetry recitals, with the participation of prominent Syrian intellectuals, thinkers, and publishers. **media[2807306]** Alwasel said that this year's edition of the fair features several new initiatives, most notably a museum documenting historical evidence of the care of Al Saud family members for science, books and knowledge. The fair will also host the sixth edition of the Riyadh International Philosophy Conference on December 13-14, featuring discussions on the intellectual and ethical dimensions of artificial intelligence, Alwasel noted. **media[2807308]** He said the fair will also launch the Saudi Dictionaries project and its digital platform, showcasing its achievements in supporting the translation, knowledge, and cultural sectors. Alwasel stressed that the commission continues to support Saudi authors through the Saudi author corner at the fair.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807305.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T13:09:12+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666876/saudi-arabia/27-countries-take-center-stage-as-riyadh-international-book-fair-2026-opens"
-    },
-    {
-      "id": "50fbe3d605a26ea4",
-      "title": "Rajab: Important Dates and Events",
-      "description": "The Islamic Information Rajab: Important Dates and Events It is the 7th month in the Islamic calendar. Rajab: Important Dates and Events Haniya Hassan .",
-      "originalTitle": "Rajab: Important Dates and Events",
-      "originalDescription": "The Islamic Information Rajab: Important Dates and Events It is the 7th month in the Islamic calendar. Rajab: Important Dates and Events Haniya Hassan .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2017/04/isra-night-quran-verse.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T13:04:34+00:00",
-      "originalUrl": "https://theislamicinformation.com/blogs/rajab-important-dates-events"
     }
   ]
 }
