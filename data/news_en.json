@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-13T21:16:42.523060+00:00",
+  "lastUpdated": "2026-12-13T22:28:27.562334+00:00",
   "total": 500,
-  "newArticles": 257,
+  "newArticles": 237,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 7,
       "filtered": 18,
-      "filteredFootball": 4,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 28,
+      "raw": 29,
       "accepted": 5,
-      "filtered": 23,
+      "filtered": 24,
       "filteredFootball": 0,
-      "translated": 27,
+      "translated": 28,
       "translationPartial": 1,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 8,
       "filtered": 42,
-      "filteredFootball": 14,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 19,
-      "filtered": 81,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
-      "filteredFootball": 22,
+      "accepted": 17,
+      "filtered": 33,
+      "filteredFootball": 25,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,217 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 315,
+    "translatedArticles": 311,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6445
+    "cacheEntries": 6472
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "46c7989ec295434c",
+      "title": "Foreign Press Association calls on Eisenkot to allow foreign journalists into Gaza",
+      "description": "Foreign Press Association calls on Eisenkot to allow foreign journalists into Gaza The Foreign Press Association (FPA) , which represents foreign media in Israel and Palestine, called on Sunday for Gadi Eisenkot to end the ban on foreign journalists from entering Gaza, which it described as “unprecedented”. In a statement posted on X, FPA welcomed Eisenkot’s commitments to guarantee press freedom, but added: “Prime Minister Eisenkot, you asked the world to judge your government by its actions. We urge you to take this action now: Let us into Gaza. It’s long past time”. Latest statement from the board. https://t.co/M5ZCPNMJKm — Foreign Press Assoc. (@FPAIsPal) December 13, 2026",
+      "originalTitle": "Foreign Press Association calls on Eisenkot to allow foreign journalists into Gaza",
+      "originalDescription": "Foreign Press Association calls on Eisenkot to allow foreign journalists into Gaza The Foreign Press Association (FPA) , which represents foreign media in Israel and Palestine, called on Sunday for Gadi Eisenkot to end the ban on foreign journalists from entering Gaza, which it described as “unprecedented”. In a statement posted on X, FPA welcomed Eisenkot’s commitments to guarantee press freedom, but added: “Prime Minister Eisenkot, you asked the world to judge your government by its actions. We urge you to take this action now: Let us into Gaza. It’s long past time”. Latest statement from the board. https://t.co/M5ZCPNMJKm — Foreign Press Assoc. (@FPAIsPal) December 13, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T22:20:31+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-press-association-calls-eisenkot-allow-foreign-journalists-gaza"
+    },
+    {
+      "id": "1c0b801fbb7408a4",
+      "title": "Saudi Arabia’s Foreign Minister Attends GCC-EU Foreign Ministers’ Meeting in Brussels",
+      "description": "Saudi Arabia’s Foreign Minister, Prince Faisal bin Farhan, attended the 30th joint ministerial meeting between the Gulf Cooperation Council and the European Union in Brussels.",
+      "originalTitle": "Menlu Arab Saudi Hadiri Pertemuan Menteri GCC-Uni Eropa di Brussel",
+      "originalDescription": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, menghadiri pertemuan menteri bersama ke-30 antara Dewan Kerja Sama Teluk dan Uni Eropa di Brussel.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797199374286-YBMKRA11.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T22:04:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ptxnnl8zc"
+    },
+    {
+      "id": "dedfd05fda851543",
+      "title": "Trump to hold talks with Eisenkot in Mar-a-Lago next week",
+      "description": "Trump to hold talks with Eisenkot in Mar-a-Lago next week US President Donald Trump is set to host a meeting with Israel’s new Prime Minister Gadi Eisenkot at his Mar-a-Lago compound in Florida to discuss the Iran war alongside other matters next week, US officials and Israeli media reported on Sunday. This comes amid renewed Israeli strikes on Gaza which attracted condemnations from multiple countries despite the change in leadership in Israel.",
+      "originalTitle": "Trump to hold talks with Eisenkot in Mar-a-Lago next week",
+      "originalDescription": "Trump to hold talks with Eisenkot in Mar-a-Lago next week US President Donald Trump is set to host a meeting with Israel’s new Prime Minister Gadi Eisenkot at his Mar-a-Lago compound in Florida to discuss the Iran war alongside other matters next week, US officials and Israeli media reported on Sunday. This comes amid renewed Israeli strikes on Gaza which attracted condemnations from multiple countries despite the change in leadership in Israel.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T22:00:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week"
+    },
+    {
+      "id": "8691c9ed89cf600a",
+      "title": "Second Season of the 'Jai Lil Umrah' Campaign Launched to Educate Pilgrims",
+      "description": "The Saudi Ministry of Hajj and Umrah launched the second season of the “Jai Lil Umrah” campaign to raise pilgrims’ awareness of umrah procedures and services.",
+      "originalTitle": "Musim Kedua Kampanye 'Jai Lil Umrah' Diluncurkan untuk Edukasi Jemaah",
+      "originalDescription": "Kementerian Haji dan Umrah Arab Saudi meluncurkan musim kedua kampanye 'Jai Lil Umrah' untuk meningkatkan kesadaran jemaah tentang prosedur dan layanan umrah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797197532311-X5p63Z8R.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T21:56:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/11ghu3rhy"
+    },
+    {
+      "id": "d7133c2a8f26b00f",
+      "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
+      "description": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
+      "originalTitle": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
+      "originalDescription": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797198909.jpg?resize=1581%2C1080&quality=80",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T21:55:19+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting"
+    },
+    {
+      "id": "adf87186209f7d2f",
+      "title": "Saudi FM arrives in Brussels to attend EU-GCC ministerial meeting",
+      "description": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan arrived on Sunday in Brussels to attend the 30th Joint Council and Ministerial Meeting between the European Union (EU) and the Gulf Cooperation Council (GCC).The meeting is scheduled to discuss ways to strengthen the strategic partnership between the two sides. Key regional and international issues and developments, maritime security, and freedom of passage through maritime corridors will also be figured in the meeting.",
+      "originalTitle": "Saudi FM arrives in Brussels to attend EU-GCC ministerial meeting",
+      "originalDescription": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan arrived on Sunday in Brussels to attend the 30th Joint Council and Ministerial Meeting between the European Union (EU) and the Gulf Cooperation Council (GCC).The meeting is scheduled to discuss ways to strengthen the strategic partnership between the two sides. Key regional and international issues and developments, maritime security, and freedom of passage through maritime corridors will also be figured in the meeting.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809115.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T21:37:41+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666936/saudi-arabia/saudi-fm-arrives-in-brussels-to-attend-eu-gcc-ministerial-meeting"
+    },
+    {
+      "id": "a9c51419c4c89118",
+      "title": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza",
+      "description": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza Two Palestinians were killed and several others were wounded in an Israeli airstrike on Jabalia refugee camp in northern Gaza on Sunday. Wafa reported that Israeli aircraft targeted a group of citizens near Yemen Al-Saeed Hospital in the camp.",
+      "originalTitle": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza",
+      "originalDescription": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza Two Palestinians were killed and several others were wounded in an Israeli airstrike on Jabalia refugee camp in northern Gaza on Sunday. Wafa reported that Israeli aircraft targeted a group of citizens near Yemen Al-Saeed Hospital in the camp.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T21:28:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-others-injured-israeli-strike-jabalia-northern"
+    },
+    {
+      "id": "7be905d68cedcbfd",
+      "title": "Prajanchai relinquishes title, Aliff Rakib ascends to the throne",
+      "description": "KUALA LUMPUR: National Muay Thai champion Ahmad Nor Iman Aliff Rakib made history by being crowned the undisputed ONE Championship strawweight world champion after the defending champion from Thailand, Prajanchai Pongsuphan PK, vacated the title for health reasons.",
+      "originalTitle": "Prajanchai lepaskan gelaran, Aliff Rakib naik takhta",
+      "originalDescription": "KUALA LUMPUR: Jaguh Muay Thai negara, Ahmad Nor Iman Aliff Rakib mencipta sejarah apabila dinobatkan sebagai juara dunia mutlak divisyen strawweight ONE Championship selepas penyandang gelaran dari Thailand, Prajanchai Pongsuphan PK mengosongkan takhtanya atas faktor kesihatan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/mon1312_BHfield_image_listing_featured_v2.var_1797168194.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-13T21:23:14+00:00",
+      "originalUrl": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1758776/prajanchai-lepaskan-gelaran-aliff-rakib-naik-takhta"
+    },
     {
       "id": "7d7d944cd41cb255",
       "title": "Indonesia and Turkey strongly condemn the recurrence of Israeli airstrikes on Gaza",
@@ -12625,209 +12826,6 @@
       "region": "",
       "publishedAt": "2026-12-11T01:48:25+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5913959/amran-dan-sugiono-tiba-di-gedung-mpr-ikuti-sidang-pemilihan-wapres"
-    },
-    {
-      "id": "7755e2a4a88cd8d9",
-      "title": "Deputy Minister of Manpower: Vocational training opens the way to the world of work and entrepreneurship",
-      "description": "Deputy Minister of Manpower Afriansyah Noor emphasized that vocational training is one of the efforts to ...",
-      "originalTitle": "Wamenaker: Pelatihan vokasi buka jalan ke dunia kerja dan wirausaha",
-      "originalDescription": "Wakil Menteri Ketenagakerjaan (Wamenaker) Afriansyah Noor menegaskan pelatihan vokasi menjadi salah satu upaya ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/95f25ec3-d937-4024-ade1-c5c8b2d4a991.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T01:46:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913951/wamenaker-pelatihan-vokasi-buka-jalan-ke-dunia-kerja-dan-wirausaha"
-    },
-    {
-      "id": "5028b933372bbe53",
-      "title": "Friday, the Indonesian Agency for Meteorology, Climatology, and Geophysics (BMKG) forecasts rain in most areas of Indonesia.",
-      "description": "The Agency for Meteorology, Climatology, and Geophysics (BMKG) forecasts that the weather in most regions of Indonesia has the potential to ...",
-      "originalTitle": "Jumat, BMKG prakirakan cuaca sebagian besar wilayah Indonesia hujan",
-      "originalDescription": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memprakirakan cuaca sebagian besar wilayah di Indonesia berpotensi ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/Prediksi-puncak-musim-hujan-di-Banten-25112024-pma-2.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T01:43:36+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913947/jumat-bmkg-prakirakan-cuaca-sebagian-besar-wilayah-indonesia-hujan"
-    },
-    {
-      "id": "916a2a2b7ead8205",
-      "title": "Land from Waqf Excavation: Is It Permissible to Utilize It Outside the Waqf Location?",
-      "description": "The construction of a mosque on waqf land sometimes leaves behind excavated soil. May that soil be utilized outside the waqf location?",
-      "originalTitle": "Tanah Hasil Galian Wakaf, Bolehkah Dimanfaatkan di Luar Lokasi Wakaf?",
-      "originalDescription": "Pembangunan masjid di atas tanah wakaf terkadang menyisakan tanah hasil galian. Bolehkah tanah tersebut dimanfaatkan di luar lokasi wakaf?",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-11t085946717_1796954672.webp",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Mosques and Civilization"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T01:30:56+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/tanah-hasil-galian-wakaf-bolehkah-dimanfaatkan-di-luar-lokasi-wakaf-75R8U"
-    },
-    {
-      "id": "fb6000e5743d1a89",
-      "title": "Forgot your KK number? Here are 3 ways to check it online using your NIK",
-      "description": "The Family Card (KK) is one of the important civil registration documents for various administrative purposes. ...",
-      "originalTitle": "Lupa nomor KK? Ini 3 cara cek online menggunakan NIK",
-      "originalDescription": "Kartu Keluarga (KK) merupakan salah satu dokumen kependudukan yang penting untuk berbagai keperluan administrasi. ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2021/08/28/22.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini",
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T00:58:50+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913915/lupa-nomor-kk-ini-3-cara-cek-online-menggunakan-nik"
-    },
-    {
-      "id": "2971e2dff381730a",
-      "title": "Shock Over Man’s Corpse in Selokan Lumbir, Banyumas, Face Disfigured Unrecognizable",
-      "description": "Residents of Karanggayam Village found a man's corpse in a drainage ditch along the Yogyakarta‑Bandung route. The condition of the face is difficult to recognize, and the victim's identity is still unknown.",
-      "originalTitle": "Geger Mayat Pria di Selokan Lumbir Banyumas, Wajah Rusak Tak Dikenali",
-      "originalDescription": "Warga Desa Karanggayam temukan mayat pria di selokan tepi jalur Yogyakarta-Bandung. Kondisi wajah sulit dikenali, identitas korban masih belum diketahui.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/evakuasi-jenazah-di-lumbir-banyumas-1796907945846_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T00:31:56+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8792812/geger-mayat-pria-di-selokan-lumbir-banyumas-wajah-rusak-tak-dikenali"
-    },
-    {
-      "id": "b4b6ea934d5c0891",
-      "title": "Today, the MPR Plenary Session is being held to elect a new vice president.",
-      "description": "The People's Consultative Assembly of the Republic of Indonesia (MPR RI) held a Plenary Session of the MPR RI on Friday (12/11) with ...",
-      "originalTitle": "Hari ini Sidang Paripurna MPR digelar untuk hasilkan wapres baru",
-      "originalDescription": "Majelis Permusyawaratan Rakyat Republik Indonesia (MPR RI) pada Jumat (11/12) menggelar Sidang Paripurna MPR RI dengan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/Penetapan-nomor-urut-cawapres-di-MPR-021226-RIV-1.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T00:25:15+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913883/hari-ini-sidang-paripurna-mpr-digelar-untuk-hasilkan-wapres-baru"
-    },
-    {
-      "id": "7b51a1a415a39ab9",
-      "title": "Coalition rejects claims of targeting Sanaa University, warns Houthis against attacks on Saudi civilian facilities",
-      "description": "RIYADH — The Coalition to Restore Legitimacy in Yemen has denied claims circulated by accounts and media outlets affiliated with the terrorist Houthi militia that the Coalition targeted educational facilities at Sanaa University.Coalition spokesperson Maj. Gen. Turki Al-Maliki said on Friday the claims were completely false, stressing that neither the university nor its educational facilities had been targeted by the Coalition.Al-Maliki explained that the circulation of such claims by Houthi-affiliated accounts was merely an attempt to justify attacks on civilian objects and fabricate baseless pretexts for the militia’s continued targeting of civilians and civilian objects.He warned that any attempt to carry out a hostile act against a civilian facility in Saudi Arabia would have repercussions for which the Houthi militia would bear responsibility.Al-Maliki reaffirmed that the Coalition’s strikes are publicly announced and conducted in accordance with international humanitarian law and its customary rules.",
-      "originalTitle": "Coalition rejects claims of targeting Sanaa University, warns Houthis against attacks on Saudi civilian facilities",
-      "originalDescription": "RIYADH — The Coalition to Restore Legitimacy in Yemen has denied claims circulated by accounts and media outlets affiliated with the terrorist Houthi militia that the Coalition targeted educational facilities at Sanaa University.Coalition spokesperson Maj. Gen. Turki Al-Maliki said on Friday the claims were completely false, stressing that neither the university nor its educational facilities had been targeted by the Coalition.Al-Maliki explained that the circulation of such claims by Houthi-affiliated accounts was merely an attempt to justify attacks on civilian objects and fabricate baseless pretexts for the militia’s continued targeting of civilians and civilian objects.He warned that any attempt to carry out a hostile act against a civilian facility in Saudi Arabia would have repercussions for which the Houthi militia would bear responsibility.Al-Maliki reaffirmed that the Coalition’s strikes are publicly announced and conducted in accordance with international humanitarian law and its customary rules.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/11/2807669.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T00:17:27+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666888/saudi-arabia/coalition-denies-targeting-sanaa-university-warns-houthis-against-civilian-attacks"
-    },
-    {
-      "id": "cece4623c0a8e9ae",
-      "title": "Has the 2026 PIP fund not yet been credited to your account? Here are 6 reasons why",
-      "description": "The Smart Indonesia Program (PIP) is one of the government's educational assistance programs aimed at helping ...",
-      "originalTitle": "Dana PIP 2026 belum masuk rekening? Ini 6 penyebabnya",
-      "originalDescription": "Program Indonesia Pintar (PIP) merupakan salah satu bantuan pendidikan dari pemerintah yang ditujukan untuk membantu ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2022/07/28/20220611_110233.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini",
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T00:13:02+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5913871/dana-pip-2026-belum-masuk-rekening-ini-6-penyebabnya"
     }
   ]
 }
