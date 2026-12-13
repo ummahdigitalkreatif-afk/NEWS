@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-13T17:25:53.263970+00:00",
+  "lastUpdated": "2026-12-13T19:30:27.736344+00:00",
   "total": 500,
-  "newArticles": 260,
+  "newArticles": 238,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
+      "accepted": 8,
+      "filtered": 42,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 18,
-      "filtered": 82,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 50,
+      "raw": 47,
       "accepted": 19,
-      "filtered": 31,
+      "filtered": 28,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
-      "filteredFootball": 16,
+      "accepted": 19,
+      "filtered": 31,
+      "filteredFootball": 19,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,267 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 323,
+    "translatedArticles": 321,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6380
+    "cacheEntries": 6408
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "3befb5bebc42c843",
+      "title": "8.159 Motorists Violating Traffic Rules Were Enforced Across Saudi Arabia",
+      "description": "Saudi Arabia’s Traffic Authority organized 8,159 rule-violating motorcycles during field operations across various regions between December 6 and 12, 2026.",
+      "originalTitle": "8.159 Sepeda Motor Melanggar Aturan Ditertibkan di Seluruh Arab Saudi",
+      "originalDescription": "Otoritas Lalu Lintas Arab Saudi menertibkan 8.159 sepeda motor yang melanggar aturan dalam operasi lapangan di berbagai wilayah antara 6 hingga 12 Desember 2026.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797178268685-rx-1Z1t7.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T19:18:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/3rvd77806"
+    },
+    {
+      "id": "5f8211d452b22568",
+      "title": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
+      "description": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian At least one person has been killed and several others injured in an Israeli drone attack in Khan Younis, Al Jazeera reported on Sunday, citing Nasser Hospital, bringing the total number of Palestinians killed by Israeli drone strikes since dawn to seven.",
+      "originalTitle": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
+      "originalDescription": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian At least one person has been killed and several others injured in an Israeli drone attack in Khan Younis, Al Jazeera reported on Sunday, citing Nasser Hospital, bringing the total number of Palestinians killed by Israeli drone strikes since dawn to seven.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T18:56:39+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-seven-after-israeli-attack-khan-younis-kills-least"
+    },
+    {
+      "id": "62180e8068e40b57",
+      "title": "Imam Schedule For Masjid al Haram and Nabawi (Updated)",
+      "description": "The Islamic Information Imam Schedule For Masjid al Haram and Nabawi (Updated) Updated Imam schedule for Grand Mosque and Prophet's Mosque. Imam Schedule For Masjid al Haram and Nabawi (Updated) Zahra Ashfaq .",
+      "originalTitle": "Imam Schedule For Masjid al Haram and Nabawi (Updated)",
+      "originalDescription": "The Islamic Information Imam Schedule For Masjid al Haram and Nabawi (Updated) Updated Imam schedule for Grand Mosque and Prophet's Mosque. Imam Schedule For Masjid al Haram and Nabawi (Updated) Zahra Ashfaq .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2024/04/imam-schedule-masjid-al-haram-and-masjid-an-nabawi-jpg.webp",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T18:42:24+00:00",
+      "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
+    },
+    {
+      "id": "58685336f3af880f",
+      "title": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency",
+      "description": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency Two children were killed and 17 civilians injured in Houthi shelling and sniper attacks on the beseiged city of Taiz, according to the Saudi-backed Yemeni government-affiliated news agency. The Houthis targeted over a dozen “residential neighbourhoods and populated areas”, injuring civilians, including children, women and the elderly, the agency added.",
+      "originalTitle": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency",
+      "originalDescription": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency Two children were killed and 17 civilians injured in Houthi shelling and sniper attacks on the beseiged city of Taiz, according to the Saudi-backed Yemeni government-affiliated news agency. The Houthis targeted over a dozen “residential neighbourhoods and populated areas”, injuring civilians, including children, women and the elderly, the agency added.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T18:27:36+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-killed-17-civilians-injured-houthi-attacks-taiz-says-yemen"
+    },
+    {
+      "id": "0e63421e6de7bb68",
+      "title": "Houthis, Yemeni government blame each other for Taiz seige",
+      "description": "Houthis, Yemeni government blame each other for Taiz seige Yemen’s top diplomat Afrah al-Zouba said on Sunday that the Houthis have tightened the siege and cut internet services in Taiz to force the city into submission. “Families cannot call for help or find out whether their loved ones are safe,” she said in a post on X. “With roads blocked, patients are struggling to reach hospitals. The siege of Taiz must end now. Roads into and out of the city must reopen, and the Houthis must be held accountable for their heinous crimes against civilians,” said al-Zouba. The Gulf Cooperation Council (GCC) has condemned the continued escalation by the Houthis in Yemen’s Taiz city. However, the Houthis said that convoys are entering the city and that shipments are being withheld inside the city itself by government forces. They have also accused the Saudi-backed Yemeni government of attacking civilians despite their claims that they only target Houthi positions, with seven people, including six children, killed in an attack on Saada province on Sunday.",
+      "originalTitle": "Houthis, Yemeni government blame each other for Taiz seige",
+      "originalDescription": "Houthis, Yemeni government blame each other for Taiz seige Yemen’s top diplomat Afrah al-Zouba said on Sunday that the Houthis have tightened the siege and cut internet services in Taiz to force the city into submission. “Families cannot call for help or find out whether their loved ones are safe,” she said in a post on X. “With roads blocked, patients are struggling to reach hospitals. The siege of Taiz must end now. Roads into and out of the city must reopen, and the Houthis must be held accountable for their heinous crimes against civilians,” said al-Zouba. The Gulf Cooperation Council (GCC) has condemned the continued escalation by the Houthis in Yemen’s Taiz city. However, the Houthis said that convoys are entering the city and that shipments are being withheld inside the city itself by government forces. They have also accused the Saudi-backed Yemeni government of attacking civilians despite their claims that they only target Houthi positions, with seven people, including six children, killed in an attack on Saada province on Sunday.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T18:17:44+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige"
+    },
+    {
+      "id": "903388a9d4304c26",
+      "title": "Saudi air strikes target Yemen’s Houthis in Taiz",
+      "description": "Saudi air strikes target Yemen’s Houthis in Taiz Saudi coalition forces carried out a series of air strikes against Yemen’s Houthis north of Taiz, according to Yemen's Saudi-backed government army media on Sunday. Houthi military positions and equipment were targeted in Wadi Aman and on al-Khamsin street north of Taiz, and an air strike hit a Houthi command centre in Wadi Hanash, west of Taiz, Taiz Axis Media Center said on X.",
+      "originalTitle": "Saudi air strikes target Yemen’s Houthis in Taiz",
+      "originalDescription": "Saudi air strikes target Yemen’s Houthis in Taiz Saudi coalition forces carried out a series of air strikes against Yemen’s Houthis north of Taiz, according to Yemen's Saudi-backed government army media on Sunday. Houthi military positions and equipment were targeted in Wadi Aman and on al-Khamsin street north of Taiz, and an air strike hit a Houthi command centre in Wadi Hanash, west of Taiz, Taiz Axis Media Center said on X.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T18:11:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-target-yemens-houthis-taiz"
+    },
+    {
+      "id": "4a7e7672d80e40de",
+      "title": "Saudi Arabia and Muslim Countries Condemn Israel’s Latest Attacks on Gaza",
+      "description": "The foreign ministers of Saudi Arabia, Turkey, Egypt, Indonesia, Jordan, Pakistan, Qatar, and the United Arab Emirates strongly condemned Israel's latest attack in Gaza.",
+      "originalTitle": "Arab Saudi dan Negara-negara Muslim Kecam Serangan Terbaru Israel di Gaza",
+      "originalDescription": "Para menteri luar negeri Arab Saudi, Turki, Mesir, Indonesia, Yordania, Pakistan, Qatar, dan Uni Emirat Arab mengecam keras serangan Israel terbaru di Gaza.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797182479417-fKfIzIxd.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine",
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T17:56:00+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wcdb3x7km"
+    },
+    {
+      "id": "7b755f657e5b1aab",
+      "title": "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
+      "description": "IRGC says it captured ‘intact’ US drone south of Qeshm Island Iran’s Islamic Revolutionary Guard Corps (IRGC) said on Sunday that its forces captured its 12th US MQM-170 drone in the sky \"completely intact\", south of Qeshm Island, using \"modern electronic warfare systems\". “Every drone captured from the skies of Iran is another sign of the heavy costs added to the record of American commanders; medals that this time indicate not honor, but the failure of their equipment against the knowledge and initiative of young Iranian officers,” the IRGC said in a statement carried by Tasnim news agency.",
+      "originalTitle": "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
+      "originalDescription": "IRGC says it captured ‘intact’ US drone south of Qeshm Island Iran’s Islamic Revolutionary Guard Corps (IRGC) said on Sunday that its forces captured its 12th US MQM-170 drone in the sky \"completely intact\", south of Qeshm Island, using \"modern electronic warfare systems\". “Every drone captured from the skies of Iran is another sign of the heavy costs added to the record of American commanders; medals that this time indicate not honor, but the failure of their equipment against the knowledge and initiative of young Iranian officers,” the IRGC said in a statement carried by Tasnim news agency.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T17:54:05+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-captured-intact-us-drone-south-qeshm-island"
+    },
+    {
+      "id": "ad531b2c88498712",
+      "title": "Resident Arrested for Distributing Cannabis Narcotics in Riyadh",
+      "description": "Officers of the General Directorate of Mujahideen arrested a resident in Riyadh and took legal action in accordance with regulations.",
+      "originalTitle": "Warga Ditangkap karena Edarkan Bahan Ganja Narkotika di Riyadh",
+      "originalDescription": "Petugas Direktorat Umum Mujahidin menangkap seorang warga di Riyadh dan mengambil tindakan hukum sesuai peraturan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797180758833-prPgPbka.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-13T17:42:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/g1mz1e1z2"
+    },
+    {
+      "id": "732657be814f1a6e",
+      "title": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’",
+      "description": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’ Israel's new Foreign Minister Yair Lapid ruled out the establishment of a Palestinian state “in the coming years” on Sunday during a handover ceremony with his predecessor Gideon Saar. “Another truth, one that many of our friends around the world will not like to hear, is that a Palestinian state will not be established in the coming years,” he posted on X, saying that “it is not feasible from a security standpoint, and after October 7, there is no majority for it in Israel either.” “Relations with the Palestinians are not a zero-sum game. Our options are not a dangerous Palestinian terror state or nothing. There are many options in between,” he added. Lapid called for greater engagement with the international community to oppose claims Israel is committing genocide in Gaza and apartheid against Palestinians in the occupied West Bank. “If someone thinks there is apartheid here, we need to prove to them that there isn’t. If someone thinks there was a genocide in Gaza, we need to explain to them why that is a blood libel and how Hamas uses its children as ‘human shields’,” he continued. Part of this, he said, includes prosecuting “Jewish terrorism in Judea and Samaria”. He also called Palestinian suffering a “humanitarian tragedy” that does “nothing to contribute to Israel’s security”. “What we will offer is cautious progress, step by step. We will make a genuine effort to improve the situation with the Palestinians in Judea and Samaria and to implement President Trump’s 20-point plan in Gaza,” Lapid wrote on X. “We will fight Hamas, Hezbollah, and certainly Iran, but our goal is for the day to come when the State of Israel lives in peace with its neighbors.” אני רוצה להגיד משהו למי שמקשיב בחוץ: ישראל שאתם זוכרים וישראל שאתם אוהבים לא הלכה לשום מקום. היא פה, היא קיימת, ועכשיו היא גם חזרה לשלטון. ישראל הלכה לאיבוד לתקופה מסויימת, אבל היא מצאה מחדש את דרכה. אני לא מבקש שתאמינו לנו באופן",
+      "originalTitle": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’",
+      "originalDescription": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’ Israel's new Foreign Minister Yair Lapid ruled out the establishment of a Palestinian state “in the coming years” on Sunday during a handover ceremony with his predecessor Gideon Saar. “Another truth, one that many of our friends around the world will not like to hear, is that a Palestinian state will not be established in the coming years,” he posted on X, saying that “it is not feasible from a security standpoint, and after October 7, there is no majority for it in Israel either.” “Relations with the Palestinians are not a zero-sum game. Our options are not a dangerous Palestinian terror state or nothing. There are many options in between,” he added. Lapid called for greater engagement with the international community to oppose claims Israel is committing genocide in Gaza and apartheid against Palestinians in the occupied West Bank. “If someone thinks there is apartheid here, we need to prove to them that there isn’t. If someone thinks there was a genocide in Gaza, we need to explain to them why that is a blood libel and how Hamas uses its children as ‘human shields’,” he continued. Part of this, he said, includes prosecuting “Jewish terrorism in Judea and Samaria”. He also called Palestinian suffering a “humanitarian tragedy” that does “nothing to contribute to Israel’s security”. “What we will offer is cautious progress, step by step. We will make a genuine effort to improve the situation with the Palestinians in Judea and Samaria and to implement President Trump’s 20-point plan in Gaza,” Lapid wrote on X. “We will fight Hamas, Hezbollah, and certainly Iran, but our goal is for the day to come when the State of Israel lives in peace with its neighbors.” אני רוצה להגיד משהו למי שמקשיב בחוץ: ישראל שאתם זוכרים וישראל שאתם אוהבים לא הלכה לשום מקום. היא פה, היא קיימת, ועכשיו היא גם חזרה לשלטון. ישראל הלכה לאיבוד לתקופה מסויימת, אבל היא מצאה מחדש את דרכה. אני לא מבקש שתאמינו לנו באופן ",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-13T17:38:30+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/lapid-rules-out-palestinian-statehood-coming-years"
+    },
     {
       "id": "51c9cd1f852b455c",
       "title": "Acting US Embassy Official Discusses Strengthening Consular Cooperation with Saudi Foreign Ministry",
@@ -12573,261 +12824,6 @@
       "region": "",
       "publishedAt": "2026-12-10T22:34:10+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-says-new-government-doesnt-change-israels-settler-colonial-nature"
-    },
-    {
-      "id": "2d637662ca66c815",
-      "title": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place",
-      "description": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place The United States embassy in Israel congratulated Prime Minister Gadi Eisenkot and encouraged him to move forward with the \"20-Point Peace Plan for Gaza\". \"The United States looks forward to continuing to work closely with Israel and advancing our shared priorities and interests, including coordinating efforts to counter Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-Point Peace Plan for Gaza,\" the embassy said in a statement. The Abraham Accords refer to the normalisation of relations between Israel and three Arab countries in 2020: the United Arab Emirates, Bahrain, and Morocco.",
-      "originalTitle": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place",
-      "originalDescription": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place The United States embassy in Israel congratulated Prime Minister Gadi Eisenkot and encouraged him to move forward with the \"20-Point Peace Plan for Gaza\". \"The United States looks forward to continuing to work closely with Israel and advancing our shared priorities and interests, including coordinating efforts to counter Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-Point Peace Plan for Gaza,\" the embassy said in a statement. The Abraham Accords refer to the normalisation of relations between Israel and three Arab countries in 2020: the United Arab Emirates, Bahrain, and Morocco.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T22:22:01+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-congratulates-israels-eisenkot-and-seeks-progress-gaza-plan"
-    },
-    {
-      "id": "170b6e46f9df8154",
-      "title": "British prime minister says ready for ‘new phase’ of relations with Israel",
-      "description": "British prime minister says ready for ‘new phase’ of relations with Israel UK's Prime Minister Andy Burnham has sent his congratulations to Gadi Eisenkot on forming a new government. “Now is the time for change and the beginning of a new phase in UK-Israel relations and I will reach out to the new Prime Minister in that spirit,” said Burnham in a statement. “I hope this can be a moment that helps to reinvigorate the two-state solution, end the humanitarian crisis in Gaza and secure peace and security for both Israelis and Palestinians,” he added.",
-      "originalTitle": "British prime minister says ready for ‘new phase’ of relations with Israel",
-      "originalDescription": "British prime minister says ready for ‘new phase’ of relations with Israel UK's Prime Minister Andy Burnham has sent his congratulations to Gadi Eisenkot on forming a new government. “Now is the time for change and the beginning of a new phase in UK-Israel relations and I will reach out to the new Prime Minister in that spirit,” said Burnham in a statement. “I hope this can be a moment that helps to reinvigorate the two-state solution, end the humanitarian crisis in Gaza and secure peace and security for both Israelis and Palestinians,” he added.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T22:13:17+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel"
-    },
-    {
-      "id": "bacc68418fe53375",
-      "title": "Body of Pilot from Helicopter Crash in Jayawijaya Forest Evacuated to Wamena",
-      "description": "SAR team successfully evacuated the body of helicopter pilot Edwin in Jayawijaya, Papua. Three passengers survived, the search for the other victim is still ongoing.",
-      "originalTitle": "Jenazah Pilot Heli yang Jatuh di Hutan Jayawijaya Dievakuasi ke Wamena",
-      "originalDescription": "Tim SAR berhasil evakuasi jenazah pilot helikopter Edwin di Jayawijaya, Papua. Tiga penumpang selamat, pencarian satu korban lainnya masih berlanjut.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/10/tim-sar-gabungan-mengevakuasi-jenazah-pilot-helikopter-yang-jatuh-di-jayawijaya-1796901579074_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T22:01:03+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8792766/jenazah-pilot-heli-yang-jatuh-di-hutan-jayawijaya-dievakuasi-ke-wamena"
-    },
-    {
-      "id": "67aacb7840166c59",
-      "title": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible",
-      "description": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible Leader of Israel's Joint List Party Yousef Jabareen commented on Gadi Eisenkot's parliamentary approval for a new Israeli government, saying that \"without the historic vote by Arab citizens, this change would not have been possible\", referring to Palestinian citizens of Israel. “We brought this moment about with our own hands,\" Jabareen said in a post on X, adding that \"today we completed the process our community began\". “The challenges are great, and the struggle for equality and peace is at the heart of our path. Together with us, real change is certainly possible,\" he said. הבאנו במו ידינו את הרגע הזה. כי בלי ההצבעה ההיסטורית של האזרחים הערבים, השינוי הזה לא היה מתאפשר, והיום השלמנו את המהלך שהציבור שלנו התחיל. האתגרים גדולים, והמאבק למען שוויון ושלום הוא ביסוד דרכנו. יחד איתנו, השינוי האמיתי בהחלט אפשרי. — Yousef Jabareen (@DrJabareen) December 10, 2026",
-      "originalTitle": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible",
-      "originalDescription": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible Leader of Israel's Joint List Party Yousef Jabareen commented on Gadi Eisenkot's parliamentary approval for a new Israeli government, saying that \"without the historic vote by Arab citizens, this change would not have been possible\", referring to Palestinian citizens of Israel. “We brought this moment about with our own hands,\" Jabareen said in a post on X, adding that \"today we completed the process our community began\". “The challenges are great, and the struggle for equality and peace is at the heart of our path. Together with us, real change is certainly possible,\" he said. הבאנו במו ידינו את הרגע הזה. כי בלי ההצבעה ההיסטורית של האזרחים הערבים, השינוי הזה לא היה מתאפשר, והיום השלמנו את המהלך שהציבור שלנו התחיל. האתגרים גדולים, והמאבק למען שוויון ושלום הוא ביסוד דרכנו. יחד איתנו, השינוי האמיתי בהחלט אפשרי. — Yousef Jabareen (@DrJabareen) December 10, 2026",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T21:59:22+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-led-joint-list-leader-says-arab-citizens-historic-vote-made"
-    },
-    {
-      "id": "29628b9b85525781",
-      "title": "Siti Khadijah wins big, Ammar Haikal sweeps ABPBH 38",
-      "description": "KUALA LUMPUR: The double victory of Siti Khadijah Halim and the success of Ammar Haikal with the song \"Gila Bayang\" were among the most attention-grabbing moments during the early announcement of the results for six categories of the 38th Berita Harian Popular Star Awards (ABPBH) in the sensational program Melodi, broadcast on TV3 last night.",
-      "originalTitle": "Siti Khadijah menang berganda, Ammar Haikal gegar ABPBH 38",
-      "originalDescription": "KUALA LUMPUR: Kemenangan berganda Siti Khadijah Halim dan kejayaan Ammar Haikal menerusi lagu Gila Bayang menjadi antara detik paling mencuri perhatian pada pengumuman awal keputusan enam kategori Anugerah Bintang Popular Berita Harian (ABPBH) Ke-38 dalam program sensasi, Melodi yang disiarkan TV3, malam tadi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/MelodiPreludeLiner_BHfield_image_listing_featured_v2.var_1796910970.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-10T21:56:12+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1754251/siti-khadijah-menang-berganda-ammar-haikal-gegar-abpbh-38"
-    },
-    {
-      "id": "4bc6696cad1e2f5f",
-      "title": "Coalition Denies Houthi Claims of Attack on Educational Facilities at Sana'a University",
-      "description": "The spokesperson for the Saudi-led coalition denied the Houthi group’s allegation that the coalition attacked educational facilities at Sanaa University.",
-      "originalTitle": "Koalisi Bantah Klaim Houthi Soal Serangan ke Fasilitas Pendidikan di Universitas Sana'a",
-      "originalDescription": "Juru bicara Koalisi Arab Saudi membantah tuduhan kelompok Houthi yang menyebut koalisi menyerang fasilitas pendidikan di Universitas Sana'a.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796939039776--Zpa0IYQ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-10T21:44:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/iaf37nu0a"
-    },
-    {
-      "id": "c40a3c56708df73a",
-      "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
-      "description": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
-      "originalTitle": "US Muslim group demands federal probe after emailed threats sent to mosques",
-      "originalDescription": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aeffa-1796927482.jpg?resize=1920%2C1440",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T21:36:58+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques"
-    },
-    {
-      "id": "ffcb195ed36e6ea0",
-      "title": "Hajj Dam in Indonesia: How to Pay Online",
-      "description": "JAKARTA — The National Zakat Collection Agency (Baznas) of the Republic of Indonesia is optimizing the implementation of the Hajj dam (penalty) domestically by involving local livestock farmers. Through the DAM Hadyu service for the 1448 AH/2027 CE Hajj season,...",
-      "originalTitle": "Dam Haji di Tanah Air, Begini Cara Bayar Secara Online",
-      "originalDescription": "JAKARTA — Badan Amil Zakat Nasional (Baznas) RI mengoptimalkan pelaksanaan dam (denda) haji di dalam negeri dengan melibatkan peternak lokal. Melalui layanan DAM Hadyu musim haji 1448 H/2027 M,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/012963900-1781062288-830-556.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T21:00:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpu4yq416/dam-haji-di-tanah-air-begini-cara-bayar-secara-online"
-    },
-    {
-      "id": "9021155593626e0b",
-      "title": "The Ruling on Playing Games That Use the Term \"Godlike\"",
-      "description": "The term “Godlike” in an online game literally means resembling God. Does playing that game cause kufr?",
-      "originalTitle": "Hukum Memainkan Game yang di Dalamnya Menggunakan Istilah Godlike",
-      "originalDescription": "Istilah Godlike dalam salah satu game online secara harfiah berarti menyerupai Tuhan. Apakah memainkan game tersebut dapat menyebabkan kekufuran?",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-10t102327300_1796873396.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-10T21:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/bahtsul-masail/hukum-memainkan-game-yang-di-dalamnya-menggunakan-istilah-godlike-XZgY1"
-    },
-    {
-      "id": "356de6740baf465e",
-      "title": "More than 100 US mosques, Islamic schools targeted by bomb threats",
-      "description": "More than 100 US mosques, Islamic schools targeted by bomb threats Submitted by MEE staff on Thu, 12/10/2026 - 17:33 There has been a 112 percent increase in anti-Muslim hate incidents over last year, advocacy group says The Islamic Society of Baltimore, in Maryland, is seen on the institution's website (Screengrab) Off Muslim-American civil society and advocacy groups are warning mosques, Islamic schools, and other Muslim institutions nationwide to be on high alert and report concerns to law enforcement after more than 100 sites received bomb threats potentially coming from a singular source. Both the Muslim Public Affairs Council (Mpac) and the Council on American Islamic Relations (Cair) are hosting virtual safety trainings for community members on Thursday. Some mosques cancelled congregational prayer services, while other sites went into lockdown when the threat was first received, according to email announcements sent to worshippers seen by Middle East Eye. The FBI is aware of the threats, and all institutions are working with local law enforcement, a community advocate told MEE. At least 50 sites received the following email, which the source also shared with MEE: \"We are the terrorist group Doomsday Tomahawk, and we are writing to inform you that there are improvised explosive devices inside your building, a couple containing mercury, and many others containing RDX. Once they detonate, we will proceed to open fire on you and your children. Good luck.\" Variations on this message were previously sent to other sites. Little is known about the group except that it has been suspected of being behind the bomb threats made to European airlines last month. In an email on Wednesday, Mpac urged mosques to request increased patrols or security measures from law enforcement, review existing procedures, communicate effectively with congregants, and remain vigilant. Increased security presence The threats have so far not been deemed credible by investigators. But Muslim c",
-      "originalTitle": "More than 100 US mosques, Islamic schools targeted by bomb threats",
-      "originalDescription": "More than 100 US mosques, Islamic schools targeted by bomb threats Submitted by MEE staff on Thu, 12/10/2026 - 17:33 There has been a 112 percent increase in anti-Muslim hate incidents over last year, advocacy group says The Islamic Society of Baltimore, in Maryland, is seen on the institution's website (Screengrab) Off Muslim-American civil society and advocacy groups are warning mosques, Islamic schools, and other Muslim institutions nationwide to be on high alert and report concerns to law enforcement after more than 100 sites received bomb threats potentially coming from a singular source. Both the Muslim Public Affairs Council (Mpac) and the Council on American Islamic Relations (Cair) are hosting virtual safety trainings for community members on Thursday. Some mosques cancelled congregational prayer services, while other sites went into lockdown when the threat was first received, according to email announcements sent to worshippers seen by Middle East Eye. The FBI is aware of the threats, and all institutions are working with local law enforcement, a community advocate told MEE. At least 50 sites received the following email, which the source also shared with MEE: \"We are the terrorist group Doomsday Tomahawk, and we are writing to inform you that there are improvised explosive devices inside your building, a couple containing mercury, and many others containing RDX. Once they detonate, we will proceed to open fire on you and your children. Good luck.\" Variations on this message were previously sent to other sites. Little is known about the group except that it has been suspected of being behind the bomb threats made to European airlines last month. In an email on Wednesday, Mpac urged mosques to request increased patrols or security measures from law enforcement, review existing procedures, communicate effectively with congregants, and remain vigilant. Increased security presence The threats have so far not been deemed credible by investigators. But Muslim c",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Screenshot%202026-12-10%20at%202.53.35%E2%80%AFPM.png.jpg?itok=ud9_XA5j",
-      "category": "Muslim World",
-      "tags": [
-        "Muslim World",
-        "Islamophobia and Discrimination",
-        "Mosques and Civilization",
-        "Islamic Education",
-        "The Quran and Hadith"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-10T20:33:46+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/more-50-us-mosques-islamic-schools-targeted-same-bomb-threat"
     }
   ]
 }
