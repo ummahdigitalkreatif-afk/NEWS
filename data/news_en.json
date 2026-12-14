@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-14T06:07:30.841231+00:00",
+  "lastUpdated": "2026-12-14T08:42:23.076359+00:00",
   "total": 500,
-  "newArticles": 225,
+  "newArticles": 220,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 15,
+  "sourcesFailed": 5,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,12 +22,12 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 32,
-      "accepted": 6,
-      "filtered": 26,
+      "raw": 21,
+      "accepted": 4,
+      "filtered": 17,
       "filteredFootball": 0,
-      "translated": 31,
-      "translationPartial": 1,
+      "translated": 21,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -45,39 +45,39 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "success",
-      "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     {
       "name": "ANTARA Dunia",
-      "status": "success",
-      "raw": 20,
-      "accepted": 3,
-      "filtered": 17,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "success",
-      "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     {
       "name": "Middle East Eye",
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 9,
+      "filtered": 91,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 22,
-      "filtered": 28,
+      "accepted": 23,
+      "filtered": 27,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 17,
-      "filtered": 33,
-      "filteredFootball": 25,
+      "accepted": 20,
+      "filtered": 30,
+      "filteredFootball": 21,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 0,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,318 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 306,
+    "translatedArticles": 305,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6667
+    "cacheEntries": 6747
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6a24c00f82f0cb9e",
+      "title": "‘A human slaughterhouse’: The full story behind this photo",
+      "description": "‘A human slaughterhouse’: The full story behind this photo Submitted by Maha Hussaini on Fri, 12/11/2026 - 12:53 The photograph of Ahmed al-Sweirki being used as a human shield by Israeli soldiers captured one moment. What came before and after was a nightmare of death, torture and survival For more than two years, the photograph has circulated online: two zip-tied Palestinian men walking in front of an Israeli tank. Shared on social media by Israeli soldiers in March 2024, it offered a glimpse into the Israeli army’s widespread use of Palestinians as human shields during the Gaza genocide . But for Ahmed al-Sweirki, the man in the blue sweatshirt, the photograph captures only the tip of the iceberg: a single moment in a long and horrific ordeal he describes as “doomsday”. An ordeal that involved the death of his twin brother, starvation in a hospital basement, the killing of his neighbour by a sniper, summary executions of detainees and the degradation of being used as a human shield. Speaking to Middle East Eye for the first time, al-Sweirki recounted the events behind the infamous photograph and the shock that has stayed with him. It began in December 2023, nearly two months after Israel launched its invasion of Gaza as part of its genocide. Hunger was at its peak, with Israel having banned the entry of food into the Strip. Al-Sweirki, 29, and his twin brother, Muhammed, originally from the Shujaiya neighbourhood in eastern Gaza City, were sheltering on al-Sinaa Street in the west of the city. Their parents and other siblings were sheltering at al-Shifa Hospital, also in western Gaza City. With a few sacks of flour still at their home, the twins decided to retrieve them. But as they made their way back, Israeli artillery fire and drone strikes began rocking the area. “Muhammed was still alive. There was a sack of flour right beside him, and he told me, ‘Come and get this sack’ when another strike hit,” Sweirki recalled. He sustained minor shrapnel injuries to his",
+      "originalTitle": "‘A human slaughterhouse’: The full story behind this photo",
+      "originalDescription": "‘A human slaughterhouse’: The full story behind this photo Submitted by Maha Hussaini on Fri, 12/11/2026 - 12:53 The photograph of Ahmed al-Sweirki being used as a human shield by Israeli soldiers captured one moment. What came before and after was a nightmare of death, torture and survival For more than two years, the photograph has circulated online: two zip-tied Palestinian men walking in front of an Israeli tank. Shared on social media by Israeli soldiers in March 2024, it offered a glimpse into the Israeli army’s widespread use of Palestinians as human shields during the Gaza genocide . But for Ahmed al-Sweirki, the man in the blue sweatshirt, the photograph captures only the tip of the iceberg: a single moment in a long and horrific ordeal he describes as “doomsday”. An ordeal that involved the death of his twin brother, starvation in a hospital basement, the killing of his neighbour by a sniper, summary executions of detainees and the degradation of being used as a human shield. Speaking to Middle East Eye for the first time, al-Sweirki recounted the events behind the infamous photograph and the shock that has stayed with him. It began in December 2023, nearly two months after Israel launched its invasion of Gaza as part of its genocide. Hunger was at its peak, with Israel having banned the entry of food into the Strip. Al-Sweirki, 29, and his twin brother, Muhammed, originally from the Shujaiya neighbourhood in eastern Gaza City, were sheltering on al-Sinaa Street in the west of the city. Their parents and other siblings were sheltering at al-Shifa Hospital, also in western Gaza City. With a few sacks of flour still at their home, the twins decided to retrieve them. But as they made their way back, Israeli artillery fire and drone strikes began rocking the area. “Muhammed was still alive. There was a sack of flour right beside him, and he told me, ‘Come and get this sack’ when another strike hit,” Sweirki recalled. He sustained minor shrapnel injuries to his",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/IMG_6583.jpg.jpg?itok=tZmsHu2B",
+      "category": "Palestine",
+      "tags": [
+        "Palestine",
+        "End of times"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T08:19:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/human-slaughterhouse-full-story-behind-photo"
+    },
+    {
+      "id": "5ca6f0316d4d5465",
+      "title": "Civil Defense Declares Danger in Sharurah Area Has Passed",
+      "description": "The Saudi Civil Defense General Directorate announced that the danger in the Sharurah region has passed, following a previously issued emergency alert.",
+      "originalTitle": "Pertahanan Sipil Nyatakan Bahaya di Wilayah Sharurah Telah Berlalu",
+      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di wilayah Sharurah telah berlalu setelah sebelumnya dikeluarkan peringatan darurat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797235565703-Dc5buzdA.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T08:14:45+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/lmq8kb4xg"
+    },
+    {
+      "id": "5cdde12925debcdc",
+      "title": "Resident Arrested in Eastern Region for Distributing Hashish",
+      "description": "The Saudi Arabia General Directorate of Narcotics arrested a resident in the Eastern Region for distributing hashish and has referred him to the public prosecution.",
+      "originalTitle": "Warga Ditangkap di Wilayah Timur karena Edarkan Hasyis",
+      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap seorang warga di wilayah Timur karena mengedarkan hasyis dan telah menyerahkannya ke kejaksaan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797235793353-d1_jCu79.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T08:14:34+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/v5joodjme"
+    },
+    {
+      "id": "09d46f4e130196bc",
+      "title": "Polemic over the Land of Bandung High School 13: Seized by the Heirs, Dismissed by the West Java Provincial Government",
+      "description": "The party claiming to be heirs daringly locked SMAN 13 Bandung until students were briefly detained. The West Java Provincial Government emphasized that the land is a regional asset.",
+      "originalTitle": "Polemik Lahan SMA 13 Bandung: Disegel Ahli Waris, Ditepis Pemprov Jabar",
+      "originalDescription": "Pihak yang mengaku ahli waris nekat menggembok SMAN 13 Bandung hingga siswa sempat tertahan. Pemprov Jabar menegaskan lahan itu merupakan aset milik daerah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/gerbang-sman-13-bandung-yang-sempat-digembok-ahli-waris-hingga-mengakibatkan-siswa-tertahan-masuk-sekolah-1797216951957_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T07:56:22+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797528/polemik-lahan-sma-13-bandung-disegel-ahli-waris-ditepis-pemprov-jabar"
+    },
+    {
+      "id": "4691236b528ab1f5",
+      "title": "Indonesia’s Hajj Village and Efforts to Enhance the Quality of Services for Pilgrims",
+      "description": "JAKARTA -- The quality of the organization of the hajj worship is not only determined by the smoothness of the ritual implementation, but also by the availability of facilities, accessibility, and the comfort of the pilgrims while they are in the Holy Land. In...",
+      "originalTitle": "Kampung Haji Indonesia dan Upaya Meningkatkan Kualitas Pelayanan Jamaah",
+      "originalDescription": "JAKARTA -- Kualitas penyelenggaraan ibadah haji tidak hanya ditentukan oleh kelancaran pelaksanaan ritual ibadah, tetapi juga oleh ketersediaan fasilitas, aksesibilitas, dan kenyamanan jamaah selama berada di Tanah Suci. Dalam...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kabah-ilustrasi-_180530210639-733.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T07:49:41+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tpz9an430/kampung-haji-indonesia-dan-upaya-meningkatkan-kualitas-pelayanan-jamaah"
+    },
+    {
+      "id": "30337f1eb4dced94",
+      "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+      "description": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+      "originalTitle": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+      "originalDescription": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-04-16T161639Z_1148701397_RC2DOT9HUSPX_RTRMADP_3_INDIA-PROTESTS-1797228750.jpg?resize=1920%2C1440",
+      "category": "Muslim World",
+      "tags": [
+        "Muslim World",
+        "Islamophobia and Discrimination"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T07:45:38+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims"
+    },
+    {
+      "id": "834f58182c9f5d50",
+      "title": "Viral: Car Sways and Loses Control on Janger Toll Road, Collides with Other Vehicles",
+      "description": "The accident video involving two cars on the Jakarta‑Tangerang Toll Road went viral. One of the cars lost control and collided with another vehicle.",
+      "originalTitle": "Viral Mobil Oleng hingga Hilang Kendali di Tol Janger, Tabrak Kendaraan Lain",
+      "originalDescription": "Video kecelakaan melibatkan dua mobil di Tol Jakarta-Tangerang viral. Salah satu mobil hilang kendali hingga menabrak kendaraan lain.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/viral-mobil-oleng-hingga-hilang-kendali-di-tol-janger-1797233914718_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T07:39:42+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797496/viral-mobil-oleng-hingga-hilang-kendali-di-tol-janger-tabrak-kendaraan-lain"
+    },
+    {
+      "id": "7db03f9577ade62f",
+      "title": "Scholars and Cultural Figures Scheduled to Attend the 17th Haul of Gus Dur in Ciganjur",
+      "description": "The 17th Haul of Gus Dur in Ciganjur brought together ulama, national figures, and cultural figures. The event is open to the public and is also broadcast live.",
+      "originalTitle": "Ulama hingga Budayawan Dijadwalkan Hadiri Haul Ke-17 Gus Dur di Ciganjur",
+      "originalDescription": "Haul ke-17 Gus Dur di Ciganjur menghadirkan ulama, tokoh nasional, dan budayawan. Acara terbuka untuk umum serta disiarkan secara langsung pula.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/haul-gus-dur-2026_1797230894.webp",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T07:00:09+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/ulama-hingga-budayawan-dijadwalkan-hadiri-haul-ke-17-gus-dur-di-ciganjur-7bpXq"
+    },
+    {
+      "id": "bf597a2e6f957dc4",
+      "title": "3 Participants of the 2026 Healthy Walking Event Receive Umrah Prizes from the Pekanbaru City Government",
+      "description": "Three participants in the Pekanbaru Healthy Walking Event received free umrah trips. Mayor Agung hopes this will boost the spirit of public service.",
+      "originalTitle": "3 Peserta Gerak Jalan Sehat 2026 Dapat Hadiah Umrah dari Pemko Pekanbaru",
+      "originalDescription": "Tiga peserta Gerak Jalan Sehat di Pekanbaru menerima hadiah umrah gratis. Wali Kota Agung berharap ini meningkatkan semangat pelayanan masyarakat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/3-peserta-gerak-jalan-sehat-2026-dapat-hadiah-umrah-dari-pemko-pekanbaru-1797230786049_169.jpeg?w=360&q=90",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T06:47:12+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797368/3-peserta-gerak-jalan-sehat-2026-dapat-hadiah-umrah-dari-pemko-pekanbaru"
+    },
+    {
+      "id": "49ea55b40b587d91",
+      "title": "Students of Bandung Senior High School 13 Were Temporarily Held Up Because the Gate Was Sealed by the Heirs",
+      "description": "Hundreds of students from Bandung Senior High School 13 were temporarily unable to enter the school premises. The school gate was suddenly sealed off by parties claiming to be the heirs to the land.",
+      "originalTitle": "Siswa SMAN 13 Bandung Sempat Tertahan karena Gerbang Disegel Ahli Waris",
+      "originalDescription": "Ratusan siswa SMAN 13 Bandung sempat tak bisa masuk area sekolah. Gerbang sekolah itu tiba-tiba disegel oleh pihak yang mengaku sebagai ahli waris lahan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/gerbang-sman-13-bandung-yang-sempat-digembok-ahli-waris-hingga-mengakibatkan-siswa-tertahan-masuk-sekolah-1797216951957_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T06:36:39+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797332/siswa-sman-13-bandung-sempat-tertahan-karena-gerbang-disegel-ahli-waris"
+    },
+    {
+      "id": "658b7110beec1286",
+      "title": "Death Toll from Earthquake in Northwest China Rises to 61",
+      "description": "Chinese authorities reported that the death toll from the earthquake in the country’s northwest has risen to 61, with the majority in Gansu Province.",
+      "originalTitle": "Korban Tewas Gempa di Barat Laut Tiongkok Bertambah Jadi 61 Orang",
+      "originalDescription": "Otoritas Tiongkok melaporkan jumlah korban tewas akibat gempa di barat laut negara itu meningkat menjadi 61 orang, mayoritas di Provinsi Gansu.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797229670976-g8Q0-vOd.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T06:28:11+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/60d2mk3zj"
+    },
+    {
+      "id": "d2e67e6a5656234f",
+      "title": "Helicopter Pilot Who Crashed in Ciwidey Had Asked for Family’s Prayers Before Takeoff",
+      "description": "Major Pilot Cpn Anumerta Andri Hendriyana was killed in a helicopter crash in Ciwidey, West Java. His family remembered Major Andri as a pious person.",
+      "originalTitle": "Pilot Heli yang Jatuh di Ciwidey Sempat Minta Doa Keluarga Sebelum Terbang",
+      "originalDescription": "Pilot Mayor Cpn Anumerta Andri Hendriyana, gugur dalam kecelakaan helikopter di Ciwidey, Jawa Barat. Keluarga mengenang Mayor Andri sebagai sosok yang soleh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/pilot-helikopter-mayor-cpn-anumerta-andri-hendriyana-akan-dimakamkan-di-tmp-kusmah-bangsa-1797215710263_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T06:23:31+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797314/pilot-heli-yang-jatuh-di-ciwidey-sempat-minta-doa-keluarga-sebelum-terbang"
+    },
     {
       "id": "96a754d592d60ed4",
       "title": "KPK Highlights the Importance of Oversight and Transparency in the Management of Hajj Funds",
@@ -286,6 +588,31 @@
       "region": "",
       "publishedAt": "2026-12-14T05:46:55+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tq0te7366/kpk-soroti-pentingnya-pengawasan-dan-transparansi-dalam-pengelolaan-dana-haji"
+    },
+    {
+      "id": "d5bf3c95c75b4286",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "originalTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "originalDescription": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T05:33:36+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "15f8ecab512d1059",
@@ -413,6 +740,31 @@
       "region": "",
       "publishedAt": "2026-12-14T05:14:30+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/8p6mvkupd"
+    },
+    {
+      "id": "58fa633b5e34edf9",
+      "title": "Novita's Struggle, a Victim of Nomadic KKB in the Forest, Until Evacuated to Tiom Police Station",
+      "description": "Novita Aim (14) managed to escape after being kidnapped and taken hostage by the KKB (Free Papua Movement) in Mimika Regency, Central Papua. Novita successfully fled and was evacuated to the police station.",
+      "originalTitle": "Perjuangan Novita Korban KKB Nomaden di Hutan hingga Dievakuasi ke Polsek Tiom",
+      "originalDescription": "Novita Aim (14) berhasil kabur usai diculik dan disandera KKB di Kabupaten Mimika, Papua Tengah. Novita berhasil kabur dan dievakuasi ke kantor polisi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/remaja-novita-aim-15-berhasil-melarikan-diri-setelah-4-bulan-disandera-kkb-1797056411751_169.png?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T05:05:51+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797177/perjuangan-novita-korban-kkb-nomaden-di-hutan-hingga-dievakuasi-ke-polsek-tiom"
     },
     {
       "id": "8ccced9e4fca5f2e",
@@ -565,6 +917,32 @@
       "originalUrl": "https://www.antaranews.com/berita/5919215/disiplin-legislator-dki-jadi-tolok-ukur-kinerja-dan-pelayanan-publik"
     },
     {
+      "id": "4949157818da8728",
+      "title": "One Indonesian citizen dies in the explosion at an explosives factory in Serbia.",
+      "description": "The death toll from the explosion at an ammunition factory in Baric, near the Serbian capital, Belgrade, has risen to 14. One of the victims is an Indonesian citizen.",
+      "originalTitle": "1 WNI Jadi Korban Tewas Ledakan Pabrik Bahan Peledak di Serbia",
+      "originalDescription": "Jumlah korban tewas akibat ledakan di sebuah pabrik amunisi di Baric, dekat ibu kota Serbia, Beograd, menjadi 14 orang. Salah satu korban tewas adalah WNI.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/potret-dampak-ledakan-di-fasilitas-industri-pertahanan-serbia-1797141951013_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T03:58:51+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797051/1-wni-jadi-korban-tewas-ledakan-pabrik-bahan-peledak-di-serbia"
+    },
+    {
       "id": "75aef7cc81e0caf1",
       "title": "Report: The death toll from the earthquake in Gansu, China, has risen to 37.",
       "description": "The number of deaths from the earthquake in Gansu Province, in northwestern China, has risen to 37, according to reports ...",
@@ -667,6 +1045,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5919175/sejarah-cina-benteng-asal-usul-dan-akulturasi-budaya-di-tangerang"
     },
     {
+      "id": "41421c5df1c60597",
+      "title": "Car Hits Busway Separator in West Jakarta, Then Collides with Motorcyclist",
+      "description": "A minibus accident that struck a motorcycle on Daan Mogot Street, West Jakarta, caused the motorcyclist to be injured. The victim was treated at RS Hermina.",
+      "originalTitle": "Mobil Tabrak Separator Busway di Jakbar lalu Seruduk Pemotor",
+      "originalDescription": "Kecelakaan minibus menabrak sepeda motor di Jalan Daan Mogot, Jakarta Barat, menyebabkan pengendara motor luka-luka. Korban dirawat di RS Hermina.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/11/ilustrasi-kecelakaan_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T03:27:23+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796998/mobil-tabrak-separator-busway-di-jakbar-lalu-seruduk-pemotor"
+    },
+    {
       "id": "1464f1266eecc8ae",
       "title": "The bodies of six victims of the Indonesian Army helicopter crash are still undergoing identification at Dustira Hospital.",
       "description": "Police officers are near the coffins of the victims of the Indonesian Army helicopter crash at the Dustira Hospital Funeral Home, ...",
@@ -715,31 +1118,6 @@
       "region": "",
       "publishedAt": "2026-12-14T03:17:31+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tq0mh7320/prinsip-ilmu-dan-pentingnya-kedigdayaan-umat-yang-terungkap-dari-surah-annaml"
-    },
-    {
-      "id": "e10f238a32d86c6f",
-      "title": "Serbian government confirms one Indonesian national killed in Baric factory explosion",
-      "description": "The number of fatalities from the explosion at an ammunition factory in Baric, near the Serbian capital, Belgrade, has risen to ...",
-      "originalTitle": "Pemerintah Serbia pastikan satu WNI tewas akibat ledakan pabrik Baric",
-      "originalDescription": "Jumlah korban tewas akibat ledakan di sebuah pabrik amunisi di Baric, dekat ibu kota Serbia, Beograd, bertambah menjadi ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/Serbia-Lokasi-ledakan.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:08:06+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919135/pemerintah-serbia-pastikan-satu-wni-tewas-akibat-ledakan-pabrik-baric"
     },
     {
       "id": "21c2f0d77e66da2e",
@@ -1017,6 +1395,31 @@
       "region": "",
       "publishedAt": "2026-12-14T01:54:56+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5918995/open-trip-vs-private-trip-ini-perbedaan-kelebihan-dan-kekurangannya"
+    },
+    {
+      "id": "a01da17b67c33329",
+      "title": "Netanyahu Ousted, DPR First Committee Hopes Eisenkot Will Resolve the Palestinian Conflict",
+      "description": "First Deputy Chair of the House of Representatives Commission I, Dave Laksono, responded to Netanyahu’s ouster and expressed hope that the new Eisenkot government can resolve the Palestinian conflict.",
+      "originalTitle": "Netanyahu Lengser, Komisi I DPR Harap Eisenkot Selesaikan Konflik Palestina",
+      "originalDescription": "Wakil Ketua Komisi I DPR, Dave Laksono, menanggapi lengsernya Netanyahu dan berharap pemerintahan baru Eisenkot dapat menyelesaikan konflik Palestina.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/10/24/dave-laksono-anggidetikcom_169.jpeg?w=360&q=90",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T01:54:26+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8796895/netanyahu-lengser-komisi-i-dpr-harap-eisenkot-selesaikan-konflik-palestina"
     },
     {
       "id": "921e452a4af902cc",
@@ -3684,31 +4087,6 @@
       "region": "",
       "publishedAt": "2026-12-13T10:46:45+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8796403/mendes-yandri-raih-penghargaan-berkat-program-12-aksi-bangun-desa"
-    },
-    {
-      "id": "8ebf4ce34113ea50",
-      "title": "Civil Defense Announces That the Threat in Najran Has Passed",
-      "description": "Direktorat Jenderal Pertahanan Sipil Arab Saudi stated that the threat in Najran has passed after previously issuing a warning to residents.",
-      "originalTitle": "Pertahanan Sipil Nyatakan Ancaman di Najran Telah Berlalu",
-      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan ancaman di Najran telah berlalu setelah sebelumnya mengeluarkan peringatan kepada warga.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797157852544-y0UpkRqX.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:42:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/duz9s4vip"
     },
     {
       "id": "df2bdea0b9744826",
@@ -12455,382 +12833,6 @@
       "region": "",
       "publishedAt": "2026-12-11T10:20:12+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8793960/izin-umrah-pindah-ke-kemenhaj-ini-5-cara-cek-legalitas-travel-tepercaya"
-    },
-    {
-      "id": "022fa4b488755df5",
-      "title": "Umrah Packages Now Available to Book on the Nusuk App Directly",
-      "description": "The Islamic Information Umrah Packages Now Available to Book on the Nusuk App Directly Pilgrims can now book Umrah packages, flights, hotels and visas in the Nusuk app through the Direct Umrah Program. See the booking steps and services. Umrah Packages Now Available to Book on the Nusuk App Directly Warda Shahid .",
-      "originalTitle": "Umrah Packages Now Available to Book on the Nusuk App Directly",
-      "originalDescription": "The Islamic Information Umrah Packages Now Available to Book on the Nusuk App Directly Pilgrims can now book Umrah packages, flights, hotels and visas in the Nusuk app through the Direct Umrah Program. See the booking steps and services. Umrah Packages Now Available to Book on the Nusuk App Directly Warda Shahid .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/nusuk-app-umrah-packages-1.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T10:09:56+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/umrah-packages-now-available-to-book-on-the-nusuk-app-directly"
-    },
-    {
-      "id": "df780b7eb7748c7b",
-      "title": "Muhammadiyah Congratulates on the Appointment of Andi Amran Sulaiman as Vice President.",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – The Central Executive Board (PP) of Muhammadiyah congratulated the appointment of Andi Amran Sulaiman as the Vice President of the Republic of Indonesia. With the appointment of Andi Amran Sulaiman by the People's Consultative Assembly of the Republic of Indonesia (MPR RI), Indonesia once again has a lawful and constitutional Vice President after previously experiencing a vacancy in that position. The General Chairman of the Central Executive Board of Muhammadiyah, Haedar Nashir […] The post Muhammadiyah Congratulates the Appointment of Andi Amran Sulaiman as Vice President appeared first on Muhammadiyah.",
-      "originalTitle": "Muhammadiyah Ucapkan Selamat atas Ditetapkannya Andi Amran Sulaiman sebagai Wapres",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Pimpinan Pusat (PP) Muhammadiyah menyampaikan selamat atas ditetapkannya Andi Amran Sulaiman sebagai Wakil Presiden Republik Indonesia. Dengan ditetapkannya Andi Amran Sulaiman oleh Majelis Permusyawaratan Rakyat Republik Indonesia (MPR RI), Indonesia kini kembali memiliki Wakil Presiden yang sah dan konstitusional setelah sebelumnya mengalami kekosongan jabatan tersebut. Ketua Umum Pimpinan Pusat Muhammadiyah, Haedar Nashir […] The post Muhammadiyah Ucapkan Selamat atas Ditetapkannya Andi Amran Sulaiman sebagai Wapres appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/muhammadiyah-ucapkan-selamat-atas-ditetapkannya-andi-amran-sulaiman-sebagai-wapres.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:02:25+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-ucapkan-selamat-atas-ditetapkannya-andi-amran-sulaiman-sebagai-wapres"
-    },
-    {
-      "id": "c96f4218a0ab9503",
-      "title": "Government accelerates recovery of disaster-affected Islamic boarding schools in Aceh",
-      "description": "The Ministry of Public Works (PU) is accelerating the recovery of facilities at several Islamic boarding schools (pesantren) affected by the disaster ...",
-      "originalTitle": "Pemerintah percepat pemulihan pesantren terdampak bencana di Aceh",
-      "originalDescription": "Kementerian Pekerjaan Umum (PU) mempercepat pemulihan fasilitas sejumlah pondok pesantren yang terdampak bencana ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/347777.jpg",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:58:05+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5915215/pemerintah-percepat-pemulihan-pesantren-terdampak-bencana-di-aceh"
-    },
-    {
-      "id": "8f7e4d46222d0e2a",
-      "title": "Darul Arqam Becomes a Momentum for Nasyiatul Aisyiyah to Strengthen Ideology and Organizational Solidarity",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Monica Subastia, the General Chair of the Central Executive Board (PP) of Nasyiatul Aisyiyah, urged all levels of leadership to utilize Darul Arqam as an ideological and leadership foundation before managing the organization’s operations. Through this cadre training, cadres are expected to possess ideological firmness, leadership capacity, and the ability to deliver movements that have a positive impact on society. Monica conveyed this message when opening the Darul Arqam of the Executive […] The post Darul Arqam Becomes a Moment for Nasyiatul Aisyiyah to Strengthen Ideology and Organizational Solidity appeared first on Muhammadiyah.",
-      "originalTitle": "Darul Arqam Jadi Momentum Nasyiatul Aisyiyah Perkuat Ideologi dan Soliditas Organisasi",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Nasyiatul Aisyiyah, Monica Subastia, mengajak seluruh jajaran pimpinan menjadikan Darul Arqam sebagai bekal ideologis dan kepemimpinan sebelum menjalankan roda organisasi. Melalui perkaderan ini, kader diharapkan memiliki keteguhan ideologi, kapasitas kepemimpinan, dan kemampuan menghadirkan gerakan yang berdampak bagi masyarakat. Pesan tersebut disampaikan Monica saat membuka Darul Arqam Pimpinan […] The post Darul Arqam Jadi Momentum Nasyiatul Aisyiyah Perkuat Ideologi dan Soliditas Organisasi appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/darul-arqam-jadi-momentum-nasyiatul-aisyiyah-perkuat-ideologi-dan-soliditas-organisasi.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:54:33+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/darul-arqam-jadi-momentum-nasyiatul-aisyiyah-perkuat-ideologi-dan-soliditas-organisasi"
-    },
-    {
-      "id": "54961fe6dc681363",
-      "title": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties",
-      "description": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties Russian President Vladimir Putin has congratulated Gadi Eisenkot on becoming the prime minister of Israel, the Kremlin said on Friday. Russia always advocates for peace and stability in the Middle East, and hopes the constructive aspects of its relationship with Israel will continue, Kremlin spokesman Dmitry Peskov told reporters at a daily briefing. Russia cultivated close ties with Israel in the decades following the 1991 collapse of the Soviet Union, but relations have been strained by Israel's actions in Gaza, which Putin has criticised, and by Moscow's increasingly close partnership with Iran. Reporting by Reuters",
-      "originalTitle": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties",
-      "originalDescription": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties Russian President Vladimir Putin has congratulated Gadi Eisenkot on becoming the prime minister of Israel, the Kremlin said on Friday. Russia always advocates for peace and stability in the Middle East, and hopes the constructive aspects of its relationship with Israel will continue, Kremlin spokesman Dmitry Peskov told reporters at a daily briefing. Russia cultivated close ties with Israel in the decades following the 1991 collapse of the Soviet Union, but relations have been strained by Israel's actions in Gaza, which Putin has criticised, and by Moscow's increasingly close partnership with Iran. Reporting by Reuters",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T222943Z_825834720_RC295PADFTGN_RTRMADP_3_ISRAEL-POLITICS.JPG",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T09:51:53+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/putin-congratulates-new-israeli-pm-eisenkot-hopes-constructive-ties"
-    },
-    {
-      "id": "f33453a0a84793f2",
-      "title": "Prabowo pats Gibran on the shoulder after the inauguration of Vice President Amran.",
-      "description": "Prabowo greeted a number of members of the MPR as well as invited guests after the inauguration of Vice President Amran Sulaiman. One of those greeted by Prabowo was Gibran.",
-      "originalTitle": "Prabowo Tepuk-tepuk Bahu Gibran Usai Pelantikan Wapres Amran",
-      "originalDescription": "Prabowo menyalami sejumlah anggota MPR hingga tamu undangan usai pelantikan Wakil Presiden Amran Sulaiman. Salah satu yang disalami Prabowo ialah Gibran.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/prabowo-dan-gibran-dok-youtube-setpres-1796982614923_169.png?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:50:30+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8793897/prabowo-tepuk-tepuk-bahu-gibran-usai-pelantikan-wapres-amran"
-    },
-    {
-      "id": "b6824fd74d392812",
-      "title": "Nasyiatul Aisyiyah Members Expected to Become Women Leaders in Public Spaces",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Bachtiar Dwi Kurniawan, Chair of the Council for Cadre Education and Human Resources (MPKSDI) of the Central Executive Board (PP) of Muhammadiyah, hopes that Nasyiatul Aisyiyah (NA) will grow into a recognized civil society force at the national level. He encourages young female Muhammadiyah cadres to boldly step forward and take on strategic roles in public leadership. Bachtiar expressed these hopes […] The post Nasyiatul Aisyiyah Cadres Hoped to Become Female Leaders in Public Spaces appeared first on Muhammadiyah.",
-      "originalTitle": "Kader Nasyiatul Aisyiyah Diharap Jadi Pemimpin Perempuan di Ruang Publik",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Majelis Pendidikan Kader dan Sumber Daya Insani (MPKSDI) Pimpinan Pusat (PP) Muhammadiyah, Bachtiar Dwi Kurniawan, berharap Nasyiatul Aisyiyah (NA) tumbuh menjadi kekuatan masyarakat sipil (civil society) yang diperhitungkan di tingkat nasional. Ia mendorong kader perempuan muda Muhammadiyah untuk berani tampil dan mengambil peran strategis dalam kepemimpinan publik. Harapan tersebut disampaikan Bachtiar […] The post Kader Nasyiatul Aisyiyah Diharap Jadi Pemimpin Perempuan di Ruang Publik appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/kader-nasyiatul-aisyiyah-diharap-jadi-pemimpin-perempuan-di-ruang-publik.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:49:17+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/kader-nasyiatul-aisyiyah-diharap-jadi-pemimpin-perempuan-di-ruang-publik"
-    },
-    {
-      "id": "adf7c8a730303289",
-      "title": "Aisyiyah and the Ministry of Religious Affairs Strengthen the Capacity of Pre-Marital Guidance Facilitators for Prospective Brides and Grooms",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – The Central Board (PP) of Aisyiyah, in cooperation with the Ministry of Religious Affairs of the Republic of Indonesia, organized a Focus Group Discussion (FGD) for Facilitators of Marriage Guidance (Bimwin) for Prospective Couples on Friday (11/12) at SM Tower Malioboro, Yogyakarta. Raising the theme “Prepare Knowledge, Strengthen Commitment, Build a Sakinah Family from the First Step,” this activity becomes part of Aisyiyah’s effort to strengthen its role in […] The post “Aisyiyah dan Kemenag Perkuat Kapasitas Fasilitator Bimbingan Perkawinan Calon Pengantin” appeared first on Muhammadiyah.",
-      "originalTitle": "‘Aisyiyah dan Kemenag Perkuat Kapasitas Fasilitator Bimbingan Perkawinan Calon Pengantin",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Pimpinan Pusat (PP) ‘Aisyiyah bekerja sama dengan Kementerian Agama Republik Indonesia menyelenggarakan Focus Group Discussion (FGD) Fasilitator Bimbingan Perkawinan (Bimwin) Calon Pengantin pada Jumat (11/12) di SM Tower Malioboro, Yogyakarta. Mengangkat tema “Siapkan Ilmu, Kuatkan Komitmen, Bangun Keluarga Sakinah Sejak Langkah Pertama”, kegiatan ini menjadi bagian dari upaya ‘Aisyiyah memperkuat peran dalam […] The post ‘Aisyiyah dan Kemenag Perkuat Kapasitas Fasilitator Bimbingan Perkawinan Calon Pengantin appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/aisyiyah-dan-kemenag-perkuat-kapasitas-fasilitator-bimbingan-perkawinan-calon-pengantin.jpeg",
-      "category": "National Islam",
-      "tags": [
-        "National Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:43:37+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/aisyiyah-dan-kemenag-perkuat-kapasitas-fasilitator-bimbingan-perkawinan-calon-pengantin"
-    },
-    {
-      "id": "d69ba11ce093b157",
-      "title": "President Prabowo attended the inauguration of Amran as the new Vice President at the MPR.",
-      "description": "ANTARA - Indonesian President Prabowo Subianto arrived at the DPR/MPR Parliament complex in Senayan on Friday afternoon (December 11). The arrival ...",
-      "originalTitle": "Presiden Prabowo hadiri pelantikan Amran sebagai Wapres baru di MPR",
-      "originalDescription": "ANTARA - Presiden RI Prabowo Subianto tiba di kawasan Parlemen DPR/ MPR Senayan pada Jumat sore (11/12). Kedatangan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/Sequence-13.10_14_32_12.Still804.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:40:02+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5915163/presiden-prabowo-hadiri-pelantikan-amran-sebagai-wapres-baru-di-mpr"
-    },
-    {
-      "id": "4d0b058f342b2069",
-      "title": "Nusuk App Simplifies Umrah Package Selection and Directly Issues Visas",
-      "description": "The Nusuk application allows pilgrims to select umrah packages and directly issue visas, as well as book visits to the Raudhah in Madinah.",
-      "originalTitle": "Aplikasi Nusuk Permudah Pilih Paket Umrah dan Terbitkan Visa Langsung",
-      "originalDescription": "Aplikasi Nusuk memungkinkan jamaah memilih paket umrah dan langsung menerbitkan visa, serta memesan kunjungan ke Raudhah di Madinah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796979290460-oEJ6GVYy.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:39:35+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/05vp2d8so"
-    },
-    {
-      "id": "00f1fbb3c8853dc3",
-      "title": "The Directorate General of Taxes (DJP) is intensifying efforts to boost voluntary compliance in order to meet tax revenue targets.",
-      "description": "The Directorate General of Taxes (DGT) of the Ministry of Finance is optimizing taxpayers’ voluntary compliance to pursue ...",
-      "originalTitle": "DJP genjot kepatuhan sukarela untuk kejar target penerimaan pajak",
-      "originalDescription": "Direktorat Jenderal Pajak (DJP) Kementerian Keuangan mengoptimalkan kepatuhan sukarela wajib pajak untuk mengejar ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/IMG_0321.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:27:18+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5915127/djp-genjot-kepatuhan-sukarela-untuk-kejar-target-penerimaan-pajak"
-    },
-    {
-      "id": "61dd54b9696555d4",
-      "title": "Opening the 2026 SEKAM Advocacy, Anwar Abbas Emphasizes the Importance of Strengthening the Middle Class",
-      "description": "MUHAMMADIYAH.OR.ID, MAKASSAR – The economic class structure of society remains unequal. Anwar Abbas, Chairman of the Central Executive Board (PP) of Muhammadiyah, urged reducing inequality by expanding the middle economic class. Anwar Abbas expressed this hope on (11/12) during the Opening of the Community Empowerment Cadre School (SEKAM) 2026 Advocacy Session, organized by the Community Empowerment Council (MPM) in Makassar. Expanding the middle class in the social structure […] The post Opening SEKAM Advocacy 2026, Anwar Abbas Emphasizes the Importance of Strengthening the Middle Class appeared first on Muhammadiyah.",
-      "originalTitle": "Buka SEKAM Advokasi 2026, Anwar Abbas Tekankan Pentingnya Memperkuat Kelas Menengah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, MAKASSAR – Struktur kelas ekonomi masyarakat masih timpang, Ketua Pimpinan Pusat (PP) Muhammadiyah, Anwar Abbas dorong pangkas ketimpangan dengan memperbanyak kelas ekonomi menengah. Harapan itu disampaikan Anwar Abbas pada (11/12) dalam Pembukaan Sekolah Kader Pemberdayaan Masyarakat (SEKAM) Sesi Advokasi 2026 yang diselenggarakan Majelis Pemberdayaan Masyarakat (MPM) di Makassar. Memperbanyak kelas menengah dalam struktur masyarakat […] The post Buka SEKAM Advokasi 2026, Anwar Abbas Tekankan Pentingnya Memperkuat Kelas Menengah appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/buka-sekam-advokasi-2026-anwar-abbas-tekankan-pentingnya-memperkuat-kelas-menengah.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:18:00+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/buka-sekam-advokasi-2026-anwar-abbas-tekankan-pentingnya-memperkuat-kelas-menengah"
-    },
-    {
-      "id": "1ddfaf29d563fb8e",
-      "title": "Economists hope the new Vice President will steer development toward holistic welfare",
-      "description": "Sharia finance economist Hayu Prabowo stated that the new vice president is expected to bring a direction ...",
-      "originalTitle": "Ekonom harap Wapres baru arahkan pembangunan ke kesejahteraan holistik",
-      "originalDescription": "Ekonom keuangan syariah Hayu Prabowo mengatakan, wakil presiden (Wapres) baru diharapkan dapat membawa arah ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/IMG_9801.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:15:48+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5915091/ekonom-harap-wapres-baru-arahkan-pembangunan-ke-kesejahteraan-holistik"
-    },
-    {
-      "id": "2d828bd3f064013b",
-      "title": "The rupiah exchange rate is influenced by uncertainty over the downgrade of Indonesia’s stock market classification.",
-      "description": "The rupiah's exchange rate against the US dollar at Friday's market close moved weaker by 19 points or 0.10 percent ...",
-      "originalTitle": "Kurs rupiah dipengaruhi ketidakpastian penurunan klasifikasi saham RI",
-      "originalDescription": "Nilai tukar rupiah terhadap dolar AS pada penutupan perdagangan Jumat, bergerak melemah 19 poin atau 0,10 persen ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915383.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:11:43+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5915075/kurs-rupiah-dipengaruhi-ketidakpastian-penurunan-klasifikasi-saham-ri"
-    },
-    {
-      "id": "8cfd6ba83d645df6",
-      "title": "Illness Must Not Extinguish Hope: Muhammadiyah’s LDK Strengthens the Spirituality of Cancer Survivors",
-      "description": "MUHAMMADIYAH.OR.ID, SURABAYA – Compassion for others does not always have to be expressed through material aid. Sometimes, a person actually needs the strength of the heart, peace of mind, and spiritual support to be able to endure life’s trials. It is this spirit that the Muhammadiyah Community Da’wah Agency (LDK) brings through a spiritual strengthening activity for cancer survivors. The event, held at the Al Furqan Guest House […] The post Illness Must Not Douse Hope, LDK Muhammadiyah Strengthens the Spirituality of Cancer Survivors appeared first on Muhammadiyah.",
-      "originalTitle": "Sakit Tak Boleh Memadamkan Harapan, LDK Muhammadiyah Kuatkan Spiritual Penyintas Kanker",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, SURABAYA – Kepedulian terhadap sesama tidak selalu harus diwujudkan melalui bantuan materi. Ada kalanya, seseorang justru membutuhkan kekuatan hati, ketenangan jiwa, dan dukungan spiritual agar mampu bertahan menghadapi ujian kehidupan. Semangat tersebut yang dihadirkan Lembaga Dakwah Komunitas (LDK) Muhammadiyah melalui kegiatan penguatan spiritual bagi para penyintas kanker. Kegiatan yang diselenggarakan Rumah Singgah Al Furqan […] The post Sakit Tak Boleh Memadamkan Harapan, LDK Muhammadiyah Kuatkan Spiritual Penyintas Kanker appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/sakit-tak-boleh-memadamkan-harapan-ldk-muhammadiyah-kuatkan-spiritual-penyintas-kanker.jpeg",
-      "category": "Dakwah and Scholars",
-      "tags": [
-        "Dakwah and Scholars"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T09:08:00+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/sakit-tak-boleh-memadamkan-harapan-ldk-muhammadiyah-kuatkan-spiritual-penyintas-kanker"
     }
   ]
 }
