@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-14T16:57:49.363146+00:00",
+  "lastUpdated": "2026-12-14T18:39:43.316027+00:00",
   "total": 500,
-  "newArticles": 228,
+  "newArticles": 241,
   "sourcesChecked": 20,
   "sourcesSucceeded": 17,
   "sourcesFailed": 3,
@@ -11,8 +11,8 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 22,
-      "accepted": 3,
-      "filtered": 19,
+      "raw": 23,
+      "accepted": 2,
+      "filtered": 21,
       "filteredFootball": 0,
-      "translated": 22,
+      "translated": 23,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 7,
       "filtered": 43,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
-      "filteredFootball": 3,
+      "accepted": 12,
+      "filtered": 8,
+      "filteredFootball": 4,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 14,
+      "filtered": 86,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
-      "filteredFootball": 8,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7216ba5c81d0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,192 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 191,
+    "translatedArticles": 184,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 7065
+    "cacheEntries": 7106
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a7f55e455e65197a",
+      "title": "Wakil Perdana Menteri Spanyol menyerukan perdamaian di Timur Tengah.",
+      "description": "Wakil Perdana Menteri Spanyol menyerukan perdamaian di Timur Tengah. Wakil Menteri Pertama dan Menteri Ekonomi Spanyol Carlos Cuerpo menyerukan kerja untuk memulihkan perdamaian di Timur Tengah pada hari Senin. Saat menyampaikan pidato di KTT G20 yang diadakan di Florida, Cuerpo mengatakan bahwa \"hambatan terbesar bagi pertumbuhan sebenarnya adalah perang dan konflik di seluruh dunia\". \"Kita memiliki banyak pekerjaan yang harus dilakukan untuk mencapai perdamaian, baik itu di Ukraina, di Gaza, atau di Timur Tengah yang lebih luas,\" tambahnya.",
+      "originalTitle": "Spain's deputy prime minister calls for peace in Middle East",
+      "originalDescription": "Spain's deputy prime minister calls for peace in Middle East Spain's First Deputy Minister and Economy Minister Carlos Cuerpo called for working on restoring peace in the Middle East on Monday. Addressing the G20 Summit being held in Florida, Cuerpo said that \"the biggest obstacle to growth is actually war and conflict around the world\". \"We have a lot of work to do towards peace, be it in Ukraine, in Gaza, or in the wider Middle East,\" he added.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-14T100235Z_362062523_RC2I7PA2TN2I_RTRMADP_3_IRAN-CRISIS-HORMUZ%20%281%29.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T18:19:25+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-deputy-prime-minister-calls-peace-middle-east"
+    },
+    {
+      "id": "26c67bb5f7660f60",
+      "title": "Baleg Usul RUU MD3 Masuk Prolegnas 2027, Kaji Peluang Anggota DPR Jadi Rektor",
+      "description": "Ketua Baleg DPR Bob Hasan mengatakan ada sejumlah perubahan dalam Prolegnas Prioritas 2027. Salah satunya yang diusulkan masuk ialah revisi UU MD3.",
+      "originalTitle": "Baleg Usul RUU MD3 Masuk Prolegnas 2027, Kaji Peluang Anggota DPR Jadi Rektor",
+      "originalDescription": "Ketua Baleg DPR Bob Hasan mengatakan ada sejumlah perubahan dalam Prolegnas Prioritas 2027. Salah satunya yang diusulkan masuk ialah revisi UU MD3.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/30/ketua-baleg-dpr-bob-hasan-1777554426222_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T17:44:04+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798373/baleg-usul-ruu-md3-masuk-prolegnas-2027-kaji-peluang-anggota-dpr-jadi-rektor"
+    },
+    {
+      "id": "ef04e5fe72167992",
+      "title": "China sebut sejumlah warganya jadi korban ledakan pabrik di Serbia",
+      "description": "Kementerian Luar Negeri China memastikan sejumlah warga negara Tiongkok yang bekerja di pabrik amunisi Serbia mengalami ...",
+      "originalTitle": "China sebut sejumlah warganya jadi korban ledakan pabrik di Serbia",
+      "originalDescription": "Kementerian Luar Negeri China memastikan sejumlah warga negara Tiongkok yang bekerja di pabrik amunisi Serbia mengalami ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG_6316.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T17:41:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921019/china-sebut-sejumlah-warganya-jadi-korban-ledakan-pabrik-di-serbia"
+    },
+    {
+      "id": "f1db7553fbfc800d",
+      "title": "Zakat dan Bea Cukai jelaskan syarat dokumen kendaraan lintas darat ke negara Teluk",
+      "description": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan pentingnya memastikan dokumen kendaraan masih berlaku sebelum melintasi perbatasan darat ke negara-negara Teluk.",
+      "originalTitle": "Zakat dan Bea Cukai jelaskan syarat dokumen kendaraan lintas darat ke negara Teluk",
+      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan pentingnya memastikan dokumen kendaraan masih berlaku sebelum melintasi perbatasan darat ke negara-negara Teluk.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797269225255-ETHoZiDb.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah",
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T17:37:53+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/6g75z9ujs"
+    },
+    {
+      "id": "8cd985e46bfe83e4",
+      "title": "Pangeran Mahkota Saudi mendorong kebebasan navigasi di G20.",
+      "description": "Pangeran Mahkota Saudi mendesak kebebasan navigasi di G20\n\nMenanggapi Puncak G20 pada hari Senin, Pangeran Mahkota Saudi, Mohammed bin Salman, menekankan “kebutuhan untuk memulihkan keamanan maritim seperti semula.”  \n“Kita juga perlu memastikan kebebasan navigasi di Selat Hormuz sebagai pilar fundamental ekonomi internasional dan dunia,” tambah sang pangeran.  \n\nSang Pangeran Mahkota Saudi menyampaikan pidato di puncak melalui tautan video di tengah perang yang sedang berlangsung dengan Houthi.  \n\nLaporan sebelumnya menyatakan bahwa ia memutuskan untuk tetap di Kerajaan untuk “mengawasi upaya melindungi keamanan Kerajaan dan keselamatan rakyat serta penduduknya.”",
+      "originalTitle": "Saudi crown prince urges freedom of navigation at G20",
+      "originalDescription": "Saudi crown prince urges freedom of navigation at G20 Addressing the G20 Summit on Monday, Saudi Crown Prince Mohammed bin Salman emphasised \"the need to restore maritime security to what it was.\" \"We also need to secure freedom of navigation in the Strait of Hormuz as a fundamental pillar of international and world economy,\" the crown prince added. The Saudi crown prince addressed the summit by video link amid the ongoing war with the Houthis. Earlier reports had said that he decided to stay in the Kingdom to \"oversee the efforts to protect the security of the Kingdom and the safety of its people and residents.\"",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-14T100235Z_362062523_RC2I7PA2TN2I_RTRMADP_3_IRAN-CRISIS-HORMUZ%20%281%29.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T17:12:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-crown-prince-urges-freedom-navigation-g20"
+    },
+    {
+      "id": "b5f1af16203df14f",
+      "title": "Program 'Hidup Sehat' Soroti Kebijakan Perlindungan Anak dari Perundungan di Sekolah",
+      "description": "Akun 'Hidup Sehat' milik Kementerian Kesehatan Arab Saudi menyoroti kebijakan perlindungan anak dari perundungan di sekolah sebagai bagian dari upaya memperkuat kesehatan mental di lingkungan pendidikan.",
+      "originalTitle": "Program 'Hidup Sehat' Soroti Kebijakan Perlindungan Anak dari Perundungan di Sekolah",
+      "originalDescription": "Akun 'Hidup Sehat' milik Kementerian Kesehatan Arab Saudi menyoroti kebijakan perlindungan anak dari perundungan di sekolah sebagai bagian dari upaya memperkuat kesehatan mental di lingkungan pendidikan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797267652641-AQquDyr3.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T17:09:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/ch95hrfr3"
+    },
+    {
+      "id": "80fba9fa4cd7f1fd",
+      "title": "Putra Mahkota: Arab Saudi Tingkatkan Kontribusi Sektor Nonmigas",
+      "description": "Putra Mahkota Mohammed bin Salman sampaikan pidato pada KTT G20 di Miami, menyoroti peningkatan kontribusi sektor nonmigas dalam ekonomi Arab Saudi.",
+      "originalTitle": "Putra Mahkota: Arab Saudi Tingkatkan Kontribusi Sektor Nonmigas",
+      "originalDescription": "Putra Mahkota Mohammed bin Salman sampaikan pidato pada KTT G20 di Miami, menyoroti peningkatan kontribusi sektor nonmigas dalam ekonomi Arab Saudi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797267722455-rLRHddIQ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T17:09:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mt04inv4e"
+    },
     {
       "id": "32c9e22137483188",
       "title": "Apa itu Sasi? Tradisi adat Maluku yang mengajarkan alam untuk pulih",
@@ -389,6 +565,31 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/j56gvthxw"
     },
     {
+      "id": "32fe66686f617785",
+      "title": "Koalisi menghalau serangan Houthi yang berusaha menargetkan objek sipil di Riyadh.",
+      "description": "RIYADH — Mayor Jenderal Turki Al-Maliki, juru bicara Koalisi untuk Memulihkan Legitimasi di Yaman, menyatakan bahwa pasukan berhasil menghalau upaya serangan terhadap objek sipil di Riyadh oleh drone yang diluncurkan oleh milisi teroris Houthi.",
+      "originalTitle": "Coalition foils attempted Houthi attack on civilian object in Riyadh",
+      "originalDescription": "RIYADH — Maj. Gen. Turki Al-Maliki, spokesperson of the Coalition to Restore Legitimacy in Yemen, stated that the forces foiled an attempted attack on a civilian object in Riyadh by a drone launched by the terrorist Houthi militia.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809583.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T16:23:03+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666958/saudi-arabia/coalition-foils-attempted-houthi-attack-on-civilian-object-in-riyadh"
+    },
+    {
       "id": "7149c82b34358f4a",
       "title": "1.115 pengungsi korban kerusuhan di Wamena pulang ke kampung di sumut",
       "description": "Sebanyak 1.115 pengungsi asal Sumatera Utara (Sumut) terdampak kerusuhan di Wamena, Papua Pegunungan, dipulangkan ke ...",
@@ -439,6 +640,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5920935/mengenal-thaipusam-festival-hindu-di-malaysia-dengan-ritual-tindik"
     },
     {
+      "id": "8e895cf6445393e8",
+      "title": "Kementerian Perdagangan mengambil kembali 2.252 kendaraan Hyundai Kona karena cacat sabuk pengaman.",
+      "description": "RIYADH — Kementerian Perdagangan telah mengumumkan penarikan 2.252 kendaraan Hyundai Kona dan Kona Hybrid tahun model 2026 karena cacat pada penyangga sabuk pengaman baris kedua di tengah yang dapat menyebabkan sabuk terlepas saat kecelakaan, meningkatkan risiko cedera. Kementerian tersebut mendesak pemilik untuk menggunakan situs web Pusat Penarikan Produk Cacat (Recalls.sa) guna memeriksa apakah nomor identifikasi kendaraan (VIN) mereka tercakup. Kementerian juga menyarankan mereka menghubungi dealer resmi, Wallan Trading Company (8001240401), Almajdouie Motors (8003040777), atau Mohamed Yousuf Naghi Motors (8001240191), untuk memperbaiki cacat tersebut secara gratis.",
+      "originalTitle": "Commerce ministry recalls 2,252 Hyundai Kona vehicles over seatbelt defect",
+      "originalDescription": "RIYADH — The Ministry of Commerce has announced a recall of 2,252 Hyundai Kona and Kona Hybrid vehicles from model year 2026 over a defect in the second-row middle seatbelt attachment that could cause the belt to detach in an accident, increasing the risk of injury. The ministry urged owners to use the Defective Products Recall Center website (Recalls.sa) to check whether their vehicle identification number (VIN) is covered. It also advised them to contact the authorized dealers, Wallan Trading Company (8001240401), Almajdouie Motors (8003040777), or Mohamed Yousuf Naghi Motors (8001240191), to have the defect repaired free of charge.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809581.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T16:19:40+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666957/saudi-arabia/commerce-ministry-recalls-2252-hyundai-kona-vehicles-over-seatbelt-defect"
+    },
+    {
       "id": "90b9eb1c8e8f905c",
       "title": "Menteri Luar Negeri: Peran Arab Saudi di G20 menegaskan status dan pengaruh globalnya.",
       "description": "MIAMI — Menteri Luar Negeri Prins Faisal bin Farhan menyatakan bahwa pengunjungan ke G20 Leaders’ Summit di Miami, Amerika Serikat, menunjukkan status Saudi Arabia yang penting di dunia dan dampak politik dan ekonomi yang signifikan negara. Ketua Badan Keamanan Alam dan Pembangunan, Yunus bin Mamat, menyatakan bahwa pengunjungan ini menunjukkan perkembangan ekonomi dan pembangunan Saudi Arabia yang telah terjalin bersama pemimpin Saudi Vision 2030.\n\nPrince Faisal menyatakan bahwa G20 adalah platform internasional utama untuk koordinasi dan kemitraan antara negara-negara terbesar di dunia. Pemimpin Saudi Arabia juga menyatakan bahwa Saudi Arabia berpartisipasi dengan member G20 lainnya untuk mencari solusi terhadap masalah ekonomi dan geopolitik. \"Ini ekstrakurikuler kebijakan ekonomi global, stabilisasi perdagangan internasional, mendukung keamanan dan kemampuan pengelolaan sumber daya alam dan pengembangan teknologi, termasuk pengembangan intelijen kreatif dan teknologi ekstrakurikuler,\" kata Prins Faisal.\n\nDalam kesempatan ini, Saudi Arabia akan berkomunikasi dengan pemimpin-pemimpin lain dari negara-negara terbesar di dunia untuk membicarakan isu-isu penting seperti pengembangan ekonomi, pengembangan sumber daya manusia, pengembangan sumber daya alam dan pengembangan teknologi.\n\n\"Saudi Arabia merupakan sebuah negara yang berperan penting dalam pengembangan ekonomi global dan pengembangan sumber daya manusia,\" kata Prins Faisal. \"Saudi Arabia juga berperan penting dalam pengembangan sumber daya alam dan pengembangan teknologi, termasuk pengembangan intelijen kreatif dan teknologi ekstrakurikuler,\" kata pemimpin Saudi Arabia.\n\nPrins Faisal menyatakan bahwa pengembangan ekonomi Saudi Arabia dan pengembangan sumber daya manusia merupakan salah satu faktor penting dalam pengembangan ekonomi global dan pengembangan sumber daya manusia. \"Saudi Arabia juga berperan penting dalam pengembangan sumber daya alam dan pengembangan teknologi, termasuk pengembangan intelijen kre",
@@ -463,6 +689,31 @@
       "region": "",
       "publishedAt": "2026-12-14T16:06:00+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666956/saudi-arabia/foreign-minister-saudi-arabias-g20-role-underscores-its-global-stature-and-influence"
+    },
+    {
+      "id": "6f864a406a0c6b11",
+      "title": "Momen Prabowo Kaget Saat Tahu Petinggi Apple Bisa Bahasa Indonesia",
+      "description": "Presiden Prabowo Subianto kaget saat salah satu petinggi Apple Asia-Pasifik Mike Orgill bisa berbahasa Indonesia",
+      "originalTitle": "Momen Prabowo Kaget Saat Tahu Petinggi Apple Bisa Bahasa Indonesia",
+      "originalDescription": "Presiden Prabowo Subianto kaget saat salah satu petinggi Apple Asia-Pasifik Mike Orgill bisa berbahasa Indonesia",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/presiden-prabowo-subianto-kaget-saat-salah-satu-petinggi-apple-asia-pasifik-mike-orgill-bisa-berbahasa-indonesia-youtube-setpr-1797264056469_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T16:01:17+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798344/momen-prabowo-kaget-saat-tahu-petinggi-apple-bisa-bahasa-indonesia"
     },
     {
       "id": "1b60b3c71068c9f2",
@@ -589,6 +840,31 @@
       "region": "",
       "publishedAt": "2026-12-14T15:29:21+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5920847/7-mitos-dan-fakta-tentang-iq-yang-masih-banyak-dipercaya"
+    },
+    {
+      "id": "548a781bf4855344",
+      "title": "Waka DPR Desak Pengawasan Pinjol Ilegal Diperketat: Rakyat Jadi Korban",
+      "description": "Waka DPR Cucun Ahmad menyoroti masalah pinjaman online ilegal yang meresahkan masyarakat. Ia mendorong pengawasan lebih ketat untuk perlindungan data pribadi.",
+      "originalTitle": "Waka DPR Desak Pengawasan Pinjol Ilegal Diperketat: Rakyat Jadi Korban",
+      "originalDescription": "Waka DPR Cucun Ahmad menyoroti masalah pinjaman online ilegal yang meresahkan masyarakat. Ia mendorong pengawasan lebih ketat untuk perlindungan data pribadi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/02/cucun-ahmad-syamsurizal-1782973543237_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T15:23:14+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798313/waka-dpr-desak-pengawasan-pinjol-ilegal-diperketat-rakyat-jadi-korban"
     },
     {
       "id": "2affe5033d05d2e1",
@@ -1272,6 +1548,81 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/luu4w3bqd"
     },
     {
+      "id": "a0e985fcd49e50b9",
+      "title": "Jasad Wanita Tertutup Daun Pisang di Pandeglang Sempat Dibakar Pelaku",
+      "description": "Setelah melakukan pembunuhan, pelaku diketahui sempat mengubur dan membakar jasad korban.",
+      "originalTitle": "Jasad Wanita Tertutup Daun Pisang di Pandeglang Sempat Dibakar Pelaku",
+      "originalDescription": "Setelah melakukan pembunuhan, pelaku diketahui sempat mengubur dan membakar jasad korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/polres-pandeglang-ungkap-kasus-pembunuhan-berencana-di-pandeglang-1797240366681_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T13:12:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798176/jasad-wanita-tertutup-daun-pisang-di-pandeglang-sempat-dibakar-pelaku"
+    },
+    {
+      "id": "dd6bb1898b9097a6",
+      "title": "Puan Berduka 6 Prajurit Gugur Usai Heli Jatuh di Ciwidey, Dorong Evaluasi",
+      "description": "Ketua DPR Puan Maharani berduka atas jatuhnya helikopter TNI di Ciwidey. Ia menghormati prajurit yang gugur dan meminta perhatian untuk keluarga korban.",
+      "originalTitle": "Puan Berduka 6 Prajurit Gugur Usai Heli Jatuh di Ciwidey, Dorong Evaluasi",
+      "originalDescription": "Ketua DPR Puan Maharani berduka atas jatuhnya helikopter TNI di Ciwidey. Ia menghormati prajurit yang gugur dan meminta perhatian untuk keluarga korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/19/undang-undang-perampasan-aset-terkait-tindak-pidana-korupsi-dan-tindak-pidana-lainnya-telah-resmi-disahkan-dpr-ri-hari-ini-leb-1795070271545_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T13:05:36+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798156/puan-berduka-6-prajurit-gugur-usai-heli-jatuh-di-ciwidey-dorong-evaluasi"
+    },
+    {
+      "id": "9c078c740f88a571",
+      "title": "Reva dan Najwa dalam Kenangan gara-gara ABG Ugal-ugalan",
+      "description": "Aksi pemotor ABG ugal-ugalan di Jalan Pajajaran, Kota Bogor, membuat dua mahasiswi IPB University jadi korban.",
+      "originalTitle": "Reva dan Najwa dalam Kenangan gara-gara ABG Ugal-ugalan",
+      "originalDescription": "Aksi pemotor ABG ugal-ugalan di Jalan Pajajaran, Kota Bogor, membuat dua mahasiswi IPB University jadi korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/mahasiswa-ipb-menggelar-aksi-solidaritas-terkait-2-rekan-mereka-revalizka-dan-najwa-yang-tewas-ditabrak-pemotor-ngebut-di-jala-1797246268774_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T13:01:52+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798150/reva-dan-najwa-dalam-kenangan-gara-gara-abg-ugal-ugalan"
+    },
+    {
       "id": "19fe7b07a1bc8268",
       "title": "Hoaks! MUI cabut label halal semua restoran cepat saji milik Amerika",
       "description": "Jakarta (ANTARA/JACX) – Sebuah poster yang diunggah di X mengklaim bahwa Majelis Ulama Indonesia (MUI) telah ...",
@@ -1497,6 +1848,32 @@
       "region": "",
       "publishedAt": "2026-12-14T12:12:10+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/99n5q0hao"
+    },
+    {
+      "id": "08ef9c9086cb6e55",
+      "title": "Kemenag Siapkan 6.800 Masjid Jadi Posko Mudik Nataru hingga Lebaran 2027",
+      "description": "Kemenag siapkan 6.800 masjid sebagai posko mudik Nataru hingga Lebaran 2027. Fasilitas lengkap untuk kenyamanan pemudik selama perjalanan.",
+      "originalTitle": "Kemenag Siapkan 6.800 Masjid Jadi Posko Mudik Nataru hingga Lebaran 2027",
+      "originalDescription": "Kemenag siapkan 6.800 masjid sebagai posko mudik Nataru hingga Lebaran 2027. Fasilitas lengkap untuk kenyamanan pemudik selama perjalanan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/menteri-agama-menag-nasaruddin-umar-1797249878066_169.jpeg?w=360&q=90",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T12:10:08+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798065/kemenag-siapkan-6-800-masjid-jadi-posko-mudik-nataru-hingga-lebaran-2027"
     },
     {
       "id": "6c81c76e598a2a6f",
@@ -1827,6 +2204,81 @@
       "originalUrl": "https://www.antaranews.com/berita/5920035/satu-korban-meninggal-akibat-banjir-di-parungpanjang-bogor"
     },
     {
+      "id": "b5a8f4c02a10756c",
+      "title": "Pramono Kenal Sosok 'Pak Haji Gocap' Viral Bagi-bagi Uang: Kawan Lama Saya",
+      "description": "Pramono mengaku kenal dengan 'Pak Haji Gocap' yang viral membagikan uang hingga membuat PPKS berkerumun. Ia mendukung niat baik, namun ingatkan ketertiban umum.",
+      "originalTitle": "Pramono Kenal Sosok 'Pak Haji Gocap' Viral Bagi-bagi Uang: Kawan Lama Saya",
+      "originalDescription": "Pramono mengaku kenal dengan 'Pak Haji Gocap' yang viral membagikan uang hingga membuat PPKS berkerumun. Ia mendukung niat baik, namun ingatkan ketertiban umum.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/gubenur-jakarta-pramono-anung-1797245370047_169.jpeg?w=360&q=90",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:51:23+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797954/pramono-kenal-sosok-pak-haji-gocap-viral-bagi-bagi-uang-kawan-lama-saya"
+    },
+    {
+      "id": "d5cc097ec8b6600b",
+      "title": "Sekjen Kemendagri Minta Pemda Waspadai Inflasi Jelang Nataru & Ramadan 2027",
+      "description": "Sekjen Kemendagri Tomsi Tohir minta Pemda waspada terhadap potensi kenaikan harga menjelang Nataru dan siapkan langkah antisipasi untuk Ramadan 2027.",
+      "originalTitle": "Sekjen Kemendagri Minta Pemda Waspadai Inflasi Jelang Nataru & Ramadan 2027",
+      "originalDescription": "Sekjen Kemendagri Tomsi Tohir minta Pemda waspada terhadap potensi kenaikan harga menjelang Nataru dan siapkan langkah antisipasi untuk Ramadan 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/kemendagri-1797245285796_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:48:21+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797950/sekjen-kemendagri-minta-pemda-waspadai-inflasi-jelang-nataru-ramadan-2027"
+    },
+    {
+      "id": "ed1b4a8e1d251ec9",
+      "title": "Pohon Tumbang Timpa Pagar Sekolah di Ciputat, Sempat Tutup Jalan",
+      "description": "Hujan deras menyebabkan pohon tumbang di Jalan Merpati Raya, Ciputat. Tidak ada korban jiwa, tapi akses jalan sempat terhambat.",
+      "originalTitle": "Pohon Tumbang Timpa Pagar Sekolah di Ciputat, Sempat Tutup Jalan",
+      "originalDescription": "Hujan deras menyebabkan pohon tumbang di Jalan Merpati Raya, Ciputat. Tidak ada korban jiwa, tapi akses jalan sempat terhambat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/pohon-tumbang-di-jalan-merpati-raya-ciputat-menimpa-pagar-sekolah-dan-sempat-menutup-akses-jalan-1797245182258_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:46:39+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797945/pohon-tumbang-timpa-pagar-sekolah-di-ciputat-sempat-tutup-jalan"
+    },
+    {
       "id": "a59cdfd15682c2b5",
       "title": "Iran klaim hancurkan pusat komunikasi drone AS di Kuwait",
       "description": "Korps Garda Revolusi Islam Iran (IRGC) menyatakan pada Senin bahwa pihaknya telah menghancurkan pusat komunikasi ...",
@@ -1953,6 +2405,56 @@
       "originalUrl": "https://www.antaranews.com/berita/5919971/kemenag-6291-masjid-siap-sambut-pemudik-saat-libur-akhir-tahun"
     },
     {
+      "id": "30c220624d1a5419",
+      "title": "Motif Pria Bunuh Pacar di Pandeglang: Kesal Diminta Mahar Rp 50 Juta",
+      "description": "Polisi menangkap DA (35) atas pembunuhan kekasihnya, Rini (35), di Pandeglang. Pelaku mengaku sakit hati diminta mahar Rp 50 juta sebelum membunuh.",
+      "originalTitle": "Motif Pria Bunuh Pacar di Pandeglang: Kesal Diminta Mahar Rp 50 Juta",
+      "originalDescription": "Polisi menangkap DA (35) atas pembunuhan kekasihnya, Rini (35), di Pandeglang. Pelaku mengaku sakit hati diminta mahar Rp 50 juta sebelum membunuh.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/polres-pandeglang-ungkap-kasus-pembunuhan-berencana-di-pandeglang-1797240366681_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:30:48+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797914/motif-pria-bunuh-pacar-di-pandeglang-kesal-diminta-mahar-rp-50-juta"
+    },
+    {
+      "id": "9167bdb250e4c909",
+      "title": "Nongkrong Gak Harus Ngobrol? Ini Alasan Quiet Hangout Jadi Tren",
+      "description": "Salah satu warga, Fadlan, mengatakan nongkrong bersama teman tidak harus terus-terusan mengobrol. Apa alasannya?",
+      "originalTitle": "Nongkrong Gak Harus Ngobrol? Ini Alasan Quiet Hangout Jadi Tren",
+      "originalDescription": "Salah satu warga, Fadlan, mengatakan nongkrong bersama teman tidak harus terus-terusan mengobrol. Apa alasannya?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/para-pengunjung-sedang-quite-hangout-di-perpustakaan-heka-leka-blok-m-jakarta-selatan-1797177433801_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:21:44+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797872/nongkrong-gak-harus-ngobrol-ini-alasan-quiet-hangout-jadi-tren"
+    },
+    {
       "id": "80691af8865f933d",
       "title": "JK ingatkan pentingnya peningkatan kualitas pengeras suara masjid",
       "description": "Ketua Umum Dewan Masjid Indonesia (DMI) Jusuf Kalla (JK) mengingatkan pentingnya peningkatan kualitas sistem pengeras ...",
@@ -1976,6 +2478,56 @@
       "region": "",
       "publishedAt": "2026-12-14T10:10:14+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5919931/jk-ingatkan-pentingnya-peningkatan-kualitas-pengeras-suara-masjid"
+    },
+    {
+      "id": "7e8131bbd71c56f6",
+      "title": "Revitalisasi Sekolah Jadi Langkah Konkret Pemerintah demi Pendidikan Bermutu",
+      "description": "Kementerian Pendidikan Dasar dan Menengah menjelaskan berbagai langkah untuk mewujudkan pendidikan bermutu. Salah satunya ialah revitalisasi sekolah.",
+      "originalTitle": "Revitalisasi Sekolah Jadi Langkah Konkret Pemerintah demi Pendidikan Bermutu",
+      "originalDescription": "Kementerian Pendidikan Dasar dan Menengah menjelaskan berbagai langkah untuk mewujudkan pendidikan bermutu. Salah satunya ialah revitalisasi sekolah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/demi-indonesia-shonyadetikcom-1797242960162_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:09:46+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797849/revitalisasi-sekolah-jadi-langkah-konkret-pemerintah-demi-pendidikan-bermutu"
+    },
+    {
+      "id": "203dc0b798ab1f24",
+      "title": "Viral Pria Diduga Bakar Diri di Tengah Lapangan Tangsel",
+      "description": "Rekaman video menunjukkan pria membakar diri di Pamulang viral. Warga berusaha memadamkan api dan korban dilarikan ke rumah sakit. Motif masih diselidiki.",
+      "originalTitle": "Viral Pria Diduga Bakar Diri di Tengah Lapangan Tangsel",
+      "originalDescription": "Rekaman video menunjukkan pria membakar diri di Pamulang viral. Warga berusaha memadamkan api dan korban dilarikan ke rumah sakit. Motif masih diselidiki.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/11/08/ilustrasi-api_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:04:10+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8797839/viral-pria-diduga-bakar-diri-di-tengah-lapangan-tangsel"
     },
     {
       "id": "ceafbb5b026ed687",
@@ -12286,562 +12838,6 @@
       "region": "",
       "publishedAt": "2026-12-11T23:20:37+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5916491/pendaftaran-bansos-2027-ditutup-akhir-desember-ini-cara-daftarnya"
-    },
-    {
-      "id": "7ced44fd783c47c0",
-      "title": "Gus Faiz: Penetapan Hukum Fikih Haji Perlu Mempertimbangkan Kondisi di Tanah Suci",
-      "description": "JAKARTA -- Perubahan kondisi di Tanah Suci menjadi salah satu hal yang perlu diperhatikan dalam penerapan fikih ibadah haji. Kepadatan jamaah, keterbatasan ruang, hingga dinamika pelaksanaan ibadah menuntut pertimbangan...",
-      "originalTitle": "Gus Faiz: Penetapan Hukum Fikih Haji Perlu Mempertimbangkan Kondisi di Tanah Suci",
-      "originalDescription": "JAKARTA -- Perubahan kondisi di Tanah Suci menjadi salah satu hal yang perlu diperhatikan dalam penerapan fikih ibadah haji. Kepadatan jamaah, keterbatasan ruang, hingga dinamika pelaksanaan ibadah menuntut pertimbangan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/pimpinan-pondok-pesantren-daarul-rahman-muhammad-faiz-syukron-makmun_261212054436-325.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T23:17:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpwkjx430/gus-faiz-penetapan-hukum-fikih-haji-perlu-mempertimbangkan-kondisi-di-tanah-suci"
-    },
-    {
-      "id": "724770db0ee1817c",
-      "title": "Koalisi yang dipimpin Arab Saudi menyatakan rudal-rudal telah ditangkis di dekat Riyadh",
-      "description": "Koalisi pimpinan Arab Saudi menyatakan rudal-rudal telah ditangkapi di dekat Riyadh. Juru bicara pasukan koalisi pimpinan Arab Saudi mengatakan bahwa pertahanan udara “menangkap dan menghancurkan” dua rudal balistik yang diluncurkan oleh Houthi menuju ibu kota Arab Saudi, Riyadh.",
-      "originalTitle": "Saudi-led coalition says missiles intercepted near Riyadh",
-      "originalDescription": "Saudi-led coalition says missiles intercepted near Riyadh The spokesman for the Saudi-led coalition forces said that the air defences “intercepted and destroyed” two ballistic missiles launched by the Houthis towards the capital of Saudi Arabia, Riyadh.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E29Y3HL__v3__MidRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T23:11:35+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-says-missiles-intercepted-near-riyadh"
-    },
-    {
-      "id": "a836477ed6edcd6e",
-      "title": "TFC benam KRW, sah gergasi Pantai Timur",
-      "description": "KUALA TERENGGANU: Terengganu FC (TFC) membuktikan status sebagai 'gergasi' Pantai Timur selepas membenam pasukan jiran, Kelantan Red Warrior FC (KRWFC) 4-2 dalam aksi Liga Super di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam ini.",
-      "originalTitle": "TFC benam KRW, sah gergasi Pantai Timur",
-      "originalDescription": "KUALA TERENGGANU: Terengganu FC (TFC) membuktikan status sebagai 'gergasi' Pantai Timur selepas membenam pasukan jiran, Kelantan Red Warrior FC (KRWFC) 4-2 dalam aksi Liga Super di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam ini.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/kan1112_BHfield_image_listing_featured_v2.var_1797001832.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-11T23:10:33+00:00",
-      "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1755917/tfc-benam-krw-sah-gergasi-pantai-timur"
-    },
-    {
-      "id": "d11835f52097f79b",
-      "title": "Stray Kids mengungkapkan bahwa mereka merasa sangat tua setelah sembilan tahun berkarier di industri K-pop, meskipun seluruh anggota masih berusia di bawah 30 tahun.",
-      "description": "BBC mewawancarai grup beranggotakan delapan orang untuk membahas berbagai hal, mulai dari menduduki puncak tangga lagu hingga kewajiban wajib militer yang mengancam.",
-      "originalTitle": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-      "originalDescription": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T23:09:01+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "7d9efd0e68fe5d76",
-      "title": "Tarif tol Jakarta-Semarang 2026, total biaya Rp473.500",
-      "description": "Perjalanan dari Jakarta menuju Semarang melalui jalur darat menjadi salah satu pilihan bagi masyarakat yang ingin ...",
-      "originalTitle": "Tarif tol Jakarta-Semarang 2026, total biaya Rp473.500",
-      "originalDescription": "Perjalanan dari Jakarta menuju Semarang melalui jalur darat menjadi salah satu pilihan bagi masyarakat yang ingin ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/03/28/arus-balik-gerbang-tol-banyumanik-280326-aaa-4.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T23:06:54+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916479/tarif-tol-jakarta-semarang-2026-total-biaya-rp473500"
-    },
-    {
-      "id": "7a3dd7edcdeb42fd",
-      "title": "Minimal satu orang tewas dalam penembakan di pusat Islam Milwaukee",
-      "description": "Setidaknya satu orang tewas dalam penembakan di Pusat Dakwah Islam di Milwaukee, Wisconsin.",
-      "originalTitle": "At least one killed in shooting at Milwaukee Islamic centre",
-      "originalDescription": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c8137-1797030199.jpg?resize=1920%2C1440",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T23:04:02+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre"
-    },
-    {
-      "id": "60207b2700a35429",
-      "title": "7 sleeper bus Jakarta-Jogja 2026, harga tiket mulai Rp350 ribu",
-      "description": "Perjalanan dari Jakarta menuju Yogyakarta bisa ditempuh menggunakan berbagai moda transportasi, salah satunya bus ...",
-      "originalTitle": "7 sleeper bus Jakarta-Jogja 2026, harga tiket mulai Rp350 ribu",
-      "originalDescription": "Perjalanan dari Jakarta menuju Yogyakarta bisa ditempuh menggunakan berbagai moda transportasi, salah satunya bus ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2024/09/12/1000226376.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T23:03:52+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916475/7-sleeper-bus-jakarta-jogja-2026-harga-tiket-mulai-rp350-ribu"
-    },
-    {
-      "id": "21c432e5c31da170",
-      "title": "Menteri Pertahanan Israel memulihkan penahanan tanpa pengadilan bagi pemukim di Tepi Barat",
-      "description": "Menteri Pertahanan Israel memulihkan penahanan tanpa pengadilan bagi pemukim di Tepi Barat. Menteri Pertahanan Israel yang akan menjabat, Avigdor Lieberman, mengumumkan pemulihan penggunaan perintah penahanan administratif terhadap pemukim yang melakukan kekerasan di Tepi Barat yang diduduki, sebagaimana dilaporkan oleh Haaretz. Penahanan administratif memungkinkan otoritas menahan orang tanpa dakwaan atau pengadilan, berdasarkan alasan keamanan. Pendahulu Lieberman, Israel Katz, menghentikan penggunaan penahanan tersebut terhadap orang-orang Yahudi pada November 2024.",
-      "originalTitle": "Israeli defence minister restores detention without trial for West Bank settlers",
-      "originalDescription": "Israeli defence minister restores detention without trial for West Bank settlers Istael's incoming Defence Minister Avigdor Lieberman announces reinstating the use of administrative detention orders against violent settlers in the occupied West Bank, Haaretz reported. Administrative detention allows authorities to hold people without charge or trial, based on security grounds. Lieberman's predecessor, Israel Katz, halted their use against Jews in November 2024.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E29Y3HL__v3__MidRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T23:02:12+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-restores-detention-without-trial-west-bank"
-    },
-    {
-      "id": "e6c68fc10750eda5",
-      "title": "Gadi Eisenkot Perdana Menteri Israel, Akhiri 19 Tahun Kekuasaan Netanyahu, Ini Respons Palestina",
-      "description": "Knesset setujui pemerintahan Gadi Eisenkot dengan 58 suara, mengakhiri kekuasaan Netanyahu. Sejumlah tokoh menyoroti arah kebijakan Israel kini.",
-      "originalTitle": "Gadi Eisenkot Perdana Menteri Israel, Akhiri 19 Tahun Kekuasaan Netanyahu, Ini Respons Palestina",
-      "originalDescription": "Knesset setujui pemerintahan Gadi Eisenkot dengan 58 suara, mengakhiri kekuasaan Netanyahu. Sejumlah tokoh menyoroti arah kebijakan Israel kini.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pemilu-israel-anadolu_1797034403.webp",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T23:00:17+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/gadi-eisenkot-perdana-menteri-israel-akhiri-19-tahun-kekuasaan-netanyahu-ini-respons-palestina-DRRXc"
-    },
-    {
-      "id": "613bc466281cc5d5",
-      "title": "Javokhir Sindarov juara dunia catur 2026",
-      "description": "Hasil imbang atau remis pada babak ke-13 Kejuaraan Dunia Catur FIDE 2026 di Jenewa, Swiss, Jumat (11/12) dini hari WIB, ...",
-      "originalTitle": "Javokhir Sindarov juara dunia catur 2026",
-      "originalDescription": "Hasil imbang atau remis pada babak ke-13 Kejuaraan Dunia Catur FIDE 2026 di Jenewa, Swiss, Jumat (11/12) dini hari WIB, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/20261212-Javokhir-Sindarov-Juara-Dunia-Catur-2026.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T23:00:00+00:00",
-      "originalUrl": "https://www.antaranews.com/infografik/5916459/javokhir-sindarov-juara-dunia-catur-2026"
-    },
-    {
-      "id": "65cfb5ddf45e41f7",
-      "title": "Tarif tol Jakarta-Jogja 2026 terbaru, total biaya Rp623 ribu",
-      "description": "Yogyakarta menjadi salah satu destinasi favorit masyarakat untuk menghabiskan waktu liburan, termasuk menjelang Natal ...",
-      "originalTitle": "Tarif tol Jakarta-Jogja 2026 terbaru, total biaya Rp623 ribu",
-      "originalDescription": "Yogyakarta menjadi salah satu destinasi favorit masyarakat untuk menghabiskan waktu liburan, termasuk menjelang Natal ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/03/24/arus-balik-di-gt-banyumanik-2760414.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T22:59:16+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916471/tarif-tol-jakarta-jogja-2026-terbaru-total-biaya-rp623-ribu"
-    },
-    {
-      "id": "d413f9fb87c0f351",
-      "title": "Soal Perbedaan Fikih, Gus Faiz Analogikan Seperti Restoran Padang",
-      "description": "JAKARTA -- Perbedaan pandangan dalam persoalan fikih kerap menjadi sumber perdebatan di tengah umat Islam. Padahal, keluasan khazanah fikih memberikan ruang bagi beragam pendapat ulama untuk menjadi pilihan dalam...",
-      "originalTitle": "Soal Perbedaan Fikih, Gus Faiz Analogikan Seperti Restoran Padang",
-      "originalDescription": "JAKARTA -- Perbedaan pandangan dalam persoalan fikih kerap menjadi sumber perdebatan di tengah umat Islam. Padahal, keluasan khazanah fikih memberikan ruang bagi beragam pendapat ulama untuk menjadi pilihan dalam...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/pimpinan-pondok-pesantren-daarul-rahman-muhammad-faiz-syukron-makmun_261212054436-325.jpg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T22:52:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpwkqz430/soal-perbedaan-fikih-gus-faiz-analogikan-seperti-restoran-padang"
-    },
-    {
-      "id": "dd4b24c553a03d8d",
-      "title": "Eksekutif perusahaan mata-mata Israel menyatakan perangkat lunaknya dijual kepada dinas intelijen Yunani",
-      "description": "Eksekutif perangkat lunak mata-mata Israel menyatakan perangkat lunaknya dijual kepada dinas intelijen Yunani\n\nDiajukan oleh staf MEE pada Jumat, 12/11/2026 - 21:31\n\nIntellexa menawarkan produknya kepada Ukraina, Mesir, Malaysia, dan bahkan Pasukan Dukungan Cepat Sudan\n\nKypseli, salah satu lingkungan dengan kepadatan penduduk tertinggi di Athena, pada 18 April 2025 (Foto oleh Aris Messinis/AFP)\n\nDinas intelijen Yunani membeli dan secara eksklusif mengoperasikan perangkat lunak mata-mata dari sebuah perusahaan yang dijalankan oleh mantan perwira intelijen Israel, kata pendiri perusahaan pengawasan tersebut pada hari Jumat di pengadilan Yunani.\n\nTal Dilian, pendiri Intellexa dan mantan komandan unit teknologi intelijen militer elite Israel, mengatakan kepada pengadilan Yunani bahwa Layanan Intelijen Nasional Yunani (EYP) membeli perangkat lunak mata-matanya pada tahun 2019 dan mengoperasikannya secara eksklusif.\n\n“EYP membeli sistem Predator dari grup Intellexa dan, setelah dilatih untuk menggunakannya, EYP adalah satu-satunya yang mengoperasikannya,” kata Dilian sebagai bagian dari banding dalam kasus penyadapan. “EYP, dan hanya EYP, yang memiliki akses ke sistem tersebut. Tidak ada pusat kedua di Yunani atau di mana pun di dunia,” ujarnya.\n\nDilian divonis bersalah bersama tiga orang lainnya pada Februari 2026 dengan hukuman penjara delapan tahun atas skandal tersebut, tetapi mereka tetap bebas sambil menunggu banding.\n\nKesaksian ini kemungkinan akan menimbulkan pertanyaan tentang skandal mata-mata besar yang mengguncang Yunani pada tahun 2022. Mulai dari para mogul bisnis hingga jurnalis, anggota parlemen oposisi, anggota pemerintah sayap tengah-kanan yang berkuasa di Yunani, dan jenderal-jenderal tinggi, semuanya ditemukan berada di bawah pengawasan.\n\nDilian mengatakan bahwa ia telah dijadikan “kambing hitam” untuk melindungi dinas intelijen Yunani.\n\nPerangkat lunak mata-mata Israel menargetkan 'ratusan juta' melalui iklan zero-click, kata para peneliti\n\nBaca Selen",
-      "originalTitle": "Israeli spyware executive says his software was sold to Greek intelligence service",
-      "originalDescription": "Israeli spyware executive says his software was sold to Greek intelligence service Submitted by MEE staff on Fri, 12/11/2026 - 21:31 Intellexa pitched its products to Ukraine, Egypt, Malaysia and even Sudan's Rapid Support Forces Kypseli, one of Athens' most densely populated neighbourhoods, on 18 April, 2025 (Photo by Aris Messinis/AFP) Off Greece’s intelligence services bought and exclusively operated spyware from a company operated by a former Israeli intelligence officer, the founder of the surveillance firm said on Friday in a Greek court. Intellexa's founder, Tal Dilian, a former commander of an elite Israeli military intelligence technology unit, told a Greek court that Greece’s National Intelligence Service (EYP) purchased his spyware in 2019 and operated it exclusively. “EYP bought the Predator system from the Intellexa group and, after being trained to use it, the EYP was the only one that operated it,” Dilian said as part of an appeal for a wiretapping case. “EYP, and only EYP, had access to the system. There was no second centre in Greece or anywhere else in the world,” he said. Dilian was convicted along with three others in February 2026 to eight years in prison for the scandal, but they remain free pending appeal. The testimony is likely to raise questions about a major spy scandal that rocked Greece in 2022. Everyone from business moguls to journalists, opposition lawmakers, members of Greece’s ruling centre-right government and high-ranking generals found themselves under surveillance. Dilian said he had been turned into a “scapegoat” to protect the Greek intelligence service. Israeli spyware targeted 'hundreds of millions' through zero-click ads, researchers find Read More » Greek Prime Minister Kyriakos Mitsotakis sacked the head of the EYP and his chief of staff over the scandal, but said he and his government had no knowledge of or involvement in the scandal. A Greek court in 2024 quietly shelved a case against EYP. Dilian, who left the Israeli ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Athens-AFP-2026.jpg.jpg?itok=_ZmcP8Xz",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T22:18:42+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israeli-spyware-executive-says-his-software-was-sold-greek-intelligence-service"
-    },
-    {
-      "id": "db5d34408e0a592b",
-      "title": "IRGC mengatakan telah menembak jatuh drone AS di selatan Iran.",
-      "description": "IRGC mengatakan telah menembak jatuh drone AS di selatan Iran. Korps Garda Revolusi Islam Iran (IRGC) mengatakan telah menembak jatuh tiga drone serangan canggih AS “Red Dragon” di selatan Iran, lapor agen berita resmi Iran, IRNA. Kantor Hubungan Masyarakat IRGC mengatakan dalam sebuah pernyataan bahwa drone serangan tersebut dapat melakukan serangan otonom. Pernyataan itu menambahkan bahwa sistem navigasi mereka memungkinkan mereka melanjutkan misi bahkan jika sinyal penentuan posisi satelit terganggu.",
-      "originalTitle": "IRGC says it downed US drones in southern Iran",
-      "originalDescription": "IRGC says it downed US drones in southern Iran Iran’s Islamic Revolutionary Guard Corps (IRGC) says it has downed three advanced US “Red Dragon” attack drones in southern Iran, Iran’s official IRNA news agency reported. The IRGC Public Relations Office said in a statement that the attack drones can carry out autonomous strikes. The statement added that their navigation systems allow them to continue missions even if satellite positioning signals are disrupted.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E29Y3HL__v3__MidRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T22:15:36+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-downed-us-drones-southern-iran"
-    },
-    {
-      "id": "b2ca38bcec38ae28",
-      "title": "'Ini untuk Europa': Penembak di masjid Milwaukee membunuh putra imam, meninggalkan manifesto supremasi kulit putih",
-      "description": "'Ini untuk Europa': Penembak di masjid Milwaukee membunuh putra imam, meninggalkan manifesto supremasi putih\n\nDikirim oleh staf MEE pada Jumat, 11/12/2026 - 21:05\n\nSetidaknya dua orang telah tewas dalam apa yang tampak sebagai serangan yang disiarkan secara langsung\n\nPolisi berkumpul di luar Islamic Dawah Center pada 11 Desember 2026 di Milwaukee, Wisconsin (Andy Manis/Getty Images/AFP)\n\nSebuah penembakan di Milwaukee Islamic Dawah Center di negara bagian Wisconsin pada hari Jumat telah menewaskan setidaknya dua orang, salah satunya adalah putra imam, demikian yang dapat dipercaya oleh Middle East Eye. Video yang beredar secara online tampaknya menunjukkan seorang pria muda berkulit putih, yang diyakini sebagai penembak, terjepit di tanah sementara orang-orang di sekitarnya berteriak, “Pulanglah!” Beberapa saat sebelumnya, penembak tampaknya telah menyiarkan serangan tersebut secara langsung dengan gaya yang sama seperti penembakan di Christchurch, Selandia Baru, pada tahun 2019, di mana seorang suprematis putih menewaskan 51 orang di sebuah masjid. Setidaknya satu orang tampak langsung terkena rangkaian peluru dalam sebuah klip video yang grafis. Wali Kota Milwaukee, Chevy Johnson, mengumumkan bahwa ia sedang menuju ke lokasi, pada saat itu konferensi pers mungkin akan diadakan bersama polisi. “Tidak ada orang yang harus hidup dalam ketakutan atau menghadapi kekerasan di komunitas mereka. Milwaukee Islamic Dawah Center adalah ruang komunitas bagi begitu banyak tetangga imigran kami yang tercinta dengan sejarah kaya dalam iman dan pelayanan. Saya hancur dan saya memegang semua keluarga yang terdampak di hati saya,” tulis Francesca Hong, anggota legislatif negara bagian Wisconsin, di X. “Saya telah diberi pengarahan tentang situasi di Milwaukee, dan kantor saya berhubungan dengan pejabat setempat. Hati saya sakit untuk para korban, komunitas Islam, dan seluruh Milwaukee, dan saya berterima kasih kepada responden pertama kami atas respons cepat mereka. Saya siap mendu",
-      "originalTitle": "'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto",
-      "originalDescription": "'This is for Europa': Shooter at Milwaukee mosque kills imam's son, leaves white supremacy manifesto Submitted by MEE staff on Fri, 12/11/2026 - 21:05 At least two people have been killed in what appeared to be a livestreamed attack Police gather outside of the Islamic Dawah Center on 11 December 11 2026 in Milwaukee, Wisconsin (Andy Manis/Getty Images/AFP) Off A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has killed at least two people, one of whom is the imam's son, Middle East Eye has been reliably told. Video circulating online appears to show a young white male, believed to be the shooter, pinned to the ground as people surrounding him shout, \"Go home!\" Moments earlier, the shooter appeared to have livestreamed the attack in the same style as the Christchurch, New Zealand, shooting of 2019, where a white supremacist killed 51 people at a mosque. At least one person appears to be directly hit by a string of bullets in a graphic video clip. Milwaukee Mayor Chevy Johnson announced he was his way to the site, at which point a press conference may take place with police. \"No one should live in fear or face violence in their community. The Milwaukee Islamic Dawah Center is a community space for so many for our dear immigrant neighbors with a rich history in faith in service. I am shattered and I am holding all the families impacted on my heart,\" Francesca Hong, a member of the state legislature in Wisconsin, wrote on X. \"I have been briefed on the situation in Milwaukee, and my office is in touch with the local officials. My heart hurts for the victims, the Islamic community, and all of Milwaukee, and I thank our first responders for their swift response. I stand ready to support in any way I can,\" one of Wisconsin's two US senators, Tammy Baldwin, also wrote on X. Just this week, multiple advocacy groups warned that rising anti-Muslim rhetoric on the right - including from elected officials - contributed to the hostile environm",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261211__2308849853__v1__HighRes__MultipleVictimsReportedDuringShootingAtMilwa.jpg.jpg?itok=jNtXYb8u",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban",
-        "Internasional Islam",
-        "Dunia Muslim",
-        "Pendidikan Islam",
-        "Islamofobia dan Diskriminasi",
-        "Dakwah dan Ulama"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T22:07:12+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/europa-shooter-milwaukee-mosque-left-white-supremacy-manifesto"
-    },
-    {
-      "id": "b7a3eef9e64d0e26",
-      "title": "Gaza dan Kashmir membayangi keheningan India atas kemenangan Nobel Navi Pillay",
-      "description": "Gaza dan Kashmir membayangi keheningan India atas kemenangan Nobel Navi Pillay\n\nDiajukan oleh Azad Essa pada Kamis, 12/10/2026 - 09:20\n\nPemerintahan Narendra Modi menolak memberikan pengakuan yang sama kepada Pillay seperti yang dinikmati oleh para peraih Nobel asal India lainnya.\n\nHakim Afrika Selatan Navanethem 'Navi' Pillay, Peraih Hadiah Nobel Perdamaian 2026, bereaksi setelah menyampaikan pidato selama upacara di Balai Kota Oslo, pada 10 Desember 2026 (Tobias Schwarz/AFP)\n\nSelama beberapa dekade, New Delhi sangat menghormati orang-orang asal India yang dihormati oleh institusi liberal Barat, termasuk beberapa peraih Nobel. Namun, hal ini tidak berlaku bagi Navi Pillay, seorang ahli hukum Afrika Selatan berusia 85 tahun yang merupakan keturunan buruh kontrak Tamil dari India selatan, yang menerima Hadiah Nobel Perdamaian pada hari Kamis.\n\nFaktanya, ketika ditanya tentang penghargaan tersebut pada bulan November, beberapa minggu setelah pengumuman, juru bicara kementerian luar negeri India, Randhir Jaiswal, mengatakan bahwa ia \"tidak memiliki komentar untuk disampaikan\". Pemerintah tidak mengatakan apa-apa sejak saat itu.\n\nSebagai kontras, pada tahun 2019, Perdana Menteri Narendra Modi mengucapkan selamat kepada ekonom kelahiran India, Abhijit Banerjee, pada hari ia dinobatkan sebagai pemenang bersama Hadiah Nobel Ekonomi.\n\nDalam kasus Pillay, Komite Nobel mengatakan bahwa ia telah dianugerahi penghargaan perdamaian yang sangat diidamkan tersebut karena \"upayanya untuk mempromosikan perdamaian dan hukum internasional\".\n\nPemerintah Afrika Selatan segera menyambut penghargaan tersebut, sementara pemerintah Israel mengutuk baik komite tersebut maupun Pillay, yang memimpin komisi Perserikatan Bangsa-Bangsa yang menyimpulkan bahwa Israel telah melakukan genosida di Gaza.\n\nLebih dari 74.800 warga Palestina telah dibunuh oleh Israel di Gaza sejak Oktober 2023, sementara setidaknya 176.458 lainnya terluka.\n\nSementara itu, keheningan India tidak luput dari perhatian, mesk",
-      "originalTitle": "Gaza and Kashmir loom over India’s silence on Navi Pillay’s Nobel win",
-      "originalDescription": "Gaza and Kashmir loom over India’s silence on Navi Pillay’s Nobel win Submitted by Azad Essa on Thu, 12/10/2026 - 09:20 Narendra Modi's government has refused to give Pillay the same recognition that other Indian-origin Nobel laureates have enjoyed South African judge Navanethem 'Navi' Pillay, Laureate of the Nobel Peace Prize 2026, reacts after delivering a speech during a ceremony at the City Hall in Oslo, on 10 December 2026 (Tobias Schwarz/AFP) Off For decades, New Delhi has held in high esteem people of Indian origin honoured by western liberal institutions, including several Nobel laureates. Not so for 85-year-old South African jurist Navi Pillay, a descendant of Tamil indentured labourers from southern India, who received the Nobel Peace Prize on Thursday. In fact, when asked about the award in November, weeks after it was announced, Indian foreign ministry spokesperson Randhir Jaiswal said he had “no comments to offer”. The government has said nothing since. In contrast, in 2019, Prime Minister Narendra Modi congratulated Indian-born economist Abhijit Banerjee the day he was named a co-winner of the Nobel Prize in Economics. In Pillay's case, the Nobel Committee said she had been awarded the coveted peace prize for her \"efforts to promote peace and international law\". South Africa’s government promptly welcomed the award while Israel’s government condemned both the committee and Pillay, who chaired the United Nations commission that concluded Israel had committed genocide in Gaza. Over 74,800 Palestinians have been killed since October 2023 by Israel in Gaza, while at least 176,458 others have been injured. Meanwhile, India's silence has not gone unnoticed, though activists say New Delhi's stance is not merely about its relationship with Israel - but something much closer to home. \"One only has to look at Pillay's condemnation of Israel's actions in Palestine as a genocide, or her principled critique of India's human rights record as UN high commissioner for",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/navi1.jpg.jpg?itok=_Q_Xh8sz",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T21:43:17+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/why-india-has-snubbed-navi-pillays-nobel-peace-prize"
-    },
-    {
-      "id": "1c0e1d9369f7d8f4",
-      "title": "Pemain bola basket Palestina termasuk di antara 10 orang yang tewas dalam serangan Israel di Gaza pada hari Jumat",
-      "description": "Pemain bola basket nasional Palestina termasuk di antara 10 orang yang tewas dalam serangan udara Israel di Gaza pada hari Jumat\n\nSeorang pemain bola basket nasional Palestina termasuk di antara setidaknya 10 orang yang tewas akibat serangan udara Israel di seluruh wilayah Gaza pada hari Jumat, menurut pejabat kesehatan Palestina. Para paramedis mengatakan bahwa Musa Khaled Musa, yang juga bermain untuk tim bola basket lokal Khadamat Al-Maghazi di Gaza, tewas dalam serangan udara di kamp pengungsi Maghazi di bagian tengah Jalur Gaza. Kematian Musa menjadikan jumlah korban tewas dari gerakan olahraga, pemuda, dan pramuka Palestina di Gaza sejak dimulainya perang menjadi 1.023 orang, menurut Komite Olimpiade Palestina. Bintang tim nasional bola basket Palestina, Musa Khaled Musa (Foto: X/@MosabAbuToha)",
-      "originalTitle": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday",
-      "originalDescription": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza on Friday A Palestinian national basketball player was among at least 10 people killed by Israeli air strikes across Gaza on Friday, Palestinian health officials said. Medics said Musa Khaled Musa, who also played for the local Khadamat Al-Maghazi basketball team in Gaza, was killed in an air strike in the Maghazi refugee camp in the central Gaza Strip. Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began to 1,023, the Palestine Olympic Committee said. Palestinian national basketball team star Musa Khaled Musa (Photo: X/@MosabAbuToha)",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/Palestinian%20National%20Basketball%20team%20star%20musa.png",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T21:22:06+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza"
-    },
-    {
-      "id": "197d6f9395248311",
-      "title": "Polisi mengerubungi lokasi penembakan di masjid Milwaukee",
-      "description": "Polisi sedang merespons penembakan di sebuah masjid di Milwaukee, negara bagian Wisconsin, Amerika Serikat.",
-      "originalTitle": "Police swarm scene of Milwaukee mosque shooting",
-      "originalDescription": "Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023702.jpg?resize=1620%2C1080&quality=80",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T21:15:32+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting"
-    },
-    {
-      "id": "25782fc8e6393419",
-      "title": "Punch, anak monyet viral memeluk patung orang utan, mati di Zoo Jepun",
-      "description": "TOKYO: Monyet Jepun diberi nama Punch yang pernah mencetuskan fenomena internet, mati pada Jumaat selepas beberapa hari mengalami masalah kesihatan, menurut zoo tempat haiwan itu ditempatkan.",
-      "originalTitle": "Punch, anak monyet viral memeluk patung orang utan, mati di Zoo Jepun",
-      "originalDescription": "TOKYO: Monyet Jepun diberi nama Punch yang pernah mencetuskan fenomena internet, mati pada Jumaat selepas beberapa hari mengalami masalah kesihatan, menurut zoo tempat haiwan itu ditempatkan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BHPUNCH_BHfield_image_listing_featured_v2.var_1796995026.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-11T21:13:15+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1755728/punch-anak-monyet-viral-memeluk-patung-orang-utan-mati-di-zoo-jepun"
-    },
-    {
-      "id": "b3973bbf3d5656f3",
-      "title": "Mamdani menyambut baik pengunduran diri Netanyahu dan menyerukan pengakhiran genosida di Gaza",
-      "description": "Wali Kota New York Zohran Mamdani menyambut baik pengunduran diri Benjamin Netanyahu sebagai perdana menteri Israel.",
-      "originalTitle": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-      "originalDescription": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T21:11:36+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza"
-    },
-    {
-      "id": "930fa1f9862b0305",
-      "title": "Dua Rudal Balistik yang Mengarah ke Riyadh Berhasil Dihancurkan",
-      "description": "Koalisi Arab Saudi mengumumkan pertahanan udara berhasil mencegat dan menghancurkan dua rudal balistik yang ditembakkan milisi Houthi ke arah Riyadh.",
-      "originalTitle": "Dua Rudal Balistik yang Mengarah ke Riyadh Berhasil Dihancurkan",
-      "originalDescription": "Koalisi Arab Saudi mengumumkan pertahanan udara berhasil mencegat dan menghancurkan dua rudal balistik yang ditembakkan milisi Houthi ke arah Riyadh.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797023091962-NJvH4hWO.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T21:04:55+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r0oigjxmt"
-    },
-    {
-      "id": "a42356a54f1378d3",
-      "title": "Pertahanan Sipil Nyatakan Riyadh Aman dari Ancaman",
-      "description": "Pertahanan Sipil Arab Saudi menyatakan bahaya di Riyadh telah berlalu dan mengimbau warga tetap mengikuti arahan demi keselamatan.",
-      "originalTitle": "Pertahanan Sipil Nyatakan Riyadh Aman dari Ancaman",
-      "originalDescription": "Pertahanan Sipil Arab Saudi menyatakan bahaya di Riyadh telah berlalu dan mengimbau warga tetap mengikuti arahan demi keselamatan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797022815757-NtnYUgse.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T21:02:26+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fetdvxf2q"
     }
   ]
 }
