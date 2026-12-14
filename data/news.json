@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-14T08:42:23.076359+00:00",
+  "lastUpdated": "2026-12-14T11:10:15.711723+00:00",
   "total": 500,
-  "newArticles": 220,
+  "newArticles": 234,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 15,
-  "sourcesFailed": 5,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
-      "filteredFootball": 2,
+      "accepted": 5,
+      "filtered": 20,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 21,
+      "raw": 23,
       "accepted": 4,
-      "filtered": 17,
+      "filtered": 19,
       "filteredFootball": 0,
-      "translated": 21,
+      "translated": 23,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 14,
-      "filtered": 1,
+      "accepted": 15,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -45,39 +45,39 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 7,
+      "filtered": 43,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "error": null
     },
     {
       "name": "ANTARA Dunia",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 3,
+      "filtered": 17,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "error": null
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 11,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.antaranews.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "error": null
     },
     {
       "name": "Middle East Eye",
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 9,
-      "filtered": 91,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
+      "accepted": 24,
+      "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 20,
-      "filtered": 30,
-      "filteredFootball": 21,
+      "accepted": 23,
+      "filtered": 27,
+      "filteredFootball": 17,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 1,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,617 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 195,
+    "translatedArticles": 192,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 6719
+    "cacheEntries": 6814
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a348622c84220efc",
+      "title": "Modern Mills Tandatangani Dua Perjanjian Pembiayaan Rp162,5 Miliar dengan Dana Industri Saudi",
+      "description": "Perusahaan Modern Mills meneken dua perjanjian kredit syariah senilai 162,5 juta riyal Saudi untuk proyek pabrik tepung dan pakan di Al Jumum.",
+      "originalTitle": "Modern Mills Tandatangani Dua Perjanjian Pembiayaan Rp162,5 Miliar dengan Dana Industri Saudi",
+      "originalDescription": "Perusahaan Modern Mills meneken dua perjanjian kredit syariah senilai 162,5 juta riyal Saudi untuk proyek pabrik tepung dan pakan di Al Jumum.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797240228025-KE7L14VP.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:55:08+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/crs521gj6"
+    },
+    {
+      "id": "c0f7a37adc2d2d68",
+      "title": "Satu korban meninggal akibat banjir di Parungpanjang Bogor",
+      "description": "Pemerintah Kabupaten (Pemkab) Bogor, Jawa Barat, menangani bencana banjir yang melanda empat kecamatan sejak Minggu ...",
+      "originalTitle": "Satu korban meninggal akibat banjir di Parungpanjang Bogor",
+      "originalDescription": "Pemerintah Kabupaten (Pemkab) Bogor, Jawa Barat, menangani bencana banjir yang melanda empat kecamatan sejak Minggu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/1003606779.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:52:41+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5920035/satu-korban-meninggal-akibat-banjir-di-parungpanjang-bogor"
+    },
+    {
+      "id": "a59cdfd15682c2b5",
+      "title": "Iran klaim hancurkan pusat komunikasi drone AS di Kuwait",
+      "description": "Korps Garda Revolusi Islam Iran (IRGC) menyatakan pada Senin bahwa pihaknya telah menghancurkan pusat komunikasi ...",
+      "originalTitle": "Iran klaim hancurkan pusat komunikasi drone AS di Kuwait",
+      "originalDescription": "Korps Garda Revolusi Islam Iran (IRGC) menyatakan pada Senin bahwa pihaknya telah menghancurkan pusat komunikasi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/Angkatan-Laut-IRGC.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:42:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5920003/iran-klaim-hancurkan-pusat-komunikasi-drone-as-di-kuwait"
+    },
+    {
+      "id": "9f1ac5c60e0d2811",
+      "title": "'Seperti obsesi': Hakim ICC yang dikenai sanksi menyatakan kampanye AS membuatnya kehilangan kursi di ICJ",
+      "description": "'Seperti obsesi': Hakim ICC yang disanksi mengatakan kampanye AS merugikan kursi ICJ‑nya  \nDikirim oleh Sondos Asem pada Rabu, 12/09/2026 - 18:44  \n\nHakim Peru Luz Ibáñez mengatakan bahwa langkah‑langkah Washington kini menjangkau putrinya, transfer banknya, bahkan penyewaan liburan – dan memperingatkan negara‑negara agar tidak menawar‑tawar atas independensi pengadilan  \n\nHakim Luz Ibáñez diikrarkan pada International Court of Justice pada Maret 2018. Masa jabatannya berakhir pada Maret 2027 (ICC Gallery)  \n\nOff  \n\nDua hari setelah memulai penyewaan liburan Airbnb selama 10 hari di negara asalnya, Peru, Luz Ibáñez diminta untuk pergi.  \n“Mereka datang dan berkata: ‘Anda telah membatalkan reservasi Anda. Anda harus pergi sekarang.’ Saya berkata: ‘Tapi saya belum membatalkan apa‑apa,’” kata hakim International Criminal Court (ICC) itu kepada Middle East Eye. “Mereka mengatakan tampaknya saya telah membatalkan reservasi saya. Jadi saya harus pergi.”  \n\nInsiden pada bulan Mei itu merupakan salah satu dari daftar gangguan yang semakin panjang yang Ibáñez atribusikan kepada sanksi AS yang dikenakan padanya pada Juni 2025 atas perannya dalam keputusan ruang banding ICC tahun 2020 yang memberi wewenang penyelidikan atas dugaan kejahatan di Afghanistan, termasuk oleh personel AS.  \n\nBerbicara di sela‑sela pertemuan tahunan Assembly of States Parties (ASP), badan pengatur ICC, di Den Haag, Ibáñez mengatakan situasinya telah memburuk sejak terakhir kali diwawancarai oleh MEE setahun yang lalu. Salah satu putrinya telah visa AS‑nya dibatalkan dan kehilangan akses ke beberapa aplikasi di ponselnya, katanya. “Dia tidak ada hubungannya dengan saya atau pekerjaan saya. Kami bahkan tidak tinggal bersama. Saya rasa ini sangat tidak adil,” kata Ibáñez.  \n\nIa mengatakan bahwa ia masih tidak dapat menggunakan rekening dolar‑nya, dan bahwa Western Union, yang ia gunakan untuk mengirim uang ke Peru guna memelihara rumahnya, “hanya mengambil uang saya tanpa penjelasan apa pun”.  \n\n“Sanksi",
+      "originalTitle": "'Like an obsession': Sanctioned ICC judge says US campaign cost her ICJ seat",
+      "originalDescription": "'Like an obsession': Sanctioned ICC judge says US campaign cost her ICJ seat Submitted by Sondos Asem on Wed, 12/09/2026 - 18:44 Peruvian judge Luz Ibanez says that Washington's measures now reach her daughter, her bank transfers and even a holiday rental – and warns states against bargaining over the court's independence Judge Luz Ibanez sworn in at the International Court of Justice in March 2018. Her term ends in March 2027 (ICC Gallery) Off Two days into a 10-day Airbnb holiday rental in her home country of Peru, Luz Ibanez was told to leave. \"They came and said: 'You have cancelled your reservation. You have to leave now.' I said: 'But I haven't cancelled anything,'\" the International Criminal Court (ICC) judge told Middle East Eye. \"They said it appeared that I had cancelled my reservation. So I had to go.\" The incident in May is one of a growing list of disruptions which Ibanez attributes to US sanctions imposed on her in June 2025 over her role in the ICC appeals chamber's 2020 decision authorising an investigation into alleged crimes in Afghanistan, including by US personnel. Speaking on the sidelines of the annual meeting of the Assembly of States Parties (ASP), the ICC’s governing body, in The Hague, Ibanez said her situation had worsened since she was last interviewed by MEE a year ago. One of her daughters has had her US visa cancelled and has lost access to some apps on her phone, she said. \"She has nothing to do with me or my job. We don't even live together. I think this is so unfair,\" Ibanez said. She said she still cannot use her dollar accounts, and that Western Union, which she used to send money to Peru to maintain her house, \"simply took my money without any explanation\". \"The sanctions are intended to undermine the independence and integrity of the judges,\" she said. \"But we remain undeterred in our mission to deliver justice for the thousands of victims of the most serious crimes around the world.\" MEE contacted Airbnb and Western Union for c",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/luz-ibanez-swearing-in-2018-icc.jpg.jpg?itok=3XNnrdwo",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T10:41:43+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/obsession-sanctioned-icc-judge-says-us-campaign-cost-her-icj-seat"
+    },
+    {
+      "id": "a5167885f916323e",
+      "title": "Korban tewas gempa di China bertambah jadi 61 orang",
+      "description": "ANTARA - Hingga Senin pukul 13.00 (14/12) waktu setempat, jumlah korban jiwa telah meningkat menjadi 61 orang. Gempa ...",
+      "originalTitle": "Korban tewas gempa di China bertambah jadi 61 orang",
+      "originalDescription": "ANTARA - Hingga Senin pukul 13.00 (14/12) waktu setempat, jumlah korban jiwa telah meningkat menjadi 61 orang. Gempa ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/KORBAN-TEWAS-GEMPA-DI-CHINA-BERTAMBAH-JADI-61-ORANG.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:34:02+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5919855/korban-tewas-gempa-di-china-bertambah-jadi-61-orang"
+    },
+    {
+      "id": "0796affc31a2be9b",
+      "title": "Para insinyur berjuang untuk membangun kembali rumah sakit yang rusak akibat perang Israel di Gaza",
+      "description": "Para insinyur di Rumah Sakit al-Shifa di Gaza membongkar mesin-mesin yang rusak untuk memastikan peralatan medis esensial tetap beroperasi.",
+      "originalTitle": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "originalDescription": "Engineers at Gaza's al-Shifa Hospital dismantle damaged machines to keep essential medical equipment running.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A1077-copy-1797232608.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T10:31:36+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza"
+    },
+    {
+      "id": "8f0a9eaae106ddf1",
+      "title": "Kemenag: 6.291 masjid siap sambut pemudik saat libur akhir tahun",
+      "description": "Direktorat Jenderal Bimbingan Masyarakat (Bimas) Islam Kementerian Agama (Kemenag) menyiapkan 6.291 masjid ramah ...",
+      "originalTitle": "Kemenag: 6.291 masjid siap sambut pemudik saat libur akhir tahun",
+      "originalDescription": "Direktorat Jenderal Bimbingan Masyarakat (Bimas) Islam Kementerian Agama (Kemenag) menyiapkan 6.291 masjid ramah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/22929.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Masjid dan Peradaban"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:31:10+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5919971/kemenag-6291-masjid-siap-sambut-pemudik-saat-libur-akhir-tahun"
+    },
+    {
+      "id": "80691af8865f933d",
+      "title": "JK ingatkan pentingnya peningkatan kualitas pengeras suara masjid",
+      "description": "Ketua Umum Dewan Masjid Indonesia (DMI) Jusuf Kalla (JK) mengingatkan pentingnya peningkatan kualitas sistem pengeras ...",
+      "originalTitle": "JK ingatkan pentingnya peningkatan kualitas pengeras suara masjid",
+      "originalDescription": "Ketua Umum Dewan Masjid Indonesia (DMI) Jusuf Kalla (JK) mengingatkan pentingnya peningkatan kualitas sistem pengeras ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/FotoGrid_20261214_170002856.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:10:14+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5919931/jk-ingatkan-pentingnya-peningkatan-kualitas-pengeras-suara-masjid"
+    },
+    {
+      "id": "ceafbb5b026ed687",
+      "title": "Delapan negara Arab dan Muslim kecam serangan udara Israel di Gaza",
+      "description": "Menteri luar negeri dari delapan negara Arab dan Islam pada Minggu (13/12) mengutuk serangan udara Israel di Jalur Gaza ...",
+      "originalTitle": "Delapan negara Arab dan Muslim kecam serangan udara Israel di Gaza",
+      "originalDescription": "Menteri luar negeri dari delapan negara Arab dan Islam pada Minggu (13/12) mengutuk serangan udara Israel di Jalur Gaza ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/CjkinzN000012_20261214_CBMFN0A001.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:01:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5919919/delapan-negara-arab-dan-muslim-kecam-serangan-udara-israel-di-gaza"
+    },
+    {
+      "id": "4c3ea46a9b94fe4b",
+      "title": "NU Online Institute Gelar Workshop Produksi Video Jurnalistik Pesantren di Yogyakarta",
+      "description": "NU Online Institute gelar workshop produksi video jurnalistik, perkuat kemampuan santri dalam mengangkat nilai dan tradisi pesantren ke ruang digital.",
+      "originalTitle": "NU Online Institute Gelar Workshop Produksi Video Jurnalistik Pesantren di Yogyakarta",
+      "originalDescription": "NU Online Institute gelar workshop produksi video jurnalistik, perkuat kemampuan santri dalam mengangkat nilai dan tradisi pesantren ke ruang digital.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002813454_1797241335.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T10:00:39+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/nu-online-institute-gelar-workshop-produksi-video-jurnalistik-pesantren-di-yogyakarta-4ilQB"
+    },
+    {
+      "id": "56d765ed0f08d0bb",
+      "title": "Arab Saudi Kecam Serangan Drone Iran ke Kuwait",
+      "description": "Kementerian Luar Negeri Arab Saudi mengecam serangan drone Iran ke Kuwait dan menegaskan dukungan penuh terhadap langkah Kuwait menjaga kedaulatannya.",
+      "originalTitle": "Arab Saudi Kecam Serangan Drone Iran ke Kuwait",
+      "originalDescription": "Kementerian Luar Negeri Arab Saudi mengecam serangan drone Iran ke Kuwait dan menegaskan dukungan penuh terhadap langkah Kuwait menjaga kedaulatannya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797242266821-XOT48FDu.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:58:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/150vqln1m"
+    },
+    {
+      "id": "3f8e1fb1818a8bc2",
+      "title": "Trump memperingatkan Houthi untuk tidak menyerang Arab Saudi dan mengisyaratkan kemungkinan tindakan AS",
+      "description": "MIAMI — Presiden Amerika Serikat Donald Trump mengeluarkan peringatan keras kepada kelompok Houthi agar menghentikan serangan mereka terhadap Arab Saudi, dengan mengisyaratkan bahwa Washington dapat mengambil tindakan terhadap milisi tersebut jika serangannya terus berlanjut.\n\nBertindak dalam sebuah pertemuan dengan Menteri Pertahanan Arab Saudi Pangeran Khalid bin Salman di Miami pada hari Minggu, Trump mengungkapkan kefrustasiannya atas serangan Houthi yang terus-menerus terhadap Kerajaan, dengan menekankan bahwa Amerika Serikat tidak dapat membiarkan fasilitas dan hotel-hotel di Arab Saudi menjadi sasaran rudal.\n\nTrump mengungkapkan bahwa pemerintahannya sedang menjalin kontak dengan Houthi, mencatat bahwa milisi tersebut telah menahan diri dari menargetkan Amerika Serikat selama periode yang panjang setelah serangan militer AS terhadap mereka dua tahun lalu.\n\nIa mengatakan bahwa Houthi telah memberikan jaminan kepada pemerintahannya bahwa mereka tidak akan menyerang Amerika Serikat dan telah mematuhi komitmen tersebut, namun terus menargetkan Arab Saudi.\n\n“Mereka memberi tahu kami bahwa mereka tidak akan pernah menyerang kami, dan mereka tidak melakukannya. Tetapi mereka menyerang Arab Saudi, dan itu adalah sesuatu yang tidak dapat kami biarkan. Kami mungkin harus melakukan sesuatu,” kata Trump.\n\nPresiden AS mengatakan bahwa Houthi sedang menghadapi kesulitan keuangan yang parah, dengan memprediksi bahwa pasokan minyak mereka bisa habis dalam waktu dua hingga tiga minggu.\n\nIa mengaitkan kesulitan milisi tersebut dengan ketergantungannya pada dukungan Iran, dengan mengatakan bahwa Teheran tidak lagi mampu memberikan bantuan pada tingkat sebelumnya karena krisis ekonomi mereka sendiri.\n\nTrump mengatakan pemerintahannya akan melanjutkan diskusi dengan Houthi mengenai pengakhiran serangan mereka terhadap Arab Saudi, dengan mencatat bahwa perkembangan di Iran secara langsung memengaruhi situasi milisi tersebut di Yaman.\n\nTrump memuji kemitraan strategis antara Arab S",
+      "originalTitle": "Trump warns Houthis against attacks on Saudi Arabia, signals possible US action",
+      "originalDescription": "MIAMI — US President Donald Trump issued a stern warning to the Houthis against continuing their attacks on Saudi Arabia, signaling that Washington could take action against the militia if its attacks persist.Speaking during a meeting with Saudi Minister of Defense Prince Khalid bin Salman in Miami on Sunday, Trump expressed his frustration over the continued Houthi attacks on the Kingdom, stressing that the United States could not allow Saudi facilities and hotels to be targeted by missiles.Trump revealed that his administration was in contact with the Houthis, noting that the militia had refrained from targeting the United States for an extended period following US military strikes against it two years ago.He said the Houthis had assured his administration that they would not attack the United States and had adhered to that commitment, but continued to target Saudi Arabia.“They told us they would never hit us, and they haven’t. But they are attacking Saudi Arabia, and that is something we cannot allow. We may have to do something,” Trump said.The US president said the Houthis were facing severe financial difficulties, predicting that their oil supplies could run out within two to three weeks.He attributed the militia’s difficulties to its reliance on Iranian support, saying Tehran was no longer able to provide assistance at previous levels due to its own economic crisis.Trump said his administration would continue discussions with the Houthis over ending their attacks on Saudi Arabia, noting that developments in Iran were directly affecting the militia’s situation in Yemen.Trump praised the strategic partnership between Saudi Arabia and the United States and stopped short of making normalization with Israel a condition for the civil nuclear cooperation agreement between Washington and Riyadh.He also commended the Saudi armed forces’ ability to operate advanced military systems, including Patriot and THAAD air defense systems and Tomahawk missiles, saying the Kingd",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809220.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:56:28+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666937/saudi-arabia/trump-warns-houthis-against-saudi-arabia-attacks-signals-possible-us-action"
+    },
+    {
+      "id": "81209be556cf764a",
+      "title": "Meta menyatakan bahwa ia telah menyelesaikan gangguan yang menyebabkan Instagram, Facebook, dan WhatsApp tidak dapat diakses selama sekitar 30 menit pada hari Selasa. Gangguan tersebut dimulai pada pukul 12:30 waktu Timur (5:30 UTC) dan diselesaikan pada pukul 13:00 waktu Timur. Perusahaan mengatakan bahwa ia sedang menyelidiki penyebabnya. Gangguan tersebut memengaruhi pengguna di Amerika Serikat, Kanada, dan negara lain. Meta mengaku telah mengidentifikasi penyebab utama sebagai load balancer yang dikonfigurasi salah. Perusahaan mengatakan bahwa ia telah mengambil langkah-langkah untuk mencegah terulangnya kejadian tersebut. Gangguan tersebut dilaporkan oleh pengguna di X. Meta mengakui dan meminta maaf atas ketidaknyamanan tersebut. Ini merupakan gangguan utama kedua dalam setahun terakhir. Perusahaan mengatakan bahwa ia telah menerapkan pemantauan tambahan.",
+      "description": "Seorang juru bicara Meta mengatakan bahwa mereka menyelesaikan masalah “secepat mungkin” dan meminta maaf kepada pengguna.",
+      "originalTitle": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "originalDescription": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T09:52:15+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "81591f7c4eca046e",
+      "title": "Perusahaan senjata Israel memperluas pabrik luar negeri untuk menghindari boikot, sanksi.",
+      "description": "Al Jazeera memetakan 54 perjanjian luar negeri di 18 negara yang ditandatangani sejak awal perang genocida di Gaza pada tahun 2023.",
+      "originalTitle": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+      "originalDescription": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1aa97d6877-1796909437.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T09:46:51+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions"
+    },
+    {
+      "id": "35db4f72ca8093e8",
+      "title": "Pangdam Diponegoro pimpin pemakaman dua korban heli jatuh di Bandung",
+      "description": "Pangdam IV/ Diponegoro Mayjen TNI Sudaryanto memimpin upacara pemakaman dua prajurit TNI AD yang mengalami kecelakaan ...",
+      "originalTitle": "Pangdam Diponegoro pimpin pemakaman dua korban heli jatuh di Bandung",
+      "originalDescription": "Pangdam IV/ Diponegoro Mayjen TNI Sudaryanto memimpin upacara pemakaman dua prajurit TNI AD yang mengalami kecelakaan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/IMG_20261214_163517.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:42:45+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5919883/pangdam-diponegoro-pimpin-pemakaman-dua-korban-heli-jatuh-di-bandung"
+    },
+    {
+      "id": "856c72260baa91ce",
+      "title": "Waspada: Ini Sepuluh Golongan Manusia yang Terancam Azab Neraka",
+      "description": "Alquran dan hadis memberikan peringatan tentang berbagai golongan manusia yang terancam mendapatkan azab neraka akibat keyakinan, perbuatan, dan sifat buruk yang mereka pelihara selama hidup di dunia. Mereka terdiri...",
+      "originalTitle": "Waspada: Ini Sepuluh Golongan Manusia yang Terancam Azab Neraka",
+      "originalDescription": "Alquran dan hadis memberikan peringatan tentang berbagai golongan manusia yang terancam mendapatkan azab neraka akibat keyakinan, perbuatan, dan sifat buruk yang mereka pelihara selama hidup di dunia. Mereka terdiri...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi_200912150350-124.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:42:28+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq14as483/waspada-ini-sepuluh-golongan-manusia-yang-terancam-azab-neraka"
+    },
+    {
+      "id": "7342de55d7be0936",
+      "title": "Produksi Madu Arab Saudi Tumbuh Lebih dari 338 Persen",
+      "description": "Program Reif Saudi mengumumkan produksi madu nasional melonjak lebih dari 338 persen pada 2023, seiring impor koloni lebah turun menjadi nol.",
+      "originalTitle": "Produksi Madu Arab Saudi Tumbuh Lebih dari 338 Persen",
+      "originalDescription": "Program Reif Saudi mengumumkan produksi madu nasional melonjak lebih dari 338 persen pada 2023, seiring impor koloni lebah turun menjadi nol.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797237041765-X5e6o4t1.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:31:13+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/rggsh7hop"
+    },
+    {
+      "id": "307709175b0b090a",
+      "title": "Otoritas Ketahanan Pangan tetapkan impor gandum tahap kedelapan sebanyak 795 ribu ton",
+      "description": "Otoritas Ketahanan Pangan Arab Saudi menetapkan impor gandum tahap kedelapan untuk 2026 sebanyak 795 ribu ton dari berbagai negara.",
+      "originalTitle": "Otoritas Ketahanan Pangan tetapkan impor gandum tahap kedelapan sebanyak 795 ribu ton",
+      "originalDescription": "Otoritas Ketahanan Pangan Arab Saudi menetapkan impor gandum tahap kedelapan untuk 2026 sebanyak 795 ribu ton dari berbagai negara.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1797239453633-pasOf7qt.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:11:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i82rmwlh1"
+    },
+    {
+      "id": "ae6ac537cd31ba97",
+      "title": "Kecintaan pada Islam dan Keberanian Saling Melindungi dalam Kisah Dawud Alston",
+      "description": "JAKARTA -- Kecintaan kepada agama terkadang tak hanya terlihat saat melantunkan ayat suci, panjangnya ibadah, atau lamanya seseorang berada di dalam masjid. Keimanan seorang muslimin juga tampak melalui kepedulian...",
+      "originalTitle": "Kecintaan pada Islam dan Keberanian Saling Melindungi dalam Kisah Dawud Alston",
+      "originalDescription": "JAKARTA -- Kecintaan kepada agama terkadang tak hanya terlihat saat melantunkan ayat suci, panjangnya ibadah, atau lamanya seseorang berada di dalam masjid. Keimanan seorang muslimin juga tampak melalui kepedulian...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261213165902-943.png",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:08:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq12je430/kecintaan-pada-islam-dan-keberanian-saling-melindungi-dalam-kisah-dawud-alston"
+    },
+    {
+      "id": "e3db86697e9d54d6",
+      "title": "Dua Warga Pakistan Ditangkap di Riyadh karena Edarkan 4 Kg Sabu",
+      "description": "Direktorat Jenderal Narkotika Arab Saudi menangkap dua warga Pakistan di Riyadh atas dugaan mengedarkan 4 kilogram sabu, dan kasusnya telah dilimpahkan ke kejaksaan.",
+      "originalTitle": "Dua Warga Pakistan Ditangkap di Riyadh karena Edarkan 4 Kg Sabu",
+      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap dua warga Pakistan di Riyadh atas dugaan mengedarkan 4 kilogram sabu, dan kasusnya telah dilimpahkan ke kejaksaan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797237519769-m1g6ai1f.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:07:33+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/osvoflfjh"
+    },
+    {
+      "id": "9750137dce35c85b",
+      "title": "Pendidikan Akidah Anak Penting Ditanamkan Sejak Dini",
+      "description": "LKKNU DKI Jakarta menggelar refleksi akhir tahun, KH Samsul Ma'arif menekankan tanggung jawab orang tua menjaga aqidah anak sejak dini.",
+      "originalTitle": "Pendidikan Akidah Anak Penting Ditanamkan Sejak Dini",
+      "originalDescription": "LKKNU DKI Jakarta menggelar refleksi akhir tahun, KH Samsul Ma'arif menekankan tanggung jawab orang tua menjaga aqidah anak sejak dini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/42231_1797223505.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:00:54+00:00",
+      "originalUrl": "https://www.nu.or.id/jakarta/pendidikan-akidah-anak-penting-ditanamkan-sejak-dini-XLW0k"
+    },
+    {
+      "id": "49fd6bbb612dae5f",
+      "title": "Jeratan Pinjol dan Pandangan Islam tentang Riba",
+      "description": "JAKARTA -- Jeratan pinjaman online (pinjol) ilegal masih menjadi persoalan serius di tengah masyarakat. Kemudahan memperoleh pinjaman melalui telepon seluler kerap berubah menjadi beban ketika peminjam harus menghadapi bunga...",
+      "originalTitle": "Jeratan Pinjol dan Pandangan Islam tentang Riba",
+      "originalDescription": "JAKARTA -- Jeratan pinjaman online (pinjol) ilegal masih menjadi persoalan serius di tengah masyarakat. Kemudahan memperoleh pinjaman melalui telepon seluler kerap berubah menjadi beban ketika peminjam harus menghadapi bunga...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/utang_240218135532-294.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T09:00:15+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq12cf430/jeratan-pinjol-dan-pandangan-islam-tentang-riba"
+    },
+    {
+      "id": "5acaacb7ebb68bf8",
+      "title": "Arab Saudi Capai Swasembada Lebih dari 100% pada Produk Pangan di 2025",
+      "description": "Badan Pusat Statistik umumkan Arab Saudi capai swasembada tinggi untuk kurma dan produk susu pada 2025, disertai penurunan signifikan limbah pangan.",
+      "originalTitle": "Arab Saudi Capai Swasembada Lebih dari 100% pada Produk Pangan di 2025",
+      "originalDescription": "Badan Pusat Statistik umumkan Arab Saudi capai swasembada tinggi untuk kurma dan produk susu pada 2025, disertai penurunan signifikan limbah pangan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797237732766-EhRXeN5T.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T08:42:28+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/4q16fvb1e"
+    },
+    {
+      "id": "695054ca330d4d07",
+      "title": "Bahkan orang mati tidak aman dari pemukim karena pemakaman Palestina diserang.",
+      "description": "Para pemukim menyerang makam dan pemakaman Palestina di Tepi Barat yang diduduki.",
+      "originalTitle": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+      "originalDescription": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Rajeh-Hammad-is-standing-near-his-wifes-grave-despite-settlers-threats.-Photo-by-Mohamad-Turkman-1797228590.jpeg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T08:34:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked"
+    },
     {
       "id": "6a24c00f82f0cb9e",
       "title": "‘Sebuah sembelihan manusia’: Kisah lengkap di balik foto ini",
@@ -12230,609 +12831,6 @@
       "region": "",
       "publishedAt": "2026-12-11T12:53:23+00:00",
       "originalUrl": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences"
-    },
-    {
-      "id": "eecd5af4064ae23c",
-      "title": "CPS 'manipulasi proses pengadilan' untuk mengamankan hukuman teror dalam kasus Palestine Action, dengar oleh pengadilan",
-      "description": "CPS ‘memanipulasi proses pengadilan’ untuk mengamankan hukuman teror dalam kasus Palestine Action, kata pengadilan\n\nDikirim oleh Katherine Hearst pada Jumat, 11/12/2026 - 11:29\n\nPengacara memperingatkan bahwa temuan teror yang belum pernah terjadi sebelumnya oleh hakim untuk vonis kerusakan kriminal akan memiliki konsekuensi yang luas bagi hak untuk memprotes\n\nPara banding, Leona ‘Ellie’ Kamio, Charlotte Head, Fatema Zainab Rajwani, dan Samuel Corner yang difoto bersama terdakwa bersama Jordan Devlin dan Joey Hinchcliffe (Disediakan)\n\nOff The Crown Prosecution Service “memanipulasi dan menyalahgunakan” proses pengadilan untuk mengamankan hukuman teror bagi empat aktivis Palestine Action, kata Pengadilan Banding.\n\nCharlotte “Lottie” Head, Fatema Rajwani, Leona “Ellie” Kamio, dan Samuel Corner sedang mengajukan banding atas hukuman hubungan teror yang dikeluarkan oleh seorang hakim pada bulan Juni, meskipun mereka tidak dinyatakan bersalah atas pelanggaran teror. Mereka dinyatakan bersalah oleh juri atas tuduhan kerusakan kriminal pada bulan Mei karena menghancurkan senjata Israel—termasuk drone quadcopter—di sebuah pabrik Elbit Systems dekat Bristol pada Agustus 2024. Corner juga dinyatakan bersalah atas luka tubuh berat tanpa niat, tetapi penetapan teror tidak diterapkan pada pelanggaran tersebut. Dalam keputusan yang belum pernah terjadi sebelumnya pada bulan Juni, hakim yang memimpin, Justice Johnson, menentukan bahwa pelanggaran mereka memiliki “koneksi teror”, dan menjatuhkan hukuman antara empat hingga delapan tahun. Mereka menjadi para pengunjuk rasa aksi langsung pertama yang dihukum dengan tuduhan teror. Juri tidak mengetahui kemungkinan penetapan teror tersebut.\n\n‘Itu sangat menyedihkan’: Ibu aktivis Palestine Action yang dipenjara sebagai teroris berbicara sebelum banding\n\nBaca Selengkapnya »\n\nTantangan hukum mereka—yang sedang didengar oleh Pengadilan Banding pada hari Kamis dan Jumat—berdasarkan dua alasan utama: bahwa hukuman yang dijatuhkan “sangat ber",
-      "originalTitle": "CPS ‘manipulated court process’ to secure terror sentences in Palestine Action case, court hears",
-      "originalDescription": "CPS ‘manipulated court process’ to secure terror sentences in Palestine Action case, court hears Submitted by Katherine Hearst on Fri, 12/11/2026 - 11:29 Barristers warn judge’s unprecedented terror finding for criminal damage convictions will have far reaching consequences for the right to protest The appellants, Leona 'Ellie' Kamio, Charlotte Head, Fatema Zainab Rajwani and Samuel Corner pictured with codefendants Jordan Devlin and Joey Hinchcliffe (Supplied) Off The Crown Prosecution Service “manipulated and misused” court process in order to secure terror sentences for four Palestine Action activists, the Court of Appeal has heard. Charlotte \"Lottie\" Head, Fatema Rajwani, Leona \"Ellie\" Kamio and Samuel Corner are appealing terrorism connection sentences issued by a judge in June, despite not being found guilty of terror offences. They were convicted by jurors of criminal damage charges in May for smashing up Israeli weapons - including quadcopter drones - in an Elbit Systems factory near Bristol in August 2024. Corner was also convicted of grievous bodily harm without intent, but the terror designation was not applied to the offence. In an unprecedented ruling in June, the presiding judge, Justice Johnson, determined that their offences carried a \"terrorist connection\", handing them sentences ranging from four to eight years. They became the first direct action protesters convicted of criminal charges to be sentenced as terrorists. The jury were unaware of the potential terror designation. 'It was heartbreaking’: Mother of Palestine Action activist jailed as terrorist speaks before appeal Read More » Their legal challenge - which is being heard by the Court of Appeal on Thursday and Friday - rests on two main grounds: that the sentences issued are \"manifestly excessive” - regardless of the terrorism designation - and that the terrorism connection finding was wrong in law. Rajiv Menon KC, representing Head, told the court on Thursday that Johnson’s terror finding",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestine%20action%20filton%20defendants_0.jpg.jpg?itok=buREfuC1",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T12:53:11+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/cps-manipulated-court-process-secure-terror-sentences-palestine-action-case-court-hears"
-    },
-    {
-      "id": "0f947b3f1e7c2a59",
-      "title": "‘Bebaskan Palestina’: Pemenang penghargaan game menyerukan boikot Xbox",
-      "description": "Jake Strasser mendapat sorakan di ajang The Game Awards saat ia menyerukan boikot Xbox terkait hubungan Microsoft dengan militer Israel.",
-      "originalTitle": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
-      "originalDescription": "Jake Strasser drew cheers at The Game Awards as he urged an Xbox boycott over Microsoft’s ties to the Israeli military.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796993210.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T12:49:26+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott"
-    },
-    {
-      "id": "56be6e7ed23d314c",
-      "title": "‘Pelantikan itu buruk’: Bisakah Eisenkot mengubah Israel di bawah Netanyahu?",
-      "description": "Banyak hal bergantung pada bagaimana sekutu-sekutu Israel menghadapi momen ini, kata para analis, karena mereka mengharapkan sedikit perubahan bagi rakyat Palestina.",
-      "originalTitle": "‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel?",
-      "originalDescription": "Much depends on how Israel's allies meet the moment, analysts say, as they expect little to change for Palestinians.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1be61f9059-1796990495.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T12:39:36+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel"
-    },
-    {
-      "id": "c8117115803b744c",
-      "title": "Perang, kanan ekstrem menang dan lebih banyak neraka bagi Palestina. Selamat tinggal pada tahun 2026 yang suram.",
-      "description": "Perang, sayap kanan menang dan lebih banyak neraka bagi Palestina. Selamat tinggal pada 2026 yang suram  \nDikirim oleh Joe Gill pada Sen, 12/07/2026 - 13:15  \n\nSebuah perang perubahan rezim yang gagal di Iran, kekacauan iklim yang mematikan, ancaman yang meningkat dari AI, dan Gaza yang ditinggalkan pada badai musim dingin  \n\nSeorang demonstran dalam aksi anti‑Trump di AS membawa spanduk buatan sendiri yang menampilkan Trump, Hitler, Stalin, dan Mussolini (AFP)  \n\nOff  \n\nBetapa tahun yang luar biasa. Tahun ini dimulai dengan serangan AS terhadap Venezuela dan Iran, dan berakhir dengan penghancuran harapan akan perubahan melalui pemilihan pemimpin Demokrat pro‑Israel yang berbalut donor setelah apa yang disebut Blue Wave. Peristiwa‑peristiwa pada 2026 mengingatkan kita, bila kita lupa, bahwa AS tetap oligarki di dalam negeri dan sebuah imperium di luar negeri. Tidak lama setelah debu pemilihan tengah AS mereda, para Republik dan wakil Demokrat menandatangani pendanaan untuk perang Iran yang bencana bagi Donald Trump serta pusat‑pusat data yang sama politisi tersebut kampanyekan melawannya. Memang, Demokrat dan beberapa Republik di Senat mendorong pemotongan dana untuk perang yang tidak populer, dan Dewan Perwakilan rakyat kembali minggu ini memilih untuk mengakhirinya. Trump masih dapat mengabaikannya. Bagi siapa pun yang masih berharap bahwa umat manusia tidak ditakdirkan melangkah lurus ke dalam bencana, 2026 adalah rangkaian pukulan keras ke wajah.  \n\nRingkasan singkat. Pada 3 Januari, Donald Trump memberi wewenang serangan ke Venezuela, menculik Presiden Nicolás Maduro dan secara efektif menjadikan Venezuela sebuah protektorat Amerika abad ke‑21. Di Iran pada 8 Januari, protes massal yang dipicu oleh tekanan ekonomi AS yang dipercepat dan upaya destabilisasi di lapangan oleh Mossad dibantai secara brutal. Kemudian pada Februari, AS dan Israel menyerang Iran, menewaskan sebagian besar kepemimpinan Republik Islam serta ribuan warga sipil. Perang perubahan rezim yan",
-      "originalTitle": "War, far right wins and more hell for Palestinians. Goodbye to a dismal 2026",
-      "originalDescription": "War, far right wins and more hell for Palestinians. Goodbye to a dismal 2026 Submitted by Joe Gill on Mon, 12/07/2026 - 13:15 A failed regime change war on Iran, deadly climate chaos, escalating threats from AI, and Gaza abandoned to winter storms A protester on a US anti-Trump march carries a home-made banner featuring Trump, Hitler, Stalin and Mussolini (AFP) Off What a year. It started with the US attacks on Venezuela and Iran , and ended with the crushing of hope for change with the election of donor-clad pro- Israel Democrat leaders following the so-called Blue Wave. Events in 2026 told us, in case we forgot, that the US remains an oligarchy at home and an empire abroad. No sooner had the dust on the US midterms settled, Republicans and Democratic representatives signed off on funding for Donald Trump’s disastrous Iran war and the data centres that the same politicians campaigned against. To be sure, Democrats and a handful of Republicans in the Senate are pushing to cut off funding for the unpopular war, and the House of Representatives voted again this week to end it. Trump can still ignore them. For anyone who still hoped that humanity is not doomed to march headlong into catastrophe, 2026 was a brutal series of slaps to the face. A quick recap. On 3 January, Donald Trump authorised the attack on Venezuela , kidnapping President Nicolas Maduro and effectively turning Venezuela into a 21st century American protectorate. In Iran on 8 January, mass protests sparked by intensified US economic pressure and destabilisation efforts on the ground by Mossad were brutally crushed. Then in February, the US and Israel attacked Iran, killing much of the Islamic Republic’s leadership and thousands of civilians. A failed regime change war soon became a stalemate that sparked an economic showdown in the Gulf that hit the global supply of oil and gas worldwide. No end to war and genocide The wider Middle East wars spiralled. The Gaza genocide continued with Israel’s daily ki",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/trump%20stalin%20hitler%20protest.jpg.jpg?itok=G3q1l6jX",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T12:11:23+00:00",
-      "originalUrl": "https://www.middleeasteye.net/opinion/war-far-right-victories-and-more-hell-palestinians-goodbye-dismal-2026"
-    },
-    {
-      "id": "974096aa85e44af0",
-      "title": "Mengenal Akuarium Terbesar di Bandara Dunia, Ada di Bandara King Abdulaziz Jeddah",
-      "description": "Bandara King Abdulaziz Jeddah memiliki akuarium terbesar di bandara dunia, menampung 2.000 makhluk laut dari 65 spesies, menurut otoritas Bandara Jeddah.",
-      "originalTitle": "Mengenal Akuarium Terbesar di Bandara Dunia, Ada di Bandara King Abdulaziz Jeddah",
-      "originalDescription": "Bandara King Abdulaziz Jeddah memiliki akuarium terbesar di bandara dunia, menampung 2.000 makhluk laut dari 65 spesies, menurut otoritas Bandara Jeddah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796990796261-injV3g4s.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T12:07:44+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/gaya-hidup/c64erwp4m"
-    },
-    {
-      "id": "e8603dca7dff2154",
-      "title": "Upaya Penyelundupan 83 Ribu Pil Amfetamin Digagalkan di Perbatasan Utara",
-      "description": "Petugas patroli perbatasan Arab Saudi berhasil menggagalkan penyelundupan lebih dari 83 ribu pil amfetamin di wilayah perbatasan utara.",
-      "originalTitle": "Upaya Penyelundupan 83 Ribu Pil Amfetamin Digagalkan di Perbatasan Utara",
-      "originalDescription": "Petugas patroli perbatasan Arab Saudi berhasil menggagalkan penyelundupan lebih dari 83 ribu pil amfetamin di wilayah perbatasan utara.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796990689899--EbE14zX.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T12:06:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bugs645ui"
-    },
-    {
-      "id": "98b009feddc01ddf",
-      "title": "Bayi baru lahir Palestina meninggal karena kedinginan saat badai musim dingin melanda Gaza",
-      "description": "Bayi baru lahir Palestina meninggal karena dingin saat badai musim dingin melanda Gaza\n\nDiajukan oleh Mera Aladam pada Jumat, 12/11/2026 - 08:26\n\nBayi berusia 11 hari ini, yang lahir prematur dan hanya berbobot dua kilogram, adalah anak kedua yang meninggal akibat cuaca dingin ekstrem musim dingin ini.\n\nSebuah keluarga Palestina yang mengungsi berkumpul di sekitar api unggun sambil berlindung di dalam tenda yang didirikan di atas reruntuhan rumah mereka, yang hancur selama genosida Israel, di Kota Gaza, 9 Desember 2026 (Dawoud Abu Alkas/Reuters)\n\nSeorang bayi Palestina berusia 11 hari meninggal di Khan Younis, Gaza selatan, di tengah suhu yang anjlok dan hujan deras. Bayi tersebut meninggal di Kompleks Medis Nasser, menurut kementerian kesehatan Palestina di wilayah yang dikepung itu, pada hari Jumat.\n\nKementerian tersebut mengatakan bahwa kematian ini menandai kasus kematian bayi kedua yang disebabkan oleh cuaca dingin ekstrem musim dingin ini.\n\n“Insiden tragis ini mencerminkan realitas kemanusiaan dan kesehatan yang katastrofik yang dihadapi oleh ratusan ribu orang yang mengungsi di kamp-kamp dan tempat penampungan—tempat-tempat yang bahkan kekurangan kebutuhan paling dasar untuk perlindungan dan pemanasan,” kata kementerian tersebut.\n\nKementerian itu memperingatkan bahwa tanpa respons kemanusiaan yang mendesak, lebih banyak anak-anak dan kelompok rentan lainnya akan berada dalam risiko.\n\nKoordinator medis Medical Aid for Palestinians (MAP) di Rumah Sakit Nasser mengatakan bayi tersebut lahir prematur pada usia kehamilan 33 minggu dan hanya berbobot dua kilogram.\n\n“Ini bukan bencana kemanusiaan. Ini adalah kebijakan Israel yang disengaja untuk menghukum kolektif” - Aseel Baidoun, wakil direktur advokasi MAP\n\nBayi perempuan itu dibawa ke rumah sakit pada Selasa malam dalam kondisi kritis. Suhu tubuhnya di bawah 35 derajat Celsius, kulitnya berubah biru, detak jantungnya lambat, dan ia kesulitan bernapas. Dokter memasangnya ke ventilator, tetapi ia tidak selamat.\n\n“",
-      "originalTitle": "Palestinian newborn dies from cold as winter storms devastate Gaza",
-      "originalDescription": "Palestinian newborn dies from cold as winter storms devastate Gaza Submitted by Mera Aladam on Fri, 12/11/2026 - 08:26 The 11-day-old baby, born prematurely and weighing just two kilograms, is the second child to die from the severe cold this winter A displaced Palestinian family gathers around a fire while sheltering in a tent set up on the rubble of their home, which was destroyed during Israel's genocide, in Gaza City, 9 December 2026 (Dawoud Abu Alkas/Reuters) Off An 11-day-old Palestinian infant has died in Khan Younis, southern Gaza, amid plummeting temperatures and heavy rainfall. The baby died at Nasser Medical Complex, the Palestinian health ministry in the besieged enclave said on Friday. The ministry said the death marked the second infant fatality caused by severe cold this winter. “This tragic incident reflects the catastrophic humanitarian and health reality faced by hundreds of thousands of displaced people in camps and shelters - places that lack even the most basic necessities for protection and heating,” the ministry said. It warned that without an urgent humanitarian response, more children and other vulnerable people would be at risk. The Medical Aid for Palestinians (MAP) medical coordinator at Nasser Hospital said the baby was born early at 33 weeks and weighed just two kilograms. 'This is not a humanitarian catastrophe. It is a deliberate Israeli policy of collective punishment' - Aseel Baidoun, MAP’s deputy director of advocacy She was brought to the hospital on Tuesday evening in a critical condition. Her body temperature was below 35C, her skin had turned blue, her heart rate was slow and she was struggling to breathe. Doctors put her on a ventilator, but she did not survive. “Premature babies lose heat very quickly and cannot warm themselves the way older children can. For them, the cold can be fatal,” the coordinator said. Aseel Baidoun, MAP’s deputy director of advocacy and communications, urged the UK to take action to ensure humanitari",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-family-displaced-gaza-city-winter-cold-9-december-2026-reuters.jpg.jpg?itok=To9FHYGZ",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T11:59:51+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/palestinian-infant-dies-severe-cold-gaza"
-    },
-    {
-      "id": "6cb98c99666fef26",
-      "title": "Kronologi Sejoli in Crime Curi Motor Dikejar Korban hingga Dibekuk di Bogor",
-      "description": "Sejoli ditangkap setelah mencuri motor di Bekasi dan dikejar korban hingga Cileungsi. Mereka sudah beraksi puluhan kali di Bogor dan Bekasi.",
-      "originalTitle": "Kronologi Sejoli in Crime Curi Motor Dikejar Korban hingga Dibekuk di Bogor",
-      "originalDescription": "Sejoli ditangkap setelah mencuri motor di Bekasi dan dikejar korban hingga Cileungsi. Mereka sudah beraksi puluhan kali di Bogor dan Bekasi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/polisi-mengamankan-sejoli-pencuri-motor-yang-beraksi-di-bekasi-1796986203817_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T11:43:51+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8794160/kronologi-sejoli-in-crime-curi-motor-dikejar-korban-hingga-dibekuk-di-bogor"
-    },
-    {
-      "id": "ffe784ce86a7d34c",
-      "title": "INAHEA soroti keberlanjutan pembiayaan JKN menuju 2027",
-      "description": "Keberlanjutan pembiayaan Jaminan Kesehatan Nasional (JKN) menjadi salah satu aspek yang perlu diperhatikan dalam ...",
-      "originalTitle": "INAHEA soroti keberlanjutan pembiayaan JKN menuju 2027",
-      "originalDescription": "Keberlanjutan pembiayaan Jaminan Kesehatan Nasional (JKN) menjadi salah satu aspek yang perlu diperhatikan dalam ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/WhatsApp-Image-2026-12-11-at-5.46.34-PM.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T11:40:41+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5915551/inahea-soroti-keberlanjutan-pembiayaan-jkn-menuju-2027"
-    },
-    {
-      "id": "06eeffac326819d6",
-      "title": "Pengadilan Prancis memberikan status pengungsi kepada warga Palestina dari Tepi Barat dalam putusan bersejarah",
-      "description": "Pengadilan Prancis memberikan status pengungsi kepada warga Palestina dari Tepi Barat dalam putusan bersejarah\n\nDiajukan oleh staf MEE pada Jumat, 12/11/2026 - 09:42\n\nPengadilan suaka membuka jalur baru menuju status pengungsi bagi warga Palestina yang tidak terdaftar di badan pengungsi PBB\n\nTentara Israel menahan seorang pria Palestina selama penggerebekan di kamp pengungsi al-Amari di Ramallah, di Tepi Barat yang diduduki, pada 23 November 2026 (Mohamad Torokman/Reuters)\n\nSebuah pengadilan suaka Prancis telah memberikan status pengungsi kepada seorang warga Palestina dari Tepi Barat yang diduduki, dalam sebuah putusan yang membuka jalur hukum baru menuju status pengungsi bagi warga Palestina yang tidak terdaftar di badan pengungsi PBB, dengan mengakui risiko penganiayaan yang terkait dengan kewarganegaraan Palestina mereka.\n\nPengadilan Nasional Suaka (CNDA) memutuskan pada hari Kamis bahwa pria tersebut, yang diidentifikasi sebagai M. A., dapat menghadapi penganiayaan jika dikembalikan ke Tepi Barat yang diduduki karena kewarganegaraannya, dengan mengutip dampak pendudukan dan perluasan permukiman Israel terhadap hak-hak Palestina.\n\nMenggunakan data yang tersedia secara publik, pengadilan menyatakan bahwa “pendudukan Israel atas Tepi Barat dan kebijakan permukiman teritorialnya telah mengalami perubahan signifikan sejak 2022, terutama sejak 7 Oktober 2023, yang melemahkan hak-hak warga Palestina, yang menghadapi berbagai tindakan oleh otoritas Israel dan pemukim Israel, termasuk pelanggaran serius terhadap hak-hak fundamental mereka, tanpa dapat menikmati perlindungan efektif dari Otoritas Palestina”.\n\nPemohon Palestina tersebut telah melaporkan penghancuran rumah keluarganya di Jenin, penembakan dan pelukaan saudaranya selama operasi militer Israel, pembunuhan sepupunya, seorang dokter, oleh pasukan Israel, serta penyitaan tanah keluarga untuk perluasan permukiman.\n\n“Karena semua alasan ini, M. A. dapat takut akan dianiaya secara pribadi karena kewarganegaraan Pa",
-      "originalTitle": "French court grants refugee status to West Bank Palestinian in landmark ruling",
-      "originalDescription": "French court grants refugee status to West Bank Palestinian in landmark ruling Submitted by MEE staff on Fri, 12/11/2026 - 09:42 Asylum court opens new route to refugee status for Palestinians who are not registered with the UN refugee agency Israeli soldiers detain a Palestinian man during a raid on the al-Amari refugee camp in Ramallah, in the Israeli-occupied West Bank, on 23 November 2026 (Mohamad Torokman/Reuters) Off A French asylum court has granted refugee status to a Palestinian from the occupied West Bank , in a ruling that opens a new legal pathway to refugee status for Palestinians not registered with the UN refugee agency by recognising the risk of persecution linked to their Palestinian nationality. The National Court of Asylum (CNDA) ruled on Thursday that the man, identified as M. A., could face persecution if returned to the occupied West Bank because of his nationality, citing the impact of Israel 's occupation and settlement expansion on Palestinian rights. Using publicly available data, the court said that “the Israeli occupation of the West Bank and its territorial settlement policy have undergone significant changes since 2022, particularly since 7 October 2023, undermining the rights of Palestinians, who face various measures by the Israeli authorities and Israeli settlers, including serious violations of their fundamental rights, without being able to benefit from effective protection by the Palestinian Authority”. The Palestinian applicant had reported the destruction of his family home in Jenin, the shooting and wounding of his brother during an Israeli military operation, the killing of his cousin, a doctor, by Israeli forces, and the seizure of family land for settlement expansion. “For all these reasons, M. A. can fear being personally persecuted on account of his Palestinian nationality if he returns to the West Bank,” the CNDA said. The court stressed, however, that future applications would be assessed individually, taking into accoun",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/israel-raid-west-bank-ramallah-amari-camp-2026-11-23-reuters.jpg.jpg?itok=HzBCBWzU",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T11:38:35+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/french-court-grants-refugee-status-west-bank-palestinian-landmark-ruling"
-    },
-    {
-      "id": "c461488086bac27b",
-      "title": "Perdana, Arab Saudi Buka Pemesanan Umrah Langsung Lewat Aplikasi Nusuk",
-      "description": "RIYADH – Arab Saudi membuka layanan pemesanan paket umrah secara langsung melalui aplikasi Nusuk. Kebijakan ini memungkinkan jamaah dari berbagai negara mengatur perjalanan ibadah mereka secara mandiri, mulai dari...",
-      "originalTitle": "Perdana, Arab Saudi Buka Pemesanan Umrah Langsung Lewat Aplikasi Nusuk",
-      "originalDescription": "RIYADH – Arab Saudi membuka layanan pemesanan paket umrah secara langsung melalui aplikasi Nusuk. Kebijakan ini memungkinkan jamaah dari berbagai negara mengatur perjalanan ibadah mereka secara mandiri, mulai dari...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/057053300-1748187997-830-556.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T11:36:48+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tpvplc393/perdana-arab-saudi-buka-pemesanan-umrah-langsung-lewat-aplikasi-nusuk"
-    },
-    {
-      "id": "80766e1ee8b32298",
-      "title": "Imam Masjidil Haram Ajak Umat Islam Renungkan Surat Al-Ikhlas dan Teguhkan Tauhid",
-      "description": "Imam Masjidil Haram, Syekh Abdullah al-Juhani, mengajak umat Islam untuk bertakwa, merenungkan Surat Al-Ikhlas, dan meneguhkan tauhid serta bersyukur atas nikmat Allah.",
-      "originalTitle": "Imam Masjidil Haram Ajak Umat Islam Renungkan Surat Al-Ikhlas dan Teguhkan Tauhid",
-      "originalDescription": "Imam Masjidil Haram, Syekh Abdullah al-Juhani, mengajak umat Islam untuk bertakwa, merenungkan Surat Al-Ikhlas, dan meneguhkan tauhid serta bersyukur atas nikmat Allah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796988056565-_PJjdRiO.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T11:32:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jhhjdbkd8"
-    },
-    {
-      "id": "09616f50e96d0541",
-      "title": "Netanyahu atau Eisenkot, Gaza tenggelam dalam apati dunia",
-      "description": "Netanyahu atau Eisenkot, Gaza tenggelam dalam kepedulian dunia  \nDikirim oleh Lubna Masarwa pada Kam, 12/10/2026 - 18:42  \n\nKabinet Eisenkot dilantik sebagai pemerintahan perubahan. Namun, bila menyangkut Gaza, ini hanyalah kosmetik, memungkinkan para pemimpin Barat menutup mata sementara genosida terus berlanjut.  \n\nSeorang pria Palestina menggendong balita saat ia berjalan melalui air banjir melewati tenda‑tenda yang terendam di Kota Gaza pada 5 Desember 2026 (Omar Al‑Qatta/AFP)  \n\nDi luar  \nSeorang ibu setengah tenggelam dalam air banjir memegang kepalanya dengan putus asa. Kasur, sepatu, dan panci dapur mengapung, di tengah kepanikan menyelamatkan makanan kaleng. Seorang wanita lain memegang dua anak sambil berusaha keluar dari rawa yang menghancurkan tendanya di Gaza. “Ke mana kita harus pergi? Ke mana kita harus pergi?” teriaknya dengan putus asa. “Kami tidak bisa menanggung ini lagi.” Anak‑anak berusia dua dan tiga tahun menggigil karena dingin. Seorang anak dibungkus dalam kantong plastik untuk melindungi diri dari badai musim dingin yang melanda. Di latar belakang terdengar suara tembakan dan pengeboman. Tiga anak yang telah terbiasa dengan kondisi ini bahkan tidak berhenti saat mereka menyeret jerik mereka, yang hampir seberat mereka. Seorang pria berpikir bahwa ia telah mempersiapkan diri untuk ini, dengan pintu ke tenda keluarga, lemari pakaian, kasur, dan tempat tidur untuk bayi mereka yang baru lahir. “Lihatlah bagaimana semuanya telah terendam dan hancur oleh air banjir,” katanya. “Kami selamat dari pembunuhan selama perang dan terpaksa berpindah dari satu tempat ke tempat lain. Sekarang kami tenggelam dalam air hujan.”  \n\nSeorang Palestina yang mengungsi memberi pernyataan kepada Middle East Eye: “Ini baru permulaan musim dingin, dan tenda‑tenda sudah hancur. Apa yang dunia tunggu untuk dilihat?”  \n\nBadai mematikan  \nTiga belas orang meninggal akibat kondisi cuaca ekstrem selama sebulan terakhir, menurut kementerian kesehatan Gaza. Sepuluh dari kemat",
-      "originalTitle": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy",
-      "originalDescription": "Netanyahu or Eisenkot, Gaza is drowning in the world’s apathy Submitted by Lubna Masarwa on Thu, 12/10/2026 - 18:42 Eisenkot's cabinet was sworn in as the government of change. However, when it comes to Gaza, this is cosmetic, allowing western leaders to look away while genocide grinds on A Palestinian man carries a toddler as he walks through floodwaters past flooded tents in Gaza City on 5 December, 2026 (Omar Al-Qatta/AFP) Off A mother half-submerged in floodwater holds her head in despair. Mattresses, shoes and kitchen pots are floating, amid a desperate scramble to save the canned food. Another woman holds two children as she tries to get out of the swamp that destroyed her tent in Gaza. “Where should we go? Where should we go?” she shouts in despair. “We can’t handle this anymore.” Two-year-olds and three-year-olds are shaking from the cold. One child is wrapped in a plastic bag for protection from the driving winter storm. In the background, there are sounds of shooting and bombing. Three children who have become numb to these conditions don’t even stop as they drag their jerrycans, which are almost as heavy as they are. One man thought he had prepared for this, with a door to the family’s tent, a wardrobe, mattresses, and a bed for their new baby. “Look at how everything has been submerged and destroyed by the floodwater,” he said. “We survived the killing during the war and were displaced from one place to another. Now we are drowning in rainwater.” Another displaced Palestinian told Middle East Eye: “This is only the beginning of winter, and the tents have already been destroyed. What is the world waiting to see?” Deadly storms Thirteen people died as a result of severe weather conditions over the past month, according to Gaza’s health ministry. Ten of those deaths were caused by extreme cold: one child died of exposure, and nine from pneumonia and acute respiratory diseases. Seven of the 10 were elderly people. The remaining cases included a child who dro",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/A%20Palestinian%20man%20carries%20a%20toddler%20as%20he%20walks%20through%20floodwaters%20past%20flooded%20tents%20in%20Gaza%20City%20on%205%20December%2C%202026%20%28AFP%29.jpg.jpg?itok=Rm96o2AC",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T10:59:35+00:00",
-      "originalUrl": "https://www.middleeasteye.net/opinion/netanyahu-eisenkot-gaza-drowning-world-apathy"
-    },
-    {
-      "id": "5ace28017aef40fc",
-      "title": "Banjir Terjang Ledeng dan Pasteur Bandung, Pemotor Nyaris Hanyut",
-      "description": "Banjir sempat melanda akibat hujan lebat disertai angin kencang di Kota Bandung, Jawa Barat. Salah satu titiknya di Jalan Setiabudi, kawasan Terminal Ledeng.",
-      "originalTitle": "Banjir Terjang Ledeng dan Pasteur Bandung, Pemotor Nyaris Hanyut",
-      "originalDescription": "Banjir sempat melanda akibat hujan lebat disertai angin kencang di Kota Bandung, Jawa Barat. Salah satu titiknya di Jalan Setiabudi, kawasan Terminal Ledeng.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/pemotor-nyaris-hanyut-saat-banjir-di-kawasan-ledeng-bandung-1796978559521_169.png?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:57:50+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8794061/banjir-terjang-ledeng-dan-pasteur-bandung-pemotor-nyaris-hanyut"
-    },
-    {
-      "id": "303db3fd4a3ae342",
-      "title": "TNI dan Polri masih siagakan ribuan personel, pastikan keamanan Wamena pulih",
-      "description": "Prajurit TNI berjaga di salah satu sudut pusat Kota Wamena pascakerusuhan di Kabupaten Jayawijaya, Papua Pegunungan, ...",
-      "originalTitle": "TNI dan Polri masih siagakan ribuan personel, pastikan keamanan Wamena pulih",
-      "originalDescription": "Prajurit TNI berjaga di salah satu sudut pusat Kota Wamena pascakerusuhan di Kabupaten Jayawijaya, Papua Pegunungan, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/Pengamanan-Wamena-Masih-Ketat-pascakerusuhan-111226-YE-8.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:53:42+00:00",
-      "originalUrl": "https://www.antaranews.com/foto/5915423/tni-dan-polri-masih-siagakan-ribuan-personel-pastikan-keamanan-wamena-pulih"
-    },
-    {
-      "id": "7d11b1cf955943f6",
-      "title": "Masyarakat adat di Wanam Merauke doakan Tanah Papua tetap damai",
-      "description": "Masyarakat adat Kalai Woyu Maklew di Kampung Wanam, Kabupaten Merauke, Papua Selatan, melaksanakan doa bersama untuk ...",
-      "originalTitle": "Masyarakat adat di Wanam Merauke doakan Tanah Papua tetap damai",
-      "originalDescription": "Masyarakat adat Kalai Woyu Maklew di Kampung Wanam, Kabupaten Merauke, Papua Selatan, melaksanakan doa bersama untuk ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/1001216463.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:50:16+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5915407/masyarakat-adat-di-wanam-merauke-doakan-tanah-papua-tetap-damai"
-    },
-    {
-      "id": "08738cab4b2836db",
-      "title": "Wakil Gubernur Riyadh Salat Jenazah untuk Ibu Pejabat Sementara Al-Kharj",
-      "description": "Pangeran Mohammed bin Abdulrahman bin Abdulaziz memimpin salat jenazah untuk ibu Khalid Al-Ajmi di Masjid Al-Rajhi, Riyadh, dan menyampaikan belasungkawa kepada keluarga almarhumah.",
-      "originalTitle": "Wakil Gubernur Riyadh Salat Jenazah untuk Ibu Pejabat Sementara Al-Kharj",
-      "originalDescription": "Pangeran Mohammed bin Abdulrahman bin Abdulaziz memimpin salat jenazah untuk ibu Khalid Al-Ajmi di Masjid Al-Rajhi, Riyadh, dan menyampaikan belasungkawa kepada keluarga almarhumah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1796985878210-LcxrDGW_.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:44:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4wk1lui59"
-    },
-    {
-      "id": "32ac26bc725dca2b",
-      "title": "Sejoli Curi Motor di Bekasi, Dikejar Korban hingga Tertangkap di Bogor",
-      "description": "Pasangan Ilhamdi dan Cica ditangkap polisi di Cileungsi karena diduga mencuri motor. Keduanya diserahkan oleh korbannya ke polisi.",
-      "originalTitle": "Sejoli Curi Motor di Bekasi, Dikejar Korban hingga Tertangkap di Bogor",
-      "originalDescription": "Pasangan Ilhamdi dan Cica ditangkap polisi di Cileungsi karena diduga mencuri motor. Keduanya diserahkan oleh korbannya ke polisi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/11/27/43b9b986-299d-4864-86b9-b24bdabe6c84_169.jpg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:37:54+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8793992/sejoli-curi-motor-di-bekasi-dikejar-korban-hingga-tertangkap-di-bogor"
-    },
-    {
-      "id": "4028672e7e627d6e",
-      "title": "Babi Hutan Masuk Masjid di Pekalongan, Berujung Dibunuh",
-      "description": "Seekor babi hutan masuk ke dalam masjid bikin geger warga Dukuh Sigong, Desa Gembong, Kecamatan Kandangserang, Kabupaten Pekalongan, Jawa Tengah.",
-      "originalTitle": "Babi Hutan Masuk Masjid di Pekalongan, Berujung Dibunuh",
-      "originalDescription": "Seekor babi hutan masuk ke dalam masjid bikin geger warga Dukuh Sigong, Desa Gembong, Kecamatan Kandangserang, Kabupaten Pekalongan, Jawa Tengah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/babi-masuk-masjid-pekalongan-1796980229145_169.jpeg?w=360&q=90",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:31:28+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8793984/babi-hutan-masuk-masjid-di-pekalongan-berujung-dibunuh"
-    },
-    {
-      "id": "f56f99b802c0ed5d",
-      "title": "Lafal Doa Buka Puasa Rajab",
-      "description": "Baca doa buka puasa ini, utamanya setelah selesai berbuka.",
-      "originalTitle": "Lafal Doa Buka Puasa Rajab",
-      "originalDescription": "Baca doa buka puasa ini, utamanya setelah selesai berbuka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/puasa-berbuka-freepik_1796984912.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:30:32+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/lafal-doa-buka-puasa-rajab-ifFa4"
-    },
-    {
-      "id": "781ed0919bc4baa3",
-      "title": "Di Gaza, saya bermimpi tentang tomat dan pakaian bayi",
-      "description": "Bagi seorang wanita muda yang sedang hamil anak pertamanya, bahkan makanan paling sederhana pun telah menjadi kemewahan.",
-      "originalTitle": "In Gaza, I dream of tomatoes and baby clothes",
-      "originalDescription": "For a young woman expecting her first child, even the simplest foods have become a luxury.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/tomato-1796666207.jpg?resize=1620%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T10:27:09+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes"
-    },
-    {
-      "id": "8fbd526ffafa4e0c",
-      "title": "Sidang Vonis Eks Menag Yaqut Digelar 22 Desember",
-      "description": "Sidang vonis kasus dugaan korupsi kuota haji tambahan tahun 2023-2024 atas terdakwa eks Menteri Agama (Menag) Yaqut Cholil Qoumas digelar 22 Desember.",
-      "originalTitle": "Sidang Vonis Eks Menag Yaqut Digelar 22 Desember",
-      "originalDescription": "Sidang vonis kasus dugaan korupsi kuota haji tambahan tahun 2023-2024 atas terdakwa eks Menteri Agama (Menag) Yaqut Cholil Qoumas digelar 22 Desember.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/11/eks-menag-yaqut-didakwa-perkara-kuota-haji-negara-disebut-rugi-rp622-miliar-1786428544180_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:23:32+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8793972/sidang-vonis-eks-menag-yaqut-digelar-22-desember"
-    },
-    {
-      "id": "6e268c944a752eef",
-      "title": "Guru dibebaskan dari tuduhan pelanggaran kode etik terkait spanduk 'kelapa' dalam protes Gaza",
-      "description": "Guru dibebaskan dari tuduhan pelanggaran kode etik terkait spanduk 'kelapa' dalam protes Gaza\n\nDiajukan oleh Areeb Ullah pada Kamis, 12/10/2026 - 14:46\n\nMarieha Hussain menyebutnya sebagai 'kemenangan untuk kebebasan berbicara' setelah panel membatalkan kasus yang diajukan oleh regulator pendidikan terhadap dirinya.\n\nHussain berdiri di luar Pengadilan Magistrat Westminster pada September 2024 setelah dibebaskan dari tuduhan (Areeb Ullah/MEE)\n\nKasus pelanggaran kode etik yang diajukan oleh Teaching Regulation Agency (TRA) terhadap seorang guru karena membawa spanduk yang menggambarkan para politisi senior sebagai \"kelapa\" dalam pawai pro-Palestina telah dibatalkan setelah panel memutuskan bahwa tidak ada kasus yang perlu dijawab.\n\nTRA, yang mengatur profesi pengajaran di Inggris, pada Selasa menjatuhkan kasus terhadap Marieha Hussain, setelah panel perilaku profesional menerima argumen pertahanan yang meminta kasus tersebut dibatalkan.\n\nKeputusan ini mengikuti kesimpulan dari bukti regulator pada Senin, ketika tim hukum Hussain berargumen bahwa TRA gagal membuktikan bahwa tindakannya merupakan perilaku profesional yang tidak dapat diterima atau mencemarkan nama baik profesi pengajaran.\n\nKasus terhadap Hussain berpusat pada spanduk yang dibawa guru tersebut dalam demonstrasi nasional di pusat London pada November 2023, yang menentang perang Israel di Gaza dan peran politisi Inggris dalam mendukungnya.\n\nPapan buatan rumah itu menggambarkan mantan perdana menteri Rishi Sunak dan mantan menteri dalam negeri Suella Braverman di samping kelapa di bawah pohon palem.\n\nHussain kemudian diproses secara hukum, namun pada September 2024, Pengadilan Magistrat Westminster membebaskannya dari tuduhan pelanggaran ketertiban umum yang diperberat oleh rasisme.\n\nHakim Distrik Vanessa Lloyd memutuskan bahwa spanduk tersebut termasuk dalam tradisi satire politik yang diakui yang ditujukan kepada para menteri pemerintah senior, bukan merupakan penyalahgunaan rasial.\n\n'Ada krisis kebebasan",
-      "originalTitle": "Teacher cleared of misconduct over 'coconuts' placard at Gaza protest",
-      "originalDescription": "Teacher cleared of misconduct over 'coconuts' placard at Gaza protest Submitted by Areeb Ullah on Thu, 12/10/2026 - 14:46 Marieha Hussain hails 'victory for free speech' after panel throws out teaching regulator's case against her Hussain standing outside Westminster Magistrates Court in September 2024 following her acquittal (Areeb Ullah/MEE) Off A misconduct case brought by the Teaching Regulation Agency (TRA) against a teacher for holding a placard depicting senior politicians as \"coconuts\" at a pro-Palestine march has been thrown out after a panel ruled there was no case to answer. The TRA, which regulates the teaching profession in England, on Tuesday dropped the case against Marieha Hussain, after a professional conduct panel accepted a defence submission asking for the case to be dismissed. The ruling followed the conclusion of the regulator's evidence on Monday, when Hussain's legal team argued that the TRA had failed to establish that her actions amounted to unacceptable professional conduct or brought the teaching profession into disrepute. The case against Hussain centred on a placard the teacher carried at a national demonstration in central London in November 2023 against Israel's war on Gaza and the role of British politicians in supporting it. The homemade sign depicted then-prime minister Rishi Sunak and former home secretary Suella Braverman alongside coconuts beneath a palm tree. Hussain was subsequently prosecuted but in September 2024, Westminster Magistrates' Court acquitted her of a racially aggravated public order offence. District Judge Vanessa Lloyd ruled that the placard fell within the recognised tradition of political satire directed at senior government ministers, rather than constituting racial abuse. 'There is a crisis of free speech in Britain when it comes to Palestine, and regulators are centrally responsible for it' - Franck Magennis, barrister representing Marieha Hussein The judge also found that it amounted to reasonable express",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/uk-mahieha-hussain-london-13-september-2024-areeb-ullah-mee.jpg.jpg?itok=GavRHmOW",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-11T10:22:46+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/uk-teaching-regulator-dismisses-misconduct-case-against-teacher-over-coconut-placard-gaza"
-    },
-    {
-      "id": "37902376e7c756cc",
-      "title": "Izin Umrah Pindah ke Kemenhaj, Ini 5 Cara Cek Legalitas Travel Tepercaya",
-      "description": "Perizinan umrah di Indonesia kini di bawah Kemenhaj. Cek legalitas travel umrah dengan 5 cara, termasuk aplikasi Satu Haji dan rincian paket tertulis.",
-      "originalTitle": "Izin Umrah Pindah ke Kemenhaj, Ini 5 Cara Cek Legalitas Travel Tepercaya",
-      "originalDescription": "Perizinan umrah di Indonesia kini di bawah Kemenhaj. Cek legalitas travel umrah dengan 5 cara, termasuk aplikasi Satu Haji dan rincian paket tertulis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/ilustrasi-jemaah-haji-dan-umrah-1796984397990.png?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-11T10:20:12+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8793960/izin-umrah-pindah-ke-kemenhaj-ini-5-cara-cek-legalitas-travel-tepercaya"
     }
   ]
 }
