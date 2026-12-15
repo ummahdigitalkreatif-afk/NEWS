@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T00:28:58.615808+00:00",
+  "lastUpdated": "2026-12-15T03:00:29.671757+00:00",
   "total": 500,
-  "newArticles": 206,
+  "newArticles": 251,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 14,
-  "sourcesFailed": 6,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 7,
+      "filtered": 18,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 26,
+      "raw": 27,
       "accepted": 2,
-      "filtered": 24,
+      "filtered": 25,
       "filteredFootball": 0,
-      "translated": 26,
+      "translated": 27,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -45,39 +45,39 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7dffa8c5c4a0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Dunia",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 4,
+      "filtered": 16,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7dffa8c7d2e0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 13,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7dffa8c7db80>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Middle East Eye",
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 16,
+      "filtered": 84,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -113,14 +113,14 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "522 Server Error: <none> for url: https://muhammadiyah.or.id/feed/"
+      "error": "503 Server Error: Service Unavailable for url: https://muhammadiyah.or.id/feed/"
     },
     {
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
+      "accepted": 25,
+      "filtered": 25,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 9,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "accepted": 3,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 11,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,395 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 199,
+    "translatedArticles": 195,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 7349
+    "cacheEntries": 7409
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "956e6369469537f4",
+      "title": "Menteri Pertahanan Arab Saudi bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika",
+      "description": "Menteri Pertahanan Arab Saudi, Pangeran Khalid bin Salman, bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika, Musad Boulos, di Miami.",
+      "originalTitle": "Menteri Pertahanan Arab Saudi bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika",
+      "originalDescription": "Menteri Pertahanan Arab Saudi, Pangeran Khalid bin Salman, bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika, Musad Boulos, di Miami.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797303343775-O2fe8tUT.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T02:57:19+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bitpye4yx"
+    },
+    {
+      "id": "2dbb8b910f57e94d",
+      "title": "'Pahlawan kita': Suster mengenang David Alston, yang tewas dalam serangan di masjid Milwaukee",
+      "description": "Sherita Alston mengenang 'adik laki-lakinya' sebagai seorang calon dokter hewan yang membantu menopang mimpinya untuk membuka sebuah kafe.",
+      "originalTitle": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+      "originalDescription": "Sherita Alston remembers her 'baby brother' as an aspiring veterinarian who helped support her dreams of opening a cafe.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b20a1bb-1797300667.jpg?resize=1920%2C1440",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T02:46:39+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack"
+    },
+    {
+      "id": "359e501c434f3819",
+      "title": "Sugiono: Petugas haji harus utamakan pelayanan dan perlindungan jamaah",
+      "description": "Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono menegaskan pelayanan, kenyamanan, dan ...",
+      "originalTitle": "Sugiono: Petugas haji harus utamakan pelayanan dan perlindungan jamaah",
+      "originalDescription": "Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono menegaskan pelayanan, kenyamanan, dan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/23003.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T02:39:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921276/sugiono-petugas-haji-harus-utamakan-pelayanan-dan-perlindungan-jamaah"
+    },
+    {
+      "id": "e135eca234ef375d",
+      "title": "Pihak Ragunan Pastikan Satwa Aman Usai Toko Rental Sepeda Listrik Kebakaran",
+      "description": "Kebakaran melanda gudang rental sepeda listrik di Taman Margasatwa Ragunan. Semua satwa aman dan dalam pengawasan dokter hewan. Tidak ada korban jiwa.",
+      "originalTitle": "Pihak Ragunan Pastikan Satwa Aman Usai Toko Rental Sepeda Listrik Kebakaran",
+      "originalDescription": "Kebakaran melanda gudang rental sepeda listrik di Taman Margasatwa Ragunan. Semua satwa aman dan dalam pengawasan dokter hewan. Tidak ada korban jiwa.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/05/23/libur-waisak-pengunjung-serbu-kebun-binatang-ragunan-8_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T02:35:30+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798567/pihak-ragunan-pastikan-satwa-aman-usai-toko-rental-sepeda-listrik-kebakaran"
+    },
+    {
+      "id": "b5c0a8aabfbe6795",
+      "title": "Selain Thailand, negara-negara ini ternyata juga tidak pernah dijajah",
+      "description": "Thailand dikenal sebagai salah satu negara di Asia Tenggara yang berhasil mempertahankan kemerdekaannya dan tidak ...",
+      "originalTitle": "Selain Thailand, negara-negara ini ternyata juga tidak pernah dijajah",
+      "originalDescription": "Thailand dikenal sebagai salah satu negara di Asia Tenggara yang berhasil mempertahankan kemerdekaannya dan tidak ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2022/10/14/WhatsApp-Image-2022-10-14-at-6.38.29-PM-1.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Dunia"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T02:32:55+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921264/selain-thailand-negara-negara-ini-ternyata-juga-tidak-pernah-dijajah"
+    },
+    {
+      "id": "d521ea460b517e96",
+      "title": "Wanita di Jakbar Dibunuh Pedagang Pecel Lele, Jasad Dibuang ke Saluran Air",
+      "description": "Seorang perempuan berinisial SR (20) tewas diduga dibunuh oleh Usman (27) di Cengkareng. Pelaku ditangkap setelah jasad korban ditemukan di saluran air.",
+      "originalTitle": "Wanita di Jakbar Dibunuh Pedagang Pecel Lele, Jasad Dibuang ke Saluran Air",
+      "originalDescription": "Seorang perempuan berinisial SR (20) tewas diduga dibunuh oleh Usman (27) di Cengkareng. Pelaku ditangkap setelah jasad korban ditemukan di saluran air.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/polres-jakbar-menangkap-pedagang-pecel-lele-yang-membunuh-wanita-kenalan-di-medsos-1797301536375_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T02:26:10+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798556/wanita-di-jakbar-dibunuh-pedagang-pecel-lele-jasad-dibuang-ke-saluran-air"
+    },
+    {
+      "id": "a968a1e84263729b",
+      "title": "8 tips memilih waktu pulang mudik agar terhindar dari kemacetan",
+      "description": "Mudik menjadi salah satu tradisi yang identik dengan perjalanan panjang untuk berkumpul bersama keluarga di kampung ...",
+      "originalTitle": "8 tips memilih waktu pulang mudik agar terhindar dari kemacetan",
+      "originalDescription": "Mudik menjadi salah satu tradisi yang identik dengan perjalanan panjang untuk berkumpul bersama keluarga di kampung ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/01/03/arus-balik-libur-tahun-baru-di-pelabuhan-dumai-2700058.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T02:16:55+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921240/8-tips-memilih-waktu-pulang-mudik-agar-terhindar-dari-kemacetan"
+    },
+    {
+      "id": "a20a01aa52d01350",
+      "title": "Pendaftaran Dibuka untuk Kejuaraan Kurash Arab Saudi 2026",
+      "description": "Komite Kurash Arab Saudi membuka pendaftaran Kejuaraan Kurash 2026 di Riyadh pada 18-19 Desember, terbuka untuk semua kelompok usia dari kedua gender.",
+      "originalTitle": "Pendaftaran Dibuka untuk Kejuaraan Kurash Arab Saudi 2026",
+      "originalDescription": "Komite Kurash Arab Saudi membuka pendaftaran Kejuaraan Kurash 2026 di Riyadh pada 18-19 Desember, terbuka untuk semua kelompok usia dari kedua gender.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797282769369-7O-XTRKQ.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T01:52:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/zmfvrxxik"
+    },
+    {
+      "id": "6a38ff2635ac2908",
+      "title": "Muhadjir Effendy: Muhammadiyah Pelopori Ormas Tertib dan Taat Hukum",
+      "description": "REPUBLIKA, JAKARTA -- Muhammadiyah merupakan entitas civil society yang taat hukum dan tertib organisasi sejak awal berdiri. Hal ini ditandai dengan rapinya dokumen-dokumen hukum, seperti anggaran dasar/anggaran rumah tangga...",
+      "originalTitle": "Muhadjir Effendy: Muhammadiyah Pelopori Ormas Tertib dan Taat Hukum",
+      "originalDescription": "REPUBLIKA, JAKARTA -- Muhammadiyah merupakan entitas civil society yang taat hukum dan tertib organisasi sejak awal berdiri. Hal ini ditandai dengan rapinya dokumen-dokumen hukum, seperti anggaran dasar/anggaran rumah tangga...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215083754-428.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T01:44:33+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2cu9484/muhadjir-effendy-muhammadiyah-pelopori-ormas-tertib-dan-taat-hukum"
+    },
+    {
+      "id": "474d816cb2b7f889",
+      "title": "BGN Siapkan SK Banper 2027, Mitra-Yayasan Wajib Daftar Ulang Lewat SiMitra",
+      "description": "Badan Gizi Nasional mempersiapkan Program Makan Bergizi Gratis 2027 dengan penerbitan SK Banper baru. Mitra diminta mendaftar ulang antara 15-18 Desember 2026.",
+      "originalTitle": "BGN Siapkan SK Banper 2027, Mitra-Yayasan Wajib Daftar Ulang Lewat SiMitra",
+      "originalDescription": "Badan Gizi Nasional mempersiapkan Program Makan Bergizi Gratis 2027 dengan penerbitan SK Banper baru. Mitra diminta mendaftar ulang antara 15-18 Desember 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/16/juru-bicara-jubir-bgn-tysa-novenny-dok-bgn-1792122539651.png?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T01:21:30+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798486/bgn-siapkan-sk-banper-2027-mitra-yayasan-wajib-daftar-ulang-lewat-simitra"
+    },
+    {
+      "id": "50540d66e597f7cb",
+      "title": "Pasutri di Serang Jadi Calo Karyawan Pabrik, Cari Korban via Live TikTok",
+      "description": "Pasangan suami istri di Serang jadi calo rekrutmen tenaga kerja lewat TikTok, menipu korban hingga Rp 8 juta. Polisi ingatkan waspada terhadap penipuan.",
+      "originalTitle": "Pasutri di Serang Jadi Calo Karyawan Pabrik, Cari Korban via Live TikTok",
+      "originalDescription": "Pasangan suami istri di Serang jadi calo rekrutmen tenaga kerja lewat TikTok, menipu korban hingga Rp 8 juta. Polisi ingatkan waspada terhadap penipuan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/12/ilustrasi-tiktok_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T01:00:51+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798465/pasutri-di-serang-jadi-calo-karyawan-pabrik-cari-korban-via-live-tiktok"
+    },
+    {
+      "id": "6fd81ffc8b5d7699",
+      "title": "DPR Apresiasi Kinerja BPKH dalam Pengelolaan Dana Haji yang Dinilai Makin Profesional",
+      "description": "Anggota DPR Maman Imanulhaq apresiasi BPKH Kelola dana haji berdasarkan prinsip syariah, transparansi akuntabilitas. Dia ungkap 5 prinsip pengelolaan.",
+      "originalTitle": "DPR Apresiasi Kinerja BPKH dalam Pengelolaan Dana Haji yang Dinilai Makin Profesional",
+      "originalDescription": "Anggota DPR Maman Imanulhaq apresiasi BPKH Kelola dana haji berdasarkan prinsip syariah, transparansi akuntabilitas. Dia ungkap 5 prinsip pengelolaan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/maman-dpr-news-15122026_1797300146.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T01:00:12+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/dpr-apresiasi-kinerja-bpkh-dalam-pengelolaan-dana-haji-yang-dinilai-makin-profesional-BUcr7"
+    },
+    {
+      "id": "82350857cebee69a",
+      "title": "Apakah retorika politik US memicu kekerasan anti-Muslim?",
+      "description": "Setelah serangan mematikan terhadap komunitas Muslim di Milwaukee, Al Jazeera meneliti meningkatnya Islamofobia di AS.",
+      "originalTitle": "Is US political rhetoric fuelling anti-Muslim violence?",
+      "originalDescription": "Following the deadly attack on Milwaukee’s Muslim community, Al Jazeera examines rising Islamophobia in the US.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797295768.jpg?resize=1920%2C1080&quality=80",
+      "category": "Dunia Muslim",
+      "tags": [
+        "Dunia Muslim",
+        "Islamofobia dan Diskriminasi",
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T00:50:52+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence"
+    },
+    {
+      "id": "4fc6b979258f3dd8",
+      "title": "Koalisi Gagalkan Serangan Rudal Houthi ke Riyadh",
+      "description": "Koalisi Pendukung Legitimasi di Yaman berhasil mencegat dan menghancurkan rudal balistik yang diluncurkan kelompok Houthi ke arah Riyadh.",
+      "originalTitle": "Koalisi Gagalkan Serangan Rudal Houthi ke Riyadh",
+      "originalDescription": "Koalisi Pendukung Legitimasi di Yaman berhasil mencegat dan menghancurkan rudal balistik yang diluncurkan kelompok Houthi ke arah Riyadh.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797294893535-4C_Im84d.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T00:36:21+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/w7puoz2t6"
+    },
+    {
+      "id": "81106fd7eebccfb8",
+      "title": "Houthis klaim puluhan tewas dalam serangan yang dipimpin Saudi terhadap penjara.",
+      "description": "Rekaman dari media yang dikelola Houthi mengklaim menunjukkan serangan koalisi yang dipimpin Saudi terhadap fasilitas penjara di Saada, Yaman.",
+      "originalTitle": "Houthis claim dozens killed in Saudi-led strike on prison",
+      "originalDescription": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797294821.jpg?resize=1918%2C1080&quality=80",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T00:33:48+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison"
+    },
     {
       "id": "3cb1df9bc44a3098",
       "title": "Tentera pimpinan Arab Saudi dakwa gagalkan serangan dron Houthi",
@@ -286,6 +665,31 @@
       "region": "",
       "publishedAt": "2026-12-15T00:26:27+00:00",
       "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1760620/tentera-pimpinan-arab-saudi-dakwa-gagalkan-serangan-dron-houthi"
+    },
+    {
+      "id": "b753c2f8b020925e",
+      "title": "Dewas BPKH Ajak Seluruh Jajaran Perkuat Pengawasan dan Jaga Amanah Dana Haji",
+      "description": "BPKH perlu perkuat pengawasan, integritas, dan keberlanjutan pengelolaan dana haji. Tata kelola akuntabel demi melindungi amanah jamaah diutamakan.",
+      "originalTitle": "Dewas BPKH Ajak Seluruh Jajaran Perkuat Pengawasan dan Jaga Amanah Dana Haji",
+      "originalDescription": "BPKH perlu perkuat pengawasan, integritas, dan keberlanjutan pengelolaan dana haji. Tata kelola akuntabel demi melindungi amanah jamaah diutamakan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/firmansyah-news-15122026-bpkh_1797297932.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T00:00:20+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/dewas-bpkh-ajak-seluruh-jajaran-perkuat-pengawasan-dan-jaga-amanah-dana-haji-pVkZp"
     },
     {
       "id": "e9c84f36083ed68a",
@@ -361,6 +765,31 @@
       "region": "",
       "publishedAt": "2026-12-14T23:12:38+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tq25t2430/bpkh-transfer-hampir-rp-12-triliun-untuk-persiapan-haji-2027"
+    },
+    {
+      "id": "38bca79295b2fdf6",
+      "title": "Kapan awal puasa 2027? Ini perkiraan pemerintah dan Muhammadiyah",
+      "description": "Umat Islam akan kembali menyambut bulan suci Ramadan pada 2027. Memasuki akhir 2026, informasi mengenai perkiraan awal ...",
+      "originalTitle": "Kapan awal puasa 2027? Ini perkiraan pemerintah dan Muhammadiyah",
+      "originalDescription": "Umat Islam akan kembali menyambut bulan suci Ramadan pada 2027. Memasuki akhir 2026, informasi mengenai perkiraan awal ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/03/11/ilustrai-puasa-2.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T23:05:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921143/kapan-awal-puasa-2027-ini-perkiraan-pemerintah-dan-muhammadiyah"
     },
     {
       "id": "5f5f68a596f5938e",
@@ -12400,433 +12829,6 @@
       "region": "",
       "publishedAt": "2026-12-12T07:35:14+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8795014/perlawanan-karyawati-toko-emas-di-bogor-saat-diserang-rampok-bersenjata-gunting"
-    },
-    {
-      "id": "ce1e4653d3673ab9",
-      "title": "Muhadjir Effendy Ajak Alumni Hukum PTMA Kawal Transformasi dan Pengembangan Muhammadiyah",
-      "description": "MUHAMMADIYAH.OR.ID JAKARTA, – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, meminta alumni perguruan tinggi hukum Muhammadiyah mengambil peran dalam mengawal berbagai agenda strategis persyarikatan, terutama di tengah perkembangan dan transformasi organisasi. Pesan tersebut disampaikan Muhadjir dalam Silaturahmi Organisasi Alumni Perguruan Tinggi Hukum Muhammadiyah Se-Indonesia di Aula Lantai 6 Masjid At-Tanwir, Pimpinan Pusat Muhammadiyah, Menteng, Jakarta […] The post Muhadjir Effendy Ajak Alumni Hukum PTMA Kawal Transformasi dan Pengembangan Muhammadiyah appeared first on Muhammadiyah .",
-      "originalTitle": "Muhadjir Effendy Ajak Alumni Hukum PTMA Kawal Transformasi dan Pengembangan Muhammadiyah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID JAKARTA, – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, meminta alumni perguruan tinggi hukum Muhammadiyah mengambil peran dalam mengawal berbagai agenda strategis persyarikatan, terutama di tengah perkembangan dan transformasi organisasi. Pesan tersebut disampaikan Muhadjir dalam Silaturahmi Organisasi Alumni Perguruan Tinggi Hukum Muhammadiyah Se-Indonesia di Aula Lantai 6 Masjid At-Tanwir, Pimpinan Pusat Muhammadiyah, Menteng, Jakarta […] The post Muhadjir Effendy Ajak Alumni Hukum PTMA Kawal Transformasi dan Pengembangan Muhammadiyah appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/muhadjir-effendy-minta-alumni-hukum-kampus-muhammadiyah-kawal-transformasi-dan-gerakan-persyarikatan.jpeg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:34:30+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhadjir-effendy-ajak-alumni-hukum-ptma-kawal-transformasi-dan-pengembangan-muhammadiyah"
-    },
-    {
-      "id": "d5f9d462cc725f03",
-      "title": "Rajab Bulan Haram, Adakah Puasa dengan Keutamaan Khusus?",
-      "description": "Dalam khazanah tarjih Muhammadiyah, penjelasan mengenai persoalan puasa khusus di bulan Rajab ini cukup tegas. Rajab memang termasuk bulan yang dimuliakan Allah Swt. Namun, tidak ditemukan ketentuan ibadah khusus yang menetapkan puasa dengan bilangan hari, tata cara, atau keutamaan tertentu untuk bulan tersebut. Anjuran yang ada berkaitan dengan tuntunan umum memperbanyak puasa pada bulan-bulan haram. […] The post Rajab Bulan Haram, Adakah Puasa dengan Keutamaan Khusus? appeared first on Muhammadiyah .",
-      "originalTitle": "Rajab Bulan Haram, Adakah Puasa dengan Keutamaan Khusus?",
-      "originalDescription": "Dalam khazanah tarjih Muhammadiyah, penjelasan mengenai persoalan puasa khusus di bulan Rajab ini cukup tegas. Rajab memang termasuk bulan yang dimuliakan Allah Swt. Namun, tidak ditemukan ketentuan ibadah khusus yang menetapkan puasa dengan bilangan hari, tata cara, atau keutamaan tertentu untuk bulan tersebut. Anjuran yang ada berkaitan dengan tuntunan umum memperbanyak puasa pada bulan-bulan haram. […] The post Rajab Bulan Haram, Adakah Puasa dengan Keutamaan Khusus? appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/10/Ibadah.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:29:47+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/rajab-bulan-haram-adakah-puasa-dengan-keutamaan-khusus"
-    },
-    {
-      "id": "1767191ffa885f21",
-      "title": "Jumlah korban jiwa akibat serangan di Gaza meningkat menjadi lima orang sementara penggerebekan di Tepi Barat terus berlanjut",
-      "description": "Jumlah korban tewas akibat serangan di Gaza naik menjadi lima seiring dengan terus berlanjutnya serangan di Tepi Barat  \n\nJumlah korban tewas akibat serangan Israel di Gaza sejak fajar Sabtu naik menjadi lima setelah seorang pria yang terluka dalam serangan di kamp pengungsi Maghazi meninggal karena luka-lukanya, lapor Al Jazeera. Sementara itu, pasukan Israel menahan lebih dari 20 warga Palestina selama serangan militer di kota Tubas di Tepi Barat yang diduduki pada Jumat malam. Kamal Bani Odeh, direktur Klub Narapidana Palestina di Tubas, mengatakan pasukan Israel menggerebek beberapa rumah milik mantan narapidana dan membawa mereka ke sebuah rumah yang telah diubah menjadi gubuk militer dan pusat interogasi, lapor Wafa. Mereka menginterogasi para tahanan sebelum melepaskannya. Pada pagi awal Sabtu, pasukan Israel menahan 22 warga Palestina, termasuk seorang gadis, di provinsi Nablus, setelah menggeledah rumah-rumah di berbagai bagian kota.",
-      "originalTitle": "Death toll from Gaza strikes rises to five as West Bank raids continue",
-      "originalDescription": "Death toll from Gaza strikes rises to five as West Bank raids continue The death toll from Israeli strikes on Gaza since dawn on Saturday rose to five after a man injured in an attack on the Maghazi refugee camp succumbed to his injuries, Al Jazeera reported. Meanwhile, Israeli forces detained more than 20 Palestinians during a military raid on the city of Tubas in the occupied West Bank on Friday night. Kamal Bani Odeh, director of the Palestinian Prisoners' Club in Tubas, said Israeli forces raided several homes belonging to former prisoners and took them to a house they had converted into a military shack and interrogation centre, Wafa reported. They questioned the detainees before releasing them. Early Saturday morning, Israeli forces detained 22 Palestinians, including a girl, in the Nablus governorate, after searching homes in different parts of the city.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T07:29:32+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-gaza-strikes-rises-five-west-bank-raids-continue"
-    },
-    {
-      "id": "07f7ee5344e931bc",
-      "title": "Aturan Fasilitas Akomodasi Jamin Hak dan Layanan Dasar Jemaah",
-      "description": "Seorang pengacara menyatakan aturan fasilitas akomodasi di Arab Saudi menjamin hak jemaah dan tamu serta memastikan layanan dasar terpenuhi.",
-      "originalTitle": "Aturan Fasilitas Akomodasi Jamin Hak dan Layanan Dasar Jemaah",
-      "originalDescription": "Seorang pengacara menyatakan aturan fasilitas akomodasi di Arab Saudi menjamin hak jemaah dan tamu serta memastikan layanan dasar terpenuhi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797057925602-ewPrjS82.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:27:24+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/urgnytj9e"
-    },
-    {
-      "id": "2e4d38d3c6e7bfcf",
-      "title": "Semangat Beribadah di Bulan Rajab Perlu Berpijak pada Dalil",
-      "description": "Bulan Rajab sering menjadi momentum meningkatnya kegiatan keagamaan di tengah masyarakat. Semangat masyarakat tersebut tentu patut dihargai. Namun, ada satu persoalan yang perlu diperhatikan: apakah setiap amalan yang baik dapat ditetapkan sebagai ritual khusus pada waktu tertentu? Dalam perspektif Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, persoalan ibadah berkaitan erat dengan tuntunan syariat. Suatu amalan […] The post Semangat Beribadah di Bulan Rajab Perlu Berpijak pada Dalil appeared first on Muhammadiyah .",
-      "originalTitle": "Semangat Beribadah di Bulan Rajab Perlu Berpijak pada Dalil",
-      "originalDescription": "Bulan Rajab sering menjadi momentum meningkatnya kegiatan keagamaan di tengah masyarakat. Semangat masyarakat tersebut tentu patut dihargai. Namun, ada satu persoalan yang perlu diperhatikan: apakah setiap amalan yang baik dapat ditetapkan sebagai ritual khusus pada waktu tertentu? Dalam perspektif Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, persoalan ibadah berkaitan erat dengan tuntunan syariat. Suatu amalan […] The post Semangat Beribadah di Bulan Rajab Perlu Berpijak pada Dalil appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/08/kumpulan-doa-sehari-hari.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:25:13+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/semangat-beribadah-di-bulan-rajab-perlu-berpijak-pada-dalil"
-    },
-    {
-      "id": "9b66e33b3865250d",
-      "title": "FIA setuju tenaga unit V8 digunakan mulai 2030",
-      "description": "FIA menyetujui rancangan regulasi penggunaan unit daya untuk Formula 1 musim 2030, yang salah satunya akan kembali ...",
-      "originalTitle": "FIA setuju tenaga unit V8 digunakan mulai 2030",
-      "originalDescription": "FIA menyetujui rancangan regulasi penggunaan unit daya untuk Formula 1 musim 2030, yang salah satunya akan kembali ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/08/XxjpbeE000128_20261108_PEPFN0A001.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:18:20+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917015/fia-setuju-tenaga-unit-v8-digunakan-mulai-2030"
-    },
-    {
-      "id": "1e9de3fd2b525aa2",
-      "title": "Lima Hak Konsumen yang Dijamin dalam Undang-Undang Perlindungan Konsumen",
-      "description": "Pengacara Ghaniyah Al-Shammari memaparkan lima hak utama konsumen yang dijamin dalam Undang-Undang Perlindungan Konsumen Arab Saudi.",
-      "originalTitle": "Lima Hak Konsumen yang Dijamin dalam Undang-Undang Perlindungan Konsumen",
-      "originalDescription": "Pengacara Ghaniyah Al-Shammari memaparkan lima hak utama konsumen yang dijamin dalam Undang-Undang Perlindungan Konsumen Arab Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797057212076-F9OhV4D4.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:04:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/79eugf16h"
-    },
-    {
-      "id": "4258c6c542a17fae",
-      "title": "Pemain bola basket Palestina Musa tewas dalam serangan Israel di Gaza",
-      "description": "Musa Khaled Musa, yang pernah mewakili Palestina, tewas dalam serangan terhadap kamp pengungsi Maghazi di bagian tengah Gaza.",
-      "originalTitle": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-      "originalDescription": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/musa-khalid-musa-palestine-basketball-player-khidmat-al-maghazi-1797053801.jpg?resize=1800%2C1200&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T06:59:50+00:00",
-      "originalUrl": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza"
-    },
-    {
-      "id": "fef036e7ae4d1547",
-      "title": "Dokter-dokter Gaza melahirkan bayi dari ibu yang terbunuh dalam serangan Israel, kata laporan.",
-      "description": "Dokter di Gaza melahirkan bayi dari rahim ibu yang tewas dalam serangan Israel, menurut laporan. Para dokter di Gaza berhasil melahirkan seorang bayi dari rahim seorang wanita setelah ia dan suaminya tewas dalam serangan Israel pada Sabtu pagi, menurut laporan media Palestina. Kantor berita Palestina Wafa melaporkan, mengutip sumber-sumber medis, bahwa Rawiya Abdul Rahman Abu Musa, 37 tahun, dan suaminya Tawfiq Abu Musa, 38 tahun, tewas dalam serangan udara Israel yang menargetkan tenda pengungsian mereka di Al-Mawasi, sebelah barat Khan Younis, di Gaza selatan. Tim medis melakukan persalinan darurat, mengeluarkan janin dari rahim Rawiya sebelum menempatkan bayi yang baru lahir ke dalam inkubator. Wafa melaporkan bahwa bayi tersebut lahir dalam keadaan hidup, namun tidak ada informasi mengenai kondisinya. Dalam tragedi memilukan lainnya di Gaza, pria Palestina Tawfiq Abu Musa dan istrinya yang sedang hamil, Rawya, tewas ketika serangan udara Israel menghantam tenda pengungsian mereka di Al-Mawasi, sebelah barat Khan Younis, di Gaza selatan. Tim medis berhasil melahirkan bayi pasangan tersebut dari rahim ibunya yang telah meninggal, dan bayi baru lahir itu lahir dalam keadaan hidup. — Quds News Network (@QudsNen) 12 Desember 2026",
-      "originalTitle": "Gaza doctors deliver baby from mother killed in Israeli strike, report says",
-      "originalDescription": "Gaza doctors deliver baby from mother killed in Israeli strike, report says Doctors in Gaza delivered a baby from a woman’s womb after she and her husband were killed in an Israeli strike on Saturday morning, Palestinian media reported. The Palestinian news agency Wafa reported, citing medical sources, that 37-year-old Rawiya Abdul Rahman Abu Musa and her 38-year-old husband, Tawfiq Abu Musa, were killed in an Israeli airstrike on their displacement tent in Al-Mawasi, west of Khan Younis, in southern Gaza. Medical teams performed an emergency delivery, extracting the fetus from Rawiya’s womb before placing the newborn in an incubator. Wafa reported that the baby was born alive, but there was no information on his condition. In another heartbreaking tragedy in Gaza, Palestinian man Tawfiq Abu Musa and his pregnant wife, Rawya, were killed when an Israeli airstrike struck their displacement tent in Al-Mawasi, west of Khan Younis, in southern Gaza. Medical teams managed to deliver the couple's baby from his deceased mother's womb, and the newborn was born alive. — Quds News Network (@QudsNen) December 12, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T06:57:54+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-doctors-deliver-baby-mother-killed-israeli-strike-report-says"
-    },
-    {
-      "id": "6159044f51c92f71",
-      "title": "Beberapa orang tewas, ratusan terluka dalam ledakan pabrik bahan peledak di Serbia",
-      "description": "Pejabat Kementerian Dalam Negeri Serbia mengonfirmasi korban jiwa, termasuk seorang pemadam kebakaran; sekitar 700 orang dilaporkan terluka.",
-      "originalTitle": "Several dead, hundreds injured, in Serbian explosives factory blast",
-      "originalDescription": "Serbian Interior Ministry official confirms deaths, including a firefighter; says about 700 injured.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T061922Z_1165180586_RC266PA8BOIA_RTRMADP_3_SERBIA-EXPLOSION-1797057033.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T06:51:55+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
-    },
-    {
-      "id": "cbe15ef79e26ba03",
-      "title": "Muslim (katanya) membatalkan Natal lagi",
-      "description": "Pantomim tahunan kemarahan yang diproduksi secara buatan mengungkapkan betapa sedikitnya kepedulian kanan ekstrem terhadap nilai‑nilai Kristen.",
-      "originalTitle": "Muslims are (allegedly) cancelling Christmas again",
-      "originalDescription": "The annual pantomime of manufactured outrage reveals how little the far right cares about Christian values.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c3907-1797011719.jpg?resize=1200%2C675",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T06:47:40+00:00",
-      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again"
-    },
-    {
-      "id": "4ed77249ff46b7fd",
-      "title": "Hamas menuduh pemerintah Israel baru telah \"secara signifikan\" meningkatkan serangan di Gaza",
-      "description": "Hamas menuduh pemerintah Israel baru telah “secara signifikan” meningkatkan serangan di Gaza. Hamas menuduh pemerintah baru Israel melakukan “eskalasi signifikan dalam operasi penargetan” pada hari pertama mereka menjabat, sementara serangan Israel di seluruh jalur yang hancur telah menewaskan setidaknya 13 warga Palestina sejak Jumat. Juru bicara Hamas, Hazem Qassem, mengatakan bahwa serangan yang sedang berlangsung menempatkan Dewan Keamanan PBB di hadapan “tanggung jawab nyata untuk memaksa pemerintah ini menghentikan pelanggarannya”, menurut laporan Al Jazeera yang mengutip kanal Telegram kelompok tersebut. Qassem menambahkan bahwa dewan tersebut dan utusannya, Nickolay Mladenov, harus meninggalkan apa yang ia sebut sebagai keselarasan dengan posisi Israel, segera bergerak untuk mengimplementasikan perjanjian “gencatan senjata”, dan mengaktifkan komisi internasional yang ditugaskan untuk memantau pelanggaran, tambah laporan tersebut.",
-      "originalTitle": "Hamas accuses new Israeli government of escalating Gaza attacks 'significantly'",
-      "originalDescription": "Hamas accuses new Israeli government of escalating Gaza attacks 'significantly' Hamas has accused Israel’s new government of a “significant escalation in the targeting operations” on its first day in office, as Israeli strikes across the devastated strip killed at least 13 Palestinians since Friday. Hamas spokesperson Hazem Qassem said the ongoing attacks place the UN Security Council before a “real responsibility to compel this government to cease its violations”, Al Jazeera reported, citing the group's Telegram channel. Qassem added that the council and its envoy, Nickolay Mladenov, must abandon what he called alignment with the Israeli position, move immediately to implement the “ceasefire” agreement, and activate the international commission tasked with monitoring breaches, the report adds.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T06:42:46+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-government-escalating-gaza-attacks"
-    },
-    {
-      "id": "79ddf4ea3646b266",
-      "title": "Si Kucing Neraka yang Tangguh Kalahkan Musuh",
-      "description": "Amerika Serikat (AS) memiliki tank penghancur yang dijuluki dengan nama 'kucing neraka'. Tank ini sangat ditakuti musuh karena kekuatan daya hancurnya.",
-      "originalTitle": "Si Kucing Neraka yang Tangguh Kalahkan Musuh",
-      "originalDescription": "Amerika Serikat (AS) memiliki tank penghancur yang dijuluki dengan nama 'kucing neraka'. Tank ini sangat ditakuti musuh karena kekuatan daya hancurnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/tank-m18-hellcat-museum-of-the-american-gi-1797041072398_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T06:24:01+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8794919/si-kucing-neraka-yang-tangguh-kalahkan-musuh"
-    },
-    {
-      "id": "3dee97ae67380c54",
-      "title": "MUI Beri Selamat Amran Jadi Wapres: Bertepatan di Bulan Rajab, Semoga Sukses",
-      "description": "Asrorun mengatakan terpilihnya Amran merupakan berkah di bulan Rajab dan mendoakannya agar mendapatkan keberkahan dan kesuksesan.",
-      "originalTitle": "MUI Beri Selamat Amran Jadi Wapres: Bertepatan di Bulan Rajab, Semoga Sukses",
-      "originalDescription": "Asrorun mengatakan terpilihnya Amran merupakan berkah di bulan Rajab dan mendoakannya agar mendapatkan keberkahan dan kesuksesan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/16/ketua-mui-bidang-fatwa-kh-asrorun-niam-sholeh-dok-mui-1792127841052_169.webp?w=360&q=90",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T06:23:16+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8794922/mui-beri-selamat-amran-jadi-wapres-bertepatan-di-bulan-rajab-semoga-sukses"
-    },
-    {
-      "id": "1d0db49fe04fe275",
-      "title": "Trump menangguhkan perjanjian nuklir AS-Arab Saudi terkait hubungan dengan Israel, menurut laporan",
-      "description": "Trump menangguhkan kesepakatan nuklir AS-Arab Saudi terkait hubungan dengan Israel, menurut laporan. Presiden Amerika Serikat Donald Trump bersikeras bahwa Arab Saudi harus menjalin hubungan diplomatik dengan Israel sebelum dapat mengakses teknologi nuklir sipil AS. Pertukaran nota diplomatik antara AS dan Arab Saudi untuk memformalkan perjanjian tersebut diperkirakan akan segera dilakukan pada hari Senin, setelah upaya untuk memblokir kesepakatan oleh para penentang di Senat gagal pada hari Selasa, demikian dilaporkan The Wall Street Journal. Namun, seorang pejabat senior AS mengatakan kepada The Wall Street Journal pada hari Jumat bahwa Trump tetap berpegang pada posisinya bahwa Arab Saudi harus terlebih dahulu menyetujui Perjanjian Abraham, sebuah pakta yang dibentuk selama masa jabatannya pertama yang melihat beberapa negara Arab menjalin hubungan dengan Israel. Pihak Arab Saudi telah menolak melakukan hal tersebut hingga Israel menyetujui jalur menuju potensi negara Palestina.",
-      "originalTitle": "Trump puts US-Saudi nuclear deal on hold over Israel ties, report says",
-      "originalDescription": "Trump puts US-Saudi nuclear deal on hold over Israel ties, report says US President Donald Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access US civil nuclear technology. An exchange of diplomatic notes between the US and Saudi Arabia to formalise the accord was expected as soon as Monday, after a push to block the deal by Senate opponents fell short on Tuesday, The Wall Street Journal has reported. But a senior US official told The Wall Street Journal on Friday that Trump was sticking to his position that Saudi Arabia must first agree to the Abraham Accords, a pact forged during his first term that saw several Arab countries establish relations with Israel. The Saudis have refused to do that until Israel agrees to a pathway to a potential Palestinian state.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T06:15:47+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-puts-us-saudi-nuclear-deal-hold-over-israel-ties-report-says"
-    },
-    {
-      "id": "33daeaac3e186968",
-      "title": "EU sepakati paket sanksi baru terhadap Rusia",
-      "description": "Negara-negara anggota Uni Eropa (EU), Jumat, telah sepakat untuk memperpanjang sanksi ekonomi terhadap Rusia selama 36 ...",
-      "originalTitle": "EU sepakati paket sanksi baru terhadap Rusia",
-      "originalDescription": "Negara-negara anggota Uni Eropa (EU), Jumat, telah sepakat untuk memperpanjang sanksi ekonomi terhadap Rusia selama 36 ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/07/02/UniEropaMarkasAnadolu.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T06:04:52+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916919/eu-sepakati-paket-sanksi-baru-terhadap-rusia"
-    },
-    {
-      "id": "2f100968626292d2",
-      "title": "Politikus AS desak akhiri keterlibatan di perang Iran dan Ukraina",
-      "description": "Anggota Kongres Amerika Serikat (AS) dari Partai Republik, Anna Paulina Luna, pada Jumat mendesak para anggota parlemen ...",
-      "originalTitle": "Politikus AS desak akhiri keterlibatan di perang Iran dan Ukraina",
-      "originalDescription": "Anggota Kongres Amerika Serikat (AS) dari Partai Republik, Anna Paulina Luna, pada Jumat mendesak para anggota parlemen ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/10/29/Nowar.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T05:50:17+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916907/politikus-as-desak-akhiri-keterlibatan-di-perang-iran-dan-ukraina"
     }
   ]
 }
