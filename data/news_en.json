@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T06:56:50.997680+00:00",
+  "lastUpdated": "2026-12-15T09:18:35.865811+00:00",
   "total": 500,
-  "newArticles": 247,
+  "newArticles": 228,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 32,
-      "accepted": 2,
-      "filtered": 30,
+      "raw": 25,
+      "accepted": 1,
+      "filtered": 24,
       "filteredFootball": 0,
-      "translated": 32,
+      "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 3,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 13,
-      "filtered": 7,
+      "accepted": 12,
+      "filtered": 8,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 17,
-      "filtered": 83,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
-      "filteredFootball": 10,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -157,7 +157,7 @@
       "raw": 10,
       "accepted": 1,
       "filtered": 9,
-      "filteredFootball": 1,
+      "filteredFootball": 0,
       "translated": 9,
       "translationPartial": 1,
       "translationFailed": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
+      "accepted": 7,
+      "filtered": 43,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,447 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 307,
+    "translatedArticles": 313,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 7535
+    "cacheEntries": 7613
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "fd6f2e4b6d5d8eb5",
+      "title": "The History of Ampel Arab Village in Surabaya, originating from Sunan Ampel's preaching\n\nThe Ampel Arab Village in Surabaya has a rich history that dates back to the influence of Sunan Ampel, a prominent figure in Indonesian Islamic history. Sunan Ampel, a disciple of Sunan Kalijaga, played a significant role in spreading Islam in the region. His preaching and teachings attracted many Arab traders and settlers to the area, leading to the establishment of the Ampel Arab Village.\n\nAs a result of these interactions, the village became a melting pot of Arab and Indonesian cultures, with a strong Islamic identity. Over time, the Arab community in Ampel Arab Village became an integral part of Surabaya's cultural landscape, contributing to the city's rich history and diverse heritage.",
+      "description": "The Arab Ampel Village is one of the historically significant areas in the city of Surabaya, East Java, which is known as the center...",
+      "originalTitle": "Sejarah Kampung Arab Ampel Surabaya, berawal dari dakwah Sunan Ampel",
+      "originalDescription": "Kampung Arab Ampel merupakan salah satu kawasan bersejarah di Kota Surabaya, Jawa Timur, yang dikenal sebagai pusat ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/06/01/Surabaya.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T09:08:05+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921981/sejarah-kampung-arab-ampel-surabaya-berawal-dari-dakwah-sunan-ampel"
+    },
+    {
+      "id": "c19a9d127f833944",
+      "title": "Riyadh Al-Khubara District Offers 13 Investment Opportunities on a 64,000 Square Meter Land",
+      "description": "The Riyadh Al-Khubara County Government is opening 13 investment opportunities on over 64,000 square meters of land for industrial, trade, and service sectors.",
+      "originalTitle": "Pemkab Riyadh Al-Khubara Tawarkan 13 Peluang Investasi di Lahan 64 Ribu Meter Persegi",
+      "originalDescription": "Pemerintah Kabupaten Riyadh Al-Khubara membuka 13 peluang investasi di lahan lebih dari 64 ribu meter persegi untuk sektor industri, perdagangan, dan jasa.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797324907068-2PNBNJ4H.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T09:07:59+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/rn5qfgevt"
+    },
+    {
+      "id": "63d463b5c23d5989",
+      "title": "The Java Elephant now only remains in Ujung Kulon, this is its history",
+      "description": "Java tiger (Rhinoceros sondaicus) is one of the rarest animals in the world and constitutes a valuable natural heritage...",
+      "originalTitle": "Badak Jawa kini hanya tersisa di Ujung Kulon, ini sejarahnya",
+      "originalDescription": "Badak jawa (Rhinoceros sondaicus) merupakan salah satu satwa paling langka di dunia yang menjadi kekayaan hayati ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/24/IMG_2288.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T09:03:56+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921969/badak-jawa-kini-hanya-tersisa-di-ujung-kulon-ini-sejarahnya"
+    },
+    {
+      "id": "a91502fabc420838",
+      "title": "Rafha Records Lowest Temperature in Saudi Arabia Today, One Celsius Degree",
+      "description": "Rafha recorded the lowest temperature in Saudi Arabia today with one degree Celsius, according to reports from the National Meteorological Center.",
+      "originalTitle": "Rafha Catat Suhu Terendah di Arab Saudi Hari Ini, Satu Derajat Celsius",
+      "originalDescription": "Rafha mencatat suhu terendah di Arab Saudi hari ini dengan satu derajat Celsius, menurut laporan Pusat Meteorologi Nasional.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797318281122-hgVaaet4.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T09:01:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9xu6c3lus"
+    },
+    {
+      "id": "3f1451a39cc8bbb9",
+      "title": "Nabilah, ex-member of JKT48, Enthralled to Become Hajj Guides: Early Morning Rises, Physical Training Until Midnight Apples",
+      "description": "JAKARTA - Former JKT48 staff member, Nabilah Ayu, shares her experience during a 20-day training as an Arab Saudi Hajj Imam Service Provider (PPIH) candidate for the year 2027. While confined in the Hajj dormitory and...",
+      "originalTitle": "Nabilah Eks JKT48 Digembleng Jadi Petugas Haji: Bangun Dini Hari, Latihan Fisik Hingga Apel Malam",
+      "originalDescription": "JAKARTA — Mantan personel JKT48, Nabilah Ayu, membagikan pengalamannya saat menjalani pelatihan selama 20 hari sebagai calon Petugas Penyelenggara Ibadah Haji (PPIH) Arab Saudi 2027. Selama digembleng di Asrama Haji, Pondok...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/penyanyi-dan-aktor-nabilah-ayu-dalam-jumpa-pers-film_221027195528-788.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:39:11+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2w1b483/nabilah-eks-jkt48-digembleng-jadi-petugas-haji-bangun-dini-hari-latihan-fisik-hingga-apel-malam"
+    },
+    {
+      "id": "0ab0fa5e31df6ac1",
+      "title": "Laura's love panoti the power of character in alluring serial audiences",
+      "description": "The power of story and character development becomes one of the factors that attract the audience's attention to the series...",
+      "originalTitle": "Cinta Laura soroti kekuatan karakter dalam memikat penonton serial",
+      "originalDescription": "Kekuatan cerita dan pengembangan karakter menjadi salah satu faktor yang menarik perhatian penonton terhadap serial ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/1000855479.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:38:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921894/cinta-laura-soroti-kekuatan-karakter-dalam-memikat-penonton-serial"
+    },
+    {
+      "id": "d29e36c91b347b18",
+      "title": "Absher Platform explains the terms of old driver's replacement for WNA",
+      "description": "Absher's platform states the service of old driver's replacement of foreign drivers only applies to those who have ever had a Saudi driver's license of a private type, with the condition of a medical test still in effect.",
+      "originalTitle": "Platform Absher jelaskan syarat penggantian SIM lama bagi WNA",
+      "originalDescription": "Platform Absher menyatakan layanan penggantian SIM lama bagi warga asing hanya berlaku bagi yang pernah memiliki SIM Saudi jenis pribadi, dengan syarat tes medis masih berlaku.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797318225784-7evIdzgB.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:33:21+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/ak9ib7etk"
+    },
+    {
+      "id": "1556685859baa78b",
+      "title": "Isolate the five-string defeat, al-Bukayriyah the Jeddah Challenge at the Yelo League.",
+      "description": "Al-Bukayriyah who is in 18th place will treat Jeddah on Tuesday, trying to stop five consecutive losses even though the odds of the host are only 45 percent.",
+      "originalTitle": "Berkahiri Rentetan 5 Kekalahan, Al-Bukayriyah Tantang Jeddah di Dasar Liga Yelo",
+      "originalDescription": "Al-Bukayriyah yang berada di posisi ke-18 akan menjamu Jeddah pada Selasa, berusaha menghentikan lima kekalahan beruntun meski peluang tuan rumah hanya 45 persen.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1604094-pre-match-logo-2-1797313915662-mpwoEG5q.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:26:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/22fgwje8u"
+    },
+    {
+      "id": "e64826b5c5bc380f",
+      "title": "Ha@@",
+      "description": "JAKARTA - Haji National Commission (Haji Komnas) encourages the Thirty-three Year Act Revolutions on Haji Financial Management (UUPKH) refers to the decision of Ijtima Ulama Fatwa's Ulama Commission in Indonesia's Ulama Assembly..",
+      "originalTitle": "Komnas Haji Minta Revisi UU Keuangan Haji Mengacu Fatwa MUI",
+      "originalDescription": "JAKARTA – Komisi Nasional Haji (Komnas Haji) mendorong revisi Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan Haji (UUPKH) mengacu pada keputusan Ijtima Ulama Komisi Fatwa Majelis Ulama Indonesia...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/190130130547-799.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Dakwah and Scholars",
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:24:58+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2vdm320/komnas-haji-minta-revisi-uu-keuangan-haji-mengacu-fatwa-mui"
+    },
+    {
+      "id": "f49f6c70b8b4f974",
+      "title": "Officer Haji's Index 2027 Nailing 93.13",
+      "description": "JACARTA - Ministry of Haji and Urah (Ministry) noted the increase in the performance index of the Indonesian pilgrimage officer for pilgrimage 2027 to 93.13. The capalian was obtained based on the measurements made with the Agency...",
+      "originalTitle": "Indeks Performa Petugas Haji 2027 Naik Jadi 93,13",
+      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) mencatat peningkatan indeks performa petugas haji Indonesia untuk musim haji 2027 menjadi 93,13. Capaian tersebut diperoleh berdasarkan pengukuran yang dilakukan bersama Badan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215091008-918.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:24:20+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2vck483/indeks-performa-petugas-haji-2027-naik-jadi-9313"
+    },
+    {
+      "id": "fb91e161c6758d5d",
+      "title": "Gold Price in Saudi Arabia Today Tuesday 6-7-1448",
+      "description": "The price of gold in Saudi Arabia went down on Tuesday 6-7-1448 compared to the previous day, with 21 carat gold going down to 389.82 riyal Saudi per gram.",
+      "originalTitle": "Harga Emas di Arab Saudi Hari Ini Selasa 6-7-1448",
+      "originalDescription": "Harga emas di Arab Saudi turun pada Selasa 6-7-1448 dibandingkan hari sebelumnya, dengan emas 21 karat turun menjadi 389,82 riyal Saudi per gram.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797317964786-Z8i1x65q.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:19:25+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/uyjwyu90g"
+    },
+    {
+      "id": "86ec2c4febfc6282",
+      "title": "Menko PMK I've granted 2,085 Officer Haji 2027, Physical and Mental So look",
+      "description": "JACARTA - Minister of Human Development and Culture Field Coordinator (Menko PMK), Sugiono established as much as 2,085 Indonesian pilgrimage officers for the 2027 pilgrimage season after completing training for approximately 20...",
+      "originalTitle": "Menko PMK Kukuhkan 2.085 Petugas Haji 2027, Fisik dan Mental Jadi Sorotan",
+      "originalDescription": "JAKARTA – Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK), Sugiono mengukuhkan sebanyak 2.085 petugas haji Indonesia untuk musim haji 2027 setelah menyelesaikan pelatihan selama kurang lebih 20...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/petugas_261215151417-667.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:14:39+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2uwf320/menko-pmk-kukuhkan-2085-petugas-haji-2027-fisik-dan-mental-jadi-sorotan"
+    },
+    {
+      "id": "c5a284ac4a5fd1d6",
+      "title": "FMIPA Master UI Ready Science Peel Behind Haji Imam 2027",
+      "description": "JACARTA - Department of Chemistry Teacher of Math and Science (FMIPA) University of Indonesia (UI), Prof. Agustino Zulys, will present a scientific perspective on the educational content of hajas-mending...",
+      "originalTitle": "Guru Besar FMIPA UI Siap Kupas Sains di Balik Ibadah Haji 2027",
+      "originalDescription": "JAKARTA — Guru Besar Departemen Kimia Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) Universitas Indonesia (UI), Prof Agustino Zulys, akan menghadirkan perspektif sains dalam konten edukasi penyelenggaraan ibadah haji...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/penggagas-rumah-sains-indonesia-agustino-zulys-memberikan-materi-dasar-_170513142652-196.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:10:20+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2up8483/guru-besar-fmipa-ui-siap-kupas-sains-di-balik-ibadah-haji-2027"
+    },
+    {
+      "id": "28820fb2a3d84fdc",
+      "title": "Ha@@",
+      "description": "JACARTA -- Revision of the 34-year-old Number of Haji Finance Act continues to be discussed in the House with the government. As a matter of participation, the Haji Commissioner is encouraging....",
+      "originalTitle": "Komnas Haji Usulkan Fatwa MUI Jadi Landasan Revisi UU Pengelolaan Keuangan Haji",
+      "originalDescription": "JAKARTA -- Revisi Undang-Undang Nomor 34 Tahun 2014 tentang Pengelolaan Keuangan Haji (UU PKH) terus dibahas di DPR bersama pemerintah. Sebagai bentuk partisipasi bermakna (meaning participation) Komnas Haji mendorong...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/190130130547-799.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam",
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2tzi430/komnas-haji-usulkan-fatwa-mui-jadi-landasan-revisi-uu-pengelolaan-keuangan-haji"
+    },
+    {
+      "id": "f86521cf7ec16a4f",
+      "title": "Why does Adam's Prophet accept God, and Satan is rejected?",
+      "description": "The story of the Prophet Adam Alaihisalam and the devil.",
+      "originalTitle": "Mengapa Taubat Nabi Adam Diterima Allah, Sedangkan Iblis Ditolak?",
+      "originalDescription": "JAKARTA -- Mengakui dosa, menyesali kesalahan, dan segera bertaubat merupakan bagian penting dari sikap seorang hamba yang ingin mendapatkan ampunan Allah SWT. Kisah taubat Nabi Adam Alaihissalam dan iblis...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ilustrasi_200930084646-379.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T07:57:38+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2u42430/mengapa-taubat-nabi-adam-diterima-allah-sedangkan-iblis-ditolak"
+    },
+    {
+      "id": "a55eb9a3dc5febfc",
+      "title": "Haji Services Pays 2027 New 71 Persen, Gus Irfan Chasing End of Year Target",
+      "description": "JACARTA -- the Ministry of Haji and Urah (Rah) targeted the entire payment of pilgrimage services 1448 H / 2027 M in Saudi Arabia completed December 31, 2026. Until Tuesday (15 / 12 / 2026),",
+      "originalTitle": "Pembayaran Layanan Haji 2027 Baru 71 Persen, Gus Irfan Kejar Target Akhir Tahun",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah (Kemenhaj) RI menargetkan seluruh pembayaran layanan penyelenggaraan ibadah haji 1448 H/2027 M di Arab Saudi rampung pada 31 Desember 2026. Hingga Selasa (15/12/2026),...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261214194852-858.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T07:52:34+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2tvm430/pembayaran-layanan-haji-2027-baru-71-persen-gus-irfan-kejar-target-akhir-tahun"
+    },
+    {
+      "id": "936cfbbafb171f19",
+      "title": "Saudi inflation rate is stable at 1.7% on November",
+      "description": "Saudi's annual inflation rate remains stable at 1.7% by November 2026, marking the second month in succession without change.",
+      "originalTitle": "Tingkat inflasi Arab Saudi stabil di 1,7% pada November",
+      "originalDescription": "Tingkat inflasi tahunan Arab Saudi tetap stabil di 1,7% pada November 2026, menandai bulan kedua berturut-turut tanpa perubahan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797316799911-v-kKyrfZ.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T07:02:01+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/bq6830zhj"
+    },
     {
       "id": "70931388916ce837",
       "title": "Starting from the Masjid Mosque in Purwokerto, BRI has grown for 131 years maintaining fairness towards the people.",
@@ -515,14 +946,14 @@
     {
       "id": "ca28047978cba952",
       "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-      "description": "Laith Jaar's arrest took place at his home northeast of Tulkarem.",
+      "description": "Laith Jaar is among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
       "originalTitle": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-      "originalDescription": "Laith Jaar's arrest took place at his home northeast of Tulkarem.",
+      "originalDescription": "Laith Jaar is among dozens of Palestinians arrested across the occupied Palestinian territory early on Tuesday.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "en",
       "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T140338Z_1879998547_RC2D6PA4NXGR_RTRMADP_3_ISRAEL-PALESTINIANS-HEBRON-SETTLERS-1797306895.jpg?resize=1920%2C1440",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Laith-Jaar-1797319526.jpg?resize=1200%2C630",
       "category": "Palestine",
       "tags": [
         "Palestine"
@@ -12397,437 +12828,6 @@
       "region": "",
       "publishedAt": "2026-12-12T12:30:35+00:00",
       "originalUrl": "https://www.nu.or.id/internasional/penembakan-di-masjid-milwaukee-as-penjaga-keamanan-sukarela-tewas-u8bou"
-    },
-    {
-      "id": "433c67ef13c48812",
-      "title": "IRGC navy says supertanker exploded after hitting Hormuz mine",
-      "description": "IRGC navy says supertanker exploded after hitting Hormuz mine Iran’s Islamic Revolutionary Guard Corps (IRGC) navy said on Saturday that a “rogue” supertanker carrying over 2m barrels of crude oil hit a naval mine on the southern route of the Strait of Hormuz, Fars news agency reports. According to a statement from the navy, the tanker subsequently exploded, suffering “serious damage to its engine room and was abandoned on the southern coast of the Strait of Hormuz”.",
-      "originalTitle": "IRGC navy says supertanker exploded after hitting Hormuz mine",
-      "originalDescription": "IRGC navy says supertanker exploded after hitting Hormuz mine Iran’s Islamic Revolutionary Guard Corps (IRGC) navy said on Saturday that a “rogue” supertanker carrying over 2m barrels of crude oil hit a naval mine on the southern route of the Strait of Hormuz, Fars news agency reports. According to a statement from the navy, the tanker subsequently exploded, suffering “serious damage to its engine room and was abandoned on the southern coast of the Strait of Hormuz”.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T12:25:28+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine"
-    },
-    {
-      "id": "8e7cdfb180513bc7",
-      "title": "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s",
-      "description": "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s Submitted by Ragip Soylu on Sat, 12/12/2026 - 11:02 Moscow has approved the deal in principle, officials tell MEE, as Ankara seeks to obtain US fighter jets A Russian military cargo plane unloading an S-400 missile defence system at the Murted military airbase, northwest of Ankara, in August 2019 (AFP) Off Turkey has reached a deal to sell Russian -made S-400 air defence systems to Indonesia , multiple officials with knowledge of the matter have told Middle East Eye. The officials expected that a formal announcement of the deal would be forthcoming in the coming days. The Russian S-400 systems, purchased by Turkey in 2019, have been a major headache for Ankara. The acquisition led to Turkey’s removal from the fifth-generation F-35 fighter jet programme and triggered a series of US sanctions on Turkey’s defence industry. The Turkish government earlier this year made the decision to sell the systems to a third country, since US legislation requires Turkey to relinquish possession of the systems as a prerequisite for the release of F-35s into Turkish custody. After a separate deal with the UAE fell apart, Ankara began to seek other buyers, including other nations in the Middle East. Indonesia emerged as a viable candidate since it has good ties with Russia, whose approval is necessary for the re-export of the systems. The Russians approved the deal in principle, multiple officials told MEE, adding that some major aspects of the negotiations were still ongoing. Turkey purchased the S-400 air defence systems for about $2.5bn under a 2017 agreement covering several systems. However, Ankara received only one system and may have paid over $1bn. Trump greenlights F-35 jets to Turkey after it agrees to give up S-400 Read More » It isn’t clear whether the Indonesians are also interested in acquiring the remaining systems that Turkey didn’t purchase from Russia, since they were part of the sa",
-      "originalTitle": "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s",
-      "originalDescription": "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s Submitted by Ragip Soylu on Sat, 12/12/2026 - 11:02 Moscow has approved the deal in principle, officials tell MEE, as Ankara seeks to obtain US fighter jets A Russian military cargo plane unloading an S-400 missile defence system at the Murted military airbase, northwest of Ankara, in August 2019 (AFP) Off Turkey has reached a deal to sell Russian -made S-400 air defence systems to Indonesia , multiple officials with knowledge of the matter have told Middle East Eye. The officials expected that a formal announcement of the deal would be forthcoming in the coming days. The Russian S-400 systems, purchased by Turkey in 2019, have been a major headache for Ankara. The acquisition led to Turkey’s removal from the fifth-generation F-35 fighter jet programme and triggered a series of US sanctions on Turkey’s defence industry. The Turkish government earlier this year made the decision to sell the systems to a third country, since US legislation requires Turkey to relinquish possession of the systems as a prerequisite for the release of F-35s into Turkish custody. After a separate deal with the UAE fell apart, Ankara began to seek other buyers, including other nations in the Middle East. Indonesia emerged as a viable candidate since it has good ties with Russia, whose approval is necessary for the re-export of the systems. The Russians approved the deal in principle, multiple officials told MEE, adding that some major aspects of the negotiations were still ongoing. Turkey purchased the S-400 air defence systems for about $2.5bn under a 2017 agreement covering several systems. However, Ankara received only one system and may have paid over $1bn. Trump greenlights F-35 jets to Turkey after it agrees to give up S-400 Read More » It isn’t clear whether the Indonesians are also interested in acquiring the remaining systems that Turkey didn’t purchase from Russia, since they were part of the sa",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/turkey%20s-400%202019%20afp.jpeg.jpg?itok=fSAOS_dv",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T12:22:38+00:00",
-      "originalUrl": "https://www.middleeasteye.net/turkey-sell-russian-s400-indonesia-us-f35-deal"
-    },
-    {
-      "id": "9f005d3f09a68727",
-      "title": "Nomenclature Controversy, Kemenag and BKN Discuss the Addition of Religious Program Qualifications for CPNS",
-      "description": "The Ministry of Religious Affairs and the National Civil Service Agency discussed adding religious study program qualifications for the 2026 Civil Servant Candidate recruitment. This step is expected to open up broader opportunities for graduates of State Islamic Higher Education Institutions (PTKI).",
-      "originalTitle": "Polemik Nomenklatur, Kemenag dan BKN Bahas Penambahan Kualifikasi Prodi Keagamaan untuk CPNS",
-      "originalDescription": "Kemenag dan BKN bahas penambahan kualifikasi prodi keagamaan untuk CPNS 2026. Langkah ini diharapkan membuka peluang lebih luas bagi alumni PTKI.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kemenag-dan-bkn_1797079315.webp",
-      "category": "National Islam",
-      "tags": [
-        "National Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T12:00:32+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/polemik-nomenklatur-kemenag-dan-bkn-bahas-penambahan-kualifikasi-prodi-keagamaan-untuk-cpns-Oawun"
-    },
-    {
-      "id": "5fd06cb66654d539",
-      "title": "Netanyahu gone, Israeli killings continue: Gaza and West Bank deaths mark Eisenkot’s first day",
-      "description": "Netanyahu gone, Israeli killings continue: Gaza and West Bank deaths mark Eisenkot’s first day Submitted by MEE staff on Sat, 12/12/2026 - 09:55 Israeli strikes killed at least 10 Palestinians in Gaza while the military killed a man in the occupied West Bank as Gadi Eisenkot took office A woman reacts at the site of an Israeli strike that killed two Palestinians in Jabalia, northern Gaza Strip, 11 December 2026 (Bashar Taleb/AFP) Off Israeli attacks killed at least 10 Palestinians in the Gaza Strip on Friday, while Israeli forces also killed a 22-year-old Palestinian in the occupied West Bank on the first full day of Gadi Eisenkot’s premiership . The deaths came less than 24 hours after the former Israeli military chief took over as prime minister from Benjamin Netanyahu after a parliamentary confidence vote ended Netanyahu’s tenure . In Gaza, the dead included Musa Khaled Musa, a former Palestinian national basketball player and captain of the Khadamat al-Maghazi team, who was killed in an Israeli air strike in the Maghazi refugee camp in central Gaza. The Palestine Olympic Committee said Musa’s death brought the number of people killed from Palestinian sporting, youth and scouting organisations since the start of Israel’s war on Gaza to 1,023. In Gaza City’s Zeitoun neighbourhood, an Israeli strike hit a tent sheltering displaced Palestinians, killing a married couple, while doctors delivered their baby alive from the mother’s womb and placed the newborn in an incubator, Wafa reported, citing medical sources. More killings were reported in Khan Younis, Nuseirat refugee camp and northern Gaza City. Al Jazeera reported that a Palestinian has been killed by fire from an Israeli drone in Beit Lahiya, in northern Gaza, citing sources at al-Shifa Hospital. Two brothers were killed in a strike in the Saftawi neighbourhood, while two people were killed in an attack on a school sheltering displaced Palestinians in the nearby Daraj area, medics told Reuters. The Israeli mil",
-      "originalTitle": "Netanyahu gone, Israeli killings continue: Gaza and West Bank deaths mark Eisenkot’s first day",
-      "originalDescription": "Netanyahu gone, Israeli killings continue: Gaza and West Bank deaths mark Eisenkot’s first day Submitted by MEE staff on Sat, 12/12/2026 - 09:55 Israeli strikes killed at least 10 Palestinians in Gaza while the military killed a man in the occupied West Bank as Gadi Eisenkot took office A woman reacts at the site of an Israeli strike that killed two Palestinians in Jabalia, northern Gaza Strip, 11 December 2026 (Bashar Taleb/AFP) Off Israeli attacks killed at least 10 Palestinians in the Gaza Strip on Friday, while Israeli forces also killed a 22-year-old Palestinian in the occupied West Bank on the first full day of Gadi Eisenkot’s premiership . The deaths came less than 24 hours after the former Israeli military chief took over as prime minister from Benjamin Netanyahu after a parliamentary confidence vote ended Netanyahu’s tenure . In Gaza, the dead included Musa Khaled Musa, a former Palestinian national basketball player and captain of the Khadamat al-Maghazi team, who was killed in an Israeli air strike in the Maghazi refugee camp in central Gaza. The Palestine Olympic Committee said Musa’s death brought the number of people killed from Palestinian sporting, youth and scouting organisations since the start of Israel’s war on Gaza to 1,023. In Gaza City’s Zeitoun neighbourhood, an Israeli strike hit a tent sheltering displaced Palestinians, killing a married couple, while doctors delivered their baby alive from the mother’s womb and placed the newborn in an incubator, Wafa reported, citing medical sources. More killings were reported in Khan Younis, Nuseirat refugee camp and northern Gaza City. Al Jazeera reported that a Palestinian has been killed by fire from an Israeli drone in Beit Lahiya, in northern Gaza, citing sources at al-Shifa Hospital. Two brothers were killed in a strike in the Saftawi neighbourhood, while two people were killed in an attack on a school sheltering displaced Palestinians in the nearby Daraj area, medics told Reuters. The Israeli mil",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/A%20woman%20reacts%20at%20the%20site%20of%20an%20Israeli%20strike%20that%20killed%20two%20Palestinians%20in%20Jabalia%2C%20northern%20Gaza%20Strip%2C%2011%20December%202026%20%28Bashar%20Taleb%20AFP%29.jpg.jpg?itok=t0tZ8fhr",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T11:55:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/netanyahu-gone-israeli-killings-continue-gaza-west-bank-deaths-mark-eisenkot-first-day"
-    },
-    {
-      "id": "f2c21adfeb19f058",
-      "title": "Zatka reveals 932 smuggling cases in a week",
-      "description": "The Saudi Arabian Authority for Zakat, Tax, and Customs (Zatka) revealed 932 smuggling cases across all customs posts during the past week.",
-      "originalTitle": "Zatka ungkap 932 kasus penyelundupan dalam sepekan",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi (Zatka) mengungkap 932 kasus penyelundupan di seluruh pos bea cukai selama satu minggu terakhir.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797075389392-9dOa3A7r.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T11:41:13+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/lxux9hjaz"
-    },
-    {
-      "id": "41b1092e4a9bec91",
-      "title": "Three Ethiopian Residents Executed in Asir for Marijuana Smuggling",
-      "description": "The Saudi Arabian Ministry of Interior executed three Ethiopian nationals in Asir after they were found guilty of smuggling marijuana into the Kingdom.",
-      "originalTitle": "Tiga Warga Ethiopia Dieksekusi di Asir karena Penyelundupan Ganja",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi tiga warga negara Ethiopia di Asir setelah terbukti menyelundupkan ganja ke wilayah Kerajaan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797075627738-ATand0JN.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T11:40:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/gnyx80c38"
-    },
-    {
-      "id": "3a5c244de215f031",
-      "title": "The Ancient Lempur Mudik Mosque in Kerinci Regency has been designated as a cultural heritage site.",
-      "description": "Caretaker Alek Sander cleans the ancient Lempur Mudik Mosque on Mount Raya, Kerinci, Jambi, on Saturday (12/12/2026). ...",
-      "originalTitle": "Masjid Kuno Lempur Mudik di Kabupaten Kerinci jadi cagar budaya",
-      "originalDescription": "Juru pelihara, Alek Sander membersihkan Masjid Kuno Lempur Mudik di Gunung Raya, Kerinci, Jambi, Sabtu (12/12/2026). ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/Masjid-Kuno-Lempur-Mudik-ditetapkan-sebagai-CBPN-121226-ws-1.jpg",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T11:16:13+00:00",
-      "originalUrl": "https://ramadhan.antaranews.com/foto/5917383/masjid-kuno-lempur-mudik-di-kabupaten-kerinci-jadi-cagar-budaya"
-    },
-    {
-      "id": "0c61ae55365df961",
-      "title": "Saman Dance Enlivens the \"JALINAN 50\" Concert in the United Arab Emirates",
-      "description": "Saman Dance, a traditional dance art from Aceh, added to the vibrancy of the \"JALINAN 50\" cultural concert in Abu Dhabi on Friday...",
-      "originalTitle": "Tari Saman meriahkan konser \"JALINAN 50\" di Uni Emirat Arab",
-      "originalDescription": "Tari Saman, kesenian tari asal Aceh, turut memeriahkan konser budaya \"JALINAN 50\" di Abu Dhabi, Jumat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/Indonesian-Ambassador-Adorns-the-Guest-of-Honour-with-Traditional-Indonesian-Textile.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T11:10:02+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917371/tari-saman-meriahkan-konser-jalinan-50-di-uni-emirat-arab"
-    },
-    {
-      "id": "1d95425db45e6075",
-      "title": "Zakat Authority Explains the Mechanism for Assessing Customs Duties and Import Taxes on Vehicles",
-      "description": "The Saudi Arabian Zakat, Tax and Customs Authority explained that the assessment of customs duties and import taxes on vehicles is based on invoices, with specific provisions applying if the invoice is not deemed credible.",
-      "originalTitle": "Otoritas Zakat Jelaskan Mekanisme Penilaian Bea Masuk dan Pajak Impor Mobil",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai Arab Saudi menjelaskan penilaian bea masuk dan pajak impor mobil didasarkan pada faktur, dengan ketentuan khusus jika faktur tidak diyakini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797072205014-CvZ_BeLj.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T10:56:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/qkhb2gctp"
-    },
-    {
-      "id": "c9bae29e0af5e612",
-      "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-      "description": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
-      "originalTitle": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-      "originalDescription": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1cd9922ee8-1797052818.jpg?resize=1920%2C1440",
-      "category": "International Islam",
-      "tags": [
-        "International Islam",
-        "Muslim World"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T10:42:58+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero"
-    },
-    {
-      "id": "82ec93c5d350384d",
-      "title": "8,797 Violators of Residence, Work, and Border Security Permits Arrested in One Week in Saudi Arabia",
-      "description": "The Saudi Arabian Ministry of Interior arrested 8,797 violators of residence permits, work permits, and border security regulations during a one-week operation, and warned of severe penalties for violators.",
-      "originalTitle": "8.797 Pelanggar Izin Tinggal, Kerja, dan Keamanan Perbatasan Ditangkap dalam Sepekan di Arab Saudi",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi menangkap 8.797 pelanggar izin tinggal, kerja, dan keamanan perbatasan dalam operasi sepekan, serta mengingatkan sanksi berat bagi pelanggar.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797072053940-x9DzAQRH.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T10:41:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sb2mim0zd"
-    },
-    {
-      "id": "ed51e332afc18bdd",
-      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-      "description": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
-      "originalTitle": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-      "originalDescription": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ce1885e6c-1797054856.jpg?resize=1920%2C1440",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization",
-        "Muslim World",
-        "Islamophobia and Discrimination"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T10:40:43+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate"
-    },
-    {
-      "id": "b8cdd9d196454e4c",
-      "title": "Mecca Records Highest Temperature of 32°C, Arar the Lowest",
-      "description": "The National Meteorological Center forecasts that Mecca will record the highest temperature of 32°C, while Arar will be the coldest city at 5°C in Saudi Arabia.",
-      "originalTitle": "Mekkah Catat Suhu Tertinggi 32°C, Arar Terendah",
-      "originalDescription": "Pusat Meteorologi Nasional memprakirakan Mekkah mencatat suhu tertinggi 32°C, sementara Arar menjadi kota terendah dengan 5°C di Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797070071561-LBaU16wK.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T10:40:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ww1u6l84s"
-    },
-    {
-      "id": "b2f20363f04ca83d",
-      "title": "Von der Leyen states that EU envoys have agreed on the 22nd sanctions package against Russia",
-      "description": "Ambassadors from the European Union (EU) member states agreed on Friday (12/11) to the 22nd sanctions package against ...",
-      "originalTitle": "Von der Leyen sebut utusan EU sepakati paket sanksi ke-22 untuk Rusia",
-      "originalDescription": "Para duta besar dari negara-negara anggota Uni Eropa (EU) pada Jumat (11/12) menyepakati paket sanksi ke-22 terhadap ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/CjkinzN000017_20261212_CBMFN0A001.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T10:32:50+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917327/von-der-leyen-sebut-utusan-eu-sepakati-paket-sanksi-ke-22-untuk-rusia"
-    },
-    {
-      "id": "185babed471f3a47",
-      "title": "Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels",
-      "description": "The Islamic Information Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Hotels in Makkah and Madinah now face a dedicated penalty schedule for the Hajj season, covering contracts, utilities, room use, maintenance and paperwork, with the heaviest breaches costing operators their licenses. Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Mohammad bin Abdullah .",
-      "originalTitle": "Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels",
-      "originalDescription": "The Islamic Information Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Hotels in Makkah and Madinah now face a dedicated penalty schedule for the Hajj season, covering contracts, utilities, room use, maintenance and paperwork, with the heaviest breaches costing operators their licenses. Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Mohammad bin Abdullah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/HOTEL-IN-MAKKAH-2026.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Hajj and Umrah"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T10:10:53+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/hajj-2027-season-fines"
-    },
-    {
-      "id": "a80fc184144d5824",
-      "title": "Civil Defense issued an early warning in Farsan regarding potential hazards.",
-      "description": "The Saudi Arabian Civil Defense issued an early warning in Farsan County on Saturday, urging residents to remain calm and follow official instructions.",
-      "originalTitle": "Pertahanan Sipil keluarkan peringatan dini di Farsan terkait potensi bahaya",
-      "originalDescription": "Pertahanan Sipil Arab Saudi mengeluarkan peringatan dini di Kabupaten Farsan pada Sabtu, mengimbau warga untuk tetap tenang dan mengikuti instruksi resmi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797070262223-3IVpjvw5.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T10:10:01+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/vrqc9bm7b"
-    },
-    {
-      "id": "d751d684baf20ae9",
-      "title": "Pekanbaru Mayor Awards Three Dedicated Fathers Who Educate Their Children with Umrah Pilgrimage",
-      "description": "The Pekanbaru City Government awarded three distinguished fathers for their excellence in raising their children. The award aims to inspire greater paternal involvement in child-rearing.",
-      "originalTitle": "Walkot Pekanbaru Beri Hadiah Umrah ke Tiga Ayah Berdedikasi Didik Anak",
-      "originalDescription": "Pemko Pekanbaru beri penghargaan kepada tiga ayah berprestasi dalam mendidik anak. Penghargaan ini bertujuan menginspirasi keterlibatan ayah dalam pengasuhan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/walkot-pekanbaru-beri-tiga-ayah-berdedikasi-didik-anak-hadiah-umrah-1797069986762_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T10:07:30+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8795259/walkot-pekanbaru-beri-hadiah-umrah-ke-tiga-ayah-berdedikasi-didik-anak"
     }
   ]
 }
