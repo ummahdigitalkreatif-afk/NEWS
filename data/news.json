@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-14T22:28:57.444726+00:00",
+  "lastUpdated": "2026-12-15T00:28:58.615808+00:00",
   "total": 500,
-  "newArticles": 252,
+  "newArticles": 206,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 14,
+  "sourcesFailed": 6,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
-      "filteredFootball": 1,
+      "accepted": 4,
+      "filtered": 21,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -45,47 +45,47 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "success",
-      "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 6,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7dffa8c5c4a0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "ANTARA Dunia",
-      "status": "success",
-      "raw": 20,
-      "accepted": 3,
-      "filtered": 17,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7dffa8c7d2e0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "success",
-      "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7dffa8c7db80>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 13,
-      "filtered": 7,
-      "filteredFootball": 4,
+      "accepted": 14,
+      "filtered": 6,
+      "filteredFootball": 3,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 15,
-      "filtered": 85,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 25,
       "filtered": 25,
-      "filteredFootball": 10,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 8,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 10,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
+      "error": null
     },
     {
       "name": "Muslim World League",
@@ -237,31 +237,181 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
-      "filteredFootball": 2,
-      "translated": 49,
-      "translationPartial": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 198,
+    "translatedArticles": 199,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 7328
+    "cacheEntries": 7349
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "3cb1df9bc44a3098",
+      "title": "Tentera pimpinan Arab Saudi dakwa gagalkan serangan dron Houthi",
+      "description": "RIYADH: Gabungan tentera pimpinan Arab Saudi yang memerangi kumpulan Houthi di Yaman, mendakwa menggagalkan cubaan serangan dron oleh kumpulan disokong Iran itu terhadap sebuah lokasi awam di sini.",
+      "originalTitle": "Tentera pimpinan Arab Saudi dakwa gagalkan serangan dron Houthi",
+      "originalDescription": "RIYADH: Gabungan tentera pimpinan Arab Saudi yang memerangi kumpulan Houthi di Yaman, mendakwa menggagalkan cubaan serangan dron oleh kumpulan disokong Iran itu terhadap sebuah lokasi awam di sini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH14DRON-O_BHfield_image_listing_featured_v2.var_1797265538.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-15T00:26:27+00:00",
+      "originalUrl": "https://www.bharian.com.my/dunia/asia/2026/12/1760620/tentera-pimpinan-arab-saudi-dakwa-gagalkan-serangan-dron-houthi"
+    },
+    {
+      "id": "e9c84f36083ed68a",
+      "title": "2.085 Petugas Haji Dikukuhkan Hari Ini, 17 Peserta Diklat PPIH 2027 Gugur",
+      "description": "JAKARTA -- Sebanyak 2.085 petugas haji untuk penyelenggaraan ibadah haji 1448 Hijriah/2027 Masehi dikukuhkan hari ini, Selasa (15/12/2026). Mereka merupakan peserta pendidikan dan pelatihan (diklat) petugas haji yang telah...",
+      "originalTitle": "2.085 Petugas Haji Dikukuhkan Hari Ini, 17 Peserta Diklat PPIH 2027 Gugur",
+      "originalDescription": "JAKARTA -- Sebanyak 2.085 petugas haji untuk penyelenggaraan ibadah haji 1448 Hijriah/2027 Masehi dikukuhkan hari ini, Selasa (15/12/2026). Mereka merupakan peserta pendidikan dan pelatihan (diklat) petugas haji yang telah...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215062048-493.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T23:24:42+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq26d6502/2085-petugas-haji-dikukuhkan-hari-ini-17-peserta-diklat-ppih-2027-gugur"
+    },
+    {
+      "id": "41f9f37cc316511c",
+      "title": "Arab Saudi dan Sejumlah Negara Arab-Islam Nyatakan Kekhawatiran atas Eskalasi Militer di Sudan",
+      "description": "Arab Saudi bersama Mesir, Kuwait, Oman, Pakistan, Somalia, Qatar, dan Turki menyatakan keprihatinan mendalam atas peningkatan ketegangan militer terbaru di Sudan.",
+      "originalTitle": "Arab Saudi dan Sejumlah Negara Arab-Islam Nyatakan Kekhawatiran atas Eskalasi Militer di Sudan",
+      "originalDescription": "Arab Saudi bersama Mesir, Kuwait, Oman, Pakistan, Somalia, Qatar, dan Turki menyatakan keprihatinan mendalam atas peningkatan ketegangan militer terbaru di Sudan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797290573434-7G2HnSK5.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-14T23:14:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ysvom8gc0"
+    },
+    {
+      "id": "3e5305c132ddd420",
+      "title": "BPKH Transfer Hampir Rp 12 Triliun untuk Persiapan Haji 2027",
+      "description": "JAKARTA -- Badan Pengelola Keuangan Haji (BPKH) telah menggelontorkan hampir Rp 12 triliun untuk memenuhi kebutuhan penyelenggaraan ibadah haji 1448 H/2027 M. Dana tersebut telah ditransfer kepada pihak terkait...",
+      "originalTitle": "BPKH Transfer Hampir Rp 12 Triliun untuk Persiapan Haji 2027",
+      "originalDescription": "JAKARTA -- Badan Pengelola Keuangan Haji (BPKH) telah menggelontorkan hampir Rp 12 triliun untuk memenuhi kebutuhan penyelenggaraan ibadah haji 1448 H/2027 M. Dana tersebut telah ditransfer kepada pihak terkait...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/015488300-1781062292-830-556.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-14T23:12:38+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq25t2430/bpkh-transfer-hampir-rp-12-triliun-untuk-persiapan-haji-2027"
+    },
+    {
+      "id": "5f5f68a596f5938e",
+      "title": "Operasi di Siprus membongkar penipuan kripto senilai 48 juta euro dengan 2.600 korban",
+      "description": "Jaksa penuntut umum Prancis menyatakan bahwa 2.600 korban telah diidentifikasi di Eropa, tetapi belum ada penangkapan yang dilakukan sejauh ini.",
+      "originalTitle": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
+      "originalDescription": "French prosecutors say 2,600 victims have been identified in Europe but no arrests have been made so far.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b20681c-1797285916.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T23:01:09+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims"
+    },
+    {
+      "id": "2fbb95be00c4a3b2",
+      "title": "Israel menyerang Lembah Bekaa di Lebanon untuk pertama kalinya sejak September.",
+      "description": "Israel menyerang Lembah Bekaa di Lebanon untuk pertama kalinya sejak September. Pasukan Israel melakukan serangan udara di Lembah Bekaa, Lebanon timur, pada malam Senin, yang merupakan serangan pertama di wilayah tersebut sejak pertengahan September. Korban dan kerusakan belum diketahui secara langsung. Angkatan Darat Israel mengklaim dalam sebuah pernyataan bahwa mereka menargetkan infrastruktur bawah tanah Hezbollah di daerah itu. Media Israel melaporkan bahwa ini adalah serangan pertama yang disetujui oleh pemerintah Israel yang baru dipimpin oleh Perdana Menteri Gadi Eisenkot.",
+      "originalTitle": "Israel strikes Lebanon's Bekaa Valley for first time since September",
+      "originalDescription": "Israel strikes Lebanon's Bekaa Valley for first time since September Israeli forces carried out an air strike on Bekaa Valley in eastern Lebanon late on Monday, the first in the area since around mid-September. Casualties and damage were not immediately known. The Israeli army claimed in a statement that it had targeted underground Hezbollah infrastructure in the area. Israeli media reported that it was the first strike approved by the new Israeli government led by Prime Minister Gadi Eisenkot.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72H__v1__MidRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-14T22:34:48+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september"
+    },
     {
       "id": "9933ec2a2c3a003a",
       "title": "Sahra adalah sebuah daerah yang terletak di bawah pemerintah Republik Sudan. Daerah ini terdapat di bagian barat negara dan dikenal dengan kebunnya yang luas dan berkualitas tinggi. Kebun ini menyediakan sumber pendapatan dan pengembangan ekonomi bagi masyarakat lokal. Sahra juga menyediakan sumber daya alam seperti sumber air dan jenis hewan-hewan yang unik.\n\nDalam waktu terakhir, situasi politik di Sudan telah menjadi sangat sensitif dan berubah-ubah. Pemimpin-pemimpin dan partai politik di daerah ini juga berperan penting dalam menentukan kondisi politik negara tersebut.\n\nSahra merupakan daerah yang penting bagi pengembangan ekonomi dan pengembangan sumber daya alam di Sudan. Namun, situasi politik yang berubah-ubah membuatkan pengembangan ini menjadi lebih sulit dan membutuhkan pengawasan dan pengendalian yang lebih ketat dari pemerintah dan pihak lain.",
@@ -12677,156 +12827,6 @@
       "region": "",
       "publishedAt": "2026-12-12T05:50:17+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5916907/politikus-as-desak-akhiri-keterlibatan-di-perang-iran-dan-ukraina"
-    },
-    {
-      "id": "6d1f565b5c6f4d1c",
-      "title": "Pengamat Politik: Arab Saudi Konsisten Dukung Seluruh Rakyat Yaman",
-      "description": "Pengamat politik Dr. Furat Al-Bassam menyatakan Arab Saudi telah mendukung rakyat Yaman selama puluhan tahun tanpa diskriminasi melalui bantuan kemanusiaan dan pembangunan.",
-      "originalTitle": "Pengamat Politik: Arab Saudi Konsisten Dukung Seluruh Rakyat Yaman",
-      "originalDescription": "Pengamat politik Dr. Furat Al-Bassam menyatakan Arab Saudi telah mendukung rakyat Yaman selama puluhan tahun tanpa diskriminasi melalui bantuan kemanusiaan dan pembangunan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797053330672-dTjHywDH.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T05:43:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1l7e4m1ch"
-    },
-    {
-      "id": "bda573150c320891",
-      "title": "AS syaratkan Saudi gabung Abraham Accord sebelum sepakati nuklir sipil",
-      "description": "Presiden Amerika Serikat (AS) Donald Trump bersikeras agar Arab Saudi bergabung dengan Abraham Accords sebelum ...",
-      "originalTitle": "AS syaratkan Saudi gabung Abraham Accord sebelum sepakati nuklir sipil",
-      "originalDescription": "Presiden Amerika Serikat (AS) Donald Trump bersikeras agar Arab Saudi bergabung dengan Abraham Accords sebelum ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/1439.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T05:43:12+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916887/as-syaratkan-saudi-gabung-abraham-accord-sebelum-sepakati-nuklir-sipil"
-    },
-    {
-      "id": "83ea50a247a23d03",
-      "title": "Jumat Keliling, Kapolres Kepulauan Seribu Ingatkan Bahaya Hoaks, Judol hingga Narkoba",
-      "description": "Kapolres Kepulauan Seribu, AKBP Wikha, menggelar Jumat Keliling di Pulau Kelapa. AKBP Whika mengingatkan warga mewaspadai hoaks, judol, hingga narkoba.",
-      "originalTitle": "Jumat Keliling, Kapolres Kepulauan Seribu Ingatkan Bahaya Hoaks, Judol hingga Narkoba",
-      "originalDescription": "Kapolres Kepulauan Seribu, AKBP Wikha, menggelar Jumat Keliling di Pulau Kelapa. AKBP Whika mengingatkan warga mewaspadai hoaks, judol, hingga narkoba.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/kapolres-kepulauan-seribu-akbp-wikha-ardilestanto-menggelar-jumat-keliling-jumling-bersama-masyarakat-di-pulau-kelapa-1797053980498_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T05:42:30+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8794868/jumat-keliling-kapolres-kepulauan-seribu-ingatkan-bahaya-hoaks-judol-hingga-narkoba"
-    },
-    {
-      "id": "44c416491e69394c",
-      "title": "PBB catat 469 serangan pemukim Israel selama musim panen di Tepi Barat",
-      "description": "Perserikatan Bangsa-Bangsa (PBB) mencatat 469 serangan yang dilakukan pemukim Israel terhadap warga Palestina beserta ...",
-      "originalTitle": "PBB catat 469 serangan pemukim Israel selama musim panen di Tepi Barat",
-      "originalDescription": "Perserikatan Bangsa-Bangsa (PBB) mencatat 469 serangan yang dilakukan pemukim Israel terhadap warga Palestina beserta ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2025/11/10/Pemukim.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T05:36:28+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916871/pbb-catat-469-serangan-pemukim-israel-selama-musim-panen-di-tepi-barat"
-    },
-    {
-      "id": "58e99c81af9947ca",
-      "title": "Mengakhiri genosida di Gaza lebih penting daripada perubahan kepemimpinan, kata Mamdani",
-      "description": "Mengakhiri genosida Gaza lebih penting daripada perubahan kepemimpinan, kata Mamdani\n\nWalikota Kota New York Zohran Mamdani mengatakan ia menyambut baik pemerintah Israel mana pun yang tidak dipimpin oleh Perdana Menteri Benjamin Netanyahu, namun menekankan bahwa mengakhiri genosida yang sedang berlangsung di Gaza lebih penting daripada perubahan kepemimpinan.\n\n“Saya berterima kasih atas pemerintah mana pun yang tidak dipimpin oleh Perdana Menteri Benjamin Netanyahu,” kata Mamdani dalam sebuah konferensi pers. Ia menekankan perlunya “kepatuhan terhadap hukum internasional”.\n\n“Saya berharap, dan saya juga tahu bahwa harapan, seperti yang diingatkan oleh (aktivis) Mariame Kaba, adalah sebuah disiplin. Itu adalah sesuatu yang harus kita kerjakan, penuhi, dan laksanakan setiap hari. Karena kita ingin melihat masa depan yang sangat berbeda dari masa kini, sangat berbeda dari masa lalu,” tambahnya.\n\nMamdani mengatakan ia berterima kasih atas pemerintah mana pun yang tidak dipimpin oleh Benjamin Netanyahu. (AFP)",
-      "originalTitle": "Ending Gaza genocide more important than change in leadership, Mamdani says",
-      "originalDescription": "Ending Gaza genocide more important than change in leadership, Mamdani says New York City Mayor Zohran Mamdani has said he welcomed any Israeli government not led by Prime Minister Benjamin Netanyahu, but stressed that ending the ongoing genocide in Gaza was more important than a change in leadership. “I'm thankful for any government that isn't headed by Prime Minister Benjamin Netanyahu,” Mamdani said at a news conference. He emphasised the need for “compliance with international law”. \"I hope, and I also know that hope, as (activist) Mariame Kaba reminds us, is a discipline. It's one that we have to work and fulfil and enact every single day. Because we want to see a future that's very different than the present, very different than the past,” he added. Mamdani said he was thankful for any government that isn't headed by Benjamin Netanyahu. (AFP)",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/images-story/new-york-zohran-mamdani-press-conference-25-nov-2026-reuters.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T05:31:32+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/ending-gaza-genocide-more-important-change-leadership-mamdani-says"
-    },
-    {
-      "id": "094357d8b0cb5df8",
-      "title": "Menundukkan ego pelayan tamu Allah",
-      "description": "Pagi itu jarum jam baru menunjukkan pukul 08.15 WIB di Asrama Haji Pondok Gede, Jakarta Timur, tetapi hawa sumuk sudah ...",
-      "originalTitle": "Menundukkan ego pelayan tamu Allah",
-      "originalDescription": "Pagi itu jarum jam baru menunjukkan pukul 08.15 WIB di Asrama Haji Pondok Gede, Jakarta Timur, tetapi hawa sumuk sudah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/1001740811.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T05:29:42+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5916847/menundukkan-ego-pelayan-tamu-allah"
     }
   ]
 }
