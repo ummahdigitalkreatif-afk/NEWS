@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T03:00:29.671757+00:00",
+  "lastUpdated": "2026-12-15T04:54:55.295797+00:00",
   "total": 500,
   "newArticles": 251,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 8,
+      "filtered": 17,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 27,
+      "raw": 31,
       "accepted": 2,
-      "filtered": 25,
+      "filtered": 29,
       "filteredFootball": 0,
-      "translated": 27,
+      "translated": 31,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 1,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 16,
-      "filtered": 84,
+      "accepted": 18,
+      "filtered": 82,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x74ecc487aba0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 7,
       "filtered": 43,
-      "filteredFootball": 8,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,366 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 195,
+    "translatedArticles": 194,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 7409
+    "cacheEntries": 7455
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6ccf298f102f9e2c",
+      "title": "Habiburokhman Minta Sidang Pembunuhan Silva Terbuka: Aksi Pelaku Sangat Keji",
+      "description": "Ketua Komisi III DPR, Habiburokhman, dorong persidangan kasus pembunuhan Silva Nur Intania dilakukan terbuka untuk memastikan keadilan bagi korban.",
+      "originalTitle": "Habiburokhman Minta Sidang Pembunuhan Silva Terbuka: Aksi Pelaku Sangat Keji",
+      "originalDescription": "Ketua Komisi III DPR, Habiburokhman, dorong persidangan kasus pembunuhan Silva Nur Intania dilakukan terbuka untuk memastikan keadilan bagi korban.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/rapat-komisi-iii-dpr-ri-1797310053548_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T04:48:40+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798772/habiburokhman-minta-sidang-pembunuhan-silva-terbuka-aksi-pelaku-sangat-keji"
+    },
+    {
+      "id": "16550c64b68edeca",
+      "title": "Thuba Lil Ghuraba, Siapakah yang Dianggap Asing Namun Beruntung dalam Hadis Rasulullah SAW?",
+      "description": "JAKARTA— Dalam sebuah riwayat, Rasulullah SAW pernah menyebut tentang beruntungnya orang-orang yang asing. Siapakah orang asing yang dimaksud? Imam Muslim meriwayatkan dalam kitab Shahih-nya, dari Abu Hurairah RA, bahwa Rasulullah...",
+      "originalTitle": "Thuba Lil Ghuraba, Siapakah yang Dianggap Asing Namun Beruntung dalam Hadis Rasulullah SAW?",
+      "originalDescription": "JAKARTA— Dalam sebuah riwayat, Rasulullah SAW pernah menyebut tentang beruntungnya orang-orang yang asing. Siapakah orang asing yang dimaksud? Imam Muslim meriwayatkan dalam kitab Shahih-nya, dari Abu Hurairah RA, bahwa Rasulullah...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/045240000-1790412254-830-556.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T04:47:50+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq2lbq320/thuba-lil-ghuraba-siapakah-yang-dianggap-asing-namun-beruntung-dalam-hadis-rasulullah-saw"
+    },
+    {
+      "id": "54eeecd659654288",
+      "title": "Pria Jakbar Cabuli ABG Disabilitas, Korban Diajak Jalan Berujung Kecelakaan",
+      "description": "Pria berinisial DHT (24) ditangkap Satres PPA dan PPO Polres Metro Jakbar. DHT diduga mencabuli remaja perempuan berkebutuhan khusus.",
+      "originalTitle": "Pria Jakbar Cabuli ABG Disabilitas, Korban Diajak Jalan Berujung Kecelakaan",
+      "originalDescription": "Pria berinisial DHT (24) ditangkap Satres PPA dan PPO Polres Metro Jakbar. DHT diduga mencabuli remaja perempuan berkebutuhan khusus.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/pria-berinisial-dht-24-ditangkap-satres-ppa-dan-ppo-polres-metro-jakbar-dht-diduga-mencabuli-remaja-perempuan-berkebutuhan-khu-1797308279730_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T04:18:24+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798713/pria-jakbar-cabuli-abg-disabilitas-korban-diajak-jalan-berujung-kecelakaan"
+    },
+    {
+      "id": "71e40ab7484b706b",
+      "title": "Peran Penting Arab Saudi dalam Penentuan Kebijakan Ekonomi Global di G20",
+      "description": "Arab Saudi terus memperkuat posisinya sebagai kekuatan ekonomi global melalui keanggotaannya di G20 dan peran aktifnya dalam stabilitas ekonomi dunia.",
+      "originalTitle": "Peran Penting Arab Saudi dalam Penentuan Kebijakan Ekonomi Global di G20",
+      "originalDescription": "Arab Saudi terus memperkuat posisinya sebagai kekuatan ekonomi global melalui keanggotaannya di G20 dan peran aktifnya dalam stabilitas ekonomi dunia.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797284134919-8PbaY4ws.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T04:12:45+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/woclkiw8k"
+    },
+    {
+      "id": "ca28047978cba952",
+      "title": "Pasukan Israel menahan koresponden Al Jazeera di Tepi Barat yang diduduki",
+      "description": "Penangkapan Laith Jaar dilakukan di rumahnya di sebelah timur laut Tulkarem.",
+      "originalTitle": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+      "originalDescription": "Laith Jaar's arrest took place at his home northeast of Tulkarem.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T140338Z_1879998547_RC2D6PA4NXGR_RTRMADP_3_ISRAEL-PALESTINIANS-HEBRON-SETTLERS-1797306895.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T04:05:36+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank"
+    },
+    {
+      "id": "5f14a59725d65e87",
+      "title": "Haedar Nashir Ingatkan Revisi UU Keuangan Haji Jangan Ganggu Independensi BPKH",
+      "description": "Ketua PP Muhammadiyah Haedar Nashir meminta revisi UU Keuangan Haji tetap menjaga independensi BPKH. Ini demi menjamin tata kelola dana haji berkelanjutan.",
+      "originalTitle": "Haedar Nashir Ingatkan Revisi UU Keuangan Haji Jangan Ganggu Independensi BPKH",
+      "originalDescription": "Ketua PP Muhammadiyah Haedar Nashir meminta revisi UU Keuangan Haji tetap menjaga independensi BPKH. Ini demi menjamin tata kelola dana haji berkelanjutan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/haedar-nashiir-bpkh-15122026_1797308245.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T04:00:16+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/haedar-nashir-ingatkan-revisi-uu-keuangan-haji-jangan-ganggu-independensi-bpkh-HWn7D"
+    },
+    {
+      "id": "9e5919680dd43229",
+      "title": "Legislator Puji Kapolri Pimpin Langsung Konpers 'Maboy': Beliau Paham Lapangan",
+      "description": "Anggota DPR Habib Aboe Bakar mengapresiasi Kapolri atas pengungkapan jaringan narkoba Maboy.",
+      "originalTitle": "Legislator Puji Kapolri Pimpin Langsung Konpers 'Maboy': Beliau Paham Lapangan",
+      "originalDescription": "Anggota DPR Habib Aboe Bakar mengapresiasi Kapolri atas pengungkapan jaringan narkoba Maboy.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/09/08/sekjen-pks-habib-aboe-bakar-alhabsyi-taufiqdetikcom_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:56:47+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798674/legislator-puji-kapolri-pimpin-langsung-konpers-maboy-beliau-paham-lapangan"
+    },
+    {
+      "id": "9f77128d0e3d08dc",
+      "title": "Guru Besar FFUI latih santri di Bogor olah herbal-limbah kulit manggis",
+      "description": "Universitas Indonesia (UI) melalui tim pengabdian kepada masyarakat Fakultas Farmasi (FF) melatih santri Pesantren Nur ...",
+      "originalTitle": "Guru Besar FFUI latih santri di Bogor olah herbal-limbah kulit manggis",
+      "originalDescription": "Universitas Indonesia (UI) melalui tim pengabdian kepada masyarakat Fakultas Farmasi (FF) melatih santri Pesantren Nur ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG-20261212-WA0037.jpg",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:48:54+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921384/guru-besar-ffui-latih-santri-di-bogor-olah-herbal-limbah-kulit-manggis"
+    },
+    {
+      "id": "274003e66f168f97",
+      "title": "Pembiayaan BSI Aceh per November capai Rp27 triliun",
+      "description": "Regional CEO BSI Aceh Imsak Ramadhan menyatakan, pembiayaan perbankan tersebut di seluruh provinsi ujung paling barat ...",
+      "originalTitle": "Pembiayaan BSI Aceh per November capai Rp27 triliun",
+      "originalDescription": "Regional CEO BSI Aceh Imsak Ramadhan menyatakan, pembiayaan perbankan tersebut di seluruh provinsi ujung paling barat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/1002548526.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:29:10+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921354/pembiayaan-bsi-aceh-per-november-capai-rp27-triliun"
+    },
+    {
+      "id": "7fae811d07051d2a",
+      "title": "Tukang Pecel Lele di Jakbar Bunuh Wanita Dipicu Cekcok Saat Open BO",
+      "description": "Usman Efendi ditangkap atas dugaan pembunuhan wanita SR setelah cekcok saat berkencan. Jasad korban ditemukan dibuang di got. Polisi masih menyelidiki.",
+      "originalTitle": "Tukang Pecel Lele di Jakbar Bunuh Wanita Dipicu Cekcok Saat Open BO",
+      "originalDescription": "Usman Efendi ditangkap atas dugaan pembunuhan wanita SR setelah cekcok saat berkencan. Jasad korban ditemukan dibuang di got. Polisi masih menyelidiki.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/polres-jakbar-menangkap-pedagang-pecel-lele-yang-membunuh-wanita-kenalan-di-medsos-1797301536461_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:26:17+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798634/tukang-pecel-lele-di-jakbar-bunuh-wanita-dipicu-cekcok-saat-open-bo"
+    },
+    {
+      "id": "6769a2e7e7c012d7",
+      "title": "Bunga Mulai 0% dan Tenor hingga 36 Bulan, BRI Lakukan Penyesuaian Skema Cicilan Kartu Kredit",
+      "description": "Fleksibilitas dalam mengatur pengeluaran menjadi salah satu pertimbangan masyarakat dalam bertransaksi. Pilihan cara ...",
+      "originalTitle": "Bunga Mulai 0% dan Tenor hingga 36 Bulan, BRI Lakukan Penyesuaian Skema Cicilan Kartu Kredit",
+      "originalDescription": "Fleksibilitas dalam mengatur pengeluaran menjadi salah satu pertimbangan masyarakat dalam bertransaksi. Pilihan cara ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/BRI-Kredit.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:24:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5921345/bunga-mulai-0-dan-tenor-hingga-36-bulan-bri-lakukan-penyesuaian-skema-cicilan-kartu-kredit"
+    },
+    {
+      "id": "cbed47e335760078",
+      "title": "Wako Agung Lepas 25 Jamaah Umrah, Titip Doa untuk Kota Pekanbaru",
+      "description": "Wali Kota Pekanbaru, H. Agung Nugroho, melepas 25 jamaah umrah. Ia berpesan agar fokus beribadah dan menjaga kekompakan selama perjalanan.",
+      "originalTitle": "Wako Agung Lepas 25 Jamaah Umrah, Titip Doa untuk Kota Pekanbaru",
+      "originalDescription": "Wali Kota Pekanbaru, H. Agung Nugroho, melepas 25 jamaah umrah. Ia berpesan agar fokus beribadah dan menjaga kekompakan selama perjalanan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/wako-agung-lepas-25-jamaah-umrah-titip-doa-untuk-kota-pekanbaru-1797304827581_169.jpeg?w=360&q=90",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:21:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798618/wako-agung-lepas-25-jamaah-umrah-titip-doa-untuk-kota-pekanbaru"
+    },
+    {
+      "id": "4762b0e7c4c908ef",
+      "title": "Wapres Amran soal Kelakar Prabowo Rangkap Mentan: Kami Loyal dan Ikut Takdir",
+      "description": "Wakil Presiden Andi Amran Sulaiman merespons kelakar Prabowo tentang rangkap jabatan sebagai Menteri Pertanian. Amran menegaskan loyalitasnya pada Presiden.",
+      "originalTitle": "Wapres Amran soal Kelakar Prabowo Rangkap Mentan: Kami Loyal dan Ikut Takdir",
+      "originalDescription": "Wakil Presiden Andi Amran Sulaiman merespons kelakar Prabowo tentang rangkap jabatan sebagai Menteri Pertanian. Amran menegaskan loyalitasnya pada Presiden.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/wakil-presiden-andi-amran-sulaiman-1797303766358_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:03:17+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8798599/wapres-amran-soal-kelakar-prabowo-rangkap-mentan-kami-loyal-dan-ikut-takdir"
+    },
+    {
+      "id": "b28a72d69d0af392",
+      "title": "Pondok Tremas Libatkan Santri Pilah dan Olah Sampah",
+      "description": "Pondok Tremas libatkan santri memilah dan mengolah sampah untuk mengurangi limbah. Program ini menumbuhkan kesadaran menjaga lingkungan.",
+      "originalTitle": "Pondok Tremas Libatkan Santri Pilah dan Olah Sampah",
+      "originalDescription": "Pondok Tremas libatkan santri memilah dan mengolah sampah untuk mengurangi limbah. Program ini menumbuhkan kesadaran menjaga lingkungan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/santri-tremas-kelola-sampah-news-15122026_1797306329.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T03:00:42+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/pondok-tremas-libatkan-santri-pilah-dan-olah-sampah-QGwtJ"
+    },
     {
       "id": "956e6369469537f4",
       "title": "Menteri Pertahanan Arab Saudi bertemu penasihat utama Presiden AS untuk urusan Arab dan Afrika",
@@ -12478,357 +12828,6 @@
       "region": "",
       "publishedAt": "2026-12-12T09:12:37+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5917211/pbnu-ucapkan-selamat-ke-wapres-amran-titip-swasembada-pangan-papua"
-    },
-    {
-      "id": "6d3dcf7e54db740f",
-      "title": "Peneliti: Visi 2030 Satukan Globalisasi dan Sejarah Nasional",
-      "description": "Peneliti Dr. Yusuf Al-Huzaim menyatakan Visi 2030 Arab Saudi berhasil memadukan globalisasi dengan sejarah nasional dan mendorong partisipasi bersama.",
-      "originalTitle": "Peneliti: Visi 2030 Satukan Globalisasi dan Sejarah Nasional",
-      "originalDescription": "Peneliti Dr. Yusuf Al-Huzaim menyatakan Visi 2030 Arab Saudi berhasil memadukan globalisasi dengan sejarah nasional dan mendorong partisipasi bersama.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797064342993-Wzbqp5T9.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T09:02:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/23peyjr4y"
-    },
-    {
-      "id": "750f1b83c11d43c9",
-      "title": "Kemenag tingkatkan fasilitas belajar tiga sekolah Kristen di Sumba",
-      "description": "Kementerian Agama (Kemenag) meningkatkan fasilitas pembelajaran di tiga sekolah keagamaan Kristen di Pulau Sumba, Nusa ...",
-      "originalTitle": "Kemenag tingkatkan fasilitas belajar tiga sekolah Kristen di Sumba",
-      "originalDescription": "Kementerian Agama (Kemenag) meningkatkan fasilitas pembelajaran di tiga sekolah keagamaan Kristen di Pulau Sumba, Nusa ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/1002130054.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T08:54:44+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917171/kemenag-tingkatkan-fasilitas-belajar-tiga-sekolah-kristen-di-sumba"
-    },
-    {
-      "id": "fb0f6b97268bd1ba",
-      "title": "PBB siap kerja sama dengan Eisenkot wujudkan perdamaian Palestina",
-      "description": "Perserikatan Bangsa-Bangsa (PBB) menyatakan siap bekerja sama dengan kepala otoritas baru Israel Gadi Eisenkot untuk ...",
-      "originalTitle": "PBB siap kerja sama dengan Eisenkot wujudkan perdamaian Palestina",
-      "originalDescription": "Perserikatan Bangsa-Bangsa (PBB) menyatakan siap bekerja sama dengan kepala otoritas baru Israel Gadi Eisenkot untuk ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/thumbs_b_c_cacd61118192b3c910e0562a85d497ff.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T08:54:03+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917163/pbb-siap-kerja-sama-dengan-eisenkot-wujudkan-perdamaian-palestina"
-    },
-    {
-      "id": "636b22dab9078f32",
-      "title": "Serbia langsung: Satu tewas, ratusan luka-luka saat ledakan mengguncang pabrik bahan peledak",
-      "description": "Ratusan orang terluka dan dikhawatirkan ada lebih banyak korban jiwa setelah ledakan di kota yang berpenduduk sekitar 6.000 orang.",
-      "originalTitle": "Serbia live: One killed, hundreds injured as blasts rock explosives factory",
-      "originalDescription": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1d0aea-1797065450.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T08:35:15+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700"
-    },
-    {
-      "id": "dfd5af99d6204321",
-      "title": "Trump teken memorandum keamanan siber AS hadapi ancaman AI",
-      "description": "Presiden AS Donald Trump, Jumat, menandatangani memorandum yang menginstruksikan lembaga-lembaga federal untuk ...",
-      "originalTitle": "Trump teken memorandum keamanan siber AS hadapi ancaman AI",
-      "originalDescription": "Presiden AS Donald Trump, Jumat, menandatangani memorandum yang menginstruksikan lembaga-lembaga federal untuk ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/09/thumbs_b_c_bb12936fd499469c18cad0ac36ad1296.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T08:34:59+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917155/trump-teken-memorandum-keamanan-siber-as-hadapi-ancaman-ai"
-    },
-    {
-      "id": "2768b024f246b752",
-      "title": "2 Orang Ditangkap Terkait Pembunuhan Wanita di Bogor, Ini Perannya",
-      "description": "Polisi menangkap dua pelaku pembunuhan wanita berinisial N (37) di Bogor. Salah satu pelaku ditangkap di Samarinda. Ini peran mereka.",
-      "originalTitle": "2 Orang Ditangkap Terkait Pembunuhan Wanita di Bogor, Ini Perannya",
-      "originalDescription": "Polisi menangkap dua pelaku pembunuhan wanita berinisial N (37) di Bogor. Salah satu pelaku ditangkap di Samarinda. Ini peran mereka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/08/23/e95af703-19d4-4263-b16f-ca71edd769a2_169.jpg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T08:27:31+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8795066/2-orang-ditangkap-terkait-pembunuhan-wanita-di-bogor-ini-perannya"
-    },
-    {
-      "id": "59404fcf73c845ab",
-      "title": "KemenPPPA dampingi perempuan dan anak korban kekerasan di Papua",
-      "description": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA) terus melakukan pendampingan terhadap perempuan ...",
-      "originalTitle": "KemenPPPA dampingi perempuan dan anak korban kekerasan di Papua",
-      "originalDescription": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA) terus melakukan pendampingan terhadap perempuan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/menteri-PPPAjg.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T08:26:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5917147/kemenpppa-dampingi-perempuan-dan-anak-korban-kekerasan-di-papua"
-    },
-    {
-      "id": "58d6aba19a715a81",
-      "title": "Deretan gim pemenang The Game Awards 2026",
-      "description": "Ajang penghargaan The Game Awards 2026 yang digelar di Los Angeles, AS, Jumat (11/12) WIB, menjadi panggung apresiasi ...",
-      "originalTitle": "Deretan gim pemenang The Game Awards 2026",
-      "originalDescription": "Ajang penghargaan The Game Awards 2026 yang digelar di Los Angeles, AS, Jumat (11/12) WIB, menjadi panggung apresiasi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/20261212-Deretan-gim-pemenang-The-Game-Awards-2026.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T08:00:00+00:00",
-      "originalUrl": "https://www.antaranews.com/infografik/5917107/deretan-gim-pemenang-the-game-awards-2026"
-    },
-    {
-      "id": "43235f196855aba7",
-      "title": "Harga Emas di Arab Saudi Hari Ini Sabtu 3-7-1448 untuk Semua Kadar Setelah Naik Secara Global",
-      "description": "Harga emas di Arab Saudi naik pada Sabtu 3-7-1448 untuk semua kadar, seiring kenaikan harga emas dunia menjelang akhir pekan.",
-      "originalTitle": "Harga Emas di Arab Saudi Hari Ini Sabtu 3-7-1448 untuk Semua Kadar Setelah Naik Secara Global",
-      "originalDescription": "Harga emas di Arab Saudi naik pada Sabtu 3-7-1448 untuk semua kadar, seiring kenaikan harga emas dunia menjelang akhir pekan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797061654738-heXe4pfx.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:59:33+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/s9bfow8iz"
-    },
-    {
-      "id": "58d4568ec1044b30",
-      "title": "Nilai Tukar Riyal terhadap Pound Mesir dan Mata Uang Arab Hari Ini, Sabtu 3-7-1448",
-      "description": "Nilai tukar mata uang Arab terhadap riyal Saudi stabil pada Sabtu, 3-7-1448, di bank sentral, termasuk nilai riyal terhadap pound Mesir dan mata uang Arab lainnya.",
-      "originalTitle": "Nilai Tukar Riyal terhadap Pound Mesir dan Mata Uang Arab Hari Ini, Sabtu 3-7-1448",
-      "originalDescription": "Nilai tukar mata uang Arab terhadap riyal Saudi stabil pada Sabtu, 3-7-1448, di bank sentral, termasuk nilai riyal terhadap pound Mesir dan mata uang Arab lainnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797061294711-X-OOfqIJ.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:55:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/98h6z6ij0"
-    },
-    {
-      "id": "8284679392a4aa97",
-      "title": "Rekap pagi",
-      "description": "Ringkasan pagi\n\nSelamat pagi, para pembaca Middle East Eye. Jika Anda baru bergabung, berikut adalah perkembangan utama dari seluruh kawasan dan sekitarnya:\n\n* Pasukan koalisi pimpinan Arab Saudi menyatakan bahwa sistem pertahanan udara mereka berhasil mencegat dan menghancurkan dua rudal Houthi dan dua drone yang menargetkan ibu kota, Riyadh.\n* Serangan udara Israel sejak Jumat telah menewaskan setidaknya 14 warga Palestina, termasuk seorang wanita hamil dan suaminya di Gaza.\n* Hamas menuduh pemerintah baru Israel melakukan “eskalasi signifikan dalam operasi penargetan” pada hari pertama mereka menjabat.\n* Sebuah kapal tanker tertabrak proyektil tak dikenal saat berlayar keluar dari Selat Hormuz pada hari Jumat, menurut United Kingdom Maritime Trade Operations (UKMTO).\n* Presiden Amerika Serikat Donald Trump bersikeras bahwa Arab Saudi harus menjalin hubungan diplomatik dengan Israel sebelum dapat mengakses teknologi nuklir sipil AS.\n* Penembakan di Milwaukee Islamic Dawah Center di negara bagian Wisconsin pada hari Jumat telah menewaskan putra imam berusia 21 tahun.\n* United States Central Command (Centcom) mengklaim telah mengalihkan 170 kapal komersial sejak memberlakukan kembali blokade maritimnya terhadap Iran pada 14 Juli.\n* Kantor berita Saba yang dikelola pemerintah Yaman melaporkan bahwa serangan Houthi menewaskan setidaknya empat warga sipil, termasuk seorang gadis kecil, di provinsi Taiz.\n* Dewan Perdamaian yang diketuai Donald Trump menyatakan bahwa delegasi militer Liberia beranggotakan delapan orang telah mengunjungi markas besar International Stabilisation Force (ISF) dan International Gaza Support Centre (IGSC) di Kiryat Gat, Israel.\n* Perserikatan Bangsa-Bangsa memperingatkan bahwa tindakan militer sepihak Israel di Suriah berisiko memicu kembali konflik dan melemahkan stabilitas Suriah.\n* Benjamin Netanyahu mendesak Perdana Menteri Israel baru Gadi Eisenkot untuk segera menyerang Iran selama pertemuan serah terima jabatan selama dua jam pada hari ",
-      "originalTitle": "Morning recap",
-      "originalDescription": "Morning recap Good morning, Middle East Eye readers, If you are just joining us, here are the key developments from across the region and beyond: * Saudi-led coalition forces say that their air defences intercepted and destroyed two Houthi missiles and two drones targeting the capital, Riyadh. * Israeli air strikes since Friday have killed at least 14 Palestinians, including a pregnant woman and her husband in Gaza. * Hamas has accused Israel’s new government of a “significant escalation in the targeting operations” on its first day in office. * A tanker was struck by an unknown projectile while sailing outbound in the Strait of Hormuz on Friday, the United Kingdom Maritime ⁠Trade Operations (UKMTO) said. * US President Donald Trump is insisting that Saudi Arabia establish diplomatic relations with Israel before it can access US civil nuclear technology. * A shooting at the Milwaukee Islamic Dawah Center in the state of Wisconsin on Friday has left the imam's 21-year-old son dead. * The United States Central Command (Centcom) has claimed that it has redirected 170 commercial vessels since reimposing its naval blockade of Iran on 14 July. * Yemeni government-run Saba news agency reports that Houthi attacks killed at least four civilians, including a young girl, in Taiz province. * The Donald Trump-chaired Board of Peace says an eight-member Liberian military delegation visited the headquarters of the International Stabilisation Force (ISF) and the International Gaza Support Centre (IGSC) in Kiryat Gat, Israel. * The United Nations has warned that Israel's unilateral military actions in Syria risk reigniting conflict and undermining Syria’s stability. * Benjamin Netanyahu pressed new Israeli Prime Minister Gadi Eisenkot to strike Iran immediately during a two-hour handover meeting on Friday, Israel's Channel 12 (N12) has reported.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E28E2JW__v3__MidRes__YemenSaudiIranUsIsraelWar.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-12T07:54:59+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-179"
-    },
-    {
-      "id": "03d5ddd6913a9192",
-      "title": "Persatuan Umat dan Keadilan Sosial Jadi Kunci Keutuhan Bangsa",
-      "description": "MUHAMMADIYAH.OR.ID, LAMPUNG – Ketua Pimpinan Pusat (PP) Muhammadiyah, Anwar Abbas, mengingatkan empat persoalan yang berpotensi mengancam persatuan dan keutuhan bangsa Indonesia dalam Pengajian Resepsi Milad ke-114 Muhammadiyah yang diselenggarakan Pimpinan Wilayah Muhammadiyah (PWM) Lampung, Sabtu (12/12). Anwar menyebut empat ancaman tersebut meliputi lemahnya penegakan hukum, perilaku elite yang gemar memamerkan kekayaan (flexing), kesenjangan sosial ekonomi, […] The post Persatuan Umat dan Keadilan Sosial Jadi Kunci Keutuhan Bangsa appeared first on Muhammadiyah .",
-      "originalTitle": "Persatuan Umat dan Keadilan Sosial Jadi Kunci Keutuhan Bangsa",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, LAMPUNG – Ketua Pimpinan Pusat (PP) Muhammadiyah, Anwar Abbas, mengingatkan empat persoalan yang berpotensi mengancam persatuan dan keutuhan bangsa Indonesia dalam Pengajian Resepsi Milad ke-114 Muhammadiyah yang diselenggarakan Pimpinan Wilayah Muhammadiyah (PWM) Lampung, Sabtu (12/12). Anwar menyebut empat ancaman tersebut meliputi lemahnya penegakan hukum, perilaku elite yang gemar memamerkan kekayaan (flexing), kesenjangan sosial ekonomi, […] The post Persatuan Umat dan Keadilan Sosial Jadi Kunci Keutuhan Bangsa appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/anwar-abbas-paparkan-empat-ancaman-perpecahan-bangsa-tekankan-persatuan-umat-islam.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:45:07+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/persatuan-umat-dan-keadilan-sosial-jadi-kunci-keutuhan-bangsa"
-    },
-    {
-      "id": "9c458cb0a437c8fd",
-      "title": "Profesional Hukum Harus Miliki Keahlian, Integritas, dan Tanggung Jawab Sosial",
-      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, menegaskan bahwa profesi hukum tidak cukup hanya mengandalkan keahlian, tetapi harus disertai tanggung jawab sosial dan integritas moral. Hal tersebut disampaikan Muhadjir pada Sabtu (12/12) dalam Silaturahmi Organisasi Alumni Perguruan Tinggi Hukum Muhammadiyah Se-Indonesia di Aula Lantai 6 Masjid At-Tanwir, Menteng, Jakarta Pusat. Mengacu pada […] The post Profesional Hukum Harus Miliki Keahlian, Integritas, dan Tanggung Jawab Sosial appeared first on Muhammadiyah .",
-      "originalTitle": "Profesional Hukum Harus Miliki Keahlian, Integritas, dan Tanggung Jawab Sosial",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, menegaskan bahwa profesi hukum tidak cukup hanya mengandalkan keahlian, tetapi harus disertai tanggung jawab sosial dan integritas moral. Hal tersebut disampaikan Muhadjir pada Sabtu (12/12) dalam Silaturahmi Organisasi Alumni Perguruan Tinggi Hukum Muhammadiyah Se-Indonesia di Aula Lantai 6 Masjid At-Tanwir, Menteng, Jakarta Pusat. Mengacu pada […] The post Profesional Hukum Harus Miliki Keahlian, Integritas, dan Tanggung Jawab Sosial appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://muhammadiyah.or.id/wp-content/uploads/2026/12/profesional-hukum-harus-miliki-keahlian-integritas-dan-tanggung-jawab-sosial.jpeg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:38:44+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/profesional-hukum-harus-miliki-keahlian-integritas-dan-tanggung-jawab-sosial"
-    },
-    {
-      "id": "d80a26a769ea2cf5",
-      "title": "Perlawanan Karyawati Toko Emas di Bogor Saat Diserang Rampok Bersenjata Gunting",
-      "description": "Karyawati toko emas di Bogor melawan perampok dan terluka parah. Pelaku belum berhasil mencuri, sementara korban masih dirawat setelah operasi.",
-      "originalTitle": "Perlawanan Karyawati Toko Emas di Bogor Saat Diserang Rampok Bersenjata Gunting",
-      "originalDescription": "Karyawati toko emas di Bogor melawan perampok dan terluka parah. Pelaku belum berhasil mencuri, sementara korban masih dirawat setelah operasi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/08/07/9def71f1-1c47-4d30-8a60-a8c3521d9475_169.jpg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-12T07:35:14+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8795014/perlawanan-karyawati-toko-emas-di-bogor-saat-diserang-rampok-bersenjata-gunting"
     }
   ]
 }
