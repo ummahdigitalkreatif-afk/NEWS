@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T18:36:35.030176+00:00",
+  "lastUpdated": "2026-12-15T20:38:08.690101+00:00",
   "total": 500,
-  "newArticles": 244,
+  "newArticles": 230,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
-      "filteredFootball": 1,
+      "accepted": 6,
+      "filtered": 19,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 25,
-      "accepted": 0,
-      "filtered": 25,
+      "accepted": 1,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
+      "accepted": 8,
+      "filtered": 42,
       "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
-      "filteredFootball": 2,
+      "accepted": 10,
+      "filtered": 10,
+      "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 13,
-      "filtered": 87,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
-      "filteredFootball": 9,
+      "accepted": 26,
+      "filtered": 24,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,416 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 330,
-    "partialArticles": 0,
-    "failedArticles": 0,
-    "cacheEntries": 8031
+    "translatedArticles": 322,
+    "partialArticles": 1,
+    "failedArticles": 2,
+    "cacheEntries": 8086
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "15ceab698125f048",
+      "title": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State",
+      "description": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State EU High Representative for Foreign Affairs and Security Policy Kaja Kallas stated on Tuesday that Israeli settler violence and settlement expansion have eroded the foundations of a future Palestinian State, Wafa news reported. “Palestinians face the daily consequences of the occupation, including displacement, destruction and hundreds of checkpoints that obstruct movement and economic activity. Settler violence and settlement expansion for far too long have been eroding the very foundations of a future Palestinian State,” she said during a joint press conference with Palestinian Prime Minister Mohammad Mustafa in Ramallah. Kallas said that one year after the ceasefire, the humanitarian situation in Gaza remains catastrophic, with winter exacerbating suffering to displaced families, n0ting that during their meeting in Brussels EU Foreign Ministers stressed the need for more humanitarian aid to enter Gaza immediately. On the new Israeli government, led by Gadi Eisenkot, Kallas said that although first signals from the new Israeli government on curbing settler violence are “encouraging”, “what matters now is that Palestinians see a difference on the ground”. Kallas and Mustafa also discussed how they can deepen the EU-Palestine partnership and strengthen bilateral relations, according to Wafa.",
+      "originalTitle": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State",
+      "originalDescription": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State EU High Representative for Foreign Affairs and Security Policy Kaja Kallas stated on Tuesday that Israeli settler violence and settlement expansion have eroded the foundations of a future Palestinian State, Wafa news reported. “Palestinians face the daily consequences of the occupation, including displacement, destruction and hundreds of checkpoints that obstruct movement and economic activity. Settler violence and settlement expansion for far too long have been eroding the very foundations of a future Palestinian State,” she said during a joint press conference with Palestinian Prime Minister Mohammad Mustafa in Ramallah. Kallas said that one year after the ceasefire, the humanitarian situation in Gaza remains catastrophic, with winter exacerbating suffering to displaced families, n0ting that during their meeting in Brussels EU Foreign Ministers stressed the need for more humanitarian aid to enter Gaza immediately. On the new Israeli government, led by Gadi Eisenkot, Kallas said that although first signals from the new Israeli government on curbing settler violence are “encouraging”, “what matters now is that Palestinians see a difference on the ground”. Kallas and Mustafa also discussed how they can deepen the EU-Palestine partnership and strengthen bilateral relations, according to Wafa.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T20:28:55+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eus-kallas-says-israeli-settlement-expansion-eroding-foundations-future"
+    },
+    {
+      "id": "01331b1599b34e6f",
+      "title": "Ikhlas Capital, owned by Nazir Razak, holds 4.95 percent of AFFIN shares.",
+      "description": "KUALA LUMPUR: AFFIN Group (AFFIN) mencadangkan penempatan persendirian sehingga 138.54 juta saham biasa baharu bagi mengumpul hasil kasar kira-kira RM269.93 juta, dengan menyaksikan Ikhlas Capital sebagai pelabur dalam kumpulan perbankan itu.",
+      "originalTitle": "Ikhlas Capital milik Nazir Razak pegang 4.95 peratus saham AFFIN",
+      "originalDescription": "KUALA LUMPUR: AFFIN Group (AFFIN) mencadangkan penempatan persendirian sehingga 138.54 juta saham biasa baharu bagi mengumpul hasil kasar kira-kira RM269.93 juta, dengan menyaksikan Ikhlas Capital sebagai pelabur dalam kumpulan perbankan itu.",
+      "translated": false,
+      "translationStatus": "partial",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bizh-nazirafen_BHfield_image_listing_featured_v2.var_1797337602.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:26:43+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1761980/ikhlas-capital-milik-nazir-razak-pegang-495-peratus-saham-affin"
+    },
+    {
+      "id": "d4374888c301f596",
+      "title": "Attorney General, thank you for the approval of the Justice Service Development Strategy.",
+      "description": "Attorney General Khalid Al-Yusuf expressed his gratitude to the Saudi Arabian leadership for approving the judicial services development strategy and emphasized the importance of the new initiatives.",
+      "originalTitle": "Jaksa Agung Sampaikan Terima Kasih atas Persetujuan Strategi Pengembangan Layanan Peradilan",
+      "originalDescription": "Jaksa Agung Khalid Al-Yusuf menyampaikan terima kasih kepada pimpinan Arab Saudi atas persetujuan strategi pengembangan layanan peradilan dan menekankan pentingnya inisiatif baru.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797365690858-2QOEpV8_.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:22:44+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4xigxcn4a"
+    },
+    {
+      "id": "78a0b6997f1b2782",
+      "title": "Iran says US sanctions blocking food and medicine",
+      "description": "Iran says US sanctions blocking food and medicine Iran’s Deputy Foreign Minister Kazem Gharibabadi has condemned US sanctions, accusing Washington of preventing food and humanitarian aid from entering the country. “Humanitarian aid, including food and medicine, is immune from sanctions based on international law and custom and should be exempt from any sanctions, but the United States has not even paid attention to these immunities and exemptions,” Gharibabadi said on Tuesday, according to Tasnim news agency. He said that the US pressured other countries to sanction Iran and prohibit airlines from flying in and out of the Islamic Republic, adding that \"even the flights that sent medicine to Iran have been sanctioned by the US.”",
+      "originalTitle": "Iran says US sanctions blocking food and medicine",
+      "originalDescription": "Iran says US sanctions blocking food and medicine Iran’s Deputy Foreign Minister Kazem Gharibabadi has condemned US sanctions, accusing Washington of preventing food and humanitarian aid from entering the country. “Humanitarian aid, including food and medicine, is immune from sanctions based on international law and custom and should be exempt from any sanctions, but the United States has not even paid attention to these immunities and exemptions,” Gharibabadi said on Tuesday, according to Tasnim news agency. He said that the US pressured other countries to sanction Iran and prohibit airlines from flying in and out of the Islamic Republic, adding that \"even the flights that sent medicine to Iran have been sanctioned by the US.”",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T20:16:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-sanctions-blocking-food-and-medicine"
+    },
+    {
+      "id": "67de0fa11a8debfb",
+      "title": "Chief of Diwan Mazhalim: Development of the Justice of the Administrative Justice and Trust Investment · Global Voices",
+      "description": "Dr. Ali Al@@",
+      "originalTitle": "Ketua Diwan Mazhalim: Pengembangan Lembaga Peradilan Perkuat Keadilan Administratif dan Kepercayaan Investasi",
+      "originalDescription": "Dr. Ali Al-Ohaydib menegaskan strategi pengembangan lembaga peradilan mendukung kepastian hukum, mengurangi sengketa, dan memperkuat iklim investasi di Arab Saudi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797365625826-Xu_S1Rcv.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:14:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qipfbwo8g"
+    },
+    {
+      "id": "e1019399810842d6",
+      "title": "CEO of the Saudi-US Business Council: The Transformation of the Economic Partnership between Saudi Arabia and the United States",
+      "description": "Charles S. Hollab confirmed the Saudi and United States economic relationship had a major transformation and expanding investment partnerships and innovation in line in Saudi vision 2030.",
+      "originalTitle": "CEO Dewan Bisnis Saudi-AS: Transformasi Kemitraan Ekonomi Arab Saudi dan Amerika Serikat",
+      "originalDescription": "Charles S. Hollab menegaskan hubungan ekonomi Arab Saudi dan Amerika Serikat mengalami transformasi besar dan perluasan kemitraan investasi serta inovasi sejalan Visi Saudi 2030.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797365511065-bZUsTikb.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:12:19+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/rjdd2575k"
+    },
+    {
+      "id": "fdbdfa6bdb472006",
+      "title": "Chairman of the Nazaha Agreement of Development Strategy.",
+      "description": "The chairman of the Saudi Corruption Oversight Commission thanks you to the head of the state on approval of the development strategy of the judicial institution.",
+      "originalTitle": "Ketua Nazaha Apresiasi Persetujuan Strategi Pengembangan Lembaga Peradilan",
+      "originalDescription": "Ketua Komisi Pengawasan dan Pemberantasan Korupsi Arab Saudi menyampaikan terima kasih kepada pimpinan negara atas persetujuan strategi pengembangan lembaga peradilan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797365377527-K8J4FZTI.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:09:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/y1hex3cx0"
+    },
+    {
+      "id": "c9eff89b2c667b12",
+      "title": "Pengasas Kedai Emas Sri Semantan mohon maaf kepada polis",
+      "description": "KUALA LUMPUR: Pengasas dan pengerusi Kedai Emas Sri Semantan Sdn Bhd, Mohamad Hafizal Mahmood tampil memohon maaf kepada Polis Diraja Malaysia (PDRM) dan Ketua Pasukan Siasatan Jenayah Pengubahan Wang Haram (AMLA) Bukit Aman, Datuk Fazlisyam Abd Majid susulan tuduhan dan fitnah yang tular baru-baru ini.",
+      "originalTitle": "Pengasas Kedai Emas Sri Semantan mohon maaf kepada polis",
+      "originalDescription": "KUALA LUMPUR: Pengasas dan pengerusi Kedai Emas Sri Semantan Sdn Bhd, Mohamad Hafizal Mahmood tampil memohon maaf kepada Polis Diraja Malaysia (PDRM) dan Ketua Pasukan Siasatan Jenayah Pengubahan Wang Haram (AMLA) Bukit Aman, Datuk Fazlisyam Abd Majid susulan tuduhan dan fitnah yang tular baru-baru ini.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH15KOMASTAN_BHfield_image_listing_featured_v2.var_1797336501.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:08:21+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1761970/pengasas-kedai-emas-sri-semantan-mohon-maaf-kepada-polis"
+    },
+    {
+      "id": "f31a6efba7f590cf",
+      "title": "Crown Prince Mohammed bin Salman received a letter from King Bahrain",
+      "description": "Crown Prince Mohammed bin Salman received an official letter from the King of Bahrain, Hamad bin Isa Al Khalifa, which was delivered in Riyadh.",
+      "originalTitle": "Putra Mahkota Mohammed bin Salman Terima Surat dari Raja Bahrain",
+      "originalDescription": "Putra Mahkota Mohammed bin Salman menerima surat resmi dari Raja Bahrain, Hamad bin Isa Al Khalifa, yang disampaikan di Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797364738736-kfVeFF9T.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:06:06+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/51vctf2yp"
+    },
+    {
+      "id": "e67dbfe994159745",
+      "title": "Council of Ministers hails Crown Prince’s vision for global economic prosperity",
+      "description": "RIYADH — The Cabinet session, chaired by Crown Prince and Prime Minister Mohammed bin Salman in Riyadh on Tuesday, hailed the Crown Prince’s vision for building a stronger, more prosperous global economy, underscoring the Kingdom’s commitment to advancing international economic cooperation and addressing shared global challenges. In his address at the opening of the G20 Leaders’ Summit in Miami, United States, the Crown Prince outlined a comprehensive vision for shaping a more prosperous and sustainable future for the global economy.“The speech reflected Saudi Arabia's active role in supporting joint international action to resolve economic and geopolitical challenges, in a manner that broadens the prospects for growth, achieves sustainable development, strengthens global trade, supply chains, and energy and food security, and safeguards freedom of navigation in international waterways,” the Cabinet noted. At the outset of the session, the Crown Prince briefed the Cabinet on the content of his phone call with Turkish President Recep Tayyip Erdogan, during which the two sides reviewed bilateral relations between the two countries and ways to further strengthen and develop them across various fields, and affirmed continued efforts to support coordination and integration in addressing regional challenges. In a statement to the Saudi Press Agency following the session, Minister of Media Salman Al-Dossary said the Cabinet commended the outcomes of the second meeting of the Strategic Political and Defense Committee of the Makkah Alliance for Defense between Saudi Arabia, Türkiye, and Pakistan.The Cabinet hailed the affirmation it contained of commitment to the alliance's principles and objectives, including collective defense, mutual solidarity, and respect for the sovereignty and territorial integrity of each party, as well as the determination of the three countries to continue joint cooperation to achieve peace, security, and stability in the region. On the domestic fr",
+      "originalTitle": "Council of Ministers hails Crown Prince’s vision for global economic prosperity",
+      "originalDescription": "RIYADH — The Cabinet session, chaired by Crown Prince and Prime Minister Mohammed bin Salman in Riyadh on Tuesday, hailed the Crown Prince’s vision for building a stronger, more prosperous global economy, underscoring the Kingdom’s commitment to advancing international economic cooperation and addressing shared global challenges. In his address at the opening of the G20 Leaders’ Summit in Miami, United States, the Crown Prince outlined a comprehensive vision for shaping a more prosperous and sustainable future for the global economy.“The speech reflected Saudi Arabia's active role in supporting joint international action to resolve economic and geopolitical challenges, in a manner that broadens the prospects for growth, achieves sustainable development, strengthens global trade, supply chains, and energy and food security, and safeguards freedom of navigation in international waterways,” the Cabinet noted. At the outset of the session, the Crown Prince briefed the Cabinet on the content of his phone call with Turkish President Recep Tayyip Erdogan, during which the two sides reviewed bilateral relations between the two countries and ways to further strengthen and develop them across various fields, and affirmed continued efforts to support coordination and integration in addressing regional challenges. In a statement to the Saudi Press Agency following the session, Minister of Media Salman Al-Dossary said the Cabinet commended the outcomes of the second meeting of the Strategic Political and Defense Committee of the Makkah Alliance for Defense between Saudi Arabia, Türkiye, and Pakistan.The Cabinet hailed the affirmation it contained of commitment to the alliance's principles and objectives, including collective defense, mutual solidarity, and respect for the sovereignty and territorial integrity of each party, as well as the determination of the three countries to continue joint cooperation to achieve peace, security, and stability in the region. On the domestic fr",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810264.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T19:59:38+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666995/saudi-arabia/council-of-ministers-hails-crownprinces-vision-for-global-economic-prosperity"
+    },
+    {
+      "id": "32b1c6ec8dcfeed7",
+      "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+      "description": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus.",
+      "originalTitle": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+      "originalDescription": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797363203.jpg?resize=1200%2C675",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T19:33:46+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank"
+    },
+    {
+      "id": "58dcd7d913ba7a2f",
+      "title": "Saudi Cabinet approves infant formula manufacturing support, amendments to confidentiality law",
+      "description": "RIYADH — Saudi Crown Prince Mohammed bin Salman chaired a Cabinet session in Riyadh on Tuesday, during which support for domestic infant formula manufacturers was approved. The Cabinet also approved amendments to the law governing penalties for disclosing classified documents and information, and an agreement to establish the Saudi-Sudanese Coordination Council. It welcomed the outcomes of the second meeting of the Makkah Alliance for Defence’s Strategic Political and Defense Committee, highlighting the commitment of Saudi Arabia, Türkiye and Pakistan to collective defense and regional stability. The Cabinet also commended the 2.8 percent year-on-year growth in non-oil activities in the third quarter of 2026 and Saudi Arabia’s first-place global ranking in the United Nations Online Services Index.",
+      "originalTitle": "Saudi Cabinet approves infant formula manufacturing support, amendments to confidentiality law",
+      "originalDescription": "RIYADH — Saudi Crown Prince Mohammed bin Salman chaired a Cabinet session in Riyadh on Tuesday, during which support for domestic infant formula manufacturers was approved. The Cabinet also approved amendments to the law governing penalties for disclosing classified documents and information, and an agreement to establish the Saudi-Sudanese Coordination Council. It welcomed the outcomes of the second meeting of the Makkah Alliance for Defence’s Strategic Political and Defense Committee, highlighting the commitment of Saudi Arabia, Türkiye and Pakistan to collective defense and regional stability. The Cabinet also commended the 2.8 percent year-on-year growth in non-oil activities in the third quarter of 2026 and Saudi Arabia’s first-place global ranking in the United Nations Online Services Index.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810243.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T19:30:41+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666994/saudi-arabia/saudi-cabinet-approves-infant-formula-manufacturing-support-amendments-to-confidentiality-law"
+    },
+    {
+      "id": "b4d97a3eac562dd3",
+      "title": "Kes salah laku perlu disiasat secara menyeluruh, tindakan tegas terhadap penyelewengan - KSN",
+      "description": "KUALA LUMPUR: Ketua Setiausaha Negara, Tan Sri Shamsul Azri Abu Bakar menegaskan setiap kes salah laku dalam perkhidmatan awam perlu disiasat secara menyeluruh, selain tindakan tegas diambil terhadap sebarang ketirisan dan penyelewengan.",
+      "originalTitle": "Kes salah laku perlu disiasat secara menyeluruh, tindakan tegas terhadap penyelewengan - KSN",
+      "originalDescription": "KUALA LUMPUR: Ketua Setiausaha Negara, Tan Sri Shamsul Azri Abu Bakar menegaskan setiap kes salah laku dalam perkhidmatan awam perlu disiasat secara menyeluruh, selain tindakan tegas diambil terhadap sebarang ketirisan dan penyelewengan.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH15SIASAT-O_BHfield_image_listing_featured_v2.var_1797333484.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-15T19:18:05+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1761870/kes-salah-laku-perlu-disiasat-secara-menyeluruh-tindakan-tegas"
+    },
+    {
+      "id": "f8969558c300c0b1",
+      "title": "The European Union urged Israel to stop violence in the West Bank and Gaza Strip",
+      "description": "Head of Foreign Policy of the European Union (EU) Kaja Kallas, Tuesday, warned that the violence committed by settlers...",
+      "originalTitle": "Uni Eropa desak Israel hentikan kekerasan di Tepi Barat dan Jalur Gaza",
+      "originalDescription": "Kepala Kebijakan Luar Negeri Uni Eropa (EU) Kaja Kallas, Selasa, memperingatkan bahwa kekerasan yang dilakukan pemukim ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/Kaja-Kallas-Uni-Eropa.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T18:45:50+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5922992/uni-eropa-desak-israel-hentikan-kekerasan-di-tepi-barat-dan-jalur-gaza"
+    },
+    {
+      "id": "9272126029d1ace7",
+      "title": "Saudi Crown Prince receives written message from Bahrain’s king",
+      "description": "RIYADH — Saudi Crown Prince and Prime Minister Mohammed bin Salman received a written message from Bahrain’s King Hamad bin Isa Al Khalifa on Tuesday. The message was delivered by Bahrain’s Minister of Finance and National Economy Sheikh Salman bin Khalifa Al Khalifa during his meeting with the Crown Prince in Riyadh. During the meeting, the two sides reviewed bilateral relations between the two countries and ways to further strengthen and develop them. Saudi Assistant Minister of Finance Hindi Al-Suhaimi attended the meeting. **media[2810216]**",
+      "originalTitle": "Saudi Crown Prince receives written message from Bahrain’s king",
+      "originalDescription": "RIYADH — Saudi Crown Prince and Prime Minister Mohammed bin Salman received a written message from Bahrain’s King Hamad bin Isa Al Khalifa on Tuesday. The message was delivered by Bahrain’s Minister of Finance and National Economy Sheikh Salman bin Khalifa Al Khalifa during his meeting with the Crown Prince in Riyadh. During the meeting, the two sides reviewed bilateral relations between the two countries and ways to further strengthen and develop them. Saudi Assistant Minister of Finance Hindi Al-Suhaimi attended the meeting. **media[2810216]**",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810217.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T18:44:36+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666993/saudi-arabia/saudi-crown-prince-receives-written-message-from-bahrains-king"
+    },
+    {
+      "id": "a37eed056a6e1a9f",
+      "title": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says",
+      "description": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said on Tuesday that it captured another US unmanned surface vessel in the Strait of Hormuz for the third time. In a statement carried by the semiofficial Mehr news agency, the IRGC said the US was using it “to guide vessels in the southern part of the Strait of Hormuz, particularly after the withdrawal of American warships and manned vessels from the Persian Gulf and the Sea of Oman”. “By seizing this piece of enemy equipment from the invading Americans, a complete multi-hundred-page record of US losses has been compiled, and the second volume is now being prepared,” the statement added, reiterating that Iran is completely in control of the strategic waterway.",
+      "originalTitle": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says",
+      "originalDescription": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said on Tuesday that it captured another US unmanned surface vessel in the Strait of Hormuz for the third time. In a statement carried by the semiofficial Mehr news agency, the IRGC said the US was using it “to guide vessels in the southern part of the Strait of Hormuz, particularly after the withdrawal of American warships and manned vessels from the Persian Gulf and the Sea of Oman”. “By seizing this piece of enemy equipment from the invading Americans, a complete multi-hundred-page record of US losses has been compiled, and the second volume is now being prepared,” the statement added, reiterating that Iran is completely in control of the strategic waterway.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T18:36:06+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-captures-third-us-unmanned-vessel-strait-hormuz-irgc-says"
+    },
     {
       "id": "5c6c65ea58aba937",
       "title": "Bittime note US-based stock transaction token jumped 931 percent",
@@ -386,6 +786,31 @@
       "region": "",
       "publishedAt": "2026-12-15T17:46:11+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets"
+    },
+    {
+      "id": "666b4d2f2298bf4c",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "originalTitle": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "originalDescription": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T17:42:03+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "fc610ed8ce5dc97b",
@@ -12399,433 +12824,6 @@
       "region": "",
       "publishedAt": "2026-12-13T10:12:57+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8796364/sopir-yang-biarkan-pacar-meninggal-dalam-truk-di-jakut-diamankan-polisi"
-    },
-    {
-      "id": "9c7aedd0becb0dc0",
-      "title": "2-Year-Old Child Killed by Car in Cimahi Mosque Parking Lot",
-      "description": "A two-year-old toddler died after being run over by a car in the parking lot of Nurul Huda Mosque in Cimahi.",
-      "originalTitle": "Bocah 2 Tahun Tewas Terlindas Mobil di Parkiran Masjid Cimahi",
-      "originalDescription": "Seorang balita 2 tahun meninggal setelah terlindas mobil di parkiran Masjid Nurul Huda, Cimahi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/02/23/c3ad05bf-33ea-42ee-a74b-4d5dc3786f54_169.jpg?w=360&q=90",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:02:39+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796352/bocah-2-tahun-tewas-terlindas-mobil-di-parkiran-masjid-cimahi"
-    },
-    {
-      "id": "adbf597809f3a914",
-      "title": "Public Property Authority Begins Registration of 201,136 Land Parcels in Three Regions",
-      "description": "The Saudi General Real Estate Authority has opened property registration for 201,136 land plots in Riyadh, Mecca, and Medina, running from December 27, 2026, to April 1, 2027.",
-      "originalTitle": "Otoritas Properti Umum Mulai Pendaftaran 201.136 Bidang Tanah di Tiga Wilayah",
-      "originalDescription": "Otoritas Properti Umum Arab Saudi memulai pendaftaran properti untuk 201.136 bidang tanah di Riyadh, Mekkah, dan Madinah mulai 27 Desember 2026 hingga 1 April 2027.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797155743145-h2FCm6kJ.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:56:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/hj6d7ik65"
-    },
-    {
-      "id": "db7c98c9b20b51a5",
-      "title": "Body Covered in Banana Leaves Found in Pandeglang Plantation; Police Investigate",
-      "description": "The corpse was found in the plantation of Kampung Cilancar Satu, Pandeglang. Police are investigating the injuries on the corpse and ask the public not to speculate.",
-      "originalTitle": "Mayat Tertutup Daun Pisang Ditemukan di Perkebunan Pandeglang, Polisi Selidiki",
-      "originalDescription": "Mayat ditemukan di perkebunan Kampung Cilancar Satu, Pandeglang. Polisi menyelidiki luka-luka pada jenazah dan meminta masyarakat tidak berspekulasi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-perempuan-duduk-di-melaya_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:55:56+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796345/mayat-tertutup-daun-pisang-ditemukan-di-perkebunan-pandeglang-polisi-selidiki"
-    },
-    {
-      "id": "ca9f4f905cce83d1",
-      "title": "Ministry of Trade: Defective and Fake Goods Can Be Exchanged or Returned",
-      "description": "The Ministry of Trade emphasized that each store has its own policies regarding exchanges and returns, but is obligated to accept returns if the goods are defective or counterfeit.",
-      "originalTitle": "Kementerian Perdagangan: Barang Cacat dan Palsu Bisa Ditukar atau Dikembalikan",
-      "originalDescription": "Kementerian Perdagangan menegaskan setiap toko punya kebijakan sendiri soal penukaran dan pengembalian barang, namun wajib menerima jika barang cacat atau palsu.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797154831220-8chO36ct.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:46:34+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/w798a35bw"
-    },
-    {
-      "id": "5f64769f0c00b809",
-      "title": "Bereaved parents reject school’s account of fatal Riyadh tragedy",
-      "description": "RIYADH — The families of Ahmed Al-Dhaheri and Sultan Al-Ahmari, the two students who lost their lives after plunging into an elevator shaft at a private school in Riyadh, have strongly challenged the school administration’s account of the tragedy, expressing deep outrage over its official statement. In exclusive comments to Okaz newspaper, the bereaved families said the statement bore little resemblance to the actual circumstances of the incident, questioning the adequacy of safety measures, the school’s handling of the tragedy, the manner in which the parents were notified, and the decision to issue a statement while the investigation is still underway. Abdulaziz Al-Ahmari, Sultan’s father, said that his demand for the school’s statement to be withdrawn was rejected. He said school officials sought to justify its issuance by claiming that the institution had come under criticism from some parents of other students who had failed to pay their tuition fees. Al-Ahmari said he contacted the school principal immediately after coming across the statement, which had deeply angered him. The principal subsequently gave him the telephone number of the general supervisor of the schools, whom he asked to have the statement removed. However, the supervisor refused to comply. “Their graves haven’t even dried yet”Sultan’s father strongly condemned the school’s attempt to justify the criticism directed at it by linking the controversy to financial disputes with the parents of other students, particularly in the wake of an incident that claimed the lives of two children. “We are talking about victims whose graves haven’t even dried yet, and you are justifying the attack on the school by claiming that some people have not paid their tuition fees?” he said. He expressed dismay at what he regarded as an attempt to exploit the tragedy to counter criticism of the school, disregarding the grief and anguish of the two bereaved families. He also disclosed that the school’s owner had not co",
-      "originalTitle": "Bereaved parents reject school’s account of fatal Riyadh tragedy",
-      "originalDescription": "RIYADH — The families of Ahmed Al-Dhaheri and Sultan Al-Ahmari, the two students who lost their lives after plunging into an elevator shaft at a private school in Riyadh, have strongly challenged the school administration’s account of the tragedy, expressing deep outrage over its official statement. In exclusive comments to Okaz newspaper, the bereaved families said the statement bore little resemblance to the actual circumstances of the incident, questioning the adequacy of safety measures, the school’s handling of the tragedy, the manner in which the parents were notified, and the decision to issue a statement while the investigation is still underway. Abdulaziz Al-Ahmari, Sultan’s father, said that his demand for the school’s statement to be withdrawn was rejected. He said school officials sought to justify its issuance by claiming that the institution had come under criticism from some parents of other students who had failed to pay their tuition fees. Al-Ahmari said he contacted the school principal immediately after coming across the statement, which had deeply angered him. The principal subsequently gave him the telephone number of the general supervisor of the schools, whom he asked to have the statement removed. However, the supervisor refused to comply. “Their graves haven’t even dried yet”Sultan’s father strongly condemned the school’s attempt to justify the criticism directed at it by linking the controversy to financial disputes with the parents of other students, particularly in the wake of an incident that claimed the lives of two children. “We are talking about victims whose graves haven’t even dried yet, and you are justifying the attack on the school by claiming that some people have not paid their tuition fees?” he said. He expressed dismay at what he regarded as an attempt to exploit the tragedy to counter criticism of the school, disregarding the grief and anguish of the two bereaved families. He also disclosed that the school’s owner had not co",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808648.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:46:28+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666920/saudi-arabia/bereaved-parents-reject-schools-account-of-fatal-riyadh-tragedy"
-    },
-    {
-      "id": "4f428c71a173b4ed",
-      "title": "Collaboration Between Doctors and Pharmacists Enhances the Quality of Healthcare Services",
-      "description": "The Chair of the Scientific Committee of the Pharmacy and Medicine Conference in Madinah emphasized the importance of collaboration between doctors and pharmacists to improve the quality of healthcare services.",
-      "originalTitle": "Kolaborasi Dokter dan Apoteker Tingkatkan Mutu Layanan Kesehatan",
-      "originalDescription": "Ketua Komite Ilmiah Konferensi Farmasi dan Kedokteran di Madinah menegaskan pentingnya kerja sama dokter dan apoteker untuk meningkatkan kualitas layanan kesehatan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797153034956-wiuXsY4v.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:46:24+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sb7666zuf"
-    },
-    {
-      "id": "d1140cbba0a395fc",
-      "title": "Must Watch! #DemiIndonesia Equitable Prosperity Discusses Education and Health",
-      "description": "The #DemiIndonesia “Setara Sejahtera” Forum will be held on 14 December 2026. A discussion on the right to education and health for the welfare of the community.",
-      "originalTitle": "Wajib Simak! #DemiIndonesia Setara Sejahtera Bahas Pendidikan dan Kesehatan",
-      "originalDescription": "Forum #DemiIndonesia 'Setara Sejahtera' akan digelar 14 Desember 2026. Diskusi tentang hak pendidikan dan kesehatan untuk kesejahteraan masyarakat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/demi-indonesia-1797066489212_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:26:59+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796319/wajib-simak-demiindonesia-setara-sejahtera-bahas-pendidikan-dan-kesehatan"
-    },
-    {
-      "id": "d5debd75644435fb",
-      "title": "3 Fathers in Pekanbaru Receive Umrah Prize, 1,734 Couples Break Record",
-      "description": "The Pekanbaru City Government honored three extraordinary fathers with an Umrah pilgrimage prize. This Father’s Day commemoration encourages the role of fathers in children’s education and family life.",
-      "originalTitle": "3 Ayah di Pekanbaru Dapat Hadiah Umrah, 1.734 Pasangan Pecahkan Rekor",
-      "originalDescription": "Pemko Pekanbaru menghargai tiga ayah luar biasa dengan hadiah umrah. Peringatan Hari Ayah ini dorong peran ayah dalam pendidikan anak dan keluarga.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/pemko-pekanbaru-1797153823827_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:24:02+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796316/3-ayah-di-pekanbaru-dapat-hadiah-umrah-1-734-pasangan-pecahkan-rekor"
-    },
-    {
-      "id": "474ac13f1295775b",
-      "title": "Musaned’s Explanation on the Payment Method for Domestic Worker Visa Fees",
-      "description": "Musaned explained the procedure for paying the domestic worker visa issuance fee in Saudi Arabia through the official payment service.",
-      "originalTitle": "Penjelasan Musaned soal Cara Pembayaran Biaya Visa Pekerja Rumah Tangga",
-      "originalDescription": "Musaned menjelaskan tata cara pembayaran biaya penerbitan visa pekerja rumah tangga di Arab Saudi melalui layanan pembayaran resmi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797152681147-EGqFO_z1.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:18:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/hr27isvby"
-    },
-    {
-      "id": "ca086a0795a3b76a",
-      "title": "Indonesian Army Investigates Cause of Helicopter Crash in Ciwidey, Bandung",
-      "description": "Two Indonesian National Armed Forces (TNI) soldiers were killed in a helicopter crash in Ciwidey, Bandung. An investigation into the cause of the accident is underway, with victim evacuation being the priority.",
-      "originalTitle": "TNI AD Selidiki Penyebab Heli Jatuh di Ciwidey Bandung",
-      "originalDescription": "Dua prajurit TNI gugur dalam insiden helikopter jatuh di Ciwidey, Bandung. Investigasi penyebab kecelakaan sedang dilakukan, evakuasi korban menjadi prioritas.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/helikopter-jatuh-di-ciwidey-kabupaten-bandung-1797150503895_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:10:47+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796286/tni-ad-selidiki-penyebab-heli-jatuh-di-ciwidey-bandung"
-    },
-    {
-      "id": "b873773a54a4a17e",
-      "title": "Psychologist Reveals Three Signs That a Child Is Experiencing Mental Stress; Parents Need to Be Vigilant",
-      "description": "The public needs to recognize the signs of psychological pressure on children resulting from bullying. The support of victims, perpetrators, and witnesses requires the involvement of families and schools.",
-      "originalTitle": "Psikolog Ungkap Tiga Tanda Anak Alami Tekanan Mental, Orang Tua Perlu Waspada",
-      "originalDescription": "Masyarakat perlu kenali tanda tekanan psikologis anak akibat perundungan. Pendampingan korban, pelaku, saksi perlu keterlibatan keluarga dan sekolah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/psikologi-news-13122026_1797158304.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T09:00:37+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/psikolog-ungkap-tiga-tanda-anak-alami-tekanan-mental-orang-tua-perlu-waspada-K3SWq"
-    },
-    {
-      "id": "9f8bd7551ec2eea2",
-      "title": "BRI Achieves Highest CGPI Score in 2025, Becoming the Company with the Best Governance",
-      "description": "The implementation of good corporate governance (GCG) is one of the important foundations in ...",
-      "originalTitle": "BRI Raih Skor Tertinggi CGPI 2025, Jadi Perusahaan dengan Tata Kelola Terbaik",
-      "originalDescription": "Penerapan tata kelola perusahaan yang baik (Good Corporate Governance/ GCG) menjadi salah satu fondasi penting dalam ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/BRI-GCG.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:55:33+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918275/bri-raih-skor-tertinggi-cgpi-2025-jadi-perusahaan-dengan-tata-kelola-terbaik"
-    },
-    {
-      "id": "8c518b72aca794fd",
-      "title": "Death Sentence Carried Out Against Saudi National Convicted of Terrorism in Dammam",
-      "description": "The Saudi Arabian Ministry of Interior executed a national in the Eastern Province after he was found guilty of terrorist crimes, including joining a terrorist organization and killing citizens and security personnel.",
-      "originalTitle": "Hukuman Mati Dilaksanakan terhadap Warga Saudi Terpidana Terorisme di Dammam",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi seorang warga di Provinsi Timur setelah dinyatakan bersalah atas kejahatan terorisme, termasuk bergabung dengan organisasi teroris dan membunuh warga serta petugas keamanan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797152071703-K29lXRKS.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:54:51+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/r00km62o1"
-    },
-    {
-      "id": "befd0cd6fc945545",
-      "title": "Trabzonspor Challenges Fenerbahce’s Record in Istanbul with Five Consecutive Wins",
-      "description": "Trabzonspor arrived at Fenerbahce’s home ground with a record of five wins and five matches without conceding a goal, while the hosts held the edge in head-to-head encounters.",
-      "originalTitle": "Trabzonspor Tantang Rekor Fenerbahce di Istanbul dengan Lima Kemenangan Beruntun",
-      "originalDescription": "Trabzonspor datang ke markas Fenerbahce dengan catatan lima kemenangan dan lima laga tanpa kebobolan, sementara tuan rumah unggul dalam rekor pertemuan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1584497-pre-match-logo-2-1797150452275-x2IE43qE.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:53:53+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/8as1xxi5m"
-    },
-    {
-      "id": "d2fa7ecac1be63a5",
-      "title": "Thunderstorms in 11 Regions: Saudi Arabia’s Weather Forecast for Today",
-      "description": "The weather in Saudi Arabia on Sunday is expected to continue experiencing thunderstorms in several regions, including Tabuk, Al Jouf, and the northern border areas.",
-      "originalTitle": "Hujan Petir di 11 Wilayah, Prakiraan Cuaca Arab Saudi Hari Ini",
-      "originalDescription": "Cuaca di Arab Saudi hari Minggu ini diperkirakan masih akan diguyur hujan petir di sejumlah wilayah, termasuk Tabuk, Al Jouf, dan perbatasan utara.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797149667960-oGO0tIOu.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T08:15:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/1k9jl1bai"
-    },
-    {
-      "id": "d676aeebe18178bb",
-      "title": "2026: The year in pictures",
-      "description": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-      "originalTitle": "2026: The year in pictures",
-      "originalDescription": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-18T101806Z_803328523_RC20VIARIBVS_RTRMADP_3_YEAR-END-2026-PHOTOS-BEST-1796716235.jpg?resize=1906%2C1080",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T08:05:08+00:00",
-      "originalUrl": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures"
-    },
-    {
-      "id": "bdc0ab510b8317c7",
-      "title": "Morning recap",
-      "description": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Several people were killed in fighting between Yemeni government forces and Houthis; government forces claim they have taken control of new positions on the Sabr front in Taiz. *Saudi-led coalition forces say that their air defences intercepted and destroyed a drone fired by Houthis towards Riyadh. *Iran’s Islamic Revolutionary Guard Corps (IRGC) says it has shot down a US MQ-9 drone that was flying over Bushehr in the south of the country. *At least 30 Israeli protesters were arrested amid rioting in Tel Aviv during right-wing protest against the new Gadi Eisenkot-led government, with former prime minister Benjamin Netanyahu announcing \"we have only begun\". The Joint List condemns racist slogans shouted during protests. *The Palestinian Authority is ready to enter into discussions with the new Israeli government on understandings related to security and stability, said Mahmoud al-Habbash, an adviser to Palestinian Authority President Mahmoud Abbas. *Iran has slammed International Atomic Energy Agency Director General Rafael Grossi's remarks describing the US and Israel's attacks on Iranian nuclear sites as a \"success, militarily\". *Iran's Supreme Leader, Ayatollah Mojtaba Khamenei, has declined calls from some clerics to assumed the role of a marja, or top Shia authority in issuing religious decrees, according to Mehr news agency. *The Israeli military's Division 91 will on Sunday begin a large-scale exercise that will last several days in the Western and Eastern Galilee and in southern Lebanon, Israeli media reported. *A new website, eisenkot.website, tracks every Palestinian killed or injured by Israeli forces since 10:38 pm on 10 December 2026, when Gadi Eisenkot took office as prime minister of Israel.",
-      "originalTitle": "Morning recap",
-      "originalDescription": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Several people were killed in fighting between Yemeni government forces and Houthis; government forces claim they have taken control of new positions on the Sabr front in Taiz. *Saudi-led coalition forces say that their air defences intercepted and destroyed a drone fired by Houthis towards Riyadh. *Iran’s Islamic Revolutionary Guard Corps (IRGC) says it has shot down a US MQ-9 drone that was flying over Bushehr in the south of the country. *At least 30 Israeli protesters were arrested amid rioting in Tel Aviv during right-wing protest against the new Gadi Eisenkot-led government, with former prime minister Benjamin Netanyahu announcing \"we have only begun\". The Joint List condemns racist slogans shouted during protests. *The Palestinian Authority is ready to enter into discussions with the new Israeli government on understandings related to security and stability, said Mahmoud al-Habbash, an adviser to Palestinian Authority President Mahmoud Abbas. *Iran has slammed International Atomic Energy Agency Director General Rafael Grossi's remarks describing the US and Israel's attacks on Iranian nuclear sites as a \"success, militarily\". *Iran's Supreme Leader, Ayatollah Mojtaba Khamenei, has declined calls from some clerics to assumed the role of a marja, or top Shia authority in issuing religious decrees, according to Mehr news agency. *The Israeli military's Division 91 will on Sunday begin a large-scale exercise that will last several days in the Western and Eastern Galilee and in southern Lebanon, Israeli media reported. *A new website, eisenkot.website, tracks every Palestinian killed or injured by Israeli forces since 10:38 pm on 10 December 2026, when Gadi Eisenkot took office as prime minister of Israel.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia",
-        "Dakwah and Scholars"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T07:59:24+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-180"
     }
   ]
 }
