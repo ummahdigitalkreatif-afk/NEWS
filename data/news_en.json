@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T20:38:08.690101+00:00",
+  "lastUpdated": "2026-12-15T22:34:16.131654+00:00",
   "total": 500,
-  "newArticles": 230,
+  "newArticles": 240,
   "sourcesChecked": 20,
   "sourcesSucceeded": 17,
   "sourcesFailed": 3,
@@ -11,8 +11,8 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 8,
       "filtered": 42,
-      "filteredFootball": 2,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 10,
-      "filtered": 10,
-      "filteredFootball": 1,
+      "accepted": 11,
+      "filtered": 9,
+      "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 14,
+      "filtered": 86,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
-      "filteredFootball": 11,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
-      "filteredFootball": 1,
-      "translated": 9,
-      "translationPartial": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x79a914b203b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,344 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 322,
+    "translatedArticles": 319,
     "partialArticles": 1,
     "failedArticles": 2,
-    "cacheEntries": 8086
+    "cacheEntries": 8131
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "5aab1cd48eabc0b9",
+      "title": "Israeli settlers chop down olive trees in southern West Bank village",
+      "description": "Israeli settlers chop down olive trees in southern West Bank village Israeli settlers chopped down olive trees on Tuesday in al-Amajd village, southwest of Hebron, Wafa reported, citing local sources. Settlers cut down olive trees near a tract of land in order to allow for the installation of mobile homes to serve as the nucleus of a new settler outpost. Israeli settlers increased their attacks around the village, including land seizure, construction of roads, and blocking farmers from their land. Israeli forces also issued demolition notices for several commercial structures near Arraba gas station and at the entrance to the village of Anza, south of Jenin, Wafa reported, citing an official. The official noted that continued issuance and enforcement of these notices could significantly harm business owners and further exacerbate their suffering amid fears that these areas could be turned into closed zones inaccessible to residents and business owners.",
+      "originalTitle": "Israeli settlers chop down olive trees in southern West Bank village",
+      "originalDescription": "Israeli settlers chop down olive trees in southern West Bank village Israeli settlers chopped down olive trees on Tuesday in al-Amajd village, southwest of Hebron, Wafa reported, citing local sources. Settlers cut down olive trees near a tract of land in order to allow for the installation of mobile homes to serve as the nucleus of a new settler outpost. Israeli settlers increased their attacks around the village, including land seizure, construction of roads, and blocking farmers from their land. Israeli forces also issued demolition notices for several commercial structures near Arraba gas station and at the entrance to the village of Anza, south of Jenin, Wafa reported, citing an official. The official noted that continued issuance and enforcement of these notices could significantly harm business owners and further exacerbate their suffering amid fears that these areas could be turned into closed zones inaccessible to residents and business owners.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T22:03:09+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-chop-down-olive-trees-southern-west-bank-village"
+    },
+    {
+      "id": "6495887ad29821e3",
+      "title": "'Being Muslim is American': Democrats on Capitol Hill slam mosque shootings",
+      "description": "'Being Muslim is American': Democrats on Capitol Hill slam mosque shootings Submitted by Yasmine El-Sabawi on Tue, 12/15/2026 - 19:40 Lawmakers gathered to mark the launch of the 'Stop Anti-Muslim Hate' campaign US Democratic Representative Gwen Moore from Wisconsin speaks during a news conference to call for urgent action and launch a 'Stop Anti-Muslim Hate' national campaign, outside the US Capitol in Washington, DC, on 15 December 2026 (Brendan Smialowski/AFP) Off Democrats from the House of Representatives and the Senate on Tuesday gathered in solidarity with Muslim Americans in the aftermath of the shooting at a Milwaukee mosque last week, and pledged to join the \"Stop Anti-Muslim Hate\" campaign, newly launched by the advocacy group, the Muslim Public Affairs Council (Mpac). Speaking to reporters outside the US Capitol, Muslim members of Congress as well as their incoming colleagues who were elected last month were joined by other progressive allies who fervently condemned the rising anti-Muslim rhetoric coming from Republican lawmakers, President Donald Trump and what they said were unregulated digital platforms. \"We get death threats. I can't even imagine what is happening to our Muslim institutions around the country,\" Michigan Congresswoman Rashida Tlaib said. \"My God, for a whole week there was an action alert [that] got sent out by a white supremacist group to go after mosques. What did our federal government, our intelligence, do? Nothing... I know the more of us get elected, the more angry these white supremacists get.\" As of 3 January, there will be seven Muslim members of the House, as well as one senator. This prompted Indiana Congressman Andre Carson to announce the formation of the very first Muslim caucus on Capitol Hill next year. Tuesday's speakers were overwhelmingly people of colour. No Republicans participated. \"The Islamophobia, the anti-Hindu hatred, the antisemitism, the anti-Sikh behaviour is amplified by MAGA politicians every single day",
+      "originalTitle": "'Being Muslim is American': Democrats on Capitol Hill slam mosque shootings",
+      "originalDescription": "'Being Muslim is American': Democrats on Capitol Hill slam mosque shootings Submitted by Yasmine El-Sabawi on Tue, 12/15/2026 - 19:40 Lawmakers gathered to mark the launch of the 'Stop Anti-Muslim Hate' campaign US Democratic Representative Gwen Moore from Wisconsin speaks during a news conference to call for urgent action and launch a 'Stop Anti-Muslim Hate' national campaign, outside the US Capitol in Washington, DC, on 15 December 2026 (Brendan Smialowski/AFP) Off Democrats from the House of Representatives and the Senate on Tuesday gathered in solidarity with Muslim Americans in the aftermath of the shooting at a Milwaukee mosque last week, and pledged to join the \"Stop Anti-Muslim Hate\" campaign, newly launched by the advocacy group, the Muslim Public Affairs Council (Mpac). Speaking to reporters outside the US Capitol, Muslim members of Congress as well as their incoming colleagues who were elected last month were joined by other progressive allies who fervently condemned the rising anti-Muslim rhetoric coming from Republican lawmakers, President Donald Trump and what they said were unregulated digital platforms. \"We get death threats. I can't even imagine what is happening to our Muslim institutions around the country,\" Michigan Congresswoman Rashida Tlaib said. \"My God, for a whole week there was an action alert [that] got sent out by a white supremacist group to go after mosques. What did our federal government, our intelligence, do? Nothing... I know the more of us get elected, the more angry these white supremacists get.\" As of 3 January, there will be seven Muslim members of the House, as well as one senator. This prompted Indiana Congressman Andre Carson to announce the formation of the very first Muslim caucus on Capitol Hill next year. Tuesday's speakers were overwhelmingly people of colour. No Republicans participated. \"The Islamophobia, the anti-Hindu hatred, the antisemitism, the anti-Sikh behaviour is amplified by MAGA politicians every single day",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261215__E2LU47G__v1__HighRes__UsPoliticsCongressReligion.jpg.jpg?itok=NprBVK4Y",
+      "category": "Muslim World",
+      "tags": [
+        "Muslim World",
+        "Islamophobia and Discrimination",
+        "Mosques and Civilization",
+        "National Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T21:59:38+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/being-muslim-is-american-democrats-on-capitol-hill-slam-mosque-shootings"
+    },
+    {
+      "id": "f9536f4f2ba8e860",
+      "title": "Saudi Arabia welcomes G20 leaders’ decision to award Kingdom 2030 presidency",
+      "description": "RIYADH — Saudi Arabia welcomed on Wednesday the announcement by G20 leaders that the Kingdom will assume the group’s presidency and host its Leaders’ Summit in 2030. In an official statement, the Kingdom said the announcement reflects its international standing and active role in advancing international economic cooperation and multilateral action. The 2030 presidency will mark Saudi Arabia’s second leadership of the group following its presidency in 2020. The Kingdom expressed its readiness to build on the progress achieved under its previous presidency and subsequent presidencies, while pursuing new opportunities to address global economic and financial challenges. It also expressed it appreciation for the confidence placed in it by member states. Saudi Arabia also underscored its commitment to strengthening coordination with G20 members and international partners to advance shared priorities, safeguard global economic and financial stability, and promote sustainable and inclusive growth.",
+      "originalTitle": "Saudi Arabia welcomes G20 leaders’ decision to award Kingdom 2030 presidency",
+      "originalDescription": "RIYADH — Saudi Arabia welcomed on Wednesday the announcement by G20 leaders that the Kingdom will assume the group’s presidency and host its Leaders’ Summit in 2030. In an official statement, the Kingdom said the announcement reflects its international standing and active role in advancing international economic cooperation and multilateral action. The 2030 presidency will mark Saudi Arabia’s second leadership of the group following its presidency in 2020. The Kingdom expressed its readiness to build on the progress achieved under its previous presidency and subsequent presidencies, while pursuing new opportunities to address global economic and financial challenges. It also expressed it appreciation for the confidence placed in it by member states. Saudi Arabia also underscored its commitment to strengthening coordination with G20 members and international partners to advance shared priorities, safeguard global economic and financial stability, and promote sustainable and inclusive growth.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810325.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:49:23+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666998/saudi-arabia/saudi-arabia-welcomes-g20-leaders-decision-to-award-kingdom-2030-presidency"
+    },
+    {
+      "id": "018b462aaffccb5a",
+      "title": "Saudi Arabia to host G20 summit in 2030",
+      "description": "MIAMI — Saudi Arabia will assume the presidency of the G20 and host its Leaders’ Summit in 2030, according to the Doral Declaration issued by G20 leaders gathered in Miami, Florida.The declaration confirmed on Tuesday that the United Kingdom, South Korea, Mexico and Saudi Arabia will hold the G20 presidencies in 2027, 2028, 2029 and 2030, respectively.“We look forward to the presidencies of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia and extend our full support to their leadership and efforts to host successful summits,” the declaration said.The four countries have also committed to supporting Poland’s participation as a guest country during their respective presidencies.Saudi Arabia welcomed the announcement, expressing appreciation for the confidence placed in the Kingdom by G20 member states and noting that the decision reflects its international standing and active role in supporting global economic cooperation and multilateral action.In a statement, the Kingdom expressed its appreciation for the efforts of the United States during its current G20 presidency and said it looked forward to building on the achievements of its 2020 presidency and those of subsequent presidencies.Saudi Arabia stressed the importance of continuing joint efforts to address global economic and financial challenges and identify future opportunities, ensuring the continuity of the group’s work and the fulfillment of its objectives.The Kingdom reaffirmed its commitment to working with member states and international partners to advance the G20’s priorities, strengthen dialogue and coordination on issues of common interest, reinforce global economic and financial stability, and achieve strong, sustainable, balanced and inclusive economic growth.It emphasized that these efforts would serve shared interests and meet the aspirations of people around the world for a more prosperous future. A landmark year for Saudi ArabiaThe G20 presidency will coincide with a landmark y",
+      "originalTitle": "Saudi Arabia to host G20 summit in 2030",
+      "originalDescription": "MIAMI — Saudi Arabia will assume the presidency of the G20 and host its Leaders’ Summit in 2030, according to the Doral Declaration issued by G20 leaders gathered in Miami, Florida.The declaration confirmed on Tuesday that the United Kingdom, South Korea, Mexico and Saudi Arabia will hold the G20 presidencies in 2027, 2028, 2029 and 2030, respectively.“We look forward to the presidencies of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia and extend our full support to their leadership and efforts to host successful summits,” the declaration said.The four countries have also committed to supporting Poland’s participation as a guest country during their respective presidencies.Saudi Arabia welcomed the announcement, expressing appreciation for the confidence placed in the Kingdom by G20 member states and noting that the decision reflects its international standing and active role in supporting global economic cooperation and multilateral action.In a statement, the Kingdom expressed its appreciation for the efforts of the United States during its current G20 presidency and said it looked forward to building on the achievements of its 2020 presidency and those of subsequent presidencies.Saudi Arabia stressed the importance of continuing joint efforts to address global economic and financial challenges and identify future opportunities, ensuring the continuity of the group’s work and the fulfillment of its objectives.The Kingdom reaffirmed its commitment to working with member states and international partners to advance the G20’s priorities, strengthen dialogue and coordination on issues of common interest, reinforce global economic and financial stability, and achieve strong, sustainable, balanced and inclusive economic growth.It emphasized that these efforts would serve shared interests and meet the aspirations of people around the world for a more prosperous future. A landmark year for Saudi ArabiaThe G20 presidency will coincide with a landmark y",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810321.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:30:46+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666997/saudi-arabia/saudi-arabia-to-host-g20-leaders-summit-in-2030"
+    },
+    {
+      "id": "014c49a70736d2c0",
+      "title": "The Saudi Journalists Union in Jazan Discusses the Future of Media through AI Workshop",
+      "description": "The United Saudi Journalist branch Jazan held a workshop on artificial intelligence applications in the media, working with the Jazan High Training Institute.",
+      "originalTitle": "Persatuan Jurnalis Saudi di Jazan Bahas Masa Depan Media Lewat Lokakarya AI",
+      "originalDescription": "Persatuan Jurnalis Saudi cabang Jazan menggelar lokakarya tentang aplikasi kecerdasan buatan dalam dunia media, bekerja sama dengan Institut Pelatihan Tinggi Jazan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797370051927-6yS0W75p.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:30:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/8wcpokwek"
+    },
+    {
+      "id": "6f8abcb1e81f1ab7",
+      "title": "Saudi Arabia says it will host G20 in 2030",
+      "description": "Saudi Arabia says it will host G20 in 2030 Saudi Arabia said on Tuesday it will host the G20 Leaders’ Summit in 2030, according to a foreign ministry statement. Reporting by Reuters",
+      "originalTitle": "Saudi Arabia says it will host G20 in 2030",
+      "originalDescription": "Saudi Arabia says it will host G20 in 2030 Saudi Arabia said on Tuesday it will host the G20 Leaders’ Summit in 2030, according to a foreign ministry statement. Reporting by Reuters",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T21:24:40+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-will-host-g20-2030"
+    },
+    {
+      "id": "3b9c90900ab864f1",
+      "title": "The Egyptians were arrested at Riyadh for the hindrance of foot and traffic breach.",
+      "description": "Saudi Traffic Authority arrested an Egyptian in Riyadh for interfering with pedestrian, misconduct, and violating traffic regulations.",
+      "originalTitle": "Warga Mesir Ditangkap di Riyadh karena Ganggu Pejalan Kaki dan Langgar Aturan Lalu Lintas",
+      "originalDescription": "Otoritas Lalu Lintas Arab Saudi menangkap seorang warga Mesir di Riyadh karena mengganggu pejalan kaki, bertindak tidak sopan, dan melanggar aturan lalu lintas.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797369621587-Bb8k-6bZ.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:22:17+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5icbat7zn"
+    },
+    {
+      "id": "ecd9fd722c21c9b5",
+      "title": "Saudi FM calls for protection of energy infrastructure and waterways at G20 Summit",
+      "description": "MIAMI — Saudi Foreign Minister Prince Faisal bin Farhan stressed the need to protect critical energy infrastructure and secure waterways during the second day of the G20 Summit in Miami. Speaking on behalf of Crown Prince and Prime Minister Mohammed bin Salman, Prince Faisal emphasized that energy security and availability are fundamental to global economic stability amid supply chain challenges. He stressed the importance of respecting countries’ right to utilize their natural resources according to their national circumstances and priorities, without imposing uniform approaches that disregard their varying capabilities and needs. Prince Faisal highlighted Saudi Arabia’s pivotal role in supporting energy market stability and ensuring reliable supplies through its advanced and resilient infrastructure, as well as investments in diversifying energy sources and developing infrastructure under Saudi Vision 2030. **media[2810315]** He emphasized that energy abundance should be measured not only by production volumes but also by the ability to deliver energy to those who need it most. The minister also expressed Saudi Arabia’s welcome for the consensus reached by energy ministers on expanding access to clean cooking solutions, stressing the importance of translating the agreement into tangible investments. Prince Faisal reaffirmed Saudi Arabia’s commitment to working with G20 countries and international partners to strengthen cooperation in energy, innovation and emerging technologies to support economic growth and shared prosperity. Saudi Ambassador to the United States Princess Reema bint Bandar and Minister of Finance Mohammed Al-Jadaan also attended the summit.",
+      "originalTitle": "Saudi FM calls for protection of energy infrastructure and waterways at G20 Summit",
+      "originalDescription": "MIAMI — Saudi Foreign Minister Prince Faisal bin Farhan stressed the need to protect critical energy infrastructure and secure waterways during the second day of the G20 Summit in Miami. Speaking on behalf of Crown Prince and Prime Minister Mohammed bin Salman, Prince Faisal emphasized that energy security and availability are fundamental to global economic stability amid supply chain challenges. He stressed the importance of respecting countries’ right to utilize their natural resources according to their national circumstances and priorities, without imposing uniform approaches that disregard their varying capabilities and needs. Prince Faisal highlighted Saudi Arabia’s pivotal role in supporting energy market stability and ensuring reliable supplies through its advanced and resilient infrastructure, as well as investments in diversifying energy sources and developing infrastructure under Saudi Vision 2030. **media[2810315]** He emphasized that energy abundance should be measured not only by production volumes but also by the ability to deliver energy to those who need it most. The minister also expressed Saudi Arabia’s welcome for the consensus reached by energy ministers on expanding access to clean cooking solutions, stressing the importance of translating the agreement into tangible investments. Prince Faisal reaffirmed Saudi Arabia’s commitment to working with G20 countries and international partners to strengthen cooperation in energy, innovation and emerging technologies to support economic growth and shared prosperity. Saudi Ambassador to the United States Princess Reema bint Bandar and Minister of Finance Mohammed Al-Jadaan also attended the summit.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810314.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:17:49+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/666996/saudi-arabia/saudi-fm-calls-for-protection-of-energy-infrastructure-and-waterways-at-g20-summit"
+    },
+    {
+      "id": "c2e5548a63ccd494",
+      "title": "Saudi Arabia Meet the President of G20 and Master of the 2030 Summit",
+      "description": "Saudi Arabia welcomes both the appointment of G20 chairman and host of the leaders summit in 2030, asserting its important role in the global landscape.",
+      "originalTitle": "Arab Saudi Sambut Penunjukan sebagai Ketua G20 dan Tuan Rumah KTT 2030",
+      "originalDescription": "Arab Saudi menyambut baik penunjukan sebagai ketua G20 dan tuan rumah KTT para pemimpin pada 2030, menegaskan peran pentingnya di kancah global.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797369244587-qN_HtxMt.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:15:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/57vosidni"
+    },
+    {
+      "id": "7dde7ab73e4af016",
+      "title": "A river between them: The Kashmiri father who risked his life to reunite with family",
+      "description": "A river between them: The Kashmiri father who risked his life to reunite with family Submitted by Muheet Ul Islam on Tue, 12/15/2026 - 16:56 Irfan Ahmad Shah had been increasingly troubled by separation from his wife and children in recent months Residents in India-administered Kashmir wave to people in Pakistan-administered Kashmir across the Kishanganga River, also known as the Neelam River in Pakistan (Supplied/MEE) Off On 19 November, four days before his body was found in a river along the Line of Control (LoC), Irfan Ahmad Shah had gone to see the head of his village with a request. Security personnel had been asking about his whereabouts, and Shah wanted them to help prove that he was inside India-administered Kashmir. “Take a geo-tagged photograph of me and show it to the security officials,” Shah told Tariq Ahmad, 40, the head of Dangiwacha village of Sopore town in north Kashmir’s Baramulla district, where he had lived for almost a decade. “I have not gone anywhere. I am here,” he had said. Ahmad did not know it would be one of the last times anyone from the village would see Shah alive. Shah, 54, had spent years living with the Kashmir border dividing not just Pakistan and India, but also his family. His wife, Safiya, and their three sons were in Pakistan-administered Kashmir while he had been confined to India-administered Kashmir. His body was recovered on 23 November from the Kishanganga River in the Keran sector of Kupwara district, on the Pakistani side of the LoC. The LoC is the de facto border between Pakistan and India-administered Kashmir. For his relatives, the discovery of his drowning raised a painful question - Why had Shah gone towards a river that marks one of the world’s most heavily militarised frontiers? His family believes he was trying to reunite with his wife and children from whom he had been separated since August 2025, when they were deported to Pakistan in the aftermath of an attack that took place in April 2025. The river is know",
+      "originalTitle": "A river between them: The Kashmiri father who risked his life to reunite with family",
+      "originalDescription": "A river between them: The Kashmiri father who risked his life to reunite with family Submitted by Muheet Ul Islam on Tue, 12/15/2026 - 16:56 Irfan Ahmad Shah had been increasingly troubled by separation from his wife and children in recent months Residents in India-administered Kashmir wave to people in Pakistan-administered Kashmir across the Kishanganga River, also known as the Neelam River in Pakistan (Supplied/MEE) Off On 19 November, four days before his body was found in a river along the Line of Control (LoC), Irfan Ahmad Shah had gone to see the head of his village with a request. Security personnel had been asking about his whereabouts, and Shah wanted them to help prove that he was inside India-administered Kashmir. “Take a geo-tagged photograph of me and show it to the security officials,” Shah told Tariq Ahmad, 40, the head of Dangiwacha village of Sopore town in north Kashmir’s Baramulla district, where he had lived for almost a decade. “I have not gone anywhere. I am here,” he had said. Ahmad did not know it would be one of the last times anyone from the village would see Shah alive. Shah, 54, had spent years living with the Kashmir border dividing not just Pakistan and India, but also his family. His wife, Safiya, and their three sons were in Pakistan-administered Kashmir while he had been confined to India-administered Kashmir. His body was recovered on 23 November from the Kishanganga River in the Keran sector of Kupwara district, on the Pakistani side of the LoC. The LoC is the de facto border between Pakistan and India-administered Kashmir. For his relatives, the discovery of his drowning raised a painful question - Why had Shah gone towards a river that marks one of the world’s most heavily militarised frontiers? His family believes he was trying to reunite with his wife and children from whom he had been separated since August 2025, when they were deported to Pakistan in the aftermath of an attack that took place in April 2025. The river is know",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/A5%283%29.jpg.jpg?itok=1cLcgk9Z",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T21:08:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/a-river-betwen-them-kashmiri-father-risks-life-to-reunite-with-family"
+    },
+    {
+      "id": "aa1bc0a28892a904",
+      "title": "G20 Support Saudi leadership for the 2030 Summit",
+      "description": "The leaders of G20 welcome Saudi Arabia as host of the 2030 summit and declare full support for its leadership, according to the Doral Declaration in Miami.",
+      "originalTitle": "G20 Dukung Penuh Kepemimpinan Arab Saudi untuk KTT 2030",
+      "originalDescription": "Para pemimpin G20 menyambut baik Arab Saudi sebagai tuan rumah KTT 2030 dan menyatakan dukungan penuh atas kepemimpinannya, menurut Deklarasi Doral di Miami.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797368792441-_t9mM_pe.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:06:44+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/agi8w3t5v"
+    },
+    {
+      "id": "0a2181746135a0e3",
+      "title": "On behalf of the Crown Prince, Secretary of Foreign Affairs Second Day of the G20 Summit in Miami",
+      "description": "Saudi Foreign Minister, Prince Faisal bin Farhan, representing Crown Prince Mohammed bin Salman on the second day of the G20 Summit in Miami, the United States.",
+      "originalTitle": "Mewakili Putra Mahkota, Menteri Luar Negeri Hadiri Hari Kedua KTT G20 di Miami",
+      "originalDescription": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, mewakili Putra Mahkota Mohammed bin Salman dalam hari kedua KTT G20 di Miami, Amerika Serikat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797368478621-GP7Awotg.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T21:05:01+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ablpajc49"
+    },
+    {
+      "id": "2cc5ebb4b3058022",
+      "title": "Justice Service Development Strategy: Increasing Law and Effective Justice · Global Voices",
+      "description": "Saudi Arabia launched a comprehensive strategy to renew the judicial services in order to improve the performance of the court, accelerate the process of law, and strengthen the protection of rights.",
+      "originalTitle": "Strategi Pengembangan Layanan Peradilan: Memperkuat Supremasi Hukum dan Keadilan Efektif",
+      "originalDescription": "Arab Saudi meluncurkan strategi komprehensif untuk memperbarui layanan peradilan demi meningkatkan kinerja pengadilan, mempercepat proses hukum, dan memperkuat perlindungan hak.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797368295536-PGhe0RrV.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-15T20:56:42+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1zggonvy9"
+    },
     {
       "id": "15ceab698125f048",
       "title": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State",
@@ -563,6 +891,31 @@
       "originalUrl": "https://saudigazette.com.sa/article/666994/saudi-arabia/saudi-cabinet-approves-infant-formula-manufacturing-support-amendments-to-confidentiality-law"
     },
     {
+      "id": "28363ab49e40496e",
+      "title": "Muchaani Meet the head of the Egyptian Senate, help the Palestinian Rays",
+      "description": "MPR Chairman RI Ahmad Mukani met the head of the Egyptian Senate to discuss Palestine and strengthen the bilateral cooperation. This visit supports Palestinian independence.",
+      "originalTitle": "Muzani Temui Ketua Senat Mesir, Bahas Bantuan untuk Palestina",
+      "originalDescription": "Ketua MPR RI Ahmad Muzani bertemu Ketua Senat Mesir untuk membahas Palestina dan memperkuat kerja sama bilateral. Kunjungan ini mendukung kemerdekaan Palestina.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/ketua-majelis-permusyawaratan-rakyat-mpr-ri-ahmad-muzani-bertemu-ketua-senat-mesir-essam-el-din-farid-gibran-maulana-ibrahimde-1797358242287_169.jpeg?w=360&q=90",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T19:20:49+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8799953/muzani-temui-ketua-senat-mesir-bahas-bantuan-untuk-palestina"
+    },
+    {
       "id": "b4d97a3eac562dd3",
       "title": "Kes salah laku perlu disiasat secara menyeluruh, tindakan tegas terhadap penyelewengan - KSN",
       "description": "KUALA LUMPUR: Ketua Setiausaha Negara, Tan Sri Shamsul Azri Abu Bakar menegaskan setiap kes salah laku dalam perkhidmatan awam perlu disiasat secara menyeluruh, selain tindakan tegas diambil terhadap sebarang ketirisan dan penyelewengan.",
@@ -636,6 +989,31 @@
       "region": "",
       "publishedAt": "2026-12-15T18:44:36+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666993/saudi-arabia/saudi-crown-prince-receives-written-message-from-bahrains-king"
+    },
+    {
+      "id": "76a3707a30d50fd8",
+      "title": "Kali Bake Slurp, 35 Houses in Cilebut Bogor Submerged Flood",
+      "description": "The heavy rain in West Cilebut, Bogor, caused Kali Supply and flooded 35 homes. No casualties, floods begin to recede.",
+      "originalTitle": "Kali Pasanggrahan Meluap, 35 Rumah di Cilebut Bogor Terendam Banjir",
+      "originalDescription": "Hujan deras di Cilebut Barat, Bogor, menyebabkan Kali Pasanggrahan meluap dan banjir merendam 35 rumah. Tidak ada korban jiwa, banjir mulai surut.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2018/11/30/66e4dd89-c4f6-4a91-9f82-f5065a953e29_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T18:36:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8799952/kali-pasanggrahan-meluap-35-rumah-di-cilebut-bogor-terendam-banjir"
     },
     {
       "id": "a37eed056a6e1a9f",
@@ -12448,382 +12826,6 @@
       "region": "",
       "publishedAt": "2026-12-13T12:36:58+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/t9uff3g3s"
-    },
-    {
-      "id": "2154ec22bf2f7e39",
-      "title": "Saudi, Turkish defense ministers discuss expanding bilateral military partnership",
-      "description": "ISTANBUL — Saudi Minister of Defense Prince Khalid bin Salman met with Turkish Minister of National Defense Yaşar Güler in Istanbul on Saturday. They discussed prospects for expanding the bilateral partnership in the military and defense fields. The ministers stressed the importance of continued cooperation and joint efforts to address current issues and challenges, in support of regional and international security and stability. The meeting was attended by Saudi Chief of the General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili, Assistant Minister of Defense for Executive Affairs Dr. Khalid Al-Biyari, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and Saudi Ambassador to Türkiye Fahad Abu Al-Nasr. The Turkish officials included Chief of the General Staff Gen. Selçuk Bayraktaroğlu, Head of the National Intelligence Organization İbrahim Kalın, and Defense Industries Agency President Haluk Görgün. During his current official visit to Türkiye, Prince Khalid bin Salman held a series of meetings in Istanbul on Saturday with President of the Defense Industries Agency Prof. Haluk Görgün and the heads and executives of several major Turkish industrial companies. **media[2808765]** The talks focused on expanding cooperation, strengthening ties, and facilitating the transfer and localization of advanced technologies to enhance military and defense capabilities and support the future development of the industrial partnership between Saudi Arabia and Türkiye. The meetings were attended by Chief of the General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili, Assistant Minister of Defense for Executive Affairs Dr. Khalid Al-Biyari, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and Saudi Ambassador to Türkiye Fahad Abu Al-Nasr.",
-      "originalTitle": "Saudi, Turkish defense ministers discuss expanding bilateral military partnership",
-      "originalDescription": "ISTANBUL — Saudi Minister of Defense Prince Khalid bin Salman met with Turkish Minister of National Defense Yaşar Güler in Istanbul on Saturday. They discussed prospects for expanding the bilateral partnership in the military and defense fields. The ministers stressed the importance of continued cooperation and joint efforts to address current issues and challenges, in support of regional and international security and stability. The meeting was attended by Saudi Chief of the General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili, Assistant Minister of Defense for Executive Affairs Dr. Khalid Al-Biyari, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and Saudi Ambassador to Türkiye Fahad Abu Al-Nasr. The Turkish officials included Chief of the General Staff Gen. Selçuk Bayraktaroğlu, Head of the National Intelligence Organization İbrahim Kalın, and Defense Industries Agency President Haluk Görgün. During his current official visit to Türkiye, Prince Khalid bin Salman held a series of meetings in Istanbul on Saturday with President of the Defense Industries Agency Prof. Haluk Görgün and the heads and executives of several major Turkish industrial companies. **media[2808765]** The talks focused on expanding cooperation, strengthening ties, and facilitating the transfer and localization of advanced technologies to enhance military and defense capabilities and support the future development of the industrial partnership between Saudi Arabia and Türkiye. The meetings were attended by Chief of the General Staff and Acting Commander of the Joint Forces Gen. Fayyad Al-Ruwaili, Assistant Minister of Defense for Executive Affairs Dr. Khalid Al-Biyari, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and Saudi Ambassador to Türkiye Fahad Abu Al-Nasr.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808764.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:30:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666921/saudi-arabia/saudi-turkish-defense-ministers-discuss-expanding-bilateral-military-partnership"
-    },
-    {
-      "id": "876910648319d587",
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
-      "description": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
-      "originalTitle": "Serbia mourns as factory explosions death toll rises to 13",
-      "originalDescription": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T141613Z_87152619_RC276PA2HNXM_RTRMADP_3_SERBIA-BLAST-1797164930.jpg?resize=1920%2C1440",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T12:25:50+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
-    },
-    {
-      "id": "0fea7ece169768ee",
-      "title": "Expert: Vision 2030 Shapes a More Visionary and Leadership-Driven Saudi Youth Generation",
-      "description": "Abdullah Al-Mutrafi stated that Saudi Vision 2030 has equipped the younger generation with a leadership spirit, awareness, and a practical mindset.",
-      "originalTitle": "Pakar: Visi 2030 Membentuk Generasi Muda Saudi yang Lebih Visioner dan Berjiwa Kepemimpinan",
-      "originalDescription": "Abdullah Al-Mutrafi menyatakan Visi Saudi 2030 telah membekali generasi muda dengan jiwa kepemimpinan, kesadaran, dan pola pikir praktis.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797162512184-jQkAqve0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:19:47+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xok8u4s4t"
-    },
-    {
-      "id": "1504809c7f566315",
-      "title": "The death toll from the factory explosion in Serbia has risen to 13.",
-      "description": "Rescue teams found two more bodies at the site of the explosives factory explosion in Serbia, bringing the death toll to ...",
-      "originalTitle": "Korban tewas ledakan pabrik di Serbia bertambah Jadi 13 orang",
-      "originalDescription": "Tim penyelamat menemukan dua jenazah lagi di lokasi ledakan pabrik bahan peledak di Serbia, sehingga jumlah korban ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/Serbia-Lokasi-ledakan.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:19:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918495/korban-tewas-ledakan-pabrik-di-serbia-bertambah-jadi-13-orang"
-    },
-    {
-      "id": "6eb422c43231a2e7",
-      "title": "Fatayat NU partners with KPAI and the National Police to strengthen the protection of women and children",
-      "description": "The Central Executive Board of Fatayat Nahdlatul Ulama (PP Fatayat NU) is strengthening the movement for the protection of women and children through ...",
-      "originalTitle": "Fatayat NU gandeng KPAI-Polri perkuat perlindungan perempuan-anak",
-      "originalDescription": "Pimpinan Pusat Fatayat Nahdlatul Ulama (PP Fatayat NU) memperkuat gerakan perlindungan perempuan dan anak melalui ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/22812.jpg",
-      "category": "Dakwah and Scholars",
-      "tags": [
-        "Dakwah and Scholars"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:18:46+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918491/fatayat-nu-gandeng-kpai-polri-perkuat-perlindungan-perempuan-anak"
-    },
-    {
-      "id": "c4e6927222ab710e",
-      "title": "Update on the Victims of the Indonesian Army Helicopter Crash in Ciwidey, Bandung: 6 Soldiers Killed",
-      "description": "A Bell-412EP helicopter belonging to the Indonesian National Armed Forces Air Force Command (Puspenerbad) crashed in Ciwidey, Bandung. Six Indonesian National Armed Forces (TNI) soldiers were reported killed.",
-      "originalTitle": "Update Korban Heli TNI AD Jatuh di Ciwidey Bandung: 6 Prajurit Meninggal",
-      "originalDescription": "Helikopter Bell-412EP milik Puspenerbad jatuh di Ciwidey, Bandung. Enam prajurit TNI dilaporkan meninggal dunia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/02/57efc5c4-818a-4e25-9935-6dc21a17f9d0_169.jpg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:43:22+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796475/update-korban-heli-tni-ad-jatuh-di-ciwidey-bandung-6-prajurit-meninggal"
-    },
-    {
-      "id": "0006bca0a53c9bcc",
-      "title": "The film “Ni'am,” created by a Gontor student, wins 5 awards at Sanffest 2026",
-      "description": "Students of Pondok Modern Darussalam Gontor (PMDG) won five awards at the Santri Film Festival (Sanffest) 2026 ...",
-      "originalTitle": "Film “Ni'am” karya santri Gontor raih 5 penghargaan Sanffest 2026",
-      "originalDescription": "Santri Pondok Modern Darussalam Gontor (PMDG) meraih lima penghargaan dalam Santri Film Festival (Sanffest) 2026 ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/946371.jpg",
-      "category": "Pesantren and Madrasah",
-      "tags": [
-        "Pesantren and Madrasah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:39:04+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918451/film-niam-karya-santri-gontorraih-5-penghargaan-sanffest-2026"
-    },
-    {
-      "id": "3b66e6cc2f7ad86f",
-      "title": "Police Officer in Palembang Shot by Unknown Suspects While Riding Motorcycle with Wife and Child; Perpetrators Being Sought",
-      "description": "A police officer in Palembang was shot after a dispute with two men. The perpetrators have been identified, and an investigation is underway. The victim's family remains traumatized.",
-      "originalTitle": "Polisi di Palembang Ditembak OTK saat Bonceng Istri dan Anak, Pelaku Diburu",
-      "originalDescription": "Seorang polisi di Palembang ditembak setelah cekcok dengan dua pria. Pelaku diketahui dan penyelidikan sedang berlangsung. Keluarga korban masih trauma.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/petugas-melakukan-olah-tkp-polisi-ditembak-empat-kali-oleh-otk-saat-bonceng-anak-dan-istri-1797057159489_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:29:52+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796469/polisi-di-palembang-ditembak-otk-saat-bonceng-istri-dan-anak-pelaku-diburu"
-    },
-    {
-      "id": "962de60ca58804e6",
-      "title": "Saudi Arabia’s Immigration Authority advises foreign residents to check travel requirements before leaving the country.",
-      "description": "The Saudi Arabia General Directorate of Immigration has reminded foreign residents to ensure that all travel requirements are met before leaving the country.",
-      "originalTitle": "Imigrasi Arab Saudi imbau warga asing cek syarat perjalanan sebelum keluar negeri",
-      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengingatkan warga asing untuk memastikan seluruh persyaratan perjalanan telah dipenuhi sebelum meninggalkan negara itu.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797159094781-BfDuWkLH.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:28:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/v0jw7hju1"
-    },
-    {
-      "id": "7edad006b6c65407",
-      "title": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
-      "description": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government Submitted by Nadav Rapaport on Sun, 12/13/2026 - 10:13 Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government Demonstrators destroy a car while blocking a highway during a right-wing protest against Israel’s new government in Tel Aviv, 12 December 2026 (Ilia Yefimovich/AFP) Off Thousands of Israelis took to the streets of Tel Aviv on Saturday night against the new Israeli government, with right-wing protesters chanting \"death to Arabs\" and demonstrating against the newly elected prime minister, Gadi Eisenkot , while left-wing demonstrators showed their support for the new government. According to the Israeli news website Ynet, a few thousand Israelis answered former prime minister Benjamin Netanyahu's call to gather in central Tel Aviv, just hundreds of metres from the left-wing demonstration, to voice their rejection of the newly elected government because of the backing it received from the Palestinian -led parties. Former national security minister, Itamar Ben Gvir, former education minister, Yoav Kisch, and other far-right Knesset members joined the protesters, while the organisers screened a video message from Netanyahu, who again did not show up for a demonstration he called for, citing security reasons. Netanyahu, who was ousted from power on Thursday after four years, told his supporters that Eisenkot's government \"is the most dangerous government\" in Israeli history. He then repeated the racist trope that Palestinian Knesset members from the Joint List and Ra'am are the ones who actually steer the new government. \"History will record that for the first time, a government was formed without a Jewish majority,\" Netanyahu said, referring to Thursday's confidence vote in the new government, which passed the Knesset with the support of Ra'am and the abstention of the Joint List.",
-      "originalTitle": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
-      "originalDescription": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government Submitted by Nadav Rapaport on Sun, 12/13/2026 - 10:13 Ben Gvir joined the demonstration, where protesters threatened Arab lawmakers, while thousands at a nearby rally expressed support for the new government Demonstrators destroy a car while blocking a highway during a right-wing protest against Israel’s new government in Tel Aviv, 12 December 2026 (Ilia Yefimovich/AFP) Off Thousands of Israelis took to the streets of Tel Aviv on Saturday night against the new Israeli government, with right-wing protesters chanting \"death to Arabs\" and demonstrating against the newly elected prime minister, Gadi Eisenkot , while left-wing demonstrators showed their support for the new government. According to the Israeli news website Ynet, a few thousand Israelis answered former prime minister Benjamin Netanyahu's call to gather in central Tel Aviv, just hundreds of metres from the left-wing demonstration, to voice their rejection of the newly elected government because of the backing it received from the Palestinian -led parties. Former national security minister, Itamar Ben Gvir, former education minister, Yoav Kisch, and other far-right Knesset members joined the protesters, while the organisers screened a video message from Netanyahu, who again did not show up for a demonstration he called for, citing security reasons. Netanyahu, who was ousted from power on Thursday after four years, told his supporters that Eisenkot's government \"is the most dangerous government\" in Israeli history. He then repeated the racist trope that Palestinian Knesset members from the Joint List and Ra'am are the ones who actually steer the new government. \"History will record that for the first time, a government was formed without a Jewish majority,\" Netanyahu said, referring to Thursday's confidence vote in the new government, which passed the Knesset with the support of Ra'am and the abstention of the Joint List.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Demonstrators%20destroy%20a%20car%20while%20blocking%20a%20highway%20during%20a%20right-wing%20protest%20against%20Israel%E2%80%99s%20new%20government%20in%20Tel%20Aviv%2C%2012%20December%202026%20%28Ilia%20Yefimovich%20AFP%29.jpg.jpg?itok=4IhGb3s_",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T11:04:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government"
-    },
-    {
-      "id": "2e232f63ad26ed4a",
-      "title": "Nataru Holiday: Do Not Turn the Vacation into an Opportunity for Adultery",
-      "description": "The Christmas and New Year holiday is an opportunity for enjoyment. However, how does Islam remind its followers to guard themselves against the act of fornication?",
-      "originalTitle": "Libur Nataru: Jangan Jadikan Liburan sebagai Momen Berbuat Zina",
-      "originalDescription": "Libur Nataru menjadi kesempatan bersenang-senang. Namun, bagaimana Islam mengingatkan umatnya untuk menjaga diri dari perbuatan zina?",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/2149275772_1797149057.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T11:00:17+00:00",
-      "originalUrl": "https://islam.nu.or.id/syariah/libur-nataru-jangan-jadikan-liburan-sebagai-momen-berbuat-zina-ILAkz"
-    },
-    {
-      "id": "de3cacf74a97f073",
-      "title": "Mendes Yandri Wins Award Thanks to the 12 Actions to Build the Village Program",
-      "description": "Mendes PDT Yandri Susanto was awarded “Inspirational Public Leader” for the program “12 Aksi Bangun Desa”. The award was presented in Jakarta, Friday night.",
-      "originalTitle": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa",
-      "originalDescription": "Mendes PDT Yandri Susanto dianugerahi 'Pemimpin Publik Inspiratif' atas program '12 Aksi Bangun Desa'. Penghargaan diserahkan di Jakarta, Jumat malam.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/kemendes-1797158794415_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:46:45+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796403/mendes-yandri-raih-penghargaan-berkat-program-12-aksi-bangun-desa"
-    },
-    {
-      "id": "df2bdea0b9744826",
-      "title": "Saudi Riyal Exchange Rate Today 4-7-1448 against the Dollar and Foreign Currencies",
-      "description": "The exchange rate of the Saudi riyal on Sunday, 4-7-1448, was stable against various foreign currencies, with the US dollar remaining at the level of 3.7500 Saudi riyals.",
-      "originalTitle": "Kurs Riyal Saudi Hari Ini 4-7-1448 terhadap Dolar dan Mata Uang Asing",
-      "originalDescription": "Nilai tukar riyal Saudi pada Minggu, 4-7-1448, stabil terhadap berbagai mata uang asing, dengan dolar AS tetap di level 3,7500 riyal Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797156841704-oAv1q480.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:40:44+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/rxy4lu6a9"
-    },
-    {
-      "id": "4002acff29a9b217",
-      "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-      "description": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-      "originalTitle": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-      "originalDescription": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796510270.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T10:33:18+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints"
-    },
-    {
-      "id": "c17219e82e258f19",
-      "title": "Driver Who Let His Girlfriend Die in a Truck in North Jakarta Detained by Police",
-      "description": "The body of a woman identified by the initials NM was found in the cabin of a truck in North Jakarta. The driver, identified by the initials E, was detained by police after leaving the victim unattended without filing a report.",
-      "originalTitle": "Sopir yang Biarkan Pacar Meninggal dalam Truk di Jakut Diamankan Polisi",
-      "originalDescription": "Mayat wanita berinisial NM ditemukan di kabin truk di Jakarta Utara. Sopir inisial E diamankan polisi setelah membiarkan korban tanpa melapor.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2022/08/23/penemuan-mayat-wanita-duduk-di-melaya_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T10:12:57+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796364/sopir-yang-biarkan-pacar-meninggal-dalam-truk-di-jakut-diamankan-polisi"
     }
   ]
 }
