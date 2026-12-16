@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T13:11:58.233862+00:00",
+  "lastUpdated": "2026-12-16T14:11:23.825020+00:00",
   "total": 500,
-  "newArticles": 242,
+  "newArticles": 240,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 7,
       "filtered": 18,
-      "filteredFootball": 0,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 31,
-      "accepted": 2,
-      "filtered": 29,
-      "filteredFootball": 0,
-      "translated": 31,
+      "raw": 29,
+      "accepted": 1,
+      "filtered": 28,
+      "filteredFootball": 1,
+      "translated": 29,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 3,
+      "accepted": 9,
+      "filtered": 41,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,22 +93,22 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
       "status": "success",
       "raw": 10,
-      "accepted": 9,
-      "filtered": 1,
+      "accepted": 10,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 50,
+      "raw": 49,
       "accepted": 23,
-      "filtered": 27,
+      "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
+      "accepted": 25,
+      "filtered": 25,
       "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 7,
-      "translationPartial": 3,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x79257c05bc80>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 4,
+      "filtered": 46,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,516 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 341,
+    "translatedArticles": 343,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8590
+    "cacheEntries": 8647
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "c7f3992c344a0ff3",
+      "title": "Milad to -9 BPKH, Muhahadh Effendy.",
+      "description": "Muhahave Effendy, congratulate Milad-9 Haji Finance Fund. He hopes that the BPKH continues to grow and benefits more and more for the people through secure and responsible financial management of the pilgrimage. The speech was delivered by Muhadjn in the Work Meeting and Accounting of the Ninth BPKH [...]",
+      "originalTitle": "Milad ke-9 BPKH, Muhadjir Effendy Harapkan Pengelolaan Dana Haji Semakin Amanah dan Bermanfaat",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, menyampaikan ucapan selamat atas Milad ke-9 Badan Pengelola Keuangan Haji (BPKH). Ia berharap BPKH terus berkembang dan memberikan manfaat yang semakin besar bagi umat melalui pengelolaan keuangan haji yang amanah dan bertanggung jawab. Ucapan tersebut disampaikan Muhadjir dalam Rapat Kerja dan Tasyakuran Milad ke-9 BPKH […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:04:52+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/milad-ke-9-bpkh-muhadjir-effendy-harapkan-pengelolaan-dana-haji-semakin-amanah-dan-bermanfaat"
+    },
+    {
+      "id": "46886232dbdcce59",
+      "title": "Syria and Saudi Arabia during joint military training",
+      "description": "The Syrian Ministry of Defense, Wednesday, announced that a series of military training along with Saudi Arabia that...",
+      "originalTitle": "Suriah dan Arab Saudi segara latihan militer bersama",
+      "originalDescription": "Kementerian Pertahanan Suriah, Rabu, mengumumkan bahwa serangkaian pelatihan militer bersama dengan Arab Saudi yang ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/08/CjkinzN000016_20261108_CBMFN0A001a.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:04:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924627/suriah-dan-arab-saudi-segara-latihan-militer-bersama"
+    },
+    {
+      "id": "50854dbf7776c688",
+      "title": "Haedar Nashir Adventures 9 Year Travel BPKH, Push for Haji Finance Equipment · Global Voices",
+      "description": "MuhammadisahOR.JACARTA - General Chairman of the Central (PP) Mulamadiyah, Haedar Nashir, congratulating the 9th Milad Treasury of Haji. Haedar appreciates BPKH travel in building a secure, transparent, professional, accountable financial management. The appreciation was delivered by Haedar in his speech to the Open of Work Meeting and Accounting of the Ninth BPKH that took place [...]",
+      "originalTitle": "Haedar Nashir Apresiasi Perjalanan 9 Tahun BPKH, Dorong Penguatan Tata Kelola Keuangan Haji",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menyampaikan ucapan selamat atas Milad ke-9 Badan Pengelola Keuangan Haji (BPKH). Haedar mengapresiasi perjalanan BPKH dalam membangun tata kelola keuangan haji yang amanah, transparan, profesional, dan akuntabel. Apresiasi tersebut disampaikan Haedar Dalam sambutannya pada Pembukaan Rapat Kerja dan Tasyakuran Milad ke-9 BPKH yang berlangsung […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:02:10+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-apresiasi-perjalanan-9-tahun-bpkh-dorong-penguatan-tata-kelola-keuangan-haji"
+    },
+    {
+      "id": "7e0c1489b158eb04",
+      "title": "What is Unifil and why is it leaving Lebanon?",
+      "description": "What is Unifil and why is it leaving Lebanon? Submitted by Wassim Mroueh on Mon, 12/14/2026 - 15:06 The UN peacekeeping force, tasked with acting as a channel of communication between Lebanon and Israel, ends its mission on 31 December 2026 Unifil staff inspect a vehicle at the scene where a powerful bomb struck a UN peacekeeping patrol in Tyre in December 2011, wounding five French soldiers and a civilian (AFP) On Talks between Israel and Lebanon about Israeli forces withdrawing from the country’s south and disarmament of Hezbollah have stalled. A US -brokered Trilateral Framework Agreement , which the two countries signed in June, links Israel’s withdrawal from the south to Hezbollah’s disarmament. Lebanon and Israel disagree over how to verify that Hezbollah does not resume activity in areas to be evacuated by the Israeli army. For its part, Hezbollah refuses to discuss disarmament before Israel’s complete withdrawal from Lebanon. And the trilateral agreement sets no deadline for Israel’s pull-out. Speaking to AP in November , Lebanon’s Prime Minister Nawaf Salam said “formal negotiations were put on hold” due to Israeli elections and uncertainty regarding the next Israeli government’s make-up. Meanwhile Lebanon’s southern occupied zone is depopulated and its villages have been deliberately demolished by Israeli troops. But the region faces an additional challenge. The UN Mandate for the United Nations Interim Force in Lebanon (Unifil), which has maintained a peacekeeping presence in south Lebanon since the late 1970s, expires on 31 December - and there are no final plans for anything to replace it. Middle East Eye looks at how Unifil emerged, what it does and why it’s being axed. What does Unifil do? For almost five decades, Unifil has served as a channel of communication between Israel and Lebanon, which are still in a state of war. The UN force has helped the struggling Lebanese army establish its authority in the south, as well as offering humanitarian aid an",
+      "originalTitle": "What is Unifil and why is it leaving Lebanon?",
+      "originalDescription": "What is Unifil and why is it leaving Lebanon? Submitted by Wassim Mroueh on Mon, 12/14/2026 - 15:06 The UN peacekeeping force, tasked with acting as a channel of communication between Lebanon and Israel, ends its mission on 31 December 2026 Unifil staff inspect a vehicle at the scene where a powerful bomb struck a UN peacekeeping patrol in Tyre in December 2011, wounding five French soldiers and a civilian (AFP) On Talks between Israel and Lebanon about Israeli forces withdrawing from the country’s south and disarmament of Hezbollah have stalled. A US -brokered Trilateral Framework Agreement , which the two countries signed in June, links Israel’s withdrawal from the south to Hezbollah’s disarmament. Lebanon and Israel disagree over how to verify that Hezbollah does not resume activity in areas to be evacuated by the Israeli army. For its part, Hezbollah refuses to discuss disarmament before Israel’s complete withdrawal from Lebanon. And the trilateral agreement sets no deadline for Israel’s pull-out. Speaking to AP in November , Lebanon’s Prime Minister Nawaf Salam said “formal negotiations were put on hold” due to Israeli elections and uncertainty regarding the next Israeli government’s make-up. Meanwhile Lebanon’s southern occupied zone is depopulated and its villages have been deliberately demolished by Israeli troops. But the region faces an additional challenge. The UN Mandate for the United Nations Interim Force in Lebanon (Unifil), which has maintained a peacekeeping presence in south Lebanon since the late 1970s, expires on 31 December - and there are no final plans for anything to replace it. Middle East Eye looks at how Unifil emerged, what it does and why it’s being axed. What does Unifil do? For almost five decades, Unifil has served as a channel of communication between Israel and Lebanon, which are still in a state of war. The UN force has helped the struggling Lebanese army establish its authority in the south, as well as offering humanitarian aid an",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/lebanon-tyre-unifil-bomb-vehicle-december-2011-afp.jpg.jpg?itok=tsdar4Gq",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T14:00:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/explainers/lebanon-unifil-israel-mission-end"
+    },
+    {
+      "id": "657b969f8e1b19f5",
+      "title": "Haedar Nashir: Haji's Financial Management must be highlighted Spiritual and Amanah Value · Global Voices",
+      "description": "MuhammadisahOR.ID, JACARTA - Chairman of the Central Chief (PP) Mutamadiyah, Haedar Nashir, emphasis that the financial management of the pilgrimage is not enough to do with professional and rational approach, but it also has to be enacted by spiritual value, trust, and moral responsibility to the people. Haedar was delivered on Monday (14 / 12) in the Peace Opening Work Meeting and Enforcement of the Ninth Maintainer [...]",
+      "originalTitle": "Haedar Nashir: Pengelolaan Keuangan Haji Harus Dilandasi Nilai Spiritual dan Amanah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menekankan bahwa pengelolaan keuangan haji tidak cukup dilakukan dengan pendekatan profesional dan rasional, tetapi juga harus dilandasi nilai spiritual, amanah, serta tanggung jawab moral kepada umat. Hal tersebut disampaikan Haedar pada Senin (14/12) dalam Sambutan Pembukaan Rapat Kerja dan Tasyakuran Milad ke-9 Badan Pengelola […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:00:22+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-pengelolaan-keuangan-haji-harus-dilandasi-nilai-spiritual-dan-amanah"
+    },
+    {
+      "id": "775419fbb431405a",
+      "title": "Kupbah Friday: Three Ways To Pick Up the Moon of Rajab · Global Voices",
+      "description": "Rajab is one of the four glorious months. Believers are advised to multiply worship and act righteously.",
+      "originalTitle": "Khutbah Jumat: Tiga Cara Meraih Keutamaan Bulan Rajab",
+      "originalDescription": "Rajab merupakan salah satu dari empat bulan mulia. Umat Islam dianjurkan memperbanyak ibadah dan amal saleh untuk meraih keutamaannya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-2026-12-16t192135584_1797424413.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-tiga-cara-meraih-keutamaan-bulan-rajab-b7GQK"
+    },
+    {
+      "id": "98e898fe22457031",
+      "title": "The National Sharia Bank, the ANTARA gangbanger, strengthening the penniless banking.",
+      "description": "_ Main Director of Alex BSN...",
+      "originalTitle": "Bank Syariah Nasional gandeng ANTARA, perkuat perbankan syariah",
+      "originalDescription": "ANTARA - Bank Syariah Nasional (BSN) menjalin kerja sama perbankan syariah dengan LKBN ANTARA. Direktur Utama BSN Alex ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-16-203159_1.jpg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:51:18+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5924591/bank-syariah-nasional-gandeng-antara-perkuat-perbankan-syariah"
+    },
+    {
+      "id": "659f3eb7f42023e5",
+      "title": "Justice Minister: Justice Institute Strategy covering 27 Program and 6 Pilar · Global Voices",
+      "description": "The Minister of Justice Walid Al-sama announced the strategy of Saudi justice agencies consists of six major pillars and 27 programs to improve the justice system.",
+      "originalTitle": "Menteri Kehakiman: Strategi Lembaga Peradilan Meliputi 27 Program dan 6 Pilar",
+      "originalDescription": "Menteri Kehakiman Walid Al-Samaani mengumumkan strategi lembaga peradilan Arab Saudi terdiri atas 6 pilar utama dan 27 program untuk meningkatkan sistem peradilan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797428282232-GBmy15sY.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:49:27+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/s2bdyz96u"
+    },
+    {
+      "id": "c7188a07982672a7",
+      "title": "BSN is ready to go for growth in 2027 even though it's still sharp at BI-Rate dynamics.",
+      "description": "The National Sharia Bank (BSN) PT (BSN Bank) declared ready to accelerate growth in 2027 after passing phase...",
+      "originalTitle": "BSN siap kejar \"growth\" pada 2027 meski tetap cermati dinamika BI-Rate",
+      "originalDescription": "PT Bank Syariah Nasional (Bank BSN) menyatakan siap mengakselerasi pertumbuhan pada 2027 setelah melewati fase ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/WhatsApp-Image-2026-12-16-at-19.41.38.jpeg",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:47:56+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924609/bsn-siap-kejar-growth-pada-2027-meski-tetap-cermati-dinamika-bi-rate"
+    },
+    {
+      "id": "66579056280b7785",
+      "title": "Saudi Stock Index Closed",
+      "description": "Saudi Stock Exchange main index ended down to 9,750 points, with 244 weakened stock points and only 24 shares grew.",
+      "originalTitle": "Indeks Saham Saudi Ditutup Turun 156 Poin, 244 Emiten Melemah",
+      "originalDescription": "Indeks utama Bursa Saham Arab Saudi berakhir turun ke 9.750 poin, dengan 244 saham melemah dan hanya 24 saham yang menguat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797427858757-gOqjJ14l.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:31:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/mqcxjz4is"
+    },
+    {
+      "id": "fe34c5a0f58609eb",
+      "title": "Rajab became Momentum Planting Amal Saleh as a preparation for Ramadan",
+      "description": "The Rajab moon can become a momentum for Muslims to begin preparing to welcome Ramadan with a generous endowment. When Ramadan came, it was said: \"O my Lord! It was necessary for the Muslims to prepare for a greater service. The message was delivered by the Vice Chairman [...]",
+      "originalTitle": "Rajab Menjadi Momentum Menanam Amal Saleh sebagai Persiapan Menuju Ramadan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Bulan Rajab dapat menjadi momentum bagi umat Islam untuk mulai mempersiapkan diri menyambut Ramadan dengan memperbanyak amal saleh. Rajab diibaratkan sebagai waktu menanam kebaikan yang hasilnya diharapkan dapat dipanen ketika Ramadan tiba. Persiapan tersebut perlu dilakukan sejak dini agar umat Islam memiliki kebiasaan ibadah yang lebih kuat. Pesan tersebut disampaikan Wakil Ketua […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:25:27+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/rajab-menjadi-momentum-menanam-amal-saleh-sebagai-persiapan-menuju-ramadan"
+    },
+    {
+      "id": "1ecdde2d7ec0c875",
+      "title": "Governor:",
+      "description": "The House of People's Representatives of the People's Republic (DPRD) East Java passed the Regional Rule about inducing Ecosystem Development...",
+      "originalTitle": "Gubernur: Perda Halal dorong UMKM Jatim naik kelas",
+      "originalDescription": "Dewan Perwakilan Rakyat Daerah (DPRD) Jawa Timur mengesahkan Peraturan Daerah tentang Fasilitasi Pengembangan Ekosistem ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/1783778.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:22:22+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924573/gubernur-perda-halal-dorong-umkm-jatim-naik-kelas"
+    },
+    {
+      "id": "9700f93c448df2a0",
+      "title": "Muslims are reminded that Selective Spreading Hadis and Information on Social Media",
+      "description": "YOGYAKARTA - Slowly sharing information through social media needs to be balanced with critical and careful attitudes. It is likely to cause a misunderstanding if it is disseminated. Muslims need to check the truth of information before sharing it to others. The message was sent by the vice president of the Mukmadiyah County Special Area [...]",
+      "originalTitle": "Umat Islam Diingatkan Selektif Menyebarkan Hadis dan Informasi di Media Sosial",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Kemudahan berbagi informasi melalui media sosial perlu diimbangi dengan sikap kritis dan kehati-hatian. Informasi keagamaan yang belum jelas sumbernya, terutama hadis tentang keutamaan ibadah tertentu, berpotensi menimbulkan kesalahpahaman apabila langsung disebarluaskan. Umat Islam perlu memeriksa kebenaran informasi sebelum membagikannya kepada orang lain. Pesan tersebut disampaikan Wakil Ketua Pimpinan Wilayah Muhammadiyah Daerah Istimewa […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:21:57+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/umat-islam-diingatkan-selektif-menyebarkan-hadis-dan-informasi-di-media-sosial"
+    },
+    {
+      "id": "82c22721fd9657db",
+      "title": "Central Java Provator: people's school proposal in Salatham and Demak · Global Voices",
+      "description": "Jakarta (ANTARA) - Central Java Province Government's proposing land belonging to the local government in Salatria City and...",
+      "originalTitle": "Pemprov Jawa Tengah Usulkan Lahan Sekolah Rakyat di Salatiga dan Demak",
+      "originalDescription": "Jakarta (ANTARA) – Pemerintah Provinsi Jawa Tengah mengusulkan lahan milik pemerintah daerah di Kota Salatiga dan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/WhatsApp-Image-2026-12-16-at-20.10.40.jpeg",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:21:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924570/pemprov-jawa-tengah-usulkan-lahan-sekolah-rakyat-di-salatiga-dan-demak"
+    },
+    {
+      "id": "5f70eeb6fc7de96b",
+      "title": "Entering the month of Rajab, here are three forms of tyranny that Muslims should avoid.",
+      "description": "The moon of Rajab becomes a momentum for the Muslims to establish piety and avoid all wrongdoing. The message was sent to the members of the House of Tarjih and Tajdid, Head of the Mulamadiyah Center, Qaem Aulasshahied, on Friday at the Islamic Mosque of Ahmad Dahlan University, Friday (11 / 12). In his honor, Qaem warned that Rajab was one of the four [...]",
+      "originalTitle": "Memasuki Bulan Rajab, Berikut Tiga Bentuk Kezaliman yang Harus Dihindari Umat Islam",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Bulan Rajab menjadi momentum bagi umat Islam untuk memperkuat ketakwaan dan menjauhi segala bentuk kezaliman. Pesan tersebut disampaikan Anggota Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Qaem Aulassyahied, dalam khutbah Jumat di Masjid Islamic Center Universitas Ahmad Dahlan (UAD), Jumat (11/12). Mengawali khutbahnya, Qaem mengingatkan bahwa Rajab merupakan salah satu dari empat […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:20:19+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/memasuki-bulan-rajab-berikut-tiga-bentuk-kezaliman-yang-harus-dihindari-umat-islam"
+    },
+    {
+      "id": "a5e39298dc352860",
+      "title": "Irwan Akib Decrease Five Strategic Role Chief Madrassa for Uploading Education · Global Voices",
+      "description": "The Southern MuhammadisahOR.ID Special Education agenda - opened the Madrasshar Head Education agenda (Preferably) The Southern Mustakawi Region) the Grand Hall of Teacher and Culture (BBGTK) In the forum for \"Enhancing the Mutu to embody the Global Inspected Madrassa Mudramadiyah,\" Irwan Akib continues, leadership [...]",
+      "originalTitle": "Irwan Akib Uraikan Lima Peran Strategis Kepala Madrasah untuk Wujudkan Pendidikan Unggul",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, MAKASSAR – Membuka agenda Pendidikan Khusus Kepala Madrasah (Diksuskamad) Region Sulawesi Selatan bertempat di Balai Besar Guru dan Tenaga Kependidikan (BBGTK) Sulawesi Selatan, Makassar, Ahad, (13/12), Ketua Pimpinan Pusat Muhammadiyah Irwan Akib menguraikan lima peran strategis kepala madrasah. Dalam forum bertemakan “Menguatkan Mutu untuk Mewujudkan Madrasah Muhammadiyah Unggul Berwawasan Global”, Irwan Akib melanjutkan, kepemimpinan […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Islamic Education",
+      "tags": [
+        "Islamic Education"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:18:39+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/irwan-akib-uraikan-lima-peran-strategis-kepala-madrasah-untuk-wujudkan-pendidikan-unggul"
+    },
+    {
+      "id": "cb6231e701d9053f",
+      "title": "\"Salvation is an Unforgettable Religion\"",
+      "description": "Muhahave Effendy, says that prayer is a duty of Muslims, This is from the Prefect of Mudahiyah. According to Muhajeen, Prayer has a special place compared to the company of Islam [...]",
+      "originalTitle": "Muhadjir Effendy: Salat Merupakan Tiang Agama yang Tidak Boleh Ditinggalkan",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, menegaskan bahwa salat merupakan kewajiban utama seorang muslim yang tidak boleh ditinggalkan dalam kondisi apa pun. Hal tersebut disampaikan Muhadjir dalam Kultum Ba’da Zuhur di Masjid At-Tanwir, Pimpinan Pusat Muhammadiyah, Menteng, Jakarta Pusat, Senin (14/12). Menurut Muhadjir, salat memiliki kedudukan istimewa dibandingkan rukun Islam lainnya […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:15:31+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhadjir-effendy-salat-merupakan-tiang-agama-yang-tidak-boleh-ditinggalkan"
+    },
+    {
+      "id": "57b4cbd0effee775",
+      "title": "Bulog Cirebon make sure the rice supply is secure until 2027.",
+      "description": "Bulog Perum of the Cirebon Branch Office, West Java, ensuring that the food supply remains safe until Ramadan Evasion 2027...",
+      "originalTitle": "Bulog Cirebon pastikan pasokan beras aman hingga Lebaran 2027",
+      "originalDescription": "Perum Bulog Kantor Cabang Cirebon, Jawa Barat, memastikan pasokan pangan tetap terjaga hingga Ramadhan dan Lebaran 2027 ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/1001717732.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:14:39+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924543/bulog-cirebon-pastikan-pasokan-beras-aman-hingga-lebaran-2027"
+    },
+    {
+      "id": "79e0d9d1baff09cc",
+      "title": "Run a medical exam at Mummadiyah Hospital, Gus Kikin.",
+      "description": "The important message about the unity and brotherhood of Muslims was delivered by the great Chairman of Nahdlatul Ulama (PournU), Abdul Judge Batidz, or the familiar one called Gus Kikin, after he went through Medical Check-Up (MCU) at the Islamic Hospital of Jakarta (RSIJ) White (Monday (14 / 12). The hospital is one of those health care charities under the shade [...]",
+      "originalTitle": "Jalani Pemeriksaan Kesehatan di RS Muhammadiyah, Gus Kikin Pesankan Persatuan Umat",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Pesan penting tentang persatuan dan persaudaraan umat Islam disampaikan Ketua Umum Pengurus Besar Nahdlatul Ulama (PBNU), Abdul Hakim Mahfudz atau yang akrab disapa Gus Kikin, seusai menjalani Medical Check-Up (MCU) di Rumah Sakit Islam Jakarta (RSIJ) Cempaka Putih, Senin (14/12). Rumah sakit tersebut merupakan salah satu amal usaha kesehatan di bawah naungan […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:13:04+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/jalani-pemeriksaan-kesehatan-di-rs-muhammadiyah-gus-kikin-pesankan-persatuan-umat"
+    },
+    {
+      "id": "74b838fe0f1a14a7",
+      "title": "= = sync, corrected by elderman = = @ elder _ man",
+      "description": "- Vice Minister of Elementary Education, Dawn Riza Ul Haq, urging education to reach children who lost their chance to go to school, especially because of economic, social and geographical constraints. The command was delivered by the Wamen Dawn at the reception of Milad to -114 Mukmadiyah in the Nanjuk District, which was assembled by the inscription of the Revitalization Program [...]",
+      "originalTitle": "Wamen Fajar Ajak Muhammadiyah Jemput Kembali 2,6 Juta Anak Tidak Sekolah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, NGANJUK – Wakil Menteri Pendidikan Dasar dan Menengah (Wamendikdasmen), Fajar Riza Ul Haq, mengajak Muhammadiyah memperluas kiprah dakwah pendidikan dengan menjangkau anak-anak yang kehilangan kesempatan bersekolah, terutama karena kendala ekonomi, sosial, dan geografis. Ajakan tersebut disampaikan Wamen Fajar dalam resepsi Milad ke-114 Muhammadiyah di Kabupaten Nganjuk, yang dirangkaikan dengan penyerahan prasasti Program Revitalisasi Satuan […]",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://muhammadiyah.or.id/wp-content/uploads/2025/12/Logo-Muhammadiyah.png",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T13:10:35+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/wamen-fajar-ajak-muhammadiyah-jemput-kembali-26-juta-anak-tidak-sekolah"
+    },
     {
       "id": "200c85ef78424f0b",
       "title": "There is a reason theological and National History behind the 114 Mulamadiyah Milad Theme",
@@ -286,6 +786,31 @@
       "region": "",
       "publishedAt": "2026-12-16T13:08:08+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/ada-alasan-teologis-dan-sejarah-kebangsaan-di-balik-tema-milad-ke-114-muhammadiyah"
+    },
+    {
+      "id": "65c63d87c79a9175",
+      "title": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
+      "description": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "originalTitle": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
+      "originalDescription": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20160226__512325520__v2__MidRes__EditorShowcaseHealthNutrition-1797421602.jpg?resize=1200%2C675",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T13:06:20+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us"
     },
     {
       "id": "5af80eb6092ae1e0",
@@ -12290,536 +12815,6 @@
       "region": "",
       "publishedAt": "2026-12-14T06:23:31+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8797314/pilot-heli-yang-jatuh-di-ciwidey-sempat-minta-doa-keluarga-sebelum-terbang"
-    },
-    {
-      "id": "96a754d592d60ed4",
-      "title": "KPK Highlights the Importance of Oversight and Transparency in the Management of Hajj Funds",
-      "description": "JAKARTA -- The Corruption Eradication Commission (KPK) stated that, based on the findings of the anti-corruption agency’s study, the establishment of the Hajj Financial Management Agency (BPKH) is highly relevant in strengthening the governance of hajj financial management. In its presentation,...",
-      "originalTitle": "KPK Soroti Pentingnya Pengawasan dan Transparansi dalam Pengelolaan Dana Haji",
-      "originalDescription": "JAKARTA -- Komisi Pemberantasan Korupsi (KPK) menyatakan, berdasarkan hasil kajian lembaga antirasuah tersebut, kehadiran Badan Pengelola Keuangan Haji (BPKH) memiliki relevansi penting dalam memperkuat tata kelola pengelolaan keuangan haji. Dalam pemaparannya,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/041600400-1740135312-830-556.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T05:46:55+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq0te7366/kpk-soroti-pentingnya-pengawasan-dan-transparansi-dalam-pengelolaan-dana-haji"
-    },
-    {
-      "id": "d5bf3c95c75b4286",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "originalTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "originalDescription": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T05:33:36+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "15f8ecab512d1059",
-      "title": "BSN Bank distributes rice ATMs to four mosques in Tegal City",
-      "description": "Bank Syariah Nasional (Bank BSN) handed over a rice automated teller machine (ATM) facility to the Regional Board of ...",
-      "originalTitle": "Bank BSN salurkan ATM beras untuk empat masjid di Kota Tegal",
-      "originalDescription": "Bank Syariah Nasional (Bank BSN) menyerahkan fasilitas anjungan tunai mandiri (ATM) beras kepada Pengurus Daerah ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/bsn-beras.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Mosques and Civilization"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T05:32:27+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919343/bank-bsn-salurkan-atm-beras-untuk-empat-masjid-di-kota-tegal"
-    },
-    {
-      "id": "12c1a5f9c788bab3",
-      "title": "How anti-Muslim hatred was made respectable in the US",
-      "description": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
-      "originalTitle": "How anti-Muslim hatred was made respectable in the US",
-      "originalDescription": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cb531e2398-1797043505.jpg?resize=1920%2C1440",
-      "category": "Muslim World",
-      "tags": [
-        "Muslim World",
-        "Islamophobia and Discrimination"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T05:32:24+00:00",
-      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us"
-    },
-    {
-      "id": "670638da3d96612b",
-      "title": "Death tolls rises after earthquake hits northwest China",
-      "description": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
-      "originalTitle": "Death tolls rises after earthquake hits northwest China",
-      "originalDescription": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797225446.jpg?resize=1918%2C1080&quality=80",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T05:17:33+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china"
-    },
-    {
-      "id": "e2a656e05107f745",
-      "title": "The bodies of six soldiers who died in a helicopter crash were released from Dustira Hospital.",
-      "description": "ANTARA - The bodies of six soldiers from the Army Aviation Center (Puspenerbad), victims of a Bell 412 helicopter crash in ...",
-      "originalTitle": "Enam jenazah prajurit korban helikopter jatuh dilepas dari RS Dustira",
-      "originalDescription": "ANTARA - Enam jenazah prajurit Pusat Penerbangan Angkatan Darat (Puspenerbad) korban kecelakaan helikopter Bell 412 di ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/AYM_ENAM-JENAZAH-PRAJURIT-KORBAN-HELIKOPTER-JATUH-DILEPAS-DARI-RS-DUSTIRA.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T05:16:12+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5919291/enam-jenazah-prajurit-korban-helikopter-jatuh-dilepas-dari-rs-dustira"
-    },
-    {
-      "id": "36f0de9e642febcf",
-      "title": "Monday's Weather: Thunderstorms and Strong Winds in Several Regions",
-      "description": "The National Meteorological Center forecasts light to moderate thunderstorms and strong winds in several regions of Saudi Arabia today, accompanied by the potential for fog.",
-      "originalTitle": "Cuaca Senin: Hujan Petir dan Angin Kencang di Sejumlah Wilayah",
-      "originalDescription": "Pusat Meteorologi Nasional memperkirakan hujan petir ringan hingga sedang dan angin kencang di beberapa wilayah Arab Saudi hari ini, disertai potensi kabut.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797224508944-Kw6n4SWW.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T05:14:30+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/8p6mvkupd"
-    },
-    {
-      "id": "58fa633b5e34edf9",
-      "title": "Novita's Struggle, a Victim of Nomadic KKB in the Forest, Until Evacuated to Tiom Police Station",
-      "description": "Novita Aim (14) managed to escape after being kidnapped and taken hostage by the KKB (Free Papua Movement) in Mimika Regency, Central Papua. Novita successfully fled and was evacuated to the police station.",
-      "originalTitle": "Perjuangan Novita Korban KKB Nomaden di Hutan hingga Dievakuasi ke Polsek Tiom",
-      "originalDescription": "Novita Aim (14) berhasil kabur usai diculik dan disandera KKB di Kabupaten Mimika, Papua Tengah. Novita berhasil kabur dan dievakuasi ke kantor polisi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/12/remaja-novita-aim-15-berhasil-melarikan-diri-setelah-4-bulan-disandera-kkb-1797056411751_169.png?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T05:05:51+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797177/perjuangan-novita-korban-kkb-nomaden-di-hutan-hingga-dievakuasi-ke-polsek-tiom"
-    },
-    {
-      "id": "8ccced9e4fca5f2e",
-      "title": "Why Are Humans Called the Best of Allah’s Creations?",
-      "description": "Humans have many limitations compared to other creatures. So, why does Allah refer to humans as the best of creations?",
-      "originalTitle": "Mengapa Manusia Disebut sebagai Sebaik-baik Ciptaan Allah?",
-      "originalDescription": "Manusia memiliki banyak keterbatasan dibandingkan makhluk lainnya. Lantas, mengapa Allah menyebut manusia sebagai sebaik-baik ciptaan?",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-05t095612407_1797187955.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T05:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/tafsir/mengapa-manusia-disebut-sebagai-sebaik-baik-ciptaan-allah-NHBIA"
-    },
-    {
-      "id": "76d7e37edb15b527",
-      "title": "Today, Week 15 of the Professional First Division League Begins",
-      "description": "Week 15 of the Saudi Professional First Division League kicked off today with two derbies and a clash between the top teams that remain unbeaten this season.",
-      "originalTitle": "Hari Ini, Pekan ke-15 Liga Divisi Satu Profesional Dimulai",
-      "originalDescription": "Pekan ke-15 Liga Divisi Satu Profesional Arab Saudi dimulai hari ini dengan dua laga derbi dan duel tim papan atas yang belum terkalahkan musim ini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797198790083-In_qMyyz.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T04:53:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/hn6jlelia"
-    },
-    {
-      "id": "c84272d207ace7d5",
-      "title": "Jeddah Authorities Intensify Urban Improvement Efforts",
-      "description": "Jeddah authorities have intensified crackdowns in the Airport Municipality area to curb illegal vending, strengthen regulatory compliance, and improve urban planning.",
-      "originalTitle": "Otoritas Jeddah Intensifkan Upaya Perbaikan Tata Kota",
-      "originalDescription": "Otoritas Jeddah meningkatkan razia di wilayah Baladiyah Bandara untuk menertibkan penjualan liar, memperkuat kepatuhan aturan, dan memperbaiki tata kota.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797198862312-1kXEvNsu.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T04:24:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/w5a7kjc7d"
-    },
-    {
-      "id": "dc985ab4cfa3bd60",
-      "title": "Riyadh Municipality Reaches 10 Million Safe Work Hours in Operations and Maintenance",
-      "description": "The Riyadh Municipality uses artificial intelligence and robots for operations and maintenance, improving efficiency and workplace safety in the field.",
-      "originalTitle": "Pemkot Riyadh Capai 10 Juta Jam Kerja Aman di Operasi dan Pemeliharaan",
-      "originalDescription": "Pemerintah Kota Riyadh menggunakan kecerdasan buatan dan robot untuk operasi dan pemeliharaan, meningkatkan efisiensi serta keselamatan kerja di lapangan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797197595085-1qOkOc19.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T04:24:00+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/hs7745v7o"
-    },
-    {
-      "id": "b6f8b8ba411ee47f",
-      "title": "The World Islamic League condemns Israel's attacks and calls for the protection of Gaza's residents.",
-      "description": "The Muslim World League (MWL) condemned the airstrikes carried out by the Israeli occupation forces in the Gaza Strip, which killed ...",
-      "originalTitle": "Liga Dunia Islam kutuk serangan Israel, desak perlindungan warga Gaza",
-      "originalDescription": "Liga Dunia Islam (MWL) mengutuk serangan udara yang dilakukan pasukan pendudukan Israel di Jalur Gaza dan menewaskan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/03/AA-20261202-43240410-43240383-WINTER_WEATHER_WORSENS_LIVING_CONDITIONS_FOR_DISPLACED_PALESTINIANS_IN_GAZA.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T04:05:53+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919219/liga-dunia-islam-kutuk-serangan-israel-desak-perlindungan-warga-gaza"
-    },
-    {
-      "id": "1a6c7f757e2c4ffd",
-      "title": "The discipline of DKI Jakarta legislators serves as a benchmark for performance and public service.",
-      "description": "Discipline in performing parliamentary duties is one of the key indicators for measuring the performance of members ...",
-      "originalTitle": "Disiplin legislator DKI jadi tolok ukur kinerja dan pelayanan publik",
-      "originalDescription": "Kedisiplinan dalam menjalankan tugas kedewanan menjadi salah satu indikator penting untuk mengukur kinerja anggota ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/InShot_20261214_104042739.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T04:02:21+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919215/disiplin-legislator-dki-jadi-tolok-ukur-kinerja-dan-pelayanan-publik"
-    },
-    {
-      "id": "4949157818da8728",
-      "title": "One Indonesian citizen dies in the explosion at an explosives factory in Serbia.",
-      "description": "The death toll from the explosion at an ammunition factory in Baric, near the Serbian capital, Belgrade, has risen to 14. One of the victims is an Indonesian citizen.",
-      "originalTitle": "1 WNI Jadi Korban Tewas Ledakan Pabrik Bahan Peledak di Serbia",
-      "originalDescription": "Jumlah korban tewas akibat ledakan di sebuah pabrik amunisi di Baric, dekat ibu kota Serbia, Beograd, menjadi 14 orang. Salah satu korban tewas adalah WNI.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/potret-dampak-ledakan-di-fasilitas-industri-pertahanan-serbia-1797141951013_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik",
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:58:51+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797051/1-wni-jadi-korban-tewas-ledakan-pabrik-bahan-peledak-di-serbia"
-    },
-    {
-      "id": "75aef7cc81e0caf1",
-      "title": "Report: The death toll from the earthquake in Gansu, China, has risen to 37.",
-      "description": "The number of deaths from the earthquake in Gansu Province, in northwestern China, has risen to 37, according to reports ...",
-      "originalTitle": "Laporan: Jumlah korban jiwa akibat gempa di Gansu, China, menjadi 37",
-      "originalDescription": "Korban meninggal akibat gempa bumi di Provinsi Gansu, China barat laut, bertambah menjadi 37 orang, menurut laporan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/ilustrasi-gempa.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:53:06+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919199/laporan-jumlah-korban-jiwa-akibat-gempa-di-gansu-china-menjadi-37"
-    },
-    {
-      "id": "861948bd77a6f7b7",
-      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-      "description": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-      "originalTitle": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-      "originalDescription": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797220298.jpg?resize=1920%2C1080&quality=80",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T03:52:09+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia"
-    },
-    {
-      "id": "430786ef77052f39",
-      "title": "The Authority Managing the Two Holy Mosques Enhances Digital Services for Pilgrims",
-      "description": "The Authority for the Management of the Grand Mosque (Masjidil Haram) and the Prophet’s Mosque (Masjid Nabawi) has strengthened digital communication channels for pilgrims through the WhatsApp service and Chat Haramain.",
-      "originalTitle": "Otoritas Pengelola Dua Masjid Suci Tingkatkan Layanan Digital untuk Jemaah",
-      "originalDescription": "Otoritas Pengelola Masjidil Haram dan Masjid Nabawi memperkuat saluran komunikasi digital bagi jemaah melalui layanan WhatsApp dan Chat Haramain.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797197793648-CdYUb2xr.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Mosques and Civilization"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:48:29+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xra92roo2"
-    },
-    {
-      "id": "62d173951cf57b3a",
-      "title": "The History of Benteng China: Origins and Cultural Acculturation in Tangerang",
-      "description": "Tangerang, Banten, is known as one of the regions with a long history of cultural intermingling between the Chinese and the local community ...",
-      "originalTitle": "Sejarah Cina Benteng: Asal-usul dan akulturasi budaya di Tangerang",
-      "originalDescription": "Tangerang, Banten, dikenal sebagai salah satu wilayah dengan sejarah panjang percampuran budaya Tionghoa dan masyarakat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/06/19/perayaan-peh-cun-di-tangerang-2808277.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini",
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:40:14+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919175/sejarah-cina-benteng-asal-usul-dan-akulturasi-budaya-di-tangerang"
-    },
-    {
-      "id": "41421c5df1c60597",
-      "title": "Car Hits Busway Separator in West Jakarta, Then Collides with Motorcyclist",
-      "description": "A minibus accident that struck a motorcycle on Daan Mogot Street, West Jakarta, caused the motorcyclist to be injured. The victim was treated at RS Hermina.",
-      "originalTitle": "Mobil Tabrak Separator Busway di Jakbar lalu Seruduk Pemotor",
-      "originalDescription": "Kecelakaan minibus menabrak sepeda motor di Jalan Daan Mogot, Jakarta Barat, menyebabkan pengendara motor luka-luka. Korban dirawat di RS Hermina.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/11/ilustrasi-kecelakaan_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:27:23+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796998/mobil-tabrak-separator-busway-di-jakbar-lalu-seruduk-pemotor"
-    },
-    {
-      "id": "1464f1266eecc8ae",
-      "title": "The bodies of six victims of the Indonesian Army helicopter crash are still undergoing identification at Dustira Hospital.",
-      "description": "Police officers are near the coffins of the victims of the Indonesian Army helicopter crash at the Dustira Hospital Funeral Home, ...",
-      "originalTitle": "Enam jenazah korban kecelakaan helikopter TNI AD masih didentifikasi di RS Dustira",
-      "originalDescription": "Petugas kepolisian berada di dekat peti jenazah korban kecelakaan helikopter TNI AD di Rumah Duka Rumah Sakit Dustira, ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/Korban-Kecelakaan-Helikopter-TNI-AD-di-RS-Dustira-131226-DAN-05.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T03:25:22+00:00",
-      "originalUrl": "https://www.antaranews.com/foto/5919159/enam-jenazah-korban-kecelakaan-helikopter-tni-ad-masih-didentifikasi-di-rs-dustira"
     }
   ]
 }
