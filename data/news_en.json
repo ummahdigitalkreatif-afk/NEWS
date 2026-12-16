@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T00:28:49.955968+00:00",
+  "lastUpdated": "2026-12-16T02:10:58.818321+00:00",
   "total": 500,
-  "newArticles": 222,
+  "newArticles": 238,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 3,
-      "filtered": 22,
-      "filteredFootball": 2,
+      "accepted": 4,
+      "filtered": 21,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 27,
+      "raw": 30,
       "accepted": 2,
-      "filtered": 25,
+      "filtered": 28,
       "filteredFootball": 0,
-      "translated": 27,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 6,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 14,
+      "filtered": 86,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
+      "accepted": 26,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
+      "accepted": 22,
+      "filtered": 28,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x75837e2539b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 6,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 320,
+    "translatedArticles": 321,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8158
+    "cacheEntries": 8200
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "162dd1013e145855",
+      "title": "I broke $1.8 billion of nine countries including RI",
+      "description": "Islamic Development Bank (ISDB) approved a total of 1.8 billion US dollars (about Rp33.1 trillion) for...",
+      "originalTitle": "IsDB kucurkan dana 1,8 miliar dolar AS untuk 9 negara termasuk RI",
+      "originalDescription": "Bank Pembangunan Islam (IsDB) menyetujui pendanaan sebesar total 1,8 miliar dolar AS (sekitar Rp33,1 triliun) untuk ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/ISDB.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T02:05:23+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923130/isdb-kucurkan-dana-18-miliar-dolar-as-untuk-9-negara-termasuk-ri"
+    },
+    {
+      "id": "65388e0827b21df8",
+      "title": "Daughter of Reema Binti Bandar: Saudi Paranormal at the G20 Summit Extended Role in Global Economics and Energy Security · Global Voices",
+      "description": "Saudi Ambassador for the U.S., Princess Reema Bindi Bandar, confirmed Saudi participation at the G20 Summit highlighting the importance of global economy and energy security.",
+      "originalTitle": "Putri Reema binti Bandar: Partisipasi Arab Saudi di KTT G20 Tegaskan Peran dalam Ekonomi Global dan Keamanan Energi",
+      "originalDescription": "Duta Besar Arab Saudi untuk AS, Putri Reema binti Bandar, menegaskan partisipasi Saudi di KTT G20 menyoroti peran pentingnya dalam ekonomi global dan keamanan energi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797371461945-459u30oU.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T01:21:52+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/6tvmwxf3t"
+    },
+    {
+      "id": "36bea8118b0a3d7c",
+      "title": "The ESDM Ministry takes the highest-quality public service opinion of Ombudsman RI.",
+      "description": "Jakarta - the Ministry of Energy and Mineral Resources (ESSM) became one of the 12 ministers who...",
+      "originalTitle": "Kementerian ESDM Raih Opini Kualitas Tertinggi Pelayanan Publik dari Ombudsman RI",
+      "originalDescription": "Jakarta (ANTARA) - Kementerian Energi dan Sumber Daya Mineral (ESDM) menjadi salah satu dari 12 kementerian yang ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/rilis-kement-esdm.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T01:09:55+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923091/kementerian-esdm-raih-opini-kualitas-tertinggi-pelayanan-publik-dari-ombudsman-ri"
+    },
+    {
+      "id": "d7f025b39438e38b",
+      "title": "Toyota will present the new GR flagship in 2027",
+      "description": "The PT Toyota- Astra Motor will strengthen the casual philosophy of racing as one of the corporate strategies in 2027,",
+      "originalTitle": "Toyota bakal hadirkan flagship GR baru di 2027",
+      "originalDescription": "PT Toyota-Astra Motor (TAM) akan memperkuat filosofi casual racing sebagai salah satu strategi perusahaan pada 2027, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/WhatsApp-Image-2026-12-16-at-00.14.15.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T01:01:40+00:00",
+      "originalUrl": "https://otomotif.antaranews.com/berita/5923085/toyota-bakal-hadirkan-flagship-gr-baru-di-2027"
+    },
+    {
+      "id": "1cb84a4fbaa1fd02",
+      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+      "description": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+      "originalTitle": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+      "originalDescription": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=1200%2C675",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T00:55:37+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court"
+    },
+    {
+      "id": "09a024542e658e6f",
+      "title": "Mukani will report to Prabowo's plan Al-Azhar Provided for RI Student House",
+      "description": "MPR Chairman RI Ahmad Mukani reported the plans for Indonesian student dormitory in Al-Azhar, Egypt, to President Prabowo. Land prepared Al-Azhar.",
+      "originalTitle": "Muzani Akan Lapor Prabowo Rencana Al-Azhar Sediakan Lahan Asrama Mahasiswa RI",
+      "originalDescription": "Ketua MPR RI Ahmad Muzani laporkan rencana pembangunan asrama mahasiswa Indonesia di Al-Azhar, Mesir, kepada Presiden Prabowo. Lahan disiapkan Al-Azhar.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/08/ahmad-muzani-bicara-relevansi-qanun-asasi-memperkuat-persatuan-bangsa-1786200590451_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T00:36:34+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800032/muzani-akan-lapor-prabowo-rencana-al-azhar-sediakan-lahan-asrama-mahasiswa-ri"
+    },
     {
       "id": "2a2f01491f67b955",
       "title": "Six Fears That Every Believer Should Have",
@@ -313,6 +463,56 @@
       "originalUrl": "https://khazanah.republika.co.id/berita/tq437x430/kuota-sertifikasi-halal-gratis-2027-turun-drastis-dari-satu-juta-jadi-380-ribu"
     },
     {
+      "id": "adb4139fee1f2775",
+      "title": "How is Sudan’s war testing regional alliances?",
+      "description": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+      "originalTitle": "How is Sudan’s war testing regional alliances?",
+      "originalDescription": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/1000289121-1794657366.jpg?resize=1920%2C1080&quality=80",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T00:11:02+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+    },
+    {
+      "id": "189ec964e0278891",
+      "title": "Burglary Action in Serpong: Stab a Family of Trap · Global Voices",
+      "description": "A thief stabbed three family members in Serpong while being caught stealing. The suspect was arrested after injuring the victim and is currently detained in the police department.",
+      "originalTitle": "Aksi Nekat Maling di Serpong: Tusuk Sekeluarga Usai Kepergok",
+      "originalDescription": "Seorang pencuri menusuk tiga anggota keluarga di Serpong saat kepergok mencuri. Pelaku ditangkap setelah melukai korban dan kini ditahan di Polsek.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/seorang-pria-berinisial-es-34-ditangkap-unit-reskrim-polsek-serpong-es-diduga-mencuri-hingga-melukai-sejumlah-korban-menggunak-1797315375744_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T00:06:39+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800004/aksi-nekat-maling-di-serpong-tusuk-sekeluarga-usai-kepergok"
+    },
+    {
       "id": "819346553d1b3fd3",
       "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
       "description": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
@@ -336,6 +536,31 @@
       "region": "",
       "publishedAt": "2026-12-15T23:22:31+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence"
+    },
+    {
+      "id": "3443da8b25849ef9",
+      "title": "Santri and alumni KHAAS Likely Hope NU Over Younger",
+      "description": "Santri and KHAS alumni potentials expect NU to involve younger generations and strengthen the understanding of digitization of organizations.",
+      "originalTitle": "Santri dan Alumni KHAS Kempek Berharap NU Lebih Rangkul Generasi Muda",
+      "originalDescription": "Santri dan alumni KHAS Kempek berharap NU lebih melibatkan generasi muda serta memperkuat pemahaman digitalisasi organisasi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/santri-menyiapkan-minuma-untuk-rakernas-2026-cirebon_1797380835.webp",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-15T23:00:32+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/santri-dan-alumni-khas-kempek-berharap-nu-lebih-rangkul-generasi-muda-z5dch"
     },
     {
       "id": "5aab1cd48eabc0b9",
@@ -12600,232 +12825,6 @@
       "region": "",
       "publishedAt": "2026-12-13T14:15:37+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/01db5d2ar"
-    },
-    {
-      "id": "4a8a02ed8f5d006c",
-      "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
-      "description": "Within hours of Friday's shooting, attacker's video was seen millions of times on Elon Musk's X platform.",
-      "originalTitle": "How X amplified Milwaukee mosque shooter’s video, manifesto",
-      "originalDescription": "Within hours of Friday's shooting, attacker's video was seen millions of times on Elon Musk's X platform.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ce18b732d-1797054859.jpg?resize=1920%2C1440",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T14:10:35+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto"
-    },
-    {
-      "id": "18dd357a48717920",
-      "title": "On the Instruction of the Minister of Home Affairs, 1,649 Saudi Civil Defense Personnel Promoted",
-      "description": "A total of 1,649 Saudi Civil Defense personnel received promotions by the directive of the Minister of Interior, Prince Abdulaziz bin Saud bin Naif.",
-      "originalTitle": "Atas Arahan Menteri Dalam Negeri, 1.649 Anggota Pertahanan Sipil Arab Saudi Naik Pangkat",
-      "originalDescription": "Sebanyak 1.649 anggota Pertahanan Sipil Arab Saudi mendapat kenaikan pangkat atas arahan Menteri Dalam Negeri, Pangeran Abdulaziz bin Saud bin Naif.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797169298113-4JaVUUGk.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:10:27+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/f1zxtzthj"
-    },
-    {
-      "id": "7e9619e0f2404f77",
-      "title": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift",
-      "description": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift Submitted by MEE staff on Sun, 12/13/2026 - 09:25 Middle East Eye had earlier reported that Emmanuel Macron overruled foreign minister to change France’s position French President Emmanuel Macron reviews troops during an operational briefing on efforts to combat drug trafficking in Fort-de-France, Martinique, 11 December 2026 (Ludovic Marin/AFP) Off French President Emmanuel Macron has held a private meeting with the United Arab Emirates ’ candidate for United Nations secretary-general, Lana Nusseibeh, in a move that has exposed divisions within the French government over her controversial bid for the top diplomatic post. The meeting took place at the Elysee Palace in Paris late last week and was not on Macron’s public schedule, according to an investigation by French newspaper Le Monde. The French presidency did not confirm Nusseibeh's visit until after the paper had published the French version of its report, but did not deny it either. The disclosure comes after France dropped its opposition to Nusseibeh during a United Nations Security Council straw poll on 30 November, switching to “no opinion” after previously voting against her candidacy. Middle East Eye reported on 5 December that Macron overruled the foreign ministry's opposition to the change in position. The Le Monde report adds detail to the internal disagreement, saying the French mission to the UN was caught by surprise by the Elysee’s instruction for the November vote. The Le Monde report said French diplomats were concerned that Macron’s approach risked undermining France’s credibility with other countries, especially Latin American states, at a time when the next UN secretary-general is expected to come from the region under an informal principle of geographical rotation. Exclusive: Macron overruled French foreign ministry to drop objection to Lana Nusseibeh Read More » The French foreign ministry has also",
-      "originalTitle": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift",
-      "originalDescription": "Macron secretly met UAE’s Lana Nusseibeh as France’s support for UN bid sparks diplomatic rift Submitted by MEE staff on Sun, 12/13/2026 - 09:25 Middle East Eye had earlier reported that Emmanuel Macron overruled foreign minister to change France’s position French President Emmanuel Macron reviews troops during an operational briefing on efforts to combat drug trafficking in Fort-de-France, Martinique, 11 December 2026 (Ludovic Marin/AFP) Off French President Emmanuel Macron has held a private meeting with the United Arab Emirates ’ candidate for United Nations secretary-general, Lana Nusseibeh, in a move that has exposed divisions within the French government over her controversial bid for the top diplomatic post. The meeting took place at the Elysee Palace in Paris late last week and was not on Macron’s public schedule, according to an investigation by French newspaper Le Monde. The French presidency did not confirm Nusseibeh's visit until after the paper had published the French version of its report, but did not deny it either. The disclosure comes after France dropped its opposition to Nusseibeh during a United Nations Security Council straw poll on 30 November, switching to “no opinion” after previously voting against her candidacy. Middle East Eye reported on 5 December that Macron overruled the foreign ministry's opposition to the change in position. The Le Monde report adds detail to the internal disagreement, saying the French mission to the UN was caught by surprise by the Elysee’s instruction for the November vote. The Le Monde report said French diplomats were concerned that Macron’s approach risked undermining France’s credibility with other countries, especially Latin American states, at a time when the next UN secretary-general is expected to come from the region under an informal principle of geographical rotation. Exclusive: Macron overruled French foreign ministry to drop objection to Lana Nusseibeh Read More » The French foreign ministry has also",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/French%20President%20Emmanuel%20Macron%20reviews%20troops%20during%20an%20operational%20briefing%20on%20efforts%20to%20combat%20drug%20trafficking%20in%20Fort-de-France%2C%20Martinique%2C%2011%20December%202026%20%28Ludovic%20Marin%20AFP%29.jpg.jpg?itok=dLFTNwuT",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T14:08:42+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/macron-secretly-met-uaes-lana-nusseibeh-frances-support-un-bid-sparks-diplomatic-rift"
-    },
-    {
-      "id": "2674b0301a39f99d",
-      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-      "description": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-      "originalTitle": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-      "originalDescription": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e78563e8f-1797158998.jpg?resize=1920%2C1440",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T13:54:56+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
-    },
-    {
-      "id": "8946b32de300fdf5",
-      "title": "Huawei Unveils Eight New Products at Global Launch Event, Delivering a More Innovative Smart Experience",
-      "description": "Huawei introduced eight new products at its global launch event in Istanbul, Türkiye, on December 10. ...",
-      "originalTitle": "Huawei Perkenalkan Delapan Produk Baru di Ajang Peluncuran Global, Hadirkan Pengalaman Cerdas yang Lebih Inovatif",
-      "originalDescription": "Huawei memperkenalkan delapan produk baru dalam acara peluncuran global di Istanbul, Turkiye, pada 10 Desember lalu. ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/Huawei-Widen-the-Wow-1.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T13:38:34+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918587/huawei-perkenalkan-delapan-produk-baru-di-ajang-peluncuran-global-hadirkan-pengalaman-cerdas-yang-lebih-inovatif"
-    },
-    {
-      "id": "cbe561d148349695",
-      "title": "Arab Parliament Speaker Calls for World Parliamentary Support for Palestine",
-      "description": "Arab Parliament Speaker Saad bin Sulayb Al-Otaibi emphasized the importance of rallying support in international parliamentary forums to defend Palestine.",
-      "originalTitle": "Ketua Parlemen Arab Serukan Dukungan Parlemen Dunia untuk Palestina",
-      "originalDescription": "Ketua Parlemen Arab, Saad bin Sulayb Al-Otaibi, menekankan pentingnya menggalang dukungan di forum parlemen internasional demi membela Palestina.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797167411743-9yjfk8Ru.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T13:35:41+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/n22bizq5m"
-    },
-    {
-      "id": "c7f84fd8c2ae7edf",
-      "title": "DVI team identifies helicopter crash victims at Dustira Hospital in Cimahi",
-      "description": "The Disaster Victim Identification (DVI) team of the West Java Regional Police conducted identification of the victims of the helicopter accident ...",
-      "originalTitle": "Tim DVI identifikasi korban helikopter jatuh di RS Dustira Cimahi",
-      "originalDescription": "Tim Disaster Victim Identification (DVI) Polda Jawa Barat melakukan identifikasi terhadap korban kecelakaan helikopter ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/666313.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T13:27:26+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918579/tim-dvi-identifikasi-korban-helikopter-jatuh-di-rs-dustira-cimahi"
-    },
-    {
-      "id": "846534ede38841cd",
-      "title": "Victims of the Ciwidey Helicopter Crash Identified by the Polri DVI Team at Dustira Hospital",
-      "description": "The morgue at Dustira Hospital was busy following the crash of a TNI helicopter in Ciwidey. The victim identification process by the DVI unit of the West Java Regional Police is still ongoing.",
-      "originalTitle": "Korban Heli Jatuh di Ciwidey Diidentifikasi Tim DVI Polri di RS Dustira",
-      "originalDescription": "Suasana kamar jenazah RS Dustira sibuk setelah jatuhnya helikopter TNI di Ciwidey. Proses identifikasi korban oleh DVI Polda Jabar masih berlangsung.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/suasana-kamar-jenazah-rs-dustira-1797167220703_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T13:09:58+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796533/korban-heli-jatuh-di-ciwidey-diidentifikasi-tim-dvi-polri-di-rs-dustira"
-    },
-    {
-      "id": "67cfb040d681a74c",
-      "title": "Explanation by the Zakat and Customs Authorities Regarding Personal Import Regulations",
-      "description": "The Saudi Arabia Zakat and Customs Authority clarified the rules for importing personal goods from abroad, emphasizing that the quantity must be for personal use and not for commercial purposes.",
-      "originalTitle": "Penjelasan Otoritas Zakat dan Bea Cukai soal Aturan Impor Pribadi",
-      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menjelaskan aturan impor barang pribadi dari luar negeri, menegaskan bahwa jumlahnya harus bersifat pribadi, bukan untuk tujuan komersial.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797164754336-mzIZMm1n.jpg",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:38+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/ceeg7ytro"
     }
   ]
 }
