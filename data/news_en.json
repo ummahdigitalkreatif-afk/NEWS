@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T15:05:03.799482+00:00",
+  "lastUpdated": "2026-12-16T15:56:39.631414+00:00",
   "total": 500,
-  "newArticles": 239,
+  "newArticles": 234,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
+      "raw": 30,
       "accepted": 1,
-      "filtered": 28,
+      "filtered": 29,
       "filteredFootball": 1,
-      "translated": 29,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 2,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 2,
+      "accepted": 24,
+      "filtered": 26,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -143,8 +143,8 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 50,
-      "filtered": 0,
+      "accepted": 49,
+      "filtered": 1,
       "filteredFootball": 0,
       "translated": 50,
       "translationPartial": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 10,
       "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x789663b5f770>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,92 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 341,
+    "translatedArticles": 337,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8695
+    "cacheEntries": 8745
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a9d1bfd408cbdb64",
+      "title": "The United Nations warns the risk of Gaza reservoirs and lack of equipment",
+      "description": "The OCHA partners reported on Monday (14 / 12) that the water surface at Abu Rashed Rain Shelter Pool in...",
+      "originalTitle": "PBB peringatkan risiko luapan waduk Gaza dan minimnya perlengkapan",
+      "originalDescription": "Mitra-mitra OCHA melaporkan pada Senin (14/12) bahwa permukaan air di Kolam Penampungan Air Hujan Abu Rashed di ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/CjkinzN000011_20261216_CBMFN0A001.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T15:36:04+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924753/pbb-peringatkan-risiko-luapan-waduk-gaza-dan-minimnya-perlengkapan"
+    },
+    {
+      "id": "2f5d1e5952d56ba6",
+      "title": "Qiblatain Mosque Now Welcomes 20,000 Worshippers After Major Expansion",
+      "description": "The Islamic Information Qiblatain Mosque Now Welcomes 20,000 Worshippers After Major Expansion Qiblatain Mosque in Madinah now accommodates over 20,000 worshippers following major expansion, with upgraded courtyards, shaded areas, cooling fans and visitor facilities. Qiblatain Mosque Now Welcomes 20,000 Worshippers After Major Expansion Mohammad bin Abdullah .",
+      "originalTitle": "Qiblatain Mosque Now Welcomes 20,000 Worshippers After Major Expansion",
+      "originalDescription": "The Islamic Information Qiblatain Mosque Now Welcomes 20,000 Worshippers After Major Expansion Qiblatain Mosque in Madinah now accommodates over 20,000 worshippers following major expansion, with upgraded courtyards, shaded areas, cooling fans and visitor facilities. Qiblatain Mosque Now Welcomes 20,000 Worshippers After Major Expansion Mohammad bin Abdullah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/masjid-qiblatain-after-expansion-women-area-night.webp",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization",
+        "Saudi Arabia"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T15:30:10+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/qiblatain-mosque-now-welcomes-20000-worshippers-after-major-expansion"
+    },
+    {
+      "id": "039d9aeae6e85df0",
+      "title": "Israeli military ‘inadvertently’ strikes UN facility in southern Syria",
+      "description": "Israeli military ‘inadvertently’ strikes UN facility in southern Syria The Israeli military said on Wednesday that it had \"inadvertently\" struck a United Nations facility in southern Syria with artillery fire. Israeli media reported casualties from the attack, which the military said was part of an operation in the \"security zone\" of southern Syria. It said it would conduct an investigation into the strike.",
+      "originalTitle": "Israeli military ‘inadvertently’ strikes UN facility in southern Syria",
+      "originalDescription": "Israeli military ‘inadvertently’ strikes UN facility in southern Syria The Israeli military said on Wednesday that it had \"inadvertently\" struck a United Nations facility in southern Syria with artillery fire. Israeli media reported casualties from the attack, which the military said was part of an operation in the \"security zone\" of southern Syria. It said it would conduct an investigation into the strike.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T15:07:03+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-inadvertently-strikes-un-facility-southern-syria"
+    },
     {
       "id": "55976f03ba316588",
       "title": "The Ministry confirms Palestinian diplomacy is in the middle of a BOP and ISF break.",
@@ -313,6 +389,31 @@
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/erdogan-we-will-see-whether-new-israeli-government-abandons-regime"
     },
     {
+      "id": "79e4d019601623f1",
+      "title": "Saudi Arabia strongly condemns terrorist attacks in Pakistan’s Sindh and Balochistan",
+      "description": "RIYADH — The Ministry of Foreign Affairs expressed Saudi Arabia’s strong condemnation and denunciation of the terrorist attack that took place in Balochistan Province and the bombing that targeted the vicinity of the Akri Police Station in Sindh Province, in Pakistan, which resulted in deaths and injuries. Saudi Arabia affirmed its rejection of all forms of violence and terrorism and the targeting of civilians and innocent people, and reiterated its firm stance against such criminal acts, which contravene humanitarian values and principles. The Kingdom extended its sincere condolences and sympathy to the families of the victims and to the government and people of Pakistan, wishing the injured a speedy recovery.",
+      "originalTitle": "Saudi Arabia strongly condemns terrorist attacks in Pakistan’s Sindh and Balochistan",
+      "originalDescription": "RIYADH — The Ministry of Foreign Affairs expressed Saudi Arabia’s strong condemnation and denunciation of the terrorist attack that took place in Balochistan Province and the bombing that targeted the vicinity of the Akri Police Station in Sindh Province, in Pakistan, which resulted in deaths and injuries. Saudi Arabia affirmed its rejection of all forms of violence and terrorism and the targeting of civilians and innocent people, and reiterated its firm stance against such criminal acts, which contravene humanitarian values and principles. The Kingdom extended its sincere condolences and sympathy to the families of the victims and to the government and people of Pakistan, wishing the injured a speedy recovery.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810718.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:55:09+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667016/saudi-arabia/saudi-arabia-strongly-condemns-terrorist-attacks-in-pakistans-sindh-and-balochistan"
+    },
+    {
       "id": "f485060a689bd748",
       "title": "SAR Test Contract with the Spanish CAF for the Awaiting of 10 New Passengers Train",
       "description": "The Saudi Railroad Company signed a contract with the Spanish CAF to buy 10 new passenger trains to strengthen the service on the northern network.",
@@ -336,6 +437,31 @@
       "region": "",
       "publishedAt": "2026-12-16T14:49:23+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k4xwv9shf"
+    },
+    {
+      "id": "49f5a037ee8d21a2",
+      "title": "Menag: Nataru in Papua So Momentum Strengthen Conflict The Rioting Riot Results",
+      "description": "Menag Nasaruddin Umar hopes that Nataru's celebration will be the moment of knitting harmony in Papua at once to remind the danger of conflict hoaks.",
+      "originalTitle": "Menag: Nataru di Papua Jadi Momentum Pererat Kerukunan Usai Kerusuhan Dipicu Hoaks",
+      "originalDescription": "Menag Nasaruddin Umar berharap perayaan Nataru menjadi momentum merajut kerukunan di Papua sekaligus mengingatkan bahaya hoaks pemicu konflik.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002822949_1797432317.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:45:09+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/menag-nataru-di-papua-jadi-momentum-pererat-kerukunan-usai-kerusuhan-dipicu-hoaks-9jqqM"
     },
     {
       "id": "6b8b6427e8977192",
@@ -461,6 +587,31 @@
       "region": "",
       "publishedAt": "2026-12-16T14:22:49+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u18f9o2qh"
+    },
+    {
+      "id": "0647d587d8c5c798",
+      "title": "Arabian Oryx: From the brink of extinction to success of conservation drive",
+      "description": "TAIF — Recognizable by its white coat and long, slender horns, the Arabian oryx stands as a symbol of Saudi natural heritage and wildlife. After the animal disappeared from the wild, conservation efforts led by the National Center for Wildlife brought it back to its native habitat, including the Imam Saud bin Abdulaziz Royal Reserve. A tour of the reserve captures images of the oryx in its environment, reflecting decades of work to restore Saudi Arabia's natural legacy, the Saudi Press Agency reported. **media[2810653]** Driven to extinction in the wild by overhunting in the early 1970s, the species was revived through captive breeding programs at the King Khalid Wildlife Research Center in Thumamah and the Prince Saud Al-Faisal Wildlife Research Center in Taif, leading to a landmark 1990 release into the reserve to establish self-sustaining populations. **media[2810654]** Beyond its ecological significance, the oryx holds a prominent place in Arab culture. Poets have long celebrated its wide, clear eyes, and \"eyes of the oryx\" became a familiar image of beauty. The oryx's recovery from near extinction unites its cultural legacy with a powerful example of successful conservation, making it a symbol of wildlife recovery.",
+      "originalTitle": "Arabian Oryx: From the brink of extinction to success of conservation drive",
+      "originalDescription": "TAIF — Recognizable by its white coat and long, slender horns, the Arabian oryx stands as a symbol of Saudi natural heritage and wildlife. After the animal disappeared from the wild, conservation efforts led by the National Center for Wildlife brought it back to its native habitat, including the Imam Saud bin Abdulaziz Royal Reserve. A tour of the reserve captures images of the oryx in its environment, reflecting decades of work to restore Saudi Arabia's natural legacy, the Saudi Press Agency reported. **media[2810653]** Driven to extinction in the wild by overhunting in the early 1970s, the species was revived through captive breeding programs at the King Khalid Wildlife Research Center in Thumamah and the Prince Saud Al-Faisal Wildlife Research Center in Taif, leading to a landmark 1990 release into the reserve to establish self-sustaining populations. **media[2810654]** Beyond its ecological significance, the oryx holds a prominent place in Arab culture. Poets have long celebrated its wide, clear eyes, and \"eyes of the oryx\" became a familiar image of beauty. The oryx's recovery from near extinction unites its cultural legacy with a powerful example of successful conservation, making it a symbol of wildlife recovery.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810655.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T14:18:53+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667012/saudi-arabia/arabian-oryx-from-the-brink-of-extinction-to-success-of-conservation-drive"
     },
     {
       "id": "34588583a1503eba",
@@ -12663,156 +12814,6 @@
       "region": "",
       "publishedAt": "2026-12-14T09:31:13+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/rggsh7hop"
-    },
-    {
-      "id": "307709175b0b090a",
-      "title": "The Food Security Authority has set the eighth phase of wheat imports at 795,000 tons.",
-      "description": "The Saudi Food Security Authority has set the eighth stage of wheat imports for 2026 at 795 thousand tons from various countries.",
-      "originalTitle": "Otoritas Ketahanan Pangan tetapkan impor gandum tahap kedelapan sebanyak 795 ribu ton",
-      "originalDescription": "Otoritas Ketahanan Pangan Arab Saudi menetapkan impor gandum tahap kedelapan untuk 2026 sebanyak 795 ribu ton dari berbagai negara.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1797239453633-pasOf7qt.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T09:11:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i82rmwlh1"
-    },
-    {
-      "id": "ae6ac537cd31ba97",
-      "title": "Love for Islam and the Courage of Mutual Protection in the Story of Dawud Alston",
-      "description": "JAKARTA -- Love for religion sometimes is not only evident when reciting holy verses, the length of worship, or how long someone stays in a mosque. The faith of a Muslim woman is also evident through concern...",
-      "originalTitle": "Kecintaan pada Islam dan Keberanian Saling Melindungi dalam Kisah Dawud Alston",
-      "originalDescription": "JAKARTA -- Kecintaan kepada agama terkadang tak hanya terlihat saat melantunkan ayat suci, panjangnya ibadah, atau lamanya seseorang berada di dalam masjid. Keimanan seorang muslimin juga tampak melalui kepedulian...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261213165902-943.png",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T09:08:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq12je430/kecintaan-pada-islam-dan-keberanian-saling-melindungi-dalam-kisah-dawud-alston"
-    },
-    {
-      "id": "e3db86697e9d54d6",
-      "title": "Two Pakistani Citizens Arrested in Riyadh for Distributing 4 Kg of Methamphetamine",
-      "description": "The Directorate General of Narcotics of Saudi Arabia has arrested two Pakistani citizens in Riyadh on suspicion of distributing 4 kilograms of methamphetamine, and the case has been referred to the prosecutor's office.",
-      "originalTitle": "Dua Warga Pakistan Ditangkap di Riyadh karena Edarkan 4 Kg Sabu",
-      "originalDescription": "Direktorat Jenderal Narkotika Arab Saudi menangkap dua warga Pakistan di Riyadh atas dugaan mengedarkan 4 kilogram sabu, dan kasusnya telah dilimpahkan ke kejaksaan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797237519769-m1g6ai1f.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T09:07:33+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/osvoflfjh"
-    },
-    {
-      "id": "9750137dce35c85b",
-      "title": "Teaching Children’s Faith Is Important to Instill Early",
-      "description": "LKKNU DKI Jakarta held a year‑end reflection, KH Samsul Ma'arif emphasized the parents' responsibility to safeguard their children's aqidah from an early age.",
-      "originalTitle": "Pendidikan Akidah Anak Penting Ditanamkan Sejak Dini",
-      "originalDescription": "LKKNU DKI Jakarta menggelar refleksi akhir tahun, KH Samsul Ma'arif menekankan tanggung jawab orang tua menjaga aqidah anak sejak dini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/42231_1797223505.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T09:00:54+00:00",
-      "originalUrl": "https://www.nu.or.id/jakarta/pendidikan-akidah-anak-penting-ditanamkan-sejak-dini-XLW0k"
-    },
-    {
-      "id": "49fd6bbb612dae5f",
-      "title": "The Trap of Online Lending and the Islamic Perspective on Riba",
-      "description": "JAKARTA -- Illegal online loan (pinjol) traps remain a serious issue among the public. The convenience of obtaining loans through mobile phones often turns into a burden when borrowers have to confront interest...",
-      "originalTitle": "Jeratan Pinjol dan Pandangan Islam tentang Riba",
-      "originalDescription": "JAKARTA -- Jeratan pinjaman online (pinjol) ilegal masih menjadi persoalan serius di tengah masyarakat. Kemudahan memperoleh pinjaman melalui telepon seluler kerap berubah menjadi beban ketika peminjam harus menghadapi bunga...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/utang_240218135532-294.png",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T09:00:15+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq12cf430/jeratan-pinjol-dan-pandangan-islam-tentang-riba"
-    },
-    {
-      "id": "5acaacb7ebb68bf8",
-      "title": "Saudi Arabia Achieves More Than 100% Self-sufficiency in Food Products by 2025",
-      "description": "The Central Bureau of Statistics announces that Saudi Arabia will achieve a high level of date and dairy products consumption in 2025, accompanied by a significant decrease in food waste.",
-      "originalTitle": "Arab Saudi Capai Swasembada Lebih dari 100% pada Produk Pangan di 2025",
-      "originalDescription": "Badan Pusat Statistik umumkan Arab Saudi capai swasembada tinggi untuk kurma dan produk susu pada 2025, disertai penurunan signifikan limbah pangan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797237732766-EhRXeN5T.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T08:42:28+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/4q16fvb1e"
     }
   ]
 }
