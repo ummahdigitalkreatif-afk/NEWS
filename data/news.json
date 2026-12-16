@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T18:59:36.024056+00:00",
+  "lastUpdated": "2026-12-16T19:52:54.820110+00:00",
   "total": 500,
   "newArticles": 238,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 26,
+      "raw": 27,
       "accepted": 2,
-      "filtered": 24,
+      "filtered": 25,
       "filteredFootball": 1,
-      "translated": 26,
+      "translated": 27,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
+      "accepted": 13,
+      "filtered": 7,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 20,
-      "filtered": 30,
-      "filteredFootball": 8,
+      "accepted": 19,
+      "filtered": 31,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "filtered": 10,
+      "filteredFootball": 1,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7c0f1f3bc830>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,91 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 176,
+    "translatedArticles": 178,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8857
+    "cacheEntries": 8876
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "0cea9c84acfb5d9b",
+      "title": "Saudi Arabia isu, kemudian mengangkat waspada untuk provinsi perbatasan Yaman",
+      "description": "isu Arab Saudi, kemudian mengangkat peringatan untuk provinsi Yaman Arab Saudi perbatasan mengeluarkan peringatan \"potensi bahaya\" di provinsi Jazan dekat perbatasan dengan Yaman pada hari Rabu. Tak lama setelah itu, pertahanan sipil mengangkat peringatan, menulis dalam pernyataan pada X bahwa bahaya telah berlalu. Di sini, di sini, di sini, di sini, di sini, di sini, di sini, di sini, di sini, di sini. Ini adalah tahun 998. Peringatan: bahaya telah berlalu di Provinsi Jazan. Untuk keselamatanmu, lanjutkan perintah # Civil Defense dan hindari berkumpul dan syuting. Dalam keadaan darurat, panggilan (998).",
+      "originalTitle": "Saudi Arabia issues, then lifts alert for province bordering Yemen",
+      "originalDescription": "Saudi Arabia issues, then lifts alert for province bordering Yemen Saudi Arabia's civil defence issued an alert warning of \"potential danger\" in the Jazan province near the border with Yemen on Wednesday. Shortly after, the civil defence lifted the alert, writing in a statement on X that the danger had passed. تنبيه زال الخطر عن منطقة جازان، لسلامتك الاستمرار في اتباع تعليمات #الدفاع_المدني وتجنب التجمهر والتصوير نهائيًا. في حالة الطوارئ اتصل بالرقم (998). Alert: The danger has passed in Jazan Province. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (998). — الدفاع المدني السعودي (@SaudiDCD) December 16, 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T19:38:31+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-issues-lifts-alert-province-bordering-yemen"
+    },
+    {
+      "id": "02eefd0d56f2633f",
+      "title": "Keluarga Wan Ahmad Faris fail saman terhadap Yayasan Islam Kelantan",
+      "description": "KOTA BHARU: Keluarga Allahyarham Wan Ahmad Faris Wan Abdul Rahman, pelajar yang ditemukan meninggal dunia di sebuah sekolah maahad tahfiz di Kok Lanas pada Disember 2013, memfailkan saman terhadap Yayasan Islam Kelantan (YIK) dan pihak berkaitan di Mahkamah Tinggi Kota Bharu, hari ini.",
+      "originalTitle": "Keluarga Wan Ahmad Faris fail saman terhadap Yayasan Islam Kelantan",
+      "originalDescription": "KOTA BHARU: Keluarga Allahyarham Wan Ahmad Faris Wan Abdul Rahman, pelajar yang ditemukan meninggal dunia di sebuah sekolah maahad tahfiz di Kok Lanas pada Disember 2013, memfailkan saman terhadap Yayasan Islam Kelantan (YIK) dan pihak berkaitan di Mahkamah Tinggi Kota Bharu, hari ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH16SAMANFARIS-O_BHfield_image_listing_featured_v2.var_1797419239.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-16T19:07:20+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1763497/keluarga-wan-ahmad-faris-fail-saman-terhadap-yayasan-islam-kelantan"
+    },
+    {
+      "id": "e57ad91e7f98333f",
+      "title": "Empat orang mati dari Israel menyerang fasilitas PBB di Suriah",
+      "description": "Empat orang tewas dari Israel menyerang fasilitas PBB di Suriah jumlah korban tewas dari serangan Israel di situs PBB di Suriah Selatan telah meningkat menjadi empat, Al Jazeera dilaporkan pada hari Rabu. Beberapa penjaga perdamaian lainnya terluka dalam serangan itu dan telah dipindahkan ke rumah sakit lapangan yang terletak di pos PBB di Nabaa al- Fawwar di pedesaan Quneitra. Seorang anggota PBB terluka dibawa ke rumah sakit Ziv di Safed, Israel Utara, pada 16 Desember 2026 (Jala Marey / AFP)",
+      "originalTitle": "Four dead from Israeli strike on UN facility in Syria",
+      "originalDescription": "Four dead from Israeli strike on UN facility in Syria The death toll from the Israeli attack on the UN site in southern Syria has risen to four, Al Jazeera reported on Wednesday. Several other peacekeepers were wounded in the attack and have been transported to a field hospital located at a UN post in Nabaa al-Fawwar in the Quneitra countryside. An injured UN personnel is taken to the Ziv hospital in Safed, north Israel, on 16 December 2026 (Jalaa Marey/AFP)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/AFP__20261216__E2PP4V4__v1__HighRes__IsraelSyriaConflictUnNepal.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T19:01:25+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/four-dead-israeli-strike-un-facility-syria"
+    },
     {
       "id": "4e512266daa2d8df",
       "title": "Al-Taawoun Jamu Al-Faisaly Jumat, Berebut Keluar dari Dasar Klasemen Liga Pro Saudi",
@@ -286,6 +361,31 @@
       "region": "",
       "publishedAt": "2026-12-16T18:55:23+00:00",
       "originalUrl": "https://indonesian.ajel.sa/olahraga/4uriv6joc"
+    },
+    {
+      "id": "adf68bbfe055060f",
+      "title": "Bayi kembar siam meninggal dunia akibat keterlambatan evakuasi di Gaza karena pembatasan yang diterapkan Israel",
+      "description": "Kembar siam Palestina meninggal di Gaza setelah pembatasan Israel menunda pemindahan mereka ke luar negeri untuk operasi pemisahan.",
+      "originalTitle": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+      "originalDescription": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797447189.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T18:53:17+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226"
     },
     {
       "id": "7f61de57fd54162d",
@@ -12721,107 +12821,6 @@
       "region": "",
       "publishedAt": "2026-12-14T11:43:37+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service"
-    },
-    {
-      "id": "2247d9f3b9621416",
-      "title": "Pangeran Abdulaziz bin Saud Luncurkan Sistem Operasi Baru di Pasukan Keamanan Fasilitas Riyadh",
-      "description": "Menteri Dalam Negeri Pangeran Abdulaziz bin Saud meninjau kinerja Pasukan Keamanan Fasilitas di Riyadh dan meluncurkan sistem operasi baru untuk meningkatkan efisiensi keamanan.",
-      "originalTitle": "Pangeran Abdulaziz bin Saud Luncurkan Sistem Operasi Baru di Pasukan Keamanan Fasilitas Riyadh",
-      "originalDescription": "Menteri Dalam Negeri Pangeran Abdulaziz bin Saud meninjau kinerja Pasukan Keamanan Fasilitas di Riyadh dan meluncurkan sistem operasi baru untuk meningkatkan efisiensi keamanan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797247344240-FmUzxJzv.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T11:42:09+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/nbjr9qe3o"
-    },
-    {
-      "id": "76876a05b9f2c3ed",
-      "title": "Hukuman Mati Dilaksanakan terhadap Pelaku Pembunuhan di Jeddah",
-      "description": "Kementerian Dalam Negeri Arab Saudi mengeksekusi hukuman mati terhadap Rihab Majrashi di Jeddah setelah terbukti membunuh seorang warga negara Saudi.",
-      "originalTitle": "Hukuman Mati Dilaksanakan terhadap Pelaku Pembunuhan di Jeddah",
-      "originalDescription": "Kementerian Dalam Negeri Arab Saudi mengeksekusi hukuman mati terhadap Rihab Majrashi di Jeddah setelah terbukti membunuh seorang warga negara Saudi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797247352720-hdggNXGy.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T11:26:14+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/e256neyo2"
-    },
-    {
-      "id": "edfac959eb14d21f",
-      "title": "Burnham dapat mengambil tindakan nyata terhadap genosida Gaza. Ia memilih untuk tidak melakukannya.",
-      "description": "Burnham bisa mengambil tindakan nyata terhadap pembantaian Gaza. Dia memilih untuk tidak diturunkan oleh Hamza Yusuf pada Tue, 12 / 08 / 2026 - 21: 06 Perdana menteri Inggris mengikuti jejak para pendahulunya yang memungkinkan pembantaian Israel selama bertahun-tahun oleh Perdana Menteri Inggris Andy Burnham berbicara di dalam 10 Downing Street di pusat London, pada 7 Desember 2026 (Justin Tallis / AFP) Off Sebagai tahun menarik untuk menutup, itu adalah waktu yang pas untuk menilai di mana perdana menteri Inggris berdiri. Ketika Andy Burnham diganti Keir Starmer sebagai pemimpin pada bulan Juli, ia mewarisi daftar yang diekstrak masalah yang dijamin perhatian mendesak. Tidak lebih dari genosida di Gaza, yang berturut-turut pemerintah Inggris didukung dan dipersenjatai, sementara gagal menahan Israel untuk memperhitungkan. Itu adalah kegagalan proporsi epik bahwa Burnham telah mengakui. Setelah 7 Oktober 2023 Hamas menyerang, \"tanggapan kami terhadap apa yang terjadi di Gaza meninggalkan banyak pertanyaan tentang moral kami\", dia mengakui dalam pidato Bangket Walikota pada bulan November. \"Sekarang adalah waktu yang tepat untuk berangkat pendekatan baru kami\", katanya. Tapi ini diketahui strategi baru semakin menyerupai pola akrab yang telah lama didefinisikan perdana menteri Inggris pendekatan ke Israel: sebuah reshuffle di personil, bukan kebijakan. Bukti berbicara untuk dirinya sendiri. Minggu-minggu ini muncul beberapa kesempatan bagi pemerintah untuk mengkonfirmasi komitmennya untuk komprehensif reset - tetapi mereka disia-siakan. Yang pertama adalah tengara International Court of Justice (ICJ) putusan pada 19 November, yang menemukan Myanmar bersalah atas genosida terhadap rakyat Rohingya. Ini menandai pertama kalinya negara telah ditemukan bersalah genosida, dan harus mengatur alarm dering untuk negara lain dituduh kejahatan, seperti Israel. Tapi juga berdampak serius bagi mereka yang memiliki tanggung jawab untuk mencegah genosida. Obligasi untuk bertindak p",
-      "originalTitle": "Burnham could take real action against Gaza genocide. He chooses not to",
-      "originalDescription": "Burnham could take real action against Gaza genocide. He chooses not to Submitted by Hamza Yusuf on Tue, 12/08/2026 - 21:06 The UK prime minister is following in the footsteps of his predecessors who enabled Israel's years-long slaughter of Palestinians British Prime Minister Andy Burnham speaks inside 10 Downing Street in central London, on 7 December 2026 (Justin Tallis/AFP) Off As the year draws to a close, it’s a fitting time to assess where the UK prime minister stands. When Andy Burnham replaced Keir Starmer as leader in July, he inherited a protracted list of problems that warranted urgent attention. None more so than the genocide in Gaza , which successive British governments unconditionally supported and armed, while failing to adequately hold Israel to account. It was a failure of epic proportions that Burnham has acknowledged. After the 7 October 2023 Hamas attacks, “our response to what followed in Gaza left many questioning our moral compass”, he admitted in his Lord Mayor’s Banquet speech in November. “Now is the right time to set out our new approach,” he declared. But this purportedly new strategy increasingly resembles a familiar pattern that has long defined British prime ministers’ approach to Israel: a reshuffle in personnel, not policy. The evidence speaks for itself. Recent weeks presented several opportunities for the government to confirm its commitment to a comprehensive reset - but they were squandered. The first was the landmark International Court of Justice (ICJ) ruling on 19 November, which found Myanmar guilty of genocide against the Rohingya people. It marked the first time a state has been found guilty of genocide , and should set alarm bells ringing for other states accused of the crime, like Israel. But it also has serious implications for those with a responsibility to prevent genocide . Obligation to act The world’s top court spelled out the scope of states’ obligations in its ruling , reiterating that “international responsibili",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/uk-burnham-london-december-2026-justin-tallis-afp.jpg.jpg?itok=Cxo480Mg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T11:25:23+00:00",
-      "originalUrl": "https://www.middleeasteye.net/opinion/burnham-could-take-real-action-against-gaza-genocide-he-chooses-not"
-    },
-    {
-      "id": "8d4900ca9fd074ad",
-      "title": "Indonesia, Mesir hingga Arab Saudi Kecam Pelanggaran Gencatan Senjata Israel di Gaza",
-      "description": "Indonesia dan tujuh negara mengecam serangan Israel di Gaza serta mendesak penghentian serangan dan pemenuhan kesepakatan gencatan senjata.",
-      "originalTitle": "Indonesia, Mesir hingga Arab Saudi Kecam Pelanggaran Gencatan Senjata Israel di Gaza",
-      "originalDescription": "Indonesia dan tujuh negara mengecam serangan Israel di Gaza serta mendesak penghentian serangan dan pemenuhan kesepakatan gencatan senjata.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/palestina-freepik3_1797250282.webp",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Arab Saudi"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T11:00:07+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/indonesia-mesir-hingga-arab-saudi-kecam-pelanggaran-gencatan-senjata-israel-di-gaza-12X5A"
     }
   ]
 }
