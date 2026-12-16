@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T17:50:54.770184+00:00",
+  "lastUpdated": "2026-12-16T18:59:36.024056+00:00",
   "total": 500,
-  "newArticles": 219,
+  "newArticles": 238,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 27,
+      "raw": 26,
       "accepted": 2,
-      "filtered": 25,
+      "filtered": 24,
       "filteredFootball": 1,
-      "translated": 27,
+      "translated": 26,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -45,39 +45,39 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x778e42938590>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Dunia",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 6,
+      "filtered": 14,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x778e42954ef0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 11,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x778e42956090>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Middle East Eye",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 22,
-      "filtered": 28,
-      "filteredFootball": 5,
+      "accepted": 20,
+      "filtered": 30,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
-      "filteredFootball": 1,
-      "translated": 8,
-      "translationPartial": 2,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7c0f1f3bc830>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,142 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 329,
+    "translatedArticles": 324,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8829
+    "cacheEntries": 8859
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "4e512266daa2d8df",
+      "title": "Al-Taawoun Jamu al-Faisily Friday, strolling out of the Saudi Pro League Classic",
+      "description": "Al-Taawoun will entertain al-Faisaly on Friday in an important match for two of the Saudi Pro League's downstairs teams, with its hosts still the weakest team in the attack line.",
+      "originalTitle": "Al-Taawoun Jamu Al-Faisaly Jumat, Berebut Keluar dari Dasar Klasemen Liga Pro Saudi",
+      "originalDescription": "Al-Taawoun akan menjamu Al-Faisaly pada Jumat dalam laga penting dua tim papan bawah Liga Pro Saudi, dengan tuan rumah masih menjadi tim terlemah di lini serang.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603115-pre-match-logo-2-1797443604162-BmvbuVLD.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T18:55:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/4uriv6joc"
+    },
+    {
+      "id": "7f61de57fd54162d",
+      "title": "Nepal’s foreign minister speaks to Syrian, Israeli officials after UN attack",
+      "description": "Nepal’s foreign minister speaks to Syrian, Israeli officials after UN attack Nepalese Foreign Minister Shisir Khanal described the Israeli attack which killed three Nepali UN peacekeepers on Wednesday as “unacceptable”. In a post on X, Khanal strongly condemned the attack as a “grave violation of the principles of international law and the protection afforded to UN peacekeepers” and demanded that a thorough investigation take place. The minister said he spoke with his Israeli counterpart Yair Lapid and “asked for further details on the incident”. Meanwhile, the Syrian UN mission said that Syria’s Permanent Representative to the UN Ibrahim Albi met with his Nepalese counterpart Lok Bahadur Thapa. “Albi conveyed Syria’s condolences regarding the casualties - including deaths and injuries - among Nepalese peacekeepers serving with the United Nations Disengagement Observer Force (UNDOF), following an attack by Israeli occupation forces on one of the force’s positions in southern Syria”, the mission said in a statement on X. The Syrian envoy “emphasized the gravity of this assault, stressing the necessity of ensuring the safety of peacekeeping personnel, protecting United Nations facilities, and upholding international law,” it added.",
+      "originalTitle": "Nepal’s foreign minister speaks to Syrian, Israeli officials after UN attack",
+      "originalDescription": "Nepal’s foreign minister speaks to Syrian, Israeli officials after UN attack Nepalese Foreign Minister Shisir Khanal described the Israeli attack which killed three Nepali UN peacekeepers on Wednesday as “unacceptable”. In a post on X, Khanal strongly condemned the attack as a “grave violation of the principles of international law and the protection afforded to UN peacekeepers” and demanded that a thorough investigation take place. The minister said he spoke with his Israeli counterpart Yair Lapid and “asked for further details on the incident”. Meanwhile, the Syrian UN mission said that Syria’s Permanent Representative to the UN Ibrahim Albi met with his Nepalese counterpart Lok Bahadur Thapa. “Albi conveyed Syria’s condolences regarding the casualties - including deaths and injuries - among Nepalese peacekeepers serving with the United Nations Disengagement Observer Force (UNDOF), following an attack by Israeli occupation forces on one of the force’s positions in southern Syria”, the mission said in a statement on X. The Syrian envoy “emphasized the gravity of this assault, stressing the necessity of ensuring the safety of peacekeeping personnel, protecting United Nations facilities, and upholding international law,” it added.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T18:18:09+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-speaks-syrian-israeli-officials-after-un-attack"
+    },
+    {
+      "id": "3c62cf4d83573bbe",
+      "title": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah",
+      "description": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah Submitted by Nadav Rapaport on Wed, 12/16/2026 - 17:20 Amana has submitted drawings for 122 new housing units and proposed that the historic residence of Jerusalem's former grand mufti be converted into a synagogue A Palestinian schoolgirl walks past a house emblazoned with the Star of David and an Israeli flag in the Sheikh Jarrah neighbourhood of occupied East Jerusalem, on 5 May 2021 (AFP) Off A far-right Israeli settler organisation has submitted plans to establish a new settlement in Sheikh Jarrah, a Palestinian neighbourhood in occupied East Jerusalem. Haaretz reported on Wednesday that Amana, a group which is sanctioned by the UK, the European Union, Australia and Canada, submitted plans - including drawings - to the Jerusalem municipality to build 122 housing units near the historic residence of Jerusalem's former grand mufti Amin al-Husseini. The proposed development would involve demolishing several existing structures near Husseini's residence, while the historic building itself would be converted into a synagogue or kindergarten. According to Haaretz, Amana plans to construct three buildings of five, 10 and 12 storeys, all of which would house Israeli settlers. The Jerusalem municipality is due to discuss the plans next week, it reported. Husseini's residence was built around a century ago and became a well-known Jerusalem landmark. Husseini served as the mufti of Jerusalem from 1921 to 1937 and played an instrumental role in the Palestinian national movement during the British Mandate in Palestine. After the 1948 war, a hotel was built on the grounds. Following Israel's occupation of East Jerusalem in 1967, Israeli authorities seized the property, which was subsequently used by the military and government offices. In the 1980s, a Jewish American citizen with connections to the settler movement bought the land. A settler organisation built several housing units on the site in 2010,",
+      "originalTitle": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah",
+      "originalDescription": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah Submitted by Nadav Rapaport on Wed, 12/16/2026 - 17:20 Amana has submitted drawings for 122 new housing units and proposed that the historic residence of Jerusalem's former grand mufti be converted into a synagogue A Palestinian schoolgirl walks past a house emblazoned with the Star of David and an Israeli flag in the Sheikh Jarrah neighbourhood of occupied East Jerusalem, on 5 May 2021 (AFP) Off A far-right Israeli settler organisation has submitted plans to establish a new settlement in Sheikh Jarrah, a Palestinian neighbourhood in occupied East Jerusalem. Haaretz reported on Wednesday that Amana, a group which is sanctioned by the UK, the European Union, Australia and Canada, submitted plans - including drawings - to the Jerusalem municipality to build 122 housing units near the historic residence of Jerusalem's former grand mufti Amin al-Husseini. The proposed development would involve demolishing several existing structures near Husseini's residence, while the historic building itself would be converted into a synagogue or kindergarten. According to Haaretz, Amana plans to construct three buildings of five, 10 and 12 storeys, all of which would house Israeli settlers. The Jerusalem municipality is due to discuss the plans next week, it reported. Husseini's residence was built around a century ago and became a well-known Jerusalem landmark. Husseini served as the mufti of Jerusalem from 1921 to 1937 and played an instrumental role in the Palestinian national movement during the British Mandate in Palestine. After the 1948 war, a hotel was built on the grounds. Following Israel's occupation of East Jerusalem in 1967, Israeli authorities seized the property, which was subsequently used by the military and government offices. In the 1980s, a Jewish American citizen with connections to the settler movement bought the land. A settler organisation built several housing units on the site in 2010,",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/000_99C8T2%20%281%29.jpg.jpg?itok=fMfzfohk",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T18:13:23+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/israeli-far-right-group-submits-plans-new-israeli-settlement-sheikh-jarrah"
+    },
+    {
+      "id": "e8617318d8c827f7",
+      "title": "Masjid Al-Osbah Reopens in Madinah After Restoration",
+      "description": "The Islamic Information Masjid Al-Osbah Reopens in Madinah After Restoration Masjid Al-Asbah in Madinah has reopened after renovation, preserving its historical character and giving visitors another opportunity to explore the city's early Islamic heritage. Masjid Al-Osbah Reopens in Madinah After Restoration Maisah .",
+      "originalTitle": "Masjid Al-Osbah Reopens in Madinah After Restoration",
+      "originalDescription": "The Islamic Information Masjid Al-Osbah Reopens in Madinah After Restoration Masjid Al-Asbah in Madinah has reopened after renovation, preserving its historical character and giving visitors another opportunity to explore the city's early Islamic heritage. Masjid Al-Osbah Reopens in Madinah After Restoration Maisah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/Masjid-al-Osba-Madinah.webp",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization",
+        "Saudi Arabia"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:58:51+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/masjid-al-osbah-reopens-in-madinah-after-restoration"
+    },
+    {
+      "id": "9dc26ea0d3436537",
+      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+      "description": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+      "originalTitle": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+      "originalDescription": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26350397885877-1797442972.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:52:13+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies"
+    },
     {
       "id": "8ac67f29df731485",
       "title": "IRGC says four oil tankers exploded near Strait of Hormuz",
@@ -336,6 +462,34 @@
       "region": "",
       "publishedAt": "2026-12-16T17:19:04+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/judges-deliberately-misused-court-process-send-message-palestine-action-lawyer-contempt-case"
+    },
+    {
+      "id": "0749627b31d0e39c",
+      "title": "SAR awards Spain’s CAF contract for 10 new passenger trains",
+      "description": "RIYADH — Saudi Arabia Railways (SAR) signed an agreement in Riyadh on Wednesday with Spanish company CAF to purchase 10 new passenger trains for its North Train Network, with an option to purchase additional trains.The agreement was signed, under the patronage of Minister of Transport and Logistics and Chairman of the Board of SAR Saleh Al-Jasser, in response to growing demand for its services and to increase passenger seating capacity. On this occasion, Al-Jasser expressed his deepest gratitude and appreciation to Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman for their continued support for the railway sector. “This support had enabled SAR to continue developing its networks and improving passenger services, thereby advancing Saudi Arabia’s transport and logistics ecosystem,” he said. Al-Jasser indicated that investment in rail passenger transport strengthens connectivity among Saudi regions and provides citizens, residents and visitors with safe and sustainable travel options between cities, helping achieve the objectives of the National Transport and Logistics Strategy and the aspirations of Saudi Vision 2030. Meanwhile, CEO of SAR Bashar Al-Malik said the purchase of the new trains and their addition to the North Train Fleet build on the continued support of the Saudi leadership, adding that the new trains will enable SAR to operate additional services on the network. He also indicated that expanding the fleets of SAR’s four passenger rail networks would enable the company to achieve its target of increasing its combined annual capacity to approximately 41 million passengers once the contracted trains enter service. Under this contract, the total number of new passenger trains ordered by SAR will reach 50, including 30 trains for the Northern and Eastern Railway networks and 20 trains to expand the Haramain High-Speed Railway fleet.This expansion builds on Saudi Arabia’s 75-year railway history, which began",
+      "originalTitle": "SAR awards Spain’s CAF contract for 10 new passenger trains",
+      "originalDescription": "RIYADH — Saudi Arabia Railways (SAR) signed an agreement in Riyadh on Wednesday with Spanish company CAF to purchase 10 new passenger trains for its North Train Network, with an option to purchase additional trains.The agreement was signed, under the patronage of Minister of Transport and Logistics and Chairman of the Board of SAR Saleh Al-Jasser, in response to growing demand for its services and to increase passenger seating capacity. On this occasion, Al-Jasser expressed his deepest gratitude and appreciation to Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman for their continued support for the railway sector. “This support had enabled SAR to continue developing its networks and improving passenger services, thereby advancing Saudi Arabia’s transport and logistics ecosystem,” he said. Al-Jasser indicated that investment in rail passenger transport strengthens connectivity among Saudi regions and provides citizens, residents and visitors with safe and sustainable travel options between cities, helping achieve the objectives of the National Transport and Logistics Strategy and the aspirations of Saudi Vision 2030. Meanwhile, CEO of SAR Bashar Al-Malik said the purchase of the new trains and their addition to the North Train Fleet build on the continued support of the Saudi leadership, adding that the new trains will enable SAR to operate additional services on the network. He also indicated that expanding the fleets of SAR’s four passenger rail networks would enable the company to achieve its target of increasing its combined annual capacity to approximately 41 million passengers once the contracted trains enter service. Under this contract, the total number of new passenger trains ordered by SAR will reach 50, including 30 trains for the Northern and Eastern Railway networks and 20 trains to expand the Haramain High-Speed Railway fleet.This expansion builds on Saudi Arabia’s 75-year railway history, which began",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810889.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Hajj and Umrah",
+        "Mosques and Civilization"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette",
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T17:18:24+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667020/saudi-arabia/sar-awards-spains-caf-contract-for-10-new-passenger-trains"
     },
     {
       "id": "3b6e98a55e3f9578",
@@ -866,31 +1020,6 @@
       "region": "",
       "publishedAt": "2026-12-16T14:55:09+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667016/saudi-arabia/saudi-arabia-strongly-condemns-terrorist-attacks-in-pakistans-sindh-and-balochistan"
-    },
-    {
-      "id": "f485060a689bd748",
-      "title": "SAR Test Contract with the Spanish CAF for the Awaiting of 10 New Passengers Train",
-      "description": "The Saudi Railroad Company signed a contract with the Spanish CAF to buy 10 new passenger trains to strengthen the service on the northern network.",
-      "originalTitle": "SAR Teken Kontrak dengan CAF Spanyol untuk Pengadaan 10 Kereta Penumpang Baru",
-      "originalDescription": "Perusahaan Kereta Api Saudi (SAR) menandatangani kontrak dengan perusahaan Spanyol CAF untuk membeli 10 kereta penumpang baru guna memperkuat layanan di jaringan utara.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797428054715-zjCx4u1x.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:49:23+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/k4xwv9shf"
     },
     {
       "id": "49f5a037ee8d21a2",
@@ -12693,131 +12822,6 @@
       "region": "",
       "publishedAt": "2026-12-14T11:00:07+00:00",
       "originalUrl": "https://www.nu.or.id/internasional/indonesia-mesir-hingga-arab-saudi-kecam-pelanggaran-gencatan-senjata-israel-di-gaza-12X5A"
-    },
-    {
-      "id": "a348622c84220efc",
-      "title": "Modern Mills Signs Two Financing Agreements Worth IDR 162.5 Billion with Saudi Industrial Fund",
-      "description": "Modern Mills signed two Sharia-compliant credit agreements worth 162.5 million Saudi riyals for a flour and feed factory project in Al Jumum.",
-      "originalTitle": "Modern Mills Tandatangani Dua Perjanjian Pembiayaan Rp162,5 Miliar dengan Dana Industri Saudi",
-      "originalDescription": "Perusahaan Modern Mills meneken dua perjanjian kredit syariah senilai 162,5 juta riyal Saudi untuk proyek pabrik tepung dan pakan di Al Jumum.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797240228025-KE7L14VP.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:55:08+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/crs521gj6"
-    },
-    {
-      "id": "c0f7a37adc2d2d68",
-      "title": "One victim died as a result of the flood in Parungpanjang, Bogor",
-      "description": "The Bogor Regency Government in West Java is handling the flood disaster that has struck four districts since Sunday ...",
-      "originalTitle": "Satu korban meninggal akibat banjir di Parungpanjang Bogor",
-      "originalDescription": "Pemerintah Kabupaten (Pemkab) Bogor, Jawa Barat, menangani bencana banjir yang melanda empat kecamatan sejak Minggu ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/1003606779.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:52:41+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5920035/satu-korban-meninggal-akibat-banjir-di-parungpanjang-bogor"
-    },
-    {
-      "id": "b5a8f4c02a10756c",
-      "title": "My old friend",
-      "description": "Pramono claims to know Mr. Haji Gocap, who is viral, gave money to the PPKS swarming. He supports good will, but remind general order.",
-      "originalTitle": "Pramono Kenal Sosok 'Pak Haji Gocap' Viral Bagi-bagi Uang: Kawan Lama Saya",
-      "originalDescription": "Pramono mengaku kenal dengan 'Pak Haji Gocap' yang viral membagikan uang hingga membuat PPKS berkerumun. Ia mendukung niat baik, namun ingatkan ketertiban umum.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/gubenur-jakarta-pramono-anung-1797245370047_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:51:23+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797954/pramono-kenal-sosok-pak-haji-gocap-viral-bagi-bagi-uang-kawan-lama-saya"
-    },
-    {
-      "id": "d5cc097ec8b6600b",
-      "title": "The Secretary General of the Ministry of Home Affairs Urges Local Governments to Watch Out for Inflation Ahead of Nataru and Ramadan 2027",
-      "description": "Deputy Minister of Agriculture and Agrarian Affairs (Kemendagri) Tomsi Tohir urges local governments (Pemda) to be vigilant regarding potential price increases ahead of Nataru and to take anticipatory measures for Ramadan in 2027.",
-      "originalTitle": "Sekjen Kemendagri Minta Pemda Waspadai Inflasi Jelang Nataru & Ramadan 2027",
-      "originalDescription": "Sekjen Kemendagri Tomsi Tohir minta Pemda waspada terhadap potensi kenaikan harga menjelang Nataru dan siapkan langkah antisipasi untuk Ramadan 2027.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/kemendagri-1797245285796_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:48:21+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797950/sekjen-kemendagri-minta-pemda-waspadai-inflasi-jelang-nataru-ramadan-2027"
-    },
-    {
-      "id": "ed1b4a8e1d251ec9",
-      "title": "The Beetle Tree Overpass Pence School in Ciputat, Stak Close Road",
-      "description": "Heavy rain caused a tree to fall on the Dove Road, Ciputat. No casualties,",
-      "originalTitle": "Pohon Tumbang Timpa Pagar Sekolah di Ciputat, Sempat Tutup Jalan",
-      "originalDescription": "Hujan deras menyebabkan pohon tumbang di Jalan Merpati Raya, Ciputat. Tidak ada korban jiwa, tapi akses jalan sempat terhambat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/pohon-tumbang-di-jalan-merpati-raya-ciputat-menimpa-pagar-sekolah-dan-sempat-menutup-akses-jalan-1797245182258_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:46:39+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797945/pohon-tumbang-timpa-pagar-sekolah-di-ciputat-sempat-tutup-jalan"
     }
   ]
 }
