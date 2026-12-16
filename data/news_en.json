@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T09:11:56.544290+00:00",
+  "lastUpdated": "2026-12-16T10:05:31.447714+00:00",
   "total": 500,
-  "newArticles": 242,
+  "newArticles": 234,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 9,
       "filtered": 16,
-      "filteredFootball": 1,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 31,
+      "raw": 30,
       "accepted": 2,
-      "filtered": 29,
+      "filtered": 28,
       "filteredFootball": 0,
-      "translated": 31,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 2,
       "filtered": 48,
-      "filteredFootball": 1,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 9,
-      "filtered": 91,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
-      "filteredFootball": 9,
+      "accepted": 26,
+      "filtered": 24,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -158,8 +158,8 @@
       "accepted": 0,
       "filtered": 10,
       "filteredFootball": 0,
-      "translated": 8,
-      "translationPartial": 2,
+      "translated": 9,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -252,16 +252,269 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 336,
+    "translatedArticles": 340,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8408
+    "cacheEntries": 8461
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a5e54facb4fe2721",
+      "title": "Jamaah Services and Protection:",
+      "description": "JAKARTA -- Minister of Human Development and Culture Field Coordinator (Menko PMK) Sugiono affirmed service, comfort, and the protection of future pilgrims to be the top Indonesian pilgrimage officer in the service of worship...",
+      "originalTitle": "Sugiono: Pelayanan dan Perlindungan Jamaah Jadi Misi Utama Petugas Haji 2027",
+      "originalDescription": "JAKARTA -- Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono menegaskan pelayanan, kenyamanan, dan perlindungan calon jamaah haji menjadi misi utama petugas haji Indonesia dalam pelaksanaan ibadah...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261216161557-807.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:57:35+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq4ubz366/sugiono-pelayanan-dan-perlindungan-jamaah-jadi-misi-utama-petugas-haji-2027"
+    },
+    {
+      "id": "6eae7438d1d3809f",
+      "title": "Second Row Chair Issued, 878 Ford and Lincoln Cars Pulled.",
+      "description": "Saudi Ministry of Commerce drew 878 units of Ford Explorer and Lincoln Aviator in 2020-2027 due to the problem of the second row mechanism.",
+      "originalTitle": "Kursi Baris Kedua Bermasalah, 878 Mobil Ford dan Lincoln Ditarik",
+      "originalDescription": "Kementerian Perdagangan Arab Saudi menarik 878 unit Ford Explorer dan Lincoln Aviator tahun 2020-2027 karena masalah mekanisme kursi baris kedua.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797412899236-FwIwJmNP.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:56:42+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/thb1h2hfs"
+    },
+    {
+      "id": "b465174b618d02be",
+      "title": "Hallab highlights growing momentum in Saudi-US economic partnership and investments",
+      "description": "MIAMI — President and CEO of the US-Saudi Business Council Charles Hallab emphasized that economic relations between Saudi Arabia and the United States are undergoing a significant transformation, marked by expanding partnerships and joint investments. He noted that the G20 Leaders' Summit in the United States offers an opportunity to strengthen international economic cooperation and promote growth, innovation, and competitiveness.In a statement to the Saudi Press Agency (SPA), Hallab said the summit is particularly significant given the fundamental shifts in the global economy and the growing need for cooperation among major economies. As the world's largest economy and a leader in investment, innovation, and technology, the United States is well positioned to bring major economic powers together around a shared agenda for long-term growth and prosperity.Hallab noted that the priorities set by the United States during its G20 presidency are key to enhancing global economic competitiveness. These include removing barriers to economic growth, strengthening energy security, ensuring access to reliable and affordable energy, and supporting innovation and emerging technologies.He added that these priorities align with the evolving Saudi-US economic relationship. The Kingdom's economic diversification efforts under Saudi Vision 2030, combined with US strengths in technology, capital markets, industrial development, and entrepreneurship, offer significant opportunities to expand cooperation in strategic sectors.Hallab stressed that economic relations between the two countries now extend well beyond trade in goods and services, with an increasing focus on joint investments, knowledge transfer, industrial development, and building new economic capabilities. This shift reflects a fundamental change in the nature of their economic partnership.",
+      "originalTitle": "Hallab highlights growing momentum in Saudi-US economic partnership and investments",
+      "originalDescription": "MIAMI — President and CEO of the US-Saudi Business Council Charles Hallab emphasized that economic relations between Saudi Arabia and the United States are undergoing a significant transformation, marked by expanding partnerships and joint investments. He noted that the G20 Leaders' Summit in the United States offers an opportunity to strengthen international economic cooperation and promote growth, innovation, and competitiveness.In a statement to the Saudi Press Agency (SPA), Hallab said the summit is particularly significant given the fundamental shifts in the global economy and the growing need for cooperation among major economies. As the world's largest economy and a leader in investment, innovation, and technology, the United States is well positioned to bring major economic powers together around a shared agenda for long-term growth and prosperity.Hallab noted that the priorities set by the United States during its G20 presidency are key to enhancing global economic competitiveness. These include removing barriers to economic growth, strengthening energy security, ensuring access to reliable and affordable energy, and supporting innovation and emerging technologies.He added that these priorities align with the evolving Saudi-US economic relationship. The Kingdom's economic diversification efforts under Saudi Vision 2030, combined with US strengths in technology, capital markets, industrial development, and entrepreneurship, offer significant opportunities to expand cooperation in strategic sectors.Hallab stressed that economic relations between the two countries now extend well beyond trade in goods and services, with an increasing focus on joint investments, knowledge transfer, industrial development, and building new economic capabilities. This shift reflects a fundamental change in the nature of their economic partnership.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810407.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:47:35+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667000/saudi-arabia/hallab-highlights-growing-momentum-in-saudi-us-economic-partnership-and-investments"
+    },
+    {
+      "id": "c6249adfd2587f5a",
+      "title": "BI finalized QRIS cooperation with Saudi Arabia for hajrah and umrah",
+      "description": "The Indonesian bank (BI) is finishing the receipt of a understanding with Saudi central bank for Quick use...",
+      "originalTitle": "BI finalisasi kerja sama QRIS dengan Arab Saudi untuk haji dan umrah",
+      "originalDescription": "Bank Indonesia (BI) tengah memfinalisasi nota kesepahaman dengan bank sentral Arab Saudi untuk penggunaan Quick ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/1000248181.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:47:19+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924036/bi-finalisasi-kerja-sama-qris-dengan-arab-saudi-untuk-haji-dan-umrah"
+    },
+    {
+      "id": "021684e5ebf56b86",
+      "title": "KY is ready to oversee Silva's murder trial, make sure the victim's rights are met.",
+      "description": "The Judicial Commission announced his readiness to oversee the trial on the alleged murder of high school students at...",
+      "originalTitle": "KY siap awasi sidang pembunuhan Silva, pastikan hak korban terpenuhi",
+      "originalDescription": "Komisi Yudisial (KY) menyatakan kesiapannya untuk mengawasi proses persidangan kasus dugaan pembunuhan siswi SMA di ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/1000047907.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:40:38+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5924006/ky-siap-awasi-sidang-pembunuhan-silva-pastikan-hak-korban-terpenuhi"
+    },
+    {
+      "id": "e90af1e5716abea4",
+      "title": "These acts are a form of pain to others, yet we are often dismayed or unaware of them.",
+      "description": "JACARTA - A Muslim is instructed to continue to do good. Ihsan is the highest in respect of respect to Allah, the Almighty, the Wise..",
+      "originalTitle": "Perbuatan Ini adalah Bentuk Menyakiti Orang Lain, Namun Kita Sering Remehkan atau tak Menyadarinya",
+      "originalDescription": "JAKARTA— Seorang Muslim diperintahkan untuk senantiasa berbuat ihsan (kebaikan). Ihsan merupakan tingkatan tertinggi dalam penghambaan kepada Allah SWT, baik dalam hubungan seorang hamba dengan Tuhannya maupun dalam hubungan dengan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/anak-yang-pada-nongkrong-malam-ilustrasi-_140612120338-633.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:32:09+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq4t5l320/perbuatan-ini-adalah-bentuk-menyakiti-orang-lain-namun-kita-sering-remehkan-atau-tak-menyadarinya"
+    },
+    {
+      "id": "5f5a04baea7ddea4",
+      "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+      "description": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
+      "originalTitle": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+      "originalDescription": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A4316-copy-1797406138.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T09:26:09+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line"
+    },
+    {
+      "id": "40968fa77858899d",
+      "title": "Volunteer Workers Forums at the Grand Mosque Quality Service for Jamaah Women",
+      "description": "The president of the Islamic Religion of the Grand Mosque held a forum to strengthen the labor culture of volunteers and improve the quality of volunteer practice for women.",
+      "originalTitle": "Forum Kerja Relawan di Masjidil Haram Tingkatkan Kualitas Layanan bagi Jamaah Perempuan",
+      "originalDescription": "Kepresidenan Urusan Agama Masjidil Haram menggelar forum untuk memperkuat budaya kerja relawan dan meningkatkan kualitas praktik relawan bagi jamaah perempuan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797412464674-6O62_LId.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:24:20+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1huwg57gv"
+    },
+    {
+      "id": "bcf506f7c0b0e390",
+      "title": "Timing average at the Umrah Mosque 127 Minutes, Tawaf 53 Minutes in the End Judil",
+      "description": "The authority of the Sacred Mosque and Nabawi revealed an average of the 'Umrah journey to the Sacred Mosque during the late 1448 H period to 127 minutes.",
+      "originalTitle": "Rata-rata Waktu Umrah di Masjidil Haram 127 Menit, Tawaf 53 Menit pada Jumadil Akhir",
+      "originalDescription": "Otoritas Masjidil Haram dan Masjid Nabawi mengungkapkan rata-rata waktu perjalanan umrah di Masjidil Haram selama Jumadil Akhir 1448 H mencapai 127 menit.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797403090059-HZYx1l89.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:16:50+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2fm0hoy30"
+    },
+    {
+      "id": "b43d586d242e2984",
+      "title": "Could Saudi Passports extend overseas? This is Immigration.",
+      "description": "Saudi Immigration General Directorate asserts that Saudi passports can only be performed if the supplicant is in the country.",
+      "originalTitle": "Bisakah Paspor Saudi Diperpanjang di Luar Negeri? Ini Penjelasan Imigrasi",
+      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi menegaskan bahwa perpanjangan paspor Saudi hanya dapat dilakukan jika pemohon berada di dalam negeri.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797403152894-JEDFW7v8.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:13:16+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/48uq7ism1"
+    },
     {
       "id": "8ccbcda65271e020",
       "title": "Geger WN Screeching Australia and Banting Indian Restaurant in Bali",
@@ -286,6 +539,31 @@
       "region": "",
       "publishedAt": "2026-12-16T09:07:01+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8800901/geger-wn-australia-cekik-dan-banting-karyawan-restoran-india-di-bali"
+    },
+    {
+      "id": "6dd6182dd3924693",
+      "title": "Fakiyah PBU Institute. Prepare Big Data Integracy for Enforcement Hisab and Rukyat.",
+      "description": "The first title represents the main focus of the news, which is the big data integration plan to strengthen the management of the account and the complex.",
+      "originalTitle": "Lembaga Falakiyah PBNU Siapkan Integrasi Big Data untuk Perkuat Hisab dan Rukyat",
+      "originalDescription": "Judul pertama paling mewakili fokus utama berita, yakni rencana integrasi big data untuk memperkuat pengelolaan hisab dan rukyat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/asmui-falakiyah-pbnu-amar_1797411561.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:00:09+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/lembaga-falakiyah-pbnu-siapkan-integrasi-big-data-untuk-perkuat-hisab-dan-rukyat-rCNJR"
     },
     {
       "id": "5d42c0cb0aa006fc",
@@ -6334,31 +6612,6 @@
       "region": "",
       "publishedAt": "2026-12-15T02:46:39+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack"
-    },
-    {
-      "id": "359e501c434f3819",
-      "title": "Sugiono: The hajj officials must prioritize service and protection of the pilgrims",
-      "description": "Minister of Coordinating Human Development and Culture (Menko PMK) Sugiono emphasizes service, comfort, and...",
-      "originalTitle": "Sugiono: Petugas haji harus utamakan pelayanan dan perlindungan jamaah",
-      "originalDescription": "Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Menko PMK) Sugiono menegaskan pelayanan, kenyamanan, dan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/23003.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T02:39:09+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5921276/sugiono-petugas-haji-harus-utamakan-pelayanan-dan-perlindungan-jamaah"
     },
     {
       "id": "e135eca234ef375d",
@@ -12566,257 +12819,6 @@
       "region": "",
       "publishedAt": "2026-12-13T22:00:22+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week"
-    },
-    {
-      "id": "8691c9ed89cf600a",
-      "title": "Second Season of the 'Jai Lil Umrah' Campaign Launched to Educate Pilgrims",
-      "description": "The Saudi Ministry of Hajj and Umrah launched the second season of the “Jai Lil Umrah” campaign to raise pilgrims’ awareness of umrah procedures and services.",
-      "originalTitle": "Musim Kedua Kampanye 'Jai Lil Umrah' Diluncurkan untuk Edukasi Jemaah",
-      "originalDescription": "Kementerian Haji dan Umrah Arab Saudi meluncurkan musim kedua kampanye 'Jai Lil Umrah' untuk meningkatkan kesadaran jemaah tentang prosedur dan layanan umrah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797197532311-X5p63Z8R.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T21:56:11+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/11ghu3rhy"
-    },
-    {
-      "id": "d7133c2a8f26b00f",
-      "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-      "description": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
-      "originalTitle": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-      "originalDescription": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797198909.jpg?resize=1581%2C1080&quality=80",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T21:55:19+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting"
-    },
-    {
-      "id": "adf87186209f7d2f",
-      "title": "Saudi FM arrives in Brussels to attend EU-GCC ministerial meeting",
-      "description": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan arrived on Sunday in Brussels to attend the 30th Joint Council and Ministerial Meeting between the European Union (EU) and the Gulf Cooperation Council (GCC).The meeting is scheduled to discuss ways to strengthen the strategic partnership between the two sides. Key regional and international issues and developments, maritime security, and freedom of passage through maritime corridors will also be figured in the meeting.",
-      "originalTitle": "Saudi FM arrives in Brussels to attend EU-GCC ministerial meeting",
-      "originalDescription": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan arrived on Sunday in Brussels to attend the 30th Joint Council and Ministerial Meeting between the European Union (EU) and the Gulf Cooperation Council (GCC).The meeting is scheduled to discuss ways to strengthen the strategic partnership between the two sides. Key regional and international issues and developments, maritime security, and freedom of passage through maritime corridors will also be figured in the meeting.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809115.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T21:37:41+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666936/saudi-arabia/saudi-fm-arrives-in-brussels-to-attend-eu-gcc-ministerial-meeting"
-    },
-    {
-      "id": "a9c51419c4c89118",
-      "title": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza",
-      "description": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza Two Palestinians were killed and several others were wounded in an Israeli airstrike on Jabalia refugee camp in northern Gaza on Sunday. Wafa reported that Israeli aircraft targeted a group of citizens near Yemen Al-Saeed Hospital in the camp.",
-      "originalTitle": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza",
-      "originalDescription": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza Two Palestinians were killed and several others were wounded in an Israeli airstrike on Jabalia refugee camp in northern Gaza on Sunday. Wafa reported that Israeli aircraft targeted a group of citizens near Yemen Al-Saeed Hospital in the camp.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T21:28:53+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-others-injured-israeli-strike-jabalia-northern"
-    },
-    {
-      "id": "7be905d68cedcbfd",
-      "title": "Prajanchai relinquishes title, Aliff Rakib ascends to the throne",
-      "description": "KUALA LUMPUR: National Muay Thai champion Ahmad Nor Iman Aliff Rakib made history by being crowned the undisputed ONE Championship strawweight world champion after the defending champion from Thailand, Prajanchai Pongsuphan PK, vacated the title for health reasons.",
-      "originalTitle": "Prajanchai lepaskan gelaran, Aliff Rakib naik takhta",
-      "originalDescription": "KUALA LUMPUR: Jaguh Muay Thai negara, Ahmad Nor Iman Aliff Rakib mencipta sejarah apabila dinobatkan sebagai juara dunia mutlak divisyen strawweight ONE Championship selepas penyandang gelaran dari Thailand, Prajanchai Pongsuphan PK mengosongkan takhtanya atas faktor kesihatan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/mon1312_BHfield_image_listing_featured_v2.var_1797168194.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-13T21:23:14+00:00",
-      "originalUrl": "https://www.bharian.com.my/sukan/lain-lain/2026/12/1758776/prajanchai-lepaskan-gelaran-aliff-rakib-naik-takhta"
-    },
-    {
-      "id": "7d7d944cd41cb255",
-      "title": "Indonesia and Turkey strongly condemn the recurrence of Israeli airstrikes on Gaza",
-      "description": "Indonesia, together with Turkey and several other Arab and Muslim countries, strongly condemned the latest military airstrikes ...",
-      "originalTitle": "Indonesia, Turki kutuk keras berulangnya serangan udara Israel ke Gaza",
-      "originalDescription": "Indonesia bersama Turki dan sejumlah negara Arab dan Muslim lainnya mengutuk keras serangan udara terbaru militer ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/21/20261120-hari-anak-timur-tengah-02.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T21:10:59+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918871/indonesia-turki-kutuk-keras-berulangnya-serangan-udara-israel-ke-gaza"
-    },
-    {
-      "id": "5533e537215d79c7",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "originalTitle": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "originalDescription": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T20:59:41+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "f17045ed03bfa1fb",
-      "title": "Houthis say Saudi-led coalition carried out 133 air attacks in Yemen",
-      "description": "Houthis say Saudi-led coalition carried out 133 air attacks in Yemen Houthi military spokesman Yahya Saree said on Sunday that Saudi-led coalition forces launched 133 air attacks in Yemen in the past 24 hours. Saree accused coalition forces of attacks on civilian areas in Sanaa and in eight governorates, resulting in “dozens of casualties”.",
-      "originalTitle": "Houthis say Saudi-led coalition carried out 133 air attacks in Yemen",
-      "originalDescription": "Houthis say Saudi-led coalition carried out 133 air attacks in Yemen Houthi military spokesman Yahya Saree said on Sunday that Saudi-led coalition forces launched 133 air attacks in Yemen in the past 24 hours. Saree accused coalition forces of attacks on civilian areas in Sanaa and in eight governorates, resulting in “dozens of casualties”.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T20:57:25+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-133-air-attacks-yemen"
-    },
-    {
-      "id": "7f7f014f0ab3d8c1",
-      "title": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today",
-      "description": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today US Central Command (Centcom) said that claims by Iran's Islamic Revolutionary Guard Corps (IRGC) that five oil tankers struck sea mines while transiting through the Strait of Hormuz on Sunday were false. \"NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by US forces earlier this year and remain clear today,\" US Centcom wrote in a post on X. 🚫 CLAIM: Iran’s Islamic Revolutionary Guard Corps (IRGC) claims five commercial vessels struck naval mines today while transiting international shipping lanes in the Strait of Hormuz. This is FALSE. ✅ FACT: NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today. — U.S. Central Command (@CENTCOM) December 13, 2026",
-      "originalTitle": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today",
-      "originalDescription": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz today US Central Command (Centcom) said that claims by Iran's Islamic Revolutionary Guard Corps (IRGC) that five oil tankers struck sea mines while transiting through the Strait of Hormuz on Sunday were false. \"NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by US forces earlier this year and remain clear today,\" US Centcom wrote in a post on X. 🚫 CLAIM: Iran’s Islamic Revolutionary Guard Corps (IRGC) claims five commercial vessels struck naval mines today while transiting international shipping lanes in the Strait of Hormuz. This is FALSE. ✅ FACT: NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today. — U.S. Central Command (@CENTCOM) December 13, 2026",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T20:25:35+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
-    },
-    {
-      "id": "752eb3cbbe2c208b",
-      "title": "MH159 from Madinah to Kuala Lumpur made an emergency landing in Mumbai",
-      "description": "KUALA LUMPUR: Malaysia Airlines flight MH159 from Madinah to Kuala Lumpur reportedly made an emergency landing in Mumbai, India, today, after a passenger experienced a medical emergency while on board, according to reports by Berita AlHijrah.",
-      "originalTitle": "MH159 Madinah ke KL buat pendaratan cemas di Mumbai",
-      "originalDescription": "KUALA LUMPUR: Penerbangan Malaysia Airlines MH159 dari Madinah ke Kuala Lumpur dilapor melakukan pendaratan cemas di Mumbai, India, hari ini, selepas seorang penumpang mengalami kecemasan perubatan ketika berada di dalam pesawat, menurut laporan Berita AlHijrah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH13CEMASAN-O_BHfield_image_listing_featured_v2.var_1797165952.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-13T20:25:33+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1758692/mh159-madinah-ke-kl-buat-pendaratan-cemas-di-mumbai"
     }
   ]
 }
