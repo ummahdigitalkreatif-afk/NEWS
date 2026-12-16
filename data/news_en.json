@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T22:49:26.705409+00:00",
+  "lastUpdated": "2026-12-16T23:47:53.620701+00:00",
   "total": 500,
-  "newArticles": 238,
+  "newArticles": 235,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 4,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 12,
-      "filtered": 8,
+      "accepted": 13,
+      "filtered": 7,
       "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
+      "accepted": 7,
+      "filtered": 93,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
+      "accepted": 17,
+      "filtered": 33,
       "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
@@ -143,8 +143,8 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 49,
-      "filtered": 1,
+      "accepted": 48,
+      "filtered": 2,
       "filteredFootball": 0,
       "translated": 50,
       "translationPartial": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
-      "filteredFootball": 1,
-      "translated": 9,
-      "translationPartial": 1,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x79832c02faa0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 2,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 313,
+    "translatedArticles": 312,
     "partialArticles": 0,
     "failedArticles": 5,
-    "cacheEntries": 8950
+    "cacheEntries": 8963
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "86ceab9c87222a4b",
+      "title": "Mawza District Gas station targeted in Taiz",
+      "description": "Mawza District Gas station targeted in Taiz Houthi-affiliated media reported an attack on a gas station at the Mocha junction in Mawza District, located in Taiz, on Wednesday. Yemen’s Saudi-backed government forces said earlier they fired artillery and missiles on Houthi fighters along the southern front in Marib and east of Taiz city. Local authorities also reported Houthi shelling targeting villages in the Sabir al-Mawadim district of Taiz, killing one civilian and injuring others.",
+      "originalTitle": "Mawza District Gas station targeted in Taiz",
+      "originalDescription": "Mawza District Gas station targeted in Taiz Houthi-affiliated media reported an attack on a gas station at the Mocha junction in Mawza District, located in Taiz, on Wednesday. Yemen’s Saudi-backed government forces said earlier they fired artillery and missiles on Houthi fighters along the southern front in Marib and east of Taiz city. Local authorities also reported Houthi shelling targeting villages in the Sabir al-Mawadim district of Taiz, killing one civilian and injuring others.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T23:37:20+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/mawza-district-gas-station-targeted-taiz"
+    },
+    {
+      "id": "63634f33d6ab7d91",
+      "title": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East",
+      "description": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East The US mission in Saudi Arabia urged US citizens in the Middle East to “exercise heightened vigilance due to the increased threat of armed attacks” from the Houthis on American officials and facilities. “Iran has launched attacks targeting US assets in both Bahrain and Kuwait,” it said in a statement on X, warning that “hostilities have the potential to escalate rapidly”. It cited Houthi attacks on Saudi Arabian civilian infrastructure, coming shortly after a reported attack on the country's Jawan power plant. Security Alert: U.S. Mission Saudi Arabia (December 16, 2026) Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region. Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions. Iran has launched attacks targeting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. The hostilities have the potential to escalate rapidly. Read more: https://t.co/A5QQA7HF9d — U.S. Embassy Riyadh (@USAinKSA) December 16, 2026",
+      "originalTitle": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East",
+      "originalDescription": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East The US mission in Saudi Arabia urged US citizens in the Middle East to “exercise heightened vigilance due to the increased threat of armed attacks” from the Houthis on American officials and facilities. “Iran has launched attacks targeting US assets in both Bahrain and Kuwait,” it said in a statement on X, warning that “hostilities have the potential to escalate rapidly”. It cited Houthi attacks on Saudi Arabian civilian infrastructure, coming shortly after a reported attack on the country's Jawan power plant. Security Alert: U.S. Mission Saudi Arabia (December 16, 2026) Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target U.S. government officials and facilities in the region. Be aware of potential alerts, flight cancellations, airspace closures, and travel disruptions. Iran has launched attacks targeting U.S. assets in both Bahrain and Kuwait, and Iranian-supported Houthis have engaged in hostilities against Saudi Arabia, including attacks on civilian airports and other critical infrastructure resulting in civilian casualties and severe travel disruptions. The hostilities have the potential to escalate rapidly. Read more: https://t.co/A5QQA7HF9d — U.S. Embassy Riyadh (@USAinKSA) December 16, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T22:48:06+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east"
+    },
     {
       "id": "ce1f1c7766318ec5",
       "title": "Saudi Arabia says no casualties from attack on Jazan power plant",
@@ -436,6 +486,31 @@
       "region": "",
       "publishedAt": "2026-12-16T22:10:07+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/qszwlri91"
+    },
+    {
+      "id": "4af9a001cc5c68a5",
+      "title": "PIF invests $49 billion internationally in 2026, with 87% directed to US",
+      "description": "MIAMI — Saudi Arabia’s Public Investment Fund (PIF) has invested $49 billion internationally since the beginning of 2026, with 87 percent directed toward the United States, PIF Governor Yasir Al-Rumayyan revealed. Speaking during a panel discussion at the Headliners Summit in Miami, held alongside the G20 meetings, Al-Rumayyan said PIF’s investments in the United States amounted to approximately $42 billion. Al-Rumayyan also highlighted Saudi Arabia’s competitive advantages in establishing artificial intelligence data centers, citing its integrated infrastructure, availability of energy and land, abundant sunlight, leadership support and ability to deploy capital. “We have integrated infrastructure for AI data centers, which makes establishing them in the Kingdom a logical choice, given the availability of energy, land and sunlight, the support of the leadership, and the ability to deploy capital,” he said.",
+      "originalTitle": "PIF invests $49 billion internationally in 2026, with 87% directed to US",
+      "originalDescription": "MIAMI — Saudi Arabia’s Public Investment Fund (PIF) has invested $49 billion internationally since the beginning of 2026, with 87 percent directed toward the United States, PIF Governor Yasir Al-Rumayyan revealed. Speaking during a panel discussion at the Headliners Summit in Miami, held alongside the G20 meetings, Al-Rumayyan said PIF’s investments in the United States amounted to approximately $42 billion. Al-Rumayyan also highlighted Saudi Arabia’s competitive advantages in establishing artificial intelligence data centers, citing its integrated infrastructure, availability of energy and land, abundant sunlight, leadership support and ability to deploy capital. “We have integrated infrastructure for AI data centers, which makes establishing them in the Kingdom a logical choice, given the availability of energy, land and sunlight, the support of the leadership, and the ability to deploy capital,” he said.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2810973.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T22:09:33+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667024/saudi-arabia/pif-invests-49-billion-internationally-in-2026-with-87-directed-to-us"
     },
     {
       "id": "adcc7a0f77a72ac7",
@@ -12739,82 +12814,6 @@
       "region": "",
       "publishedAt": "2026-12-14T14:03:22+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/uydr3xily"
-    },
-    {
-      "id": "4abcfb299d133200",
-      "title": "Master: The 'Rasin' System Support the Superintendent",
-      "description": "Artificial intelligence expert Dr. Intisar Al-Kiyal highlighted the advantages of the AI-based “Rasin” system launched by the Saudi Arabian General Prosecutor’s Office.",
-      "originalTitle": "Pakar: Sistem 'Rasin' Dukung Pakar Susun Regulasi dan Tafsir Hukum",
-      "originalDescription": "Pakar kecerdasan buatan Dr. Intisar Al-Kiyal menyoroti keunggulan sistem 'Rasin' berbasis AI yang diluncurkan Kejaksaan Agung Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797255508046-iuLdHaPz.jpg",
-      "category": "The Quran and Hadith",
-      "tags": [
-        "The Quran and Hadith",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:02:18+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/cu4js8f1e"
-    },
-    {
-      "id": "e1ca0916a9cac2cd",
-      "title": "Brussels talks push to elevate GCC-EU strategic partnership",
-      "description": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan attended the 30th Joint Ministerial Meeting between the Gulf Cooperation Council (GCC) and the European Union (EU), held in the Belgian capital, Brussels, with the participation of foreign ministers from both sides. **media[2809432]** The meeting discussed ways to strengthen the strategic partnership between the two sides and expand cooperation in political, economic, and security fields, reflecting the importance of GCC-EU relations amid rapidly evolving international developments.The meeting also addressed regional security issues and efforts to contain tensions and promote security and stability, particularly in the Gulf region, maritime navigation, and the free flow of trade through maritime corridors. **media[2809431]** The meeting also highlighted the importance of continued coordination and consultation between the two sides on common challenges and intensified diplomatic efforts to support stability and strengthen international cooperation.",
-      "originalTitle": "Brussels talks push to elevate GCC-EU strategic partnership",
-      "originalDescription": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan attended the 30th Joint Ministerial Meeting between the Gulf Cooperation Council (GCC) and the European Union (EU), held in the Belgian capital, Brussels, with the participation of foreign ministers from both sides. **media[2809432]** The meeting discussed ways to strengthen the strategic partnership between the two sides and expand cooperation in political, economic, and security fields, reflecting the importance of GCC-EU relations amid rapidly evolving international developments.The meeting also addressed regional security issues and efforts to contain tensions and promote security and stability, particularly in the Gulf region, maritime navigation, and the free flow of trade through maritime corridors. **media[2809431]** The meeting also highlighted the importance of continued coordination and consultation between the two sides on common challenges and intensified diplomatic efforts to support stability and strengthen international cooperation.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809427.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:01:42+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666947/saudi-arabia/brussels-talks-push-to-elevate-gcc-eu-strategic-partnership"
-    },
-    {
-      "id": "bfc0a3f342cb00b8",
-      "title": "Saudi Arabia achieves over 100 percent self-sufficiency in several food products in 2025",
-      "description": "RIYADH — Saudi Arabia achieved self-sufficiency rates exceeding 100 percent in several food products in 2025, including shrimp at 134 percent, dates at 126.3 percent and dairy products at 120 percent. According to the Food Security Statistics 2025 report released by the General Authority for Statistics (GASTAT), self-sufficiency also reached 105 percent for table eggs, approximately 104 percent for okra and over 101 percent for potatoes. Onions recorded a significant increase in self-sufficiency, rising from 72 percent in 2024 to 89 percent in 2025, while the rate for tomatoes increased from 83 percent to 93.4 percent. Among animal products, poultry meat self-sufficiency increased from 72 percent to 76 percent, while that of fish rose from 51.9 percent to 54 percent. **media[2809424]** However, self-sufficiency in red meat declined from 62 percent to 55 percent, while shrimp and dairy products recorded decreases from 149 percent to 134 percent and from 131 percent to 120 percent, respectively. The report also revealed that food loss and waste in Saudi Arabia declined by 15.7 percent compared to 2019, falling from 33.1 percent to 27.9 percent in 2025. Food loss decreased from 14.2 percent in 2019 to 12.1 percent in 2025, while food waste declined from 18.9 percent to 15.8 percent over the same period. Rice recorded the highest annual per capita availability for consumption among grain products at 48.1 kg, while the figure for dates reached 42.9 kg. Among animal products, annual per capita availability for consumption reached 72.3 liters for milk, 45 kg for poultry meat, 13.8 kg for red meat and 8.5 kg for fish.",
-      "originalTitle": "Saudi Arabia achieves over 100 percent self-sufficiency in several food products in 2025",
-      "originalDescription": "RIYADH — Saudi Arabia achieved self-sufficiency rates exceeding 100 percent in several food products in 2025, including shrimp at 134 percent, dates at 126.3 percent and dairy products at 120 percent. According to the Food Security Statistics 2025 report released by the General Authority for Statistics (GASTAT), self-sufficiency also reached 105 percent for table eggs, approximately 104 percent for okra and over 101 percent for potatoes. Onions recorded a significant increase in self-sufficiency, rising from 72 percent in 2024 to 89 percent in 2025, while the rate for tomatoes increased from 83 percent to 93.4 percent. Among animal products, poultry meat self-sufficiency increased from 72 percent to 76 percent, while that of fish rose from 51.9 percent to 54 percent. **media[2809424]** However, self-sufficiency in red meat declined from 62 percent to 55 percent, while shrimp and dairy products recorded decreases from 149 percent to 134 percent and from 131 percent to 120 percent, respectively. The report also revealed that food loss and waste in Saudi Arabia declined by 15.7 percent compared to 2019, falling from 33.1 percent to 27.9 percent in 2025. Food loss decreased from 14.2 percent in 2019 to 12.1 percent in 2025, while food waste declined from 18.9 percent to 15.8 percent over the same period. Rice recorded the highest annual per capita availability for consumption among grain products at 48.1 kg, while the figure for dates reached 42.9 kg. Among animal products, annual per capita availability for consumption reached 72.3 liters for milk, 45 kg for poultry meat, 13.8 kg for red meat and 8.5 kg for fish.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809430.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:00:44+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666946/saudi-arabia/saudi-arabia-achieves-over-100-percent-self-sufficiency-in-several-food-products-in-2025"
     }
   ]
 }
