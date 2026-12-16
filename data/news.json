@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T16:59:09.027222+00:00",
+  "lastUpdated": "2026-12-16T17:50:54.770184+00:00",
   "total": 500,
-  "newArticles": 242,
+  "newArticles": 219,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -45,46 +45,46 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "success",
-      "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x778e42938590>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "ANTARA Dunia",
-      "status": "success",
-      "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x778e42954ef0>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "success",
-      "raw": 20,
-      "accepted": 11,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x778e42956090>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 12,
-      "filtered": 8,
+      "accepted": 11,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
+      "accepted": 8,
+      "filtered": 92,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
-      "filteredFootball": 3,
+      "accepted": 22,
+      "filtered": 28,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -158,8 +158,8 @@
       "accepted": 0,
       "filtered": 10,
       "filteredFootball": 1,
-      "translated": 7,
-      "translationPartial": 3,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
       "error": null
     },
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 166,
+    "translatedArticles": 171,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8789
+    "cacheEntries": 8827
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "8ac67f29df731485",
+      "title": "IRGC mengatakan empat kapal tanker minyak meledak di dekat Selat Hormuz.",
+      "description": "IRGC mengatakan empat kapal tanker minyak meledak di dekat Selat Hormuz\n\nKorps Garda Revolusi Islam Iran (IRGC) mengatakan pada hari Selasa bahwa empat “kapal tanker minyak yang melanggar” meledak dan terbakar saat melintasi Selat Hormuz. Angkatan laut IRGC menyatakan dalam sebuah pernyataan bahwa dua tanker meledak saat melakukan transfer minyak mentah antar kapal di sebelah timur selat, sementara dua lainnya terbakar setelah menabrak ranjau laut di bagian barat jalur air tersebut, dilaporkan oleh berita IRIB. Angkatan laut menambahkan bahwa dua kapal tersebut adalah supertanker yang beroperasi di bawah perlindungan militer AS, menuduh mereka mematikan sistem penentuan posisi dan menggunakan “rute tidak resmi” untuk mengangkut minyak.",
+      "originalTitle": "IRGC says four oil tankers exploded near Strait of Hormuz",
+      "originalDescription": "IRGC says four oil tankers exploded near Strait of Hormuz Iran's Islamic Revolutionary Guard Corps (IRGC) said on Tuesday that four “offending oil tankers” exploded and caught fire while transiting through the Strait of Hormuz. The IRGC navy said in a statement that two tankers exploded while conducting ship-to-ship crude oil transfers east of the strait, while two others caught fire after hitting sea mines in the western part of the waterway, IRIB news reported. The navy added that two of the vessels were supertankers operating under US military protection, accusing them of switching off their positioning systems and used “unauthorised routes” to transport oil.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:45:36+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-oil-tankers-exploded-near-strait-hormuz"
+    },
+    {
+      "id": "cf9f6c339cd97b04",
+      "title": "Pemimpin armada Israel menyalakan pengawasan terhadap ambulans syariat Syri yang menuju posisi UN\n\nPemimpin armada Israel telah menyalakan pengawasannya terhadap ambulans syariat Syri yang menuju posisi UN. Ini merupakan kesalahan yang sangat berbahaya yang telah dilakukan oleh pemimpin armada tersebut, yang mungkin akan membawa dampak yang buruk terhadap kelestarian dan keamanan warga Syri yang mengalami kondisi kesehatan buruk.\n\nDalam situasi ini, pemimpin armada Israel mungkin berpikir bahwa menyalakan pengawasannya terhadap ambulans ini akan memberikan keamanan lebih baik bagi mereka sendiri atau bagi warga lain di sekitar. Namun, ini tidak ada bahwa pengawasan tersebut akan membawa keamanan lebih baik bagi warga Syri yang mengalami kondisi kesehatan buruk.\n\nKarena itu, pengawasan terhadap ambulans ini merupakan salah satu kesalahan yang sangat berbahaya yang dilakukan oleh pemimpin armada Israel. Ini akan mempengaruhi kelestarian dan keamanan warga Syri yang mengalami kondisi kesehatan buruk dan mungkin akan menimbulkan konflik yang lebih besar di antara negara-negara tersebut.\n\nDalam situasi ini, pihak UN (United Nations) mungkin akan memperluas pengawasannya dan mencoba untuk membantu membantu warga Syri yang mengalami kondisi kesehatan buruk. Namun, pengawasan tersebut akan membutuhkan bantuan dari negara-negara lain dan pihak-pihak lain untuk memastikan keamanan dan kelestarian warga tersebut.\n\nPengawasan terhadap ambulans ini merupakan salah satu kesalahan yang sangat berbahaya yang dilakukan oleh pemimpin armada Israel. Ini akan mempengaruhi kelestarian dan keamanan warga Syri yang mengalami kondisi kesehatan buruk dan mungkin akan menimbulkan konflik yang lebih besar di antara negara-negara tersebut.\n\nDalam situasi ini, pihak UN (United Nations) mungkin akan memperluas pengawasannya dan mencoba untuk membantu warga Syri yang mengalami kondisi kesehatan buruk. Namun, pengawasan tersebut akan membutuhkan bantuan dari negara-negara lain dan pihak-pihak lain untuk memastikan keamanan dan kelestarian warga tersebut.\n\nPengawasan terhadap ambulans ini merupakan salah satu kesalahan yang sangat berbahaya yang dilakukan oleh pemimpin armada Israel. Ini akan mempengaruhi kelestarian dan keamanan warga Syri yang mengalami kondisi kesehatan buruk dan mungkin akan menimbulkan konflik yang lebih besar di antara negara-negara tersebut.\n\nDalam situasi ini, pihak UN (United Nations) mungkin akan mengembangkan pengawasannya dan mencoba untuk membantu warga Syri yang mengalami kondisi kesehatan buruk. Namun, pengawasan tersebut akan membutuhkan bantuan dari negara-negara lain dan pihak-pihak lain untuk memastikan keamanan dan kelestarian warga tersebut.\n\nPengawasan terhadap ambulans ini merupakan salah satu kesalahan yang sangat berbahaya yang dilakukan oleh pemimpin armada Israel. Ini akan mempengaruhi kelestarian dan keamanan warga Syri yang mengalami kondisi kesehatan buruk dan mungkin akan mengarahkan konflik yang lebih besar di antara negara-negara tersebut.\n\nDalam situasi ini, pihak UN (United Nations) mungkin akan mengembangkan pengawasannya dan mencoba untuk membantu warga Syri yang mengalami kondisi kesehatan buruk. Namun, pengawasan tersebut akan membutuhkan bantuan dari negara-negara lain dan pihak-pihak lain untuk memastikan keamanan dan kelestarian warga tersebut.\n\nPengawasan terhadap ambulans ini merupakan salah satu kesalahan yang sangat berbahaya yang dilakukan oleh pemimpin armada Israel. Ini akan mempengaruhi kelestarian dan keamanan warga Syri yang mengalami kondisi kesehatan buruk dan mungkin akan mengarahkan konflik yang lebih besar di antara negara-negara tersebut.\n\nDalam situasi ini, pihak UN (United Nations) mungkin akan mengembangkan pengawasannya dan mencoba untuk membantu warga Syri yang mengalami kondisi kesehatan buruk. Namun, pengawasan tersebut akan membutuhkan bantuan dari negara-negara lain dan pihak-pihak lain untuk memastikan keamanan dan kelestarian warga tersebut.",
+      "description": "Tentara Israel mencegah ambulans Suriah dari mencapai posisi PBB Tentara Israel mencegah ambulans dan penyelamatan kru dari pertahanan sipil Suriah dari mencapai situs PBB yang diserang oleh Israel pada hari Selasa, berita Sana Suriah dilaporkan. Serangan itu menewaskan tiga penjaga perdamaian PBB dan terluka beberapa lagi.",
+      "originalTitle": "Israeli army preventing Syrian ambulances from reaching UN position",
+      "originalDescription": "Israeli army preventing Syrian ambulances from reaching UN position The Israeli army is preventing ambulances and rescue crews from Syria's civil defence from reaching the United Nations site that was hit by Israeli shelling on Tuesday, Syria's Sana news reported. The attacks killed three UN peacekeepers and injured several more.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:27:09+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-preventing-syrian-ambulances-reaching-un-position"
+    },
+    {
+      "id": "44dea8de08d22cae",
+      "title": "Hakim 'sengaja disalahgunakan' proses pengadilan untuk 'mengirim pesan' dalam kasus menghina pengacara Aksi Palestina",
+      "description": "Hakim 'sengaja salah gunakan' proses pengadilan untuk 'mengirimkan pesan' dalam kasus penghinaan pengacara Palestina 'yang dituduhkan oleh Katherine Hearst pada Wed, 12 / 16 / 2026 - 12: 03 Rajiv Menon KC meminta keputusan untuk meluncurkan penghinaan terhadap sidang terhadap dirinya atas pidato penutupan dia memberikan Barrister Rajiv Menon KC, berdiri dengan pendukung di luar Pengadilan di London pada 15 Desember 2026 (ZUMA Media Off) surat pengadilan yang digelar sidang pengadilan atas pembelaan kepada para juri \"yang secara sengaja, Rajiv Menon KC dituduh melanggar arah hakim dalam pidato penutup yang ia sampaikan pada bulan Januari pada kesimpulan percobaan pertama dari enam terdakwa Aksi Palestina dituduh menyebabkan kerusakan kejahatan terhadap senjata di pabrik tentara Israel di luar Bristol. Kasus terhadap tuduhan Menon bahwa ia melanggar aturan oleh hakim, Hakim Johnson, termasuk dengan menginformasikan juri hak untuk membebaskan terdakwa atas nama hati nurani, prinsip yang dikenal sebagai\" ekuitas juri \". Menon menyangkal bahwa ia menyebutkan prinsip, dan mengatakan ia berulang kali mengingatkan juri untuk mengikuti putusan hakim. Pada hari Kamis dan Jumat, Pengadilan Appeal mendengar tantangan hukum oleh Menon tentang apakah ada yurisdiksi untuk Hakim Johnson dan Hakim Nicklin untuk membuat perintah untuk proses penghinaan kriminal akan dibawa melawan dia. Setelah naik banding awal menemukan bahwa Johnson secara tidak sah memulai proses dengan merujuk masalah ke Pengadilan Tinggi, ia menghidupkan kembali mereka melalui rute kedua, melembagakan mereka bukan melalui Crown Court. Permohonan banding terakhir Menon menantang legalitas upaya kedua ini. Jika gagal, ia akan pergi ke pengadilan dan berpotensi menghadapi dua tahun hukuman kustodian. Proses terhadap Menon dianggap belum pernah terjadi sebelumnya dalam sejarah hukum Inggris, memunculkan\" keprihatinan \"dari Dewan Bar dan mendorong empat rapportir khusus PBB untuk menulis peringatan pemerintah Inggris",
+      "originalTitle": "Judges ‘deliberately misused’ court process to ‘send a message’ in Palestine Action lawyer contempt case",
+      "originalDescription": "Judges ‘deliberately misused’ court process to ‘send a message’ in Palestine Action lawyer contempt case Submitted by Katherine Hearst on Wed, 12/16/2026 - 12:03 Rajiv Menon KC appeals decision to launch contempt of court proceedings against him over closing speech he delivered Barrister Rajiv Menon KC stands with supporters outside the Royal Courts of Justice in London on 15 December 2026 (ZUMA Press Wire via Reuters) Off Judges attempting to prosecute a leading barrister who represented Palestine Action activists “deliberately misused” court process in order to “send a message”, a court of appeal has heard. Rajiv Menon KC is accused of breaching the judge’s directions in a closing speech he delivered in January at the conclusion of the first trial of six Palestine Action defendants accused of causing criminal damage to weapons at an Israeli army factory outside Bristol. The case against Menon alleges that he breached rulings by the presiding judge, Justice Johnson, including by informing the jury of its right to acquit the defendants on grounds of conscience, a principle known as “jury equity”. Menon denies that he mentioned the principle, and says he repeatedly reminded jurors to follow the judge’s rulings. On Thursday and Friday, the Court of Appeal heard a legal challenge by Menon about whether there was jurisdiction for Justice Johnson and Justice Nicklin to make orders leading to the criminal contempt proceedings to be brought against him. After an initial appeal found that Johnson had unlawfully initiated proceedings by referring the matter to the High Court, he revived them through a second route, instituting them instead through the Crown Court. Menon’s latest appeal challenges the legality of this second attempt. Should it fail, he will go to trial and potentially face a two-year custodial sentence. The proceedings against Menon are thought to be unprecedented in British legal history, eliciting “concern” from the Bar Council and prompting four UN special",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Untitled_101.jpg.jpg?itok=kgXV0zE9",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:19:04+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/judges-deliberately-misused-court-process-send-message-palestine-action-lawyer-contempt-case"
+    },
+    {
+      "id": "3b6e98a55e3f9578",
+      "title": "PBB Guterres mendesak Israel untuk memungkinkan bantuan kemanusiaan di Gaza",
+      "description": "PBB Guterres mendesak Israel untuk memungkinkan bantuan kemanusiaan di Gaza UN Sekretaris-General Antonio Guterres mengatakan pada hari Selasa bahwa \"ada tanda-tanda positif\" Israel \"bergerak ke arah yang benar\" di Gaza, tapi masalah kunci \"perlu dipecahkan\". \"Ini benar-benar penting bahwa dua fase dari rencana perdamaian untuk Gaza sepenuhnya dilaksanakan\", katanya pada konferensi pers tahunan di markas PBB di New York, menekankan bahwa \"bantuan kemanusiaan ke Gaza tidak akan memiliki hambatan apapun dan pemukiman berhenti di Tepi Barat.\" Para tamu juga menyatakan \"kesedihan yang mendalam\" dan menawarkan \"belasungkawa tulus\" kepada keluarga dan rekan dua penjaga perdamaian PBB Nepal yang tewas dalam serangan Israel di Suriah Selatan.",
+      "originalTitle": "UN’s Guterres urges Israel to allow humanitarian aid in Gaza",
+      "originalDescription": "UN’s Guterres urges Israel to allow humanitarian aid in Gaza UN Secretary-General Antonio Guterres said on Tuesday that “there are positive signs” of Israel “moving in the right direction” on Gaza, but key issues “will need to be solved”. “It is absolutely essential that the two phases of the peace plan for Gaza are fully implemented,” he said at his annual year-end news conference at UN headquarters in New York, emphasising that “humanitarian aid to Gaza will have no obstacles whatsoever and that settlements stop in the West Bank”. Guterres also expressed his “deepest sorrow” and offered “sincere condolences” to the families and colleagues of two Nepalese UN peacekeepers that were killed in an Israeli strike on southern Syria.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:12:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/uns-guterres-urges-israel-allow-humanitarian-aid-gaza"
+    },
+    {
+      "id": "f78e78c4f08bc9c8",
+      "title": "Korban tewas dari serangan Israel terhadap pasukan perdamaian PBB meningkat menjadi tiga",
+      "description": "Jumlah korban yang tewas dari serangan Israel terhadap pasukan perdamaian PBB meningkat menjadi tiga sumber dari United Nations Disengagement Observer Force dikonfirmasi kepada Al Jazeera pada hari Selasa bahwa tiga pasukan penjaga perdamaian Nepal tewas dalam serangan Israel terhadap fasilitas PBB di Suriah Selatan. Korban sebelumnya adalah dua.",
+      "originalTitle": "Death toll from Israeli strike on UN peacekeepers rises to three",
+      "originalDescription": "Death toll from Israeli strike on UN peacekeepers rises to three A United Nations Disengagement Observer Force source confirmed to Al Jazeera on Tuesday that three Nepalese peacekeepers were killed in Israeli shelling of the UN facility in southern Syria. The previously reported death toll was two.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T17:06:06+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israeli-strike-un-peacekeepers-rises-three"
+    },
+    {
+      "id": "9d096940d7a83fcf",
+      "title": "Karyawan SPPG di Salatiga Ditusuk Rekannya di Mess, Pelaku Diburu",
+      "description": "Seorang karyawan SPPG di Salatiga ditusuk rekan kerjanya di mess. Pelaku melarikan diri setelah teriakan minta tolong terdengar. Investigasi sedang berlangsung.",
+      "originalTitle": "Karyawan SPPG di Salatiga Ditusuk Rekannya di Mess, Pelaku Diburu",
+      "originalDescription": "Seorang karyawan SPPG di Salatiga ditusuk rekan kerjanya di mess. Pelaku melarikan diri setelah teriakan minta tolong terdengar. Investigasi sedang berlangsung.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/tkp-penusukan-sppg-salatiga-1797419542270_169.jpeg?w=360&q=90",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T16:59:23+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801552/karyawan-sppg-di-salatiga-ditusuk-rekannya-di-mess-pelaku-diburu"
+    },
     {
       "id": "28e0de1a29ce1f78",
       "title": "Rusia dan Ukraina bertukar tahanan, kembalikan 1.002 orang",
@@ -364,6 +514,31 @@
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/y8d1028bh"
     },
     {
+      "id": "3246b34035f55ee5",
+      "title": "PIF mengungkap Savvy Entertainment, menunjuk Andrew Wilson sebagai CEO",
+      "description": "RIYADH - The Public Investment Fund (PIF) mengumumkan pada Rabu Savvy Entertainment, sebuah platform global yang akan membentuk masa depan hiburan interaktif, dengan Andrew Wilson bernama Kepala Eksekutif. Menandai bab berikutnya dalam evolusi Savvy Games Group, Savvy Entertainment akan mengumpulkan portofolio properti intelektual kelas dunia (IP), kemampuan lengkap dan jangkauan global untuk memperluas bisnisnya di seluruh konsol, PC, mobile, dan esport. Melalui waralaba populer, termasuk MonOPOLY GO!, Pokemon GO, EA Sports FC, Madden NFL, The Sims and Battlefield, Savvy Entertainment akan membangun dasar untuk memberikan generasi baru hiburan dan pengalaman olahraga. Reorganisasi yang diusulkan akan membawa EA ke dalam portofolio Ekspansif Savvy Entertainment bersama Scopely dan ESL FASEIT Group, membangun posisi Savvy sebagai perusahaan hiburan terkemuka dunia. Portofolio perusahaan Savvy Entertainment akan terus beroperasi dengan identitas kreatif mereka sendiri dan otonomi operasi dalam pengaturan pemerintahan yang berlaku. Bersama-sama, mereka akan menciptakan kesempatan baru untuk kolaborasi komersial Di portofolio besar IP, teknologi, dan kemampuan kreatif. Sebagai Kepala Eksekutif, Wilson akan mendorong visi dan strategi Savvy Entertainment sambil terus memimpin EA sebagai CEO. Stuart Canfield akan memperluas perannya untuk menjadi Kepala Financial Officer dari Savvy Entertainment sementara EA 's CFO yang tersisa. Wakil Gubernur dan Kepala Investasi Internasional di PIF Turqi Alnowaiser berkata: \"Pengumuman hari ini menandai tonggak yang menentukan dalam investasi PIF dalam hiburan dan olahraga, yang merupakan bidang kunci fokus strategis untuk PIF. Sebagai permainan, olahraga, hiburan, dan teknologi terus berinteraksi, Savvy Entertainment akan memanfaatkan kekuatan portofolio dan jangkauan global untuk memperluas apa yang dibuat bisnisnya, mempercepat inovasi, dan memberikan hiburan baru bagi pemain dan penggemar di seluruh dunia. Andrew Wilson adalah seor",
+      "originalTitle": "PIF unveils Savvy Entertainment, appoints Andrew Wilson as CEO",
+      "originalDescription": "RIYADH — The Public Investment Fund (PIF) announced on Wednesday Savvy Entertainment, a global platform that will shape the future of interactive entertainment, with Andrew Wilson named Chief Executive Officer. Marking the next chapter in the evolution of Savvy Games Group, Savvy Entertainment will bring together a portfolio of world-class intellectual property (IP), complementary capabilities and global reach to expand its businesses across console, PC, mobile, and esports.Through its popular franchises including MONOPOLY GO!, Pokémon GO, EA SPORTS FC, Madden NFL, The Sims and Battlefield, Savvy Entertainment will build on its foundation to deliver a new generation of entertainment and sports experiences. The proposed reorganization would bring EA into Savvy Entertainment’s expansive portfolio alongside Scopely and ESL FACEIT Group, establishing Savvy’s position as a world leading entertainment company. Savvy Entertainment’s portfolio of companies will continue to operate with their own creative identities and operating autonomy within the applicable governance arrangements. Together, they will create new opportunities for commercial collaboration across a vast portfolio of IP, technology, and creative capabilities. As Chief Executive Officer, Wilson will drive Savvy Entertainment’s vision and strategy while continuing to lead EA as CEO. Stuart Canfield will expand his role to serve as Chief Financial Officer of Savvy Entertainment while remaining EA’s CFO. Deputy Governor and Head of International Investments at PIF Turqi Alnowaiser said: “Today’s announcement marks a defining milestone in PIF’s investments in entertainment and sports, which are key areas of strategic focus for PIF. As games, sports, entertainment and technology continue to interact, Savvy Entertainment will harness its portfolio’s complementary strengths and global reach to expand what its businesses create, accelerate innovation, and deliver new entertainment for players and fans around the worl",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810832.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T16:26:13+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667019/saudi-arabia/pif-unveils-savvy-entertainment-appoints-andrew-wilson-as-ceo"
+    },
+    {
       "id": "8b89ab03513dcb1b",
       "title": "Langsung: Tembakan artileri Israel ke posisi PBB di Suriah menewaskan dan melukai pasukan penjaga perdamaian",
       "description": "Tentara Israel menyatakan bahwa tembakan ke arah pasukan penjaga perdamaian di Suriah bersifat 'tidak disengaja', sementara PBB mengonfirmasi adanya korban jiwa dan luka-luka, serta menyatakan tengah melakukan penyelidikan.",
@@ -437,6 +612,33 @@
       "region": "",
       "publishedAt": "2026-12-16T16:07:43+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank"
+    },
+    {
+      "id": "e178c5ee5f0621e0",
+      "title": "Masjid Qiblatain Expanded dapat mengakomodasi lebih dari 20.000 penyembah berhala",
+      "description": "MADINAH - Masjid Qiblatain yang diperluas dan lokasinya di Madinah dapat mengakomodasi lebih dari 20.000 pemuja. Masjid dan Pusat Peradaban menyambut pengunjung selama musim Umrah setelah menyelesaikan ekspansi dan pengembangan bekerja bertujuan untuk meningkatkan kapasitas dan meningkatkan kenyamanan pengunjung. Masjid bersejarah menyambut para penyembah dan pengunjung sekitar jam. * * media [2810811] * * Diimplementasikan oleh Otoritas Pengembangan Daerah Madinah, proyek ini mencakup lebih dari 265.000 meter persegi, termasuk Masjid 3,900meter meter. Proyek ini dilengkapi 50 payung dilengkapi dengan 100 penggemar misting, kapal selam beraspal, eskalator, fasilitas ablution, tempat duduk, parkir untuk 300 kendaraan, dan jembatan pejalan kaki menghubungkan masjid ke daerah sekitarnya.",
+      "originalTitle": "Expanded Qiblatain Mosque can accommodate over 20,000 worshipers",
+      "originalDescription": "MADINAH — The expanded Qiblatain Mosque and its courtyards in Madinah can accommodate more than 20,000 worshipers.The mosque and the Civilization Center is welcoming visitors during the Umrah season following the completion of expansion and development work aimed at increasing capacity and improving visitor comfort. The historic mosque welcomes worshipers and visitors around the clock. **media[2810811]** Implemented by the Madinah Region Development Authority, the project spans more than 265,000 square meters, including the 3,900-square-meter mosque. The project features 50 umbrellas equipped with 100 misting fans, marble-paved courtyards, escalators, ablution facilities, seating areas, parking for 300 vehicles, and a pedestrian bridge connecting the mosque to surrounding areas.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810810.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T16:03:59+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667018/saudi-arabia/expanded-qiblatain-mosque-can-accommodate-over-20000-worshipers"
     },
     {
       "id": "6c6f0cbe98030158",
@@ -12616,207 +12818,6 @@
       "region": "",
       "publishedAt": "2026-12-14T10:46:39+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8797945/pohon-tumbang-timpa-pagar-sekolah-di-ciputat-sempat-tutup-jalan"
-    },
-    {
-      "id": "a59cdfd15682c2b5",
-      "title": "Iran klaim hancurkan pusat komunikasi drone AS di Kuwait",
-      "description": "Korps Garda Revolusi Islam Iran (IRGC) menyatakan pada Senin bahwa pihaknya telah menghancurkan pusat komunikasi ...",
-      "originalTitle": "Iran klaim hancurkan pusat komunikasi drone AS di Kuwait",
-      "originalDescription": "Korps Garda Revolusi Islam Iran (IRGC) menyatakan pada Senin bahwa pihaknya telah menghancurkan pusat komunikasi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/Angkatan-Laut-IRGC.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:42:29+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5920003/iran-klaim-hancurkan-pusat-komunikasi-drone-as-di-kuwait"
-    },
-    {
-      "id": "9f1ac5c60e0d2811",
-      "title": "'Seperti obsesi': Hakim ICC yang dikenai sanksi menyatakan kampanye AS membuatnya kehilangan kursi di ICJ",
-      "description": "'Bagai obsesi': Hakim ICC yang dikenai sanksi menyatakan kampanye AS telah merenggut kursi ICJ-nya\n\nDikirim oleh Sondos Asem pada Rabu, 12/09/2026 - 18:44\n\nHakim Peru Luz Ibanez menyatakan bahwa langkah-langkah Washington kini menjangkau putrinya, transfer banknya, bahkan sewa liburan – dan memperingatkan negara-negara agar tidak melakukan tawar-menawar atas independensi pengadilan\n\nHakim Luz Ibanez mengucapkan sumpah jabatan di Mahkamah Internasional (International Court of Justice) pada Maret 2018. Masa jabatannya berakhir pada Maret 2027 (Galeri ICC)\n\nOff\n\nDua hari setelah memulai liburan sewa Airbnb selama 10 hari di negara asalnya, Peru, Luz Ibanez diberitahu untuk pergi. \"Mereka datang dan berkata: 'Anda telah membatalkan reservasi Anda. Anda harus pergi sekarang.' Saya berkata: 'Tapi saya tidak membatalkan apa pun,'\" kata hakim Mahkamah Pidana Internasional (ICC) tersebut kepada Middle East Eye. \"Mereka mengatakan tampaknya saya telah membatalkan reservasi saya. Jadi saya harus pergi.\"\n\nInsiden pada bulan Mei itu adalah salah satu dari daftar gangguan yang semakin bertambah, yang menurut Ibanez disebabkan oleh sanksi AS yang dijatuhkan kepadanya pada Juni 2025 atas perannya dalam keputusan kamar banding ICC tahun 2020 yang mengizinkan penyelidikan atas dugaan kejahatan di Afghanistan, termasuk yang dilakukan oleh personel AS.\n\nBicara di sela-sela pertemuan tahunan Majelis Negara-Negara Pihak (Assembly of States Parties/ASP), badan pengatur ICC, di Den Haag, Ibanez mengatakan situasinya telah memburuk sejak ia terakhir diwawancarai oleh MEE setahun yang lalu.\n\nSalah satu putrinya telah dibatalkan visa AS-nya dan kehilangan akses ke beberapa aplikasi di ponselnya, katanya. \"Dia tidak ada hubungannya dengan saya atau pekerjaan saya. Kami bahkan tidak tinggal bersama. Saya pikir ini sangat tidak adil,\" kata Ibanez.\n\nIa mengatakan ia masih tidak dapat menggunakan akun dolar AS-nya, dan bahwa Western Union, yang biasa ia gunakan untuk mengirim uang ke Peru untuk me",
-      "originalTitle": "'Like an obsession': Sanctioned ICC judge says US campaign cost her ICJ seat",
-      "originalDescription": "'Like an obsession': Sanctioned ICC judge says US campaign cost her ICJ seat Submitted by Sondos Asem on Wed, 12/09/2026 - 18:44 Peruvian judge Luz Ibanez says that Washington's measures now reach her daughter, her bank transfers and even a holiday rental – and warns states against bargaining over the court's independence Judge Luz Ibanez sworn in at the International Court of Justice in March 2018. Her term ends in March 2027 (ICC Gallery) Off Two days into a 10-day Airbnb holiday rental in her home country of Peru, Luz Ibanez was told to leave. \"They came and said: 'You have cancelled your reservation. You have to leave now.' I said: 'But I haven't cancelled anything,'\" the International Criminal Court (ICC) judge told Middle East Eye. \"They said it appeared that I had cancelled my reservation. So I had to go.\" The incident in May is one of a growing list of disruptions which Ibanez attributes to US sanctions imposed on her in June 2025 over her role in the ICC appeals chamber's 2020 decision authorising an investigation into alleged crimes in Afghanistan, including by US personnel. Speaking on the sidelines of the annual meeting of the Assembly of States Parties (ASP), the ICC’s governing body, in The Hague, Ibanez said her situation had worsened since she was last interviewed by MEE a year ago. One of her daughters has had her US visa cancelled and has lost access to some apps on her phone, she said. \"She has nothing to do with me or my job. We don't even live together. I think this is so unfair,\" Ibanez said. She said she still cannot use her dollar accounts, and that Western Union, which she used to send money to Peru to maintain her house, \"simply took my money without any explanation\". \"The sanctions are intended to undermine the independence and integrity of the judges,\" she said. \"But we remain undeterred in our mission to deliver justice for the thousands of victims of the most serious crimes around the world.\" MEE contacted Airbnb and Western Union for c",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/luz-ibanez-swearing-in-2018-icc.jpg.jpg?itok=3XNnrdwo",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T10:41:43+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/obsession-sanctioned-icc-judge-says-us-campaign-cost-her-icj-seat"
-    },
-    {
-      "id": "a5167885f916323e",
-      "title": "Korban tewas gempa di China bertambah jadi 61 orang",
-      "description": "ANTARA - Hingga Senin pukul 13.00 (14/12) waktu setempat, jumlah korban jiwa telah meningkat menjadi 61 orang. Gempa ...",
-      "originalTitle": "Korban tewas gempa di China bertambah jadi 61 orang",
-      "originalDescription": "ANTARA - Hingga Senin pukul 13.00 (14/12) waktu setempat, jumlah korban jiwa telah meningkat menjadi 61 orang. Gempa ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/KORBAN-TEWAS-GEMPA-DI-CHINA-BERTAMBAH-JADI-61-ORANG.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:34:02+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5919855/korban-tewas-gempa-di-china-bertambah-jadi-61-orang"
-    },
-    {
-      "id": "0796affc31a2be9b",
-      "title": "Para insinyur berjuang untuk membangun kembali rumah sakit yang rusak akibat perang Israel di Gaza",
-      "description": "Para insinyur di Rumah Sakit al-Shifa di Gaza membongkar mesin-mesin yang rusak untuk memastikan peralatan medis esensial tetap beroperasi.",
-      "originalTitle": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
-      "originalDescription": "Engineers at Gaza's al-Shifa Hospital dismantle damaged machines to keep essential medical equipment running.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A1077-copy-1797232608.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T10:31:36+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza"
-    },
-    {
-      "id": "8f0a9eaae106ddf1",
-      "title": "Kemenag: 6.291 masjid siap sambut pemudik saat libur akhir tahun",
-      "description": "Direktorat Jenderal Bimbingan Masyarakat (Bimas) Islam Kementerian Agama (Kemenag) menyiapkan 6.291 masjid ramah ...",
-      "originalTitle": "Kemenag: 6.291 masjid siap sambut pemudik saat libur akhir tahun",
-      "originalDescription": "Direktorat Jenderal Bimbingan Masyarakat (Bimas) Islam Kementerian Agama (Kemenag) menyiapkan 6.291 masjid ramah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/22929.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Masjid dan Peradaban"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:31:10+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919971/kemenag-6291-masjid-siap-sambut-pemudik-saat-libur-akhir-tahun"
-    },
-    {
-      "id": "30c220624d1a5419",
-      "title": "Motif Pria Bunuh Pacar di Pandeglang: Kesal Diminta Mahar Rp 50 Juta",
-      "description": "Polisi menangkap DA (35) atas pembunuhan kekasihnya, Rini (35), di Pandeglang. Pelaku mengaku sakit hati diminta mahar Rp 50 juta sebelum membunuh.",
-      "originalTitle": "Motif Pria Bunuh Pacar di Pandeglang: Kesal Diminta Mahar Rp 50 Juta",
-      "originalDescription": "Polisi menangkap DA (35) atas pembunuhan kekasihnya, Rini (35), di Pandeglang. Pelaku mengaku sakit hati diminta mahar Rp 50 juta sebelum membunuh.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/polres-pandeglang-ungkap-kasus-pembunuhan-berencana-di-pandeglang-1797240366681_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:30:48+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797914/motif-pria-bunuh-pacar-di-pandeglang-kesal-diminta-mahar-rp-50-juta"
-    },
-    {
-      "id": "9167bdb250e4c909",
-      "title": "Nongkrong Gak Harus Ngobrol? Ini Alasan Quiet Hangout Jadi Tren",
-      "description": "Salah satu warga, Fadlan, mengatakan nongkrong bersama teman tidak harus terus-terusan mengobrol. Apa alasannya?",
-      "originalTitle": "Nongkrong Gak Harus Ngobrol? Ini Alasan Quiet Hangout Jadi Tren",
-      "originalDescription": "Salah satu warga, Fadlan, mengatakan nongkrong bersama teman tidak harus terus-terusan mengobrol. Apa alasannya?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/para-pengunjung-sedang-quite-hangout-di-perpustakaan-heka-leka-blok-m-jakarta-selatan-1797177433801_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:21:44+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8797872/nongkrong-gak-harus-ngobrol-ini-alasan-quiet-hangout-jadi-tren"
-    },
-    {
-      "id": "80691af8865f933d",
-      "title": "JK ingatkan pentingnya peningkatan kualitas pengeras suara masjid",
-      "description": "Ketua Umum Dewan Masjid Indonesia (DMI) Jusuf Kalla (JK) mengingatkan pentingnya peningkatan kualitas sistem pengeras ...",
-      "originalTitle": "JK ingatkan pentingnya peningkatan kualitas pengeras suara masjid",
-      "originalDescription": "Ketua Umum Dewan Masjid Indonesia (DMI) Jusuf Kalla (JK) mengingatkan pentingnya peningkatan kualitas sistem pengeras ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/FotoGrid_20261214_170002856.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T10:10:14+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5919931/jk-ingatkan-pentingnya-peningkatan-kualitas-pengeras-suara-masjid"
     }
   ]
 }
