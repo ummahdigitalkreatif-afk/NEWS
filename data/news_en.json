@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T07:13:48.158881+00:00",
+  "lastUpdated": "2026-12-16T08:12:20.447692+00:00",
   "total": 500,
-  "newArticles": 219,
+  "newArticles": 229,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 0,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 10,
+      "filtered": 90,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 22,
-      "filtered": 28,
+      "accepted": 24,
+      "filtered": 26,
       "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
@@ -161,14 +161,14 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7b3c6ffaf020>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7d62a21e7080>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,266 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 323,
+    "translatedArticles": 332,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8333
+    "cacheEntries": 8364
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "1687873e25b10794",
+      "title": "Indonesia's agricultural products record transactions of Rp119.45 billion in Jeddah.",
+      "description": "The Ministry of Trade (Kemendag) recorded that agricultural products earned US$6.48 million, equivalent to IDR 119.45 billion ...",
+      "originalTitle": "Produk agrikultur RI catat transaksi Rp119,45 miliar di Jeddah",
+      "originalDescription": "Kementerian Perdagangan (Kemendag) mencatat produk agrikultur meraup 6,48 juta dolar AS atau senilai Rp119,45 miliar ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/IMG_4804.jpeg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:58:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923709/produk-agrikultur-ri-catat-transaksi-rp11945-miliar-di-jeddah"
+    },
+    {
+      "id": "480817d4df4dc200",
+      "title": "Saudi Broadcasting Authority Offers Investment to Build Multipurpose Building in Jeddah",
+      "description": "The Saudi Arabian Broadcasting Authority has opened up investment opportunities for the construction, operation, and maintenance of a multipurpose building at the Al-Khumrah Broadcasting Station in Jeddah.",
+      "originalTitle": "Otoritas Penyiaran Arab Saudi Tawarkan Investasi Bangun Gedung Serbaguna di Jeddah",
+      "originalDescription": "Otoritas Penyiaran Arab Saudi membuka peluang investasi untuk pembangunan, pengoperasian, dan pemeliharaan gedung serbaguna di Stasiun Penyiaran Al-Khumrah, Jeddah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797406270833-6CiCmEah.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:48:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/timmbwsts"
+    },
+    {
+      "id": "609a4e776269f385",
+      "title": "PBNU 2026 National Working Conference Focuses on Consolidation by Strengthening Branches",
+      "description": "I’m ready to translate the full article. Could you please provide the rest of the text so I can give you a complete translation?",
+      "originalTitle": "Rakernas PBNU 2026 Fokuskan Konsolidasi pada Penguatan Ranting",
+      "originalDescription": "CIREBON — Ketua Umum Pengurus Besar Nahdlatul Ulama (PBNU) KH Abdul Hakim Mahfudz (Gus Kikin) menegaskan bahwa konsolidasi organisasi harus bermuara pada penguatan kepengurusan ranting, peningkatan keterlibatan warga dalam...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/ketua-umum-pengurus-besar-nahdlatul-ulama-pbnu-kh-abdul_261216143833-817.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:39:24+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq4nxo430/rakernas-pbnu-2026-fokuskan-konsolidasi-pada-penguatan-ranting"
+    },
+    {
+      "id": "1a9a9618d47d74a7",
+      "title": "Thick Fog, Weather Forecast for Saudi Arabia Today 7-7-1448 H",
+      "description": "The weather in Saudi Arabia today, Wednesday 7-7-1448 H, is expected to still have the potential for heavy fog in several areas at night.",
+      "originalTitle": "Kabut Tebal, Prakiraan Cuaca Arab Saudi Hari Ini 7-7-1448 H",
+      "originalDescription": "Cuaca di Arab Saudi hari ini, Rabu 7-7-1448 H, diperkirakan masih berpotensi terjadi kabut tebal di sejumlah wilayah pada malam hari.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797404012611-qhEaPtiu.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:35:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/16ebarvcf"
+    },
+    {
+      "id": "fb2ea946db5806fb",
+      "title": "The Coalition Supporting Legitimacy in Yemen Denounces the Fall of Rudal Kruis Houthi into Riyadh\n\nThe Coalition Supporting Legitimacy in Yemen expresses its deep concern over the recent developments involving the Rudal Kruis Houthi forces falling into Riyadh. This alarming situation highlights the ongoing challenges faced by the Yemeni people and the importance of maintaining stability and security in the region.\n\nThe Coalition strongly condemns the actions of the Houthi militia, which have led to this unfortunate turn of events. The Houthi group's continuous disregard for the well-being of Yemeni citizens and their commitment to destabilizing the region only serve to exacerbate the ongoing conflict.\n\nThe Coalition calls upon all parties involved to prioritize the well-being of the Yemeni people and work towards a peaceful resolution to the conflict. It is essential that all parties engage in constructive dialogue and negotiations to achieve a lasting peace and stability in Yemen.\n\nThe Coalition remains committed to supporting the legitimate government of Yemen and protecting the sovereignty of the country. We stand united in our efforts to combat the Houthi militia and ensure the safety and security of the Yemeni people.\n\nWe urge the international community to continue supporting our efforts and providing assistance to the people of Yemen during this challenging time. Together, we can work towards a brighter future for Yemen and its citizens.",
+      "description": "The spokesperson for the Coalition Supporting Legitimacy in Yemen announces that air defense has successfully intercepted and destroyed the Houthi rebel ballistic missile that aimed for Riyadh.",
+      "originalTitle": "Koalisi Dukungan Legitimasi di Yaman Tembak Jatuh Rudal Kruis Houthi ke Riyadh",
+      "originalDescription": "Juru bicara Koalisi Dukungan Legitimasi di Yaman menyatakan pertahanan udara berhasil mencegat dan menghancurkan rudal kruis Houthi yang mengarah ke Riyadh.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797405386407-rZmSbQiH.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:20:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/icawpecuj"
+    },
+    {
+      "id": "25c060c2b1578fe1",
+      "title": "Police Officer Killed After Jumping from Fourth Floor Parking Lot of Mall Jaksa, Suicide Suspected",
+      "description": "A police officer with the initials L (26) died after jumping from the fourth floor of the ITC Fatmawati complex. The victim was recorded by the camera at the scene of the incident.",
+      "originalTitle": "Polisi Tewas Lompat dari Lantai 4 Parkiran Mal Jaksel, Diduga Bunuh Diri",
+      "originalDescription": "Seorang anggota polisi berinisial L (26) tewas setelah melompat dari lantai 4 ITC Fatmawati. Korban terekam kamera CCTV saat melompat di lokasi kejadian.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/09/10/0ae82d4d-8d1b-4c7b-aa67-d3052812d202_169.jpg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:17:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800642/polisi-tewas-lompat-dari-lantai-4-parkiran-mal-jaksel-diduga-bunuh-diri"
+    },
+    {
+      "id": "77a77e0b3b39145a",
+      "title": "A woman's body with a split mouth is found in a resident's garden in Bogor\n\nA deceased woman with a split mouth has been discovered in a local resident's garden in Bogor, Indonesia. The incident has sparked concern and curiosity among the community, leading authorities to launch an investigation into the mysterious condition of the victim.",
+      "description": "A woman with initials DR (45) was found dead in a citizen's plantation area in Katulampa, Bogor. The police are investigating the cause of death and evacuating the body for an autopsy.",
+      "originalTitle": "Mayat Wanita dengan Mulut Berbusa Ditemukan di Lahan Kebun Warga di Bogor",
+      "originalDescription": "Wanita berinisial DR (45) ditemukan tewas di lahan perkebunan warga di Katulampa, Bogor. Polisi selidiki penyebab kematian dan evakuasi jenazah untuk autopsi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/lokasi-penemuan-mayat-di-lahan-kebun-warga-di-kota-bogor-rabu-16122026-1797405219092_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:13:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800634/mayat-wanita-dengan-mulut-berbusa-ditemukan-di-lahan-kebun-warga-di-bogor"
+    },
+    {
+      "id": "5314d7968f020c38",
+      "title": "Should AI be shaped by faith?",
+      "description": "Should AI be shaped by faith?",
+      "originalTitle": "Should AI be shaped by faith?",
+      "originalDescription": "Should AI be shaped by faith?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Copy-of-AJ_TH_AIFAITH_THUMB_HORIZ-01-1797405027.jpg?resize=1920%2C1080&quality=80",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T07:12:22+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith"
+    },
+    {
+      "id": "241d496370fe5d47",
+      "title": "Trusted to be the Chairperson of PBNU Lesbians, Ahmad Baso Prepares Cultural Strategy to Strengthen Diversity",
+      "description": "Ahmad Baso prepares a cultural strategy to strengthen diversity. Lesbumi brings art, traditions, and santri literature to public spaces.",
+      "originalTitle": "Dipercaya Jadi Ketua Lesbumi PBNU, Ahmad Baso Siapkan Strategi Budaya untuk Perkuat Keberagaman",
+      "originalDescription": "Ahmad Baso menyiapkan strategi kebudayaan untuk memperkuat keberagaman. Lesbumi menghidupkan seni, tradisi, dan literasi pesantren di ruang publik.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ahmad-baso-witno_1797403698.webp",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T07:00:09+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/dipercaya-jadi-ketua-lesbumi-pbnu-ahmad-baso-siapkan-strategi-budaya-untuk-perkuat-keberagaman-HUXvc"
+    },
+    {
+      "id": "5c2931f8ca50f547",
+      "title": "Amran Apologize Breaking the Rule on Ngantor's First Day",
+      "description": "Vice President Andi Amran Solomon began a new tradition with a meeting at 5: 00 p.m. He apologized to the staff and insisted that the presence not be mandatory.",
+      "originalTitle": "Amran Minta Maaf Langgar Aturan di Hari Pertama Ngantor",
+      "originalDescription": "Wapres Andi Amran Sulaiman memulai tradisi baru dengan rapat jam 05.00 WIB. Ia meminta maaf kepada pegawai dan menekankan bahwa kehadiran tidak wajib.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/wakil-presiden-wapres-andi-amran-sulaiman-hari-pertama-berkantor-di-istana-wapres-jakarta-1797404243175_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T06:57:43+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800593/amran-minta-maaf-langgar-aturan-di-hari-pertama-ngantor"
+    },
     {
       "id": "6a8bf49a5e4db77f",
       "title": "India coal mine blast death toll rises to 18",
@@ -286,6 +536,31 @@
       "region": "",
       "publishedAt": "2026-12-16T06:55:11+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+    },
+    {
+      "id": "451bd8b20eeb68da",
+      "title": "Let's help Fidelis fix the house that almost Roosted the NTT Earthquake",
+      "description": "The Flores quake, the 7.8 M NTT left grief to survivors, one of which was a Kostar fidelist. The trauma forced him to leave his home.",
+      "originalTitle": "Yuk Bantu Fidelis Perbaiki Rumah yang Hampir Roboh Pascagempa NTT",
+      "originalDescription": "Gempa Flores, NTT 7,8 M meninggalkan duka bagi penyintas, salah satunya Fidelis Kostar. Kondisi trauma membuatnya terpaksa keluar dari rumahnya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/rumah-nyaris-rubuh-pascagempa-fidelis-masih-memegang-harapan-tipis-kehidupan-membaik-1797402294093.webp?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T06:40:44+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800549/yuk-bantu-fidelis-perbaiki-rumah-yang-hampir-roboh-pascagempa-ntt"
     },
     {
       "id": "eee89093a791d345",
@@ -340,6 +615,31 @@
       "originalUrl": "https://khazanah.republika.co.id/berita/tq4k8w483/68-polisi-jadi-petugas-haji-perkuat-perlindungan-jamaah-hingga-layanan-lansia"
     },
     {
+      "id": "44d793f7a596368e",
+      "title": "The Motive Guest Santri Takkalaya Killed The Vital Organ Kills Friend · Global Voices",
+      "description": "Police are striking allegations of shelter or bullying behind the death of santry in Tasikmaya district, West Java. The incident was suspected of disagreement.",
+      "originalTitle": "Dugaan Motif Santri Tasikmalaya Tewas Usai Organ Vital Ditendang Teman",
+      "originalDescription": "Polisi menepis dugaan adanya perundungan atau bullying di balik tewasnya santri di Kabupaten Tasikmalaya, Jawa Barat. Peristiwa itu diduga karena perselisihan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/08/25/53e7d566-bc94-45ee-8314-a5272295324a_169.jpg?w=360&q=90",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T06:02:58+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800486/dugaan-motif-santri-tasikmalaya-tewas-usai-organ-vital-ditendang-teman"
+    },
+    {
       "id": "c1f119999a685ba9",
       "title": "Death toll from India’s mine blast rises to at least 18",
       "description": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
@@ -363,6 +663,31 @@
       "region": "",
       "publishedAt": "2026-12-16T05:52:18+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18"
+    },
+    {
+      "id": "1dd9a3f3595324de",
+      "title": "Takkalaya Santri Dead is suspected of being bullied, his vitals kicked",
+      "description": "An initial MH santry was killed suspected of the protection and physical violence of Tasikmaya, West Java. The victim was suspected of being kicked in the vital organs section.",
+      "originalTitle": "Santri Tasikmalaya Tewas Diduga Di-bully, Organ Vitalnya Ditendang",
+      "originalDescription": "Seorang santri berinisial MH tewas diduga akibat perundungan dan kekerasan fisik di Tasikmalaya, Jawa Barat. Korban diduga ditendang di bagian organ vital.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2024/02/21/ilustrasi-perundungan_169.jpeg?w=360&q=90",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T05:46:53+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800453/santri-tasikmalaya-tewas-diduga-di-bully-organ-vitalnya-ditendang"
     },
     {
       "id": "37126a3b02958d69",
@@ -516,6 +841,31 @@
       "region": "",
       "publishedAt": "2026-12-16T04:26:19+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5923373/saudi-serang-pusat-layanan-kesehatan-di-yaman-dua-orang-tewas"
+    },
+    {
+      "id": "999d1518232a8ab9",
+      "title": "WAKA MPR Sohibul Faith",
+      "description": "Vice Chairman of MPR RI, Mohamad Sohibul Faith, emphasizing the importance of constitution and democracy for continuity of development at the 2026 National Convention Conference.",
+      "originalTitle": "Waka MPR Sohibul Iman Tekankan Pentingnya Kesinambungan Pembangunan",
+      "originalDescription": "Wakil Ketua MPR RI, Mohamad Sohibul Iman, menekankan pentingnya konstitusi dan demokrasi untuk kesinambungan pembangunan di Konferensi Nasional Konstitusi 2026.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/mpr-1797389849444_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T04:10:33+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800277/waka-mpr-sohibul-iman-tekankan-pentingnya-kesinambungan-pembangunan"
     },
     {
       "id": "c85df34696c43b8f",
@@ -12473,362 +12823,6 @@
       "region": "",
       "publishedAt": "2026-12-13T18:42:24+00:00",
       "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
-    },
-    {
-      "id": "58685336f3af880f",
-      "title": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency",
-      "description": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency Two children were killed and 17 civilians injured in Houthi shelling and sniper attacks on the beseiged city of Taiz, according to the Saudi-backed Yemeni government-affiliated news agency. The Houthis targeted over a dozen “residential neighbourhoods and populated areas”, injuring civilians, including children, women and the elderly, the agency added.",
-      "originalTitle": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency",
-      "originalDescription": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency Two children were killed and 17 civilians injured in Houthi shelling and sniper attacks on the beseiged city of Taiz, according to the Saudi-backed Yemeni government-affiliated news agency. The Houthis targeted over a dozen “residential neighbourhoods and populated areas”, injuring civilians, including children, women and the elderly, the agency added.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:27:36+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-killed-17-civilians-injured-houthi-attacks-taiz-says-yemen"
-    },
-    {
-      "id": "0e63421e6de7bb68",
-      "title": "Houthis, Yemeni government blame each other for Taiz seige",
-      "description": "Houthis, Yemeni government blame each other for Taiz seige Yemen’s top diplomat Afrah al-Zouba said on Sunday that the Houthis have tightened the siege and cut internet services in Taiz to force the city into submission. “Families cannot call for help or find out whether their loved ones are safe,” she said in a post on X. “With roads blocked, patients are struggling to reach hospitals. The siege of Taiz must end now. Roads into and out of the city must reopen, and the Houthis must be held accountable for their heinous crimes against civilians,” said al-Zouba. The Gulf Cooperation Council (GCC) has condemned the continued escalation by the Houthis in Yemen’s Taiz city. However, the Houthis said that convoys are entering the city and that shipments are being withheld inside the city itself by government forces. They have also accused the Saudi-backed Yemeni government of attacking civilians despite their claims that they only target Houthi positions, with seven people, including six children, killed in an attack on Saada province on Sunday.",
-      "originalTitle": "Houthis, Yemeni government blame each other for Taiz seige",
-      "originalDescription": "Houthis, Yemeni government blame each other for Taiz seige Yemen’s top diplomat Afrah al-Zouba said on Sunday that the Houthis have tightened the siege and cut internet services in Taiz to force the city into submission. “Families cannot call for help or find out whether their loved ones are safe,” she said in a post on X. “With roads blocked, patients are struggling to reach hospitals. The siege of Taiz must end now. Roads into and out of the city must reopen, and the Houthis must be held accountable for their heinous crimes against civilians,” said al-Zouba. The Gulf Cooperation Council (GCC) has condemned the continued escalation by the Houthis in Yemen’s Taiz city. However, the Houthis said that convoys are entering the city and that shipments are being withheld inside the city itself by government forces. They have also accused the Saudi-backed Yemeni government of attacking civilians despite their claims that they only target Houthi positions, with seven people, including six children, killed in an attack on Saada province on Sunday.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:17:44+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige"
-    },
-    {
-      "id": "903388a9d4304c26",
-      "title": "Saudi air strikes target Yemen’s Houthis in Taiz",
-      "description": "Saudi air strikes target Yemen’s Houthis in Taiz Saudi coalition forces carried out a series of air strikes against Yemen’s Houthis north of Taiz, according to Yemen's Saudi-backed government army media on Sunday. Houthi military positions and equipment were targeted in Wadi Aman and on al-Khamsin street north of Taiz, and an air strike hit a Houthi command centre in Wadi Hanash, west of Taiz, Taiz Axis Media Center said on X.",
-      "originalTitle": "Saudi air strikes target Yemen’s Houthis in Taiz",
-      "originalDescription": "Saudi air strikes target Yemen’s Houthis in Taiz Saudi coalition forces carried out a series of air strikes against Yemen’s Houthis north of Taiz, according to Yemen's Saudi-backed government army media on Sunday. Houthi military positions and equipment were targeted in Wadi Aman and on al-Khamsin street north of Taiz, and an air strike hit a Houthi command centre in Wadi Hanash, west of Taiz, Taiz Axis Media Center said on X.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:11:26+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-target-yemens-houthis-taiz"
-    },
-    {
-      "id": "4a7e7672d80e40de",
-      "title": "Saudi Arabia and Muslim Countries Condemn Israel’s Latest Attacks on Gaza",
-      "description": "The foreign ministers of Saudi Arabia, Turkey, Egypt, Indonesia, Jordan, Pakistan, Qatar, and the United Arab Emirates strongly condemned Israel's latest attack in Gaza.",
-      "originalTitle": "Arab Saudi dan Negara-negara Muslim Kecam Serangan Terbaru Israel di Gaza",
-      "originalDescription": "Para menteri luar negeri Arab Saudi, Turki, Mesir, Indonesia, Yordania, Pakistan, Qatar, dan Uni Emirat Arab mengecam keras serangan Israel terbaru di Gaza.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797182479417-fKfIzIxd.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia",
-        "ANTARA Terkini"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T17:56:00+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/wcdb3x7km"
-    },
-    {
-      "id": "7b755f657e5b1aab",
-      "title": "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
-      "description": "IRGC says it captured ‘intact’ US drone south of Qeshm Island Iran’s Islamic Revolutionary Guard Corps (IRGC) said on Sunday that its forces captured its 12th US MQM-170 drone in the sky \"completely intact\", south of Qeshm Island, using \"modern electronic warfare systems\". “Every drone captured from the skies of Iran is another sign of the heavy costs added to the record of American commanders; medals that this time indicate not honor, but the failure of their equipment against the knowledge and initiative of young Iranian officers,” the IRGC said in a statement carried by Tasnim news agency.",
-      "originalTitle": "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
-      "originalDescription": "IRGC says it captured ‘intact’ US drone south of Qeshm Island Iran’s Islamic Revolutionary Guard Corps (IRGC) said on Sunday that its forces captured its 12th US MQM-170 drone in the sky \"completely intact\", south of Qeshm Island, using \"modern electronic warfare systems\". “Every drone captured from the skies of Iran is another sign of the heavy costs added to the record of American commanders; medals that this time indicate not honor, but the failure of their equipment against the knowledge and initiative of young Iranian officers,” the IRGC said in a statement carried by Tasnim news agency.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T17:54:05+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-captured-intact-us-drone-south-qeshm-island"
-    },
-    {
-      "id": "ad531b2c88498712",
-      "title": "Resident Arrested for Distributing Cannabis Narcotics in Riyadh",
-      "description": "Officers of the General Directorate of Mujahideen arrested a resident in Riyadh and took legal action in accordance with regulations.",
-      "originalTitle": "Warga Ditangkap karena Edarkan Bahan Ganja Narkotika di Riyadh",
-      "originalDescription": "Petugas Direktorat Umum Mujahidin menangkap seorang warga di Riyadh dan mengambil tindakan hukum sesuai peraturan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797180758833-prPgPbka.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T17:42:56+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/g1mz1e1z2"
-    },
-    {
-      "id": "732657be814f1a6e",
-      "title": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’",
-      "description": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’ Israel's new Foreign Minister Yair Lapid ruled out the establishment of a Palestinian state “in the coming years” on Sunday during a handover ceremony with his predecessor Gideon Saar. “Another truth, one that many of our friends around the world will not like to hear, is that a Palestinian state will not be established in the coming years,” he posted on X, saying that “it is not feasible from a security standpoint, and after October 7, there is no majority for it in Israel either.” “Relations with the Palestinians are not a zero-sum game. Our options are not a dangerous Palestinian terror state or nothing. There are many options in between,” he added. Lapid called for greater engagement with the international community to oppose claims Israel is committing genocide in Gaza and apartheid against Palestinians in the occupied West Bank. “If someone thinks there is apartheid here, we need to prove to them that there isn’t. If someone thinks there was a genocide in Gaza, we need to explain to them why that is a blood libel and how Hamas uses its children as ‘human shields’,” he continued. Part of this, he said, includes prosecuting “Jewish terrorism in Judea and Samaria”. He also called Palestinian suffering a “humanitarian tragedy” that does “nothing to contribute to Israel’s security”. “What we will offer is cautious progress, step by step. We will make a genuine effort to improve the situation with the Palestinians in Judea and Samaria and to implement President Trump’s 20-point plan in Gaza,” Lapid wrote on X. “We will fight Hamas, Hezbollah, and certainly Iran, but our goal is for the day to come when the State of Israel lives in peace with its neighbors.” אני רוצה להגיד משהו למי שמקשיב בחוץ: ישראל שאתם זוכרים וישראל שאתם אוהבים לא הלכה לשום מקום. היא פה, היא קיימת, ועכשיו היא גם חזרה לשלטון. ישראל הלכה לאיבוד לתקופה מסויימת, אבל היא מצאה מחדש את דרכה. אני לא מבקש שתאמינו לנו באופן",
-      "originalTitle": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’",
-      "originalDescription": "Israel's new foreign minister rules out Palestinian statehood ‘in the coming years’ Israel's new Foreign Minister Yair Lapid ruled out the establishment of a Palestinian state “in the coming years” on Sunday during a handover ceremony with his predecessor Gideon Saar. “Another truth, one that many of our friends around the world will not like to hear, is that a Palestinian state will not be established in the coming years,” he posted on X, saying that “it is not feasible from a security standpoint, and after October 7, there is no majority for it in Israel either.” “Relations with the Palestinians are not a zero-sum game. Our options are not a dangerous Palestinian terror state or nothing. There are many options in between,” he added. Lapid called for greater engagement with the international community to oppose claims Israel is committing genocide in Gaza and apartheid against Palestinians in the occupied West Bank. “If someone thinks there is apartheid here, we need to prove to them that there isn’t. If someone thinks there was a genocide in Gaza, we need to explain to them why that is a blood libel and how Hamas uses its children as ‘human shields’,” he continued. Part of this, he said, includes prosecuting “Jewish terrorism in Judea and Samaria”. He also called Palestinian suffering a “humanitarian tragedy” that does “nothing to contribute to Israel’s security”. “What we will offer is cautious progress, step by step. We will make a genuine effort to improve the situation with the Palestinians in Judea and Samaria and to implement President Trump’s 20-point plan in Gaza,” Lapid wrote on X. “We will fight Hamas, Hezbollah, and certainly Iran, but our goal is for the day to come when the State of Israel lives in peace with its neighbors.” אני רוצה להגיד משהו למי שמקשיב בחוץ: ישראל שאתם זוכרים וישראל שאתם אוהבים לא הלכה לשום מקום. היא פה, היא קיימת, ועכשיו היא גם חזרה לשלטון. ישראל הלכה לאיבוד לתקופה מסויימת, אבל היא מצאה מחדש את דרכה. אני לא מבקש שתאמינו לנו באופן ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T17:38:30+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/lapid-rules-out-palestinian-statehood-coming-years"
-    },
-    {
-      "id": "e483f370a5bbca48",
-      "title": "12-Year-Old Child in Bogor Drowns After Being Swept Away by Irrigation Canal Current While Bathing in the Rain",
-      "description": "A 12-year-old child in Bogor died after being swept away by the current of an irrigation channel while bathing in the rain. The victim was found in a bridge culvert.",
-      "originalTitle": "Bocah 12 Tahun di Bogor Tewas Terseret Arus Saluran Irigasi Saat Mandi Hujan",
-      "originalDescription": "Seorang anak 12 tahun di Bogor meninggal setelah terseret arus saluran irigasi saat mandi hujan. Korban ditemukan di gorong-gorong jembatan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/14/proses-evakuasi-bocah-di-bogor-setelah-terseret-arus-saluran-irigasi-saat-mandi-hujan-dokistimewa-1797181372619_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T17:33:29+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796761/bocah-12-tahun-di-bogor-tewas-terseret-arus-saluran-irigasi-saat-mandi-hujan"
-    },
-    {
-      "id": "51c9cd1f852b455c",
-      "title": "Acting US Embassy Official Discusses Strengthening Consular Cooperation with Saudi Foreign Ministry",
-      "description": "The acting official of the United States Embassy in Saudi Arabia, Jennifer Larson, met with the Saudi Deputy Foreign Minister for Consular Affairs, Khalid Al‑Qahtani.",
-      "originalTitle": "Pejabat Sementara Kedutaan AS Bahas Penguatan Kerja Sama Konsuler dengan Kemenlu Saudi",
-      "originalDescription": "Pejabat sementara Kedutaan Besar Amerika Serikat di Arab Saudi, Jennifer Larson, bertemu dengan Wakil Menteri Luar Negeri Saudi untuk Urusan Konsuler, Khalid Al-Qahtani.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797170732755-wWBNF8Rt.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T17:17:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/0byk2354k"
-    },
-    {
-      "id": "82cbce12b87a8909",
-      "title": "Six Palestinians killed in Gaza since Sunday morning, including a young girl",
-      "description": "Six Palestinians killed in Gaza since Sunday morning, including a young girl Four Palestinians were killed, and others injured in Israeli drone strikes south of Deir al-Balah, in central Gaza, Wafa news reported, bringing the death toll since Sunday morning to six. Al-Aqsa Martyrs Hospital told Wafa it had received four bodies and several injured people following the strikes. Earlier, a young girl was killed by Israeli occupation forces' gunfire east of Deir al-Balah. Another Palestinian died from after being wounded by Israeli shelling in Khan Younis, in an attack that also wounded a child. Gaza’s Health Ministry said that at least 10 people have been killed and 29 wounded in Israeli attacks across the strip in the last 24 hours.",
-      "originalTitle": "Six Palestinians killed in Gaza since Sunday morning, including a young girl",
-      "originalDescription": "Six Palestinians killed in Gaza since Sunday morning, including a young girl Four Palestinians were killed, and others injured in Israeli drone strikes south of Deir al-Balah, in central Gaza, Wafa news reported, bringing the death toll since Sunday morning to six. Al-Aqsa Martyrs Hospital told Wafa it had received four bodies and several injured people following the strikes. Earlier, a young girl was killed by Israeli occupation forces' gunfire east of Deir al-Balah. Another Palestinian died from after being wounded by Israeli shelling in Khan Younis, in an attack that also wounded a child. Gaza’s Health Ministry said that at least 10 people have been killed and 29 wounded in Israeli attacks across the strip in the last 24 hours.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T17:01:20+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/six-palestinians-killed-gaza-sunday-morning-including-young-girl"
-    },
-    {
-      "id": "f049c60d59461905",
-      "title": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today",
-      "description": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today Iran’s Islamic Revolutionary Guard Corps (IRGC) said that two more “rogue oil tankers” exploded and caught fire “after colliding with naval mines”, bring the total number of tanker explosions to five on Sunday. One of the tankers exploded north of Iran’s Qeshm Island and the other was hit in the eastern part of the waterway. Earlier on Sunday, the IRGC’s navy was quoted as saying by Fars news agency that three tankers had hit naval mines in the Strait of Hormuz since Saturday night - one in the eastern part and two others in the waters north of Ghanem Island. The navy warned against vessels \"defying regulations or testing unauthorised routes\", adding that any violation “will be met with decisive action”. The IRGC advised “smugglers” operating under the “command” of the US military Central Command (Centcom) to send images of the explosions to US Treasury Secretary Scott Bessent so he can \"consider the damaged credibility of the US military and the costs of this confrontation\".",
-      "originalTitle": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today",
-      "originalDescription": "IRGC says five oil tankers exploded after hitting Hormuz naval mines today Iran’s Islamic Revolutionary Guard Corps (IRGC) said that two more “rogue oil tankers” exploded and caught fire “after colliding with naval mines”, bring the total number of tanker explosions to five on Sunday. One of the tankers exploded north of Iran’s Qeshm Island and the other was hit in the eastern part of the waterway. Earlier on Sunday, the IRGC’s navy was quoted as saying by Fars news agency that three tankers had hit naval mines in the Strait of Hormuz since Saturday night - one in the eastern part and two others in the waters north of Ghanem Island. The navy warned against vessels \"defying regulations or testing unauthorised routes\", adding that any violation “will be met with decisive action”. The IRGC advised “smugglers” operating under the “command” of the US military Central Command (Centcom) to send images of the explosions to US Treasury Secretary Scott Bessent so he can \"consider the damaged credibility of the US military and the costs of this confrontation\".",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/yemen-taiz-province-fighter-giants-october-2026-handout-afp.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T16:54:31+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-oil-tankers-exploded-after-hitting-hormuz-naval-mines"
-    },
-    {
-      "id": "f71314b4864bb8ba",
-      "title": "Sweden’s war on ‘Islamism’ is shutting down Muslim schools, charities and associations",
-      "description": "Sweden’s war on ‘Islamism’ is shutting down Muslim schools, charities and associations Submitted by Reem Aouir on Sun, 12/13/2026 - 12:12 A submission to the UN racial discrimination committee accuses Sweden of embedding anti-Muslim rhetoric in state policy Swedish prime minister, Ulf Kristersson, and newly appointed foreign minister, Ebba Busch, wave after the new cabinet is presented to parliament in Stockholm, 4 December 2026 (Jonathan Nackstrand/AFP) Off Muslim organisations in Sweden have accused the state of institutionalising Islamophobia, saying that Muslim schools, associations and charities have been closed or defunded over vague accusations of \"Islamism\" and \"extremism\". The accusations are set out in a shadow report submitted by the Swedish Muslims in Cooperation Network to the UN Committee on the Elimination of Racial Discrimination (CERD) in October 2025, as part of the committee's review of Sweden. The report says that Sweden is failing to comply with articles 2, 3, 4, 5, 6 and 7 of the International Convention on the Elimination of All Forms of Racial Discrimination (ICERD). \"These developments reveal a pattern of state actions where Islamophobia is no longer merely tolerated; it is becoming institutionalised,\" the report stated. The crackdown has intensified under the centre-right government that took office in 2022, whose reliance on parliamentary support from the far-right Sweden Democrats has given the party significant influence over policies affecting Muslim communities. A briefing provided to Middle East Eye by Islamic Relief details the latest developments, including the withdrawal of Swedish government funding from Islamic Relief, a leading faith-based NGO, despite investigations finding no evidence that the organisation or its leadership supported violence or opposed democracy. In the past 10 years, Muslim organisations have seen repressive policies and a hostile media narrative in Sweden, while also being accused of being a \"Trojan horse\"",
-      "originalTitle": "Sweden’s war on ‘Islamism’ is shutting down Muslim schools, charities and associations",
-      "originalDescription": "Sweden’s war on ‘Islamism’ is shutting down Muslim schools, charities and associations Submitted by Reem Aouir on Sun, 12/13/2026 - 12:12 A submission to the UN racial discrimination committee accuses Sweden of embedding anti-Muslim rhetoric in state policy Swedish prime minister, Ulf Kristersson, and newly appointed foreign minister, Ebba Busch, wave after the new cabinet is presented to parliament in Stockholm, 4 December 2026 (Jonathan Nackstrand/AFP) Off Muslim organisations in Sweden have accused the state of institutionalising Islamophobia, saying that Muslim schools, associations and charities have been closed or defunded over vague accusations of \"Islamism\" and \"extremism\". The accusations are set out in a shadow report submitted by the Swedish Muslims in Cooperation Network to the UN Committee on the Elimination of Racial Discrimination (CERD) in October 2025, as part of the committee's review of Sweden. The report says that Sweden is failing to comply with articles 2, 3, 4, 5, 6 and 7 of the International Convention on the Elimination of All Forms of Racial Discrimination (ICERD). \"These developments reveal a pattern of state actions where Islamophobia is no longer merely tolerated; it is becoming institutionalised,\" the report stated. The crackdown has intensified under the centre-right government that took office in 2022, whose reliance on parliamentary support from the far-right Sweden Democrats has given the party significant influence over policies affecting Muslim communities. A briefing provided to Middle East Eye by Islamic Relief details the latest developments, including the withdrawal of Swedish government funding from Islamic Relief, a leading faith-based NGO, despite investigations finding no evidence that the organisation or its leadership supported violence or opposed democracy. In the past 10 years, Muslim organisations have seen repressive policies and a hostile media narrative in Sweden, while also being accused of being a \"Trojan horse\" ",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Swedish%20Prime%20Minister%20Ulf%20Kristersson%20and%20newly%20appointed%20Foreign%20Minister%20Ebba%20Busch%20wave%20after%20the%20new%20cabinet%20is%20presented%20to%20parliament%20in%20Stockholm%2C%204%20December%202026%20%28Jonathan%20Nackstrand%20AFP%29.jpg.jpg?itok=V-s5Pa8e",
-      "category": "Muslim World",
-      "tags": [
-        "Muslim World",
-        "The Quran and Hadith",
-        "Islamophobia and Discrimination",
-        "Mosques and Civilization",
-        "Social and Humanitarian"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T16:49:17+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/swedens-right-wing-shift-puts-muslim-institutions-under-growing-pressure"
-    },
-    {
-      "id": "6d9d25dd526f104b",
-      "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-      "description": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
-      "originalTitle": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-      "originalDescription": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e93a8888d-1797165992.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T16:39:22+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are"
-    },
-    {
-      "id": "3c2d7f148aa11e5c",
-      "title": "Jerusalem Daily: Israelis protest new government",
-      "description": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
-      "originalTitle": "Jerusalem Daily: Israelis protest new government",
-      "originalDescription": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797179497.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T16:32:36+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government"
     }
   ]
 }
