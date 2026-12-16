@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T02:56:41.294258+00:00",
+  "lastUpdated": "2026-12-16T03:58:02.164316+00:00",
   "total": 500,
-  "newArticles": 221,
+  "newArticles": 241,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 4,
       "filtered": 21,
-      "filteredFootball": 0,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 17,
+      "filtered": 83,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
+      "accepted": 24,
+      "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -158,8 +158,8 @@
       "accepted": 0,
       "filtered": 10,
       "filteredFootball": 0,
-      "translated": 8,
-      "translationPartial": 2,
+      "translated": 9,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 9,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,241 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 321,
+    "translatedArticles": 324,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8226
+    "cacheEntries": 8268
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "ff5a45cc71fe9572",
+      "title": "Barescrem Sita's 4 Money Duit from Irjen Dedy's new suspect in the Makar Case",
+      "description": "Barescream set three new suspects in the alleged plot against Prabowo. Barescream also confiscated money in four currency from one of the suspects.",
+      "originalTitle": "Bareskrim Sita Duit 4 Mata Uang dari Irjen Dedy Tersangka Baru Kasus Makar",
+      "originalDescription": "Bareskrim menetapkan 3 tersangka baru kasus dugaan makar terhadap Prabowo. Bareskrim juga menyita duit dalam empat mata uang dari salah satu tersangka.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/tiga-tersangka-baru-kasus-dugaan-makar-polisi-sita-37-senjata-api-1797349616137_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:52:53+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800248/bareskrim-sita-duit-4-mata-uang-dari-irjen-dedy-tersangka-baru-kasus-makar"
+    },
+    {
+      "id": "d32c759f882e0a8c",
+      "title": "Saudi Arabia called for the protection of the shipping lane to prevent energy interference",
+      "description": "Saudi Foreign Minister Faisal bin Farhan calling for the protection of his vital shipping and infrastructure...",
+      "originalTitle": "Arab Saudi serukan perlindungan jalur pelayaran cegah gangguan energi",
+      "originalDescription": "Menteri Luar Negeri Arab Saudi Faisal bin Farhan menyerukan perlindungan jalur pelayaran dan infrastruktur penting ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2025/07/30/XxjpbeE007127_20250602_PEPFN0A001.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:52:11+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923343/arab-saudi-serukan-perlindungan-jalur-pelayaran-cegah-gangguan-energi"
+    },
+    {
+      "id": "2b52143de51d63c8",
+      "title": "Teenagers Climbing Down Tree in Mount Arjuno",
+      "description": "A young, initials MK-based climber was killed after a branch fell on Mount Arjuno. The victim was hit by a twig on the way down.",
+      "originalTitle": "Pendaki Remaja Tewas Tertimpa Ranting Pohon di Gunung Arjuno",
+      "originalDescription": "Seorang pendaki muda asal Surabaya berinisial MK (17) tewas usai tertimpa ranting pohon di Gunung Arjuno. Korban tertimpa ranting saat jalur turun.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/20/karhutla-gunung-arjuno-welirang-1792461436747_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:42:47+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800225/pendaki-remaja-tewas-tertimpa-ranting-pohon-di-gunung-arjuno"
+    },
+    {
+      "id": "06e92d22dd1ff5ff",
+      "title": "Extend access & quality education infrastructure",
+      "description": "The development of education infrastructure became one of the big government agenda throughout 2026. Not just...",
+      "originalTitle": "Ikhtiar perluas akses & kualitas infrastruktur pendidikan",
+      "originalDescription": "Pembangunan infrastruktur pendidikan menjadi salah satu agenda besar pemerintah sepanjang 2026. Tidak hanya ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/111167.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:38:14+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923301/ikhtiar-perluas-akses-kualitas-infrastruktur-pendidikan"
+    },
+    {
+      "id": "0ec749ffd911f497",
+      "title": "_",
+      "description": "Heavy rain in the West Bogor caused an avalanche of 15 meters, pulverizing the walls. Residents evacuate, no casualties.",
+      "originalTitle": "Tembok Rumah Ambruk Imbas Tebing Longsor di Bogor, Penghuni Diungsikan",
+      "originalDescription": "Hujan deras di Bogor Barat menyebabkan longsor tebing 15 meter, ambrukkan tembok rumah. Penghuni mengungsi, tidak ada korban jiwa.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/longsor-di-bogor-1797391277960_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:21:56+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800202/tembok-rumah-ambruk-imbas-tebing-longsor-di-bogor-penghuni-diungsikan"
+    },
+    {
+      "id": "896014e4ce727328",
+      "title": "England, Korsel, Mexico, Saudi Arabia led the president of G20 2027-2030",
+      "description": "England, South Korea, Mexico, and Saudi Arabia will run the G20 presidency from 2027 to 2030, so one of...",
+      "originalTitle": "Inggris, Korsel, Meksiko, Arab Saudi pimpin presidensi G20 2027-2030",
+      "originalDescription": "Inggris, Korea Selatan, Meksiko, dan Arab Saudi akan menjabat presidensi G20 dari 2027 hingga 2030, demikian salah satu ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/thumbs_b_c_2ac87da370ed00950d4a2cd7894c8255.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:14:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923241/inggris-korsel-meksiko-arab-saudi-pimpin-presidensi-g20-2027-2030"
+    },
+    {
+      "id": "6f8e7f00f6e47c00",
+      "title": "Huawei and Shaoxing Converter Station Increase System O & M UHV via Integrating Computer and Network",
+      "description": "SHAOXING CONVERTER STATION is one of the receiving points in the ultra-voltage transmission network...",
+      "originalTitle": "Huawei dan Shaoxing Converter Station Tingkatkan Sistem O&M UHV melalui Integrasi Komputasi dan Jaringan",
+      "originalDescription": "SHAOXING CONVERTER STATION merupakan salah satu titik penerima dalam jaringan transmisi arus searah tegangan ultra ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/Huawei-and-Shaoxing-Converter.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T03:06:38+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923235/huawei-dan-shaoxing-converter-station-tingkatkan-sistem-om-uhv-melalui-integrasi-komputasi-dan-jaringan"
+    },
+    {
+      "id": "e0777b1e4d0bac6d",
+      "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+      "description": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+      "originalTitle": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+      "originalDescription": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ilahn-presser-AH-1797384153.jpg?resize=1920%2C1440",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T03:06:25+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks"
+    },
+    {
+      "id": "a6aabba729f35696",
+      "title": "MPR emphasize comprehensive study value add PPHN on RPJPN 2025-2045",
+      "description": "Vice Chairman of MPR RI Mohamad Sohibul Faith emphasizes the importance of comprehensive studies to ensure a plus value...",
+      "originalTitle": "MPR tekankan kajian komprehensif nilai tambah PPHN di RPJPN 2025-2045",
+      "originalDescription": "Wakil Ketua MPR RI Mohamad Sohibul Iman menekankan pentingnya pengkajian komprehensif untuk memastikan nilai tambah ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/Wakil-Ketua-MPR-RI-Mohamad-Sohibul-Iman-26112026.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T02:53:42+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923214/mpr-tekankan-kajian-komprehensif-nilai-tambah-pphn-di-rpjpn-2025-2045"
+    },
     {
       "id": "4d91dd1e78e40fd4",
       "title": "The explosion outside Pakistan police station caused 10 fatalities",
@@ -286,6 +511,31 @@
       "region": "",
       "publishedAt": "2026-12-16T02:30:31+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5923172/ledakan-di-luar-kantor-polisi-di-pakistan-sebabkan-10-korban-jiwa"
+    },
+    {
+      "id": "6fafaba253bb8071",
+      "title": "Don't assume Generation Z will be like us",
+      "description": "Kiai Anwar warned NU to prepare a relevant approach for generation Z. He emphasized solidarity and strengthening NU's capacity.",
+      "originalTitle": "Wakil Rais Aam PBNU: Jangan Berasumsi Generasi Z Akan Ber-NU seperti Kita",
+      "originalDescription": "Kiai Anwar mengingatkan NU agar menyiapkan pendekatan yang relevan bagi generasi Z. Ia menekankan soliditas dan penguatan kapasitas umat NU.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kh-anwar-iskandar-witno_1797388812.webp",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T02:30:18+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/wakil-rais-aam-pbnu-jangan-berasumsi-generasi-z-akan-ber-nu-seperti-kita-cemuc"
     },
     {
       "id": "1ccb9845af1a12f9",
@@ -12575,256 +12825,6 @@
       "region": "",
       "publishedAt": "2026-12-13T15:45:20+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5918751/bpkh-dorong-perbankan-syariah-berinovasi-gaet-generasi-z-dan-milenial"
-    },
-    {
-      "id": "44605dec5d8c675f",
-      "title": "Literature, Publishing and Translation Commission launches “The Experience of Al-Thubaiti” at Riyadh International Book Fair 2026",
-      "description": "RIYADH —The Literature, Publishing and Translation Commission has launched The Experience of Al-Thubaiti, a collection of critical readings on the career and work of Saudi poet Mohammed Al-Thubaiti. The launch ceremony took place at the Riyadh International Book Fair 2026. The book is the second publication in the “Poetic Experience” series, launched by the Saudi Criticism Lab, to examine influential characteristics in modern Saudi poetry and review the creative and artistic contributions of it. Khalid Al-Samti, General Manager of Literature Sector, said that the publication builds on the Saudi Criticism Lab’s work. Established in 2024, the lab aims to strengthen criticism in literature and arts, document the outputs, and make them accessible to researchers and readers. **media[2808917]** He said the lab was established to meet the literary community’s need for a reference that preserves critical contributions and for interactive platforms where both critics and researchers can develop reading approaches and engage a new generation of critics. In his speech, Al-Samti highlighted the lab’s achievements since its launch. It has produced more than 170 articles on literature, the arts, and research studies across nine critical disciplines. It has also established 25 partnerships with academic and cultural institutions, primarily Saudi universities; organized 14 activities; and taken part in nine cultural events across five Arab countries. Its local and international events have attracted more than 10,000 visitors. On the main stage at the book fair, the ceremony opened with an introduction to the “Poetic Experience” series, which was launched by the Saudi Criticism Lab. It also discussed the series’ first publication, which featured critical readings of Prince Badr bin Abdulmohsin’s poetic world and the lasting influence of his work. The commission then announced the launching of the series' second publication, The Experience of Al-Thubaiti. The book features 15 critica",
-      "originalTitle": "Literature, Publishing and Translation Commission launches “The Experience of Al-Thubaiti” at Riyadh International Book Fair 2026",
-      "originalDescription": "RIYADH —The Literature, Publishing and Translation Commission has launched The Experience of Al-Thubaiti, a collection of critical readings on the career and work of Saudi poet Mohammed Al-Thubaiti. The launch ceremony took place at the Riyadh International Book Fair 2026. The book is the second publication in the “Poetic Experience” series, launched by the Saudi Criticism Lab, to examine influential characteristics in modern Saudi poetry and review the creative and artistic contributions of it. Khalid Al-Samti, General Manager of Literature Sector, said that the publication builds on the Saudi Criticism Lab’s work. Established in 2024, the lab aims to strengthen criticism in literature and arts, document the outputs, and make them accessible to researchers and readers. **media[2808917]** He said the lab was established to meet the literary community’s need for a reference that preserves critical contributions and for interactive platforms where both critics and researchers can develop reading approaches and engage a new generation of critics. In his speech, Al-Samti highlighted the lab’s achievements since its launch. It has produced more than 170 articles on literature, the arts, and research studies across nine critical disciplines. It has also established 25 partnerships with academic and cultural institutions, primarily Saudi universities; organized 14 activities; and taken part in nine cultural events across five Arab countries. Its local and international events have attracted more than 10,000 visitors. On the main stage at the book fair, the ceremony opened with an introduction to the “Poetic Experience” series, which was launched by the Saudi Criticism Lab. It also discussed the series’ first publication, which featured critical readings of Prince Badr bin Abdulmohsin’s poetic world and the lasting influence of his work. The commission then announced the launching of the series' second publication, The Experience of Al-Thubaiti. The book features 15 critica",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808920.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T15:43:38+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666930/saudi-arabia/literature-publishing-and-translation-commission-launches-the-experience-of-al-thubaiti-at-riyadh-international-book-fair-2026"
-    },
-    {
-      "id": "44f60138c1589766",
-      "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-      "description": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-      "originalTitle": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-      "originalDescription": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T122212Z_1993212038_RC286PADNPUZ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1797111397.jpg?resize=1920%2C1440",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T15:35:31+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill"
-    },
-    {
-      "id": "291b7c3bac7e5634",
-      "title": "Immigration explains how to update worker passport data via Absher Business",
-      "description": "The Saudi Arabian General Directorate of Immigration announced that passport data updates for workers can now be done online through the Absher Business platform.",
-      "originalTitle": "Imigrasi jelaskan cara perbarui data paspor pekerja lewat Absher Business",
-      "originalDescription": "Direktorat Jenderal Imigrasi Arab Saudi mengumumkan pemutakhiran data paspor pekerja kini bisa dilakukan secara daring melalui platform Absher Business.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797175340270-DV_qG4SH.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T15:31:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/oa1g2i6pb"
-    },
-    {
-      "id": "ff63eacfb7eaa1f2",
-      "title": "The Cipayaeun River Overflowed, Flooding Residents' Homes After a Levee Breached",
-      "description": "The flood that struck the housing in Tangerang, caused by the breach of the Cipayaeun River embankment. BPBD assures that the water has receded and there are no victims.",
-      "originalTitle": "Sungai Cipayaeun Meluap Bikin Rumah Warga Kebanjiran gegara Tanggul Jebol",
-      "originalDescription": "Banjir yang melanda perumahan di Tangerang, akibat tanggul Sungai Cipayaeun jebol. BPBD memastikan air surut dan tidak ada korban.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/13/banjir-yang-melanda-perumahan-di-tangerang-akibat-tanggul-jebol-dokbpbd-provinsi-banten-1797175729615_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T15:31:32+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8796706/sungai-cipayaeun-meluap-bikin-rumah-warga-kebanjiran-gegara-tanggul-jebol"
-    },
-    {
-      "id": "3d5819084edefb0f",
-      "title": "Indonesian National Armed Forces Commander inspects the bodies of helicopter accident victims in Cimahi",
-      "description": "Indonesian National Armed Forces Commander General Agus Subiyanto inspected Dustira Hospital in Cimahi City, West Java, on Sunday night, ...",
-      "originalTitle": "Panglima TNI tinjau jenazah korban kecelakaan helikopter di Cimahi",
-      "originalDescription": "Panglima TNI Jenderal TNI Agus Subiyanto meninjau Rumah Sakit (RS) Dustira, Kota Cimahi, Jawa Barat, pada Minggu malam, ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/IMG_5592.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T15:26:07+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918711/panglima-tni-tinjau-jenazah-korban-kecelakaan-helikopter-di-cimahi"
-    },
-    {
-      "id": "f9de743647628e51",
-      "title": "Getting to Know the Types of Bicycle Brakes, from Rim Brakes to Disc Brakes",
-      "description": "The brake is one of the most important components of a bicycle because it functions to regulate speed while also helping ...",
-      "originalTitle": "Mengenal jenis-jenis rem sepeda, dari rim brake hingga disc brake",
-      "originalDescription": "Rem merupakan salah satu komponen paling penting pada sepeda karena berfungsi mengatur kecepatan sekaligus membantu ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2021/04/03/Kemenperin-Tingkatkan-Pasar-Sepeda-Lokal-030421-ol-1.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:53:35+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918675/mengenal-jenis-jenis-rem-sepeda-dari-rim-brake-hingga-disc-brake"
-    },
-    {
-      "id": "a850924b828492d7",
-      "title": "Here are the differences between aluminum, carbon, and steel frames on bicycles",
-      "description": "The frame is one of the main components that determine the character of a bicycle. In addition to serving as the ...",
-      "originalTitle": "Ini bedanya frame aluminium, carbon, dan steel pada sepeda",
-      "originalDescription": "Frame atau rangka merupakan salah satu komponen utama yang menentukan karakter sebuah sepeda. Selain menjadi tempat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2022/04/01/IMG-20220330-WA0000.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:46:04+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918663/ini-bedanya-frame-aluminium-carbon-dan-steel-pada-sepeda"
-    },
-    {
-      "id": "be7b9c3fbd93fdc8",
-      "title": "The Ministry of Foreign Affairs confirms that 40 Indonesian citizens were victims of a massive factory explosion in Serbia.",
-      "description": "The Indonesian Ministry of Foreign Affairs (Kemlu) confirmed that approximately 40 Indonesian citizens (WNI) were victims of the explosion ...",
-      "originalTitle": "Kemlu benarkan 40 WNI jadi korban ledakan dahsyat pabrik di Serbia",
-      "originalDescription": "Kementerian Luar Negeri (Kemlu) RI memastikan ada sekitar 40 warga negara Indonesia (WNI) yang menjadi korban ledakan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/thumbs_b_c_793156cb6719d174dab336e6532d9967.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:45:28+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918659/kemlu-benarkan-40-wni-jadi-korban-ledakan-dahsyat-pabrik-di-serbia"
-    },
-    {
-      "id": "298a903f7b163154",
-      "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-      "description": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
-      "originalTitle": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-      "originalDescription": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797172783.jpg?resize=1626%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T14:41:10+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security"
-    },
-    {
-      "id": "3e842b399126a1f7",
-      "title": "AlUla Habitat Restoration bolsters Saudi Arabia’s drive to protect Arabian oryx",
-      "description": "ALULA — The Royal Commission for AlUla, in partnership with the National Center for Wildlife (NCW), is spearheading an ambitious drive to revive natural habitats, restore ecological balance and reintroduce native wildlife. These concerted efforts are strengthening Saudi Arabia’s wildlife conservation initiatives and advancing the protection and preservation of the Arabian oryx. **media[2808860]** Sharaan National Park has reported positive signs of successful reintroduction and breeding of the species in its natural habitat, demonstrating the effectiveness of ecosystem restoration and vegetation development programs. These achievements align with the International Union for Conservation of Nature (IUCN) reclassifying the Arabian oryx on its Red List from \"Endangered\" to \"Near Threatened,\" marking an improvement of four conservation status categories since the species' extinction in the wild in 1972. **media[2808862]** Sharaan National Park has seen the release of 1,449 wild animals, with Arabian oryx accounting for 340, or about 23.5 percent. The oryx population in AlUla's reserves has now surpassed 400, up from none in 2019, and there are encouraging indications of natural reproduction. These results stem from the collaboration between the Royal Commission for AlUla and NCW, which included the transfer of 94 Arabian oryx to the commission. Habitat restoration efforts have also involved planting around 640,000 native trees and shrubs across AlUla, including 540,000 seedlings of 60 species in the park, with a survival rate exceeding 90 percent. Furthermore, approximately 5,100 hectares of natural rangelands have been rehabilitated. **media[2808859]** These initiatives are part of the commission’s strategy to preserve natural heritage, restore ecological balance, and promote biodiversity, supporting the Saudi Green Initiative and Saudi Vision 2030.",
-      "originalTitle": "AlUla Habitat Restoration bolsters Saudi Arabia’s drive to protect Arabian oryx",
-      "originalDescription": "ALULA — The Royal Commission for AlUla, in partnership with the National Center for Wildlife (NCW), is spearheading an ambitious drive to revive natural habitats, restore ecological balance and reintroduce native wildlife. These concerted efforts are strengthening Saudi Arabia’s wildlife conservation initiatives and advancing the protection and preservation of the Arabian oryx. **media[2808860]** Sharaan National Park has reported positive signs of successful reintroduction and breeding of the species in its natural habitat, demonstrating the effectiveness of ecosystem restoration and vegetation development programs. These achievements align with the International Union for Conservation of Nature (IUCN) reclassifying the Arabian oryx on its Red List from \"Endangered\" to \"Near Threatened,\" marking an improvement of four conservation status categories since the species' extinction in the wild in 1972. **media[2808862]** Sharaan National Park has seen the release of 1,449 wild animals, with Arabian oryx accounting for 340, or about 23.5 percent. The oryx population in AlUla's reserves has now surpassed 400, up from none in 2019, and there are encouraging indications of natural reproduction. These results stem from the collaboration between the Royal Commission for AlUla and NCW, which included the transfer of 94 Arabian oryx to the commission. Habitat restoration efforts have also involved planting around 640,000 native trees and shrubs across AlUla, including 540,000 seedlings of 60 species in the park, with a survival rate exceeding 90 percent. Furthermore, approximately 5,100 hectares of natural rangelands have been rehabilitated. **media[2808859]** These initiatives are part of the commission’s strategy to preserve natural heritage, restore ecological balance, and promote biodiversity, supporting the Saudi Green Initiative and Saudi Vision 2030.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2808861.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:31:51+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666927/saudi-arabia/alula-habitat-restoration-bolsters-saudi-arabias-drive-to-protect-arabian-oryx"
     }
   ]
 }
