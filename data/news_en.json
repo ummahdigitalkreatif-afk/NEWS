@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T02:10:58.818321+00:00",
+  "lastUpdated": "2026-12-16T02:56:41.294258+00:00",
   "total": 500,
-  "newArticles": 238,
+  "newArticles": 221,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 4,
       "filtered": 21,
-      "filteredFootball": 1,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 30,
+      "raw": 31,
       "accepted": 2,
-      "filtered": 28,
+      "filtered": 29,
       "filteredFootball": 0,
-      "translated": 30,
+      "translated": 31,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 4,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 14,
-      "filtered": 86,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 26,
-      "filtered": 24,
+      "accepted": 23,
+      "filtered": 27,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -155,11 +155,11 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 0,
-      "translated": 10,
-      "translationPartial": 0,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
       "error": null
     },
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
@@ -255,13 +255,88 @@
     "translatedArticles": 321,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8200
+    "cacheEntries": 8226
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "4d91dd1e78e40fd4",
+      "title": "The explosion outside Pakistan police station caused 10 fatalities",
+      "description": "At least two people were killed and eight others injured in an explosion outside of the police station in Sindh province,",
+      "originalTitle": "Ledakan di luar kantor polisi di Pakistan sebabkan 10 korban jiwa",
+      "originalDescription": "Setidaknya dua orang tewas dan delapan lainnya terluka dalam sebuah ledakan di luar kantor polisi di provinsi Sindh, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/CjkinzN000027_20261215_CBMFN0A001.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T02:30:31+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923172/ledakan-di-luar-kantor-polisi-di-pakistan-sebabkan-10-korban-jiwa"
+    },
+    {
+      "id": "1ccb9845af1a12f9",
+      "title": "Weather Warning: Dust and Wind High Landa County Riyadh · Global Voices",
+      "description": "The National Meteorological Center is warning for dust and heavy winds in Riyadh today, impacting at a distance in the capital and a number of surrounding areas.",
+      "originalTitle": "Peringatan Cuaca: Debu dan Angin Kencang Landa Wilayah Riyadh",
+      "originalDescription": "Pusat Meteorologi Nasional memperingatkan debu dan angin kencang di Riyadh hari ini, berdampak pada jarak pandang di ibu kota dan sejumlah wilayah sekitarnya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797371730389-w38DTRK7.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T02:26:20+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/ejlt1vk96"
+    },
+    {
+      "id": "207d5cf6412b40cc",
+      "title": "10.396 Hunian Land Field Field Allocated in the Second Year of the Property Balance Program",
+      "description": "The Riyadh City Royal Authority announced the electronic lottery results for the purchase of residential land, with the allocation of 10.396 land fields in 13 areas in the second year of the Property Balance Program.",
+      "originalTitle": "10.396 Bidang Tanah Hunian Dialokasikan pada Tahun Kedua Program Keseimbangan Properti",
+      "originalDescription": "Otoritas Kerajaan Kota Riyadh mengumumkan hasil undian elektronik untuk pembelian tanah hunian, dengan alokasi 10.396 bidang tanah di 13 kawasan pada tahun kedua Program Keseimbangan Properti.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797372418630-sD9tDKhV.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T02:10:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/z1rw4cnkd"
+    },
     {
       "id": "162dd1013e145855",
       "title": "I broke $1.8 billion of nine countries including RI",
@@ -12750,81 +12825,6 @@
       "region": "",
       "publishedAt": "2026-12-13T14:31:51+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666927/saudi-arabia/alula-habitat-restoration-bolsters-saudi-arabias-drive-to-protect-arabian-oryx"
-    },
-    {
-      "id": "f3b06d91246fefe9",
-      "title": "Want to get married but afraid of commitment? Here are 8 reasons why",
-      "description": "Marriage is one of the major decisions in a person's life. For some people, building a household ...",
-      "originalTitle": "Ingin menikah tetapi takut berkomitmen? Ini 8 penyebabnya",
-      "originalDescription": "Menikah merupakan salah satu keputusan besar dalam kehidupan seseorang. Bagi sebagian orang, membangun rumah tangga ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/04/02/Pernikahan-Dude-Alyssa-220314-adm-2.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:29:17+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918639/ingin-menikah-tetapi-takut-berkomitmen-ini-8-penyebabnya"
-    },
-    {
-      "id": "b52484fa202a4e45",
-      "title": "Bicycle frame size based on height: here is the guide",
-      "description": "Choosing a bicycle is not sufficient by considering only the design, price, or the type of components used. One of the things ...",
-      "originalTitle": "Ukuran frame sepeda berdasarkan tinggi badan, ini panduannya",
-      "originalDescription": "Memilih sepeda tidak cukup hanya mempertimbangkan desain, harga, atau jenis komponen yang digunakan. Salah satu hal ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2020/09/13/antarafoto-generasi-terbaru-patrol-130920-adm-4.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:19:39+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918627/ukuran-frame-sepeda-berdasarkan-tinggi-badan-ini-panduannya"
-    },
-    {
-      "id": "3ce49200e6a60946",
-      "title": "Saudi Stock Index Closed Down at 10,110.56 Points, with Transactions Worth IDR 1.6 Trillion",
-      "description": "The main index of the Saudi Stock Exchange closed down 35.37 points, while the parallel market index rose 18.87 points, according to a daily economic report.",
-      "originalTitle": "Indeks Saham Saudi Ditutup Turun ke 10.110,56 Poin, Transaksi Rp1,6 Triliun",
-      "originalDescription": "Indeks utama Bursa Saham Arab Saudi ditutup melemah 35,37 poin, sementara indeks pasar paralel naik 18,87 poin, menurut laporan ekonomi harian.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797171318512-Y2Ylf73w.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T14:15:37+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/01db5d2ar"
     }
   ]
 }
