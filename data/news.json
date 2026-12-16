@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T05:55:49.610357+00:00",
+  "lastUpdated": "2026-12-16T07:13:48.158881+00:00",
   "total": 500,
-  "newArticles": 224,
+  "newArticles": 219,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 22,
       "filtered": 28,
-      "filteredFootball": 13,
+      "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7b3c6ffaf020>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,118 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 176,
+    "translatedArticles": 177,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8310
+    "cacheEntries": 8329
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6a8bf49a5e4db77f",
+      "title": "Jumlah korban jiwa ledakan tambang batu bara di India meningkat menjadi 18",
+      "description": "Upaya penyelamatan terhambat oleh gas beracun, panas, dan puing-puing, sementara harapan bagi para korban selamat semakin memudar.",
+      "originalTitle": "India coal mine blast death toll rises to 18",
+      "originalDescription": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T052050Z_752523834_RC2S8PAM6TOH_RTRMADP_3_INDIA-BLAST-MINE-1797401476.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T06:55:11+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+    },
+    {
+      "id": "eee89093a791d345",
+      "title": "Mengenal skizofrenia dan gejala yang perlu diwaspadai",
+      "description": "Skizofrenia merupakan salah satu gangguan kesehatan mental yang masih sering disalahpahami masyarakat. Kondisi ini ...",
+      "originalTitle": "Mengenal skizofrenia dan gejala yang perlu diwaspadai",
+      "originalDescription": "Skizofrenia merupakan salah satu gangguan kesehatan mental yang masih sering disalahpahami masyarakat. Kondisi ini ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2021/10/04/Screenshot_2021-10-04-09-02-21-60_copy_1024x683.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T06:23:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923520/mengenal-skizofrenia-dan-gejala-yang-perlu-diwaspadai"
+    },
+    {
+      "id": "6e4da80fd7143db0",
+      "title": "68 Polisi Jadi Petugas Haji, Perkuat Perlindungan Jamaah Hingga Layanan Lansia",
+      "description": "JAKARTA — Polri menyiapkan sebanyak 68 personel untuk bertugas di Arab Saudi guna membantu pelayanan serta memperkuat perlindungan jamaah haji tahun 1448 Hijriah/2027 Masehi. Karo Watpers SSDM Polri Brigjen Pol...",
+      "originalTitle": "68 Polisi Jadi Petugas Haji, Perkuat Perlindungan Jamaah Hingga Layanan Lansia",
+      "originalDescription": "JAKARTA — Polri menyiapkan sebanyak 68 personel untuk bertugas di Arab Saudi guna membantu pelayanan serta memperkuat perlindungan jamaah haji tahun 1448 Hijriah/2027 Masehi. Karo Watpers SSDM Polri Brigjen Pol...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215090950-329.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika",
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T06:19:44+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq4k8w483/68-polisi-jadi-petugas-haji-perkuat-perlindungan-jamaah-hingga-layanan-lansia"
+    },
+    {
+      "id": "c1f119999a685ba9",
+      "title": "Jumlah korban tewas akibat ledakan tambang di India naik menjadi setidaknya 18.",
+      "description": "Penyelamat telah menjemput tujuh jenazah lagi dari sebuah tambang di India, di mana jumlah korban tewas akibat ledakan telah mencapai 18.",
+      "originalTitle": "Death toll from India’s mine blast rises to at least 18",
+      "originalDescription": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797400329.jpg?resize=1918%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T05:52:18+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18"
+    },
     {
       "id": "37126a3b02958d69",
       "title": "Kemenag terbitkan edaran ASN di Papua WFA sampai 18 Desember 2026",
@@ -3823,32 +3925,6 @@
       "region": "",
       "publishedAt": "2026-12-15T11:42:52+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5922464/bkprmi-anugerahi-menperin-sarmuji-sebagai-tokoh-peduli-pemuda"
-    },
-    {
-      "id": "c5dfceb96c62a846",
-      "title": "Polri siapkan personel tugas di Saudi perkuat perlindungan jamaah haji",
-      "description": "Polri menyiapkan 68 personel untuk bertugas di Arab Saudi guna membantu pelayanan serta memperkuat perlindungan jamaah ...",
-      "originalTitle": "Polri siapkan personel tugas di Saudi perkuat perlindungan jamaah haji",
-      "originalDescription": "Polri menyiapkan 68 personel untuk bertugas di Arab Saudi guna membantu pelayanan serta memperkuat perlindungan jamaah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/1000098113.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:39:33+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922458/polri-siapkan-personel-tugas-di-saudi-perkuat-perlindungan-jamaah-haji"
     },
     {
       "id": "edfccf9ef350b52e",
@@ -12753,81 +12829,6 @@
       "region": "",
       "publishedAt": "2026-12-13T16:32:36+00:00",
       "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government"
-    },
-    {
-      "id": "13b20fa236785026",
-      "title": "Gonore atau kencing nanah: Gejala, bahaya, dan cara mengobatinya",
-      "description": "Gonore atau yang dikenal dengan istilah kencing nanah merupakan salah satu infeksi menular seksual (IMS) yang perlu ...",
-      "originalTitle": "Gonore atau kencing nanah: Gejala, bahaya, dan cara mengobatinya",
-      "originalDescription": "Gonore atau yang dikenal dengan istilah kencing nanah merupakan salah satu infeksi menular seksual (IMS) yang perlu ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/02/13/layanan-imunisasi-hpv-di-bandung-2728118.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T16:11:15+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918795/gonore-atau-kencing-nanah-gejala-bahaya-dan-cara-mengobatinya"
-    },
-    {
-      "id": "6c838e2c3f75b57c",
-      "title": "Antrean donor darah mengular hingga 1 km usai ledakan pabrik di Serbia",
-      "description": "Hampir 1.000 orang telah mendonorkan darahnya untuk membantu korban luka dalam ledakan pabrik produk pertahanan Prva ...",
-      "originalTitle": "Antrean donor darah mengular hingga 1 km usai ledakan pabrik di Serbia",
-      "originalDescription": "Hampir 1.000 orang telah mendonorkan darahnya untuk membantu korban luka dalam ledakan pabrik produk pertahanan Prva ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/09/18/donor-darah.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T16:10:37+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918791/antrean-donor-darah-mengular-hingga-1-km-usai-ledakan-pabrik-di-serbia"
-    },
-    {
-      "id": "782f89db7e60d3cd",
-      "title": "Pasukan Israel membunuh seorang gadis Palestina saat serangan mematikan terus berlanjut di Gaza",
-      "description": "Tiga warga Palestina tewas dalam serangan terhadap sebuah tenda, sementara serangan Israel terus berlanjut meskipun telah ada 'gencatan senjata' yang berusia satu tahun.",
-      "originalTitle": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-      "originalDescription": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2C879H__v1__HighRes__PalestinianIsraelConflictGaza-1797172569.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T16:07:42+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
     }
   ]
 }
