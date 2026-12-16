@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T22:34:16.131654+00:00",
+  "lastUpdated": "2026-12-16T00:28:49.955968+00:00",
   "total": 500,
-  "newArticles": 240,
+  "newArticles": 222,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "raw": 27,
+      "accepted": 2,
+      "filtered": 25,
       "filteredFootball": 0,
-      "translated": 25,
+      "translated": 27,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 14,
-      "filtered": 86,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
+      "accepted": 23,
+      "filtered": 27,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -161,7 +161,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x79a914b203b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x75837e2539b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 2,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,91 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 319,
-    "partialArticles": 1,
-    "failedArticles": 2,
-    "cacheEntries": 8131
+    "translatedArticles": 320,
+    "partialArticles": 0,
+    "failedArticles": 0,
+    "cacheEntries": 8158
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "2a2f01491f67b955",
+      "title": "Six Fears That Every Believer Should Have",
+      "description": "JAKARTA -- Faith does not only teach a Muslim to hope for the mercy and forgiveness of Allah SWT, but also cultivates a sense of fear so as not to fall into negligence and sin. Sahabat Utsman...",
+      "originalTitle": "Enam Ketakutan yang Seharusnya Dimiliki Setiap Orang Beriman",
+      "originalDescription": "JAKARTA -- Keimanan tidak hanya mengajarkan seorang Muslim untuk berharap rahmat dan ampunan Allah SWT, tetapi juga menumbuhkan rasa takut agar tidak terjerumus dalam kelalaian dan kemaksiatan. Sahabat Utsman...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/tauhid-ilustrasi-_140221111849-537.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T00:16:16+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq43f4430/enam-ketakutan-yang-seharusnya-dimiliki-setiap-orang-beriman"
+    },
+    {
+      "id": "2be6c9d4e70f4e58",
+      "title": "Free Halal Certification Quota 2027 Drops Drastically from One Million to 380 Thousand",
+      "description": "Bogor - The free Halal Certification Quota (Sehati) for micro and small enterprises (UMK) significantly decreased to 380,000 in 2027, down from the previous one million quota in 2026. The Implementing Agency...",
+      "originalTitle": "Kuota Sertifikasi Halal Gratis 2027 Turun Drastis dari Satu Juta Jadi 380 Ribu",
+      "originalDescription": "BOGOR -- Kuota Sertifikasi Halal Gratis (Sehati) bagi pelaku usaha mikro dan kecil (UMK) pada 2027 turun drastis menjadi 380 ribu, dari sebelumnya satu juta kuota pada 2026. Badan Penyelenggara...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kepala-badan-penyelenggara-jaminan-produk-halal-bpjph-muhammad-aqil_230729095735-455.png",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T00:11:57+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq437x430/kuota-sertifikasi-halal-gratis-2027-turun-drastis-dari-satu-juta-jadi-380-ribu"
+    },
+    {
+      "id": "819346553d1b3fd3",
+      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "description": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+      "originalTitle": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "originalDescription": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797376876.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T23:22:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence"
+    },
     {
       "id": "5aab1cd48eabc0b9",
       "title": "Israeli settlers chop down olive trees in southern West Bank village",
@@ -618,11 +693,11 @@
     {
       "id": "01331b1599b34e6f",
       "title": "Ikhlas Capital, owned by Nazir Razak, holds 4.95 percent of AFFIN shares.",
-      "description": "KUALA LUMPUR: AFFIN Group (AFFIN) mencadangkan penempatan persendirian sehingga 138.54 juta saham biasa baharu bagi mengumpul hasil kasar kira-kira RM269.93 juta, dengan menyaksikan Ikhlas Capital sebagai pelabur dalam kumpulan perbankan itu.",
+      "description": "KUALA LUMPUR: AFFIN Group (AFFIN) proposed the placement of up to 138,540,000 new ordinary shares to raise approximately RM269,930,000 in gross proceeds, with Ikhlas Capital being a shareholder in the banking group.",
       "originalTitle": "Ikhlas Capital milik Nazir Razak pegang 4.95 peratus saham AFFIN",
       "originalDescription": "KUALA LUMPUR: AFFIN Group (AFFIN) mencadangkan penempatan persendirian sehingga 138.54 juta saham biasa baharu bagi mengumpul hasil kasar kira-kira RM269.93 juta, dengan menyaksikan Ikhlas Capital sebagai pelabur dalam kumpulan perbankan itu.",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "ms",
       "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/bizh-nazirafen_BHfield_image_listing_featured_v2.var_1797337602.jpg",
@@ -767,14 +842,14 @@
     },
     {
       "id": "c9eff89b2c667b12",
-      "title": "Pengasas Kedai Emas Sri Semantan mohon maaf kepada polis",
-      "description": "KUALA LUMPUR: Pengasas dan pengerusi Kedai Emas Sri Semantan Sdn Bhd, Mohamad Hafizal Mahmood tampil memohon maaf kepada Polis Diraja Malaysia (PDRM) dan Ketua Pasukan Siasatan Jenayah Pengubahan Wang Haram (AMLA) Bukit Aman, Datuk Fazlisyam Abd Majid susulan tuduhan dan fitnah yang tular baru-baru ini.",
+      "title": "The owner of Sri Semantan Gold Shop apologizes to the police.",
+      "description": "KUALA LUMPUR: The owner and CEO of Sri Semantan Gold Shop Sdn Bhd, Mohamad Hafizal Mahmood, appeared to apologize to the Royal Police Malaysia (PDRM) and the Chief of the Criminal Investigation Department for Money Laundering (AMLA) Bukit Aman, Datuk Fazlisyam Abd Majid, regarding the recent widespread allegations and slander against him.",
       "originalTitle": "Pengasas Kedai Emas Sri Semantan mohon maaf kepada polis",
       "originalDescription": "KUALA LUMPUR: Pengasas dan pengerusi Kedai Emas Sri Semantan Sdn Bhd, Mohamad Hafizal Mahmood tampil memohon maaf kepada Polis Diraja Malaysia (PDRM) dan Ketua Pasukan Siasatan Jenayah Pengubahan Wang Haram (AMLA) Bukit Aman, Datuk Fazlisyam Abd Majid susulan tuduhan dan fitnah yang tular baru-baru ini.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "ms",
-      "language": "ms",
+      "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH15KOMASTAN_BHfield_image_listing_featured_v2.var_1797336501.jpg",
       "category": "International Islam",
       "tags": [
@@ -917,14 +992,14 @@
     },
     {
       "id": "b4d97a3eac562dd3",
-      "title": "Kes salah laku perlu disiasat secara menyeluruh, tindakan tegas terhadap penyelewengan - KSN",
-      "description": "KUALA LUMPUR: Ketua Setiausaha Negara, Tan Sri Shamsul Azri Abu Bakar menegaskan setiap kes salah laku dalam perkhidmatan awam perlu disiasat secara menyeluruh, selain tindakan tegas diambil terhadap sebarang ketirisan dan penyelewengan.",
+      "title": "A misconduct investigation must be comprehensive, strict actions against negligence - KSN",
+      "description": "KUALA LUMPUR: Deputy Prime Minister's Secretary-General, Tan Sri Shamsul Azri Abu Bakar, emphasizes that every case of misconduct in public service must be thoroughly investigated, apart from the strict actions taken against any falsification and misuse.",
       "originalTitle": "Kes salah laku perlu disiasat secara menyeluruh, tindakan tegas terhadap penyelewengan - KSN",
       "originalDescription": "KUALA LUMPUR: Ketua Setiausaha Negara, Tan Sri Shamsul Azri Abu Bakar menegaskan setiap kes salah laku dalam perkhidmatan awam perlu disiasat secara menyeluruh, selain tindakan tegas diambil terhadap sebarang ketirisan dan penyelewengan.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "ms",
-      "language": "ms",
+      "language": "en",
       "image": "https://assets.bharian.com.my/images/articles/BH15SIASAT-O_BHfield_image_listing_featured_v2.var_1797333484.jpg",
       "category": "International Islam",
       "tags": [
@@ -1964,6 +2039,31 @@
       "region": "",
       "publishedAt": "2026-12-15T14:54:53+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666984/saudi-arabia/riyadh-emir-receives-outgoing-iraqi-ambassador"
+    },
+    {
+      "id": "53d478f019232148",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "originalTitle": "Israel and EU's top diplomats promise to repair strained relations",
+      "originalDescription": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T14:46:47+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "4473faaae349ea0a",
@@ -12726,106 +12826,6 @@
       "region": "",
       "publishedAt": "2026-12-13T12:59:38+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/ceeg7ytro"
-    },
-    {
-      "id": "541985b317f133b2",
-      "title": "Experts: Saudi Arabia and Gulf Producers Successfully Boost Oil Exports via Alternative Routes",
-      "description": "Oil expert Dr. Mohammed Al-Shatti praised the success of Saudi Arabia and Gulf producers in boosting their oil exports through alternative routes.",
-      "originalTitle": "Pakar: Arab Saudi dan Produsen Teluk Berhasil Tingkatkan Ekspor Minyak Lewat Jalur Alternatif",
-      "originalDescription": "Pakar minyak Dr. Mohammed Al-Shatti memuji keberhasilan Arab Saudi dan produsen Teluk dalam meningkatkan ekspor minyak mereka melalui jalur alternatif.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797166174228-enR1dJtO.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/f1l2repnl"
-    },
-    {
-      "id": "7511be68c479641d",
-      "title": "Saudi Arabia Sets New Rules for Performance Allowances for Healthcare Workers",
-      "description": "The Saudi Arabian government has established new regulations for the disbursement of performance allowances for healthcare workers, with the maximum number of recipients capped at 10% of the total healthcare workforce.",
-      "originalTitle": "Arab Saudi Tetapkan Aturan Baru Pemberian Tunjangan Prestasi Tenaga Kesehatan",
-      "originalDescription": "Pemerintah Arab Saudi menetapkan aturan baru pemberian tunjangan prestasi bagi tenaga kesehatan, dengan batas penerima maksimal 10% dari total tenaga kesehatan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797166499916-40CUd5nA.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/los0yiy4l"
-    },
-    {
-      "id": "1966dc300a27cb65",
-      "title": "Bandung City Police: Helicopter accident victims transported to Dustira Hospital",
-      "description": "The Bandung City Police, West Java, stated that six people died and one person survived in a helicopter accident ...",
-      "originalTitle": "Polresta Bandung: Korban kecelakaan helikopter dibawa ke RS Dustira",
-      "originalDescription": "Polresta Bandung, Jawa Barat, menyatakan enam orang meninggal dunia dan satu orang selamat dalam kecelakaan helikopter ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/666314.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:50:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918547/polresta-bandung-korban-kecelakaan-helikopter-dibawa-ke-rs-dustira"
-    },
-    {
-      "id": "32c0b962962a3fba",
-      "title": "Expert: Saudi Arabia Needs to Attract Value-Adding Foreign Factories",
-      "description": "Dr. Mohammed Al-Qahtani assessed that Saudi Arabia needs to attract foreign factories that provide real added value to the national economy.",
-      "originalTitle": "Pakar: Arab Saudi Perlu Tarik Pabrik Asing Bernilai Tambah",
-      "originalDescription": "Dr. Mohammed Al-Qahtani menilai Arab Saudi perlu menarik pabrik asing yang memberi nilai tambah nyata bagi perekonomian nasional.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797164624082-ycMalA_K.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:36:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/t9uff3g3s"
     }
   ]
 }

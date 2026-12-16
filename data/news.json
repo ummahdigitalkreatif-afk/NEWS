@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-15T22:34:16.131654+00:00",
+  "lastUpdated": "2026-12-16T00:28:49.955968+00:00",
   "total": 500,
-  "newArticles": 240,
+  "newArticles": 222,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "raw": 27,
+      "accepted": 2,
+      "filtered": 25,
       "filteredFootball": 0,
-      "translated": 25,
+      "translated": 27,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 8,
-      "filtered": 42,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 14,
-      "filtered": 86,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
+      "accepted": 23,
+      "filtered": 27,
       "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
@@ -161,7 +161,7 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x79a914b203b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x75837e2539b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 2,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,91 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 178,
+    "translatedArticles": 180,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8115
+    "cacheEntries": 8149
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "2a2f01491f67b955",
+      "title": "Enam Ketakutan yang Seharusnya Dimiliki Setiap Orang Beriman",
+      "description": "JAKARTA -- Keimanan tidak hanya mengajarkan seorang Muslim untuk berharap rahmat dan ampunan Allah SWT, tetapi juga menumbuhkan rasa takut agar tidak terjerumus dalam kelalaian dan kemaksiatan. Sahabat Utsman...",
+      "originalTitle": "Enam Ketakutan yang Seharusnya Dimiliki Setiap Orang Beriman",
+      "originalDescription": "JAKARTA -- Keimanan tidak hanya mengajarkan seorang Muslim untuk berharap rahmat dan ampunan Allah SWT, tetapi juga menumbuhkan rasa takut agar tidak terjerumus dalam kelalaian dan kemaksiatan. Sahabat Utsman...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/tauhid-ilustrasi-_140221111849-537.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T00:16:16+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq43f4430/enam-ketakutan-yang-seharusnya-dimiliki-setiap-orang-beriman"
+    },
+    {
+      "id": "2be6c9d4e70f4e58",
+      "title": "Kuota Sertifikasi Halal Gratis 2027 Turun Drastis dari Satu Juta Jadi 380 Ribu",
+      "description": "BOGOR -- Kuota Sertifikasi Halal Gratis (Sehati) bagi pelaku usaha mikro dan kecil (UMK) pada 2027 turun drastis menjadi 380 ribu, dari sebelumnya satu juta kuota pada 2026. Badan Penyelenggara...",
+      "originalTitle": "Kuota Sertifikasi Halal Gratis 2027 Turun Drastis dari Satu Juta Jadi 380 Ribu",
+      "originalDescription": "BOGOR -- Kuota Sertifikasi Halal Gratis (Sehati) bagi pelaku usaha mikro dan kecil (UMK) pada 2027 turun drastis menjadi 380 ribu, dari sebelumnya satu juta kuota pada 2026. Badan Penyelenggara...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kepala-badan-penyelenggara-jaminan-produk-halal-bpjph-muhammad-aqil_230729095735-455.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T00:11:57+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq437x430/kuota-sertifikasi-halal-gratis-2027-turun-drastis-dari-satu-juta-jadi-380-ribu"
+    },
+    {
+      "id": "819346553d1b3fd3",
+      "title": "Wakil Presiden Palestina mendesak Israel untuk mengangkat blokade terhadap Gaza dan mengakhiri kekerasan pemukim",
+      "description": "Wakil Presiden Palestina Hussein al‑Sheikh mendesak Israel untuk mengizinkan bantuan masuk ke Gaza dan mengakhiri kekerasan pemukim.",
+      "originalTitle": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "originalDescription": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797376876.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T23:22:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence"
+    },
     {
       "id": "5aab1cd48eabc0b9",
       "title": "Pemukim Israel menebang pohon zaitun di desa di selatan Tepi Barat.",
@@ -1964,6 +2039,31 @@
       "region": "",
       "publishedAt": "2026-12-15T14:54:53+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/666984/saudi-arabia/riyadh-emir-receives-outgoing-iraqi-ambassador"
+    },
+    {
+      "id": "53d478f019232148",
+      "title": "Israel dan diplomat tertinggi UE berjanji memperbaiki hubungan yang tegang.",
+      "description": "Suasana positif ketika kepala kebijakan luar negeri UE dan menteri luar negeri Israel membahas perang Gaza dan kekerasan pemukim di Tepi Barat.",
+      "originalTitle": "Israel and EU's top diplomats promise to repair strained relations",
+      "originalDescription": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-15T14:46:47+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "4473faaae349ea0a",
@@ -12726,106 +12826,6 @@
       "region": "",
       "publishedAt": "2026-12-13T12:59:38+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/ceeg7ytro"
-    },
-    {
-      "id": "541985b317f133b2",
-      "title": "Pakar: Arab Saudi dan Produsen Teluk Berhasil Tingkatkan Ekspor Minyak Lewat Jalur Alternatif",
-      "description": "Pakar minyak Dr. Mohammed Al-Shatti memuji keberhasilan Arab Saudi dan produsen Teluk dalam meningkatkan ekspor minyak mereka melalui jalur alternatif.",
-      "originalTitle": "Pakar: Arab Saudi dan Produsen Teluk Berhasil Tingkatkan Ekspor Minyak Lewat Jalur Alternatif",
-      "originalDescription": "Pakar minyak Dr. Mohammed Al-Shatti memuji keberhasilan Arab Saudi dan produsen Teluk dalam meningkatkan ekspor minyak mereka melalui jalur alternatif.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797166174228-enR1dJtO.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:36+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/f1l2repnl"
-    },
-    {
-      "id": "7511be68c479641d",
-      "title": "Arab Saudi Tetapkan Aturan Baru Pemberian Tunjangan Prestasi Tenaga Kesehatan",
-      "description": "Pemerintah Arab Saudi menetapkan aturan baru pemberian tunjangan prestasi bagi tenaga kesehatan, dengan batas penerima maksimal 10% dari total tenaga kesehatan.",
-      "originalTitle": "Arab Saudi Tetapkan Aturan Baru Pemberian Tunjangan Prestasi Tenaga Kesehatan",
-      "originalDescription": "Pemerintah Arab Saudi menetapkan aturan baru pemberian tunjangan prestasi bagi tenaga kesehatan, dengan batas penerima maksimal 10% dari total tenaga kesehatan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797166499916-40CUd5nA.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:59:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/los0yiy4l"
-    },
-    {
-      "id": "1966dc300a27cb65",
-      "title": "Polresta Bandung: Korban kecelakaan helikopter dibawa ke RS Dustira",
-      "description": "Polresta Bandung, Jawa Barat, menyatakan enam orang meninggal dunia dan satu orang selamat dalam kecelakaan helikopter ...",
-      "originalTitle": "Polresta Bandung: Korban kecelakaan helikopter dibawa ke RS Dustira",
-      "originalDescription": "Polresta Bandung, Jawa Barat, menyatakan enam orang meninggal dunia dan satu orang selamat dalam kecelakaan helikopter ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/13/666314.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:50:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918547/polresta-bandung-korban-kecelakaan-helikopter-dibawa-ke-rs-dustira"
-    },
-    {
-      "id": "32c0b962962a3fba",
-      "title": "Pakar: Arab Saudi Perlu Tarik Pabrik Asing Bernilai Tambah",
-      "description": "Dr. Mohammed Al-Qahtani menilai Arab Saudi perlu menarik pabrik asing yang memberi nilai tambah nyata bagi perekonomian nasional.",
-      "originalTitle": "Pakar: Arab Saudi Perlu Tarik Pabrik Asing Bernilai Tambah",
-      "originalDescription": "Dr. Mohammed Al-Qahtani menilai Arab Saudi perlu menarik pabrik asing yang memberi nilai tambah nyata bagi perekonomian nasional.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797164624082-ycMalA_K.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T12:36:58+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/t9uff3g3s"
     }
   ]
 }
