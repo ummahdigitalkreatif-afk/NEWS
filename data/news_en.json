@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T08:12:20.447692+00:00",
+  "lastUpdated": "2026-12-16T09:11:56.544290+00:00",
   "total": 500,
-  "newArticles": 229,
+  "newArticles": 242,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 9,
+      "filtered": 16,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "accepted": 9,
+      "filtered": 91,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -105,22 +105,22 @@
     },
     {
       "name": "Muhammadiyah",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 9,
+      "filtered": 1,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "503 Server Error: Service Unavailable for url: https://muhammadiyah.or.id/feed/"
+      "error": null
     },
     {
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
+      "accepted": 22,
+      "filtered": 28,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 24,
-      "filtered": 26,
-      "filteredFootball": 12,
+      "accepted": 25,
+      "filtered": 25,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
+      "filtered": 10,
       "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7d62a21e7080>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 0,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,217 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 332,
+    "translatedArticles": 336,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8364
+    "cacheEntries": 8408
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "8ccbcda65271e020",
+      "title": "Geger WN Screeching Australia and Banting Indian Restaurant in Bali",
+      "description": "An Australian WN abused an Indian restaurant employee in Bali.",
+      "originalTitle": "Geger WN Australia Cekik dan Banting Karyawan Restoran India di Bali",
+      "originalDescription": "Seorang WN Australia menganiaya karyawan restoran India di Bali. Korban yang berinisial JAA (34) itu mengalami luka robek di kepala hingga pingsan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/bule-australia-1797411842675_169.png?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T09:07:01+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800901/geger-wn-australia-cekik-dan-banting-karyawan-restoran-india-di-bali"
+    },
+    {
+      "id": "5d42c0cb0aa006fc",
+      "title": "Mapping the growing threats facing mosques across the US",
+      "description": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+      "originalTitle": "Mapping the growing threats facing mosques across the US",
+      "originalDescription": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/INTERACTIVE-US-map-attacks-mosque-community-1797406202.png?resize=1200%2C630",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T08:56:33+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us"
+    },
+    {
+      "id": "fcccf06f4c337ea9",
+      "title": "Suicide cop's motive at ITC Fatmawati is internalized",
+      "description": "The initial police of L (26) died jumping off the ITC Fatmawati building. The suicide investigation is still ongoing, including the victim's cell phone analysis.",
+      "originalTitle": "Motif Polisi Bunuh Diri di ITC Fatmawati Didalami",
+      "originalDescription": "Polisi berinisial L (26) tewas melompat dari gedung ITC Fatmawati. Penyelidikan motif bunuh diri masih berlangsung, termasuk analisis ponsel korban.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/04/27/ilustrasi-bunuh-diri_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T08:55:00+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8800880/motif-polisi-bunuh-diri-di-itc-fatmawati-didalami"
+    },
+    {
+      "id": "a2d5b109d1013a9d",
+      "title": "I want you to meet the head of the Egyptian Senate.",
+      "description": "MPR Chairman RI Ahmad Mukani to meet Egyptian Senate Chairman Essam ElDin Farid on his work visit in Cairo, Egypt, for...",
+      "originalTitle": "Ketua MPR temui Ketua Senat Mesir bahas upaya merdekakan Palestina",
+      "originalDescription": "Ketua MPR RI Ahmad Muzani menemui Ketua Senat Mesir Essam El-Din Farid dalam kunjungan kerjanya di Kairo, Mesir, guna ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/1001464067.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T08:45:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923856/ketua-mpr-temui-ketua-senat-mesir-bahas-upaya-merdekakan-palestina"
+    },
+    {
+      "id": "f69a69d5ea3a85c8",
+      "title": "Saudi government closed December Sukulai's offer of 6.2 Billion Riyal",
+      "description": "The Saudi government closed the domestic offer of December 2026 with a total allocation of 6.203 billion Saudi riyals.",
+      "originalTitle": "Pemerintah Arab Saudi Tutup Penawaran Sukuk Desember Senilai 6,2 Miliar Riyal",
+      "originalDescription": "Pemerintah Arab Saudi menutup penawaran sukuk domestik Desember 2026 dengan total alokasi sebesar 6,203 miliar riyal Saudi.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797409418000-FjibUNyU.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Islamic Economics"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T08:25:08+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/gwrlqfe1g"
+    },
+    {
+      "id": "b8b28e5e43fd9e4a",
+      "title": "Police - LSK Hand over compensation for victims of terrorism in Sullong",
+      "description": "State Police Department (Central Sublime) along with Witness Protection and Victims Hand over...",
+      "originalTitle": "Polda-LPSK serahkan kompensasi untuk korban terorisme di Sulteng",
+      "originalDescription": "Kepolisian Daerah (Polda) Sulawesi Tengah (Sulteng) bersama Lembaga Perlindungan Saksi dan Korban (LPSK) RI menyerahkan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/IMG-20261216-WA0007_2.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T08:19:21+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5923781/polda-lpsk-serahkan-kompensasi-untuk-korban-terorisme-di-sulteng"
+    },
+    {
+      "id": "e0ecc5279345a32a",
+      "title": "Global Investment Rising 33.2 Persen, Saudi Pimpat G20",
+      "description": "Capital in Motion index records a 33.2 percent global investment into 4.03 trillion dollars, with Saudi Arabia leading G20 in foreign investment.",
+      "originalTitle": "Investasi Global Naik 33,2 Persen, Arab Saudi Pimpin G20",
+      "originalDescription": "Indeks Capital in Motion mencatat investasi global naik 33,2 persen menjadi 4,03 triliun dolar, dengan Arab Saudi memimpin G20 dalam investasi luar negeri.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/whatsapp/2026-12/ajel-tpl-whatsapp-1797409124700-7EtQgZnY.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-16T08:19:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/isi6a5e5y"
+    },
+    {
+      "id": "6ae05c6ab9b1a3d3",
+      "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+      "description": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+      "originalTitle": "Genocide is Israel’s crime, not Netanyahu’s alone",
+      "originalDescription": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2244ec-1797407980.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T08:01:55+00:00",
+      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone"
+    },
     {
       "id": "1687873e25b10794",
       "title": "Indonesia's agricultural products record transactions of Rp119.45 billion in Jeddah.",
@@ -286,6 +487,56 @@
       "region": "",
       "publishedAt": "2026-12-16T07:58:29+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5923709/produk-agrikultur-ri-catat-transaksi-rp11945-miliar-di-jeddah"
+    },
+    {
+      "id": "642ea4bd97954404",
+      "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+      "description": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "originalTitle": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+      "originalDescription": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-06-15T152839Z_27668890_RC2NB8AAIU8I_RTRMADP_3_ISRAEL-PALESTINIANS-IRELAND-1718501344-1797403503.jpg?resize=1200%2C630&quality=80",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T07:52:47+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel"
+    },
+    {
+      "id": "72fc55b22bd76314",
+      "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+      "description": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
+      "originalTitle": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+      "originalDescription": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-home-owned-by-Hindu-family-near-the-demolition-site-1797399039.jpg?resize=1920%2C1440",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T07:52:08+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable"
     },
     {
       "id": "480817d4df4dc200",
@@ -12566,263 +12817,6 @@
       "region": "",
       "publishedAt": "2026-12-13T20:25:33+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1758692/mh159-madinah-ke-kl-buat-pendaratan-cemas-di-mumbai"
-    },
-    {
-      "id": "7f9fc9ee124f0a7f",
-      "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
-      "description": "Hondurans have burned a sculpture of a Palestinian girl as part of an anti-war protest.",
-      "originalTitle": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
-      "originalDescription": "Hondurans have burned a sculpture of a Palestinian girl as part of an anti-war protest.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797193298.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T20:22:18+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest"
-    },
-    {
-      "id": "4343ca3252bf64a8",
-      "title": "Yemen’s government forces say over 270 Houthis ‘neutralised’ in major operations",
-      "description": "Yemen’s government forces say over 270 Houthis ‘neutralised’ in major operations Yemen’s Saudi-backed government forces said on Sunday that they have killed or wounded at least 271 Houthi commanders and fighters in 1,057 “precision” operations in recent hours. Spokesperson Majed al-Nazili posted on X that Saudi fighter jets carried out nearly 100 drone attacks and 68 air strikes, firing 829 artillery rounds against the group and destroying 111 of their combat vehicles. Al-Nazili said the Houthis shot 85 artillery rounds towards residential areas in the al-Shaqab and al-Malihan in Taiz governorate and in retaliation, Yemeni forces destroyed Houthi artillery pads.",
-      "originalTitle": "Yemen’s government forces say over 270 Houthis ‘neutralised’ in major operations",
-      "originalDescription": "Yemen’s government forces say over 270 Houthis ‘neutralised’ in major operations Yemen’s Saudi-backed government forces said on Sunday that they have killed or wounded at least 271 Houthi commanders and fighters in 1,057 “precision” operations in recent hours. Spokesperson Majed al-Nazili posted on X that Saudi fighter jets carried out nearly 100 drone attacks and 68 air strikes, firing 829 artillery rounds against the group and destroying 111 of their combat vehicles. Al-Nazili said the Houthis shot 85 artillery rounds towards residential areas in the al-Shaqab and al-Malihan in Taiz governorate and in retaliation, Yemeni forces destroyed Houthi artillery pads.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T20:17:18+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-over-270-houthis-neutralised-major"
-    },
-    {
-      "id": "ab7ac290f5d3ab12",
-      "title": "Hajj Ministry launches second season of awareness campaign on Umrah procedures and services",
-      "description": "MAKKAH — The Ministry of Hajj and Umrah launched the second season of the \"Coming to Umrah?\" campaign for the 1448 AH Umrah season. The campaign aims to raise awareness among Umrah pilgrims and visitors of the procedures, regulations, and services associated with their journey and familiarize them with their rights and responsibilities.Through the campaign, the ministry seeks to broaden the reach of its awareness messages worldwide by strengthening cooperation with government and private entities, Umrah companies, service providers, and authorities overseeing Umrah affairs in pilgrims' home countries. These efforts aimed to ensure that information and guidance reach Umrah pilgrims before their arrival in Saudi Arabia, throughout their stay, and until their departure.The campaign builds on the Saudi leadership's continued care and support for pilgrims and aligns with the objectives of Saudi Vision 2030 and the Pilgrim Experience Program to improve service quality and enrich the experience of Hajj and Umrah pilgrims and visitors.As part of the campaign, the ministry released an awareness video titled \"How to Perform Umrah?\" featuring prominent influencers from across the Islamic world. The video explains Umrah rituals step by step and provides accessible guidance to help Umrah pilgrims understand and prepare for the rituals, extending the reach of the campaign's messages to a wider audience of Muslims worldwide.The campaign's second season features awareness content in 14 languages and expanded outreach through airports, hotels, transportation services, digital platforms, and service delivery locations. This enables Umrah pilgrims to access the information and guidance they need at various stages of their journey.The campaign focuses on five key areas: introducing procedures and services, promoting compliance with instructions and appropriate conduct, raising awareness of Umrah pilgrims' rights, highlighting coordination among entities serving them, and addressing com",
-      "originalTitle": "Hajj Ministry launches second season of awareness campaign on Umrah procedures and services",
-      "originalDescription": "MAKKAH — The Ministry of Hajj and Umrah launched the second season of the \"Coming to Umrah?\" campaign for the 1448 AH Umrah season. The campaign aims to raise awareness among Umrah pilgrims and visitors of the procedures, regulations, and services associated with their journey and familiarize them with their rights and responsibilities.Through the campaign, the ministry seeks to broaden the reach of its awareness messages worldwide by strengthening cooperation with government and private entities, Umrah companies, service providers, and authorities overseeing Umrah affairs in pilgrims' home countries. These efforts aimed to ensure that information and guidance reach Umrah pilgrims before their arrival in Saudi Arabia, throughout their stay, and until their departure.The campaign builds on the Saudi leadership's continued care and support for pilgrims and aligns with the objectives of Saudi Vision 2030 and the Pilgrim Experience Program to improve service quality and enrich the experience of Hajj and Umrah pilgrims and visitors.As part of the campaign, the ministry released an awareness video titled \"How to Perform Umrah?\" featuring prominent influencers from across the Islamic world. The video explains Umrah rituals step by step and provides accessible guidance to help Umrah pilgrims understand and prepare for the rituals, extending the reach of the campaign's messages to a wider audience of Muslims worldwide.The campaign's second season features awareness content in 14 languages and expanded outreach through airports, hotels, transportation services, digital platforms, and service delivery locations. This enables Umrah pilgrims to access the information and guidance they need at various stages of their journey.The campaign focuses on five key areas: introducing procedures and services, promoting compliance with instructions and appropriate conduct, raising awareness of Umrah pilgrims' rights, highlighting coordination among entities serving them, and addressing com",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2809092.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia",
-        "International Islam",
-        "Muslim World",
-        "Mosques and Civilization"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T20:16:07+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666935/saudi-arabia/hajj-ministry-launches-second-season-of-awareness-campaign-on-umrah-procedures-and-services"
-    },
-    {
-      "id": "a2d5756e1e4e887d",
-      "title": "Eight countries condemn latest Israeli attack on Gaza",
-      "description": "Eight countries condemn latest Israeli attack on Gaza The foreign ministers of Egypt, Turkiye, Indonesia, Jordan, Pakistan, Saudi Arabia and the United Arab Emirates released a joint statement on Sunday condemning “in the strongest possible terms” the latest Israeli strikes on Gaza. “The strike reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in Gaza and fuelling instability,” the diplomats said, urging Israel to implement the full ceasefire agreement and calling for it to be “held accountable for violations of international law”.",
-      "originalTitle": "Eight countries condemn latest Israeli attack on Gaza",
-      "originalDescription": "Eight countries condemn latest Israeli attack on Gaza The foreign ministers of Egypt, Turkiye, Indonesia, Jordan, Pakistan, Saudi Arabia and the United Arab Emirates released a joint statement on Sunday condemning “in the strongest possible terms” the latest Israeli strikes on Gaza. “The strike reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in Gaza and fuelling instability,” the diplomats said, urging Israel to implement the full ceasefire agreement and calling for it to be “held accountable for violations of international law”.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia",
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T19:51:59+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/eight-countries-condemn-latest-israeli-attack-gaza"
-    },
-    {
-      "id": "8d70b64a15d61036",
-      "title": "Major Arab, Islamic countries slam Israeli aggression on Gaza",
-      "description": "RIYADH — Saudi Arabia and seven other major Arab and Islamic countries condemned in the strongest terms the latest Israeli airstrike in Gaza, which caused civilian casualties. The foreign ministers of Saudi Arabia, Türkiye, Egypt, Indonesia, Jordan, Pakistan, Qatar, and the United Arab Emirates expressed grave concern that the Israeli aggression reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in the Gaza Strip and fueling instability. The foreign ministers called on Israel to cease these attacks immediately, fully respect the ceasefire, comply with international law, and implement the commitments and obligations set out in the Sharm El-Sheikh Agreement, President Trump's Comprehensive Plan to End the Gaza Conflict, and United Nations Security Council Resolution 2803 (2025). The ministers urged Israel to protect civilians in accordance with international humanitarian law and ensure the immediate, sustained, and unhindered entry and distribution of humanitarian assistance throughout Gaza. They further called on Israel to halt its dangerous escalation in the occupied West Bank and put an end to its illegal practices and settler violence, underscoring that Israel must be held accountable for violations of international law. The ministers reaffirmed their determination to work with regional and international partners to implement all phases of the plan and resolve conflicts in the Middle East through negotiations and diplomacy. They underscored that these efforts must establish a credible and irreversible path to the two-state solution and the establishment of an independent and sovereign State of Palestine based on the June 4, 1967, borders, with East Jerusalem as its capital.",
-      "originalTitle": "Major Arab, Islamic countries slam Israeli aggression on Gaza",
-      "originalDescription": "RIYADH — Saudi Arabia and seven other major Arab and Islamic countries condemned in the strongest terms the latest Israeli airstrike in Gaza, which caused civilian casualties. The foreign ministers of Saudi Arabia, Türkiye, Egypt, Indonesia, Jordan, Pakistan, Qatar, and the United Arab Emirates expressed grave concern that the Israeli aggression reflects a persistent pattern of ceasefire violations that is deepening the humanitarian catastrophe in the Gaza Strip and fueling instability. The foreign ministers called on Israel to cease these attacks immediately, fully respect the ceasefire, comply with international law, and implement the commitments and obligations set out in the Sharm El-Sheikh Agreement, President Trump's Comprehensive Plan to End the Gaza Conflict, and United Nations Security Council Resolution 2803 (2025). The ministers urged Israel to protect civilians in accordance with international humanitarian law and ensure the immediate, sustained, and unhindered entry and distribution of humanitarian assistance throughout Gaza. They further called on Israel to halt its dangerous escalation in the occupied West Bank and put an end to its illegal practices and settler violence, underscoring that Israel must be held accountable for violations of international law. The ministers reaffirmed their determination to work with regional and international partners to implement all phases of the plan and resolve conflicts in the Middle East through negotiations and diplomacy. They underscored that these efforts must establish a credible and irreversible path to the two-state solution and the establishment of an independent and sovereign State of Palestine based on the June 4, 1967, borders, with East Jerusalem as its capital.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/13/2809071.webp",
-      "category": "Palestine",
-      "tags": [
-        "Palestine",
-        "Saudi Arabia",
-        "International Islam"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T19:33:19+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666934/saudi-arabia/major-arab-islamic-countries-slam-israeli-aggression-on-gaza"
-    },
-    {
-      "id": "84e542e45d6cb496",
-      "title": "Saudi Defense Minister Meets Trump in Miami to Discuss Tensions with Iran",
-      "description": "Saudi Arabia’s Defense Minister Prince Khalid bin Salman is scheduled to meet US President Donald Trump in Miami this Sunday to discuss efforts to de-escalate tensions with Iran.",
-      "originalTitle": "Menteri Pertahanan Saudi Temui Trump di Miami Bahas Ketegangan dengan Iran",
-      "originalDescription": "Menteri Pertahanan Arab Saudi Pangeran Khalid bin Salman dijadwalkan bertemu Presiden AS Donald Trump di Miami hari Minggu ini untuk membahas upaya meredakan ketegangan dengan Iran.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797189784585-n0KpGhBb.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T19:32:20+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zongnrczn"
-    },
-    {
-      "id": "3befb5bebc42c843",
-      "title": "8.159 Motorists Violating Traffic Rules Were Enforced Across Saudi Arabia",
-      "description": "Saudi Arabia’s Traffic Authority organized 8,159 rule-violating motorcycles during field operations across various regions between December 6 and 12, 2026.",
-      "originalTitle": "8.159 Sepeda Motor Melanggar Aturan Ditertibkan di Seluruh Arab Saudi",
-      "originalDescription": "Otoritas Lalu Lintas Arab Saudi menertibkan 8.159 sepeda motor yang melanggar aturan dalam operasi lapangan di berbagai wilayah antara 6 hingga 12 Desember 2026.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797178268685-rx-1Z1t7.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-13T19:18:57+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/3rvd77806"
-    },
-    {
-      "id": "5f8211d452b22568",
-      "title": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
-      "description": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian At least one person has been killed and several others injured in an Israeli drone attack in Khan Younis, Al Jazeera reported on Sunday, citing Nasser Hospital, bringing the total number of Palestinians killed by Israeli drone strikes since dawn to seven.",
-      "originalTitle": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
-      "originalDescription": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian At least one person has been killed and several others injured in an Israeli drone attack in Khan Younis, Al Jazeera reported on Sunday, citing Nasser Hospital, bringing the total number of Palestinians killed by Israeli drone strikes since dawn to seven.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:56:39+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-seven-after-israeli-attack-khan-younis-kills-least"
-    },
-    {
-      "id": "cd078b7a235e7a9f",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "originalTitle": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "originalDescription": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:45:13+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "62180e8068e40b57",
-      "title": "Imam Schedule For Masjid al Haram and Nabawi (Updated)",
-      "description": "The Islamic Information Imam Schedule For Masjid al Haram and Nabawi (Updated) Updated Imam schedule for Grand Mosque and Prophet's Mosque. Imam Schedule For Masjid al Haram and Nabawi (Updated) Zahra Ashfaq .",
-      "originalTitle": "Imam Schedule For Masjid al Haram and Nabawi (Updated)",
-      "originalDescription": "The Islamic Information Imam Schedule For Masjid al Haram and Nabawi (Updated) Updated Imam schedule for Grand Mosque and Prophet's Mosque. Imam Schedule For Masjid al Haram and Nabawi (Updated) Zahra Ashfaq .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2024/04/imam-schedule-masjid-al-haram-and-masjid-an-nabawi-jpg.webp",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:42:24+00:00",
-      "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
     }
   ]
 }
