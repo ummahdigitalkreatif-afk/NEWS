@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T20:54:53.543603+00:00",
+  "lastUpdated": "2026-12-17T21:54:15.247226+00:00",
   "total": 500,
-  "newArticles": 226,
+  "newArticles": 239,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -14,20 +14,20 @@
       "accepted": 5,
       "filtered": 20,
       "filteredFootball": 0,
-      "translated": 23,
+      "translated": 25,
       "translationPartial": 0,
-      "translationFailed": 2,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 26,
+      "raw": 27,
       "accepted": 4,
-      "filtered": 22,
+      "filtered": 23,
       "filteredFootball": 0,
-      "translated": 25,
-      "translationPartial": 1,
+      "translated": 27,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 5,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -85,23 +85,23 @@
       "raw": 20,
       "accepted": 10,
       "filtered": 10,
-      "filteredFootball": 0,
-      "translated": 8,
-      "translationPartial": 4,
-      "translationFailed": 8,
+      "filteredFootball": 1,
+      "translated": 7,
+      "translationPartial": 3,
+      "translationFailed": 10,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -117,22 +117,22 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 21,
+      "filtered": 29,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 32,
-      "filtered": 18,
+      "accepted": 31,
+      "filtered": 19,
       "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
-      "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f7ee8284e90>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "translationFailed": 10,
+      "error": null
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 187,
+    "translatedArticles": 186,
     "partialArticles": 1,
-    "failedArticles": 10,
-    "cacheEntries": 9864
+    "failedArticles": 11,
+    "cacheEntries": 9880
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f51474785d7bbd83",
+      "title": "Egypt signs deal to train Gaza police force",
+      "description": "Egypt signs deal to train Gaza police force Egypt has signed an agreement with the US-backed \"Board of Peace\" and the National Committee for the Administration of Gaza (NCAG) to train recruits for a new Palestinian civilian police force in the strip, the board announced. “Demilitarization and the restoration of law and order in Gaza must go hand in hand,” Nickolay Mladenov, the head of the board, said in a post on X. “Palestinians need to feel safe in their own communities, and Israelis need to know that Gaza will no longer pose a threat to their security. Building a professional and accountable Palestinian police force is an essential part of achieving both,” he said. Board of Peace and @NCAG Sign Agreement with Egypt to Train Gaza’s New Civil Police Force https://t.co/BsmAXEvW6U — Board of Peace (@BoardOfPeace) December 17, 2026",
+      "originalTitle": "Egypt signs deal to train Gaza police force",
+      "originalDescription": "Egypt signs deal to train Gaza police force Egypt has signed an agreement with the US-backed \"Board of Peace\" and the National Committee for the Administration of Gaza (NCAG) to train recruits for a new Palestinian civilian police force in the strip, the board announced. “Demilitarization and the restoration of law and order in Gaza must go hand in hand,” Nickolay Mladenov, the head of the board, said in a post on X. “Palestinians need to feel safe in their own communities, and Israelis need to know that Gaza will no longer pose a threat to their security. Building a professional and accountable Palestinian police force is an essential part of achieving both,” he said. Board of Peace and @NCAG Sign Agreement with Egypt to Train Gaza’s New Civil Police Force https://t.co/BsmAXEvW6U — Board of Peace (@BoardOfPeace) December 17, 2026",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T21:08:48+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-signs-deal-train-gaza-police-force"
+    },
+    {
+      "id": "2966824a7e1ad86b",
+      "title": "PB IPSI utamakan kualitas dalam membawa pencak silat mendunia",
+      "description": "Pengurus Besar Ikatan Pencak Silat Indonesia (PB IPSI) mengutamakan peningkatan kualitas kepelatihan sebagai salah satu ...",
+      "originalTitle": "PB IPSI utamakan kualitas dalam membawa pencak silat mendunia",
+      "originalDescription": "Pengurus Besar Ikatan Pencak Silat Indonesia (PB IPSI) mengutamakan peningkatan kualitas kepelatihan sebagai salah satu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/PB-IPSI-Edhy-Prabowo.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:55:53+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926544/pb-ipsi-utamakan-kualitas-dalam-membawa-pencak-silat-mendunia"
+    },
     {
       "id": "5cdb27b8fcd9f11f",
       "title": "Dune 3: Mengapa Hollywood mengadopsi budaya Islam tetapi menghapus akarnya",
@@ -12757,56 +12807,6 @@
       "region": "",
       "publishedAt": "2026-12-15T13:00:58+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kc680t3ob"
-    },
-    {
-      "id": "9e1a8d378386a131",
-      "title": "المغرب تعيين السفير الأول لإسرائيل رغم مجازر غزة والمعارضة العامة",
-      "description": "Maroko menunjuk duta besar pertama untuk Israel meskipun Gaza genosida dan oposisi publik Diberikan oleh Alex MacDonald pada Tue, 12 / 15 / 2026 - 10: 35 Pengangkatan Zineb Bentahila menandai sebuah tahap baru dalam hubungan yang didirikan di bawah kesepakatan normalisasi 2020, yang masih sangat populer di antara para demonstran Maroko berkumpul untuk demonstrasi pro- Palestina yang diselenggarakan oleh 'Maroko Front untuk Dukungan Palestina dan Melawan Normalisasi dengan Israel' di luar markas parlemen Maroko di Rabat, 7 Oktober 2026 (Abdel Majziat Bziat / AFP) Off Morocco telah menunjuk pada duta besar Israel dalam kebangkitan pemerintahan baru. Pada hari Senin, Raja Mohammed VI menunjuk diplomat Zineb Bentahila sebagai duta besar pertama kerajaan untuk Israel. Gerakan hubungan upgrade dari kantor penghubung sederhana menjadi representasi diplomatik penuh. Perdana Menteri Israel Gadi Eisenkot, pemerintah baru yang disetujui minggu lalu, dipuji keputusan sebagai \"sejarah\". Maroko - bersama dengan Uni Emirat Arab dan Bahrain - normalisasi hubungan dengan Israel pada tahun 2020, dalam pertukaran untuk Israel dan AS mengakui kedaulatan kerajaan atas Sahara Barat yang diduduki. Namun, Maroko belum menetapkan hubungan diplomatik penuh sebagai ketegangan meningkat dengan mantan Perdana Menteri Benjamin Netanyahu atas genosida yang sedang berlangsung di Gaza. Pemerintah Maroko juga harus menghadapi permusuhan publik yang meluas terhadap pergerakan. Sebuah survei 2025 oleh Doha-based Arab Center for Research and Policy Studies menemukan bahwa 89 persen dari warga Maroko menentang normalisasi dengan Israel. Front Maroko untuk Dukungan Palestina dan Melawan Normalisasi - koalisi kelompok masyarakat sipil, partai sayap kiri dan Islamis didirikan pada tahun 2021 - telah mengkritisi meningkatnya normalisasi dengan Israel dan dipentaskan berbagai demonstrasi di Maroko. \"Alternatif untuk diplomasi adalah perang\": Polisario memperingatkan risiko setelah runtuhnya misi Sahara PBB B",
-      "originalTitle": "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition",
-      "originalDescription": "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition Submitted by Alex MacDonald on Tue, 12/15/2026 - 10:35 Appointment of Zineb Bentahila marks a new stage in relations established under the 2020 normalisation deal, which remains deeply unpopular among Moroccans Protesters gather for a pro-Palestinian demonstration organised by the 'Moroccan Front for the Support of Palestine and Against Normalisation with Israel' outside Morocco's parliament headquarters in Rabat, 7 October 2026 (Abdel Majid Bziouat/AFP) Off Morocco has appointed its first-ever ambassador to Israel in the wake of the new government coming to power. On Monday, King Mohammed VI appointed diplomat Zineb Bentahila as the kingdom’s first ambassador to Israel. The move upgrades relations from simple liaison offices to full-fledged diplomatic representation. Israeli Prime Minister Gadi Eisenkot , whose new government was approved last week, hailed the decision as \"historic\". Morocco - along with the United Arab Emirates and Bahrain - normalised relations with Israel in 2020, in part in exchange for Israel and the US recognising the kingdom's sovereignty over the occupied Western Sahara. However, Morocco had yet to establish full diplomatic relations as tensions rose with former Prime Minister Benjamin Netanyahu over the ongoing genocide in Gaza. The Moroccan government has also had to contend with widespread public hostility to the move. A 2025 survey by the Doha-based Arab Center for Research and Policy Studies found that 89 percent of Moroccans opposed normalisation with Israel. The Moroccan Front for the Support of Palestine and Against Normalisation - a coalition of civil society groups, left-wing parties and Islamists founded in 2021 - has fiercely criticised increasing normalisation with Israel and staged numerous demonstrations across Morocco. 'The alternative to diplomacy is war': Polisario warns of risks after collapse of Western Sahara UN mission Read More » D",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261007__D2JR8RB__v1__MidRes__MoroccoPalestinianIsraelConflictProtestAnniversa.jpg.jpg?itok=k690ptic",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T12:56:16+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/morocco-appoints-first-ambassador-israel"
-    },
-    {
-      "id": "cfeb736bf5b9a113",
-      "title": "Viral Pelecehan Anker Wanita di KRL Bekasi, Korban Labrak dan Kejar Pelaku",
-      "description": "Kasus pelecehan seksual terjadi di KRL lintas Bekasi. Seorang wanita penumpang KRL yang menjadi korban melawan hingga mengejar pelaku yang kabur.",
-      "originalTitle": "Viral Pelecehan Anker Wanita di KRL Bekasi, Korban Labrak dan Kejar Pelaku",
-      "originalDescription": "Kasus pelecehan seksual terjadi di KRL lintas Bekasi. Seorang wanita penumpang KRL yang menjadi korban melawan hingga mengejar pelaku yang kabur.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/30/ilustrasi-bentuk-bentuk-pelecehan-seksual-jabbar-ramdhanidetikcom-1790751283123_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:55:53+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8799726/viral-pelecehan-anker-wanita-di-krl-bekasi-korban-labrak-dan-kejar-pelaku"
     }
   ]
 }
