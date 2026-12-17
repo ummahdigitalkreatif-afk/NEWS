@@ -1,22 +1,22 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T19:52:42.959967+00:00",
+  "lastUpdated": "2026-12-17T20:54:53.543603+00:00",
   "total": 500,
-  "newArticles": 250,
+  "newArticles": 226,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 0,
-      "translated": 25,
+      "translated": 23,
       "translationPartial": 0,
-      "translationFailed": 0,
+      "translationFailed": 2,
       "error": null
     },
     {
@@ -26,8 +26,8 @@
       "accepted": 4,
       "filtered": 22,
       "filteredFootball": 0,
-      "translated": 26,
-      "translationPartial": 0,
+      "translated": 25,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -83,12 +83,12 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 12,
-      "filtered": 8,
+      "accepted": 10,
+      "filtered": 10,
       "filteredFootball": 0,
-      "translated": 11,
-      "translationPartial": 3,
-      "translationFailed": 6,
+      "translated": 8,
+      "translationPartial": 4,
+      "translationFailed": 8,
       "error": null
     },
     {
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 32,
       "filtered": 18,
-      "filteredFootball": 11,
+      "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,15 +153,15 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
-      "translationFailed": 10,
-      "error": null
+      "translationFailed": 0,
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f7ee8284e90>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -252,16 +252,91 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 186,
+    "translatedArticles": 187,
     "partialArticles": 1,
     "failedArticles": 10,
-    "cacheEntries": 9850
+    "cacheEntries": 9864
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "5cdb27b8fcd9f11f",
+      "title": "Dune 3: Mengapa Hollywood mengadopsi budaya Islam tetapi menghapus akarnya",
+      "description": "Dune sangat dipengaruhi oleh sejarah Islam dan budaya Timur Tengah. Namun, apakah franchise fiksi ilmiah ini menantang kolonialisme?",
+      "originalTitle": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+      "originalDescription": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797539134.jpg?resize=1920%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T20:22:32+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226"
+    },
+    {
+      "id": "4ead491e95b189e4",
+      "title": "Kementerian Dalam Negeri Arab Saudi Rampungkan 4 Program Pelatihan Keamanan Siber dan Komunikasi Korporat",
+      "description": "Kementerian Dalam Negeri Arab Saudi menuntaskan empat program pelatihan keamanan siber dan komunikasi korporat bagi 142 pegawainya di Riyadh pada Desember 2026.",
+      "originalTitle": "Kementerian Dalam Negeri Arab Saudi Rampungkan 4 Program Pelatihan Keamanan Siber dan Komunikasi Korporat",
+      "originalDescription": "Kementerian Dalam Negeri Arab Saudi menuntaskan empat program pelatihan keamanan siber dan komunikasi korporat bagi 142 pegawainya di Riyadh pada Desember 2026.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797538307721-Q8zqeuUB.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T20:11:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zwkuvo5oi"
+    },
+    {
+      "id": "241f142ddc0a2568",
+      "title": "\"Kecil dan berat\": Ronaldo didepankan kritik untuk menyalahkan tubuh staf stadion",
+      "description": "Cristiano Ronaldo terbakar oleh video viral yang menampilkan pemain futsal terkenal tersebut terbangun ketika mengambil foto dengan seorang steward stadion di Arab Saudi.",
+      "originalTitle": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+      "originalDescription": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797538220.jpg?resize=1598%2C1080&quality=80",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T20:11:10+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy"
+    },
     {
       "id": "c602e5a0d8ac4d5b",
       "title": "China mencari transit aman untuk pengiriman minyak Laut Merah dari Houthis: Laporan",
@@ -12732,81 +12807,6 @@
       "region": "",
       "publishedAt": "2026-12-15T12:55:53+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8799726/viral-pelecehan-anker-wanita-di-krl-bekasi-korban-labrak-dan-kejar-pelaku"
-    },
-    {
-      "id": "a6edb1ee3aa55863",
-      "title": "Exclusive: 'Eisenkot telah mengawasi pembunuhan Gaza - Inggris harus bertindak', Zack Polanski memberitahu Andy Burnham",
-      "description": "Ekslusif: 'Eisenkot telah mengawasi pembunuhan Gaza - Inggris harus bertindak', Zack Polanski mengatakan kepada Andy Burnham Diwarisi oleh Imran Mulla di Tue, 12 / 15 / 2026 - 10: 27 Kepala Partai Hijau mendesak Perdana Menteri dan sekretaris luar negeri Inggris untuk meningkatkan tekanan pada pemerintah baru Israel Zack Polanski, anggota Majelis London, difoto pada 1 Oktober 2022 (Wikimedia Commons, Bristol Green Party) Off Green Party Green Surat itu, dikirim ke Andy Burnham dan Ed Miliband pada hari Selasa pagi dan berbagi secara eksklusif dengan Mata Timur Tengah, datang setelah Burnham mengucapkan selamat kepada Gadi Eisenkot selama akhir pekan pada janjinya sebagai perdana menteri Israel, menggantikan Netanyahu. Dalam suratnya Polanski berkata: \"Pembentukan pemerintahan baru di Israel, yang dipimpin oleh Perdana Menteri Gadi Eisenkot, menawarkan kesempatan untuk mengatur ulang hubungan Inggris dengan Israel\". Tapi pemimpin Partai Hijau memperingatkan bahwa \"Eisenkot tidak berbeda dengan Netanyahu. Sebagai kepala Komando Utara Israel, dia memulai doktrin Dahiya, yang menganjurkan penggunaan kekuatan yang tidak proporsional untuk menciptakan kehancuran yang tidak proporsional, termasuk sasaran disengaja warga sipil yang melanggar hukum kemanusiaan internasional\". Polanski menambahkan: \"Sejak Eisenkot mengambil kekuatan, kita telah melihat serangkaian serangan udara di Gaza membunuh setidaknya 15 orang termasuk seorang ibu hamil, seorang gadis enam tahun dan seorang gadis berusia tujuh tahun, seorang pemain basket internasional dan pasangan yang baru menikah. Kami tidak dapat meneruskan pendekatan yang sama, yang telah gagal mengendalikan Israel. Kita perlu reset, dan kita perlu mengatur persyaratan.\" Polanski berpendapat bahwa \"sanksi perdagangan terbatas dengan perusahaan yang beroperasi di Tepi Barat yang baru-baru ini diumumkan pemerintah Anda tidak pergi cukup jauh\". Dari Great March of Return sampai hari ini, Eisenkot dan Lieberman berperan dalam pembantaia",
-      "originalTitle": "Exclusive: 'Eisenkot has overseen Gaza killings - UK must act', Zack Polanski tells Andy Burnham",
-      "originalDescription": "Exclusive: 'Eisenkot has overseen Gaza killings - UK must act', Zack Polanski tells Andy Burnham Submitted by Imran Mulla on Tue, 12/15/2026 - 10:27 Green Party leader urges UK prime minister and foreign secretary to increase pressure on Israel's new government Zack Polanski, London Assembly member, photographed on 1 October 2022 (Wikimedia Commons, Bristol Green Party) Off Green Party leader Zack Polanski has sent a letter to the British prime minister and foreign secretary warning that the new Israeli prime minister \"is not markedly different to [Benjamin] Netanyahu\" and urging them to ramp up pressure on Israel . The letter, sent to Andy Burnham and Ed Miliband on Tuesday morning and shared exclusively with Middle East Eye, comes after Burnham congratulated Gadi Eisenkot over the weekend on his appointment as Israel's prime minister, replacing Netanyahu. In his letter Polanski says: \"The formation of a new government in Israel, led by Prime Minister Gadi Eisenkot, offers an opportunity for a reset of the United Kingdom’s relationship with Israel.\" But the Green Party leader warns that \"Eisenkot is not markedly different to Netanyahu. As head of Israel’s Northern Command, he originated the Dahiya doctrine, which advocates for the disproportionate use of force to create disproportionate destruction, including the deliberate targeting of civilians in violation of international humanitarian law.\" Polanski adds: \"Since Eisenkot assumed power, we have seen a series of airstrikes on Gaza killing at least 15 people including a pregnant mother, a six year old girl and a seven year old girl, an international basketball player and a recently married couple. \"We can't continue the same approach, which has failed to rein in Israel. We need a reset, and we need to set the terms.\" Polanski argues that the \"limited sanctions on trade with companies operating in the West Bank that your government recently announced do not go far enough.\" From Great March of Return to present day:",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/960px-Zack_Polanski_%28cropped%29%20%281%29.jpg.jpg?itok=LJiuJGOq",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T12:49:58+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/eisenkot-has-overseen-gaza-killings-uk-must-act-zack-polanski-tells-andy-burnham"
-    },
-    {
-      "id": "93f6c66ca2bcaf8d",
-      "title": "Taubat, Kunci Membuka Jalan Pertolongan dan Kemenangan dari Allah SWT",
-      "description": "JAKARTA -- Setiap Muslim tentu mengharapkan ampunan dan pertolongan Allah SWT dalam menjalani kehidupan. Namun, upaya meraih pertolongan-Nya perlu diiringi kesungguhan bertaubat, membersihkan diri dari dosa, dan memperbaiki hubungan...",
-      "originalTitle": "Taubat, Kunci Membuka Jalan Pertolongan dan Kemenangan dari Allah SWT",
-      "originalDescription": "JAKARTA -- Setiap Muslim tentu mengharapkan ampunan dan pertolongan Allah SWT dalam menjalani kehidupan. Namun, upaya meraih pertolongan-Nya perlu diiringi kesungguhan bertaubat, membersihkan diri dari dosa, dan memperbaiki hubungan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/bertaubat_200820224451-166.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:49:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq37lo430/taubat-kunci-membuka-jalan-pertolongan-dan-kemenangan-dari-allah-swt"
-    },
-    {
-      "id": "fd53125ccacde905",
-      "title": "Pengamat: Presiden konsisten perjuangkan kemerdekaan Palestina",
-      "description": "Pengamat politik Bawono Kumoro menilai penegasan Presiden Prabowo Subianto mengenai solusi dua negara (two-state ...",
-      "originalTitle": "Pengamat: Presiden konsisten perjuangkan kemerdekaan Palestina",
-      "originalDescription": "Pengamat politik Bawono Kumoro menilai penegasan Presiden Prabowo Subianto mengenai solusi dua negara (two-state ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/09/19/13923.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:44:31+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922599/pengamat-presiden-konsisten-perjuangkan-kemerdekaan-palestina"
     }
   ]
 }
