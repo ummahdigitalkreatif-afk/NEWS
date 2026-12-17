@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T17:50:42.842239+00:00",
+  "lastUpdated": "2026-12-17T19:00:49.515997+00:00",
   "total": 500,
-  "newArticles": 250,
+  "newArticles": 239,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -22,12 +22,12 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
+      "raw": 26,
       "accepted": 4,
-      "filtered": 21,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 24,
-      "translationPartial": 1,
+      "translated": 26,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -86,22 +86,22 @@
       "accepted": 13,
       "filtered": 7,
       "filteredFootball": 0,
-      "translated": 15,
-      "translationPartial": 2,
-      "translationFailed": 3,
+      "translated": 12,
+      "translationPartial": 3,
+      "translationFailed": 5,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 10,
-      "filtered": 90,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 34,
-      "filtered": 16,
-      "filteredFootball": 8,
+      "accepted": 32,
+      "filtered": 18,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -146,9 +146,9 @@
       "accepted": 48,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 46,
+      "translated": 43,
       "translationPartial": 0,
-      "translationFailed": 4,
+      "translationFailed": 7,
       "error": null
     },
     {
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 295,
+    "translatedArticles": 289,
     "partialArticles": 0,
-    "failedArticles": 12,
-    "cacheEntries": 9822
+    "failedArticles": 14,
+    "cacheEntries": 9838
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "5d45e12c224066c5",
+      "title": "Ronaldo didakwa buli peminat muda, gelar 'pendek dan gemuk'",
+      "description": "RIYADH: Belum pun sempat aksi Cristiano Ronaldo di atas padang menjadi bualan, bintang Portugal itu terlebih dahulu mencuri perhatian selepas didakwa memperlekeh seorang petugas muda di stadium dengan gelaran 'pendek dan gemuk'.",
+      "originalTitle": "Ronaldo didakwa buli peminat muda, gelar 'pendek dan gemuk'",
+      "originalDescription": "RIYADH: Belum pun sempat aksi Cristiano Ronaldo di atas padang menjadi bualan, bintang Portugal itu terlebih dahulu mencuri perhatian selepas didakwa memperlekeh seorang petugas muda di stadium dengan gelaran 'pendek dan gemuk'.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/duna17_BHfield_image_listing_featured_v2.var_1797505091.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T18:58:11+00:00",
+      "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1764809/ronaldo-didakwa-buli-peminat-muda-gelar-pendek-dan-gemuk"
+    },
+    {
+      "id": "e5b76b9d730c8a31",
+      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+      "description": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+      "originalTitle": "Qatar grant aims to ease Gaza’s fuel crisis",
+      "originalDescription": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346491564037-1797530281.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T18:17:15+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis"
+    },
+    {
+      "id": "1b5e9fb14553abb0",
+      "title": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip",
+      "description": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip Israeli Foreign Minister Yair Lapid on Thursday visited the United Arab Emirates on his first official trip abroad, as he called for expanding ties with the key regional partner. Lapid held \"extensive talks\" with his Emirati counterpart Abdullah bin Zayed Nahyan, the Israeli foreign ministry said in a statement that came only after he was returning to Israel. Lapid called for the revival of two groupings launched with the US when the centrist politician was last in power during a short-lived 2021-22 government. Among the initiatives are the Negev Forum, which brought together Israel with the US and the UAE, Bahrain and Morocco - Arab nations that joined the Abraham Accords, normalising ties with Israel two years earlier. The other is I2U2, a four-way economic bloc linking the UAE and Israel with India and the US. \"They also discussed ways to build on existing agreements and further deepen bilateral cooperation between Israel and the United Arab Emirates,\" the foreign ministry said. Israel's new Foreign Minister Yair Lapid speaks at a handover ceremony at the foreign ministry headquarters in Jerusalem, on 13 December 2026 (AFP)",
+      "originalTitle": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip",
+      "originalDescription": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip Israeli Foreign Minister Yair Lapid on Thursday visited the United Arab Emirates on his first official trip abroad, as he called for expanding ties with the key regional partner. Lapid held \"extensive talks\" with his Emirati counterpart Abdullah bin Zayed Nahyan, the Israeli foreign ministry said in a statement that came only after he was returning to Israel. Lapid called for the revival of two groupings launched with the US when the centrist politician was last in power during a short-lived 2021-22 government. Among the initiatives are the Negev Forum, which brought together Israel with the US and the UAE, Bahrain and Morocco - Arab nations that joined the Abraham Accords, normalising ties with Israel two years earlier. The other is I2U2, a four-way economic bloc linking the UAE and Israel with India and the US. \"They also discussed ways to build on existing agreements and further deepen bilateral cooperation between Israel and the United Arab Emirates,\" the foreign ministry said. Israel's new Foreign Minister Yair Lapid speaks at a handover ceremony at the foreign ministry headquarters in Jerusalem, on 13 December 2026 (AFP)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/Israel%27s%20new%20Foreign%20Minister%20Yair%20Lapid%20speaks%20at%20a%20handover%20ceremony%20at%20the%20foreign%20ministry%20headquarters%20in%20Jerusalem%20on%20December%2013%2C%202026%20AFP.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T17:55:04+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-new-fm-visited-uae-first-foreign-trip"
+    },
+    {
+      "id": "912f3973a412c79e",
+      "title": "Warna Lavender dan Emas dari Diriyah: Kisah Riyal Emas Saudi yang Langka",
+      "description": "Dari bunga lavender yang mewarnai musim semi Saudi hingga emas langka berwarna unik, Arab Saudi menghadirkan kembali warisan uangnya dengan sentuhan modern.",
+      "originalTitle": "Warna Lavender dan Emas dari Diriyah: Kisah Riyal Emas Saudi yang Langka",
+      "originalDescription": "Dari bunga lavender yang mewarnai musim semi Saudi hingga emas langka berwarna unik, Arab Saudi menghadirkan kembali warisan uangnya dengan sentuhan modern.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797529968487-RCzIpQcJ.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T17:54:09+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/o2pjnehnc"
+    },
+    {
+      "id": "8d3907a5799e948a",
+      "title": "Saudi defense minister arrives in London for talks on bilateral ties and regional developments",
+      "description": "LONDON — Saudi Minister of Defense Prince Khalid bin Salman bin Abdulaziz and his accompanying delegation arrived in the British capital, London, on Thursday for an official visit. During the visit, Prince Khalid will discuss bilateral relations, ways to strengthen cooperation between the two friendly countries, and regional and international developments.",
+      "originalTitle": "Saudi defense minister arrives in London for talks on bilateral ties and regional developments",
+      "originalDescription": "LONDON — Saudi Minister of Defense Prince Khalid bin Salman bin Abdulaziz and his accompanying delegation arrived in the British capital, London, on Thursday for an official visit. During the visit, Prince Khalid will discuss bilateral relations, ways to strengthen cooperation between the two friendly countries, and regional and international developments.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811352.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T17:20:15+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667052/saudi-arabia/saudi-defense-minister-arrives-in-london-for-talks-on-bilateral-ties-and-regional-developments"
+    },
+    {
+      "id": "c1567f4e98ede5df",
+      "title": "Air defenses intercept two Houthi drones launched toward Riyadh",
+      "description": "RIYADH – Coalition air defenses intercepted and destroyed two drones launched by the terrorist Houthi militia toward the Riyadh region on Thursday. The Coalition to Restore Legitimacy in Yemenspokesperson Major General Turki Al-Malki confirmed the interception in a statement posted on X early Thursday evening.",
+      "originalTitle": "Air defenses intercept two Houthi drones launched toward Riyadh",
+      "originalDescription": "RIYADH – Coalition air defenses intercepted and destroyed two drones launched by the terrorist Houthi militia toward the Riyadh region on Thursday. The Coalition to Restore Legitimacy in Yemenspokesperson Major General Turki Al-Malki confirmed the interception in a statement posted on X early Thursday evening.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811350.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T17:15:44+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667051/saudi-arabia/air-defenses-intercept-two-houthi-drones-launched-toward-riyadh"
+    },
     {
       "id": "1710de767cfc57d1",
       "title": "Saudi-led coalition says it intercepted two Houthi drones targeting Riyadh region",
@@ -286,6 +436,31 @@
       "region": "",
       "publishedAt": "2026-12-17T17:10:27+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0"
+    },
+    {
+      "id": "8284b49aa730b409",
+      "title": "Saudi Arabia opens international trademark registration covering 133 countries",
+      "description": "RIYADH — Saudi Arabia began accepting international trademark registration applications on Thursday, enabling individuals and businesses to seek trademark protection across a system covering 133 countries. The Saudi Authority for Intellectual Property (SAIP) announced the move following the entry into force of the Madrid Protocol in the Kingdom on October 8, 2026, aiming to enhance economic competitiveness and facilitate doing business. Under the system, applicants can submit a single international application in one language and pay international fees in a single currency, eliminating the need to file separate applications in each target country. The system also enables investors and companies in member countries to seek trademark protection in Saudi Arabia through their international applications, supporting investment inflows and strengthening intellectual property rights protection in the Saudi market. SAIP clarified that applicants seeking international registration must have an existing national trademark application or registration with the authority, acting as the Office of Origin. Applicants can then complete the international application procedures and select the countries in which they wish to protect their trademarks. The granting of trademark protection remains subject to an independent examination by the intellectual property office of each selected country, in accordance with its respective regulations.",
+      "originalTitle": "Saudi Arabia opens international trademark registration covering 133 countries",
+      "originalDescription": "RIYADH — Saudi Arabia began accepting international trademark registration applications on Thursday, enabling individuals and businesses to seek trademark protection across a system covering 133 countries. The Saudi Authority for Intellectual Property (SAIP) announced the move following the entry into force of the Madrid Protocol in the Kingdom on October 8, 2026, aiming to enhance economic competitiveness and facilitate doing business. Under the system, applicants can submit a single international application in one language and pay international fees in a single currency, eliminating the need to file separate applications in each target country. The system also enables investors and companies in member countries to seek trademark protection in Saudi Arabia through their international applications, supporting investment inflows and strengthening intellectual property rights protection in the Saudi market. SAIP clarified that applicants seeking international registration must have an existing national trademark application or registration with the authority, acting as the Office of Origin. Applicants can then complete the international application procedures and select the countries in which they wish to protect their trademarks. The granting of trademark protection remains subject to an independent examination by the intellectual property office of each selected country, in accordance with its respective regulations.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811343.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T17:02:35+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667050/saudi-arabia/saudi-arabia-opens-international-trademark-registration-covering-133-countries"
     },
     {
       "id": "9868c2345aa9bf83",
@@ -12630,181 +12805,6 @@
       "region": "",
       "publishedAt": "2026-12-15T12:05:31+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8799642/menkum-pimpin-delegasi-ri-di-aalco-ingatkan-spirit-kaa-dan-palestina"
-    },
-    {
-      "id": "5d9aeabdb64f3504",
-      "title": "Paragon strike program launch",
-      "description": "_",
-      "originalTitle": "Pemkot Padang luncurkan Program Smart Surau Remaja Masjid Reborn",
-      "originalDescription": "ANTARA - Pemerintah Kota Padang, Provinsi Sumatera Barat meluncurkan program Smart Surau Remaja Masjid Reborn, Selasa, ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_PEMKOT-PADANG-LUNCURKAN-PROGRAM-SMART-SURAU-REMAJA-MASJID-REBORN.jpg",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T12:03:58+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5922449/pemkot-padang-luncurkan-program-smart-surau-remaja-masjid-reborn"
-    },
-    {
-      "id": "cb7088f68650153d",
-      "title": "BNPB: 3 flood victims in Bali were found dead, one still in search",
-      "description": "The National Catastrophe Agency confirms as many as three of the four reported missing were dragged...",
-      "originalTitle": "BNPB: 3 korban banjir di Bali ditemukan meninggal, satu masih dicari",
-      "originalDescription": "Badan Nasional Penanggulangan Bencana (BNPB) memastikan sebanyak tiga dari empat warga yang dilaporkan hilang terseret ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/23/Banjir-Di-Bali-231126-fik-3.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:59:49+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922494/bnpb-3-korban-banjir-di-bali-ditemukan-meninggal-satu-masih-dicari"
-    },
-    {
-      "id": "3ec18be15ea5273e",
-      "title": "Photographer tells stories of children’s realities in Gaza",
-      "description": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-      "originalTitle": "Photographer tells stories of children’s realities in Gaza",
-      "originalDescription": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797335864.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T11:58:16+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza"
-    },
-    {
-      "id": "e71c8b53a8cb9c8f",
-      "title": "Two Muslim students at once the Qur'an in India were found dead",
-      "description": "New DELHI, the death of two 14-year-old students, Mohammad Zaid Shaheedi and Mohammad Ashraf Ali, after disappearing near the cane fields in Gopalganj, the state of Bihar, India,",
-      "originalTitle": "Dua Pelajar Muslim sekaligus Penghafal Alquran di India Ditemukan Meninggal Dunia",
-      "originalDescription": "NEW DELHI - - Kematian dua pelajar berusia 14 tahun, Mohammad Zaid Shaheedi dan Mohammad Ashraf Ali, setelah menghilang di dekat ladang tebu di Gopalganj, negara bagian Bihar, India,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/islamofobia-ilustrasi-_120501141404-460.jpg",
-      "category": "The Quran and Hadith",
-      "tags": [
-        "The Quran and Hadith"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:57:54+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq358i430/dua-pelajar-muslim-sekaligus-penghafal-alquran-di-india-ditemukan-meninggal-dunia"
-    },
-    {
-      "id": "25d542138f2a1eea",
-      "title": "ABH Murder Silva Append the Pravatory, his son's Second Mother Involved",
-      "description": "ABH suspect's mother defended his son, claims not to get involved and becomes a victim of obscenity while trying to break up.",
-      "originalTitle": "ABH Pembunuhan Silva Ajukan Praperadilan, Ibu Bantah Anaknya Terlibat",
-      "originalDescription": "Ibu tersangka ABH kasus pembunuhan Silva membela anaknya, mengklaim tidak terlibat dan menjadi korban pengeroyokan saat berusaha melerai.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/pembunuhan-silva-1797329996976_169.jpeg?w=360&q=90",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:57:48+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8799615/abh-pembunuhan-silva-ajukan-praperadilan-ibu-bantah-anaknya-terlibat"
-    },
-    {
-      "id": "ca96f296542f11a6",
-      "title": "Two tankers burned after hitting the mine at the Strait Hormuz",
-      "description": "The Iran's Iran Revolutionary Guard declared two oil tankers on fire after hitting a nearby sea mine...",
-      "originalTitle": "IRGC: Dua tanker terbakar usai hantam ranjau di Selat Hormuz",
-      "originalDescription": "Korps Garda Revolusi Islam Iran (IRGC) menyatakan dua kapal tanker minyak terbakar setelah menabrak ranjau laut dekat ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/thumbs_b_c_b7be0bd6c809485c1ca8027c7ae731a2.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:47:52+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922470/irgc-dua-tanker-terbakar-usai-hantam-ranjau-di-selat-hormuz"
-    },
-    {
-      "id": "c1b7ffbbc94a4dc1",
-      "title": "Why is the Rajab Moon so special?",
-      "description": "(Muhammad), tell them, \"It is a sacred month.",
-      "originalTitle": "Kajian Hadits: Mengapa Bulan Rajab Begitu Istimewa?",
-      "originalDescription": "Kajian Hadits tentang keistimewaan bulan Rajab, keutamaannya dalam Islam, serta pesan Rasulullah untuk meningkatkan kualitas ibadah.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/images-37_1797349964.webp",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T11:47:51+00:00",
-      "originalUrl": "https://islam.nu.or.id/ilmu-hadits/kajian-hadits-mengapa-bulan-rajab-begitu-istimewa-LviLi"
     }
   ]
 }
