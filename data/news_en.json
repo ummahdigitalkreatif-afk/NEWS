@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T05:57:36.277417+00:00",
+  "lastUpdated": "2026-12-17T07:16:04.076642+00:00",
   "total": 500,
-  "newArticles": 230,
+  "newArticles": 244,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,8 +11,8 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 4,
+      "filtered": 21,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
-      "filteredFootball": 2,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 13,
+      "filtered": 87,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 16,
-      "filtered": 34,
-      "filteredFootball": 12,
+      "accepted": 18,
+      "filtered": 32,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7911344136b0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 2,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,318 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 322,
+    "translatedArticles": 325,
     "partialArticles": 0,
     "failedArticles": 5,
-    "cacheEntries": 9244
+    "cacheEntries": 9283
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "12290e4f2bdbb691",
+      "title": "The chronology of the duel that led to the death of a half-caste man in Jakpus was due to a dispute over spitting\n\nThe tragic incident involving a half-caste man in Jakpus unfolded as a result of a disagreement over spitting, leading to a deadly duel.",
+      "description": "A man with the initials MAA was arrested after a severe weapon duel with the victim S in Jakpus, resulting in death. The perpetrator faces a threat of 10 years in prison.",
+      "originalTitle": "Kronologi Duel Tewaskan Pria Paruh Baya di Jakpus gagara Urusan Cekcok Mulut",
+      "originalDescription": "Seorang pria berinisial MAA ditangkap setelah duel senjata tajam dengan korban S di Jakpus, yang mengakibatkan kematian. Pelaku terancam 10 tahun penjara.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/seorang-pria-usia-22-tahun-ditangkap-karena-diduga-terlibat-duel-senjata-tajam-hingga-menewaskan-pria-berusia-59-tahun-di-jaka-1797480932343_169.webp?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T07:06:32+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8802169/kronologi-duel-tewaskan-pria-paruh-baya-di-jakpus-gagara-urusan-cekcok-mulut"
+    },
+    {
+      "id": "f681d808a75551f8",
+      "title": "Two Friday Prayer Imams at the Haram Mosque and Prophet Mosque in Medina are Denounced",
+      "description": "The Two Holy Mosque Authority announced two knatib on Friday at the Mosque and the Nabawi Mosque for December 18, 2026.",
+      "originalTitle": "Dua Khatib Salat Jumat di Masjidil Haram dan Masjid Nabawi Diumumkan",
+      "originalDescription": "Otoritas Urusan Dua Masjid Suci mengumumkan dua khatib Salat Jumat di Masjidil Haram dan Masjid Nabawi untuk 18 Desember 2026.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797490027182-P1jZlvQg.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T07:04:21+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zd6irxvi7"
+    },
+    {
+      "id": "2d41754d8995e590",
+      "title": "The Book of Attasir Al-Moraashidi: Answering Contemporary Isu with Spirit of Wealth · Global Voices",
+      "description": "The Book Attasir Al-Harmaashidi by Abdul Muswarim reviewed ten contemporary issues through the approach of interpretation that is oriented to the interests of the people.",
+      "originalTitle": "Kitab At-Tafsir Al-Maqashidi: Menjawab Isu Kontemporer dengan Spirit Kemaslahatan",
+      "originalDescription": "Kitab At-Tafsir Al-Maqashidi karya Abdul Mustaqim mengulas sepuluh isu kontemporer melalui pendekatan tafsir yang berorientasi pada kemaslahatan umat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsulajhkjh_1797488731.webp",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T07:00:00+00:00",
+      "originalUrl": "https://www.nu.or.id/pustaka/kitab-at-tafsir-al-maqashidi-menjawab-isu-kontemporer-dengan-spirit-kemaslahatan-y6I0u"
+    },
+    {
+      "id": "12d1db07f6d509da",
+      "title": "Accidents led to the Papulaya, Witnesses called the Bubbling Victim.",
+      "description": "A series of accidents took place on Purwosari Highway, Baikan Village, Pasulak County, Eastern Java. The witness mentioned a lot of victims were bluffing.",
+      "originalTitle": "Kecelakaan Beruntun di Pasuruan, Saksi Sebut Belasan Korban Bergeletakan",
+      "originalDescription": "Kecelakaan beruntun terjadi di Jalan Raya Pasuruan-Purwosari, Desa Bakalan, Kabupaten Pasuruan, Jawa Timur. Saksi menyebut banyak korban bergeletakan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/kecelakaan-beruntun-di-pasuruan-1797482112772_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:45:07+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8802147/kecelakaan-beruntun-di-pasuruan-saksi-sebut-belasan-korban-bergeletakan"
+    },
+    {
+      "id": "2364067f7c098d30",
+      "title": "Syria and Saudi Arabia will have a military degree in counterterrorism and border security.",
+      "description": "Syria and Saudi Arabia will hold military training in counterterrorism and security...",
+      "originalTitle": "Suriah dan Arab Saudi akan gelar pelatihan militer di bidang kontraterorisme dan keamanan perbatasan",
+      "originalDescription": "Suriah dan Arab Saudi akan menggelar pelatihan militer di bidang kontraterorisme dan keamanan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/CjkinzN000009_20261217_CBMFN0A001.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:44:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925374/suriah-dan-arab-saudi-akan-gelar-pelatihan-militer-di-bidang-kontraterorisme-dan-keamanan-perbatasan"
+    },
+    {
+      "id": "047cddbd5aad6e0f",
+      "title": "The KPR Market keep increasing, BRI Optimistic Push Consumer Grown Business",
+      "description": "Having a decent shelter is one of the important needs and aspirations of society in building...",
+      "originalTitle": "Pangsa Pasar KPR Terus Meningkat, BRI Optimistis Dorong Pertumbuhan Bisnis Konsumer",
+      "originalDescription": "Memiliki hunian yang layak merupakan salah satu kebutuhan penting sekaligus aspirasi masyarakat dalam membangun ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/WhatsApp-Image-2026-12-17-at-11.00.15.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:41:15+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925362/pangsa-pasar-kpr-terus-meningkat-bri-optimistis-dorong-pertumbuhan-bisnis-konsumer"
+    },
+    {
+      "id": "dd91d8ed58eacc52",
+      "title": "Heroic Brimob Action Saving Car Victims Burned at Kutoarjo gas station",
+      "description": "Suzuki Carry's car burned down in front of a natural resources station, Purworejo, Central Java. Brimob personnel are desperate to break through the smog to evacuate the victims.",
+      "originalTitle": "Aksi Heroik Brimob Selamatkan Keluarga Korban Mobil Terbakar di SPBU Kutoarjo",
+      "originalDescription": "Mobil Suzuki Carry terbakar di depan SPBU Sumber Alam, Purworejo, Jawa Tengah. Para personel Brimob nekat menerobos kepulan asap demi mengevakuasi para korban.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/anggota-brimob-mengevakuasi-korban-kebakaran-mobil-di-depan-spbu-di-kutoarjo-purworejo-rabu-16122026-1797486381285_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:40:01+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8802134/aksi-heroik-brimob-selamatkan-keluarga-korban-mobil-terbakar-di-spbu-kutoarjo"
+    },
+    {
+      "id": "dd6cea815416843a",
+      "title": "Saudi Cemetery Israeli Attack to UN Facility in Syria",
+      "description": "Saudi Foreign Ministry of Arabia denounced a loud Israeli artillery attack which targeted the UN forces facility in southern Syria.",
+      "originalTitle": "Arab Saudi Kecam Serangan Israel ke Fasilitas PBB di Suriah",
+      "originalDescription": "Kementerian Luar Negeri Arab Saudi mengecam keras serangan artileri Israel yang menyasar fasilitas pasukan PBB di Suriah selatan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797488736066-fkQabkyX.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:30:33+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/w09o9cpn7"
+    },
+    {
+      "id": "218e1b3d0abbe5ce",
+      "title": "Hajama's supreme title minister at GBK January 6, 2027",
+      "description": "The Ministry of Haji and Urah are planning to perform a great pilgrimage protocol for the Jakarta district of Bogor,...",
+      "originalTitle": "Kemenhaj gelar manasik haji akbar di GBK 6 Januari 2027",
+      "originalDescription": "Kementerian Haji dan Umrah berencana menggelar manasik haji akbar bagi jamaah calon haji di wilayah Jakarta, Bogor, ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/23333.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:20:53+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925320/kemenhaj-gelar-manasik-haji-akbar-di-gbk-6-januari-2027"
+    },
+    {
+      "id": "ae1c4fc25bb338c2",
+      "title": "The government coordinates with Sharia make sure the quality of the hajji service",
+      "description": "The government continues to coordinate with hajji services companies in Saudi Arabia or Sharia in determining...",
+      "originalTitle": "Pemerintah koordinasi dengan Syarikah pastikan kualitas layanan haji",
+      "originalDescription": "Pemerintah terus berkoordinasi dengan perusahaan penyedia layanan haji di Arab Saudi atau Syarikah dalam menentukan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/23332.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Hajj and Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T06:06:27+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5925284/pemerintah-koordinasi-dengan-syarikah-pastikan-kualitas-layanan-haji"
+    },
+    {
+      "id": "9f1ced6221c39884",
+      "title": "The two mutilations that saved the victim's body in Freezer were charged with death row!",
+      "description": "Remember that mutilation case against the employees of the chicken stall at Bekasi, West Java, which made a Geger last March? Now, two suspects are charged with death.",
+      "originalTitle": "2 Pemutilasi yang Simpan Mayat Korban di Freezer Dituntut Hukuman Mati!",
+      "originalDescription": "Masih ingat kasus mutilasi terhadap karyawan kios ayam di Bekasi, Jawa Barat, yang bikin geger Maret lalu? Kini, dua pelaku dituntut hukuman mati.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2016/04/04/2e7993e1-d03b-49c3-9f3d-8a913c8dc5d2_169.jpg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T05:15:02+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801971/2-pemutilasi-yang-simpan-mayat-korban-di-freezer-dituntut-hukuman-mati"
+    },
+    {
+      "id": "a1268db367950815",
+      "title": "TransJ Open Route to Priok Again During Christmas and New Year's holiday",
+      "description": "Tranjakarta re-operating route 10C (Cape Priok- Port of the Cape Priok) starting Friday (18 / 12) tomorrow to support the Nataru current.",
+      "originalTitle": "TransJ Buka Rute ke Priok Lagi Selama Libur Natal dan Tahun Baru",
+      "originalDescription": "Transjakarta kembali mengoperasikan rute 10C (Terminal Tanjung Priok-Pelabuhan Tanjung Priok) mulai Jumat (18/12) besok untuk dukung arus Nataru.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/ilustrasi-bus-transjakarta-transj-dok-ig-infotije-1797484239478_169.png?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T05:11:38+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801959/transj-buka-rute-ke-priok-lagi-selama-libur-natal-dan-tahun-baru"
+    },
     {
       "id": "ff87281b2d5c84de",
       "title": "Saudi Weather Thursday: Light Rain and High Wind in Several Territory · Global Voices",
@@ -12507,306 +12809,6 @@
       "region": "",
       "publishedAt": "2026-12-14T19:44:59+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/d0f8ibb5m"
-    },
-    {
-      "id": "fc977ee86d9fc9dc",
-      "title": "The Saudi Arabian Food Self-Sufficiency Rate Surpasses 100%, Food Stuffing Decreases",
-      "description": "The self-sufficiency indicator for Saudi Arabian food is now over 100 percent, while wastage is decreasing, indicating a shift towards efficiency and sustainability in the agricultural sector.",
-      "originalTitle": "Tingkat Swasembada Pangan Arab Saudi Lampaui 100 Persen, Pemborosan Menurun",
-      "originalDescription": "Indikator swasembada pangan Arab Saudi kini melampaui 100 persen, sementara pemborosan menurun, menandai pergeseran menuju efisiensi dan keberlanjutan sektor pertanian.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797274294381-AGBeqOaO.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:44:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/eifbxu40j"
-    },
-    {
-      "id": "8685f9768fadffcd",
-      "title": "The Madinah Environment Department Conducted 1,726 Market and Meat Slaughterhouse Inspections in November",
-      "description": "Madinah's Department of Environment, Water, and Agriculture conducted 1,726 inspections at markets and slaughterhouses during November 2026 to ensure food safety and service quality.",
-      "originalTitle": "Dinas Lingkungan Madinah Lakukan 1.726 Inspeksi Pasar dan Rumah Potong Hewan pada November",
-      "originalDescription": "Dinas Lingkungan, Air, dan Pertanian Madinah melakukan 1.726 inspeksi di pasar dan rumah potong hewan selama November 2026 untuk memastikan keamanan pangan dan kualitas layanan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797277185765-Og6gh1i2.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:42:33+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/iabpdgs0n"
-    },
-    {
-      "id": "e27ac7a4e4595782",
-      "title": "At the G20 Summit, Prabowo Pleads with Trump to Bring Tranquility to Gaza",
-      "description": "President Prabowo Subianto hopes that President of the United States Donald Trump can bring breakthroughs in efforts to achieve peace in Gaza, Palestine.",
-      "originalTitle": "Di KTT G20, Prabowo Harap Trump Bawa Terobosan Perdamaian di Gaza",
-      "originalDescription": "Presiden Prabowo Subianto berharap Presiden Amerika Serikat Donald Trump bisa membawa terobosan dalam upaya mewujudkan perdamaian di Gaza, Palestina.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/presiden-prabowo-subianto-1797276938343_169.jpeg?w=360&q=90",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:39:05+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8798379/di-ktt-g20-prabowo-harap-trump-bawa-terobosan-perdamaian-di-gaza"
-    },
-    {
-      "id": "3e0475582780c861",
-      "title": "Israeli strike kills 1 Palestinian, wounds 5 in southern Gaza, medics say",
-      "description": "LONDON: An Israeli airstrike killed a Palestinian and wounded five others on Monday in the Al-Mawasi area of Rafah, in southern Gaza, according to local medics. The local Ambulance and Emergency Service said Israeli fighter jets struck the area in the Palestinian enclave and killed a 23-year-old. Separately, paramedic Hammam Nahid Eid died of wounds he suffered in an earlier airstrike on the Nuseirat refugee camp in central Gaza, the service said. The latest deaths come despite a ceasefire that",
-      "originalTitle": "Israeli strike kills 1 Palestinian, wounds 5 in southern Gaza, medics say",
-      "originalDescription": "LONDON: An Israeli airstrike killed a Palestinian and wounded five others on Monday in the Al-Mawasi area of Rafah, in southern Gaza, according to local medics. The local Ambulance and Emergency Service said Israeli fighter jets struck the area in the Palestinian enclave and killed a 23-year-old. Separately, paramedic Hammam Nahid Eid died of wounds he suffered in an earlier airstrike on the Nuseirat refugee camp in central Gaza, the service said. The latest deaths come despite a ceasefire that",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797272208068-282e590d9d91ae8c.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:24:08+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/israeli-strike-kills-1-palestinian-wounds-5-in-southern-gaza-medics-say-3016467"
-    },
-    {
-      "id": "199b9fe766ee3605",
-      "title": "Meeting between Saudi Defense Minister and Trump Reinforce the Importance of Saudi Arabia\n\nA meeting took place between the Saudi Minister of Defense and US President Trump, emphasizing the crucial role played by the Arab nation of Saudi Arabia. During the meeting, they discussed various strategic matters and the importance of Saudi Arabia's cooperation in maintaining regional and global stability.",
-      "description": "Political observers assessed the meeting of Saudi Defense Minister Donald Trump asserted an important position of the Empire in the policy of the United States.",
-      "originalTitle": "Pertemuan Menteri Pertahanan Saudi dan Trump Cerminkan Peran Penting Arab Saudi",
-      "originalDescription": "Pengamat politik menilai pertemuan Menteri Pertahanan Arab Saudi dengan Donald Trump menegaskan posisi penting Kerajaan dalam kebijakan Amerika Serikat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797271888314-9cUjbceY.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:22:21+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/w9mu2qbk5"
-    },
-    {
-      "id": "61cdc1e37164a769",
-      "title": "Support for Vision 2030 and Institutional Synergy Strengthen Food Security",
-      "description": "Abdul Aziz Al-Yaqout declared support for Vision 2030 and inter-institution synergy has strengthened food security in the Kingdom of Saudi Arabia.",
-      "originalTitle": "Dukungan Visi 2030 dan Sinergi Lembaga Perkuat Ketahanan Pangan",
-      "originalDescription": "Abdul Aziz Al-Yaqout menyatakan dukungan terhadap Visi 2030 dan sinergi antar lembaga telah memperkuat ketahanan pangan di Arab Saudi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/ai-edited/2026-12/ajel-tpl-ai-edited-1797273530720-5Nq996UY.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:22:01+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/4g8v1gn3b"
-    },
-    {
-      "id": "7bec2dcf763bed2f",
-      "title": "Two large-scale Indonesian drug syndicates have been dismantled, it is believed that Malaysian 'G' group is the supplier",
-      "description": "JAKARTA: The Indonesian police dismantle two large-scale drug distribution syndicates, resulting in the seizure of financial transactions worth Rp4.52 trillion (RM1.02 billion), in addition to apprehending 30 suspects and confiscating assets linked to the accusation of money laundering activities.",
-      "originalTitle": "Dua sindiket edar dadah berskala besar Indonesia tumpas, warga Malaysia 'G' disyaki jadi pembekal",
-      "originalDescription": "JAKARTA: Polis Indonesia menumpaskan dua sindiket pengedaran dadah berskala besar membabitkan jumlah transaksi kewangan bernilai Rp4.52 trilion (RM1.02 bilion), selain menahan 30 suspek dan menyita aset dikaitkan dengan dakwaan aktiviti pengubahan wang haram.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH14TUMPAS-O_BHfield_image_listing_featured_v2.var_1797247643.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:11:00+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1760201/dua-sindiket-edar-dadah-berskala-besar-indonesia-tumpas-warga"
-    },
-    {
-      "id": "fae5c1027e9b6433",
-      "title": "British arts center apologizes over cancelled screening of Gaza film",
-      "description": "A British arts center has apologized for cancelling a screening of a Gaza documentary in April, days before it was due to take place. The Midlands Arts Centre (Mac) in Birmingham was due to screen “The Phoenix of Gaza,” a documentary on pre-war life in the territory by Palestinian-British film-maker Yousef Alhelou. It did not detail the decision-making behind pulling the film. The 45-minute documentary was filmed in Gaza weeks before the war began in October 2023 and is billed as a portrait of t",
-      "originalTitle": "British arts center apologizes over cancelled screening of Gaza film",
-      "originalDescription": "A British arts center has apologized for cancelling a screening of a Gaza documentary in April, days before it was due to take place. The Midlands Arts Centre (Mac) in Birmingham was due to screen “The Phoenix of Gaza,” a documentary on pre-war life in the territory by Palestinian-British film-maker Yousef Alhelou. It did not detail the decision-making behind pulling the film. The 45-minute documentary was filmed in Gaza weeks before the war began in October 2023 and is billed as a portrait of t",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797272622504-a57519cde7470bb0.webp",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T19:10:51+00:00",
-      "originalUrl": "https://www.arabnews.com/media/british-arts-center-apologizes-over-cancelled-screening-of-gaza-film-3016469"
-    },
-    {
-      "id": "1e7632ec4822b410",
-      "title": "Siti Khadijah, please help me 'unblock' - Amir Ahnaf",
-      "description": "KUALA LUMPUR: After a long time not meeting, actor Amir Ahnaf took the opportunity to persuade his co-star, Siti Khadijah Halim, to reopen her Instagram account.",
-      "originalTitle": "Siti Khadijah, tolong 'unblock' saya – Amir Ahnaf",
-      "originalDescription": "KUALA LUMPUR: Kembali bergandingan selepas sekian lama tidak bertemu, pelakon Amir Ahnaf sempat mengambil kesempatan memujuk rakan lakonnya, Siti Khadijah Halim, supaya membuka semula sekatan akaun Instagramnya.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/AmirSitisekatONL_BHfield_image_listing_featured_v2.var_1797245116.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:45:17+00:00",
-      "originalUrl": "https://www.bharian.com.my/hiburan/selebriti/2026/12/1760162/siti-khadijah-tolong-unblock-saya-%E2%80%93-amir-ahnaf"
-    },
-    {
-      "id": "4d917181ea6db14b",
-      "title": "Riyadh Kingdom Authority Announces Submission Schedule and Results of Residential Land Exchange",
-      "description": "The Riyadh Government Authority opens the opportunity for housing land exchange for the second year Program Property Equilibrium, with applications starting from December 21-24.",
-      "originalTitle": "Otoritas Kerajaan Riyadh Umumkan Jadwal Pengajuan dan Hasil Tukar Lahan Hunian",
-      "originalDescription": "Otoritas Kerajaan Riyadh membuka kesempatan tukar lahan hunian bagi penerima manfaat tahun kedua Program Keseimbangan Properti, dengan pengajuan mulai 21-24 Desember.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797273599660-Tet2uT4r.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:42:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/604zwo2i7"
-    },
-    {
-      "id": "21790bf69f148f86",
-      "title": "Absher Platform Provides Saudi License Switch Service for Online Strangers · Global Voices",
-      "description": "Absher Platform now allows foreigners to change their old Saudi licenses online without retraining, after fulfilling the requirements.",
-      "originalTitle": "Platform Absher Sediakan Layanan Ganti SIM Saudi untuk Warga Asing Secara Online",
-      "originalDescription": "Platform Absher kini memungkinkan warga asing mengganti SIM Saudi lama secara online tanpa perlu pelatihan ulang, setelah memenuhi persyaratan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797272692501-NEScAURb.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:39:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/hnr4vem5f"
-    },
-    {
-      "id": "626ff61ca8441f8b",
-      "title": "Amsa Hospitality partners with Ekram Food BankCOMMITMENT TO SUSTAINABILITY",
-      "description": "Amsa Hospitality has signed a memorandum of cooperation with Ekram Food Bank Association in Makkah. The partners will coordinate the collection and distribution of suitable surplus food to people in need, reducing food waste and supporting social responsibility initiatives in the community. Mohammad Abdulaziz Alathel, founder and vice chairman of the board of Amsa Hospitality, and Dr. Ahmed bin Harbi Al-Mutarfi, chairman of the board of Ekram, signed the memorandum on Dec. 10, at Radisson Ho",
-      "originalTitle": "Amsa Hospitality partners with Ekram Food BankCOMMITMENT TO SUSTAINABILITY",
-      "originalDescription": "Amsa Hospitality has signed a memorandum of cooperation with Ekram Food Bank Association in Makkah. The partners will coordinate the collection and distribution of suitable surplus food to people in need, reducing food waste and supporting social responsibility initiatives in the community. Mohammad Abdulaziz Alathel, founder and vice chairman of the board of Amsa Hospitality, and Dr. Ahmed bin Harbi Al-Mutarfi, chairman of the board of Ekram, signed the memorandum on Dec. 10, at Radisson Ho",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797272769246-7bbe3a08ac9feb35.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:26:39+00:00",
-      "originalUrl": "https://www.arabnews.com/corporate-and-sponsored-content/amsa-hospitality-partners-with-ekram-food-bankcommitment-to-sustainability-3016470"
     }
   ]
 }
