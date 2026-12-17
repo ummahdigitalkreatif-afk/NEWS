@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T05:00:35.707176+00:00",
+  "lastUpdated": "2026-12-17T05:57:36.277417+00:00",
   "total": 500,
-  "newArticles": 243,
+  "newArticles": 230,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 0,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 11,
-      "filtered": 89,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 17,
-      "filtered": 33,
+      "accepted": 16,
+      "filtered": 34,
       "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
+      "accepted": 7,
+      "filtered": 43,
       "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 321,
+    "translatedArticles": 322,
     "partialArticles": 0,
     "failedArticles": 5,
-    "cacheEntries": 9222
+    "cacheEntries": 9244
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "ff87281b2d5c84de",
+      "title": "Saudi Weather Thursday: Light Rain and High Wind in Several Territory · Global Voices",
+      "description": "The National Meteorology Center predicts light rain, fog, and high winds with dust in some Saudi Arabia on this Thursday.",
+      "originalTitle": "Cuaca Arab Saudi Kamis: Hujan Ringan dan Angin Kencang di Sejumlah Wilayah",
+      "originalDescription": "Pusat Meteorologi Nasional memprediksi hujan ringan, kabut, dan angin kencang disertai debu di beberapa wilayah Arab Saudi pada Kamis ini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797484243906-fReHy8MN.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T05:10:42+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/thlg4ngcb"
+    },
+    {
+      "id": "727108b9ecd44d69",
+      "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+      "description": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+      "originalTitle": "Trump vetoes Epstein Bill minutes before midnight deadline",
+      "originalDescription": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2161f9a3f16-1797349881.jpg?resize=1920%2C1440",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T05:09:15+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+    },
     {
       "id": "d52f3fbb1dc53ec7",
       "title": "The awkwardness of Santri Killed in Tasik: Called Heart Attack But Role · Global Voices",
@@ -12757,56 +12807,6 @@
       "region": "",
       "publishedAt": "2026-12-14T18:26:39+00:00",
       "originalUrl": "https://www.arabnews.com/corporate-and-sponsored-content/amsa-hospitality-partners-with-ekram-food-bankcommitment-to-sustainability-3016470"
-    },
-    {
-      "id": "6f0e0e9f552f6789",
-      "title": "UN aid chief sees ‘opening’ for winter aid surge in Gaza as new Israeli government takes office",
-      "description": "NEW YORK CITY: There were early signs that more deliveries of food, medicine and tents might soon be allowed to enter Gaza, the UN’s humanitarian chief said on Sunday. He urged aid agencies and governments to “seize this potential opening without delay” as winter tightened its grip on the displaced population of the territory. Tom Fletcher, the under-secretary-general for humanitarian affairs and emergency relief coordinator, said “initial indications” included the possible expansion of aid d",
-      "originalTitle": "UN aid chief sees ‘opening’ for winter aid surge in Gaza as new Israeli government takes office",
-      "originalDescription": "NEW YORK CITY: There were early signs that more deliveries of food, medicine and tents might soon be allowed to enter Gaza, the UN’s humanitarian chief said on Sunday. He urged aid agencies and governments to “seize this potential opening without delay” as winter tightened its grip on the displaced population of the territory. Tom Fletcher, the under-secretary-general for humanitarian affairs and emergency relief coordinator, said “initial indications” included the possible expansion of aid d",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261208/e3c5ca7a4cfa-Israel_Palestinians_Gaza_31894--0f463.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:22:40+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/un-aid-chief-sees-opening-for-winter-aid-surge-in-gaza-as-new-israeli-government-takes-office-3016468"
-    },
-    {
-      "id": "a7f55e455e65197a",
-      "title": "Spain's deputy prime minister calls for peace in Middle East",
-      "description": "Spain's deputy prime minister calls for peace in Middle East Spain's First Deputy Minister and Economy Minister Carlos Cuerpo called for working on restoring peace in the Middle East on Monday. Addressing the G20 Summit being held in Florida, Cuerpo said that \"the biggest obstacle to growth is actually war and conflict around the world\". \"We have a lot of work to do towards peace, be it in Ukraine, in Gaza, or in the wider Middle East,\" he added.",
-      "originalTitle": "Spain's deputy prime minister calls for peace in Middle East",
-      "originalDescription": "Spain's deputy prime minister calls for peace in Middle East Spain's First Deputy Minister and Economy Minister Carlos Cuerpo called for working on restoring peace in the Middle East on Monday. Addressing the G20 Summit being held in Florida, Cuerpo said that \"the biggest obstacle to growth is actually war and conflict around the world\". \"We have a lot of work to do towards peace, be it in Ukraine, in Gaza, or in the wider Middle East,\" he added.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-14T100235Z_362062523_RC2I7PA2TN2I_RTRMADP_3_IRAN-CRISIS-HORMUZ%20%281%29.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T18:19:25+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-deputy-prime-minister-calls-peace-middle-east"
     }
   ]
 }
