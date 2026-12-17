@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T03:57:35.888568+00:00",
+  "lastUpdated": "2026-12-17T05:00:35.707176+00:00",
   "total": 500,
-  "newArticles": 255,
+  "newArticles": 243,
   "sourcesChecked": 20,
   "sourcesSucceeded": 19,
   "sourcesFailed": 1,
@@ -11,9 +11,9 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 8,
-      "filtered": 17,
-      "filteredFootball": 0,
+      "accepted": 7,
+      "filtered": 18,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
+      "accepted": 11,
+      "filtered": 89,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 18,
-      "filtered": 32,
+      "accepted": 17,
+      "filtered": 33,
       "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7380af50efc0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 3,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -237,31 +237,181 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 12,
-      "filtered": 38,
-      "filteredFootball": 7,
-      "translated": 49,
-      "translationPartial": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 177,
+    "translatedArticles": 173,
     "partialArticles": 1,
     "failedArticles": 0,
-    "cacheEntries": 9152
+    "cacheEntries": 9207
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d52f3fbb1dc53ec7",
+      "title": "Kejanggalan Santri Tewas di Tasik: Disebut Serangan Jantung tapi Babak Belur",
+      "description": "Keluarga mengungkap Muhammad Hasbi Alfaqih (17), santri yang tewas di Pondok Pesantren, Tasikmalaya, disebut serangan jantung. Tapi, ada darah di kain kafan.",
+      "originalTitle": "Kejanggalan Santri Tewas di Tasik: Disebut Serangan Jantung tapi Babak Belur",
+      "originalDescription": "Keluarga mengungkap Muhammad Hasbi Alfaqih (17), santri yang tewas di Pondok Pesantren, Tasikmalaya, disebut serangan jantung. Tapi, ada darah di kain kafan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/suasana-pemakaman-hasbi-alfaqih-di-sukabumi-santri-yang-tewas-di-ponpes-tasikmalaya-1797400155442_169.jpeg?w=360&q=90",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:40:28+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801906/kejanggalan-santri-tewas-di-tasik-disebut-serangan-jantung-tapi-babak-belur"
+    },
+    {
+      "id": "a401bd0144112534",
+      "title": "SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM",
+      "description": "MUHAMMADIYAH.OR.ID PENANG – Universitas Siber Muhammadiyah (SiberMu) menjajaki kerja sama dengan SEAMEO Regional Centre for Education in Science and Mathematics (SEAMEO RECSAM) Malaysia dalam pengembangan pelatihan kecerdasan buatan (Artificial Intelligence/AI) bagi guru sains dan matematika. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru dalam memanfaatkan teknologi AI sebagai bagian dari pembelajaran sains, teknologi, rekayasa, dan matematika […] The post SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM appeared first on Muhammadiyah .",
+      "originalTitle": "SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM",
+      "originalDescription": "MUHAMMADIYAH.OR.ID PENANG – Universitas Siber Muhammadiyah (SiberMu) menjajaki kerja sama dengan SEAMEO Regional Centre for Education in Science and Mathematics (SEAMEO RECSAM) Malaysia dalam pengembangan pelatihan kecerdasan buatan (Artificial Intelligence/AI) bagi guru sains dan matematika. Kolaborasi ini diarahkan untuk meningkatkan kompetensi guru dalam memanfaatkan teknologi AI sebagai bagian dari pembelajaran sains, teknologi, rekayasa, dan matematika […] The post SiberMu Bidik Pengembangan Mikrokredensial AI bagi Guru STEM appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Kerjasama-Sibermu-Recsam.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:27:24+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/sibermu-bidik-pengembangan-mikrokredensial-ai-bagi-guru-stem"
+    },
+    {
+      "id": "aee9677dc9e58668",
+      "title": "Peringatan Gelombang Dingin di Wilayah Perbatasan Utara",
+      "description": "Pusat Meteorologi Nasional Arab Saudi memperingatkan gelombang dingin di Wilayah Perbatasan Utara mulai Jumat hingga Senin, dengan suhu minimum diperkirakan antara 4°C hingga -2°C.",
+      "originalTitle": "Peringatan Gelombang Dingin di Wilayah Perbatasan Utara",
+      "originalDescription": "Pusat Meteorologi Nasional Arab Saudi memperingatkan gelombang dingin di Wilayah Perbatasan Utara mulai Jumat hingga Senin, dengan suhu minimum diperkirakan antara 4°C hingga -2°C.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/smart-logo-1-1797455772988-piFZ3aBc.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:26:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/il94rnsge"
+    },
+    {
+      "id": "b8a246b91ab4e40e",
+      "title": "Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Gejolak politik tanah air yang begitu rupa menyedot banyak perhatian dari berbagai pihak, termasuk dari lingkungan atau institusi pendidikan. Namun jangan sampai terlena dan lupa peran utama pendidikanya. Perguruan tinggi, termasuk Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA) harus memiliki fokus pada kerja-kerja pengelolaan kampus Muhammadiyah sehingga berkembang ke arah yang lebih baik dan unggul. […] The post Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah appeared first on Muhammadiyah .",
+      "originalTitle": "Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Gejolak politik tanah air yang begitu rupa menyedot banyak perhatian dari berbagai pihak, termasuk dari lingkungan atau institusi pendidikan. Namun jangan sampai terlena dan lupa peran utama pendidikanya. Perguruan tinggi, termasuk Perguruan Tinggi Muhammadiyah-’Aisyiyah (PTMA) harus memiliki fokus pada kerja-kerja pengelolaan kampus Muhammadiyah sehingga berkembang ke arah yang lebih baik dan unggul. […] The post Haedar Nashir: Jangan Bawa Kerumitan Politik ke Lingkungan Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Haedar-Nashir-Jangan-Bawa-Kerumitan-Politik-ke-Lingkungan-Muhammadiyah.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:14:51+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-jangan-bawa-kerumitan-politik-ke-lingkungan-muhammadiyah"
+    },
+    {
+      "id": "c992cd90e9486832",
+      "title": "Motor Oleng Usai Gagal Nyalip di Bogor, Penumpang Tewas Terlindas Truk",
+      "description": "Kecelakaan tragis di Cileungsi, Bogor, melibatkan sepeda motor dan truk, mengakibatkan satu korban meninggal dan satu lainnya terluka.",
+      "originalTitle": "Motor Oleng Usai Gagal Nyalip di Bogor, Penumpang Tewas Terlindas Truk",
+      "originalDescription": "Kecelakaan tragis di Cileungsi, Bogor, melibatkan sepeda motor dan truk, mengakibatkan satu korban meninggal dan satu lainnya terluka.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/04/ilustrasi-kecelakaan-tunggal-di-sanur_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:02:22+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801851/motor-oleng-usai-gagal-nyalip-di-bogor-penumpang-tewas-terlindas-truk"
+    },
+    {
+      "id": "a53b4f5c9dab823d",
+      "title": "Detik-detik Truk Kecelakaan di Tol Japek hingga Kontainer Nutup Jalan",
+      "description": "Kecelakaan truk di Tol Jakarta-Cikampek menyebabkan kemacetan parah hingga 10 km. Beruntung, tidak ada korban jiwa dalam insiden ini.",
+      "originalTitle": "Detik-detik Truk Kecelakaan di Tol Japek hingga Kontainer Nutup Jalan",
+      "originalDescription": "Kecelakaan truk di Tol Jakarta-Cikampek menyebabkan kemacetan parah hingga 10 km. Beruntung, tidak ada korban jiwa dalam insiden ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/kecelakaan-di-tol-jakarta-cikampek-km-51-melibatkan-truk-kontainer-istimewa-1797476583276_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T04:02:14+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801850/detik-detik-truk-kecelakaan-di-tol-japek-hingga-kontainer-nutup-jalan"
+    },
     {
       "id": "0e2159fca0004d94",
       "title": "Kolaborasi SiberMu-UMAM Buka Peluang Kuliah Jarak Jauh Lintas Negara",
@@ -286,6 +436,31 @@
       "region": "",
       "publishedAt": "2026-12-17T03:50:53+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/kolaborasi-sibermu-umam-buka-peluang-kuliah-jarak-jauh-lintas-negara"
+    },
+    {
+      "id": "95f61f90ff5968b0",
+      "title": "Pasutri Lansia Tewas dalam Toko 175 di Semarang, Diduga Dibunuh",
+      "description": "Pasangan suami istri lanjut usia ditemukan tewas mengenaskan di dalam toko kelontong di Kelurahan Bulustalan, Kota Semarang. Korban diduga dibunuh.",
+      "originalTitle": "Pasutri Lansia Tewas dalam Toko 175 di Semarang, Diduga Dibunuh",
+      "originalDescription": "Pasangan suami istri lanjut usia ditemukan tewas mengenaskan di dalam toko kelontong di Kelurahan Bulustalan, Kota Semarang. Korban diduga dibunuh.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/tkp-dugaan-pembunuhan-pasutri-di-jalan-suyudono-kelurahan-bulustalan-kecamatan-semarang-selatan-kota-semarang-kamis-17122026-d-1797462760630_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T03:49:53+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8801838/pasutri-lansia-tewas-dalam-toko-175-di-semarang-diduga-dibunuh"
     },
     {
       "id": "c32ee9f0600589f9",
@@ -415,9 +590,9 @@
     {
       "id": "b3d3711c850237ed",
       "title": "Kejinya Dwi Bagus Sempat Ingin Larutkan Jasad Dini dan Anak Pakai Air Aki",
-      "description": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban",
+      "description": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban.",
       "originalTitle": "Kejinya Dwi Bagus Sempat Ingin Larutkan Jasad Dini dan Anak Pakai Air Aki",
-      "originalDescription": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban",
+      "originalDescription": "Polisi mengungkap fakta baru dalam kasus Dwi Bagus Martono. Dwi Bagus sempat berencana melarutkan jasad Dini dan anaknya dengan air aki sebelum membakar korban.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "id",
@@ -12632,182 +12807,6 @@
       "region": "",
       "publishedAt": "2026-12-14T18:19:25+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-deputy-prime-minister-calls-peace-middle-east"
-    },
-    {
-      "id": "0d9d738cb180f520",
-      "title": "Apa yang menghalangi Washington untuk melakukan penggangguan langsung terhadap terorisme Houthi? \n\nSebagai AI yang diperuntukkan untuk membantu pengguna, saya akan menerjemahkan teks sepenuhnya dari Inggris ke Indonesia. Setiap kalimat dan frasa harus diterjemahkan ke dalam bahasa Indonesia. Tidak dapat mengabaikan kata-kata proper, nama organisasi resmi, dan terjemahan tidak bisa dihindari dari teknikal terjemahan. Menyimpan nama, tanggal, nomor, tanda tanya, terjemahan religi, dan mengambil semua aspek yang ada dalam teks asal. Tidak memberikan sumber pendekatan atau menyertai informasi tambahan. Hanya memberikan teks terjemahan sepenuhnya yang ada di bawah ini:\n\nMeskipun Houthi telah menjadi fokus pada aktivitas mereka yang mencakup mengganggu stabilitas negara lain, mengapa Washington tidak melakukan penggangguan langsung terhadap terorisme Houthi?",
-      "description": "RIYADH: analis Saudi menganggap keengganan Amerika Serikat untuk terlibat langsung terhadap ancaman Houthi terhadap kerumitan konflik regional yang lebih luas dan konfrontasi yang belum terselesaikan dengan Iran. Pada saat yang sama, mereka tidak mengesampingkan AS meningkatkan dukungan militer bagi Koalisi untuk memulihkan Legitimasi di Yaman dalam satu bentuk atau lain. Berbicara dengan Asparaq Al- Awsat, para analis mengatakan bahwa Presiden AS Donald Trump adalah perbankan pada strategi nya sesak napas ekonomi lagi",
-      "originalTitle": "Why isn't Washington engaging directly against Houthi threats?",
-      "originalDescription": "RIYADH: Saudi analysts attribute the United States' reluctance to engage directly against Houthi threats to the complexities of the broader regional conflict and Washington's unresolved confrontation with Iran. At the same time, they do not rule out the US increasing its military backing for the Coalition to Restore Legitimacy in Yemen in one form or another. Speaking to Asharq Al-Awsat, the analysts said that US President Donald Trump is banking on his strategy of economic asphyxiation agains",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797271626805-31df8020d026e401.jpeg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:07:25+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/why-isnt-washington-engaging-directly-against-houthi-threats-3016466"
-    },
-    {
-      "id": "26a643ed3c305609",
-      "title": "Saudi Crown Prince memberi tahu G20 bahwa biaya ketidakstabilan meluas ke seluruh ekonomi global.",
-      "description": "MELAYU/RIYADH - Menteri Besar dan Tuan Awam Saudi Arabian, Menteri Besar Mahkamah Kebangsaan, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara, Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Besar Negara dan Menteri Besar Menteri Bes",
-      "originalTitle": "Saudi Crown Prince tells G20 cost of instability extends to entire global economy",
-      "originalDescription": "MIAMI/RIYADH — Saudi Crown Prince and Prime Minister Mohammed bin Salman called for maritime navigation to return to normal conditions prevailing before Feb. 28, stressing that safeguarding key maritime corridors, including the Strait of Hormuz and Bab Al-Mandab, is a shared responsibility.Addressing the 2026 G20 Leaders’ Summit in Miami via video conference, the Crown Prince said protecting the security of maritime routes, ensuring freedom of navigation and maintaining the stability of energy markets constitute a fundamental pillar of global economic stability.He underscored the link between global economic growth and international security and stability, saying recent developments have demonstrated that the cost of disruptions extends beyond directly affected countries to the entire global economy.\"These repercussions include rising energy, food and financing costs, disruptions to supply chains and declining confidence.\"The Crown Prince stressed that investing in peace and stability is an investment in global growth and prosperity.He said the summit comes at a critical juncture for the global economy, where economic challenges intersect with geopolitical tensions and risks to market stability and growth prospects are mounting.These circumstances call for collective action to lay stronger foundations for growth and prosperity and enhance the resilience of the global economy, he said.The Crown Prince congratulated US President Donald Trump on the successful US presidency of the G20 this year, commending his efforts to refocus the group on the core issues for which it was established, foremost among them global economic stability.He said Saudi Arabia believes that achieving strong and sustainable growth requires boosting productivity, stimulating investment and innovation, and empowering the private sector to serve as a key driver of growth.Regulatory reforms and the removal of unnecessary restrictions should contribute to enhancing competitiveness while preserving t",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809632.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:04:08+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666961/saudi-arabia/saudi-crown-prince-tells-g20-cost-of-instability-extends-to-entire-global-economy"
-    },
-    {
-      "id": "7c0b89247120e779",
-      "title": "Pemerintah Suriah mencegat pengiriman narkoba besar dari Lebanon",
-      "description": "Pihak berwenang Suriah menangkap pengiriman narkoba yang signifikan dari Lebanon, menyita 103 kilogram ganja dan 60.000 pil captagon setelah menukar api dengan penyelundup yang melarikan diri. Hal ini datang di tengah upaya intensifed oleh rezim baru di Damaskus untuk memerangi penyelundupan di sepanjang perbatasan berpori-pori 330 km mereka dengan Lebanon.",
-      "originalTitle": "Syrian authorities intercept major drug shipment from Lebanon",
-      "originalDescription": "Syrian authorities intercepted a significant drug shipment from Lebanon, seizing 103 kilograms of hashish and 60,000 captagon pills after exchanging fire with fleeing smugglers. This comes amid intensified efforts by the new regime in Damascus to combat smuggling along their porous 330 km border with Lebanon.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797270199311-2138448ebf3083b5.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T18:01:32+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/syrian-authorities-intercept-major-drug-shipment-from-lebanon-3016464"
-    },
-    {
-      "id": "f29921537937829f",
-      "title": "Suriah mengatakan menangkap pemimpin Daesh dekat dengan mantan kepala grup Al- Bagdadi",
-      "description": "Pasukan Suriah telah menangkap seorang pemimpin Daesh di provinsi Raqqa, dilaporkan dekat dengan mantan pemimpin jihad Abu Bakar Al- Bagdadi. Penangkapan itu adalah bagian dari operasi keamanan yang dilakukan oleh pasukan keamanan Suriah.",
-      "originalTitle": "Syria says captured Daesh leader was close to group’s former chief Al-Baghdadi",
-      "originalDescription": "Syrian forces have arrested a Daesh leader in Raqqa province, reportedly close to former jihadist chief Abu Bakr Al-Baghdadi. The arrest was part of a security operation conducted by Syrian security forces.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797270472221-bb5d53a4bc66391f.jpg",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T17:49:22+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/syria-says-captured-daesh-leader-was-close-to-groups-former-chief-al-baghdadi-3016462"
-    },
-    {
-      "id": "26c67bb5f7660f60",
-      "title": "Baleg Usul RUU MD3 Masuk Prolegnas 2027, Kaji Peluang Anggota DPR Jadi Rektor",
-      "description": "Ketua Baleg DPR Bob Hasan mengatakan ada sejumlah perubahan dalam Prolegnas Prioritas 2027. Salah satunya yang diusulkan masuk ialah revisi UU MD3.",
-      "originalTitle": "Baleg Usul RUU MD3 Masuk Prolegnas 2027, Kaji Peluang Anggota DPR Jadi Rektor",
-      "originalDescription": "Ketua Baleg DPR Bob Hasan mengatakan ada sejumlah perubahan dalam Prolegnas Prioritas 2027. Salah satunya yang diusulkan masuk ialah revisi UU MD3.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/30/ketua-baleg-dpr-bob-hasan-1777554426222_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T17:44:04+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8798373/baleg-usul-ruu-md3-masuk-prolegnas-2027-kaji-peluang-anggota-dpr-jadi-rektor"
-    },
-    {
-      "id": "ef04e5fe72167992",
-      "title": "China sebut sejumlah warganya jadi korban ledakan pabrik di Serbia",
-      "description": "Kementerian Luar Negeri China memastikan sejumlah warga negara Tiongkok yang bekerja di pabrik amunisi Serbia mengalami ...",
-      "originalTitle": "China sebut sejumlah warganya jadi korban ledakan pabrik di Serbia",
-      "originalDescription": "Kementerian Luar Negeri China memastikan sejumlah warga negara Tiongkok yang bekerja di pabrik amunisi Serbia mengalami ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/IMG_6316.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T17:41:07+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5921019/china-sebut-sejumlah-warganya-jadi-korban-ledakan-pabrik-di-serbia"
-    },
-    {
-      "id": "f1db7553fbfc800d",
-      "title": "Zakat dan Bea Cukai jelaskan syarat dokumen kendaraan lintas darat ke negara Teluk",
-      "description": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan pentingnya memastikan dokumen kendaraan masih berlaku sebelum melintasi perbatasan darat ke negara-negara Teluk.",
-      "originalTitle": "Zakat dan Bea Cukai jelaskan syarat dokumen kendaraan lintas darat ke negara Teluk",
-      "originalDescription": "Otoritas Zakat dan Bea Cukai Arab Saudi menegaskan pentingnya memastikan dokumen kendaraan masih berlaku sebelum melintasi perbatasan darat ke negara-negara Teluk.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797269225255-ETHoZiDb.jpg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah",
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T17:37:53+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/6g75z9ujs"
     }
   ]
 }
