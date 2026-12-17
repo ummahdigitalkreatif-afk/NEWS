@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-16T23:47:53.620701+00:00",
+  "lastUpdated": "2026-12-17T01:15:34.605039+00:00",
   "total": 500,
-  "newArticles": 235,
+  "newArticles": 232,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 28,
-      "accepted": 1,
-      "filtered": 27,
+      "accepted": 2,
+      "filtered": 26,
       "filteredFootball": 1,
       "translated": 28,
       "translationPartial": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 2,
       "filtered": 48,
-      "filteredFootball": 5,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 25,
-      "filtered": 25,
+      "accepted": 27,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 17,
       "filtered": 33,
-      "filteredFootball": 11,
+      "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -161,15 +161,15 @@
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x79832c02faa0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f3b86c020f0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 4,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,292 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 183,
+    "translatedArticles": 182,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 8963
+    "cacheEntries": 8981
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "224af13ae5f168c0",
+      "title": "Usai Serangan di Milwaukee, Anggota Kongres AS Kecam Pernyataan Islamofobia",
+      "description": "WASHINGTON -- Sejumlah anggota Kongres Amerika Serikat berkumpul di luar gedung Capitol AS di Washington, DC, pada Selasa (15/12/2026) untuk mengecam ujaran kebencian serta pernyataan bernada Islamofobia yang dilontarkan...",
+      "originalTitle": "Usai Serangan di Milwaukee, Anggota Kongres AS Kecam Pernyataan Islamofobia",
+      "originalDescription": "WASHINGTON -- Sejumlah anggota Kongres Amerika Serikat berkumpul di luar gedung Capitol AS di Washington, DC, pada Selasa (15/12/2026) untuk mengecam ujaran kebencian serta pernyataan bernada Islamofobia yang dilontarkan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/islamofobia-ilustrasi-_120501141404-460.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:10:52+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq60m4430/usai-serangan-di-milwaukee-anggota-kongres-as-kecam-pernyataan-islamofobia"
+    },
+    {
+      "id": "ad03fc0cc440e1a2",
+      "title": "Tantangan Petugas Haji 2027 di tengah Perubahan Aturan Saudi",
+      "description": "JAKARTA -- Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, mengatakan penyelenggaraan haji 2027 akan memiliki pola berbeda dibandingkan tahun-tahun sebelumnya. Jika sebelumnya petugas haji didorong terlibat...",
+      "originalTitle": "Tantangan Petugas Haji 2027 di tengah Perubahan Aturan Saudi",
+      "originalDescription": "JAKARTA -- Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, mengatakan penyelenggaraan haji 2027 akan memiliki pola berbeda dibandingkan tahun-tahun sebelumnya. Jika sebelumnya petugas haji didorong terlibat...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261214084749-179.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:10:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq60ch430/tantangan-petugas-haji-2027-di-tengah-perubahan-aturan-saudi"
+    },
+    {
+      "id": "f94f9c5c436679d8",
+      "title": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
+      "description": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
+      "originalTitle": "Komnas Haji Ingatkan Petugas Siapkan Fisik dan Kesabaran Layani Jamaah Lansia",
+      "originalDescription": "JAKARTA -- Pelayanan terhadap jamaah lanjut usia (lansia) menjadi salah satu tantangan petugas haji Indonesia pada penyelenggaraan 2027. Ketua Komisi Nasional Haji dan Umrah (Komnas Haji), Mustolih Siradj, menyebut...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/komnas-haji-dan-umrah-mustolih-siradj-memberikan-keterangan-kepada-_170524185705-549.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T01:02:36+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq608c430/komnas-haji-ingatkan-petugas-siapkan-fisik-dan-kesabaran-layani-jamaah-lansia"
+    },
+    {
+      "id": "9b35e34514f09c33",
+      "title": "Pertahanan Sipil Nyatakan Wilayah Timur Sudah Aman",
+      "description": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di Wilayah Timur telah berlalu setelah sebelumnya dikeluarkan peringatan dini darurat.",
+      "originalTitle": "Pertahanan Sipil Nyatakan Wilayah Timur Sudah Aman",
+      "originalDescription": "Direktorat Jenderal Pertahanan Sipil Arab Saudi menyatakan bahaya di Wilayah Timur telah berlalu setelah sebelumnya dikeluarkan peringatan dini darurat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797468343484-kz_uAsGt.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T00:47:55+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/8x27noe5t"
+    },
+    {
+      "id": "bf0352e6e4db3466",
+      "title": "Gadis rentan dibesarkan oleh Rusia untuk memabukkan tentara di Ukraina",
+      "description": "Sekitar 60 tentara Ukraina menjadi korban taktik tersebut, kata polisi, dan sejumlah tersangka adalah anak-anak.",
+      "originalTitle": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "originalDescription": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a28/live/8fe2fc80-f581-11f1-9aeb-93c1e64a38f2.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T00:30:57+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "9fd8774968ad279c",
+      "title": "Rakernas PBNU Soroti Pembiayaan Haji dari Pengelolaan Dana Milik Jamaah Lain",
+      "description": "PBNU mendorong pengelolaan dana haji yang lebih adil. Biaya haji perlu disesuaikan dengan kemampuan jamaah tanpa membebani jamaah lain.",
+      "originalTitle": "Rakernas PBNU Soroti Pembiayaan Haji dari Pengelolaan Dana Milik Jamaah Lain",
+      "originalDescription": "PBNU mendorong pengelolaan dana haji yang lebih adil. Biaya haji perlu disesuaikan dengan kemampuan jamaah tanpa membebani jamaah lain.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/rakernas-pbnu-witno_1797467561.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T00:30:17+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/rakernas-pbnu-soroti-pembiayaan-haji-dari-pengelolaan-dana-milik-jamaah-lain-EiW46"
+    },
+    {
+      "id": "17c0887f426b31d6",
+      "title": "Malam yang menyedihkan lainnya di Gaza",
+      "description": "Guntur, kilat, dan hujan lebat telah melanda Gaza, menjadikan malam musim dingin yang menyedihkan menjadi lebih buruk.",
+      "originalTitle": "Another miserable night in Gaza",
+      "originalDescription": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797465988.jpg?resize=1746%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T00:07:52+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza"
+    },
+    {
+      "id": "a266e2f3e9bc6975",
+      "title": "Katib Aam PBNU Minta Pengurus Tak Terjebak Rapat, Program Harus Berdampak ke Masyarakat",
+      "description": "Katib Aam PBNU Mohammad Nuh meminta pengurus menyelaraskan program kerja. Ia menegaskan, seluruh program harus berujung pada kemaslahatan umat.",
+      "originalTitle": "Katib Aam PBNU Minta Pengurus Tak Terjebak Rapat, Program Harus Berdampak ke Masyarakat",
+      "originalDescription": "Katib Aam PBNU Mohammad Nuh meminta pengurus menyelaraskan program kerja. Ia menegaskan, seluruh program harus berujung pada kemaslahatan umat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/m-nuh-aji_1797465894.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T00:00:05+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/katib-aam-pbnu-minta-pengurus-tak-terjebak-rapat-program-harus-berdampak-ke-masyarakat-jhgyI"
+    },
+    {
+      "id": "908aaf3956f9027d",
+      "title": "Perang Iran secara langsung: Serangan Houthi pada pembangkit listrik Saudi menyebabkan pemadaman terbatas.",
+      "description": "Serangan Houthi terhadap pembangkit listrik di selatan Arab Saudi memicu pemadaman terbatas tanpa laporan korban jiwa.",
+      "originalTitle": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "originalDescription": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261103__D69F8JF__v2__HighRes__TopshotYemenSaudiUsIsraelIranWar-1797460617.jpg?resize=1920%2C1440",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+    },
+    {
+      "id": "d51b22b9882d5efb",
+      "title": "Mobil listrik BYD terbakar saat isi daya Flash Charging di China",
+      "description": "Sebuah mobil listrik BYD yang diyakini merupakan sedan Seal 06 mulai mengeluarkan asap saat terhubung ke salah satu ...",
+      "originalTitle": "Mobil listrik BYD terbakar saat isi daya Flash Charging di China",
+      "originalDescription": "Sebuah mobil listrik BYD yang diyakini merupakan sedan Seal 06 mulai mengeluarkan asap saat terhubung ke salah satu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2025/09/02/byd_seal_06_dmi_wagon_launch-1536x864.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T23:58:30+00:00",
+      "originalUrl": "https://otomotif.antaranews.com/berita/5924924/mobil-listrik-byd-terbakar-saat-isi-daya-flash-charging-di-china"
+    },
+    {
+      "id": "bf5ea4e604ae556e",
+      "title": "Kapal tanker minyak tenggelam, empat awak hilang setelah serangan di lepas pantai Djibouti",
+      "description": "Badan maritim Inggris melaporkan “beberapa korban” namun tidak menyebut siapa yang berada di balik serangan di jalur air utama.",
+      "originalTitle": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "originalDescription": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26310617839351-1797460249.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-16T23:57:32+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    },
     {
       "id": "86ceab9c87222a4b",
       "title": "Stasiun pengisian bahan bakar minyak di Distrik Mawza menjadi sasaran di Taiz",
@@ -286,6 +562,56 @@
       "region": "",
       "publishedAt": "2026-12-16T23:37:20+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/mawza-district-gas-station-targeted-taiz"
+    },
+    {
+      "id": "851a68ee79282315",
+      "title": "Pimpin LTN PBNU, Ubaidillah Sadewa Siapkan Program Penggalian Turats Ulama Nusantara hingga Penguatan Media Digital",
+      "description": "Ubaidillah siapkan penggalian turats ulama Nusantara dan penguatan media digital NU. LTN juga menyasar generasi muda serta jejaring LTN NU di daerah.",
+      "originalTitle": "Pimpin LTN PBNU, Ubaidillah Sadewa Siapkan Program Penggalian Turats Ulama Nusantara hingga Penguatan Media Digital",
+      "originalDescription": "Ubaidillah siapkan penggalian turats ulama Nusantara dan penguatan media digital NU. LTN juga menyasar generasi muda serta jejaring LTN NU di daerah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ubaidillah-sadewa-amar_1797464789.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T23:30:00+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/pimpin-ltn-pbnu-ubaidillah-sadewa-siapkan-program-penggalian-turats-ulama-nusantara-hingga-penguatan-media-digital-DA88I"
+    },
+    {
+      "id": "e1db2271cebb4a21",
+      "title": "Delapan Lembaga PCNU Aceh Singkil Masa Khidmah 2026-2030 Dilantik, Didorong Perkuat Khidmah dan Kemandirian Umat",
+      "description": "PCNU Aceh Singkil lantik delapan lembaga untuk memperkuat khidmat dan pelayanan masyarakat. Pelantikan mendorong kolaborasi serta kemandirian umat.",
+      "originalTitle": "Delapan Lembaga PCNU Aceh Singkil Masa Khidmah 2026-2030 Dilantik, Didorong Perkuat Khidmah dan Kemandirian Umat",
+      "originalDescription": "PCNU Aceh Singkil lantik delapan lembaga untuk memperkuat khidmat dan pelayanan masyarakat. Pelantikan mendorong kolaborasi serta kemandirian umat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pelantikan-lembaga-lembaga-pcnu-singkil-news-17122026_1797464557.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-16T23:00:21+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/delapan-lembaga-pcnu-aceh-singkil-masa-khidmah-2026-2030-dilantik-didorong-perkuat-khidmah-dan-kemandirian-umat-4KDii"
     },
     {
       "id": "63634f33d6ab7d91",
@@ -12486,334 +12812,6 @@
       "region": "",
       "publishedAt": "2026-12-14T14:55:17+00:00",
       "originalUrl": "https://www.arabnews.com/energy/saudi-oil-supply-recovers-to-94-of-pre-war-levels-opec-3016441"
-    },
-    {
-      "id": "08b908c9645990ed",
-      "title": "Pihak Tinggi Fakultas Masyarakat Saudi (Saudi FM) dan atasan pihak EU meninjau peningkatan kooperasi bilateral",
-      "description": "بروكسل - وزير الخارجية السعودي الأمير فيصل بن فرحان التقى مع الممثلة العليا للاتحاد الأوروبي للشؤون الخارجية والسياسة الأمنية كايا كالاس في العاصمة البلجيكية بروكسل يوم الاثنين. عُقد الاجتماع على هامش الاجتماع الوزاري المشترك الثلاثين بين مجلس التعاون الخليجي والاتحاد الأوروبي. شمل الاجتماع مراجعة التعاون والشراكة المستمرة بين المملكة العربية السعودية والاتحاد الأوروبي في مجالات مختلفة. تناولت المناقشات أيضاً أحدث التطورات في المنطقة، وتأثيرها على الأمن والاقتصاد، وجهود مشتركة لدعم الأمن والاستقرار.",
-      "originalTitle": "Saudi FM, top EU official review enhancing bilateral cooperation",
-      "originalDescription": "BRUSSELS — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan met with European Union High Representative for Foreign Affairs and Security Policy Kaja Kallas in the Belgian capital Brussels on Monday. The meeting was held on the sidelines of the 30th Joint Ministerial Meeting between the Gulf Cooperation Council and the European Union. The meeting included a review of ongoing cooperation and partnership between Saudi Arabia and the EU in various fields. Discussions also covered the latest developments in the region, their security and economic implications, and joint efforts to support security and stability.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809480.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:47:24+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666954/saudi-arabia/saudi-fm-top-eu-official-review-enhancing-bilateral-cooperation"
-    },
-    {
-      "id": "a18168093f764155",
-      "title": "Arab Saudi menghilangkan impor paket lebah saat produksi madu mencapai 7.100 ton.",
-      "description": "الرياض - السعودية لم تعد تستورد حزم النحل في عام 2026، بانخفاض من 698,000 في عام 2021، بينما ارتفع إنتاج العسل السنوي من 2,100 طن في عام 2020 إلى 7,100 طن، وفقًا لريف السعودية. يهدف برنامج ريف السعودية (ريف السعودية) إلى زيادة إنتاج العسل السنوي ليصل إلى 7,500 طن بحلول نهاية عام 2026 كجزء من جهوده لتعزيز الإنتاج المحلي وحماية سلالات النحل الأصلية وزيادة الاكتفاء الذاتي وتحسين الأمن الغذائي بما يتوافق مع رؤية المملكة 2030. صرح المتحدث باسم ريف السعودية، ماجد آل فائع، بأن عدد النحالين المسجلين لدى وزارة البيئة والمياه والزراعة تجاوز 40,000 نحال، في حين تم تشغيل ثمانية مراعي نموذجية مجهزة بأكثر من 1,000 خلية نحل حديثة في جميع أنحاء المملكة. تنتج خلايا النحل الحديثة حوالي 5 كيلوغرامات من العسل لكل منها، مقارنة بـ 2,2 كيلوغرام من خلايا النحل التقليدية. قدم ريف السعودية أكثر من 264 مليون ريال سعودي لدعم القطاع، مما يعزز قدرات النحالين وعائلاتهم الريفية ويزيد من إنتاج العسل والتسويق المحلي ويحسن جودة المنتج. ارتفع عدد المستفيدين بنسبة 274%، من 4,218 في عام 2021 إلى 15,782 في عام 2026. كانت منطقة عسير هي الأكثر استفادة بعدد 7,186 مستفيدًا، تليها منطقة حائل بـ 2,346 مستفيدًا، ثم منطقة مكة المكرمة بـ 1,847 مستفيدًا، ومنطقة الباحة بـ 1,216 مستفيدًا، ومنطقة تبوك بـ 559 مستفيدًا، مع توزيع المستفيدين المتبقين على مناطق المملكة الأخرى.",
-      "originalTitle": "Saudi Arabia eliminates bee package imports as honey production reaches 7,100 tons",
-      "originalDescription": "RIYADH — Saudi Arabia eliminated bee package imports in 2026, down from 698,000 in 2021, while annual honey production rose from 2,100 tons in 2020 to 7,100 tons, according to Reef Saudi Arabia. The Sustainable Agricultural Rural Development Program (Reef Saudi Arabia) aims to increase annual honey production to 7,500 tons by the end of 2026 as part of its efforts to boost local production, protect native bee breeds, achieve self-sufficiency and enhance food security in line with Saudi Vision 2030. Reef Saudi Arabia spokesperson Majed Al-Buraikan said beekeeping and honey production are among the key sectors supported by the program through strategic projects and initiatives aimed at improving production efficiency and introducing modern technologies. The initiatives also seek to enhance the sector’s economic value, create employment opportunities for young Saudi men and women, increase the income of small-scale beekeepers, improve their living standards and preserve native bee breeds while reducing reliance on imports. Al-Buraikan said the number of beekeepers registered with the Ministry of Environment, Water and Agriculture has exceeded 40,000, while eight model apiaries equipped with more than 1,000 modern beehives have been put into operation across the Kingdom. Modern beehives produce approximately five kilograms of honey each, compared to 2.2 kilograms from traditional hives. The program has also implemented 52 technical observations and updated standards to improve honey production quality. Reef Saudi Arabia has provided more than SR264 million in support to the sector, empowering beekeepers and rural families, expanding local honey production and marketing, and improving product quality. The number of beneficiaries increased by 274 percent, from 4,218 in 2021 to 15,782 in 2026. Asir accounted for the largest number of beneficiaries at 7,186, followed by Hail with 2,346, Makkah with 1,847, Al-Baha with 1,216 and Tabuk with 559, with the remaining beneficiari",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809478.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:43:52+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666953/saudi-arabia/saudi-arabia-eliminates-bee-package-imports-as-honey-production-reaches-7100-tons"
-    },
-    {
-      "id": "c9707daf7d2ca743",
-      "title": "Senjata buatan Inggris tampaknya digunakan dalam serangan udara Saudi yang menewaskan 57 orang di Yaman.",
-      "description": "UK-made amunisi tampaknya digunakan dalam serangan udara Saudi yang menewaskan 57 di Yaman Dipersembahkan oleh Imran Mulla pada Mon, 12 / 14 / 2026 - 12: 57 Fragmen yang diperoleh dari serangan pada hari Jumat di Saudi pada pusat penahanan Houthi- di Saada tampaknya menunjukkan penggunaan sebuah lembaga berita Inggris, Yaman, 11 Desember 2026 (Reuters) Off A UK (Reuters) yang dibuat oleh serangan terhadap fasilitas penahanan Houthi dan keamanan, menurut Saba, pusat berita, Yaman, yang dilaporkan telah menewaskan setidaknya 57 orang di Yaman. Pemogokan pada hari Jumat memukul Houthi- run pusat di Saada, sekitar 160km utara dari ibukota Sanaa. Terbunuh, di antara yang lain, 32 tahanan yang telah dijadwalkan menjadi bagian dari pertukaran antara Houthis dan Saudi didukung pasukan, menurut pejabat Houthi. Salah satu sisa amunisi yang ditemukan dari puing-puing berasal dari alat pemandu bom Paveway IV, menurut analisis Guardian dari rekaman video. Sisa-sisa - sistem laser dan GPS jenis jenis yang biasanya affixed untuk bom tujuan umum - membosankan nomor saham Nato cocok dengan sistem panduan Paveway IV. Paveway IV dikembangkan di Inggris oleh anak perusahaan British dari Raytheon, perusahaan senjata besar Amerika. Amerika Serikat menyetujui transfer sistem Paveway IV ke angkatan udara Arab Saudi pada Mei 2019, dan amunisi yang ditampilkan dalam rekaman dari serangan Jumat lalu diproduksi pada bulan yang sama, menurut Guardian. Juru bicara Kantor Luar Negeri Inggris mengatakan kepada MEE: \"Inggris memiliki salah satu yang paling kuat dan transparan ekspor rezim di dunia.\" Kami tidak lisensi item di mana ada risiko yang jelas bahwa ini mungkin digunakan untuk melakukan atau memfasilitasi pelanggaran serius hukum kemanusiaan internasional. Kami menyelidiki laporan terpercaya dari dugaan pelanggaran, dan dapat menangguhkan atau membatalkan ekspor lisensi di mana penilaian berubah. \"Pada 22 September, Menteri Pertahanan Inggris Luke Pollard mengatakan Inggris akan memberikan",
-      "originalTitle": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
-      "originalDescription": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen Submitted by Imran Mulla on Mon, 12/14/2026 - 12:57 Fragments recovered from Friday's Saudi strike on a Houthi-run detention centre in Saada appear to show the use of a British-made bomb guidance system Rescuers carry an injured person recovered from under the debris following a strike on a Houthi intelligence and security detention facility, according to Saba news agency, in Saada, Yemen, 11 December 2026 (Reuters) Off A UK -made munition appears to have been used in a Saudi air strike on a detention centre in Yemen that killed at least 57 people, the Guardian has reported. The strike on Friday hit the Houthi-run centre in Saada, around 160km north of the capital Sanaa. It killed , among others, 32 prisoners who had been scheduled to be part of an exchange between the Houthis and Saudi-backed forces, according to Houthi officials. One of the munitions remnants recovered from the rubble was from a Paveway IV bomb guidance kit, according to a Guardian analysis of video footage. The remnant - a laser and GPS system of the type usually affixed to general purpose bombs - bore a Nato stock number matching that of the Paveway IV guidance system. The Paveway IV is developed in the UK by the British subsidiary of Raytheon, a major American arms company. The US approved the British transfer of Paveway IV systems to Saudi Arabia's air force in May 2019, and the munition shown in footage from last Friday's attack was manufactured in the same month, according to the Guardian. A British Foreign Office spokesperson told MEE: “The UK has one of the most robust and transparent export control regimes in the world. “We do not license items where there is a clear risk that these might be used to commit or facilitate a serious violation of international humanitarian law. We investigate credible reports of alleged breaches, and can suspend or revoke export licences where assessments change.” On 22 September, UK",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-12-12T172219Z_2023219124_RC2F6PAW52IV_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN%20%281%29.jpg.jpg?itok=gl2pqUOv",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T14:43:43+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/uk-made-munition-apparently-used-saudi-airstrike-killed-57-yemen"
-    },
-    {
-      "id": "d93df03bec986002",
-      "title": "Teror Email Ancam 100 Masjid dan Sekolah Islam di AS, Organisasi Muslim di Amerika Desak Investigasi",
-      "description": "Lebih dari 100 masjid dan sekolah Islam di AS menerima ancaman bom dan penembakan. CAIR mendesak investigasi federal.",
-      "originalTitle": "Teror Email Ancam 100 Masjid dan Sekolah Islam di AS, Organisasi Muslim di Amerika Desak Investigasi",
-      "originalDescription": "Lebih dari 100 masjid dan sekolah Islam di AS menerima ancaman bom dan penembakan. CAIR mendesak investigasi federal.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/terorisme-nu-online1_1797259657.webp",
-      "category": "Pendidikan Islam",
-      "tags": [
-        "Pendidikan Islam",
-        "Masjid dan Peradaban"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:30:20+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/teror-email-ancam-100-masjid-dan-sekolah-islam-di-as-organisasi-muslim-di-amerika-desak-investigasi-hVTAk"
-    },
-    {
-      "id": "13495fea92bd1401",
-      "title": "Dua korban heli TNI AD jatuh dimakamkan di TMP Giri Tunggal Semarang",
-      "description": "ANTARA - Dua jenazah prajurit TNI korban kecelakaan helikopter di Ciwidey, Kabupaten Bandung, Jawa Barat dimakamkan di ...",
-      "originalTitle": "Dua korban heli TNI AD jatuh dimakamkan di TMP Giri Tunggal Semarang",
-      "originalDescription": "ANTARA - Dua jenazah prajurit TNI korban kecelakaan helikopter di Ciwidey, Kabupaten Bandung, Jawa Barat dimakamkan di ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/DUA-KORBAN-HELI-TNI-AD-JATUH-DIMAKAMKAN-DI-TMP-GIRI-TUNGGAL-SEMARANG_1.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:29:41+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5920651/dua-korban-heli-tni-ad-jatuh-dimakamkan-di-tmp-giri-tunggal-semarang"
-    },
-    {
-      "id": "b5b430446d2d6d31",
-      "title": "Pengeluaran minyak Saudi Arabi meningkat ke 9.534 juta baril per hari pada November: OPEC",
-      "description": "VIENNA — Pasokan minyak mentah Saudi Arabia ke pasar meningkat 3,6 persen pada bulan November menjadi 9,534 juta barel per hari di tengah ketegangan regional yang diperbarui serta gangguan pada infrastruktur energi dan pengiriman laut, menurut OPEC. Dalam Laporan Pasar Minyak Bulanan bulan Desember, Organisasi Negara Pengekspor Minyak Bumi (OPEC) melaporkan bahwa pasokan minyak Kerajaan meningkat 331.000 barel per hari dari 9,203 juta pada bulan Oktober, naik dari 7,988 juta pada bulan September. OPEC mencatat bahwa pasokan minyak mentah Timur Tengah terus pulih pada bulan November setelah gangguan pada bulan Oktober, meskipun serangan baru pada infrastruktur energi dan gangguan pengiriman yang berkelanjutan menimbulkan kekhawatiran atas pasokan minyak jangka pendek. Sementara itu, produksi minyak mentah Saudi Arabia berada pada 9,300 juta barel per hari pada bulan November, dibandingkan dengan 10,563 juta barel per hari pada bulan Oktober dan 8,372 juta barel per hari pada bulan September, menurut data yang dilaporkan langsung oleh Kerajaan. Berdasarkan perkiraan sumber sekunder OPEC, Saudi Arabia mencatat peningkatan produksi minyak mentah bulanan terbesar di antara negara anggota OPEC pada bulan November, naik 308.000 barel per hari menjadi 9,502 juta barel per hari. OPEC juga menyoroti pemulihan produksi minyak Saudi Arabia dan aktivitas non-minyak yang tangguh, mencatat bahwa output minyak yang pulih, investasi berkelanjutan dalam diversifikasi ekonomi, dan permintaan domestik yang tangguh diperkirakan akan mendukung pertumbuhan ekonomi yang lebih kuat hingga 2027. Produksi minyak mentah total OPEC meningkat 447.000 barel per hari pada bulan November menjadi 27,663 juta barel per hari, sementara produksi gabungan oleh negara OPEC dan non-OPEC yang berpartisipasi dalam Deklarasi Kerja Sama naik 115.000 barel per hari menjadi 41,450 juta barel per hari.",
-      "originalTitle": "Saudi oil supplies rise to 9.534 million barrels per day in November: OPEC",
-      "originalDescription": "VIENNA — Saudi Arabia’s crude oil supplies to the market rose by 3.6 percent in November to reach 9.534 million barrels per day amid renewed regional tensions and disruptions to energy infrastructure and shipping, according to OPEC. In its December Monthly Oil Market Report, the Organization of the Petroleum Exporting Countries (OPEC) reported that the Kingdom’s oil supplies increased by 331,000 barrels per day from 9.203 million in October, up from 7.988 million in September. OPEC noted that Middle Eastern crude oil supplies continued to recover in November following disruptions in October, despite renewed attacks on energy infrastructure and continued shipping disruptions that raised concerns over near-term oil supplies. Meanwhile, Saudi Arabia’s crude oil production stood at 9.300 million barrels per day in November, compared to 10.563 million barrels per day in October and 8.372 million barrels per day in September, according to data reported directly by the Kingdom. Based on OPEC’s secondary-source estimates, Saudi Arabia recorded the largest monthly increase in crude oil production among OPEC member countries in November, rising by 308,000 barrels per day to reach 9.502 million barrels per day. OPEC also highlighted Saudi Arabia’s recovering oil production and resilient non-oil activity, noting that recovering oil output, continued investment in economic diversification and resilient domestic demand are expected to support stronger economic growth into 2027. OPEC’s total crude oil production increased by 447,000 barrels per day in November to reach 27.663 million barrels per day, while combined production by OPEC and non-OPEC countries participating in the Declaration of Cooperation rose by 115,000 barrels per day to 41.450 million barrels per day.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809454.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:29:27+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666951/saudi-arabia/saudi-oil-supplies-rise-to-9534-million-barrels-per-day-in-november-opec"
-    },
-    {
-      "id": "f2b5d577671d1399",
-      "title": "Tutup AKIMNAS 2026, Kemenag dorong alumni kawal proyek sosial",
-      "description": "Kementerian Agama mendorong 100 mahasiswa peserta Akademi Kepemimpinan Mahasiswa Nasional (AKMINAS) 2026 untuk mengawal ...",
-      "originalTitle": "Tutup AKIMNAS 2026, Kemenag dorong alumni kawal proyek sosial",
-      "originalDescription": "Kementerian Agama mendorong 100 mahasiswa peserta Akademi Kepemimpinan Mahasiswa Nasional (AKMINAS) 2026 untuk mengawal ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/WhatsApp-Image-2026-12-14-at-13.50.32.jpeg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:24:13+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5920663/tutup-akimnas-2026-kemenag-dorong-alumni-kawal-proyek-sosial"
-    },
-    {
-      "id": "6392d5c02522720b",
-      "title": "Menlu AS: Kami Miliki Kemitraan Luar Biasa dengan Arab Saudi",
-      "description": "Menteri Luar Negeri AS Marco Rubio menyatakan negaranya memiliki kemitraan luar biasa dengan Arab Saudi dan tidak melihat hambatan dalam penyediaan chip canggih.",
-      "originalTitle": "Menlu AS: Kami Miliki Kemitraan Luar Biasa dengan Arab Saudi",
-      "originalDescription": "Menteri Luar Negeri AS Marco Rubio menyatakan negaranya memiliki kemitraan luar biasa dengan Arab Saudi dan tidak melihat hambatan dalam penyediaan chip canggih.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797258714251-uo6zMhdm.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:22:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/3qd7m4hp4"
-    },
-    {
-      "id": "86dd1b147b67e761",
-      "title": "Kemenag dan ATR/BPN teken MoU percepatan sertifikasi tanah wakaf",
-      "description": "Kementerian Agama dan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN) menandatangani Nota ...",
-      "originalTitle": "Kemenag dan ATR/BPN teken MoU percepatan sertifikasi tanah wakaf",
-      "originalDescription": "Kementerian Agama dan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN) menandatangani Nota ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/WhatsApp-Image-2026-12-14-at-19.35.02.jpeg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Ekonomi Syariah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:21:30+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5920647/kemenag-dan-atr-bpn-teken-mou-percepatan-sertifikasi-tanah-wakaf"
-    },
-    {
-      "id": "d77d085d1714d7d2",
-      "title": "Bank Muamalat sediakan layanan pembayaran dam haji lewat aplikasi",
-      "description": "PT Bank Muamalat Indonesia Tbk bekerja sama dengan Badan Amil Zakat Nasional (Baznas) RI menghadirkan layanan ...",
-      "originalTitle": "Bank Muamalat sediakan layanan pembayaran dam haji lewat aplikasi",
-      "originalDescription": "PT Bank Muamalat Indonesia Tbk bekerja sama dengan Badan Amil Zakat Nasional (Baznas) RI menghadirkan layanan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/collage2.jpg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah",
-        "Haji dan Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:17:18+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5920643/bank-muamalat-sediakan-layanan-pembayaran-dam-haji-lewat-aplikasi"
-    },
-    {
-      "id": "726c0cd9a85dc5c8",
-      "title": "Jerusalem Daily: Pemerintahan baru Israel akan menyelidiki serangan 7 Oktober",
-      "description": "Jerusalem Daily: Pemerintahan baru Israel akan menyelidiki serangan 7 Oktober",
-      "originalTitle": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-      "originalDescription": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797257423.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-14T14:11:49+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks"
-    },
-    {
-      "id": "3170b6b5df423083",
-      "title": "Arab Saudi Serukan Sinergi Agama dan Diplomasi Hadapi Ekstremisme",
-      "description": "Arab Saudi menekankan pentingnya peran agama dan diplomasi dalam memperkuat dialog dan saling pengertian, serta menyerukan langkah nyata melawan ekstremisme dan ujaran kebencian.",
-      "originalTitle": "Arab Saudi Serukan Sinergi Agama dan Diplomasi Hadapi Ekstremisme",
-      "originalDescription": "Arab Saudi menekankan pentingnya peran agama dan diplomasi dalam memperkuat dialog dan saling pengertian, serta menyerukan langkah nyata melawan ekstremisme dan ujaran kebencian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797257446142-SkRLUXPD.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:11:02+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fpw95576t"
-    },
-    {
-      "id": "ef58a9b6aded703b",
-      "title": "Pasokan Minyak Arab Saudi Tertinggi Sejak Perang Iran Meski Produksi Turun",
-      "description": "Pasokan minyak Arab Saudi ke pasar mencapai level tertinggi sejak pecahnya perang Iran pada akhir Februari 2026, meski produksi menurun.",
-      "originalTitle": "Pasokan Minyak Arab Saudi Tertinggi Sejak Perang Iran Meski Produksi Turun",
-      "originalDescription": "Pasokan minyak Arab Saudi ke pasar mencapai level tertinggi sejak pecahnya perang Iran pada akhir Februari 2026, meski produksi menurun.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797255105410-rox66b01.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-14T14:03:22+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/uydr3xily"
     }
   ]
 }
