@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T11:54:48.003524+00:00",
+  "lastUpdated": "2026-12-18T13:09:24.686566+00:00",
   "total": 500,
-  "newArticles": 248,
+  "newArticles": 244,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 4,
-      "filtered": 21,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -23,12 +23,12 @@
       "name": "BBC World",
       "status": "success",
       "raw": 22,
-      "accepted": 6,
-      "filtered": 16,
+      "accepted": 4,
+      "filtered": 18,
       "filteredFootball": 0,
-      "translated": 19,
-      "translationPartial": 1,
-      "translationFailed": 2,
+      "translated": 20,
+      "translationPartial": 2,
+      "translationFailed": 0,
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 1,
+      "accepted": 8,
+      "filtered": 42,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 9,
-      "filtered": 11,
+      "accepted": 10,
+      "filtered": 10,
       "filteredFootball": 1,
-      "translated": 16,
+      "translated": 13,
       "translationPartial": 0,
-      "translationFailed": 4,
+      "translationFailed": 7,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 12,
-      "filtered": 88,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 29,
-      "filtered": 21,
-      "filteredFootball": 12,
+      "accepted": 28,
+      "filtered": 22,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -146,17 +146,17 @@
       "accepted": 48,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 50,
+      "translated": 47,
       "translationPartial": 0,
-      "translationFailed": 0,
+      "translationFailed": 3,
       "error": null
     },
     {
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 4,
+      "filtered": 6,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 7,
       "filtered": 43,
-      "filteredFootball": 1,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,566 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 165,
+    "translatedArticles": 164,
     "partialArticles": 0,
-    "failedArticles": 2,
-    "cacheEntries": 10073
+    "failedArticles": 8,
+    "cacheEntries": 10092
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "9fc92e7e9da0ce56",
+      "title": "KSOP: Tim cari kembali 53 korban KM Virgo yang masih hilang",
+      "description": "Kantor Kesyahbandaran dan Otoritas Pelabuhan (KSOP) Kelas I Banjarmasin, Kalimantan Selatan mengatakan tim salvage ...",
+      "originalTitle": "KSOP: Tim cari kembali 53 korban KM Virgo yang masih hilang",
+      "originalDescription": "Kantor Kesyahbandaran dan Otoritas Pelabuhan (KSOP) Kelas I Banjarmasin, Kalimantan Selatan mengatakan tim salvage ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_7441.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:58:32+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927927/ksop-tim-cari-kembali-53-korban-km-virgo-yang-masih-hilang"
+    },
+    {
+      "id": "dfca059cb489479a",
+      "title": "Al Taawoun Andalkan Hamdallah dengan Skema 4-2-3-1 Hadapi Mendy dan Al Faisaly demi Lepas dari Dasar Klasemen pada Pekan 16",
+      "description": "Al Taawoun yang berada di dasar klasemen menjamu Al Faisaly, Jumat, di Buraidah pada pekan 16 Roshn Saudi League. Hamdallah memimpin serangan, sementara tamu mengandalkan Mendy, Bongonda, dan Girotto.",
+      "originalTitle": "Al Taawoun Andalkan Hamdallah dengan Skema 4-2-3-1 Hadapi Mendy dan Al Faisaly demi Lepas dari Dasar Klasemen pada Pekan 16",
+      "originalDescription": "Al Taawoun yang berada di dasar klasemen menjamu Al Faisaly, Jumat, di Buraidah pada pekan 16 Roshn Saudi League. Hamdallah memimpin serangan, sementara tamu mengandalkan Mendy, Bongonda, dan Girotto.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603115-lineup-logo-2-1797597929264-TMocZGqU.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:57:47+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/k6am0ftlz"
+    },
+    {
+      "id": "2ed3fe848287bd46",
+      "title": "Akademisi: Arab Saudi Berperan sebagai Pemimpin di Tingkat Regional dan Global serta Berupaya Memperkuat Stabilitas Kawasan",
+      "description": "Dr. Ali Al-Anazi, profesor media politik Universitas King Saud, menyatakan Arab Saudi berperan sebagai pemimpin regional dan global serta berupaya memperkuat stabilitas kawasan sebagai bagian Visi Saudi 2030.",
+      "originalTitle": "Akademisi: Arab Saudi Berperan sebagai Pemimpin di Tingkat Regional dan Global serta Berupaya Memperkuat Stabilitas Kawasan",
+      "originalDescription": "Dr. Ali Al-Anazi, profesor media politik Universitas King Saud, menyatakan Arab Saudi berperan sebagai pemimpin regional dan global serta berupaya memperkuat stabilitas kawasan sebagai bagian Visi Saudi 2030.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797597445258-sFWDm0bE.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:47:12+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5s4fwwkau"
+    },
+    {
+      "id": "2b8ad472d3a88d10",
+      "title": "Al-Khaleej Hadapi Diriyah dengan Formasi 4-4-2 dan Duet King-Barrow di Dammam pada Pekan 16 Roshn Saudi League",
+      "description": "Pelatih Al-Khaleej dan Diriyah mengumumkan susunan pemain resmi menjelang laga pekan 16 di Stadion Pangeran Mohammed bin Fahd. Dulac mengandalkan 4-4-2 pimpinan King, Lage memasang Nunez dalam trisula serangan.",
+      "originalTitle": "Al-Khaleej Hadapi Diriyah dengan Formasi 4-4-2 dan Duet King-Barrow di Dammam pada Pekan 16 Roshn Saudi League",
+      "originalDescription": "Pelatih Al-Khaleej dan Diriyah mengumumkan susunan pemain resmi menjelang laga pekan 16 di Stadion Pangeran Mohammed bin Fahd. Dulac mengandalkan 4-4-2 pimpinan King, Lage memasang Nunez dalam trisula serangan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603112-lineup-logo-2-1797597897587-YZ4rGMTK.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:45:54+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/ssp2d7j5r"
+    },
+    {
+      "id": "40362907081221f2",
+      "title": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza",
+      "description": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza Submitted by Elis Gjevori on Fri, 12/18/2026 - 11:41 Abu Dhabi and Israel agree to revive two regional partnerships despite continued Israeli attacks Israeli Foreign Minister Yair Lapid meets UAE Minister of State for International Cooperation Reem Al Hashimy on 17 December 2026 (Israeli Foreign Ministry/X) On The UAE and Israel agreed on Thursday to revive two regional partnerships as Israel continued its siege and near-daily attacks on Gaza. Israel's new foreign minister, Yair Lapid, chose the UAE for his first overseas trip, following an invitation from his Emirati counterpart, Sheikh Abdullah bin Zayed Al Nahyan, Israel’s foreign ministry said. The visit aimed to signal an end to Israel’s diplomatic isolation after the new government ousted Benjamin Netanyahu’s coalition, which oversaw the genocide in Gaza . But Lapid arrived in the UAE amid his first diplomatic crisis, after Israeli forces attacked a UN base in Syria , killing four Nepali peacekeepers. Lapid and Sheikh Abdullah agreed to work towards reviving the Negev Forum and I2U2, which brings together India, the US, Israel and the UAE on economic and strategic issues, the Israeli ministry said. The two “discussed at length deepening the agreements between the countries,” Lapid said, according to The Times of Israel. Haaretz reported that Lapid had spoken to his Egyptian , Emirati, Moroccan and Bahraini counterparts in his first days in office. The UAE visit came as Gaza’s health ministry said on Friday that 33-day-old Rajaa Abu Hatab had died that morning from exposure to severe cold, after six days in intensive care. She is the third child to die from the cold in Gaza this winter, the ministry said. Israel has continued its nearly daily attacks on Gaza since the new government led by Prime Minister Gadi Eisenkot took office last week. It continues to block deliveries of tents, food and heating oil. 'The collapse of Ara",
+      "originalTitle": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza",
+      "originalDescription": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza Submitted by Elis Gjevori on Fri, 12/18/2026 - 11:41 Abu Dhabi and Israel agree to revive two regional partnerships despite continued Israeli attacks Israeli Foreign Minister Yair Lapid meets UAE Minister of State for International Cooperation Reem Al Hashimy on 17 December 2026 (Israeli Foreign Ministry/X) On The UAE and Israel agreed on Thursday to revive two regional partnerships as Israel continued its siege and near-daily attacks on Gaza. Israel's new foreign minister, Yair Lapid, chose the UAE for his first overseas trip, following an invitation from his Emirati counterpart, Sheikh Abdullah bin Zayed Al Nahyan, Israel’s foreign ministry said. The visit aimed to signal an end to Israel’s diplomatic isolation after the new government ousted Benjamin Netanyahu’s coalition, which oversaw the genocide in Gaza . But Lapid arrived in the UAE amid his first diplomatic crisis, after Israeli forces attacked a UN base in Syria , killing four Nepali peacekeepers. Lapid and Sheikh Abdullah agreed to work towards reviving the Negev Forum and I2U2, which brings together India, the US, Israel and the UAE on economic and strategic issues, the Israeli ministry said. The two “discussed at length deepening the agreements between the countries,” Lapid said, according to The Times of Israel. Haaretz reported that Lapid had spoken to his Egyptian , Emirati, Moroccan and Bahraini counterparts in his first days in office. The UAE visit came as Gaza’s health ministry said on Friday that 33-day-old Rajaa Abu Hatab had died that morning from exposure to severe cold, after six days in intensive care. She is the third child to die from the cold in Gaza this winter, the ministry said. Israel has continued its nearly daily attacks on Gaza since the new government led by Prime Minister Gadi Eisenkot took office last week. It continues to block deliveries of tents, food and heating oil. 'The collapse of Ara",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/HZwXZjXWIAA3Jxg.jpg.jpg?itok=kz3PNPMf",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T12:44:49+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/uae-welcomes-israel-new-foreign-minister-palestinian-baby-freezes-death-gaza"
+    },
+    {
+      "id": "0e5357cfe8669763",
+      "title": "Prabowo tiba di Halim usai KTT G20, langsung gelar rapat terbatas",
+      "description": "ANTARA - Presiden RI Prabowo Subianto tiba di Tanah Air di Halim Perdanakusuma pada hari ini, Jumat (18/12) sore. ...",
+      "originalTitle": "Prabowo tiba di Halim usai KTT G20, langsung gelar rapat terbatas",
+      "originalDescription": "ANTARA - Presiden RI Prabowo Subianto tiba di Tanah Air di Halim Perdanakusuma pada hari ini, Jumat (18/12) sore. ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/PRABOWO-TIBA-DI-HALIM-USAI-KTT-G20-LANGSUNG-GELAR-RAPAT-TERBATAS.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:37:16+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5927828/prabowo-tiba-di-halim-usai-ktt-g20-langsung-gelar-rapat-terbatas"
+    },
+    {
+      "id": "73ead1c0313c2907",
+      "title": "Lebih dari 5 Juta Unduhan dalam Sekitar 1 Tahun Sejak Diluncurkan: Aplikasi Multibahasa Tabelog untuk Para Wisatawan ke Jepang",
+      "description": "-Kakaku.com, Inc. mengoperasikan Tabelog (https://tabelog.com/en/), salah satu layanan pencarian dan reservasi restoran ...",
+      "originalTitle": "Lebih dari 5 Juta Unduhan dalam Sekitar 1 Tahun Sejak Diluncurkan: Aplikasi Multibahasa Tabelog untuk Para Wisatawan ke Jepang",
+      "originalDescription": "-Kakaku.com, Inc. mengoperasikan Tabelog (https://tabelog.com/en/), salah satu layanan pencarian dan reservasi restoran ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/rilis-tabelog.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:35:20+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927855/lebih-dari-5-juta-unduhan-dalam-sekitar-1-tahun-sejak-diluncurkan-aplikasi-multibahasa-tabelog-untuk-para-wisatawan-ke-jepang"
+    },
+    {
+      "id": "3fe2cf5b034ff98a",
+      "title": "Gaza infant dies from hypothermia as winter death toll reaches 19",
+      "description": "Gaza infant dies from hypothermia as winter death toll reaches 19 Submitted by Mera Aladam on Fri, 12/18/2026 - 09:31 As winter batters Gaza, health officials warn more children will die unless Israel allows essential aid into the besieged Strip A Palestinian man walks along a flooded street lined with buildings destroyed during Israel's bombardment, in Gaza City, on 2 December 2026 (Omar al-Qattaa/AFP) Off At least one Palestinian child has died from hypothermia in the Gaza Strip on Friday, as winter-related deaths reached 19 over the past two months amid the Israeli siege. Rajaa Abu Hatab, a 33-day-old infant, died following a severe drop in body temperature, according to the Palestinian Ministry of Health. Dr Ahmed al-Farra, director of the Nasser Medical Complex in Khan Younis, told Al Jazeera that there were also reports of another child found dead in Gaza City on Friday due to the cold. The Palestinian health ministry said it had documented at least three child deaths from hypothermia since November. A total of 13 people have died from hypothermia since the ceasefire agreement was announced in October 2025. According to Farra, Abu Hatab spent six days in intensive care before dying early on Friday. She was admitted with a low body temperature and placed on a ventilator, but did not survive. \"What I want to emphasise is that we are talking about 2 million people living out in the open - completely exposed,\" Farra said. \"These tents offer no protection against the cold. There is no source of energy - no electricity, no gas, and not even any means for heating.\" 'The death of children in Gaza due to the cold is a tragedy that we do not expect to end under the current circumstances' - Dr Ahmed al-Farra, Nasser hospital director The health official warned that more children in Gaza would die if Israel continued to restrict the entry of essential humanitarian aid, including shelter materials and medical equipment. \"The death of children in Gaza due to the cold is a t",
+      "originalTitle": "Gaza infant dies from hypothermia as winter death toll reaches 19",
+      "originalDescription": "Gaza infant dies from hypothermia as winter death toll reaches 19 Submitted by Mera Aladam on Fri, 12/18/2026 - 09:31 As winter batters Gaza, health officials warn more children will die unless Israel allows essential aid into the besieged Strip A Palestinian man walks along a flooded street lined with buildings destroyed during Israel's bombardment, in Gaza City, on 2 December 2026 (Omar al-Qattaa/AFP) Off At least one Palestinian child has died from hypothermia in the Gaza Strip on Friday, as winter-related deaths reached 19 over the past two months amid the Israeli siege. Rajaa Abu Hatab, a 33-day-old infant, died following a severe drop in body temperature, according to the Palestinian Ministry of Health. Dr Ahmed al-Farra, director of the Nasser Medical Complex in Khan Younis, told Al Jazeera that there were also reports of another child found dead in Gaza City on Friday due to the cold. The Palestinian health ministry said it had documented at least three child deaths from hypothermia since November. A total of 13 people have died from hypothermia since the ceasefire agreement was announced in October 2025. According to Farra, Abu Hatab spent six days in intensive care before dying early on Friday. She was admitted with a low body temperature and placed on a ventilator, but did not survive. \"What I want to emphasise is that we are talking about 2 million people living out in the open - completely exposed,\" Farra said. \"These tents offer no protection against the cold. There is no source of energy - no electricity, no gas, and not even any means for heating.\" 'The death of children in Gaza due to the cold is a tragedy that we do not expect to end under the current circumstances' - Dr Ahmed al-Farra, Nasser hospital director The health official warned that more children in Gaza would die if Israel continued to restrict the entry of essential humanitarian aid, including shelter materials and medical equipment. \"The death of children in Gaza due to the cold is a t",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/palestinian-man-walking-rubble-gaza-city-december-2026-afp.jpg.jpg?itok=w6RhiBPA",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T12:32:08+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/gaza-infant-dies-hypothermia-winter"
+    },
+    {
+      "id": "02878f726e6f3f9e",
+      "title": "Polda Metro Jaya selidiki penemuan jenazah pria di Depok",
+      "description": "Direktorat Reserse Kriminal Umum (Ditreskrimum) Polda Metro Jaya menyelidiki penemuan jenazah seorang pria berinisial ...",
+      "originalTitle": "Polda Metro Jaya selidiki penemuan jenazah pria di Depok",
+      "originalDescription": "Direktorat Reserse Kriminal Umum (Ditreskrimum) Polda Metro Jaya menyelidiki penemuan jenazah seorang pria berinisial ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/112692.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:29:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927840/polda-metro-jaya-selidiki-penemuan-jenazah-pria-di-depok"
+    },
+    {
+      "id": "dbc43459769d03f0",
+      "title": "Pegiat falak Mataraman dalami teknologi hisab berbasis digital",
+      "description": "Puluhan pegiat ilmu falak mengikuti pendidikan dan pelatihan (Diklat) Falakiyah Mataraman di Kabupaten Trenggalek, Jawa ...",
+      "originalTitle": "Pegiat falak Mataraman dalami teknologi hisab berbasis digital",
+      "originalDescription": "Puluhan pegiat ilmu falak mengikuti pendidikan dan pelatihan (Diklat) Falakiyah Mataraman di Kabupaten Trenggalek, Jawa ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/961253.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:23:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927822/pegiat-falak-mataraman-dalami-teknologi-hisab-berbasis-digital"
+    },
+    {
+      "id": "b2203291c0e01f0d",
+      "title": "Dua warga Saudi dan seorang pelanggar asal Yaman ditangkap karena mengedarkan hasis dan pil narkotika di Najran dan Asir",
+      "description": "Direktorat Jenderal Pemberantasan Narkotika menangkap dua warga Saudi di Asir karena mengedarkan hasis. Keduanya ditahan, diproses sesuai hukum, dan diserahkan ke Kejaksaan.",
+      "originalTitle": "Dua warga Saudi dan seorang pelanggar asal Yaman ditangkap karena mengedarkan hasis dan pil narkotika di Najran dan Asir",
+      "originalDescription": "Direktorat Jenderal Pemberantasan Narkotika menangkap dua warga Saudi di Asir karena mengedarkan hasis. Keduanya ditahan, diproses sesuai hukum, dan diserahkan ke Kejaksaan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797594931203-vNrf1JbB.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:23:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/g87ptbgyi"
+    },
+    {
+      "id": "783577c77237c2c6",
+      "title": "Kemenag teken MoU dengan 12 Pemda perkuat pengembangan MAN IC",
+      "description": "Kementerian Agama menandatangani nota kesepahaman (MoU) dengan 12 pemerintah kabupaten/kota untuk memperkuat ...",
+      "originalTitle": "Kemenag teken MoU dengan 12 Pemda perkuat pengembangan MAN IC",
+      "originalDescription": "Kementerian Agama menandatangani nota kesepahaman (MoU) dengan 12 pemerintah kabupaten/kota untuk memperkuat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23508.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:23:22+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927819/kemenag-teken-mou-dengan-12-pemda-perkuat-pengembangan-man-ic"
+    },
+    {
+      "id": "33e135c7cb7f3413",
+      "title": "Bayi perempuan berusia satu bulan meninggal dunia akibat kedinginan di Gaza di tengah blokade Israel yang masih berlangsung",
+      "description": "Raja Abu Hatab adalah bayi ketiga di Gaza yang meninggal karena cuaca sangat dingin musim dingin ini, sementara pejabat memperingatkan angka tersebut kemungkinan akan meningkat.",
+      "originalTitle": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+      "originalDescription": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b251456e5961-1797592150.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T12:17:57+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade"
+    },
+    {
+      "id": "b521965f9fa23836",
+      "title": "Khalid bin Salman, Miliband underscore Saudi-British strategic ties",
+      "description": "LONDON — Minister of Defense Prince Khalid bin Salman met with British Foreign Secretary Ed Miliband in London on Friday. During the meeting, they underscored the depth of the historical and strategic ties between the two friendly countries and reviewed prospects for Saudi-British cooperation and opportunities to strengthen it to serve mutual interests. Their discussions also covered efforts to achieve peace in the region and around the world.",
+      "originalTitle": "Khalid bin Salman, Miliband underscore Saudi-British strategic ties",
+      "originalDescription": "LONDON — Minister of Defense Prince Khalid bin Salman met with British Foreign Secretary Ed Miliband in London on Friday. During the meeting, they underscored the depth of the historical and strategic ties between the two friendly countries and reviewed prospects for Saudi-British cooperation and opportunities to strengthen it to serve mutual interests. Their discussions also covered efforts to achieve peace in the region and around the world.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811517.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:12:58+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667063/saudi-arabia/khalid-bin-salman-miliband-underscore-saudi-british-strategic-ties"
+    },
+    {
+      "id": "1804a3e3466315b6",
+      "title": "Trump's Board of Peace and Egypt sign deal to train Gaza police force",
+      "description": "Trump's Board of Peace and Egypt sign deal to train Gaza police force Submitted by MEE staff on Fri, 12/18/2026 - 09:28 Thousands of Palestinian police recruits are awaiting approval from new prime minister, Gadi Eisenkot, to leave Gaza for training in Egypt and return, Israeli media reports Clockwise from top left: Jared Kushner, Marco Rubio, Steve Witkoff, Donald Trump and JD Vance attend the inaugural Board of Peace meeting at the US Institute of Peace in Washington, DC, 19 February 2026 (Kevin Lamarque/Reuters) Off The US -backed Board of Peace has signed an agreement with Cairo to train a new police force in Gaza as part of its plans to replace Hamas as the Palestinian enclave's governing authority. Under the agreement, Egypt 's interior ministry will host the training programme. “Building a professional and accountable Palestinian police force is … essential,” Nickolay Mladenov, the Board of Peace’s high representative for Gaza, said in a statement confirming the deal, hailing it as \"an important step in that direction\". The statement did not specify a start date for the programme. Citing a Board of Peace official, the Times of Israel reported that it is due to commence in mid-January, after months of delay attributed by the source to former prime minister Benjamin Netanyahu's refusal to guarantee the return of Palestinian police recruits trained outside Gaza. Reuters reported that when recruitment opened in February, some 2,000 applications were received within hours. According to the Times of Israel, around 5,000 Palestinian applicants have been vetted by Israel and Egypt for the programme, but most remain in Gaza, awaiting approval from the new Israeli prime minister, Gadi Eisenkot, to travel to Egypt for training before returning to the enclave. It is currently unclear when this might happen. Citing unnamed Israeli officials, Haaretz reported that the new government had already authorised a limited number of Palestinian police recruits to leave Gaza for tr",
+      "originalTitle": "Trump's Board of Peace and Egypt sign deal to train Gaza police force",
+      "originalDescription": "Trump's Board of Peace and Egypt sign deal to train Gaza police force Submitted by MEE staff on Fri, 12/18/2026 - 09:28 Thousands of Palestinian police recruits are awaiting approval from new prime minister, Gadi Eisenkot, to leave Gaza for training in Egypt and return, Israeli media reports Clockwise from top left: Jared Kushner, Marco Rubio, Steve Witkoff, Donald Trump and JD Vance attend the inaugural Board of Peace meeting at the US Institute of Peace in Washington, DC, 19 February 2026 (Kevin Lamarque/Reuters) Off The US -backed Board of Peace has signed an agreement with Cairo to train a new police force in Gaza as part of its plans to replace Hamas as the Palestinian enclave's governing authority. Under the agreement, Egypt 's interior ministry will host the training programme. “Building a professional and accountable Palestinian police force is … essential,” Nickolay Mladenov, the Board of Peace’s high representative for Gaza, said in a statement confirming the deal, hailing it as \"an important step in that direction\". The statement did not specify a start date for the programme. Citing a Board of Peace official, the Times of Israel reported that it is due to commence in mid-January, after months of delay attributed by the source to former prime minister Benjamin Netanyahu's refusal to guarantee the return of Palestinian police recruits trained outside Gaza. Reuters reported that when recruitment opened in February, some 2,000 applications were received within hours. According to the Times of Israel, around 5,000 Palestinian applicants have been vetted by Israel and Egypt for the programme, but most remain in Gaza, awaiting approval from the new Israeli prime minister, Gadi Eisenkot, to travel to Egypt for training before returning to the enclave. It is currently unclear when this might happen. Citing unnamed Israeli officials, Haaretz reported that the new government had already authorised a limited number of Palestinian police recruits to leave Gaza for tr",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Untitled_103.jpg.jpg?itok=Vw35t7t6",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T12:12:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force"
+    },
+    {
+      "id": "88f23401755dc2b5",
+      "title": "Ribuan warga berkumpul ikuti upacara kremasi jenazah Ibu Suri Sirikit",
+      "description": "Kerumunan warga berkumpul di lapangan upacara Sanam Luang pada Rabu malam (16/12) untuk menantikan prosesi kremasi ...",
+      "originalTitle": "Ribuan warga berkumpul ikuti upacara kremasi jenazah Ibu Suri Sirikit",
+      "originalDescription": "Kerumunan warga berkumpul di lapangan upacara Sanam Luang pada Rabu malam (16/12) untuk menantikan prosesi kremasi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/261218-TNA-MCOT.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:12:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927798/ribuan-warga-berkumpul-ikuti-upacara-kremasi-jenazah-ibu-suri-sirikit"
+    },
+    {
+      "id": "467eb881550d69db",
+      "title": "Pejabat Kementerian Haji dan Umrah: Video “Cara Menunaikan Umrah” Raih 11 Juta Tayangan dalam 6 Hari sejak Diunggah",
+      "description": "Direktur Pusat Edukasi Tamu Allah Kementerian Haji dan Umrah, Dr. Hana Al-Dhahwi, mengatakan video “Cara Menunaikan Umrah” melibatkan 7 pemengaruh dari berbagai negara untuk menyesuaikan kebutuhan jemaah umrah.",
+      "originalTitle": "Pejabat Kementerian Haji dan Umrah: Video “Cara Menunaikan Umrah” Raih 11 Juta Tayangan dalam 6 Hari sejak Diunggah",
+      "originalDescription": "Direktur Pusat Edukasi Tamu Allah Kementerian Haji dan Umrah, Dr. Hana Al-Dhahwi, mengatakan video “Cara Menunaikan Umrah” melibatkan 7 pemengaruh dari berbagai negara untuk menyesuaikan kebutuhan jemaah umrah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797595917631-0bmnb6Y9.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:11:09+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/t3h66839z"
+    },
+    {
+      "id": "92db45e2d413c72d",
+      "title": "Mikoto waspadai Belarus, Whitemon tekankan kekompakan tim DOTA 2 WEC26",
+      "description": "Pemain tim nasional esports Indonesia nomor DOTA 2 Rafli \"Mikoto\" Fathurrahman menilai Belarus menjadi salah ...",
+      "originalTitle": "Mikoto waspadai Belarus, Whitemon tekankan kekompakan tim DOTA 2 WEC26",
+      "originalDescription": "Pemain tim nasional esports Indonesia nomor DOTA 2 Rafli \"Mikoto\" Fathurrahman menilai Belarus menjadi salah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_2835.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:07:27+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927786/mikoto-waspadai-belarus-whitemon-tekankan-kekompakan-tim-dota-2-wec26"
+    },
+    {
+      "id": "215b5776381a1b38",
+      "title": "Saudi, British defense ministers discuss enhancing military cooperation",
+      "description": "LONDON — British Secretary of State for Defense Wes Streeting received Saudi Minister of Defense Prince Khalid bin Salman at the Horse Guards building in London on Friday.Upon arrival, an official reception was accorded to Prince Khalid bin Salman during which he inspected a guard of honor. During their meeting, the ministers reviewed current and future military and defense cooperation within the framework of the Saudi-UK strategic partnership. **media[2811515]** They also discussed regional developments and reaffirmed the two countries' shared commitment to supporting regional security and stability amid ongoing developments. Saudi Ambassador to the United Kingdom Prince Abdullah bin Khalid, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and several British officials attended the meeting. Minister of Defense Prince Khalid bin Salman also met with UK National Security Adviser Jonathan Powell. During the meeting, they reviewed the close historical ties and strategic cooperationbetween the two friendly countries. They also discussed regional and international developments, with particular emphasis on the evolving regional situation, its implications for security and stability, and efforts to address them.Saudi Ambassador to the United Kingdom and Northern Ireland Prince Abdullah bin Khalid, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Abdulaziz bin Saif, and several British officials attended the meeting.",
+      "originalTitle": "Saudi, British defense ministers discuss enhancing military cooperation",
+      "originalDescription": "LONDON — British Secretary of State for Defense Wes Streeting received Saudi Minister of Defense Prince Khalid bin Salman at the Horse Guards building in London on Friday.Upon arrival, an official reception was accorded to Prince Khalid bin Salman during which he inspected a guard of honor. During their meeting, the ministers reviewed current and future military and defense cooperation within the framework of the Saudi-UK strategic partnership. **media[2811515]** They also discussed regional developments and reaffirmed the two countries' shared commitment to supporting regional security and stability amid ongoing developments. Saudi Ambassador to the United Kingdom Prince Abdullah bin Khalid, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Saif, and several British officials attended the meeting. Minister of Defense Prince Khalid bin Salman also met with UK National Security Adviser Jonathan Powell. During the meeting, they reviewed the close historical ties and strategic cooperationbetween the two friendly countries. They also discussed regional and international developments, with particular emphasis on the evolving regional situation, its implications for security and stability, and efforts to address them.Saudi Ambassador to the United Kingdom and Northern Ireland Prince Abdullah bin Khalid, Advisor to the Minister of Defense for Intelligence Affairs Hisham bin Abdulaziz bin Saif, and several British officials attended the meeting.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811514.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:06:56+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667062/saudi-arabia/saudi-british-defense-ministers-discuss-enhancing-military-cooperation"
+    },
+    {
+      "id": "554d037baf1aec99",
+      "title": "Tawanan yang dibebaskan meninggalkan Israel, menyebut ‘perang saudara’ dan ‘kebencian’.",
+      "description": "Rom Braslavski sebelumnya menyatakan keinginannya untuk ‘menggantung’ narapidana Palestina.",
+      "originalTitle": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+      "originalDescription": "Rom Braslavski previously spoke of his desire to ‘hang’ Palestinian prisoners.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2301835187-1797593048.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T12:06:21+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and"
+    },
+    {
+      "id": "1b8d386c90fd557e",
+      "title": "Guterres mengakui PBB gagal melindungi orang di Gaza, Ukraina",
+      "description": "Sekretaris Jenderal PBB Antonio Guterres mengatakan bahwa ia akan menanggung penderitaan orang-orang yang tidak dapat dilindungi oleh PBB.",
+      "originalTitle": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+      "originalDescription": "UN Secretary-General Antonio Guterres said he would carry the suffering of people the UN could not protect.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b252054-1797595220.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T12:01:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine"
+    },
+    {
+      "id": "8271785673688dad",
+      "title": "Kemenhaj Dorong Transparansi Pengelolaan Dam Jamaah Haji, Adahi Siap Bentuk Tim Teknis",
+      "description": "Kemenhaj mendorong transparansi pengelolaan dam jamaah Indonesia. Adahi siap membentuk tim teknis dan membahas pembayaran melalui Nusuk.",
+      "originalTitle": "Kemenhaj Dorong Transparansi Pengelolaan Dam Jamaah Haji, Adahi Siap Bentuk Tim Teknis",
+      "originalDescription": "Kemenhaj mendorong transparansi pengelolaan dam jamaah Indonesia. Adahi siap membentuk tim teknis dan membahas pembayaran melalui Nusuk.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/haji-2027-2_1797596177.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T12:00:39+00:00",
+      "originalUrl": "https://www.nu.or.id/internasional/kemenhaj-dorong-transparansi-pengelolaan-dam-jamaah-haji-adahi-siap-bentuk-tim-teknis-7ISnK"
+    },
     {
       "id": "6702984f1a949ef2",
       "title": "Bayi berusia 1 bulan meninggal akibat suhu dingin ekstrem di Gaza.",
@@ -311,6 +861,31 @@
       "region": "",
       "publishedAt": "2026-12-18T11:05:14+00:00",
       "originalUrl": "https://www.antaranews.com/video/5927627/kemenpar-cek-amenitas-dan-keamanan-destinasi-pastikan-nataru-nyaman"
+    },
+    {
+      "id": "c74dc1f77e5e227e",
+      "title": "Germany affirms full solidarity with Saudi Arabia in confronting Houthi attacks",
+      "description": "BERLIN — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan held talks with German Foreign Minister Johann Wadephul in Berlin on Thursday. The meeting was held ahead of the meeting of the foreign ministers of the Regional Quartet (R4) and the European Quartet (E4).During the meeting, the ministers discussed developments in Yemen and the attacks by the terrorist Houthi militia against civilians and civilian objects in the Kingdom. Wadephul reiterated Germany’s strong condemnation of these attacks and affirmed its full solidarity with Saudi Arabia in confronting the aggression.The ministers reviewed bilateral relations between Saudi Arabia and Germany. They discussed ways to further strengthen and develop them across various fields. The ministers reviewed the latest regional and international developments and efforts to promote security and stability.Prince Faisal and Wadephul stressed the importance of supporting political and diplomatic solutions, continuing joint efforts to ensure the security of waterways and freedom of navigation, and intensifying international coordination to address the security challenges facing the region.Director General of the Office of the Foreign Minister Waleed Al-Ismail and Chargé d'Affaires of the Kingdom’s Embassy in Germany Asya Baakdah attended the meeting.",
+      "originalTitle": "Germany affirms full solidarity with Saudi Arabia in confronting Houthi attacks",
+      "originalDescription": "BERLIN — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan held talks with German Foreign Minister Johann Wadephul in Berlin on Thursday. The meeting was held ahead of the meeting of the foreign ministers of the Regional Quartet (R4) and the European Quartet (E4).During the meeting, the ministers discussed developments in Yemen and the attacks by the terrorist Houthi militia against civilians and civilian objects in the Kingdom. Wadephul reiterated Germany’s strong condemnation of these attacks and affirmed its full solidarity with Saudi Arabia in confronting the aggression.The ministers reviewed bilateral relations between Saudi Arabia and Germany. They discussed ways to further strengthen and develop them across various fields. The ministers reviewed the latest regional and international developments and efforts to promote security and stability.Prince Faisal and Wadephul stressed the importance of supporting political and diplomatic solutions, continuing joint efforts to ensure the security of waterways and freedom of navigation, and intensifying international coordination to address the security challenges facing the region.Director General of the Office of the Foreign Minister Waleed Al-Ismail and Chargé d'Affaires of the Kingdom’s Embassy in Germany Asya Baakdah attended the meeting.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811494.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:03:55+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667061/saudi-arabia/germany-affirms-full-solidarity-with-saudi-arabia-in-confronting-houthi-attacks"
     },
     {
       "id": "846a06e579fcf18f",
@@ -12224,586 +12799,6 @@
       "region": "",
       "publishedAt": "2026-12-16T07:39:24+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tq4nxo430/rakernas-pbnu-2026-fokuskan-konsolidasi-pada-penguatan-ranting"
-    },
-    {
-      "id": "1a9a9618d47d74a7",
-      "title": "Kabut Tebal, Prakiraan Cuaca Arab Saudi Hari Ini 7-7-1448 H",
-      "description": "Cuaca di Arab Saudi hari ini, Rabu 7-7-1448 H, diperkirakan masih berpotensi terjadi kabut tebal di sejumlah wilayah pada malam hari.",
-      "originalTitle": "Kabut Tebal, Prakiraan Cuaca Arab Saudi Hari Ini 7-7-1448 H",
-      "originalDescription": "Cuaca di Arab Saudi hari ini, Rabu 7-7-1448 H, diperkirakan masih berpotensi terjadi kabut tebal di sejumlah wilayah pada malam hari.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797404012611-qhEaPtiu.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:35:48+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/16ebarvcf"
-    },
-    {
-      "id": "fb2ea946db5806fb",
-      "title": "Koalisi Dukungan Legitimasi di Yaman Tembak Jatuh Rudal Kruis Houthi ke Riyadh",
-      "description": "Juru bicara Koalisi Dukungan Legitimasi di Yaman menyatakan pertahanan udara berhasil mencegat dan menghancurkan rudal kruis Houthi yang mengarah ke Riyadh.",
-      "originalTitle": "Koalisi Dukungan Legitimasi di Yaman Tembak Jatuh Rudal Kruis Houthi ke Riyadh",
-      "originalDescription": "Juru bicara Koalisi Dukungan Legitimasi di Yaman menyatakan pertahanan udara berhasil mencegat dan menghancurkan rudal kruis Houthi yang mengarah ke Riyadh.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797405386407-rZmSbQiH.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:20:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/icawpecuj"
-    },
-    {
-      "id": "25c060c2b1578fe1",
-      "title": "Polisi Tewas Lompat dari Lantai 4 Parkiran Mal Jaksel, Diduga Bunuh Diri",
-      "description": "Seorang anggota polisi berinisial L (26) tewas setelah melompat dari lantai 4 ITC Fatmawati. Korban terekam kamera CCTV saat melompat di lokasi kejadian.",
-      "originalTitle": "Polisi Tewas Lompat dari Lantai 4 Parkiran Mal Jaksel, Diduga Bunuh Diri",
-      "originalDescription": "Seorang anggota polisi berinisial L (26) tewas setelah melompat dari lantai 4 ITC Fatmawati. Korban terekam kamera CCTV saat melompat di lokasi kejadian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2015/09/10/0ae82d4d-8d1b-4c7b-aa67-d3052812d202_169.jpg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:17:43+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800642/polisi-tewas-lompat-dari-lantai-4-parkiran-mal-jaksel-diduga-bunuh-diri"
-    },
-    {
-      "id": "77a77e0b3b39145a",
-      "title": "Mayat Wanita dengan Mulut Berbusa Ditemukan di Lahan Kebun Warga di Bogor",
-      "description": "Wanita berinisial DR (45) ditemukan tewas di lahan perkebunan warga di Katulampa, Bogor. Polisi selidiki penyebab kematian dan evakuasi jenazah untuk autopsi.",
-      "originalTitle": "Mayat Wanita dengan Mulut Berbusa Ditemukan di Lahan Kebun Warga di Bogor",
-      "originalDescription": "Wanita berinisial DR (45) ditemukan tewas di lahan perkebunan warga di Katulampa, Bogor. Polisi selidiki penyebab kematian dan evakuasi jenazah untuk autopsi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/lokasi-penemuan-mayat-di-lahan-kebun-warga-di-kota-bogor-rabu-16122026-1797405219092_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:13:56+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800634/mayat-wanita-dengan-mulut-berbusa-ditemukan-di-lahan-kebun-warga-di-bogor"
-    },
-    {
-      "id": "5314d7968f020c38",
-      "title": "Haruskah AI dibentuk oleh iman?",
-      "description": "Haruskah AI dibentuk oleh iman?",
-      "originalTitle": "Should AI be shaped by faith?",
-      "originalDescription": "Should AI be shaped by faith?",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Copy-of-AJ_TH_AIFAITH_THUMB_HORIZ-01-1797405027.jpg?resize=1920%2C1080&quality=80",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T07:12:22+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith"
-    },
-    {
-      "id": "241d496370fe5d47",
-      "title": "Dipercaya Jadi Ketua Lesbumi PBNU, Ahmad Baso Siapkan Strategi Budaya untuk Perkuat Keberagaman",
-      "description": "Ahmad Baso menyiapkan strategi kebudayaan untuk memperkuat keberagaman. Lesbumi menghidupkan seni, tradisi, dan literasi pesantren di ruang publik.",
-      "originalTitle": "Dipercaya Jadi Ketua Lesbumi PBNU, Ahmad Baso Siapkan Strategi Budaya untuk Perkuat Keberagaman",
-      "originalDescription": "Ahmad Baso menyiapkan strategi kebudayaan untuk memperkuat keberagaman. Lesbumi menghidupkan seni, tradisi, dan literasi pesantren di ruang publik.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ahmad-baso-witno_1797403698.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T07:00:09+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/dipercaya-jadi-ketua-lesbumi-pbnu-ahmad-baso-siapkan-strategi-budaya-untuk-perkuat-keberagaman-HUXvc"
-    },
-    {
-      "id": "5c2931f8ca50f547",
-      "title": "Amran Minta Maaf Langgar Aturan di Hari Pertama Ngantor",
-      "description": "Wapres Andi Amran Sulaiman memulai tradisi baru dengan rapat jam 05.00 WIB. Ia meminta maaf kepada pegawai dan menekankan bahwa kehadiran tidak wajib.",
-      "originalTitle": "Amran Minta Maaf Langgar Aturan di Hari Pertama Ngantor",
-      "originalDescription": "Wapres Andi Amran Sulaiman memulai tradisi baru dengan rapat jam 05.00 WIB. Ia meminta maaf kepada pegawai dan menekankan bahwa kehadiran tidak wajib.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/wakil-presiden-wapres-andi-amran-sulaiman-hari-pertama-berkantor-di-istana-wapres-jakarta-1797404243175_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T06:57:43+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800593/amran-minta-maaf-langgar-aturan-di-hari-pertama-ngantor"
-    },
-    {
-      "id": "451bd8b20eeb68da",
-      "title": "Yuk Bantu Fidelis Perbaiki Rumah yang Hampir Roboh Pascagempa NTT",
-      "description": "Gempa Flores, NTT 7,8 M meninggalkan duka bagi penyintas, salah satunya Fidelis Kostar. Kondisi trauma membuatnya terpaksa keluar dari rumahnya.",
-      "originalTitle": "Yuk Bantu Fidelis Perbaiki Rumah yang Hampir Roboh Pascagempa NTT",
-      "originalDescription": "Gempa Flores, NTT 7,8 M meninggalkan duka bagi penyintas, salah satunya Fidelis Kostar. Kondisi trauma membuatnya terpaksa keluar dari rumahnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/rumah-nyaris-rubuh-pascagempa-fidelis-masih-memegang-harapan-tipis-kehidupan-membaik-1797402294093.webp?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T06:40:44+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800549/yuk-bantu-fidelis-perbaiki-rumah-yang-hampir-roboh-pascagempa-ntt"
-    },
-    {
-      "id": "eee89093a791d345",
-      "title": "Mengenal skizofrenia dan gejala yang perlu diwaspadai",
-      "description": "Skizofrenia merupakan salah satu gangguan kesehatan mental yang masih sering disalahpahami masyarakat. Kondisi ini ...",
-      "originalTitle": "Mengenal skizofrenia dan gejala yang perlu diwaspadai",
-      "originalDescription": "Skizofrenia merupakan salah satu gangguan kesehatan mental yang masih sering disalahpahami masyarakat. Kondisi ini ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2021/10/04/Screenshot_2021-10-04-09-02-21-60_copy_1024x683.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T06:23:36+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923520/mengenal-skizofrenia-dan-gejala-yang-perlu-diwaspadai"
-    },
-    {
-      "id": "6e4da80fd7143db0",
-      "title": "68 Polisi Jadi Petugas Haji, Perkuat Perlindungan Jamaah Hingga Layanan Lansia",
-      "description": "JAKARTA — Polri menyiapkan sebanyak 68 personel untuk bertugas di Arab Saudi guna membantu pelayanan serta memperkuat perlindungan jamaah haji tahun 1448 Hijriah/2027 Masehi. Karo Watpers SSDM Polri Brigjen Pol...",
-      "originalTitle": "68 Polisi Jadi Petugas Haji, Perkuat Perlindungan Jamaah Hingga Layanan Lansia",
-      "originalDescription": "JAKARTA — Polri menyiapkan sebanyak 68 personel untuk bertugas di Arab Saudi guna membantu pelayanan serta memperkuat perlindungan jamaah haji tahun 1448 Hijriah/2027 Masehi. Karo Watpers SSDM Polri Brigjen Pol...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215090950-329.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika",
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T06:19:44+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq4k8w483/68-polisi-jadi-petugas-haji-perkuat-perlindungan-jamaah-hingga-layanan-lansia"
-    },
-    {
-      "id": "44d793f7a596368e",
-      "title": "Dugaan Motif Santri Tasikmalaya Tewas Usai Organ Vital Ditendang Teman",
-      "description": "Polisi menepis dugaan adanya perundungan atau bullying di balik tewasnya santri di Kabupaten Tasikmalaya, Jawa Barat. Peristiwa itu diduga karena perselisihan.",
-      "originalTitle": "Dugaan Motif Santri Tasikmalaya Tewas Usai Organ Vital Ditendang Teman",
-      "originalDescription": "Polisi menepis dugaan adanya perundungan atau bullying di balik tewasnya santri di Kabupaten Tasikmalaya, Jawa Barat. Peristiwa itu diduga karena perselisihan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2016/08/25/53e7d566-bc94-45ee-8314-a5272295324a_169.jpg?w=360&q=90",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T06:02:58+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800486/dugaan-motif-santri-tasikmalaya-tewas-usai-organ-vital-ditendang-teman"
-    },
-    {
-      "id": "c1f119999a685ba9",
-      "title": "Jumlah korban tewas akibat ledakan tambang di India naik menjadi setidaknya 18.",
-      "description": "Penyelamat telah menjemput tujuh jenazah lagi dari sebuah tambang di India, di mana jumlah korban tewas akibat ledakan telah mencapai 18.",
-      "originalTitle": "Death toll from India’s mine blast rises to at least 18",
-      "originalDescription": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797400329.jpg?resize=1918%2C1080&quality=80",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T05:52:18+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18"
-    },
-    {
-      "id": "1dd9a3f3595324de",
-      "title": "Santri Tasikmalaya Tewas Diduga Di-bully, Organ Vitalnya Ditendang",
-      "description": "Seorang santri berinisial MH tewas diduga akibat perundungan dan kekerasan fisik di Tasikmalaya, Jawa Barat. Korban diduga ditendang di bagian organ vital.",
-      "originalTitle": "Santri Tasikmalaya Tewas Diduga Di-bully, Organ Vitalnya Ditendang",
-      "originalDescription": "Seorang santri berinisial MH tewas diduga akibat perundungan dan kekerasan fisik di Tasikmalaya, Jawa Barat. Korban diduga ditendang di bagian organ vital.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/02/21/ilustrasi-perundungan_169.jpeg?w=360&q=90",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T05:46:53+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800453/santri-tasikmalaya-tewas-diduga-di-bully-organ-vitalnya-ditendang"
-    },
-    {
-      "id": "37126a3b02958d69",
-      "title": "Kemenag terbitkan edaran ASN di Papua WFA sampai 18 Desember 2026",
-      "description": "Kementerian Agama menerbitkan Surat Edaran (SE) Sekretaris Jenderal Nomor 28 Tahun 2026 tentang Langkah Strategis ...",
-      "originalTitle": "Kemenag terbitkan edaran ASN di Papua WFA sampai 18 Desember 2026",
-      "originalDescription": "Kementerian Agama menerbitkan Surat Edaran (SE) Sekretaris Jenderal Nomor 28 Tahun 2026 tentang Langkah Strategis ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/1001223608.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T05:41:53+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923472/kemenag-terbitkan-edaran-asn-di-papua-wfa-sampai-18-desember-2026"
-    },
-    {
-      "id": "8e88b94b67fcd723",
-      "title": "Anggota DPR minta evaluasi sistem perlindungan anak di pesantren",
-      "description": "Anggota Komisi VIII DPR RI Selly Andriany Gantina meminta Kementerian Agama (Kemenag) mengevaluasi sistem perlindungan ...",
-      "originalTitle": "Anggota DPR minta evaluasi sistem perlindungan anak di pesantren",
-      "originalDescription": "Anggota Komisi VIII DPR RI Selly Andriany Gantina meminta Kementerian Agama (Kemenag) mengevaluasi sistem perlindungan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/27/FotoGrid_20261127_192021022.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Pesantren dan Madrasah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T05:14:46+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923430/anggota-dpr-minta-evaluasi-sistem-perlindungan-anak-di-pesantren"
-    },
-    {
-      "id": "7097ab80bbe4ae87",
-      "title": "Ketua DPD sebut karya bakti TNI wujud nyata negara hadir",
-      "description": "Ketua Dewan Perwakilan Daerah (DPD) RI Sultan B. Najamudin menyebut program Karya Bakti Hari Juang TNI AD menjadi salah ...",
-      "originalTitle": "Ketua DPD sebut karya bakti TNI wujud nyata negara hadir",
-      "originalDescription": "Ketua Dewan Perwakilan Daerah (DPD) RI Sultan B. Najamudin menyebut program Karya Bakti Hari Juang TNI AD menjadi salah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/IMG-20261216-WA0059.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T05:14:03+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923427/ketua-dpd-sebut-karya-bakti-tni-wujud-nyata-negara-hadir"
-    },
-    {
-      "id": "35afd34fcced2465",
-      "title": "Jawab: Apa kurikulum pendidikan Al-Quran itu?",
-      "description": "Pertanyaan ini menyentuh salah satu konsep teologi paling mendalam dalam Islam: ide tentang Dua Buku. Cendekiawan klasik (seperti AlGhazali dan Ibn Rushd) mencatat bahwa Tuhan menulis dua wahyu: Al-Qur 'an secara eksplisit menjembatani mereka berdua dengan menggunakan kata yang sama persis untuk sebuah kalimat dari Al-Qur' an dan sebuah fenomena di alam: Ketika perintah Iqra '(Baca) datang, itu bukan hanya perintah untuk membaca teks pada perkamen; itu adalah perintah untuk menumbuhkan hermeneutic dari alam semesta - untuk membaca kenyataan sebagai teks yang ditulis oleh ilahi. Berikut adalah analisis Allah kurikulum, metode pedagogi, dan bagaimana pendidikan ilahi ini berkembang dari Mekah ke Madinah. Apa yang kita baca? Allah telah mewahyukan kepada penduduk Mekah, \"Sesungguhnya di dalam al-Qur' ân ini terdapat banyak pelajaran dan nasihat bagi orang-orang yang mau menggunakan akal pikiran mereka. Kami akan memperlihatkan kepada mereka bukti-bukti kekuasaan Kami di dunia dan di akhirat, agar mereka dapat mengerjakan perbuatan-perbuatan itu. Kurikulum ini terstruktur dalam tiga buku teks yang saling terkait: (Allah mempergantikan malam dan siang) mendatangkan masing-masingnya sebagai pengganti dari yang lain. Embryologi, psikologi, kerapuhan manusia, dan kemampuan kognitif. Bagaimana gumpalan darah menjadi makhluk hidup, berdebat. Trajectory Sejarah (Sosiologi): reruntuhan peradaban masa lalu (Sir fi al- ard /\" melakukan perjalanan melalui bumi \"). Tuhan meminta manusia untuk membaca sejarah sebagai laboratorium empiris sebab dan akibat: apa yang terjadi pada masyarakat yang dibangun dengan kesombongan, eksploitasi, dan ketidakadilan? Metode Pedagogis: bagaimana Tuhan mengajari kita untuk membaca? Allah tidak hanya sekedar menyampaikan (amanat). Dia menyediakan metodologi intelektual. Al-Qur 'an menggunakan alat kognitif khusus untuk melatih pikiran manusia: A. The Socratic dan Retorical Provocation God jarang berkata,\" Terima ini sebagai fakta \". Maka apakah merek",
-      "originalTitle": "Answered: What is the Quran's education curriculum?",
-      "originalDescription": "The question touches on one of the most profound theological concepts in Islam: the idea of the Two Books . Classical scholars (like Al-Ghazali and Ibn Rushd) noted that God authored two revelations: The Written Book (Al-Kitab Al-Mastur - the Quran) The Created Book (Al-Kitab Al-Manthur - the Cosmos/Nature) The Quran explicitly bridges these two by using the exact same word for a sentence of the Quran and a phenomenon in nature: Āyah (plural: Āyāt), which means a \"sign,\" \"symbol,\" or \"verse.\" When the command Iqra’ (Read) came, it was not merely an order to read text on parchment; it was an order to cultivate a hermeneutic of the universe -to read reality as a text authored by the Divine. Here is an analysis of God’s curriculum, pedagogical methods, and how this divine education progressed from Mecca into Medina. 1. The Curriculum: What Does God Have Us \"Read\"? In Surah Fussilat (41:53), revealed in Mecca, God explicitly lays out the syllabus of this cosmic literacy: \"We will show them Our signs ( āyāt ) in the horizons and within themselves until it becomes clear to them that it is the truth.\" The curriculum is structured into three interlocking textbooks: The Horizon (Macrocosm): Meteorology, astronomy, botany, and geology. God points to the alternation of night and day, the weight of clouds, the water cycle, and the anchoring of mountains. The Self (Microcosm): Embryology, psychology, human fragility, and cognitive faculties. How a clot of blood becomes a sentient, debating being. The Trajectory of History (Sociology): The ruins of past civilizations (sir fi al-ard / \"travel through the earth\"). God asks humans to read history as an empirical laboratory of cause and effect: what happens to societies built on arrogance, exploitation, and injustice? 2. The Pedagogical Methods: How Does God Teach Us to Read? God does not just present data; He provides an intellectual methodology. The Quran uses specific cognitive tools to train the human mind: A. The Socratic and Rh",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Al-Qur'an dan Hadis",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T05:03:15+00:00",
-      "originalUrl": "https://www.islamiqate.com/10914/what-is-the-qurans-education-curriculum?show=10916"
-    },
-    {
-      "id": "1ec8de69c1c7ee36",
-      "title": "Tiga tentara Salvadoran terbunuh di Haiti di tengah serangan anti‑geng.",
-      "description": "UN telah menyatakan keprihatinan atas tingginya jumlah korban tewas dalam serangan yang sedang berlangsung di Carrefour, barat Port-au-Prince.",
-      "originalTitle": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-      "originalDescription": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2159a0-1797347744.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T04:49:01+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
-    },
-    {
-      "id": "831f714bb97ac58f",
-      "title": "Saudi serang pusat layanan kesehatan di Yaman, dua orang tewas",
-      "description": "Angkatan Udara Arab Saudi menyerang sebuah pusat layanan kesehatan di Provinsi Taizz, Yaman barat daya, hingga ...",
-      "originalTitle": "Saudi serang pusat layanan kesehatan di Yaman, dua orang tewas",
-      "originalDescription": "Angkatan Udara Arab Saudi menyerang sebuah pusat layanan kesehatan di Provinsi Taizz, Yaman barat daya, hingga ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/02/AA-20261126-43194705-43194702-DISPLACED_FAMILIES_STRUGGLE_TO_SURVIVE_AMID_CONFLICT_IN_YEMEN.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T04:26:19+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923373/saudi-serang-pusat-layanan-kesehatan-di-yaman-dua-orang-tewas"
-    },
-    {
-      "id": "999d1518232a8ab9",
-      "title": "Waka MPR Sohibul Iman Tekankan Pentingnya Kesinambungan Pembangunan",
-      "description": "Wakil Ketua MPR RI, Mohamad Sohibul Iman, menekankan pentingnya konstitusi dan demokrasi untuk kesinambungan pembangunan di Konferensi Nasional Konstitusi 2026.",
-      "originalTitle": "Waka MPR Sohibul Iman Tekankan Pentingnya Kesinambungan Pembangunan",
-      "originalDescription": "Wakil Ketua MPR RI, Mohamad Sohibul Iman, menekankan pentingnya konstitusi dan demokrasi untuk kesinambungan pembangunan di Konferensi Nasional Konstitusi 2026.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/mpr-1797389849444_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T04:10:33+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800277/waka-mpr-sohibul-iman-tekankan-pentingnya-kesinambungan-pembangunan"
-    },
-    {
-      "id": "c85df34696c43b8f",
-      "title": "Jeddah Perluas Jaringan Drainase Hujan Lewat 18 Proyek Senilai Lebih dari 4 Miliar Riyal",
-      "description": "Pemerintah Kota Jeddah tengah menuntaskan 18 proyek drainase hujan senilai total sekitar 4,3 miliar riyal Saudi untuk meningkatkan cakupan layanan di kawasan permukiman.",
-      "originalTitle": "Jeddah Perluas Jaringan Drainase Hujan Lewat 18 Proyek Senilai Lebih dari 4 Miliar Riyal",
-      "originalDescription": "Pemerintah Kota Jeddah tengah menuntaskan 18 proyek drainase hujan senilai total sekitar 4,3 miliar riyal Saudi untuk meningkatkan cakupan layanan di kawasan permukiman.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797372539921-mraqyVqv.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T04:06:27+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/kjvcql4l4"
-    },
-    {
-      "id": "ff5a45cc71fe9572",
-      "title": "Bareskrim Sita Duit 4 Mata Uang dari Irjen Dedy Tersangka Baru Kasus Makar",
-      "description": "Bareskrim menetapkan 3 tersangka baru kasus dugaan makar terhadap Prabowo. Bareskrim juga menyita duit dalam empat mata uang dari salah satu tersangka.",
-      "originalTitle": "Bareskrim Sita Duit 4 Mata Uang dari Irjen Dedy Tersangka Baru Kasus Makar",
-      "originalDescription": "Bareskrim menetapkan 3 tersangka baru kasus dugaan makar terhadap Prabowo. Bareskrim juga menyita duit dalam empat mata uang dari salah satu tersangka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/tiga-tersangka-baru-kasus-dugaan-makar-polisi-sita-37-senjata-api-1797349616137_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:52:53+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800248/bareskrim-sita-duit-4-mata-uang-dari-irjen-dedy-tersangka-baru-kasus-makar"
-    },
-    {
-      "id": "d32c759f882e0a8c",
-      "title": "Arab Saudi serukan perlindungan jalur pelayaran cegah gangguan energi",
-      "description": "Menteri Luar Negeri Arab Saudi Faisal bin Farhan menyerukan perlindungan jalur pelayaran dan infrastruktur penting ...",
-      "originalTitle": "Arab Saudi serukan perlindungan jalur pelayaran cegah gangguan energi",
-      "originalDescription": "Menteri Luar Negeri Arab Saudi Faisal bin Farhan menyerukan perlindungan jalur pelayaran dan infrastruktur penting ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2025/07/30/XxjpbeE007127_20250602_PEPFN0A001.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:52:11+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923343/arab-saudi-serukan-perlindungan-jalur-pelayaran-cegah-gangguan-energi"
     }
   ]
 }
