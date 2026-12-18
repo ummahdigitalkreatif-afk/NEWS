@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-17T23:45:54.210057+00:00",
+  "lastUpdated": "2026-12-18T01:14:58.311191+00:00",
   "total": 500,
   "newArticles": 248,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 5,
-      "filtered": 20,
+      "accepted": 7,
+      "filtered": 18,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 29,
-      "accepted": 5,
-      "filtered": 24,
+      "accepted": 6,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 29,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 8,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -86,22 +86,22 @@
       "accepted": 10,
       "filtered": 10,
       "filteredFootball": 1,
-      "translated": 6,
-      "translationPartial": 5,
-      "translationFailed": 9,
+      "translated": 10,
+      "translationPartial": 3,
+      "translationFailed": 7,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -155,20 +155,20 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
-      "filteredFootball": 1,
+      "accepted": 1,
+      "filtered": 9,
+      "filteredFootball": 2,
       "translated": 0,
-      "translationPartial": 0,
-      "translationFailed": 10,
+      "translationPartial": 1,
+      "translationFailed": 9,
       "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
+      "accepted": 6,
+      "filtered": 44,
       "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,241 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 185,
-    "partialArticles": 2,
-    "failedArticles": 11,
-    "cacheEntries": 9903
+    "translatedArticles": 184,
+    "partialArticles": 1,
+    "failedArticles": 10,
+    "cacheEntries": 9927
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "ad9f5eaa0d7f1119",
+      "title": "Harga emas Antam pada Jumat naik Rp15.000 jadi Rp2,473 juta per gram",
+      "description": "Harga emas Antam yang dipantau dari laman Logam Mulia di Jakarta, Jumat, pukul 06.33 WIB, naik Rp15.000 dari semula ...",
+      "originalTitle": "Harga emas Antam pada Jumat naik Rp15.000 jadi Rp2,473 juta per gram",
+      "originalDescription": "Harga emas Antam yang dipantau dari laman Logam Mulia di Jakarta, Jumat, pukul 06.33 WIB, naik Rp15.000 dari semula ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/08/22/Harga-emas-Antam-turun-290726-RIV-3.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:43:34+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926643/harga-emas-antam-pada-jumat-naik-rp15000-jadi-rp2473-juta-per-gram"
+    },
+    {
+      "id": "9cf7bc5cd7637d6e",
+      "title": "Penonton Islam sertai pemujaan dalam konsert berdepan tindakan syariah",
+      "description": "KUALA LUMPUR: Penonton beragama Islam yang didapati menyertai ritual pemujaan dalam konsert boleh dikenakan tindakan undang-undang syariah sekiranya memenuhi elemen kesalahan di bawah peruntukan berkaitan.",
+      "originalTitle": "Penonton Islam sertai pemujaan dalam konsert berdepan tindakan syariah",
+      "originalDescription": "KUALA LUMPUR: Penonton beragama Islam yang didapati menyertai ritual pemujaan dalam konsert boleh dikenakan tindakan undang-undang syariah sekiranya memenuhi elemen kesalahan di bawah peruntukan berkaitan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH17TINDAK-O_BHfield_image_listing_featured_v2.var_1797524973.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:29:34+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765233/penonton-islam-sertai-pemujaan-dalam-konsert-berdepan-tindakan"
+    },
+    {
+      "id": "7fbbcd1095b6ccdd",
+      "title": "\"'Kematian beliau masih terngiang di pikiranku' - para korban menceritakan kehoranan serangan komunal di Nigeria\"",
+      "description": "Serangan terbaru telah menambah konflik yang sudah lama melibatkan tanah, hak merumput, pertanian, dan pencurian ternak.",
+      "originalTitle": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "originalDescription": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c4/live/eb11ca40-fa2d-11f1-83aa-1be806eb3ef7.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T00:17:57+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "9a1b3cd073778daa",
+      "title": "Kemarin, penanganan banjir sejumlah daerah-manasik haji akbar",
+      "description": "Beberapa peristiwa humaniora terjadi di Tanah Air di sepanjang, Kamis (17/12). Di antaranya, Petugas SAR evakuasi warga ...",
+      "originalTitle": "Kemarin, penanganan banjir sejumlah daerah-manasik haji akbar",
+      "originalDescription": "Beberapa peristiwa humaniora terjadi di Tanah Air di sepanjang, Kamis (17/12). Di antaranya, Petugas SAR evakuasi warga ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/edukasi-mitigasi-bencana-di-sekolah-jakarta-2931713.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:10:39+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926625/kemarin-penanganan-banjir-sejumlah-daerah-manasik-haji-akbar"
+    },
+    {
+      "id": "2cea287fc0a71444",
+      "title": "Mesir menandatangani perjanjian dengan Dewan Perdamaian, badan yang bertanggung jawab atas pelatihan polisi di Gaza",
+      "description": "Hampir 400 warga Palestina diperkirakan akan berpartisipasi dalam sebuah program pelatihan di Mesir, menurut laporan The New York Times.",
+      "originalTitle": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "originalDescription": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2447d667501-1797539798.jpg?resize=1920%2C1440",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T00:07:56+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"
+    },
+    {
+      "id": "0f50b6c897a61894",
+      "title": "Lima lokasi pelayanan SIM Keliling di Jakarta Jumat ini",
+      "description": "Direktorat Lalu Lintas (Ditlantas) Polda Metro Jaya masih membuka layanan Surat Izin Mengemudi (SIM) Keliling di lima ...",
+      "originalTitle": "Lima lokasi pelayanan SIM Keliling di Jakarta Jumat ini",
+      "originalDescription": "Direktorat Lalu Lintas (Ditlantas) Polda Metro Jaya masih membuka layanan Surat Izin Mengemudi (SIM) Keliling di lima ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/SIM-Keliling-18122026.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:07:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926619/lima-lokasi-pelayanan-sim-keliling-di-jakarta-jumat-ini"
+    },
+    {
+      "id": "66bf43ac19d66757",
+      "title": "Perang Iran langsung: Delapan kapal tanker minyak diserang di Selat Hormuz, menorehkan korban dalam satu hari tertinggi dalam sejarah",
+      "description": "Iran menyerang setidaknya delapan kapal tanker minyak dalam 24 jam, menandai rekor jumlah harian tertinggi sejak dimulainya perang Amerika Serikat-Israel.",
+      "originalTitle": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "originalDescription": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    },
+    {
+      "id": "9cddeadc84006ee5",
+      "title": "Kerap solat Jumaat di Ampang, Anwar nafi intai kerusi untuk PRU16",
+      "description": "PUTRAJAYA: Perdana Menteri, Datuk Seri Anwar Ibrahim, menafikan tindakannya kerap menunaikan solat Jumaat di beberapa masjid sekitar Ampang kebelakangan ini sebagai petanda sedang mengintai kerusi Parlimen kawasan itu pada Pilihan Raya Umum Ke-16 (PRU16).",
+      "originalTitle": "Kerap solat Jumaat di Ampang, Anwar nafi intai kerusi untuk PRU16",
+      "originalDescription": "PUTRAJAYA: Perdana Menteri, Datuk Seri Anwar Ibrahim, menafikan tindakannya kerap menunaikan solat Jumaat di beberapa masjid sekitar Ampang kebelakangan ini sebagai petanda sedang mengintai kerusi Parlimen kawasan itu pada Pilihan Raya Umum Ke-16 (PRU16).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH17AMPANGPM-O_BHfield_image_listing_featured_v2.var_1797523177.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-17T23:59:38+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1765187/kerap-solat-jumaat-di-ampang-anwar-nafi-intai-kerusi-untuk-pru16"
+    },
+    {
+      "id": "651b4771dcdddb33",
+      "title": "BMKG: Mayoritas kota besar hujan ringan-lebat disertai petir, Jumat",
+      "description": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengeluarkan peringatan dini berupa potensi hujan ringan, sedang ...",
+      "originalTitle": "BMKG: Mayoritas kota besar hujan ringan-lebat disertai petir, Jumat",
+      "originalDescription": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengeluarkan peringatan dini berupa potensi hujan ringan, sedang ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/IMG-20261120-WA0017.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T23:58:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926607/bmkg-mayoritas-kota-besar-hujan-ringan-lebat-disertai-petir-jumat"
+    },
     {
       "id": "aa02a25b61c316b1",
       "title": "Samsat Keliling Jumat ini hanya di 13 wilayah Jadetabek",
@@ -465,13 +690,13 @@
     {
       "id": "b90994959924a27e",
       "title": "Pengawasan militer Israel mengangkat enam orang palestiniana, termasuk dua perempuan sekolah, di Wilayah Barat",
-      "description": "Israeli forces detain six Palestinians, including two schoolgirls, in West Bank Israeli forces detained two Palestinian schoolgirls on Thursday as they were returning home from school in the village of Janata, east of Bethlehem in the occupied West Bank, Wafa news agency reported. Nasri al-Zeer, deputy head of the Janata municipality, said that the detained students were identified as Ghazal Faisal Shaheen, 14, a ninth-grade student, and Dalal Najeeb Shaheen, 17, a 12th-grade student. In a separate incident, Israeli forces detained four Palestinian young men on Thursday evening during a raid on the town of Al-Yamoun, west of Jenin, in the northern occupied West Bank. Meanwhile, Israeli forces closed all roads leading to the eastern countryside of Jenin, obstructing the movement of Palestinian motorists.",
+      "description": "Pengawasan militer Israel menyerang sekolahguru dua wanita pendidikan sekolahmenengah di wilayah West Bank. Wakil ketua kabupaten Janata, Nasri al-Zeer, menyatakan bahwa peserta didik yang ditangkap oleh pengawasan militer Israel adalah Ghazal Faisal Shaheen, 14 tahun, siswa kelas ke enam, dan Dalal Najeeb Shaheen, 17 tahun, siswa kelas dua puluh tiga. Di sebuah kejadian yang terpisah, pengawasan militer Israel menyerang empat warga pemuda Palestina pada sore hari Jumat di kota Al-Yamoun, barat Jenin, di wilayah West Bank yang ditakuti. Di samping itu, pengawasan militer Israel menutup semua jalan yang menuju ke hulu Jenin, memblokir perjalanan kendaraan penduduk Palestina.",
       "originalTitle": "Israeli forces detain six Palestinians, including two schoolgirls, in West Bank",
       "originalDescription": "Israeli forces detain six Palestinians, including two schoolgirls, in West Bank Israeli forces detained two Palestinian schoolgirls on Thursday as they were returning home from school in the village of Janata, east of Bethlehem in the occupied West Bank, Wafa news agency reported. Nasri al-Zeer, deputy head of the Janata municipality, said that the detained students were identified as Ghazal Faisal Shaheen, 14, a ninth-grade student, and Dalal Najeeb Shaheen, 17, a 12th-grade student. In a separate incident, Israeli forces detained four Palestinian young men on Thursday evening during a raid on the town of Al-Yamoun, west of Jenin, in the northern occupied West Bank. Meanwhile, Israeli forces closed all roads leading to the eastern countryside of Jenin, obstructing the movement of Palestinian motorists.",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
       "category": "Palestina",
       "tags": [
@@ -489,14 +714,14 @@
     },
     {
       "id": "f51474785d7bbd83",
-      "title": "Egypt signs deal to train Gaza police force",
-      "description": "Egypt signs deal to train Gaza police force Egypt has signed an agreement with the US-backed \"Board of Peace\" and the National Committee for the Administration of Gaza (NCAG) to train recruits for a new Palestinian civilian police force in the strip, the board announced. “Demilitarization and the restoration of law and order in Gaza must go hand in hand,” Nickolay Mladenov, the head of the board, said in a post on X. “Palestinians need to feel safe in their own communities, and Israelis need to know that Gaza will no longer pose a threat to their security. Building a professional and accountable Palestinian police force is an essential part of achieving both,” he said. Board of Peace and @NCAG Sign Agreement with Egypt to Train Gaza’s New Civil Police Force https://t.co/BsmAXEvW6U — Board of Peace (@BoardOfPeace) December 17, 2026",
+      "title": "Eropa menandatangani kesepakatan untuk mengajar kelompok polisi Gaza",
+      "description": "Egiptenis menandatangani kesepakatan untuk mengajar pola-pola kelas polis baru di Gaza. Egiptenis telah menandatangani kesepakatan dengan \"Board of Peace\" yang didعومة oleh AS dan Komite Nasional untuk Administrasi Gaza (NCAG) untuk mengajar kelas baru polis kota Palestina di kampung kaki, kata Nickolay Mladenov, pemimpin board, dalam posannya di X. \"Pasien Palestina harus merasa aman di kampung mereka sendiri, dan Israel harus tahu bahwa Gaza tidak akan lagi membawa bahaya ke keamanan mereka. Membangun polisi profesional dan bersangkutan Palestina adalah bagian penting dari mencapai kedua hal tersebut,\" kata dia. Board of Peace dan @NCAG Menandatangani Kesepakatan dengan Egiptenis untuk Mengajar Pola-pola Klas Polis Baru di Gaza https://t.co/BsmAXEvW6U — Board of Peace (@BoardOfPeace) 17 Desember 2026",
       "originalTitle": "Egypt signs deal to train Gaza police force",
       "originalDescription": "Egypt signs deal to train Gaza police force Egypt has signed an agreement with the US-backed \"Board of Peace\" and the National Committee for the Administration of Gaza (NCAG) to train recruits for a new Palestinian civilian police force in the strip, the board announced. “Demilitarization and the restoration of law and order in Gaza must go hand in hand,” Nickolay Mladenov, the head of the board, said in a post on X. “Palestinians need to feel safe in their own communities, and Israelis need to know that Gaza will no longer pose a threat to their security. Building a professional and accountable Palestinian police force is an essential part of achieving both,” he said. Board of Peace and @NCAG Sign Agreement with Egypt to Train Gaza’s New Civil Police Force https://t.co/BsmAXEvW6U — Board of Peace (@BoardOfPeace) December 17, 2026",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
       "category": "Palestina",
       "tags": [
@@ -1942,6 +2167,31 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/l0g1h4b5x"
     },
     {
+      "id": "fcda504c2dbc8506",
+      "title": "Indeks Saham Saudi Ditutup Menguat di 9.831 Poin dengan Transaksi 4,1 Miliar Riyal",
+      "description": "Indeks utama Bursa Saham Arab Saudi ditutup naik 80,90 poin ke 9.831,03 dengan nilai transaksi 4,1 miliar riyal dan 119 saham menguat.",
+      "originalTitle": "Indeks Saham Saudi Ditutup Menguat di 9.831 Poin dengan Transaksi 4,1 Miliar Riyal",
+      "originalDescription": "Indeks utama Bursa Saham Arab Saudi ditutup naik 80,90 poin ke 9.831,03 dengan nilai transaksi 4,1 miliar riyal dan 119 saham menguat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797514317221-mQjpC_BS.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-17T13:32:22+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/n7a4geyoe"
+    },
+    {
       "id": "b3dce8c908e8192a",
       "title": "Pemerintah baru Israel didekatkan kritik untuk mengadvancekan rencana untuk 3.000 rumah pengurusan penduduk",
       "description": "Palestina dan kelompok perdamaian Israel mengkritik menteri pertahanan baru Israel, yang mengatakan pemerintah \"berkomitmen untuk memperkuat pemukiman\".",
@@ -2018,9 +2268,9 @@
     },
     {
       "id": "fcae932b3f01d2fd",
-      "title": "Penulis Politik: Dukungan Saudi untuk Warga Taiz Wujud Tanggung Jawab Kemanusiaan di Tengah Blokade Houthi",
+      "title": "Penulis politik: Dukungan Saudi bagi warga Taiz mencerminkan tanggung jawab kemanusiaan Kerajaan di tengah blokade Houthi yang zalim",
       "description": "Penulis politik Mubarak Al-Ati menegaskan bantuan besar Arab Saudi untuk warga Yaman, termasuk Taiz yang terkepung, mencerminkan tanggung jawab kemanusiaan kerajaan.",
-      "originalTitle": "Penulis Politik: Dukungan Saudi untuk Warga Taiz Wujud Tanggung Jawab Kemanusiaan di Tengah Blokade Houthi",
+      "originalTitle": "Penulis politik: Dukungan Saudi bagi warga Taiz mencerminkan tanggung jawab kemanusiaan Kerajaan di tengah blokade Houthi yang zalim",
       "originalDescription": "Penulis politik Mubarak Al-Ati menegaskan bantuan besar Arab Saudi untuk warga Yaman, termasuk Taiz yang terkepung, mencerminkan tanggung jawab kemanusiaan kerajaan.",
       "translated": false,
       "translationStatus": "not_required",
@@ -2495,9 +2745,9 @@
     },
     {
       "id": "869f55b3594fc286",
-      "title": "Rumah Sakit King Faisal Berhasil Transplantasi Jantung ke Anak Setelah 4 Tahun Dukungan Mekanis",
+      "title": "Rumah Sakit Spesialis King Faisal Lakukan Transplantasi Jantung pada Anak Perempuan Setelah 4 Tahun Dukungan Mekanis",
       "description": "Rumah Sakit King Faisal di Riyadh berhasil melakukan transplantasi jantung pada seorang anak perempuan setelah lebih dari empat tahun menggunakan alat bantu jantung mekanis.",
-      "originalTitle": "Rumah Sakit King Faisal Berhasil Transplantasi Jantung ke Anak Setelah 4 Tahun Dukungan Mekanis",
+      "originalTitle": "Rumah Sakit Spesialis King Faisal Lakukan Transplantasi Jantung pada Anak Perempuan Setelah 4 Tahun Dukungan Mekanis",
       "originalDescription": "Rumah Sakit King Faisal di Riyadh berhasil melakukan transplantasi jantung pada seorang anak perempuan setelah lebih dari empat tahun menggunakan alat bantu jantung mekanis.",
       "translated": false,
       "translationStatus": "not_required",
@@ -12551,258 +12801,6 @@
       "region": "",
       "publishedAt": "2026-12-15T14:46:47+00:00",
       "originalUrl": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "4473faaae349ea0a",
-      "title": "Syair di Pembukaan Rakernas PBNU 2026 yang Disampaikan KH Mustofa Aqil Siroj",
-      "description": "Kiai Musthofa Aqil Siroj sambut peserta Rakernas PBNU di Pesantren KHAS Kempek dengan melantunkan syair tarhib berbahasa Arab.",
-      "originalTitle": "Syair di Pembukaan Rakernas PBNU 2026 yang Disampaikan KH Mustofa Aqil Siroj",
-      "originalDescription": "Kiai Musthofa Aqil Siroj sambut peserta Rakernas PBNU di Pesantren KHAS Kempek dengan melantunkan syair tarhib berbahasa Arab.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002819128_1797348786.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama",
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:45:28+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/syair-di-pembukaan-rakernas-pbnu-2026-yang-disampaikan-kh-mustofa-aqil-siroj-yA6vI"
-    },
-    {
-      "id": "03b986ca0ad53495",
-      "title": "Pengawasan militer Israel menimbulkan kematian seorang wanita Palestina saat melarang pengawasan di Wilayah Barat",
-      "description": "Israeli forces membunuh seorang warga Palestina, Abdel Karim al-Saqqa, hingga hari ini, hanya sekitar 24 jam setelah pengawasan pada rumahnya. Al-Saqqa merupakan seorang pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah hasil dari pengawasan pada rumahnya,\" kata pengawasan pada rumahnya. \"Kami mengatakan bahwa kematian al-Saqqa adalah h",
-      "originalTitle": "Israeli forces beat Palestinian man to death during West Bank arrest",
-      "originalDescription": "Israeli forces beat Palestinian man to death during West Bank arrest Submitted by Fayha Shalash on Tue, 12/15/2026 - 13:37 Father of three dies hours after arrest, with paramedics reporting no pulse or breathing and visible bruising when soldiers handed him over Abdel Karim al-Saqqa, 41, was arrested by Israeli forces at his home in Balata refugee camp. He died hours later after being beaten in custody (X) Off Israeli forces beat a Palestinian man to death hours after arresting him in the occupied West Bank on Tuesday, according to Palestinian prisoners' rights groups. Abdel Karim al-Saqqa, 41, was arrested shortly before dawn from his home in the Balata refugee camp in Nablus during a series of Israeli raids and arrests across the West Bank. Israeli soldiers assaulted him in front of his wife before dragging him towards a military vehicle parked outside, according to the Commission of Detainees' Affairs and the Palestinian Prisoners' Society. Hours later, he was transferred to Palestine Red Crescent Society (PRCS) paramedics in critical condition, with visible bruising on his body. He was taken to hospital in Nablus, where he was pronounced dead. Amjad Bushkar, al-Saqqa's brother-in-law, said the couple were asleep when more than 10 Israeli soldiers burst into their bedroom. Without warning, the soldiers shone laser lights into their eyes before questioning al-Saqqa about his brother, who had died six months earlier. 'They began beating him savagely on the head and chest in front of his wife' - Amjad Bushkar, al-Saqqa's brother-in-law \"When he told them his brother was dead, they began beating him savagely on the head and chest in front of his wife, before dragging him towards the door of the house,\" Bushkar told Middle East Eye. After soldiers forced him into a military vehicle parked outside, the family heard further beatings and his screams from inside the house. The vehicle remained outside for around two hours, Bushkar said, leaving the family uncertain about ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Abdel-karim-saqqa-large.jpg.jpg?itok=rIh_zF80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T14:36:15+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israeli-forces-beat-palestinian-man-death-during-west-bank-arrest"
-    },
-    {
-      "id": "8331f38ca3a6a997",
-      "title": "Khutbah Jumat: Jangan Jadikan Rajab sebagai Momentum Kesalehan Sesaat",
-      "description": "Khutbah Jumat tentang pentingnya menjadikan bulan Rajab sebagai momentum memperbaiki diri dan menjaga konsistensi ibadah, bukan kesalehan sesaat.",
-      "originalTitle": "Khutbah Jumat: Jangan Jadikan Rajab sebagai Momentum Kesalehan Sesaat",
-      "originalDescription": "Khutbah Jumat tentang pentingnya menjadikan bulan Rajab sebagai momentum memperbaiki diri dan menjaga konsistensi ibadah, bukan kesalehan sesaat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1628558470_1797349261.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:32:11+00:00",
-      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-jangan-jadikan-rajab-sebagai-momentum-kesalehan-sesaat-3ROGU"
-    },
-    {
-      "id": "eaa7971496e09e09",
-      "title": "Tentara Israel mengalahkan 41- tahun - orang tua mati dalam menduduki West Bank",
-      "description": "Tentara Israel mengalahkan 41- tahun-orang tua sampai mati dalam menduduki west Bank Sebuah kelompok tentara Israel mengalahkan seorang pria tua 41- tahun mati di menduduki West Bank pada hari Selasa, menurut Haaretz. Menurut Departemen Kesehatan Palestina, Abdel Karim Ibrahim Khalil Saqqa dilarikan ke rumah sakit dari kamp pengungsi Balata dekat Nablus dalam kondisi kritis, tubuhnya dipenuhi memar. Militer Israel mengatakan orang itu \"tiba-tiba runtuh\" setelah mereka menangkapnya, menambahkan akan ada penyelidikan.",
-      "originalTitle": "Israeli soldiers beat 41-year-old man to death in occupied West Bank",
-      "originalDescription": "Israeli soldiers beat 41-year-old man to death in occupied West Bank A group of Israeli soldiers beat a 41-year-old man to death in the occupied West Bank on Tuesday, according to Haaretz. According to the Palestinian Health Ministry, Abdel Karim Ibrahim Khalil Saqqa was rushed to a hospital from the Balata refugee camp near Nablus in critical condition, his body covered in bruises. The Israeli military said the man had \"suddenly collapsed\" after they arrested him, adding there would be an investigation.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T14:24:07+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-beat-41-year-old-man-death-occupied-west-bank"
-    },
-    {
-      "id": "ae1648044a8bc9de",
-      "title": "Tingkat inflasi tahunan Arab Saudi stabil pada 1.7% pada bulan November",
-      "description": "RIYADH - tingkat inflasi tahunan Arab Saudi tetap stabil pada 1,7 persen pada November 2026 untuk bulan kedua berturut-turut, menandai tingkat terendah sejak April. Tingkat naik menjadi 1,9 persen pada bulan September, setelah sisa tidak berubah pada 1,8 persen sepanjang periode May- Agustus, menurut laporan Otoritas Umum untuk Statistik (GASTAT). Otoritas tersebut terutama menghubungkan inflasi tahunan dengan kenaikan 3,4 persen dari biaya perumahan, air, listrik, gas, dan bahan bakar lainnya, bersama kenaikan 1,5 persen dalam harga makanan dan minuman dan kenaikan 2,3 persen biaya transportasi, koran Okaz melaporkan. Sewa perumahan yang sebenarnya naik 3,3 persen sedangkan harga asuransi dan jasa keuangan melonjak sebesar 4,3 persen, sebagian besar didorong oleh kenaikan 8.1 persen biaya layanan asuransi. Harga rekreasi, olahraga, dan kategori budaya naik sebesar 3,9 persen, didorong oleh peningkatan 7,3 persen dari biaya paket liburan. Harga layanan transportasi penumpang juga mencatat peningkatan yang signifikan dari 9 persen. Sebaliknya, harga furnitur, peralatan rumah tangga, dan perawatan rumah tangga rutin menurun sebesar 0,5 persen, sementara biaya perawatan pribadi, perlindungan sosial, dan barang-barang dan jasa-jasa lainnya yang disalahgunakan sebesar 0,6 persen. Perumahan, air, listrik, gas, dan kategori bahan bakar lainnya membuat kontribusi terbesar untuk inflasi tahunan, akuntansi sekitar 0.7 persen poin, atau sekitar 41persen dari tingkat keseluruhan. Makanan dan minuman dan kategori transportasi masing-masing berkontribusi 0,3 persen, sedangkan semua kategori yang tersisa secara kolektif dihitung untuk 0.4 persen poin. Pada satu bulan ke bulan, indeks Harga Konsumer (CPI) atau inflasi meningkat hingga 0,1 persen pada bulan November dibandingkan dengan Oktober. Peningkatan terutama didorong oleh kenaikan 1,1 persen dalam rekreasi, olahraga, dan harga budaya dan peningkatan layanan asuransi dan keuangan 0,8 persen. Perumahan, makanan dan minuman, tra",
-      "originalTitle": "Saudi Arabia’s annual inflation rate remains stable at 1.7% in November",
-      "originalDescription": "RIYADH — Saudi Arabia’s annual inflation rate remained stable at 1.7 percent in November 2026 for the second consecutive month, marking its lowest level since April. The rate rose to 1.9 percent in September, after remaining unchanged at 1.8 percent throughout the May-August period, according to the report of the General Authority for Statistics (GASTAT).The authority attributed the annual inflation rate primarily to a 3.4 percent increase in the costs of housing, water, electricity, gas, and other fuels, alongside a 1.5 percent rise in food and beverage prices and a 2.3 percent increase in transport costs, Okaz newspaper reported.Actual housing rents climbed by 3.3 percent while prices of insurance and financial services surged by 4.3 percent, largely driven by an 8.1 percent increase in insurance service costs.Prices in the recreation, sports, and culture category rose by 3.9 percent, propelled by a 7.3 percent increase in holiday package costs. Passenger transport service prices also recorded a significant increase of 9 percent.In contrast, prices of furniture, household appliances, and routine household maintenance declined by 0.5 percent, while costs of personal care, social protection, and other miscellaneous goods and services dropped by 0.6 percent.The housing, water, electricity, gas, and other fuels category made the largest contribution to annual inflation, accounting for approximately 0.7 percentage points, or around 41percent of the overall rate. The food and beverages and transport categories each contributed 0.3 percentage points, while all remaining categories collectively accounted for 0.4 percentage points.On a month-on-month basis, the Consumer Price Index (CPI) or inflation edged up by 0.1 percent in November compared to October. The increase was primarily driven by a 1.1 percent rise in recreation, sports, and culture prices and a 0.8 percent increase in insurance and financial services. Housing, food and beverages, transport, and health each re",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810051.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette",
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:23:23+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666983/saudi-arabia/saudi-arabias-annual-inflation-rate-remains-stable-at-17-in-november"
-    },
-    {
-      "id": "b6055df7ed5256df",
-      "title": "SAMA Terbitkan Izin untuk Perusahaan Tasheelat Al-Ijabiyah dalam Pembiayaan UMKM",
-      "description": "Bank Sentral Arab Saudi (SAMA) mengumumkan pemberian izin kepada Tasheelat Al-Ijabiyah untuk membiayai usaha kecil dan menengah, sehingga total perusahaan pembiayaan berizin menjadi 82.",
-      "originalTitle": "SAMA Terbitkan Izin untuk Perusahaan Tasheelat Al-Ijabiyah dalam Pembiayaan UMKM",
-      "originalDescription": "Bank Sentral Arab Saudi (SAMA) mengumumkan pemberian izin kepada Tasheelat Al-Ijabiyah untuk membiayai usaha kecil dan menengah, sehingga total perusahaan pembiayaan berizin menjadi 82.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797342239386-zLtvRoNI.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:17:24+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/at0sdmuej"
-    },
-    {
-      "id": "c051abc53787134d",
-      "title": "Nekatnya Abang Pecel Lele Bunuh Wanita Usai Cekcok Open BO",
-      "description": "Pedagang pecel lele, Usman membunuh wanita berinisial SR setelah cekcok usai berkencan. Jasad korban ditemukan di saluran air.",
-      "originalTitle": "Nekatnya Abang Pecel Lele Bunuh Wanita Usai Cekcok Open BO",
-      "originalDescription": "Pedagang pecel lele, Usman membunuh wanita berinisial SR setelah cekcok usai berkencan. Jasad korban ditemukan di saluran air.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/polres-jakbar-menangkap-pedagang-pecel-lele-yang-membunuh-wanita-kenalan-di-medsos-1797301536461_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T14:11:43+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8799833/nekatnya-abang-pecel-lele-bunuh-wanita-usai-cekcok-open-bo"
-    },
-    {
-      "id": "039c5f55fa1a7cb9",
-      "title": "Keras kepala Iran kecewa setelah reformis yang tersisih, Khatami, menyerukan perubahan",
-      "description": "Mantan Presiden Mohammad Khatami meyakini bahwa rakyat telah “kelelahan”, namun Republik Islam harus tetap berkuasa.",
-      "originalTitle": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-      "originalDescription": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2160764000-1797337740.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T14:07:09+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change"
-    },
-    {
-      "id": "bf864e735441345e",
-      "title": "Orang-orang palestinien mengeluarkan \"Minggu Loyalitas ke Gaza\" untuk membantu membuka restriksi bantuan Israel",
-      "description": "Orang Palestina meluncurkan 'Week of Loyaty to Gaza' dengan penawaran untuk mengangkat pembatasan bantuan Israel yang diturunkan oleh Hannah. Smith di Tue, 12 / 15 / 2026 - 11: 22 Effort datang setelah jurnalis Palestina meluncurkan '100 juta suara' kampanye mendorong solidaritas internasional untuk menekan otoritas Israel Palestina di Gaza menyebarkan pesan di media sosial tentang kampanye (Screengrab / Instagram L ke R: @ Aymanalhesi, @ hebas _ azzam, @ sh20am12) orang Palestina di Gaza telah meluncurkan kampanye memanggil pengguna media sosial ke seluruh dunia untuk menghabiskan seminggu posting tentang perang gensida Israel dan konsekuensi yang mengerikan bagi orang-orang yang hidup di kawasan tersebut. Kampanye \"Minggu Kesetiaan kepada Gaza\" dimulai pada Minggu malam, dengan puluhan pencipta konten Palestina dan jurnalis berbagi video dengan tagar. Mereka mendorong pengikut untuk seperti, berbagi dan berkomentar pada video-video, serta membuat sendiri, menggunakan tagar dan menulis \"biarkan kafilah ke Gaza\". \"Yang kita minta hanya satu minggu\", kata Mariam Abu Taha, seorang pencipta konten Palestina dan produser, dalam video mengekspresikan kelelahan nya. \"Sementara seluruh dunia hidup normal, kita berjuang untuk mengamankan kebutuhan yang paling dasar,\" tambahnya. Musim dingin darurat Pergerakan ini dimulai setelah jurnalis Palestina Wadea Abu Al- Saoud meluncurkan hashtag yang berbeda pada awal Desember disebut \"100 juta suara\". Tujuannya adalah untuk membuat orang-orang di seluruh dunia untuk mengangkat suara mereka untuk para enclave dikepung dan meningkatkan tekanan pada Israel untuk membiarkan penting pasokan bantuan musim dingin dengan mengomentari \"biarkan kafilah ke Gaza\". Tenda bukan lagi solusi yang memadai bagi masyarakat Gaza \", dia mengatakan kepada MEE dalam sebuah pesan.\" Sementara unit perumahan menawarkan alternatif yang jauh lebih baik dan lebih bermartabat \". Setelah berkumpul di belakang\" minggu loyalitas \", Palestina di Gaza mulai berbagi ",
-      "originalTitle": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions",
-      "originalDescription": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions Submitted by Hannah. Smith on Tue, 12/15/2026 - 11:22 Effort comes after Palestinian journalist launched ‘100 million voices’ campaign encouraging international solidarity to pressure Israeli authorities Palestinians in Gaza spread the message on social media about the campaign (Screengrab/Instagram L to R: @aymanalhesi, @hebas_azzam, @sh20am12) Off Palestinians in Gaza have launched a campaign calling on social media users across the world to spend a week posting about Israel’s genocidal war and its dire consequences for those who live in the besieged enclave. The \"Week of loyalty to Gaza\" campaign began on Sunday evening, with tens of Palestinian content creators and journalists sharing videos with the hashtag. They encouraged followers to like, re-share and comment on the videos, as well as make their own, using the hashtag and writing “let caravans into Gaza”. “All we’re asking is just one week,” said Mariam Abu Taha, a Palestinian content creator and producer, in a video expressing her exhaustion. “While the rest of the world is living a normal life, we’re struggling to secure the most basic necessities,” she added. Winter emergency The movement began after Palestinian journalist Wadeaa Abu al-Saoud launched a different hashtag in early December called “100 million voices”. His aim was to get people across the world to raise their voices for the besieged enclave and increase the pressure on Israel to let vital winter aid supplies in by commenting “let caravans into Gaza”.“ Tents are no longer an adequate solution for the people of Gaza,” he told MEE in a message. “Temporary housing units offer a much better and more dignified alternative.” After rallying behind the \"week of loyalty\", Palestinians in Gaza began sharing videos asking their followers to talk about the need for safe mobile homes, food, medical supplies, ambulances, education materials and reconstruction materials",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Week%20of%20loyalty%20to%20Gaza%20campaign.png.jpg?itok=jPClAEav",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T14:01:26+00:00",
-      "originalUrl": "https://www.middleeasteye.net/trending/palestinians-launch-week-loyalty-gaza-bid-pressure-israel-aid"
-    },
-    {
-      "id": "9a33ab81ce6625be",
-      "title": "Puncak G20 langsung: Pembicaraan Trump–Xi menjadi salah satu sorotan Hari ke-2",
-      "description": "Trump dan Xi akan bertemu untuk pembicaraan perdagangan dan makan malam pribadi pada hari Selasa, pertemuan keempat mereka tahun ini.",
-      "originalTitle": "G20 summit live: Trump–Xi talks among Day 2 highlights",
-      "originalDescription": "Trump and Xi will meet for ⁠⁠trade talks and a private dinner on Tuesday, their fourth meeting this year.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-15T024138Z_35069828_RC228PA9G5S2_RTRMADP_3_G20-SUMMIT-1797303615_d67168-1797303660.jpg?resize=1200%2C630&quality=80",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T13:57:49+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2"
     }
   ]
 }
