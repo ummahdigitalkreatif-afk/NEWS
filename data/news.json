@@ -1,22 +1,22 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T15:00:01.009583+00:00",
+  "lastUpdated": "2026-12-18T15:53:02.595044+00:00",
   "total": 500,
-  "newArticles": 257,
+  "newArticles": 243,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 6,
-      "filtered": 19,
+      "accepted": 5,
+      "filtered": 20,
       "filteredFootball": 2,
-      "translated": 23,
+      "translated": 25,
       "translationPartial": 0,
-      "translationFailed": 2,
+      "translationFailed": 0,
       "error": null
     },
     {
@@ -26,8 +26,8 @@
       "accepted": 2,
       "filtered": 19,
       "filteredFootball": 0,
-      "translated": 18,
-      "translationPartial": 0,
+      "translated": 17,
+      "translationPartial": 1,
       "translationFailed": 3,
       "error": null
     },
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 3,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -86,22 +86,22 @@
       "accepted": 14,
       "filtered": 6,
       "filteredFootball": 2,
-      "translated": 6,
+      "translated": 0,
       "translationPartial": 2,
-      "translationFailed": 12,
+      "translationFailed": 18,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 12,
-      "filtered": 88,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 19,
-      "filtered": 31,
+      "accepted": 18,
+      "filtered": 32,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 28,
       "filtered": 22,
-      "filteredFootball": 10,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -146,9 +146,9 @@
       "accepted": 48,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 47,
+      "translated": 46,
       "translationPartial": 0,
-      "translationFailed": 3,
+      "translationFailed": 4,
       "error": null
     },
     {
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 11,
-      "filtered": 39,
-      "filteredFootball": 4,
+      "accepted": 10,
+      "filtered": 40,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 161,
+    "translatedArticles": 160,
     "partialArticles": 2,
-    "failedArticles": 11,
-    "cacheEntries": 10114
+    "failedArticles": 15,
+    "cacheEntries": 10126
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "3881781bb4f01f33",
+      "title": "JK tekankan guru Athirah kedepankan mutu akademik",
+      "description": "Tokoh nasional sekaligus pendiri Sekolah Islam Athirah Jusuf Kalla (JK) menekankan guru-guru di sekolah itu ...",
+      "originalTitle": "JK tekankan guru Athirah kedepankan mutu akademik",
+      "originalDescription": "Tokoh nasional sekaligus pendiri Sekolah Islam Athirah Jusuf Kalla (JK) menekankan guru-guru di sekolah itu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/731658.jpg",
+      "category": "Pendidikan Islam",
+      "tags": [
+        "Pendidikan Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T15:39:20+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928251/jk-tekankan-guru-athirah-kedepankan-mutu-akademik"
+    },
+    {
+      "id": "14db2fb9d4579e73",
+      "title": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
+      "description": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning Submitted by Tom Blackburn on Wed, 12/16/2026 - 17:24 The new Israeli prime minister's tenure has already been marred by the slaughter of dozens more Palestinians in Gaza, while the occupations of Lebanon and Syria grind on Israelis watch a live broadcast of Gadi Eisenkot taking an oath to become the country’s new prime minister on 10 December 2026 (Maya Levin/AFP) Off Former Israeli Prime Minister Benjamin Netanyahu is out of office, and the relief in liberal Zionist and western elite political circles is palpable. The accession of his successor, Gadi Eisenkot , has been hailed as a fresh start; an opportunity to revive Israel’s tattered reputation on the international stage, and to breathe fresh life into the long-moribund two-state solution. But the enthusiasm feels forced and feigned. There is much less focus on what the new Eisenkot government actually intends to do - and how much it will differ from Netanyahu in practice - than there is on grasping at anything that might make Israel look vaguely respectable again, after the West spent the last three years facilitating its genocide of Palestinians in Gaza . A recent article for the Guardian by columnist Jonathan Freedland on the change of government in Israel exemplifies this wishful thinking and straw-clutching. But even Freedland, who remains as determined as ever to salvage something from the wreckage of liberal Zionism, is forced to fall back on Eisenkot’s supposedly unifying qualities and his “change in tone”, as well as his Mizrahi background - a distinction without a difference to Israel’s victims. Freedland concedes that Eisenkot is “no peacenik” - a masterpiece of understatement, given his bloodstained military career. In particular, Eisenkot was one of the architects of the Dahieh doctrine , developed during Israel’s 2006 war on Lebanon : the deliberate use of disproportionate force, including the destruction of entire villages, to punish",
+      "originalTitle": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
+      "originalDescription": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning Submitted by Tom Blackburn on Wed, 12/16/2026 - 17:24 The new Israeli prime minister's tenure has already been marred by the slaughter of dozens more Palestinians in Gaza, while the occupations of Lebanon and Syria grind on Israelis watch a live broadcast of Gadi Eisenkot taking an oath to become the country’s new prime minister on 10 December 2026 (Maya Levin/AFP) Off Former Israeli Prime Minister Benjamin Netanyahu is out of office, and the relief in liberal Zionist and western elite political circles is palpable. The accession of his successor, Gadi Eisenkot , has been hailed as a fresh start; an opportunity to revive Israel’s tattered reputation on the international stage, and to breathe fresh life into the long-moribund two-state solution. But the enthusiasm feels forced and feigned. There is much less focus on what the new Eisenkot government actually intends to do - and how much it will differ from Netanyahu in practice - than there is on grasping at anything that might make Israel look vaguely respectable again, after the West spent the last three years facilitating its genocide of Palestinians in Gaza . A recent article for the Guardian by columnist Jonathan Freedland on the change of government in Israel exemplifies this wishful thinking and straw-clutching. But even Freedland, who remains as determined as ever to salvage something from the wreckage of liberal Zionism, is forced to fall back on Eisenkot’s supposedly unifying qualities and his “change in tone”, as well as his Mizrahi background - a distinction without a difference to Israel’s victims. Freedland concedes that Eisenkot is “no peacenik” - a masterpiece of understatement, given his bloodstained military career. In particular, Eisenkot was one of the architects of the Dahieh doctrine , developed during Israel’s 2006 war on Lebanon : the deliberate use of disproportionate force, including the destruction of entire villages, to punish",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/israel-eisenkot-oath-jerusalem-december-2026-maya-levin-afp.jpg.jpg?itok=CDR0xJeU",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T15:14:22+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/eisenkot-israels-quick-rebrand-avoid-deeper-reckoning"
+    },
+    {
+      "id": "7349ca94ea2301e6",
+      "title": "Houthis claim string of strikes on Saudi Arabia and Yemen",
+      "description": "Houthis claim string of strikes on Saudi Arabia and Yemen The Houthis have claimed five attacks on sites in Saudi Arabia and Yemen. The group's military spokesman, Yahya Saree, said in a statement that the attacks targeted Riyadh's \"oil refinery, distillation towers, and the ninth power station in the capital\". He added that a power station and oil refinery were struck in Jizan, causing \"fires and significant damage\", as well as the Hawiyah gas plant in the kingdom's eastern province. In Yemen, he said that military gatherings were targeted in the country's Taiz and eastern Al-Jawf governorates, resulting in \"dozens of deaths and injuries, including leaders\". In addition, he said that 14 \"interception and counter-attack operations\" were carried out against Saudi warplanes and reconnaissance aircraft in the last 48 hours, which \"forced them to leave\".",
+      "originalTitle": "Houthis claim string of strikes on Saudi Arabia and Yemen",
+      "originalDescription": "Houthis claim string of strikes on Saudi Arabia and Yemen The Houthis have claimed five attacks on sites in Saudi Arabia and Yemen. The group's military spokesman, Yahya Saree, said in a statement that the attacks targeted Riyadh's \"oil refinery, distillation towers, and the ninth power station in the capital\". He added that a power station and oil refinery were struck in Jizan, causing \"fires and significant damage\", as well as the Hawiyah gas plant in the kingdom's eastern province. In Yemen, he said that military gatherings were targeted in the country's Taiz and eastern Al-Jawf governorates, resulting in \"dozens of deaths and injuries, including leaders\". In addition, he said that 14 \"interception and counter-attack operations\" were carried out against Saudi warplanes and reconnaissance aircraft in the last 48 hours, which \"forced them to leave\".",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T15:14:02+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-string-strikes-saudi-arabia-and-yemen"
+    },
+    {
+      "id": "c7d58c8a5b90f636",
+      "title": "ID FOOD-SGN memperkuat pasokan gula hadapi Nataru dan Idul Fitri",
+      "description": "Holding BUMN Pangan ID FOOD bersama PT Sinergi Gula Nusantara (SGN) mempercepat penyaluran cadangan pangan pemerintah ...",
+      "originalTitle": "ID FOOD-SGN memperkuat pasokan gula hadapi Nataru dan Idul Fitri",
+      "originalDescription": "Holding BUMN Pangan ID FOOD bersama PT Sinergi Gula Nusantara (SGN) mempercepat penyaluran cadangan pangan pemerintah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/IMG_4979.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T15:06:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928188/id-food-sgn-memperkuat-pasokan-gula-hadapi-nataru-dan-idul-fitri"
+    },
+    {
+      "id": "bb47c371d49369f4",
+      "title": "Palestinian killed in Israeli attack on Gaza City",
+      "description": "Palestinian killed in Israeli attack on Gaza City At least one person has been killed others wounded in an Israeli drone strike targeting Gaza City's Shujaya neighbourhood, Al Jazeera is reporting citing medical sources.",
+      "originalTitle": "Palestinian killed in Israeli attack on Gaza City",
+      "originalDescription": "Palestinian killed in Israeli attack on Gaza City At least one person has been killed others wounded in an Israeli drone strike targeting Gaza City's Shujaya neighbourhood, Al Jazeera is reporting citing medical sources.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T15:04:37+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-israeli-attack-gaza-city"
+    },
+    {
+      "id": "73bc9c5a6296ad70",
+      "title": "Diriyah Hajar Al Khaleej dengan Lima Gol di Roshn Saudi League",
+      "description": "Diriyah menghajar Al Khaleej dengan lima gol di Stadion Pangeran Mohammed bin Fahd pada pekan 16 Roshn Saudi League. Darwin Nunez mencetak tiga gol dan satu assist setelah bek tuan rumah diusir.",
+      "originalTitle": "Diriyah Hajar Al Khaleej dengan Lima Gol di Roshn Saudi League",
+      "originalDescription": "Diriyah menghajar Al Khaleej dengan lima gol di Stadion Pangeran Mohammed bin Fahd pada pekan 16 Roshn Saudi League. Darwin Nunez mencetak tiga gol dan satu assist setelah bek tuan rumah diusir.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603112-post-match-logo-2-1797606196105-gxggjfJr.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T15:04:35+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/1intvijke"
+    },
     {
       "id": "6432a2d5fe1b5bad",
       "title": "Polda Metro Periksa Sopir dan Isri Bos Showroom Tewas di Rumah Enji",
@@ -411,6 +561,32 @@
       "region": "",
       "publishedAt": "2026-12-18T14:32:39+00:00",
       "originalUrl": "https://ramadhan.antaranews.com/foto/5928125/begini-suasana-arus-mudik-natal-di-pelabuhan-manado"
+    },
+    {
+      "id": "e7552f01b83fce0b",
+      "title": "R4 foreign ministers pledge stronger coordination to bolster regional security",
+      "description": "BERLIN — Foreign ministers of the R4 countries reaffirmed the importance of sustained dialogue and coordination in addressing common challenges and promoting regional and global peace, security and stability. Foreign ministers of Saudi Arabia, Pakistan, Turkiye and Egypt held their meeting in Berlin on Friday to exchange notes on the recent developments in the region and discuss ongoing challenges. The ministers included Prince Faisal bin Farhan (Saudi Arabia), Ishaq Dar (Pakistan), Hakan Fidan (Turkiye), and Badr Abdelatty (Egypt). The ministers exchanged views on ways to further strengthen cooperation among R4 members. They underscored their shared commitment to maintaining close coordination. The ministers held comprehensive consultations on the developments regarding Palestine, Iran, the Gulf, Yemen, and Lebanon, as well as those concerning the Straits of Hormuz and Bab-el-Mandeb. They also exchanged views on the broader regional security landscape and reaffirmed the importance of sustained dialogue and coordination in addressing common challenges and promoting regional and global peace, security and stability.The ministers underlined the importance of fostering a common vision and an inclusive regional dialogue based on regional ownership and the interconnected nature of security, stability and prosperity while fully respecting the sovereignty and territorial integrity of all countries in the region. In this regard, the ministers endorsed the relevant approaches and documents serving these objectives.",
+      "originalTitle": "R4 foreign ministers pledge stronger coordination to bolster regional security",
+      "originalDescription": "BERLIN — Foreign ministers of the R4 countries reaffirmed the importance of sustained dialogue and coordination in addressing common challenges and promoting regional and global peace, security and stability. Foreign ministers of Saudi Arabia, Pakistan, Turkiye and Egypt held their meeting in Berlin on Friday to exchange notes on the recent developments in the region and discuss ongoing challenges. The ministers included Prince Faisal bin Farhan (Saudi Arabia), Ishaq Dar (Pakistan), Hakan Fidan (Turkiye), and Badr Abdelatty (Egypt). The ministers exchanged views on ways to further strengthen cooperation among R4 members. They underscored their shared commitment to maintaining close coordination. The ministers held comprehensive consultations on the developments regarding Palestine, Iran, the Gulf, Yemen, and Lebanon, as well as those concerning the Straits of Hormuz and Bab-el-Mandeb. They also exchanged views on the broader regional security landscape and reaffirmed the importance of sustained dialogue and coordination in addressing common challenges and promoting regional and global peace, security and stability.The ministers underlined the importance of fostering a common vision and an inclusive regional dialogue based on regional ownership and the interconnected nature of security, stability and prosperity while fully respecting the sovereignty and territorial integrity of all countries in the region. In this regard, the ministers endorsed the relevant approaches and documents serving these objectives.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811591.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Palestina"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T14:30:54+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667067/saudi-arabia/r4-foreign-ministers-pledge-stronger-coordination-to-bolster-regional-security"
     },
     {
       "id": "2da6daf6a9bad4a3",
@@ -12623,182 +12799,6 @@
       "region": "",
       "publishedAt": "2026-12-16T09:47:19+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5924036/bi-finalisasi-kerja-sama-qris-dengan-arab-saudi-untuk-haji-dan-umrah"
-    },
-    {
-      "id": "021684e5ebf56b86",
-      "title": "KY siap awasi sidang pembunuhan Silva, pastikan hak korban terpenuhi",
-      "description": "Komisi Yudisial (KY) menyatakan kesiapannya untuk mengawasi proses persidangan kasus dugaan pembunuhan siswi SMA di ...",
-      "originalTitle": "KY siap awasi sidang pembunuhan Silva, pastikan hak korban terpenuhi",
-      "originalDescription": "Komisi Yudisial (KY) menyatakan kesiapannya untuk mengawasi proses persidangan kasus dugaan pembunuhan siswi SMA di ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/1000047907.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:40:38+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924006/ky-siap-awasi-sidang-pembunuhan-silva-pastikan-hak-korban-terpenuhi"
-    },
-    {
-      "id": "36a07ffe559fe96f",
-      "title": "Ketua KY Dukung Sidang Kasus Pembunuhan Silva Digelar Terbuka",
-      "description": "Ketua KY Abdul Chair Ramadhan mendukung sidang empat anak berhadapan dengan hukum (ABH) dalam kasus pembunuhan siswi SMA di Malang, Silva, digelar terbuka.",
-      "originalTitle": "Ketua KY Dukung Sidang Kasus Pembunuhan Silva Digelar Terbuka",
-      "originalDescription": "Ketua KY Abdul Chair Ramadhan mendukung sidang empat anak berhadapan dengan hukum (ABH) dalam kasus pembunuhan siswi SMA di Malang, Silva, digelar terbuka.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/ketua-ky-abdul-chair-syahiddetikcom-1797413562710_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:32:57+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800981/ketua-ky-dukung-sidang-kasus-pembunuhan-silva-digelar-terbuka"
-    },
-    {
-      "id": "e90af1e5716abea4",
-      "title": "Perbuatan Ini adalah Bentuk Menyakiti Orang Lain, Namun Kita Sering Remehkan atau tak Menyadarinya",
-      "description": "JAKARTA— Seorang Muslim diperintahkan untuk senantiasa berbuat ihsan (kebaikan). Ihsan merupakan tingkatan tertinggi dalam penghambaan kepada Allah SWT, baik dalam hubungan seorang hamba dengan Tuhannya maupun dalam hubungan dengan...",
-      "originalTitle": "Perbuatan Ini adalah Bentuk Menyakiti Orang Lain, Namun Kita Sering Remehkan atau tak Menyadarinya",
-      "originalDescription": "JAKARTA— Seorang Muslim diperintahkan untuk senantiasa berbuat ihsan (kebaikan). Ihsan merupakan tingkatan tertinggi dalam penghambaan kepada Allah SWT, baik dalam hubungan seorang hamba dengan Tuhannya maupun dalam hubungan dengan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/anak-yang-pada-nongkrong-malam-ilustrasi-_140612120338-633.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:32:09+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq4t5l320/perbuatan-ini-adalah-bentuk-menyakiti-orang-lain-namun-kita-sering-remehkan-atau-tak-menyadarinya"
-    },
-    {
-      "id": "a5aaf244f228741c",
-      "title": "Diamanahi Jadi Ketua RMI PBNU, Prof Mas’ud Said Ingin Perluas Beasiswa Santri",
-      "description": "Prof Mas’ud Said ingin memperluas beasiswa luar negeri bagi santri. RMI PBNU juga menyiapkan pembenahan tata kelola serta perlindungan pesantren.",
-      "originalTitle": "Diamanahi Jadi Ketua RMI PBNU, Prof Mas’ud Said Ingin Perluas Beasiswa Santri",
-      "originalDescription": "Prof Mas’ud Said ingin memperluas beasiswa luar negeri bagi santri. RMI PBNU juga menyiapkan pembenahan tata kelola serta perlindungan pesantren.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/masud-said-rminu-witno_1797412908.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:30:09+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/diamanahi-jadi-ketua-rmi-pbnu-prof-mas-ud-said-ingin-perluas-beasiswa-santri-0g4Mg"
-    },
-    {
-      "id": "5f5a04baea7ddea4",
-      "title": "الفلسطينيين يقلقون على أقاربهم المفقودين خلف \"خط الأصفر\" غزة الإسرائيلي",
-      "description": "Israel mengendalikan 'Yellow Line' yang terus berkembang di mana ratusan warga Palestina hilang.",
-      "originalTitle": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-      "originalDescription": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A4316-copy-1797406138.jpg?resize=1920%2C1440",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T09:26:09+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line"
-    },
-    {
-      "id": "40968fa77858899d",
-      "title": "Forum Kerja Relawan di Masjidil Haram Tingkatkan Kualitas Layanan bagi Jamaah Perempuan",
-      "description": "Kepresidenan Urusan Agama Masjidil Haram menggelar forum untuk memperkuat budaya kerja relawan dan meningkatkan kualitas praktik relawan bagi jamaah perempuan.",
-      "originalTitle": "Forum Kerja Relawan di Masjidil Haram Tingkatkan Kualitas Layanan bagi Jamaah Perempuan",
-      "originalDescription": "Kepresidenan Urusan Agama Masjidil Haram menggelar forum untuk memperkuat budaya kerja relawan dan meningkatkan kualitas praktik relawan bagi jamaah perempuan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797412464674-6O62_LId.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:24:20+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/1huwg57gv"
-    },
-    {
-      "id": "bcf506f7c0b0e390",
-      "title": "Rata-rata Waktu Umrah di Masjidil Haram 127 Menit, Tawaf 53 Menit pada Jumadil Akhir",
-      "description": "Otoritas Masjidil Haram dan Masjid Nabawi mengungkapkan rata-rata waktu perjalanan umrah di Masjidil Haram selama Jumadil Akhir 1448 H mencapai 127 menit.",
-      "originalTitle": "Rata-rata Waktu Umrah di Masjidil Haram 127 Menit, Tawaf 53 Menit pada Jumadil Akhir",
-      "originalDescription": "Otoritas Masjidil Haram dan Masjid Nabawi mengungkapkan rata-rata waktu perjalanan umrah di Masjidil Haram selama Jumadil Akhir 1448 H mencapai 127 menit.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797403090059-HZYx1l89.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T09:16:50+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/2fm0hoy30"
     }
   ]
 }
