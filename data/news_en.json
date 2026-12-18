@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T16:53:34.403839+00:00",
+  "lastUpdated": "2026-12-18T17:49:15.657452+00:00",
   "total": 500,
-  "newArticles": 258,
+  "newArticles": 246,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -26,8 +26,8 @@
       "accepted": 2,
       "filtered": 19,
       "filteredFootball": 0,
-      "translated": 20,
-      "translationPartial": 1,
+      "translated": 21,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 17,
+      "filtered": 3,
       "filteredFootball": 2,
-      "translated": 0,
-      "translationPartial": 2,
-      "translationFailed": 18,
+      "translated": 3,
+      "translationPartial": 3,
+      "translationFailed": 14,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 11,
-      "filtered": 89,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 28,
-      "filtered": 22,
-      "filteredFootball": 7,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -146,9 +146,9 @@
       "accepted": 48,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 45,
+      "translated": 44,
       "translationPartial": 0,
-      "translationFailed": 5,
+      "translationFailed": 6,
       "error": null
     },
     {
@@ -252,16 +252,116 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 161,
+    "translatedArticles": 156,
     "partialArticles": 10,
-    "failedArticles": 150,
-    "cacheEntries": 10142
+    "failedArticles": 152,
+    "cacheEntries": 10154
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f0a9a92fdda7e808",
+      "title": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
+      "description": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon The UN Security Council on Friday voted to adopt a resolution drafted by France on the withdrawal of the United Nations Interim Force in Lebanon (Unifil) peacekeepers as the force's mandate ends on 31 December. The resolution allows the peacekeepers to keep assisting the Lebanese army with demining, engineering and maritime support. They would also be authorised to continue monitoring ceasefire violations and escorting humanitarian convoys in south Lebanon. The resolution postpones a decision on replacement of the force until the end of March 2027.",
+      "originalTitle": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
+      "originalDescription": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon The UN Security Council on Friday voted to adopt a resolution drafted by France on the withdrawal of the United Nations Interim Force in Lebanon (Unifil) peacekeepers as the force's mandate ends on 31 December. The resolution allows the peacekeepers to keep assisting the Lebanese army with demining, engineering and maritime support. They would also be authorised to continue monitoring ceasefire violations and escorting humanitarian convoys in south Lebanon. The resolution postpones a decision on replacement of the force until the end of March 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T17:32:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers"
+    },
+    {
+      "id": "9626e8ac15280cbd",
+      "title": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr",
+      "description": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr All Iraqi armed groups must come under the supervision of the government-sanctioned Hashd al-Shaabi \"from now on\", Prime Minister Ali al-Zaidi announced Friday, shortly after state forces reportedly assumed control of one of the largest faction's main strongholds. On Tuesday, Zaidi had ordered Kataeb Hezbollah to dismantle its brigades and reassign its fighters to other units within the Hashd, a paramilitary umbrella group also known as the Popular Mobilisation Forces (PMF) that has been integrated into the Iraqi government forces. The group was also ordered to relinquish its stronghold in Jurf al-Sakhr and turn over its weapons, or its members would be treated as \"outlaws\". A statement from Zaidi's office said that he told a security meeting on Friday \"that there would be no place for factions from now on and that everyone would come under the umbrella\" of the Hashd. He also thanked the dissolved Kataeb Hezbollah brigades for their role in the fight against the Islamic State (IS) group and pledged \"to safeguard the rights of fighters\". Zaidi was the first prime minister to visit Jurf al-Sakhr in central Iraq since it was retaken from IS in 2014 and Kataeb Hezbollah subsequently established itself there. Iraqi Prime Minister Ali al-Zaidi waves to the crowd during his visit to Jurf al-Sakhr, south of Baghdad, 18 December 2026 (AFP)",
+      "originalTitle": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr",
+      "originalDescription": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr All Iraqi armed groups must come under the supervision of the government-sanctioned Hashd al-Shaabi \"from now on\", Prime Minister Ali al-Zaidi announced Friday, shortly after state forces reportedly assumed control of one of the largest faction's main strongholds. On Tuesday, Zaidi had ordered Kataeb Hezbollah to dismantle its brigades and reassign its fighters to other units within the Hashd, a paramilitary umbrella group also known as the Popular Mobilisation Forces (PMF) that has been integrated into the Iraqi government forces. The group was also ordered to relinquish its stronghold in Jurf al-Sakhr and turn over its weapons, or its members would be treated as \"outlaws\". A statement from Zaidi's office said that he told a security meeting on Friday \"that there would be no place for factions from now on and that everyone would come under the umbrella\" of the Hashd. He also thanked the dissolved Kataeb Hezbollah brigades for their role in the fight against the Islamic State (IS) group and pledged \"to safeguard the rights of fighters\". Zaidi was the first prime minister to visit Jurf al-Sakhr in central Iraq since it was retaken from IS in 2014 and Kataeb Hezbollah subsequently established itself there. Iraqi Prime Minister Ali al-Zaidi waves to the crowd during his visit to Jurf al-Sakhr, south of Baghdad, 18 December 2026 (AFP)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/ali-al-zaidi-iraq.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T17:07:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-prime-minister-says-no-place-factions-state-forces-take-jurf-al"
+    },
+    {
+      "id": "297b55418dd3c69d",
+      "title": "Al Taawoun kejutkan Al Faisaly lewat dua gol Al Bahraoui di Roshn Saudi League",
+      "description": "Al Bahraoui mencuri perhatian lewat dua gol penentu kemenangan berharga Al Taawoun atas Al Faisaly di Buraidah, membawa tim meraih 12 poin meski bermain dengan sepuluh pemain sejak menit 52.",
+      "originalTitle": "Al Taawoun kejutkan Al Faisaly lewat dua gol Al Bahraoui di Roshn Saudi League",
+      "originalDescription": "Al Bahraoui mencuri perhatian lewat dua gol penentu kemenangan berharga Al Taawoun atas Al Faisaly di Buraidah, membawa tim meraih 12 poin meski bermain dengan sepuluh pemain sejak menit 52.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603115-post-match-logo-2-1797612775563-5M-km78F.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T16:55:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/lljo5nlkx"
+    },
+    {
+      "id": "ae622439bedcfa7d",
+      "title": "Orban Pimpin Amed Menghadapi Göztepe pada Pekan 16 Liga Turki",
+      "description": "Kedua tim mengumumkan susunan pemain resmi menjelang laga Jumat di Stadion Amed. Tuan rumah peringkat keempat mengandalkan Orban, sementara Göztepe di posisi kesepuluh memakai formasi 3-4-1-2.",
+      "originalTitle": "Orban Pimpin Amed Menghadapi Göztepe pada Pekan 16 Liga Turki",
+      "originalDescription": "Kedua tim mengumumkan susunan pemain resmi menjelang laga Jumat di Stadion Amed. Tuan rumah peringkat keempat mengandalkan Orban, sementara Göztepe di posisi kesepuluh memakai formasi 3-4-1-2.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1584502-lineup-logo-2-1797612102022-TxCPkwM4.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T16:52:17+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/s8191w91a"
+    },
     {
       "id": "2f9432f050096cdc",
       "title": "RI-AS sepakati tarif 18 persen, turun dari ancaman awal 32 persen",
@@ -361,6 +461,31 @@
       "region": "",
       "publishedAt": "2026-12-18T16:40:44+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-two-children-gaza-infant-dies-cold"
+    },
+    {
+      "id": "e869e75710fa8087",
+      "title": "Uzbekistan signs Participation Contract for Expo 2030 Riyadh",
+      "description": "TASHKENT — Uzbekistan has signed its Participation Contract for Expo 2030 Riyadh as part of its preparations for the upcoming global event, marking the start of planning for its pavilion, programs, and visitor experiences in the expo's Humanity precinct.The contract was signed by Chief Executive Officer of Expo 2030 Riyadh Talal Al-Marri and Chairperson of the Uzbekistan Art and Culture Development Foundation Gayane Umerova in a ceremony held in the Uzbek capital, Tashkent.The signing builds on Uzbekistan's successful participation in World Expos over nearly three decades, which has provided the country with a global platform to showcase its rich cultural heritage and share its achievements and experiences with the world. For centuries, Uzbekistan has been known for its role in fostering connections between peoples and cultures, with its historic cities, such as Samarkand and Bukhara, serving as prominent stops along the Silk Route and centers for the exchange of knowledge, ideas, and experiences. This heritage closely aligns with the themes of Expo 2030 Riyadh, highlighting the role of people in driving progress and prosperity, the role ofcultural exchange in enriching perspectives and strengthening collective capacities to explore future opportunities, and the importance of cooperation and the exchange of knowledge and innovations in addressing shared challenges.Most recently, at Expo 2025 Osaka, Uzbekistan's pavilion, \"Garden of Knowledge – A Laboratory for a Future Society,\" drew inspiration from the tradition of Uzbek gardens as places for gathering and exchanging ideas, offering an experience that explored education, innovation, and sustainability. The pavilion received the Gold Award for Theme Development from the Bureau International des Expositions (BIE).At Expo 2030 Riyadh, Uzbekistan will continue this legacy through its pavilion in the Humanity precinct, one of five thematic precincts reflecting the expo's subthemes. The precinct will explore ways to emp",
+      "originalTitle": "Uzbekistan signs Participation Contract for Expo 2030 Riyadh",
+      "originalDescription": "TASHKENT — Uzbekistan has signed its Participation Contract for Expo 2030 Riyadh as part of its preparations for the upcoming global event, marking the start of planning for its pavilion, programs, and visitor experiences in the expo's Humanity precinct.The contract was signed by Chief Executive Officer of Expo 2030 Riyadh Talal Al-Marri and Chairperson of the Uzbekistan Art and Culture Development Foundation Gayane Umerova in a ceremony held in the Uzbek capital, Tashkent.The signing builds on Uzbekistan's successful participation in World Expos over nearly three decades, which has provided the country with a global platform to showcase its rich cultural heritage and share its achievements and experiences with the world. For centuries, Uzbekistan has been known for its role in fostering connections between peoples and cultures, with its historic cities, such as Samarkand and Bukhara, serving as prominent stops along the Silk Route and centers for the exchange of knowledge, ideas, and experiences. This heritage closely aligns with the themes of Expo 2030 Riyadh, highlighting the role of people in driving progress and prosperity, the role ofcultural exchange in enriching perspectives and strengthening collective capacities to explore future opportunities, and the importance of cooperation and the exchange of knowledge and innovations in addressing shared challenges.Most recently, at Expo 2025 Osaka, Uzbekistan's pavilion, \"Garden of Knowledge – A Laboratory for a Future Society,\" drew inspiration from the tradition of Uzbek gardens as places for gathering and exchanging ideas, offering an experience that explored education, innovation, and sustainability. The pavilion received the Gold Award for Theme Development from the Bureau International des Expositions (BIE).At Expo 2030 Riyadh, Uzbekistan will continue this legacy through its pavilion in the Humanity precinct, one of five thematic precincts reflecting the expo's subthemes. The precinct will explore ways to emp",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811638.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T16:35:22+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667071/saudi-arabia/uzbekistan-signs-participation-contract-for-expo-2030-riyadh"
     },
     {
       "id": "7487d90e07f7d2e9",
@@ -12671,131 +12796,6 @@
       "region": "",
       "publishedAt": "2026-12-16T11:22:14+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i5kcrcr25"
-    },
-    {
-      "id": "656c7ca4c2eee3be",
-      "title": "The NTB police are calling the Central Ministry.",
-      "description": "West Nusa County Police called the Ministry of Haji Ri to complete the investigation of the alleged case...",
-      "originalTitle": "Polda NTB panggil Kemenhaj pusat usut dugaan penipuan umrah",
-      "originalDescription": "Kepolisian Daerah Nusa Tenggara Barat memanggil pihak Kementerian Haji RI untuk melengkapi penyidikan kasus dugaan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/dirreskrimum-polda-ntb-kombes-arisandi.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:01:20+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924177/polda-ntb-panggil-kemenhaj-pusat-usut-dugaan-penipuan-umrah"
-    },
-    {
-      "id": "582eb919e3fcd3ad",
-      "title": "EU Ambassador: Saudi Arabia's Security Linked to Global Trade Stability",
-      "description": "The European Union Ambassador to Saudi Arabia emphasizes that Saudi security is closely linked to global trade routes and international stability.",
-      "originalTitle": "Dubes Uni Eropa: Keamanan Arab Saudi Terkait Stabilitas Perdagangan Dunia",
-      "originalDescription": "Duta Besar Uni Eropa untuk Arab Saudi menegaskan keamanan Saudi berkaitan erat dengan jalur perdagangan global dan stabilitas internasional.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797412470786-n9dqh1Cr.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:00:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/endkhhwuv"
-    },
-    {
-      "id": "8999a619678c9843",
-      "title": "The death toll of the Indian coal mine explosion increased by 18 people",
-      "description": "The death toll from the coal mine explosion in Asansol, West Bengal, India, has increased to 18 people,",
-      "originalTitle": "Korban tewas ledakan tambang batu bara India bertambah jadi 18 orang",
-      "originalDescription": "Jumlah korban tewas akibat ledakan tambang batu bara di Asansol, Benggala Barat, India, bertambah menjadi 18 orang, ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2025/01/08/CjkinzN007058_20250108_CBMFN0A001.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:00:06+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924174/korban-tewas-ledakan-tambang-batu-bara-india-bertambah-jadi-18-orang"
-    },
-    {
-      "id": "bc10020d2902dfe4",
-      "title": "Indonesia expresses condolences over the devastating explosion tragedy in Serbia.",
-      "description": "The Indonesian government expresses deep condolences for the loss of lives and injuries in the incident ...",
-      "originalTitle": "Indonesia sampaikan duka cita atas tragedi ledakan dahsyat di Serbia",
-      "originalDescription": "Pemerintah Indonesia menyampaikan belasungkawa yang mendalam atas jatuhnya korban jiwa dan luka-luka dalam insiden ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/kemlu-sampaikan-perkembangan-kondisi-wni-di-serbia-2931395.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:49:28+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924156/indonesia-sampaikan-duka-cita-atas-tragedi-ledakan-dahsyat-di-serbia"
-    },
-    {
-      "id": "c24db2ba7ce809d0",
-      "title": "The Second Edition of the 'Nabdh Al-Hijarah' Contest for the Revitalization of Historic Sites in Bilad Al-Khuriji in Madinah is Launched",
-      "description": "The Madinah Development Authority (OMAD) launches the second edition of the 'Nabdh Al-Hijarah' competition to revive the historically significant site of Bilad Al-Khuriji, in collaboration with two universities.",
-      "originalTitle": "Edisi Kedua Lomba 'Nabdh Al-Hijarah' untuk Revitalisasi Situs Bersejarah Bilad Al-Khuriji di Madinah Diluncurkan",
-      "originalDescription": "Otoritas Pengembangan Wilayah Madinah meluncurkan edisi kedua lomba 'Nabdh Al-Hijarah' untuk menghidupkan situs bersejarah Bilad Al-Khuriji, bekerja sama dengan dua universitas.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797417222366-bAwThNjc.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:46:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/c96xdubvd"
     }
   ]
 }

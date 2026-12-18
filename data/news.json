@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T16:53:34.403839+00:00",
+  "lastUpdated": "2026-12-18T17:49:15.657452+00:00",
   "total": 500,
-  "newArticles": 258,
+  "newArticles": 246,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 7,
-      "filtered": 18,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
@@ -26,8 +26,8 @@
       "accepted": 2,
       "filtered": 19,
       "filteredFootball": 0,
-      "translated": 20,
-      "translationPartial": 1,
+      "translated": 21,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
+      "accepted": 5,
+      "filtered": 45,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 15,
-      "filtered": 5,
+      "accepted": 17,
+      "filtered": 3,
       "filteredFootball": 2,
-      "translated": 0,
-      "translationPartial": 2,
-      "translationFailed": 18,
+      "translated": 3,
+      "translationPartial": 3,
+      "translationFailed": 14,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 11,
-      "filtered": 89,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 28,
-      "filtered": 22,
-      "filteredFootball": 7,
+      "accepted": 27,
+      "filtered": 23,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -146,9 +146,9 @@
       "accepted": 48,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 45,
+      "translated": 44,
       "translationPartial": 0,
-      "translationFailed": 5,
+      "translationFailed": 6,
       "error": null
     },
     {
@@ -252,16 +252,116 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 159,
-    "partialArticles": 2,
-    "failedArticles": 18,
-    "cacheEntries": 10142
+    "translatedArticles": 162,
+    "partialArticles": 3,
+    "failedArticles": 17,
+    "cacheEntries": 10154
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f0a9a92fdda7e808",
+      "title": "Dewan Keamanan PBB mengadopsi resolusi tentang penarikan bertahap pasukan perdamaian dari Lebanon.",
+      "description": "Majelis Keamanan PBB Mengadopsi Resolusi tentang Penarikan Perlahan‑lahan Pasukan Penjaga Perdamaian dari Lebanon  \nMajelis Keamanan PBB pada hari Jumat memungut suara untuk mengadopsi sebuah resolusi yang disusun oleh Prancis mengenai penarikan pasukan penjaga perdamaian United Nations Interim Force in Lebanon (Unifil) karena mandat pasukan tersebut berakhir pada 31 Desember.  \nResolusi tersebut memungkinkan pasukan penjaga perdamaian untuk terus membantu Lebanese army dengan penonaktifan ranjau, rekayasa, dan dukungan maritim.  \nMereka juga akan diberi wewenang untuk terus memantau pelanggaran gencatan senjata dan mengawal konvoi kemanusiaan di selatan Lebanon.  \nResolusi tersebut menunda keputusan mengenai penggantian pasukan hingga akhir Maret 2027.",
+      "originalTitle": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
+      "originalDescription": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon The UN Security Council on Friday voted to adopt a resolution drafted by France on the withdrawal of the United Nations Interim Force in Lebanon (Unifil) peacekeepers as the force's mandate ends on 31 December. The resolution allows the peacekeepers to keep assisting the Lebanese army with demining, engineering and maritime support. They would also be authorised to continue monitoring ceasefire violations and escorting humanitarian convoys in south Lebanon. The resolution postpones a decision on replacement of the force until the end of March 2027.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T17:32:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers"
+    },
+    {
+      "id": "9626e8ac15280cbd",
+      "title": "Premier Irak mengatakan “tidak ada tempat bagi faksi” saat pasukan negara mengambil Jurf al‑Sakhr.",
+      "description": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr  \nSemua kelompok bersenjata Irak harus berada di bawah pengawasan Hashd al-Shaabi yang disahkan pemerintah \"mulai sekarang\", kata Perdana Menteri Ali al-Zaidi pada hari Jumat, segera setelah pasukan negara dilaporkan mengambil alih salah satu pangkalan utama salah satu faksi terbesar.  \nPada hari Selasa, Zaidi telah memerintahkan Kataeb Hezbollah untuk memecah brigadanya dan mengalihkan para pejuangnya ke unit lain di dalam Hashd, sebuah kelompok paramiliter bersenjata yang juga dikenal sebagai Popular Mobilisation Forces (PMF) yang telah terintegrasi ke dalam pasukan pemerintah Irak.  \nKelompok tersebut juga diperintahkan menyerahkan pangkalan di Jurf al-Sakhr dan menyerahkan senjata mereka, atau anggotanya akan diperlakukan sebagai \"penjahat\".  \nPernyataan dari kantor Zaidi mengatakan bahwa ia memberi tahu pertemuan keamanan pada hari Jumat \"bahwa tidak akan ada tempat bagi faksi mulai sekarang dan bahwa semua orang akan berada di bawah payung\" Hashd.  \nIa juga mengucapkan terima kasih kepada brigad Kataeb Hezbollah yang dibubarkan atas peran mereka dalam pertempuran melawan kelompok Islamic State (IS) dan berjanji \"untuk melindungi hak para pejuang\".  \nZaidi adalah perdana menteri pertama yang mengunjungi Jurf al-Sakhr di Irak tengah sejak daerah tersebut diambil kembali dari IS pada 2014 dan Kataeb Hezbollah kemudian mendirikan diri di sana.  \nPerdana Menteri Irak Ali al-Zaidi menggelengkan tangan kepada kerumunan selama kunjungannya ke Jurf al-Sakhr, selatan Baghdad, 18 Desember 2026 (AFP).",
+      "originalTitle": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr",
+      "originalDescription": "Iraqi prime minister says 'no place for factions' as state forces take Jurf al-Sakhr All Iraqi armed groups must come under the supervision of the government-sanctioned Hashd al-Shaabi \"from now on\", Prime Minister Ali al-Zaidi announced Friday, shortly after state forces reportedly assumed control of one of the largest faction's main strongholds. On Tuesday, Zaidi had ordered Kataeb Hezbollah to dismantle its brigades and reassign its fighters to other units within the Hashd, a paramilitary umbrella group also known as the Popular Mobilisation Forces (PMF) that has been integrated into the Iraqi government forces. The group was also ordered to relinquish its stronghold in Jurf al-Sakhr and turn over its weapons, or its members would be treated as \"outlaws\". A statement from Zaidi's office said that he told a security meeting on Friday \"that there would be no place for factions from now on and that everyone would come under the umbrella\" of the Hashd. He also thanked the dissolved Kataeb Hezbollah brigades for their role in the fight against the Islamic State (IS) group and pledged \"to safeguard the rights of fighters\". Zaidi was the first prime minister to visit Jurf al-Sakhr in central Iraq since it was retaken from IS in 2014 and Kataeb Hezbollah subsequently established itself there. Iraqi Prime Minister Ali al-Zaidi waves to the crowd during his visit to Jurf al-Sakhr, south of Baghdad, 18 December 2026 (AFP)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/ali-al-zaidi-iraq.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T17:07:45+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-prime-minister-says-no-place-factions-state-forces-take-jurf-al"
+    },
+    {
+      "id": "297b55418dd3c69d",
+      "title": "Al Taawoun kejutkan Al Faisaly lewat dua gol Al Bahraoui di Roshn Saudi League",
+      "description": "Al Bahraoui mencuri perhatian lewat dua gol penentu kemenangan berharga Al Taawoun atas Al Faisaly di Buraidah, membawa tim meraih 12 poin meski bermain dengan sepuluh pemain sejak menit 52.",
+      "originalTitle": "Al Taawoun kejutkan Al Faisaly lewat dua gol Al Bahraoui di Roshn Saudi League",
+      "originalDescription": "Al Bahraoui mencuri perhatian lewat dua gol penentu kemenangan berharga Al Taawoun atas Al Faisaly di Buraidah, membawa tim meraih 12 poin meski bermain dengan sepuluh pemain sejak menit 52.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1603115-post-match-logo-2-1797612775563-5M-km78F.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T16:55:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/lljo5nlkx"
+    },
+    {
+      "id": "ae622439bedcfa7d",
+      "title": "Orban Pimpin Amed Menghadapi Göztepe pada Pekan 16 Liga Turki",
+      "description": "Kedua tim mengumumkan susunan pemain resmi menjelang laga Jumat di Stadion Amed. Tuan rumah peringkat keempat mengandalkan Orban, sementara Göztepe di posisi kesepuluh memakai formasi 3-4-1-2.",
+      "originalTitle": "Orban Pimpin Amed Menghadapi Göztepe pada Pekan 16 Liga Turki",
+      "originalDescription": "Kedua tim mengumumkan susunan pemain resmi menjelang laga Jumat di Stadion Amed. Tuan rumah peringkat keempat mengandalkan Orban, sementara Göztepe di posisi kesepuluh memakai formasi 3-4-1-2.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1584502-lineup-logo-2-1797612102022-TxCPkwM4.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T16:52:17+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/s8191w91a"
+    },
     {
       "id": "2f9432f050096cdc",
       "title": "RI-AS sepakati tarif 18 persen, turun dari ancaman awal 32 persen",
@@ -339,14 +439,14 @@
     },
     {
       "id": "a81ea6beeec285ef",
-      "title": "Israeli drone strike kills two children in Gaza as infant dies from cold",
-      "description": "Israeli drone strike kills two children in Gaza as infant dies from cold Two Palestinian children were killed and several others wounded in an Israeli drone strike on Gaza City's Shujaiya neighbourhood, Wafa news agency reported. An Israeli combat drone targeted a group of children in the neighbourhood, killing two, aged 13 and 15, and wounding others, some of them seriously. Meanwhile, a Palestinian man died of wounds he had sustained in an earlier Israeli air strike on the al-Samer neighbourhood of Gaza City. Also on Friday, Israeli forces opened fire and carried out drone strikes on displaced Palestinians and their tents across the Strip, including in Deir al-Balah in central Gaza, Khan Younis and Rafah in the south, and the Batn al-Sameen area, according to Wafa. The agency also reported, citing medical sources, that a 33-day-old infant, Raja Abu Hatab, had died from the cold. This brought the number of Palestinian children who have died from the cold since the start of the winter to three.",
+      "title": "Tindakan pesawat terbang Israel membunuh dua anak-anak di Gaza ketika bayi meninggal karena kecuali dingin",
+      "description": "Tepatkan pada pembacaan: Israeli drone strike kills two children in Gaza as infant dies from cold\n\nDua anak-anak Palestina dihancurkan oleh pembacaan Israel di kawasan Shujaiya di Gaza City, sebagai warga masyarakat Palestina terus mengalami kematian dan kecelakaan karena kebakaran dan kebun. Wafa news agency menyatakan bahwa pembacaan Israel menghancurkan grup anak-anak di kawasan ini, yang membawa dua anak-anak, berusia 13 dan 15 tahun, dihancurkan dan membawa luka kebanyakan orang lain.\n\nSementara itu, seorang warga masyarakat Palestina, seorang pria, meninggal karena luka dari pembacaan Israel di al-Samer kawasan di Gaza City. Wafa menyatakan bahwa pada hari Jumat, pembacaan Israel membacakan terhadap warga masyarakat Palestina dan tahanan mereka di taman, di Deir al-Balah di kawasan kuatir, Khan Younis dan Rafah di kawasan selatan, dan kawasan Batn al-Sameen. Wafa menyatakan bahwa seorang anak-anak, Raja Abu Hatab, berusia 33 hari, meninggal karena kebun dan kebakaran.",
       "originalTitle": "Israeli drone strike kills two children in Gaza as infant dies from cold",
       "originalDescription": "Israeli drone strike kills two children in Gaza as infant dies from cold Two Palestinian children were killed and several others wounded in an Israeli drone strike on Gaza City's Shujaiya neighbourhood, Wafa news agency reported. An Israeli combat drone targeted a group of children in the neighbourhood, killing two, aged 13 and 15, and wounding others, some of them seriously. Meanwhile, a Palestinian man died of wounds he had sustained in an earlier Israeli air strike on the al-Samer neighbourhood of Gaza City. Also on Friday, Israeli forces opened fire and carried out drone strikes on displaced Palestinians and their tents across the Strip, including in Deir al-Balah in central Gaza, Khan Younis and Rafah in the south, and the Batn al-Sameen area, according to Wafa. The agency also reported, citing medical sources, that a 33-day-old infant, Raja Abu Hatab, had died from the cold. This brought the number of Palestinian children who have died from the cold since the start of the winter to three.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
       "category": "Palestina",
       "tags": [
@@ -361,6 +461,31 @@
       "region": "",
       "publishedAt": "2026-12-18T16:40:44+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-two-children-gaza-infant-dies-cold"
+    },
+    {
+      "id": "e869e75710fa8087",
+      "title": "Uzbekistan signs Participation Contract for Expo 2030 Riyadh",
+      "description": "TASHKENT — Uzbekistan has signed its Participation Contract for Expo 2030 Riyadh as part of its preparations for the upcoming global event, marking the start of planning for its pavilion, programs, and visitor experiences in the expo's Humanity precinct.The contract was signed by Chief Executive Officer of Expo 2030 Riyadh Talal Al-Marri and Chairperson of the Uzbekistan Art and Culture Development Foundation Gayane Umerova in a ceremony held in the Uzbek capital, Tashkent.The signing builds on Uzbekistan's successful participation in World Expos over nearly three decades, which has provided the country with a global platform to showcase its rich cultural heritage and share its achievements and experiences with the world. For centuries, Uzbekistan has been known for its role in fostering connections between peoples and cultures, with its historic cities, such as Samarkand and Bukhara, serving as prominent stops along the Silk Route and centers for the exchange of knowledge, ideas, and experiences. This heritage closely aligns with the themes of Expo 2030 Riyadh, highlighting the role of people in driving progress and prosperity, the role ofcultural exchange in enriching perspectives and strengthening collective capacities to explore future opportunities, and the importance of cooperation and the exchange of knowledge and innovations in addressing shared challenges.Most recently, at Expo 2025 Osaka, Uzbekistan's pavilion, \"Garden of Knowledge – A Laboratory for a Future Society,\" drew inspiration from the tradition of Uzbek gardens as places for gathering and exchanging ideas, offering an experience that explored education, innovation, and sustainability. The pavilion received the Gold Award for Theme Development from the Bureau International des Expositions (BIE).At Expo 2030 Riyadh, Uzbekistan will continue this legacy through its pavilion in the Humanity precinct, one of five thematic precincts reflecting the expo's subthemes. The precinct will explore ways to emp",
+      "originalTitle": "Uzbekistan signs Participation Contract for Expo 2030 Riyadh",
+      "originalDescription": "TASHKENT — Uzbekistan has signed its Participation Contract for Expo 2030 Riyadh as part of its preparations for the upcoming global event, marking the start of planning for its pavilion, programs, and visitor experiences in the expo's Humanity precinct.The contract was signed by Chief Executive Officer of Expo 2030 Riyadh Talal Al-Marri and Chairperson of the Uzbekistan Art and Culture Development Foundation Gayane Umerova in a ceremony held in the Uzbek capital, Tashkent.The signing builds on Uzbekistan's successful participation in World Expos over nearly three decades, which has provided the country with a global platform to showcase its rich cultural heritage and share its achievements and experiences with the world. For centuries, Uzbekistan has been known for its role in fostering connections between peoples and cultures, with its historic cities, such as Samarkand and Bukhara, serving as prominent stops along the Silk Route and centers for the exchange of knowledge, ideas, and experiences. This heritage closely aligns with the themes of Expo 2030 Riyadh, highlighting the role of people in driving progress and prosperity, the role ofcultural exchange in enriching perspectives and strengthening collective capacities to explore future opportunities, and the importance of cooperation and the exchange of knowledge and innovations in addressing shared challenges.Most recently, at Expo 2025 Osaka, Uzbekistan's pavilion, \"Garden of Knowledge – A Laboratory for a Future Society,\" drew inspiration from the tradition of Uzbek gardens as places for gathering and exchanging ideas, offering an experience that explored education, innovation, and sustainability. The pavilion received the Gold Award for Theme Development from the Bureau International des Expositions (BIE).At Expo 2030 Riyadh, Uzbekistan will continue this legacy through its pavilion in the Humanity precinct, one of five thematic precincts reflecting the expo's subthemes. The precinct will explore ways to emp",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811638.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T16:35:22+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667071/saudi-arabia/uzbekistan-signs-participation-contract-for-expo-2030-riyadh"
     },
     {
       "id": "7487d90e07f7d2e9",
@@ -439,12 +564,12 @@
     },
     {
       "id": "a910bfb2323d4863",
-      "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+      "title": "Jerman menyewa Elbit Israel sebanyak $5 miliar dolaran dalam kontrak, meskipun menghabiskan protest terhadap peran mereka dalam pembersihan Gaza",
       "description": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Submitted by Elis Gjevori on Fri, 12/18/2026 - 15:55 Berlin will manufacture Israeli-designed missiles on German soil under a decade-long agreement with Elbit Systems An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images) Off Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . The International Criminal Court has issued arrest warrants for former Israeli Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant over alleged war crimes and crimes against humanity in Gaza. Elbit confirmed on Thursday that it had secured two contracts worth nearly $5bn after Germany’s parliament approved funding for the purchase of Joint-Training rockets and EXTRA precision-guided missiles. Under the first agreement, worth approximately $955m, Israel will supply the German armed forces with missiles and training rockets until the two countries establish a dedicated production line in Germany. Under the second contract, worth nearly $4bn, Elbit will work with privately owned German w",
       "originalTitle": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
       "originalDescription": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Submitted by Elis Gjevori on Fri, 12/18/2026 - 15:55 Berlin will manufacture Israeli-designed missiles on German soil under a decade-long agreement with Elbit Systems An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images) Off Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . The International Criminal Court has issued arrest warrants for former Israeli Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant over alleged war crimes and crimes against humanity in Gaza. Elbit confirmed on Thursday that it had secured two contracts worth nearly $5bn after Germany’s parliament approved funding for the purchase of Joint-Training rockets and EXTRA precision-guided missiles. Under the first agreement, worth approximately $955m, Israel will supply the German armed forces with missiles and training rockets until the two countries establish a dedicated production line in Germany. Under the second contract, worth nearly $4bn, Elbit will work with privately owned German w",
       "translated": false,
-      "translationStatus": "failed",
+      "translationStatus": "partial",
       "originalLanguage": "en",
       "language": "en",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/israel-elbit-hermes-900-drone-afp.jpg.jpg?itok=yz75K0Y3",
@@ -12671,131 +12796,6 @@
       "region": "",
       "publishedAt": "2026-12-16T11:22:14+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/i5kcrcr25"
-    },
-    {
-      "id": "656c7ca4c2eee3be",
-      "title": "Polda NTB panggil Kemenhaj pusat usut dugaan penipuan umrah",
-      "description": "Kepolisian Daerah Nusa Tenggara Barat memanggil pihak Kementerian Haji RI untuk melengkapi penyidikan kasus dugaan ...",
-      "originalTitle": "Polda NTB panggil Kemenhaj pusat usut dugaan penipuan umrah",
-      "originalDescription": "Kepolisian Daerah Nusa Tenggara Barat memanggil pihak Kementerian Haji RI untuk melengkapi penyidikan kasus dugaan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/dirreskrimum-polda-ntb-kombes-arisandi.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:01:20+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924177/polda-ntb-panggil-kemenhaj-pusat-usut-dugaan-penipuan-umrah"
-    },
-    {
-      "id": "582eb919e3fcd3ad",
-      "title": "Dubes Uni Eropa: Keamanan Arab Saudi Terkait Stabilitas Perdagangan Dunia",
-      "description": "Duta Besar Uni Eropa untuk Arab Saudi menegaskan keamanan Saudi berkaitan erat dengan jalur perdagangan global dan stabilitas internasional.",
-      "originalTitle": "Dubes Uni Eropa: Keamanan Arab Saudi Terkait Stabilitas Perdagangan Dunia",
-      "originalDescription": "Duta Besar Uni Eropa untuk Arab Saudi menegaskan keamanan Saudi berkaitan erat dengan jalur perdagangan global dan stabilitas internasional.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797412470786-n9dqh1Cr.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:00:15+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/endkhhwuv"
-    },
-    {
-      "id": "8999a619678c9843",
-      "title": "Korban tewas ledakan tambang batu bara India bertambah jadi 18 orang",
-      "description": "Jumlah korban tewas akibat ledakan tambang batu bara di Asansol, Benggala Barat, India, bertambah menjadi 18 orang, ...",
-      "originalTitle": "Korban tewas ledakan tambang batu bara India bertambah jadi 18 orang",
-      "originalDescription": "Jumlah korban tewas akibat ledakan tambang batu bara di Asansol, Benggala Barat, India, bertambah menjadi 18 orang, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2025/01/08/CjkinzN007058_20250108_CBMFN0A001.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T11:00:06+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924174/korban-tewas-ledakan-tambang-batu-bara-india-bertambah-jadi-18-orang"
-    },
-    {
-      "id": "bc10020d2902dfe4",
-      "title": "Indonesia sampaikan duka cita atas tragedi ledakan dahsyat di Serbia",
-      "description": "Pemerintah Indonesia menyampaikan belasungkawa yang mendalam atas jatuhnya korban jiwa dan luka-luka dalam insiden ...",
-      "originalTitle": "Indonesia sampaikan duka cita atas tragedi ledakan dahsyat di Serbia",
-      "originalDescription": "Pemerintah Indonesia menyampaikan belasungkawa yang mendalam atas jatuhnya korban jiwa dan luka-luka dalam insiden ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/kemlu-sampaikan-perkembangan-kondisi-wni-di-serbia-2931395.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:49:28+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924156/indonesia-sampaikan-duka-cita-atas-tragedi-ledakan-dahsyat-di-serbia"
-    },
-    {
-      "id": "c24db2ba7ce809d0",
-      "title": "Edisi Kedua Lomba 'Nabdh Al-Hijarah' untuk Revitalisasi Situs Bersejarah Bilad Al-Khuriji di Madinah Diluncurkan",
-      "description": "Otoritas Pengembangan Wilayah Madinah meluncurkan edisi kedua lomba 'Nabdh Al-Hijarah' untuk menghidupkan situs bersejarah Bilad Al-Khuriji, bekerja sama dengan dua universitas.",
-      "originalTitle": "Edisi Kedua Lomba 'Nabdh Al-Hijarah' untuk Revitalisasi Situs Bersejarah Bilad Al-Khuriji di Madinah Diluncurkan",
-      "originalDescription": "Otoritas Pengembangan Wilayah Madinah meluncurkan edisi kedua lomba 'Nabdh Al-Hijarah' untuk menghidupkan situs bersejarah Bilad Al-Khuriji, bekerja sama dengan dua universitas.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797417222366-bAwThNjc.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T10:46:25+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/c96xdubvd"
     }
   ]
 }
