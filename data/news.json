@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T05:00:49.445704+00:00",
+  "lastUpdated": "2026-12-18T05:56:30.990027+00:00",
   "total": 500,
-  "newArticles": 237,
+  "newArticles": 250,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 5,
       "filtered": 20,
-      "filteredFootball": 0,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 13,
-      "filtered": 37,
-      "filteredFootball": 1,
+      "accepted": 12,
+      "filtered": 38,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 9,
-      "filtered": 91,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 22,
+      "filtered": 28,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
@@ -153,22 +153,22 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
       "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
-      "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f7100a385f0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "translated": 1,
+      "translationPartial": 1,
+      "translationFailed": 8,
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
+      "accepted": 3,
+      "filtered": 47,
       "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,167 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 179,
+    "translatedArticles": 176,
     "partialArticles": 0,
     "failedArticles": 1,
-    "cacheEntries": 9979
+    "cacheEntries": 9991
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6d86664f37c79127",
+      "title": "Trump mengatakan ia tidak memiliki 'tidak ada yang disembunyikan' setelah Kongres meniadakan veto atas berkas Epstein.",
+      "description": "Kecaman langka terhadap Trump muncul beberapa jam setelah ia memveto rancangan undang‑undang itu, dengan alasan bahwa hal itu menempatkan privasi korban dalam risiko dan membuka pejabat untuk “serangan” hukum.",
+      "originalTitle": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "originalDescription": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T05:44:39+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "f4ba7a2a3d05002e",
+      "title": "Kemenag laporkan lima juta siswa madrasah terima bantuan PIP",
+      "description": "Kementerian Agama mencatat sebanyak 5.180.170 siswa madrasah menerima bantuan Program Indonesia Pintar (PIP) dengan ...",
+      "originalTitle": "Kemenag laporkan lima juta siswa madrasah terima bantuan PIP",
+      "originalDescription": "Kementerian Agama mencatat sebanyak 5.180.170 siswa madrasah menerima bantuan Program Indonesia Pintar (PIP) dengan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23438.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam",
+        "Pendidikan Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:36:49+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926913/kemenag-laporkan-lima-juta-siswa-madrasah-terima-bantuan-pip"
+    },
+    {
+      "id": "c9dd86a7b29d2e79",
+      "title": "BPJPH sebut aspek halal jadi bagian dari prioritas utama dalam usaha",
+      "description": "Kepala Badan Penyelenggara Jaminan Produk Halal (BPJPH) Ahmad Haikal Hasan menegaskan bahwa aspek halal perlu menjadi ...",
+      "originalTitle": "BPJPH sebut aspek halal jadi bagian dari prioritas utama dalam usaha",
+      "originalDescription": "Kepala Badan Penyelenggara Jaminan Produk Halal (BPJPH) Ahmad Haikal Hasan menegaskan bahwa aspek halal perlu menjadi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/26/1000808416.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:20:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926886/bpjph-sebut-aspek-halal-jadi-bagian-dari-prioritas-utama-dalam-usaha"
+    },
+    {
+      "id": "a59552e154a107ad",
+      "title": "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI",
+      "description": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid mengatakan bahwa diplomasi di G20 menjadi salah satu sarana ...",
+      "originalTitle": "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI",
+      "originalDescription": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid mengatakan bahwa diplomasi di G20 menjadi salah satu sarana ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1001020738.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:17:12+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926883/menkomdigi-diplomasi-di-g20-buka-peluang-penguatan-ekosistem-ai-ri"
+    },
+    {
+      "id": "88944733f2da7d6f",
+      "title": "Wamenkop dorong kopontren libatkan pelaku UMKM sekitar pesantren",
+      "description": "Wakil Menteri Koperasi (Wamenkop) Farida Farichah mendorong koperasi pondok pesantren (kopontren) membuka ruang ...",
+      "originalTitle": "Wamenkop dorong kopontren libatkan pelaku UMKM sekitar pesantren",
+      "originalDescription": "Wakil Menteri Koperasi (Wamenkop) Farida Farichah mendorong koperasi pondok pesantren (kopontren) membuka ruang ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/1001719680.jpg",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:13:46+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926877/wamenkop-dorong-kopontren-libatkan-pelaku-umkm-sekitar-pesantren"
+    },
+    {
+      "id": "aa5f5cfdc41530dd",
+      "title": "Pusat Meteorologi Prakirakan Penurunan Suhu Signifikan dan Angin Kencang di Sebagian Besar Wilayah Arab Saudi",
+      "description": "Pusat Meteorologi Nasional pada 18 Desember 2026 memprakirakan penurunan suhu signifikan berlanjut, angin kencang, dan jarak pandang berkurang di sebagian besar Arab Saudi, disertai peluang hujan ringan dan kabut di sejumlah wilayah.",
+      "originalTitle": "Pusat Meteorologi Prakirakan Penurunan Suhu Signifikan dan Angin Kencang di Sebagian Besar Wilayah Arab Saudi",
+      "originalDescription": "Pusat Meteorologi Nasional pada 18 Desember 2026 memprakirakan penurunan suhu signifikan berlanjut, angin kencang, dan jarak pandang berkurang di sebagian besar Arab Saudi, disertai peluang hujan ringan dan kabut di sejumlah wilayah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797570333113-Cxaa8PZp.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T05:05:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/n58acwcas"
+    },
     {
       "id": "e63c2e32397ef310",
       "title": "Brimob Polda Metro Jaya bantu korban kecelakaan di Bekasi",
@@ -336,6 +487,31 @@
       "region": "",
       "publishedAt": "2026-12-18T04:29:37+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/soepinah-kasiyati-keteguhan-perempuan-di-balik-perjuangan-kasman-singodimedjo"
+    },
+    {
+      "id": "5ae0356db9801b0f",
+      "title": "Hukum Bernazar Puasa Setiap Hari Senin, Apakah Wajib Dilaksanakan?",
+      "description": "Hukum bernazar puasa setiap hari Senin, apakah wajib dilaksanakan? Simak penjelasan fiqih, dalil, dan ketentuannya menurut ulama.",
+      "originalTitle": "Hukum Bernazar Puasa Setiap Hari Senin, Apakah Wajib Dilaksanakan?",
+      "originalDescription": "Hukum bernazar puasa setiap hari Senin, apakah wajib dilaksanakan? Simak penjelasan fiqih, dalil, dan ketentuannya menurut ulama.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/images-44_1797568668.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:26:44+00:00",
+      "originalUrl": "https://islam.nu.or.id/bahtsul-masail/hukum-bernazar-puasa-setiap-hari-senin-apakah-wajib-dilaksanakan-O3kRp"
     },
     {
       "id": "3ddc62e7ae443abd",
@@ -1488,31 +1664,6 @@
       "region": "",
       "publishedAt": "2026-12-17T22:31:11+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5926571/jakarta-bakal-diguyur-hujan-pada-jumat-sore"
-    },
-    {
-      "id": "6d86664f37c79127",
-      "title": "Rancangan Undang-Undang berkas Epstein baru menjadi undang-undang setelah Kongres AS mengesampingkan veto Trump.",
-      "description": "Kecaman langka terhadap Trump muncul beberapa jam setelah ia memveto rancangan undang‑undang itu, dengan alasan bahwa hal itu menempatkan privasi korban dalam risiko dan membuka pejabat untuk “serangan” hukum.",
-      "originalTitle": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "originalDescription": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-17T22:21:37+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "512dd25abbff751e",
@@ -12654,156 +12805,6 @@
       "region": "",
       "publishedAt": "2026-12-15T18:36:56+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8799952/kali-pasanggrahan-meluap-35-rumah-di-cilebut-bogor-terendam-banjir"
-    },
-    {
-      "id": "a37eed056a6e1a9f",
-      "title": "Iran menangkap ketiga US tanpa awak kapal di Selat Hormuz, IRGC mengatakan",
-      "description": "Iran menangkap kapal tak berawak ketiga milik AS di Selat Hormuz, kata IRGC\n\nKorps Garda Revolusi Islam Iran (IRGC) menyatakan pada Selasa bahwa mereka telah menangkap kapal permukaan tak berawak milik Amerika Serikat di Selat Hormuz untuk ketiga kalinya. Dalam sebuah pernyataan yang disiarkan oleh kantor berita semi-resmi Mehr, IRGC mengatakan bahwa AS menggunakan kapal tersebut “untuk membimbing kapal-kapal di bagian selatan Selat Hormuz, terutama setelah penarikan kapal perang dan kapal berawak Amerika dari Teluk Persia dan Laut Oman”. “Dengan menyita peralatan musuh ini dari Amerika yang melakukan invasi, telah disusun catatan lengkap kerugian AS yang terdiri dari ratusan halaman, dan volume kedua kini sedang disiapkan,” tambah pernyataan tersebut, sambil menegaskan kembali bahwa Iran sepenuhnya mengendalikan jalur air strategis tersebut.",
-      "originalTitle": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says",
-      "originalDescription": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says Iran’s Islamic Revolutionary Guard Corps (IRGC) Navy said on Tuesday that it captured another US unmanned surface vessel in the Strait of Hormuz for the third time. In a statement carried by the semiofficial Mehr news agency, the IRGC said the US was using it “to guide vessels in the southern part of the Strait of Hormuz, particularly after the withdrawal of American warships and manned vessels from the Persian Gulf and the Sea of Oman”. “By seizing this piece of enemy equipment from the invading Americans, a complete multi-hundred-page record of US losses has been compiled, and the second volume is now being prepared,” the statement added, reiterating that Iran is completely in control of the strategic waterway.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T18:36:06+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-captures-third-us-unmanned-vessel-strait-hormuz-irgc-says"
-    },
-    {
-      "id": "5c6c65ea58aba937",
-      "title": "Bittime catat transaksi saham AS berbasis token melonjak 931 persen",
-      "description": "Bittime, salah satu platform aset kripto, mencatat volume perdagangan produk Tokenized US Stocks melonjak 931 persen ...",
-      "originalTitle": "Bittime catat transaksi saham AS berbasis token melonjak 931 persen",
-      "originalDescription": "Bittime, salah satu platform aset kripto, mencatat volume perdagangan produk Tokenized US Stocks melonjak 931 persen ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/Direktur-Operasional-Bittime-Ryan-Lymn.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T18:27:01+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922989/bittime-catat-transaksi-saham-as-berbasis-token-melonjak-931-persen"
-    },
-    {
-      "id": "bada2e7725dc2717",
-      "title": "AS Tegaskan Komitmen Terhadap Arab Saudi",
-      "description": "Juru bicara Kementerian Luar Negeri AS menegaskan Amerika Serikat terus memenuhi komitmennya kepada Arab Saudi dan melakukan pembicaraan harian.",
-      "originalTitle": "AS Tegaskan Komitmen Terhadap Arab Saudi",
-      "originalDescription": "Juru bicara Kementerian Luar Negeri AS menegaskan Amerika Serikat terus memenuhi komitmennya kepada Arab Saudi dan melakukan pembicaraan harian.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797358553485-4_SIa5Vf.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T18:24:23+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/mz7smuk80"
-    },
-    {
-      "id": "fca39449aa503b88",
-      "title": "Pada kecepatan terbang, terdapat sekitar 33 orang Palestina yang mati dalam 100 jam pertama Eisenkot sebagai Pemimpin Ministri Israel\n\nDalam 100 jam pertama sebagai Pemimpin Ministri Israel, Eisenkot mengalami kecelakaan tersebut yang menyebabkan penggunaan kemampuan pengawasannya. Namun, tidak terdapat informasi yang lebih lanjut tentang keberlanjutan kecelakaan tersebut. \n\nDalam waktu tersebut, terdapat sekitar 33 orang Palestina yang mati dalam kejadian-kejadian berbeda, termasuk kecelakaan tersebut yang disebabkan oleh pengawasan Eisenkot. Namun, tidak terdapat informasi yang lebih lanjut tentang alasan-alasan yang menyebabkan kejadian tersebut. \n\nPada kesempatan ini, kami akan menyajikan informasi terkait kejadian tersebut dan kemungkinan alasan-alasan yang menyebabkan kejadian tersebut. Jangan ragu untuk menghubungi kami jika Anda membutuhkan informasi tambahan atau membutuhkan bantuan dalam mencari informasi lainnya.",
-      "description": "Pembaruan terakhir: Kamis, 21 Januari 2021 - Lebih dari 33 Palestina terbangun di Eisenkot's pertama 100 jam sebagai Pemimpin Ministri Israel Pada pertama 100 jam sejak Eisenkot menjadi Pemimpin Ministri Israel, lebih dari 33 orang terbangun dan 100 terluka dalam penghancuran Israel, Kantor Media Pemerintah Gaza menyatakan pada Selasa, termasuk beberapa anak-anak, dua wanita, dan orang tua-tua. Satu Palestina terbangun, dan beberapa lainnya terluka dalam penghancuran drone Israel di Jalan Salah al-Din, antara kampung keluarga al-Maghazi dan desa Az-Zawayda di kawasan Gaza Tengah, berita Wafa mengungkapkan. Sementara itu, Al Jazeera mengungkapkan penghancuran drone Israel menyertai kelurahan Tal al-Hawa di kawasan Gaza Kabat, tanpa disambut terluka.",
-      "originalTitle": "At least 33 Palestinians killed in Eisenkot's first 100 hours as Israeli PM",
-      "originalDescription": "At least 33 Palestinians killed in Eisenkot's first 100 hours as Israeli PM In the first 100 hours since Eisenkot became Israel’s prime minister, at least 33 people were killed and 100 wounded in Israeli strikes, Gaza's Government Media Office said on Tuesday, including five children, two women, and one elderly person. One Palestinian was killed, and several others injured in an Israeli drone strike on Salah al-Din Street, between al-Maghazi refugee camp and Az-Zawayda village in the central Gaza Strip, Wafa news reported. Meanwhile, Al Jazeera reported an Israeli drone attack hit the Tal al-Hawa neighbourhood in southwestern Gaza City, with no injuries announced.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T18:23:53+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/least-33-palestinians-killed-eisenkots-first-100-hours-israeli-pm"
-    },
-    {
-      "id": "129278530733a7f1",
-      "title": "Putra Mahkota Mohammed bin Salman Pimpin Sidang Kabinet di Riyadh",
-      "description": "Putra Mahkota Mohammed bin Salman memimpin sidang kabinet di Riyadh, membahas hubungan dengan Turki dan menyetujui sejumlah kesepakatan strategis.",
-      "originalTitle": "Putra Mahkota Mohammed bin Salman Pimpin Sidang Kabinet di Riyadh",
-      "originalDescription": "Putra Mahkota Mohammed bin Salman memimpin sidang kabinet di Riyadh, membahas hubungan dengan Turki dan menyetujui sejumlah kesepakatan strategis.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1797358342124-3AFy1iI8.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T18:15:12+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/xe9j3jgbk"
-    },
-    {
-      "id": "55205e465520507f",
-      "title": "Houthis Yaman mengatakan mereka menyerang kilang minyak Saudi di Riyadh",
-      "description": "Houthis Yaman mengatakan mereka menyerang kilang minyak Saudi di Riyadh Yemen Houthis berkata pada hari Selasa bahwa mereka meluncurkan serangan di pelabuhan Laut Merah Saudi di Jeddah, kilang minyak dan pembangkit listrik di ibukota Saudi, Riyadh. Dalam sebuah pernyataan, kelompok menambahkan bahwa itu juga menargetkan Menara Al Faisaliah di distrik komersial Riyadh dan sebuah perusahaan petrokimia di Arab Saudi Provinsi Timur. Arab Saudi tidak segera mengkonfirmasi klaim Houthi. Pelaporan oleh Reuters",
-      "originalTitle": "Yemen's Houthis say they attacked Saudi oil refinery in Riyadh",
-      "originalDescription": "Yemen's Houthis say they attacked Saudi oil refinery in Riyadh Yemen's Houthis said on Tuesday that they launched attacks on the Saudi Red Sea port of Jeddah, an oil refinery and a power station in the Saudi capital, Riyadh. In a statement, the group added that it also targeted the Al Faisaliah Tower in Riyadh's commercial district and a petrochemical company in Saudi Arabia's Eastern Province. Saudi Arabia did not immediately confirm the Houthi claims. Reporting by Reuters",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T17:46:11+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets"
     }
   ]
 }
