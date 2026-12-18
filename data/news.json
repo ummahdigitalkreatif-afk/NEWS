@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T11:01:05.465911+00:00",
+  "lastUpdated": "2026-12-18T11:54:48.003524+00:00",
   "total": 500,
-  "newArticles": 241,
+  "newArticles": 248,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 4,
       "filtered": 21,
-      "filteredFootball": 2,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -23,12 +23,12 @@
       "name": "BBC World",
       "status": "success",
       "raw": 22,
-      "accepted": 5,
-      "filtered": 17,
+      "accepted": 6,
+      "filtered": 16,
       "filteredFootball": 0,
-      "translated": 17,
-      "translationPartial": 2,
-      "translationFailed": 3,
+      "translated": 19,
+      "translationPartial": 1,
+      "translationFailed": 2,
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 0,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 10,
-      "filtered": 10,
+      "accepted": 9,
+      "filtered": 11,
       "filteredFootball": 1,
-      "translated": 20,
+      "translated": 16,
       "translationPartial": 0,
-      "translationFailed": 0,
+      "translationFailed": 4,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 12,
+      "filtered": 88,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
-      "accepted": 18,
+      "raw": 50,
+      "accepted": 19,
       "filtered": 31,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 32,
-      "filtered": 18,
+      "accepted": 29,
+      "filtered": 21,
       "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
+      "accepted": 7,
+      "filtered": 43,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 164,
+    "translatedArticles": 165,
     "partialArticles": 0,
-    "failedArticles": 1,
-    "cacheEntries": 10061
+    "failedArticles": 2,
+    "cacheEntries": 10073
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6702984f1a949ef2",
+      "title": "Bayi berusia 1 bulan meninggal akibat suhu dingin ekstrem di Gaza.",
+      "description": "Rajaa Abu Hatab, berusia 33 hari, telah meninggal karena suhu dingin ekstrem di Gaza setelah enam hari di perawatan intensif.",
+      "originalTitle": "1-month-old baby dies from extreme cold in Gaza",
+      "originalDescription": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797592439.jpg?resize=1920%2C1080&quality=80",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T11:14:11+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza"
+    },
+    {
+      "id": "a1b4950d0de2a789",
+      "title": "Kemenpar cek amenitas dan keamanan destinasi, pastikan nataru nyaman",
+      "description": "ANTARA - Kementerian Pariwisata memastikan telah mengecek amenitas, kebersihan, hingga keamanan destinasi sebagai salah ...",
+      "originalTitle": "Kemenpar cek amenitas dan keamanan destinasi, pastikan nataru nyaman",
+      "originalDescription": "ANTARA - Kementerian Pariwisata memastikan telah mengecek amenitas, kebersihan, hingga keamanan destinasi sebagai salah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Sequence-13.12_53_07_07.Still853.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:05:14+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5927627/kemenpar-cek-amenitas-dan-keamanan-destinasi-pastikan-nataru-nyaman"
+    },
+    {
+      "id": "846a06e579fcf18f",
+      "title": "IHSG ditutup menguat seiring bursa global dan koreksi indeks dolar",
+      "description": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada perdagangan Jumat (18/12) ditutup menguat, didorong ...",
+      "originalTitle": "IHSG ditutup menguat seiring bursa global dan koreksi indeks dolar",
+      "originalDescription": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada perdagangan Jumat (18/12) ditutup menguat, didorong ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/12/ihsg-ditutup-menguat-13587-poin-2905831.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:02:34+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5927639/ihsg-ditutup-menguat-seiring-bursa-global-dan-koreksi-indeks-dolar"
+    },
+    {
+      "id": "335d42effa31a53d",
+      "title": "Berdoa dengan Bahasa Arab atau Indonesia, Mana yang Lebih Utama?",
+      "description": "Memahami keutamaan berdoa dalam bahasa Arab dan Indonesia, serta bagaimana Islam memandang penggunaan bahasa dalam memanjatkan doa kepada Allah.",
+      "originalTitle": "Berdoa dengan Bahasa Arab atau Indonesia, Mana yang Lebih Utama?",
+      "originalDescription": "Memahami keutamaan berdoa dalam bahasa Arab dan Indonesia, serta bagaimana Islam memandang penggunaan bahasa dalam memanjatkan doa kepada Allah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/225_1797590602.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:00:53+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/berdoa-dengan-bahasa-arab-atau-indonesia-mana-yang-lebih-utama-5eVk0"
+    },
+    {
+      "id": "e64a99b674e13ac6",
+      "title": "Arti Rajab dan Dua Nama Lainnya untuk Bulan Ketujuh Hijriah",
+      "description": "Rajab berarti mengagungkan atau memuliakan. Bulan ketujuh Hijriah ini juga disebut Fardu dan Asham karena memiliki keistimewaan tersendiri.",
+      "originalTitle": "Arti Rajab dan Dua Nama Lainnya untuk Bulan Ketujuh Hijriah",
+      "originalDescription": "Rajab berarti mengagungkan atau memuliakan. Bulan ketujuh Hijriah ini juga disebut Fardu dan Asham karena memiliki keistimewaan tersendiri.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/rajab5-nu-online_1797589653.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T11:00:35+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/arti-rajab-dan-dua-nama-lainnya-untuk-bulan-ketujuh-hijriah-bXNoI"
+    },
+    {
+      "id": "e8e6d8e61079150e",
+      "title": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
+      "description": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment Palestinians in Gaza have taken shelter this winter inside buildings damaged by Israeli bombardment during the genocide, despite warnings from Civil Defence and municipal officials that these buildings could collapse at any moment. Gaza's Government Media Office said on Thursday that more than 160,000 displacement tents had been flooded or damaged since the winter season. Meanwhile, more than 2,000 buildings across the Gaza Strip are at risk of collapse. The Civil Defence director warned that the agency’s ability to respond to emergency calls was severely hampered by a critical shortage of rescue equipment amid the Israeli siege, as well as by harsh weather conditions. Palestinians in Gaza are sheltering in buildings damaged by Israeli bombardment despite warnings that they could collapse at any moment. More than 2,000 buildings are at risk of collapse amid heavy rain, flooding and strong winds. https://t.co/56bBRI5EsI — Middle East Eye (@MiddleEastEye) December 17, 2026",
+      "originalTitle": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
+      "originalDescription": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment Palestinians in Gaza have taken shelter this winter inside buildings damaged by Israeli bombardment during the genocide, despite warnings from Civil Defence and municipal officials that these buildings could collapse at any moment. Gaza's Government Media Office said on Thursday that more than 160,000 displacement tents had been flooded or damaged since the winter season. Meanwhile, more than 2,000 buildings across the Gaza Strip are at risk of collapse. The Civil Defence director warned that the agency’s ability to respond to emergency calls was severely hampered by a critical shortage of rescue equipment amid the Israeli siege, as well as by harsh weather conditions. Palestinians in Gaza are sheltering in buildings damaged by Israeli bombardment despite warnings that they could collapse at any moment. More than 2,000 buildings are at risk of collapse amid heavy rain, flooding and strong winds. https://t.co/56bBRI5EsI — Middle East Eye (@MiddleEastEye) December 17, 2026",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T10:56:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-palestinians-gaza-take-shelter-damaged-buildings-could-collapse"
+    },
     {
       "id": "44e9857f7f84dbc9",
       "title": "Penasihat Khusus Presiden Dorong Jamaah Haji Salurkan Daging Dam di Indonesia",
@@ -2416,6 +2566,31 @@
       "region": "",
       "publishedAt": "2026-12-18T01:32:03+00:00",
       "originalUrl": "https://muhammadiyah.or.id/2026/12/islam-dan-sains-tidak-seharusnya-dipertentangkan"
+    },
+    {
+      "id": "ff4e9682af0df29c",
+      "title": "Penghukuman penuh menyatakan bahwa seorang wanita, umur 15 tahun, yang ditangkap setelah kecelakaan di subway New York akan diberikan keluar dari pengawasan polisi.",
+      "description": "Dia adalah salah satu dari tiga anak muda yang ditanggapi karena kaitan dengan pemadang pemecah hati pada chef china Jacky Liang di tren subway New York City.",
+      "originalTitle": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "originalDescription": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T01:30:09+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_campaign=rss&at_medium=RSS"
     },
     {
       "id": "ad9f5eaa0d7f1119",
@@ -12629,181 +12804,6 @@
       "region": "",
       "publishedAt": "2026-12-16T03:52:11+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5923343/arab-saudi-serukan-perlindungan-jalur-pelayaran-cegah-gangguan-energi"
-    },
-    {
-      "id": "2b52143de51d63c8",
-      "title": "Pendaki Remaja Tewas Tertimpa Ranting Pohon di Gunung Arjuno",
-      "description": "Seorang pendaki muda asal Surabaya berinisial MK (17) tewas usai tertimpa ranting pohon di Gunung Arjuno. Korban tertimpa ranting saat jalur turun.",
-      "originalTitle": "Pendaki Remaja Tewas Tertimpa Ranting Pohon di Gunung Arjuno",
-      "originalDescription": "Seorang pendaki muda asal Surabaya berinisial MK (17) tewas usai tertimpa ranting pohon di Gunung Arjuno. Korban tertimpa ranting saat jalur turun.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/20/karhutla-gunung-arjuno-welirang-1792461436747_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:42:47+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800225/pendaki-remaja-tewas-tertimpa-ranting-pohon-di-gunung-arjuno"
-    },
-    {
-      "id": "06e92d22dd1ff5ff",
-      "title": "Ikhtiar perluas akses & kualitas infrastruktur pendidikan",
-      "description": "Pembangunan infrastruktur pendidikan menjadi salah satu agenda besar pemerintah sepanjang 2026. Tidak hanya ...",
-      "originalTitle": "Ikhtiar perluas akses & kualitas infrastruktur pendidikan",
-      "originalDescription": "Pembangunan infrastruktur pendidikan menjadi salah satu agenda besar pemerintah sepanjang 2026. Tidak hanya ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/12/111167.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:38:14+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923301/ikhtiar-perluas-akses-kualitas-infrastruktur-pendidikan"
-    },
-    {
-      "id": "0ec749ffd911f497",
-      "title": "Tembok Rumah Ambruk Imbas Tebing Longsor di Bogor, Penghuni Diungsikan",
-      "description": "Hujan deras di Bogor Barat menyebabkan longsor tebing 15 meter, ambrukkan tembok rumah. Penghuni mengungsi, tidak ada korban jiwa.",
-      "originalTitle": "Tembok Rumah Ambruk Imbas Tebing Longsor di Bogor, Penghuni Diungsikan",
-      "originalDescription": "Hujan deras di Bogor Barat menyebabkan longsor tebing 15 meter, ambrukkan tembok rumah. Penghuni mengungsi, tidak ada korban jiwa.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/longsor-di-bogor-1797391277960_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:21:56+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8800202/tembok-rumah-ambruk-imbas-tebing-longsor-di-bogor-penghuni-diungsikan"
-    },
-    {
-      "id": "896014e4ce727328",
-      "title": "Inggris, Korsel, Meksiko, Arab Saudi pimpin presidensi G20 2027-2030",
-      "description": "Inggris, Korea Selatan, Meksiko, dan Arab Saudi akan menjabat presidensi G20 dari 2027 hingga 2030, demikian salah satu ...",
-      "originalTitle": "Inggris, Korsel, Meksiko, Arab Saudi pimpin presidensi G20 2027-2030",
-      "originalDescription": "Inggris, Korea Selatan, Meksiko, dan Arab Saudi akan menjabat presidensi G20 dari 2027 hingga 2030, demikian salah satu ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/15/thumbs_b_c_2ac87da370ed00950d4a2cd7894c8255.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:14:17+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923241/inggris-korsel-meksiko-arab-saudi-pimpin-presidensi-g20-2027-2030"
-    },
-    {
-      "id": "6f8e7f00f6e47c00",
-      "title": "Huawei dan Shaoxing Converter Station Tingkatkan Sistem O&M UHV melalui Integrasi Komputasi dan Jaringan",
-      "description": "SHAOXING CONVERTER STATION merupakan salah satu titik penerima dalam jaringan transmisi arus searah tegangan ultra ...",
-      "originalTitle": "Huawei dan Shaoxing Converter Station Tingkatkan Sistem O&M UHV melalui Integrasi Komputasi dan Jaringan",
-      "originalDescription": "SHAOXING CONVERTER STATION merupakan salah satu titik penerima dalam jaringan transmisi arus searah tegangan ultra ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/Huawei-and-Shaoxing-Converter.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:06:38+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5923235/huawei-dan-shaoxing-converter-station-tingkatkan-sistem-om-uhv-melalui-integrasi-komputasi-dan-jaringan"
-    },
-    {
-      "id": "e0777b1e4d0bac6d",
-      "title": "Setelah serangan masjid, anggota parlemen AS melontarkan kritik keras terhadap pernyataan Islamofobik rekan‑rekannya.",
-      "description": "Anggota Kongres Muslim Ilhan Omar mengatakan penembak masjid Milwaukee telah mengirim ancaman kematian kepadanya.",
-      "originalTitle": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-      "originalDescription": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ilahn-presser-AH-1797384153.jpg?resize=1920%2C1440",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T03:06:25+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks"
-    },
-    {
-      "id": "57953085baf041db",
-      "title": "Doa Lengkap KH Said Aqil Siroj dalam Pembukaan Rakernas PBNU 2026 di Pesantren Kempek",
-      "description": "KH Said Aqil Siroj memimpin doa pembukaan Rakernas PBNU 2026 di Pesantren KHAS Kempek, Cirebon. Simak teks Arab dan terjemahannya.",
-      "originalTitle": "Doa Lengkap KH Said Aqil Siroj dalam Pembukaan Rakernas PBNU 2026 di Pesantren Kempek",
-      "originalDescription": "KH Said Aqil Siroj memimpin doa pembukaan Rakernas PBNU 2026 di Pesantren KHAS Kempek, Cirebon. Simak teks Arab dan terjemahannya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1002820572_1797394896.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T03:00:30+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/doa-lengkap-kh-said-aqil-siroj-dalam-pembukaan-rakernas-pbnu-2026-di-pesantren-kempek-Q3DYl"
     }
   ]
 }
