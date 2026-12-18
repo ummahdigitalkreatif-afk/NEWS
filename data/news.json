@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T04:00:30.014310+00:00",
+  "lastUpdated": "2026-12-18T05:00:49.445704+00:00",
   "total": 500,
-  "newArticles": 248,
+  "newArticles": 237,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 11,
-      "filtered": 39,
-      "filteredFootball": 3,
+      "accepted": 13,
+      "filtered": 37,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -86,8 +86,8 @@
       "accepted": 10,
       "filtered": 10,
       "filteredFootball": 1,
-      "translated": 19,
-      "translationPartial": 1,
+      "translated": 20,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
+      "accepted": 9,
+      "filtered": 91,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 23,
-      "filtered": 27,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -146,22 +146,22 @@
       "accepted": 48,
       "filtered": 2,
       "filteredFootball": 0,
-      "translated": 45,
-      "translationPartial": 1,
-      "translationFailed": 4,
+      "translated": 50,
+      "translationPartial": 0,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
-      "translationPartial": 1,
-      "translationFailed": 9,
-      "error": null
+      "translationPartial": 0,
+      "translationFailed": 0,
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f7100a385f0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 5,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 10,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 8,
       "translationPartial": 0,
-      "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
+      "translationFailed": 2,
+      "error": null
     },
     {
       "name": "Muslim World League",
@@ -253,15 +253,341 @@
     "sourceLanguage": "en",
     "targetLanguage": "id",
     "translatedArticles": 179,
-    "partialArticles": 2,
-    "failedArticles": 5,
-    "cacheEntries": 9963
+    "partialArticles": 0,
+    "failedArticles": 1,
+    "cacheEntries": 9979
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "e63c2e32397ef310",
+      "title": "Brimob Polda Metro Jaya bantu korban kecelakaan di Bekasi",
+      "description": "Personel Batalyon D Pelopor Satuan Brimob Polda Metro Jaya membantu korban kecelakaan lalu lintas di Jalan Ahmad Yani, ...",
+      "originalTitle": "Brimob Polda Metro Jaya bantu korban kecelakaan di Bekasi",
+      "originalDescription": "Personel Batalyon D Pelopor Satuan Brimob Polda Metro Jaya membantu korban kecelakaan lalu lintas di Jalan Ahmad Yani, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/112212.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:48:32+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926865/brimob-polda-metro-jaya-bantu-korban-kecelakaan-di-bekasi"
+    },
+    {
+      "id": "9c8341e48d4775ef",
+      "title": "SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak",
+      "description": "MUHAMMADIYAH.OR.ID, SURABAYA – SD Muhammadiyah 4 Pucang Surabaya meraih Rekor dari Museum Rekor-Dunia Indonesia (MURI) kategori Penerbitan Buku Terbanyak Karya Guru dan Murid dari Satu Sekolah, dengan menerbitkan 1.742 buku. Piagam Rekor MURI diberikan pada (15/12) di BG Junction Lantai 2 Surabaya diterima oleh Kepala Sekolah SD Muhammadiyah 4 Pucang Surabaya, Edy Susanto. Dia menjelaskan, […] The post SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak appeared first on Muhammadiyah .",
+      "originalTitle": "SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, SURABAYA – SD Muhammadiyah 4 Pucang Surabaya meraih Rekor dari Museum Rekor-Dunia Indonesia (MURI) kategori Penerbitan Buku Terbanyak Karya Guru dan Murid dari Satu Sekolah, dengan menerbitkan 1.742 buku. Piagam Rekor MURI diberikan pada (15/12) di BG Junction Lantai 2 Surabaya diterima oleh Kepala Sekolah SD Muhammadiyah 4 Pucang Surabaya, Edy Susanto. Dia menjelaskan, […] The post SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/SD-Muhammadiyah-4-Pucang-Surabaya-Raih-Rekor-MURI-Kategori-Penerbitan-Buku-Terbanyak.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:37:21+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/sd-muhammadiyah-4-pucang-surabaya-raih-rekor-muri-kategori-penerbitan-buku-terbanyak"
+    },
+    {
+      "id": "55fbbf8a80358bbb",
+      "title": "Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tugas manusia hanya berikhtiar, istikama, dan berprasangka baik kepada Allah Swt atas segala kehendaknya. Sebab Allah Swt tidak akan membiarkan hamba yang sedemikian itu lapar. Hal itu dikutip Ketua Lembaga Resiliensi Bencana (LRB) Pimpinan Pusat (PP) Muhammadiyah, sekaligus sesepuh Kampung Kauman Jogja, Budi Setiawan mengutip kisah keteguhan hati Soepinah Isti Kasiyati atau […] The post Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo appeared first on Muhammadiyah .",
+      "originalTitle": "Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Tugas manusia hanya berikhtiar, istikama, dan berprasangka baik kepada Allah Swt atas segala kehendaknya. Sebab Allah Swt tidak akan membiarkan hamba yang sedemikian itu lapar. Hal itu dikutip Ketua Lembaga Resiliensi Bencana (LRB) Pimpinan Pusat (PP) Muhammadiyah, sekaligus sesepuh Kampung Kauman Jogja, Budi Setiawan mengutip kisah keteguhan hati Soepinah Isti Kasiyati atau […] The post Soepinah Kasiyati, Keteguhan Perempuan di Balik Perjuangan Kasman Singodimedjo appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2024/11/Budi-Setiawan-scaled.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:29:37+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/soepinah-kasiyati-keteguhan-perempuan-di-balik-perjuangan-kasman-singodimedjo"
+    },
+    {
+      "id": "3ddc62e7ae443abd",
+      "title": "SAR Padang: Banjir di Sumbar telan satu korban jiwa",
+      "description": "Kantor Pencarian dan Pertolongan (SAR) Padang, Sumatera Barat merilis bencana banjir yang melanda provinsi setempat ...",
+      "originalTitle": "SAR Padang: Banjir di Sumbar telan satu korban jiwa",
+      "originalDescription": "Kantor Pencarian dan Pertolongan (SAR) Padang, Sumatera Barat merilis bencana banjir yang melanda provinsi setempat ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/1001465501.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:19:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926826/sar-padang-banjir-di-sumbar-telan-satu-korban-jiwa"
+    },
+    {
+      "id": "e3c91b14d49bb846",
+      "title": "RI dan Arab Saudi membahas persiapan haji 2027",
+      "description": "Wakil Menteri Haji dan Umrah RI Dahnil Anzar Simanjuntak menggelar pertemuan dengan Wakil Menteri Haji dan Umrah Arab ...",
+      "originalTitle": "RI dan Arab Saudi membahas persiapan haji 2027",
+      "originalDescription": "Wakil Menteri Haji dan Umrah RI Dahnil Anzar Simanjuntak menggelar pertemuan dengan Wakil Menteri Haji dan Umrah Arab ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23427.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:18:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926823/ri-dan-arab-saudi-membahas-persiapan-haji-2027"
+    },
+    {
+      "id": "ee2ad23465fc3d08",
+      "title": "Banjir Padang rendam Tunggul Hitam, 455 warga dievakuasi dan ratusan mengungsi",
+      "description": "Foto udara banjir yang merendam permukiman di kawasan Tunggul Hitam, Padang, Sumatera Barat, Jumat (18/12/2026). Badan ...",
+      "originalTitle": "Banjir Padang rendam Tunggul Hitam, 455 warga dievakuasi dan ratusan mengungsi",
+      "originalDescription": "Foto udara banjir yang merendam permukiman di kawasan Tunggul Hitam, Padang, Sumatera Barat, Jumat (18/12/2026). Badan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Banjir-rendam-kota-Padang-181226-Ief-1.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:16:55+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5926817/banjir-padang-rendam-tunggul-hitam-455-warga-dievakuasi-dan-ratusan-mengungsi"
+    },
+    {
+      "id": "a311f5301f4563ea",
+      "title": "Balita di Bali Diduga Diculik Saat Main Depan Rumah, 2 Pelaku Ditangkap",
+      "description": "Balita perempuan berinisial AIM diduga diculik ketika bermain di depan rumahnya di Jalan Teuku Umar Barat, Denpasar Barat, Kota Denpasar, Bali.",
+      "originalTitle": "Balita di Bali Diduga Diculik Saat Main Depan Rumah, 2 Pelaku Ditangkap",
+      "originalDescription": "Balita perempuan berinisial AIM diduga diculik ketika bermain di depan rumahnya di Jalan Teuku Umar Barat, Denpasar Barat, Kota Denpasar, Bali.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/dua-terduga-penculik-anak-di-denpasar-1797565303279_169.png?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:09:30+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8803388/balita-di-bali-diduga-diculik-saat-main-depan-rumah-2-pelaku-ditangkap"
+    },
+    {
+      "id": "dd47e171849ff0e2",
+      "title": "Emas Galeri24-UBS Rp2,3 jutaan, Antam Rp2,5 juta per gram di Pegadaian",
+      "description": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat, pukul 10.40 WIB, untuk jenama Galeri24 dan UBS berada di ...",
+      "originalTitle": "Emas Galeri24-UBS Rp2,3 jutaan, Antam Rp2,5 juta per gram di Pegadaian",
+      "originalDescription": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat, pukul 10.40 WIB, untuk jenama Galeri24 dan UBS berada di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/01/05/emas-sumbang-inflasi-terbesar-sepanjang-2025-2700799.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:04:16+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926802/emas-galeri24-ubs-rp23-jutaan-antam-rp25-juta-per-gram-di-pegadaian"
+    },
+    {
+      "id": "c675e67949814198",
+      "title": "Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia",
+      "description": "MUHAMMADIYAH.OR.ID, JEPANG – Pelindungan Pekerja Migran Indonesia (PMI) perlu dibangun melalui tiga aspek utama, yakni kepastian legalitas dan pemenuhan hak pekerja, peningkatan kapasitas dan keterampilan, serta penguatan komunitas sebagai jaringan dukungan dan perlindungan bersama. Hal tersebut disampaikan Ketua Pimpinan Pusat (PP) Muhammadiyah yang juga merupakan Anggota Dewan Pertimbangan Presiden (Wantimpres) Republik Indonesia, Syafiq A. Mughni, […] The post Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia appeared first on Muhammadiyah .",
+      "originalTitle": "Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JEPANG – Pelindungan Pekerja Migran Indonesia (PMI) perlu dibangun melalui tiga aspek utama, yakni kepastian legalitas dan pemenuhan hak pekerja, peningkatan kapasitas dan keterampilan, serta penguatan komunitas sebagai jaringan dukungan dan perlindungan bersama. Hal tersebut disampaikan Ketua Pimpinan Pusat (PP) Muhammadiyah yang juga merupakan Anggota Dewan Pertimbangan Presiden (Wantimpres) Republik Indonesia, Syafiq A. Mughni, […] The post Syafiq A. Mughni Ungkap Tiga Kunci Pelindungan Pekerja Migran Indonesia appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Syafiq-A.-Mughni-Ungkap-Tiga-Kunci-Pelindungan-Pekerja-Migran-Indonesia.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:04:00+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/syafiq-a-mughni-ungkap-tiga-kunci-pelindungan-pekerja-migran-indonesia"
+    },
+    {
+      "id": "755204d59c192552",
+      "title": "Menag minta pejabat Kemenag percepat penyelesaian urusan birokrasi",
+      "description": "Menteri Agama Nasaruddin Umar menginstruksikan jajaran pejabat Eselon I Kementerian Agama mempercepat penyelesaian ...",
+      "originalTitle": "Menag minta pejabat Kemenag percepat penyelesaian urusan birokrasi",
+      "originalDescription": "Menteri Agama Nasaruddin Umar menginstruksikan jajaran pejabat Eselon I Kementerian Agama mempercepat penyelesaian ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23431.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:01:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926796/menag-minta-pejabat-kemenag-percepat-penyelesaian-urusan-birokrasi"
+    },
+    {
+      "id": "27a0fb4cbc115365",
+      "title": "Jepang usulkan verifikasi usia pengguna medsos dan gim daring",
+      "description": "Panel pemerintah Jepang, Jumat, mengusulkan kewajiban verifikasi usia dan penilaian risiko bagi platform media sosial ...",
+      "originalTitle": "Jepang usulkan verifikasi usia pengguna medsos dan gim daring",
+      "originalDescription": "Panel pemerintah Jepang, Jumat, mengusulkan kewajiban verifikasi usia dan penilaian risiko bagi platform media sosial ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/bendera-Jepang.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T04:00:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926793/jepang-usulkan-verifikasi-usia-pengguna-medsos-dan-gim-daring"
+    },
+    {
+      "id": "fd56f8557ec96685",
+      "title": "HP Korban Hilang, Pembunuh Pasutri Bos Toko 175 Masih Misterius",
+      "description": "Pasangan suami istri (pasutri) tewas di dalam toko mereka di Jalan Suyudono, Bulustalan, Kota Semarang, Jawa Tengah. Pembunuh pasutri itu masih jadi misteri.",
+      "originalTitle": "HP Korban Hilang, Pembunuh Pasutri Bos Toko 175 Masih Misterius",
+      "originalDescription": "Pasangan suami istri (pasutri) tewas di dalam toko mereka di Jalan Suyudono, Bulustalan, Kota Semarang, Jawa Tengah. Pembunuh pasutri itu masih jadi misteri.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/17/pembunuhan-di-semarang-1797499478156_169.jpeg?w=360&q=90",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T03:54:16+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8803373/hp-korban-hilang-pembunuh-pasutri-bos-toko-175-masih-misterius"
+    },
+    {
+      "id": "3e16ccbbfe6a1b05",
+      "title": "Orang Israel memblokir jalan dalam protes anti‑pemerintah yang keras.",
+      "description": "Polisi Israel menggunakan meriam air dan granat kejut terhadap para pengunjuk rasa anti-pemerintah yang memblokir jalan-jalan di Yerusalem.",
+      "originalTitle": "Israelis block roads in violent anti-government protests",
+      "originalDescription": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-03.46.25-1797565749.png?resize=1200%2C675",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T03:53:14+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests"
+    },
     {
       "id": "6800deb4103d1db5",
       "title": "Perkuat Pelindungan Pekerja Migran, Muhammadiyah Optimalkan Jaringan Diaspora di Jepang",
@@ -1743,13 +2069,13 @@
     {
       "id": "8284b49aa730b409",
       "title": "العربية السعودية ميمباكا بيرمينان بيرتوكاران ميريه إنترناسيونال يانغ ميلاكوكان بيمبلاجاران دي 133 نيغارا",
-      "description": "RIYADH — Saudi Arabia began accepting international trademark registration applications on Thursday, enabling individuals and businesses to seek trademark protection across a system covering 133 countries. The Saudi Authority for Intellectual Property (SAIP) announced the move following the entry into force of the Madrid Protocol in the Kingdom on October 8, 2026, aiming to enhance economic competitiveness and facilitate doing business. Under the system, applicants can submit a single international application in one language and pay international fees in a single currency, eliminating the need to file separate applications in each target country. The system also enables investors and companies in member countries to seek trademark protection in Saudi Arabia through their international applications, supporting investment inflows and strengthening intellectual property rights protection in the Saudi market. SAIP clarified that applicants seeking international registration must have an existing national trademark application or registration with the authority, acting as the Office of Origin. Applicants can then complete the international application procedures and select the countries in which they wish to protect their trademarks. The granting of trademark protection remains subject to an independent examination by the intellectual property office of each selected country, in accordance with its respective regulations.",
+      "description": "RIYADH — Arab Saudi mulai menerima permohonan pendaftaran merek dagang internasional pada hari Kamis, memungkinkan individu dan perusahaan untuk mencari perlindungan merek dagang melalui sistem yang mencakup 133 negara. Otoritas Saudi untuk Kekayaan Intelektual (SAIP) mengumumkan langkah tersebut setelah berlakunya Protokol Madrid di Kerajaan pada 8 Oktober 2026, dengan tujuan meningkatkan daya saing ekonomi dan mempermudah berbisnis. Dalam sistem ini, pemohon dapat mengajukan satu permohonan internasional dalam satu bahasa dan membayar biaya internasional dalam satu mata uang, menghilangkan kebutuhan untuk mengajukan permohonan terpisah di setiap negara target. Sistem ini juga memungkinkan investor dan perusahaan di negara anggota untuk mencari perlindungan merek dagang di Arab Saudi melalui permohonan internasional mereka, mendukung aliran investasi dan memperkuat perlindungan hak kekayaan intelektual di pasar Saudi. SAIP menjelaskan bahwa pemohon yang mengajukan pendaftaran internasional harus memiliki permohonan atau pendaftaran merek dagang nasional yang sudah ada dengan otoritas, yang berperan sebagai Kantor Asal. Pemohon kemudian dapat menyelesaikan prosedur permohonan internasional dan memilih negara-negara di mana mereka ingin melindungi merek dagangnya. Pemberian perlindungan merek dagang tetap tergantung pada pemeriksaan independen oleh kantor kekayaan intelektual masing-masing negara yang dipilih, sesuai dengan peraturan masing-masing.",
       "originalTitle": "Saudi Arabia opens international trademark registration covering 133 countries",
       "originalDescription": "RIYADH — Saudi Arabia began accepting international trademark registration applications on Thursday, enabling individuals and businesses to seek trademark protection across a system covering 133 countries. The Saudi Authority for Intellectual Property (SAIP) announced the move following the entry into force of the Madrid Protocol in the Kingdom on October 8, 2026, aiming to enhance economic competitiveness and facilitate doing business. Under the system, applicants can submit a single international application in one language and pay international fees in a single currency, eliminating the need to file separate applications in each target country. The system also enables investors and companies in member countries to seek trademark protection in Saudi Arabia through their international applications, supporting investment inflows and strengthening intellectual property rights protection in the Saudi market. SAIP clarified that applicants seeking international registration must have an existing national trademark application or registration with the authority, acting as the Office of Origin. Applicants can then complete the international application procedures and select the countries in which they wish to protect their trademarks. The granting of trademark protection remains subject to an independent examination by the intellectual property office of each selected country, in accordance with its respective regulations.",
-      "translated": false,
-      "translationStatus": "partial",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811343.webp",
       "category": "Arab Saudi",
       "tags": [
@@ -1868,13 +2194,13 @@
     {
       "id": "5fc7b2bb14a69b1c",
       "title": "Penghargaan pada Eisenkot oleh penghargaan pada Eisenkot dari penghargaan pada Eisenkot di belakang dan Arab mahu membantu membawa imajinasi internasional Israel kembali ke depan",
-      "description": "Eisenkot's western and Arab cheerleaders want to save Israel's international image Submitted by Joseph Massad on Thu, 12/17/2026 - 12:38 The former army chief is celebrated as a progressive alternative to Netanyahu even as he continues the genocide of Palestinians in Gaza Israeli Prime Minister Gadi Eisenkot is congratulated in the Knesset in Jerusalem after his government won a confidence vote on 10 December 2026 (Abir Sultan/Pool via Reuters) Off Since assuming office as prime minister on 10 December, Israeli genocidaire Gadi Eisenkot, a former army chief and author of Israel's \" Dahiya Doctrine \" of mass destruction targeting civilians, who served in then Prime Minister Benjamin Netanyahu's emergency \"War Cabinet\" from October 2023 to June 2024, has been cheered on by western and Arab governments and their liberal pundits . They celebrate him as a progressive alternative to the genocidaire Netanyahu, not incorrectly representing Eisenkot as someone who will save Israel from the global opprobrium to which it has been subjected for the last three years. They even call on Palestinians to celebrate Eisenkot's victory , made possible by the support of the so-called \"Arab\" parties in Israel, which represent Palestinian citizens of the settler-colony, and whose MPs in the Knesset, Israel's parliament, either shamefully voted to approve his government or abstained, thus allowing it to take office. Yet, and to the credit of western cheerleaders, none of them pointed to Eisenkot not being genocidal towards the Palestinians or claimed that he would in any way be less genocidal than Netanyahu. Expectedly, the US embassy in occupied Jerusalem declared: \"The United States looks forward to continuing our close partnership with Israel and advancing our shared priorities and interests, including coordination on countering Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-point Gaza Peace Plan.\" European leaders from Norway, France , Germany ,",
+      "description": "Para pendukung Barat dan Arab Eisenkot ingin menyelamatkan citra internasional Israel\n\nDikirim oleh Joseph Massad pada Kamis, 17/12/2026 - 12:38\n\nMantan panglima militer dipuji sebagai alternatif progresif dari Netanyahu, meskipun ia terus melakukan genosida terhadap warga Palestina di Gaza\n\nPerdana Menteri Israel Gadi Eisenkot dirayakan di Knesset di Yerusalem setelah pemerintahannya memenangkan mosi kepercayaan pada 10 Desember 2026 (Abir Sultan/Pool via Reuters)\n\nSejak menjabat sebagai perdana menteri pada 10 Desember, Gadi Eisenkot, seorang pembantai genosida Israel, mantan panglima militer, dan penulis \"Doktrin Dahiya\" Israel tentang penghancuran massal yang menargetkan warga sipil, yang menjabat di \"Kabinet Perang\" darurat Perdana Menteri saat itu Benjamin Netanyahu dari Oktober 2023 hingga Juni 2024, telah mendapat dukungan dari pemerintah-pemerintah Barat dan Arab serta para komentator liberal mereka.\n\nMereka merayakannya sebagai alternatif progresif dari Netanyahu si pembantai genosida, dengan tidak salah menggambarkan Eisenkot sebagai seseorang yang akan menyelamatkan Israel dari celaan global yang telah dialaminya selama tiga tahun terakhir. Mereka bahkan menyerukan agar warga Palestina merayakan kemenangan Eisenkot, yang dimungkinkan oleh dukungan dari partai-partai \"Arab\" di Israel, yang mewakili warga negara Palestina di koloni pemukim, dan anggota parlemen mereka di Knesset, parlemen Israel, yang dengan memalukan memilih untuk menyetujui pemerintahannya atau abstain, sehingga memungkinkan pemerintahannya untuk menjabat.\n\nNamun, dan sebagai pujian bagi para pendukung Barat, tidak satu pun dari mereka menunjukkan bahwa Eisenkot tidak melakukan genosida terhadap warga Palestina atau mengklaim bahwa ia akan sedikit pun kurang melakukan genosida dibandingkan Netanyahu.\n\nSeperti yang diharapkan, kedutaan besar AS di Yerusalem yang diduduki menyatakan: \"Amerika Serikat menantikan untuk melanjutkan kemitraan erat kami dengan Israel dan memajukan prioritas ser",
       "originalTitle": "Eisenkot's western and Arab cheerleaders want to save Israel's international image",
-      "originalDescription": "Eisenkot's western and Arab cheerleaders want to save Israel's international image Submitted by Joseph Massad on Thu, 12/17/2026 - 12:38 The former army chief is celebrated as a progressive alternative to Netanyahu even as he continues the genocide of Palestinians in Gaza Israeli Prime Minister Gadi Eisenkot is congratulated in the Knesset in Jerusalem after his government won a confidence vote on 10 December 2026 (Abir Sultan/Pool via Reuters) Off Since assuming office as prime minister on 10 December, Israeli genocidaire Gadi Eisenkot, a former army chief and author of Israel's \" Dahiya Doctrine \" of mass destruction targeting civilians, who served in then Prime Minister Benjamin Netanyahu's emergency \"War Cabinet\" from October 2023 to June 2024, has been cheered on by western and Arab governments and their liberal pundits . They celebrate him as a progressive alternative to the genocidaire Netanyahu, not incorrectly representing Eisenkot as someone who will save Israel from the global opprobrium to which it has been subjected for the last three years. They even call on Palestinians to celebrate Eisenkot's victory , made possible by the support of the so-called \"Arab\" parties in Israel, which represent Palestinian citizens of the settler-colony, and whose MPs in the Knesset, Israel's parliament, either shamefully voted to approve his government or abstained, thus allowing it to take office. Yet, and to the credit of western cheerleaders, none of them pointed to Eisenkot not being genocidal towards the Palestinians or claimed that he would in any way be less genocidal than Netanyahu. Expectedly, the US embassy in occupied Jerusalem declared: \"The United States looks forward to continuing our close partnership with Israel and advancing our shared priorities and interests, including coordination on countering Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-point Gaza Peace Plan.\" European leaders from Norway, France , Germany ,",
-      "translated": false,
-      "translationStatus": "partial",
+      "originalDescription": "Eisenkot's western and Arab cheerleaders want to save Israel's international image Submitted by Joseph Massad on Thu, 12/17/2026 - 12:38 The former army chief is celebrated as a progressive alternative to Netanyahu even as he continues the genocide of Palestinians in Gaza Israeli Prime Minister Gadi Eisenkot is congratulated in the Knesset in Jerusalem after his government won a confidence vote on 10 December 2026 (Abir Sultan/Pool via Reuters) Off Since assuming office as prime minister on 10 December, Israeli genocidaire Gadi Eisenkot, a former army chief and author of Israel's \" Dahiya Doctrine \" of mass destruction targeting civilians, who served in then Prime Minister Benjamin Netanyahu's emergency \"War Cabinet\" from October 2023 to June 2024, has been cheered on by western and Arab governments and their liberal pundits . They celebrate him as a progressive alternative to the genocidaire Netanyahu, not incorrectly representing Eisenkot as someone who will save Israel from the global opprobrium to which it has been subjected for the last three years. They even call on Palestinians to celebrate Eisenkot's victory , made possible by the support of the so-called \"Arab\" parties in Israel, which represent Palestinian citizens of the settler-colony, and whose MPs in the Knesset, Israel's parliament, either shamefully voted to approve his government or abstained, thus allowing it to take office. Yet, and to the credit of western cheerleaders, none of them pointed to Eisenkot not being genocidal towards the Palestinians or claimed that he would in any way be less genocidal than Netanyahu. Expectedly, the US embassy in occupied Jerusalem declared: \"The United States looks forward to continuing our close partnership with Israel and advancing our shared priorities and interests, including coordination on countering Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-point Gaza Peace Plan.\" European leaders from Norway, France , Germany , ",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-12-10T205848Z_652767332_RC275PATOE9S_RTRMADP_3_ISRAEL-POLITICS%281%29.jpg.jpg?itok=lmFd7Y1t",
       "category": "Palestina",
       "tags": [
@@ -1917,19 +2243,20 @@
     },
     {
       "id": "2e9399903de50fc6",
-      "title": "King Salman and Crown Prince offer condolences over death of former Canadian PM",
-      "description": "RIYADH — Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman offered condolences over the death of former Canadian Prime Minister Paul Martin. In a cable sent to Governor General of Canada Louise Arbour, King Salman expressed his deepest condolences and sincere sympathy to the governor general, Martin's family, and the friendly people of Canada. In cables sent to Governor General of Canada Louise Arbour and Prime Minister Mark Carney, the Crown Prince expressed his deepest condolences and sincere sympathy to the governor general, prime minister, and Martin's family. The Crown Prince wished the governor general and the prime minister continued health and well-being.",
+      "title": "Raja Salman dan Pangeran Mahkota menyampaikan belasungkawa atas kematian mantan Perdana Menteri Kanada.",
+      "description": "RIYADH — Penjaga Dua Masjid Suci, Raja Salman dan Pangeran Mahkota serta Perdana Menteri Mohammed bin Salman menyampaikan belasungkawa atas kematian mantan Perdana Menteri Kanada Paul Martin.  \nDalam sebuah kabel yang dikirim kepada Gubernur Jenderal Kanada Louise Arbour, Raja Salman menyatakan belasungkawa terdalamnya dan simpati tulus kepada Gubernur Jenderal, keluarga Martin, dan rakyat Kanada yang bersahabat.  \nDalam kabel yang dikirim kepada Gubernur Jenderal Kanada Louise Arbour dan Perdana Menteri Mark Carney, Pangeran Mahkota menyatakan belasungkawa terdalamnya dan simpati tulus kepada Gubernur Jenderal, Perdana Menteri, dan keluarga Martin.  \nPangeran Mahkota mengharapkan kesehatan dan kesejahteraan yang berkelanjutan bagi Gubernur Jenderal dan Perdana Menteri.",
       "originalTitle": "King Salman and Crown Prince offer condolences over death of former Canadian PM",
       "originalDescription": "RIYADH — Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman offered condolences over the death of former Canadian Prime Minister Paul Martin. In a cable sent to Governor General of Canada Louise Arbour, King Salman expressed his deepest condolences and sincere sympathy to the governor general, Martin's family, and the friendly people of Canada. In cables sent to Governor General of Canada Louise Arbour and Prime Minister Mark Carney, the Crown Prince expressed his deepest condolences and sincere sympathy to the governor general, prime minister, and Martin's family. The Crown Prince wished the governor general and the prime minister continued health and well-being.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811325.webp",
       "category": "Arab Saudi",
       "tags": [
         "Arab Saudi",
-        "Haji dan Umrah"
+        "Haji dan Umrah",
+        "Masjid dan Peradaban"
       ],
       "source": "Saudi Gazette",
       "sources": [
@@ -2068,14 +2395,14 @@
     },
     {
       "id": "7f5209b9ea79550d",
-      "title": "Saudi FM arrives in Berlin for crucial R4-E4 talks on regional de-escalation",
-      "description": "BERLIN — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan arrived in the German capital Berlin on Thursday to attend a meeting of the foreign ministers of the Regional Quartet (R4) with their counterparts from the European Quartet (E4) scheduled for Friday. The R4 comprises of Saudi Arabia, Egypt, Pakistan, and Türkiye, while the E4 consists of Germany, France, Italy, and the United Kingdom. The meeting aims to strengthen consultations and coordinate positions on key current issues. The foreign ministers will discuss diplomatic efforts to de-escalate and contain tensions, and enhance regional and international security and stability.",
+      "title": "Kementerian Luar Negeri Saudi tiba di Berlin untuk pertemuan penting R4‑E4 tentang de‑escalasi regional.",
+      "description": "Prins Faisal bin Farhan, Menteri Luar Negeri Arab Saudi, tiba di ibu kota Jerman, Berlin, pada hari Kamis untuk menghadiri pertemuan para Menteri Luar Negeri Kuartet Regional (R4) dengan rekan-rekan mereka dari Kuartet Eropa (E4) yang dijadwalkan pada hari Jumat.  \n\nR4 terdiri dari Arab Saudi, Mesir, Pakistan, dan Türkiye, sedangkan E4 terdiri dari Jerman, Prancis, Italia, dan United Kingdom.  \n\nPertemuan ini bertujuan memperkuat konsultasi dan mengkoordinasikan posisi mengenai isu-isu utama saat ini.  \n\nPara Menteri Luar Negeri akan membahas upaya diplomatik untuk mengurangi eskalasi dan mengendalikan ketegangan, serta meningkatkan keamanan dan stabilitas regional serta internasional.",
       "originalTitle": "Saudi FM arrives in Berlin for crucial R4-E4 talks on regional de-escalation",
       "originalDescription": "BERLIN — Saudi Minister of Foreign Affairs Prince Faisal bin Farhan arrived in the German capital Berlin on Thursday to attend a meeting of the foreign ministers of the Regional Quartet (R4) with their counterparts from the European Quartet (E4) scheduled for Friday. The R4 comprises of Saudi Arabia, Egypt, Pakistan, and Türkiye, while the E4 consists of Germany, France, Italy, and the United Kingdom. The meeting aims to strengthen consultations and coordinate positions on key current issues. The foreign ministers will discuss diplomatic efforts to de-escalate and contain tensions, and enhance regional and international security and stability.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811306.webp",
       "category": "Arab Saudi",
       "tags": [
@@ -2143,14 +2470,14 @@
     },
     {
       "id": "6a3959878e5bf428",
-      "title": "Cold wave to sweep several Saudi regions through Monday",
-      "description": "RIYADH — The National Center for Meteorology (NCM) has forecast a significant drop in temperatures from Friday through Monday across Northern Borders, Al-Jouf, Tabuk, and Hail regions, as well as the northern parts of Madinah region, with minimum temperatures expected to range from -4°C to -2°C. The cold wave will also affect Qassim region and the northern parts of Riyadh and Eastern Province from Saturday through Monday, with minimum temperatures expected to range from 2°C to 7°C. The center called on the public to stay informed by following the latest weather reports and alerts through its official website and social media channels.Meanwhile, moderate rain experienced in Al-Wajh governorate in the northwestern Tabuk region on Thursday.",
+      "title": "موجة باردة ستجتاح عدة مناطق في المملكة العربية السعودية حتى يوم الاثنين",
+      "description": "الرياض - مركز الأرصاد الوطني (NCM) يتنبأ بانخفاض ملحوظ في درجات الحرارة من يوم الجمعة حتى الاثنين في مناطق الحدود الشمالية، والجوف، وتبوك، وحائل، بالإضافة إلى الأجزاء الشمالية لمنطقة المدينة المنورة، حيث من المتوقع أن تتراوح درجات الحرارة الدنيا ما بين 4°C إلى 2°C. ستؤثر موجة البرد أيضاً على منطقة القصيم والأجزاء الشمالية لمنطقتي الرياض والمنطقة الشرقية من يوم السبت حتى الاثنين، حيث من المتوقع أن تتراوح درجات الحرارة الدنيا ما بين 10°C إلى 7°C. المركز يناشد الجمهور بالبقاء على اطلاع بمتابعة أحدث التقارير والتحذيرات الجوية عبر الموقع الإلكتروني الرسمي والقنوات الاجتماعية الخاصة به. وفي الوقت نفسه، شهدت محافظة الوجه في منطقة تبوك الشمالية الغربية هطول أمطار معتدلة يوم الخميس.",
       "originalTitle": "Cold wave to sweep several Saudi regions through Monday",
       "originalDescription": "RIYADH — The National Center for Meteorology (NCM) has forecast a significant drop in temperatures from Friday through Monday across Northern Borders, Al-Jouf, Tabuk, and Hail regions, as well as the northern parts of Madinah region, with minimum temperatures expected to range from -4°C to -2°C. The cold wave will also affect Qassim region and the northern parts of Riyadh and Eastern Province from Saturday through Monday, with minimum temperatures expected to range from 2°C to 7°C. The center called on the public to stay informed by following the latest weather reports and alerts through its official website and social media channels.Meanwhile, moderate rain experienced in Al-Wajh governorate in the northwestern Tabuk region on Thursday.",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811234.webp",
       "category": "Arab Saudi",
       "tags": [
@@ -2444,14 +2771,14 @@
     },
     {
       "id": "e3b9cca233fc6630",
-      "title": "Saudi Arabia to localize 16 transport and logistics professions, effective June 17, 2027",
-      "description": "RIYADH — Saudi Arabia is set to introduce localization requirements for 16 professions across the transport and logistics sector, with Saudization rates reaching up to 70 percent in private sector establishments from June 17, 2027, in a major move to expand employment opportunities for Saudi citizens.The Ministry of Human Resources and Social Development, in partnership with the Ministry of Transport and Logistics, announced the decision as part of efforts to create quality jobs for Saudi men and women across the Kingdom and boost their participation in the labor market.The decisions set a localization rate of 50 percent for the professions of port manager, ports operations manager, and maritime transport manager at establishments employing one or more workers. The same rate applies to the professions of railway electrician and railway mechanic in the railway maintenance sector at establishments employing three or more workers. These requirements will be implemented in accordance with the definitions, occupational titles, and conditions specified in the procedural guide. The decisions also cover the localization of eight professions in the maritime and ports sector at a rate of 30 percent, including ship master, marine navigator, vessel traffic controller, and port controller. The profession of freight broker will be localized at a rate of 35 percent. Both rates will apply to establishments employing three or more workers. The decisions set a localization rate of 70 percent for the profession of bus driver in government educational transportation services. In private educational transportation services, localization of the same profession will be implemented in three phases: 35 percent effective June 17, 2027; 55 percent effective June 18, 2028; and 70 percent effective June 17, 2029. In addition, the profession of heavy truck driver will be localized at a rate of 20 percent in vehicle towing and recovery services. The ministry granted establishments covered by the",
+      "title": "العربية السعودية ميمبناركان ساهبات 16 بيربيكان ترانسبورت دان لوجستيك دياداكان ساي ، إيتو أكان ديباهاس دي سيكتور بيرتانيان دان كيبوتوسان بيداغانغ ، سيبيلوم ميلاكوكان بيرداغانغان دي تاهون 2027 تاهون 17 جون.",
+      "description": "الرياض - المملكة العربية السعودية مُعدة لتطبيق متطلبات توطين المهن لـ 16 مهنة في قطاع النقل والخدمات اللوجستية. تصل نسبة التوطين إلى 70% للمؤسسات الخاصة في قطاع النقل والخدمات اللوجستية بدءًا من 17 يونيو 2027. تأتي هذه الخطوة في إطار الجهود المبذولة لتوفير فرص عمل ذات جودة للمواطنين والمواطنات السعوديين وتعزيز مشاركتهم في سوق العمل.\n\nوزارة الموارد البشرية والتنمية الاجتماعية بالتعاون مع وزارة النقل والخدمات اللوجستية أعلنت عن هذه القرارات كجزء من مساعيها لتحسين مشاركة القوى العاملة السعودية في مختلف القطاعات الاقتصادية.\n\nتتضمن القرارات توطين 16 مهنة في قطاع النقل والخدمات اللوجستية، حيث تصل نسبة التوطين إلى 50% لمهن الموانئ ومديري الموانئ ومشغلي القطارات في المؤسسات التي يعمل بها ثلاثة موظفين أو أكثر. بينما تصل نسبة التوطين إلى 30% لمشغلي المركبات الثقيلة في خدمات سحب المركبات والمعدات المتضررة.\n\nتم منح المؤسسات المشمولة بالقرارات مهلة ستة أشهر للاستعداد والتحضير لمتطلبات التنفيذ والتوافق مع النسب المحددة للتوطين.\n\nتوفر وزارة الموارد البشرية والتنمية الاجتماعية حزمة من المحفزات لدعم المؤسسات في تنفيذ القرارات. تشمل هذه المحفزات تحديد وتعيين المواطنين السعوديين المؤهلين للوظائف المتاحة، توفير برامج التدريب والتأهيل، دعم التوظيف واستقرار الوظائف، وتوفير الأولوية في الوصول إلى برامج التوطين المتاحة.\n\nوزارة الموارد البشرية والتنمية الاجتماعية تحث المؤسسات المشمولة بالقرارات على مراجعة الدليل الإجرائي للحصول على معلومات مفصلة حول المهن المستهدفة ونسب التوطين وآليات الحساب لتجنب العقوبات والتدابير القانونية الناتجة عن عدم الامتثال.",
       "originalTitle": "Saudi Arabia to localize 16 transport and logistics professions, effective June 17, 2027",
-      "originalDescription": "RIYADH — Saudi Arabia is set to introduce localization requirements for 16 professions across the transport and logistics sector, with Saudization rates reaching up to 70 percent in private sector establishments from June 17, 2027, in a major move to expand employment opportunities for Saudi citizens.The Ministry of Human Resources and Social Development, in partnership with the Ministry of Transport and Logistics, announced the decision as part of efforts to create quality jobs for Saudi men and women across the Kingdom and boost their participation in the labor market.The decisions set a localization rate of 50 percent for the professions of port manager, ports operations manager, and maritime transport manager at establishments employing one or more workers. The same rate applies to the professions of railway electrician and railway mechanic in the railway maintenance sector at establishments employing three or more workers. These requirements will be implemented in accordance with the definitions, occupational titles, and conditions specified in the procedural guide. The decisions also cover the localization of eight professions in the maritime and ports sector at a rate of 30 percent, including ship master, marine navigator, vessel traffic controller, and port controller. The profession of freight broker will be localized at a rate of 35 percent. Both rates will apply to establishments employing three or more workers. The decisions set a localization rate of 70 percent for the profession of bus driver in government educational transportation services. In private educational transportation services, localization of the same profession will be implemented in three phases: 35 percent effective June 17, 2027; 55 percent effective June 18, 2028; and 70 percent effective June 17, 2029. In addition, the profession of heavy truck driver will be localized at a rate of 20 percent in vehicle towing and recovery services. The ministry granted establishments covered by the",
-      "translated": false,
-      "translationStatus": "failed",
+      "originalDescription": "RIYADH — Saudi Arabia is set to introduce localization requirements for 16 professions across the transport and logistics sector, with Saudization rates reaching up to 70 percent in private sector establishments from June 17, 2027, in a major move to expand employment opportunities for Saudi citizens.The Ministry of Human Resources and Social Development, in partnership with the Ministry of Transport and Logistics, announced the decision as part of efforts to create quality jobs for Saudi men and women across the Kingdom and boost their participation in the labor market.The decisions set a localization rate of 50 percent for the professions of port manager, ports operations manager, and maritime transport manager at establishments employing one or more workers. The same rate applies to the professions of railway electrician and railway mechanic in the railway maintenance sector at establishments employing three or more workers. These requirements will be implemented in accordance with the definitions, occupational titles, and conditions specified in the procedural guide. The decisions also cover the localization of eight professions in the maritime and ports sector at a rate of 30 percent, including ship master, marine navigator, vessel traffic controller, and port controller. The profession of freight broker will be localized at a rate of 35 percent. Both rates will apply to establishments employing three or more workers. The decisions set a localization rate of 70 percent for the profession of bus driver in government educational transportation services. In private educational transportation services, localization of the same profession will be implemented in three phases: 35 percent effective June 17, 2027; 55 percent effective June 18, 2028; and 70 percent effective June 17, 2029. In addition, the profession of heavy truck driver will be localized at a rate of 20 percent in vehicle towing and recovery services. The ministry granted establishments covered by the ",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/17/2811225.webp",
       "category": "Arab Saudi",
       "tags": [
@@ -12477,331 +12804,6 @@
       "region": "",
       "publishedAt": "2026-12-15T17:46:11+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets"
-    },
-    {
-      "id": "666b4d2f2298bf4c",
-      "title": "Tonton: Masyarakat menyentuh batas di pergerakan penghapusan penyandang jangkar besar antara Ukraine dan Rusia\n\nPelajari: Masyarakat menyentuh batas di pergerakan penghapusan penyandang jangkar besar antara Ukraine dan Rusia\n\nDalam rangka penyelesaian perang antara Ukraine dan Rusia, sekitar 700 penyandang jangkar dari kedua negara telah diperbarui melalui pergerakan penghapusan pada hari Selasa (26/07). Pergerakan ini merupakan pergerakan penghapusan besar terbesar sejak perang Rusia-Georgia tahun 2008.\n\nPenghapusan tersebut dilakukan di wilayah Krim, yang merupakan kawasan yang terpisahkan dari Rusia tahun 2014. Penghapusan ini dilakukan dengan menggunakan sekitar 1500 bus dan 1000 kendaraan lainnya.\n\nPenghapusan ini merupakan langkah penting dalam perang antara Ukraine dan Rusia, yang telah menyebabkan banyak pengawasan dan kematian. Perang ini merupakan salah satu perang terbesar di Eropa sejak perang Balkan tahun 1999.\n\nPenghapusan ini juga merupakan langkah penting untuk membantu pembangunan dan stabilisasi negara Krim. Penghapusan ini akan membantu pengawasan dan kontrol yang lebih baik di wilayah tersebut.\n\n\"Kami berharap bahwa ini akan membawa kesuksesan kepada penghapusan ini dan membantu pembangunan dan stabilisasi negara Krim,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.\n\n\"Kami berharap bahwa ini akan membantu pengawasan dan kontrol di wilayah tersebut,\" kata Vladimir Putin, Presiden Rusia.",
-      "description": "Roughly 1.000 penitentiary asalusal terb تبادل pada hari Selasa, dengan lebih banyak yang diharapkan dalam hari-hari berikutnya.",
-      "originalTitle": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "originalDescription": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "BBC World",
-      "sources": [
-        "BBC World"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T17:42:03+00:00",
-      "originalUrl": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "id": "fc610ed8ce5dc97b",
-      "title": "Menlu Arab Saudi: Keamanan Energi Tak Cukup Hanya dengan Produksi Melimpah",
-      "description": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, menegaskan keamanan energi global butuh perlindungan jalur laut dan infrastruktur vital, bukan sekadar produksi melimpah.",
-      "originalTitle": "Menlu Arab Saudi: Keamanan Energi Tak Cukup Hanya dengan Produksi Melimpah",
-      "originalDescription": "Menteri Luar Negeri Arab Saudi, Pangeran Faisal bin Farhan, menegaskan keamanan energi global butuh perlindungan jalur laut dan infrastruktur vital, bukan sekadar produksi melimpah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797355323449-puuPfj5_.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T17:27:45+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/uorjh8as7"
-    },
-    {
-      "id": "06a2e2f43c10e599",
-      "title": "Menteri pertahanan baru Israel, utusan AS membahas 'Ancaman Iran'",
-      "description": "Menteri Pertahanan baru Israel, utusan AS membahas 'Ancaman Iran' Menteri Pertahanan Israel baru Avigdor Lieberman berkata pada hari Selasa bahwa dia berbicara dengan utusan khusus Trump Steve Witkoff mengenai apa yang dia sebut \"Ancaman Iran\" di tengah ketegangan regional. Dalam sebuah pos di X, Lieberman mengatakan keduanya juga membahas Gaza dan tantangan keamanan yang dihadapi oleh Israel. \"Kami setuju untuk segera bertemu dan melanjutkan kerja sama dekat kami untuk memastikan keamanan Israel dan mempromosikan stabilitas regional\", tambahnya. Semalam saya berbicara dengan Presiden AS Donald Trump 's Special Envoy, Steve Witkoff, tentang ancaman Iran, Jalur Gaza, dan tantangan keamanan yang dihadapi Israel. Kami setuju untuk segera bertemu dan melanjutkan kerja sama kami untuk memastikan keamanan Israel dan mempromosikan stabilitas regional, meskipun secara damai -",
-      "originalTitle": "Israel’s new defence minister, US envoy discuss ‘Iranian threat’",
-      "originalDescription": "Israel’s new defence minister, US envoy discuss ‘Iranian threat’ Israel’s new Minister of Defence Avigdor Lieberman said on Tuesday that he spoke with Trump’s special envoy Steve Witkoff regarding what he called the “Iranian threat” amid ongoing regional tensions. In a post on X, Lieberman said the two also discussed Gaza and the security challenges faced by Israel. \"We agreed to meet soon and to continue our close cooperation to ensure Israel’s security and promote regional stability,\" he added. Last night I spoke with U.S. President Donald Trump’s Special Envoy, Steve Witkoff, about the Iranian threat, Gaza Strip, and the security challenges facing Israel. We agreed to meet soon and to continue our close cooperation to ensure Israel’s security and promote regional stability🇮🇱🇺🇸 @sepeacemissions — אביגדור ליברמן (@AvigdorLiberman) December 15, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T17:24:23+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat"
-    },
-    {
-      "id": "5a600e1dcb8428bd",
-      "title": "Anggota Parlemen Prancis mengecam ketidakpedulian atas kematian bayi-bayi akibat kedinginan di Gaza",
-      "description": "Anggota Parlemen Prancis Marianne Maximi menuntut masuknya bantuan ke Gaza secara segera, menyusul kematian dua bayi akibat hipotermia.",
-      "originalTitle": "French MP decries inaction over babies dying from cold in Gaza",
-      "originalDescription": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797355013.jpg?resize=1920%2C1080&quality=80",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T17:17:38+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza"
-    },
-    {
-      "id": "a9aaa570ea3024ce",
-      "title": "Menko PMK: Petugas haji harus layani jamaah penuh tanggung jawab",
-      "description": "ANTARA - Menko PMK Sugiono, Selasa (15/12), mengukuhkan 2.085 Petugas Penyelenggara Ibadah Haji (PPIH) 1448 ...",
-      "originalTitle": "Menko PMK: Petugas haji harus layani jamaah penuh tanggung jawab",
-      "originalDescription": "ANTARA - Menko PMK Sugiono, Selasa (15/12), mengukuhkan 2.085 Petugas Penyelenggara Ibadah Haji (PPIH) 1448 ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-15-234738.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T17:06:49+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5922932/menko-pmk-petugas-haji-harus-layani-jamaah-penuh-tanggung-jawab"
-    },
-    {
-      "id": "25547cf925f234f2",
-      "title": "Cuaca Berawan dan Peluang Hujan di Sejumlah Wilayah Rabu-Kamis",
-      "description": "Pusat Meteorologi Nasional memprediksi cuaca berawan hingga hujan di beberapa wilayah Arab Saudi pada Rabu dan Kamis, serta kemungkinan salju ringan di pegunungan Tabuk.",
-      "originalTitle": "Cuaca Berawan dan Peluang Hujan di Sejumlah Wilayah Rabu-Kamis",
-      "originalDescription": "Pusat Meteorologi Nasional memprediksi cuaca berawan hingga hujan di beberapa wilayah Arab Saudi pada Rabu dan Kamis, serta kemungkinan salju ringan di pegunungan Tabuk.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797352707601-4zpp65Cd.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T16:59:44+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/jgdbohpsu"
-    },
-    {
-      "id": "482d24dbae436cbf",
-      "title": "Kepala Hak Asasi Manusia PBB mengecam jumlah korban tewas hampir 300 dalam operasi anti‑geng di Haiti.",
-      "description": "Pasukan anti‑geng, termasuk pasukan Salvador, mungkin tidak menghormati hukum hak asasi manusia internasional: pejabat PBB.",
-      "originalTitle": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-      "originalDescription": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2157e9-1797347305.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T16:54:51+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive"
-    },
-    {
-      "id": "f56ebbeb7d435e3c",
-      "title": "Muzani: Al-Azhar Rencana Buka Beasiswa Non-Keagamaan untuk Mahasiswa RI",
-      "description": "Ketua MPR RI Ahmad Muzani mengungkapkan rencana Al-Azhar untuk membuka beasiswa non-keagamaan bagi mahasiswa Indonesia, memperkuat kerja sama pendidikan.",
-      "originalTitle": "Muzani: Al-Azhar Rencana Buka Beasiswa Non-Keagamaan untuk Mahasiswa RI",
-      "originalDescription": "Ketua MPR RI Ahmad Muzani mengungkapkan rencana Al-Azhar untuk membuka beasiswa non-keagamaan bagi mahasiswa Indonesia, memperkuat kerja sama pendidikan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/ketua-mpr-ahmad-muzani-bertemu-imam-besar-al-azhar-syekh-ahmed-al-tayeb-di-kantor-grand-syaikh-al-azhar-kairo-mesir-selasa-151-1797332702329_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T16:47:56+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8799930/muzani-al-azhar-rencana-buka-beasiswa-non-keagamaan-untuk-mahasiswa-ri"
-    },
-    {
-      "id": "f3eb11f383f528a7",
-      "title": "Harga produsen Saudi naik 9.1% pada bulan Oktober sebagai harga minyak bumi halus melonjak 14,9%",
-      "description": "RIYADH - Producer Index Arab Saudi (PPI) naik 9,1% pada bulan Oktober 2026 dibandingkan dengan bulan yang sama tahun lalu, didorong terutama oleh peningkatan 9,5% harga produksi, menurut Authority Umum untuk Statistik (GASTAT). Harga untuk pembuatan produk minyak murni tercatat peningkatan tahunan terbesar dalam kegiatan produksi di 14,9 persen, diikuti dengan bahan kimia dan produk kimia pada 12,8 persen, pakaian pada 12,3 persen dan logam dasar pada 11.4 persen. Harga produksi pangan meningkat sebesar 6 persen, diikuti oleh minuman pada 5.9 persen, kertas dan produk kertas pada 4.8 persen, karet dan produk plastik pada 3.7 persen, perangkat listrik pada 2.4 persen dan produk non- logam pada 2.2 persen. Sementara itu, harga di listrik, gas, uap dan penyediaan udara sektor naik sebesar 4,6 persen, sementara pasokan air, sewerage dan harga pengelolaan limbah meningkat sebesar 3.3 persen. Sebaliknya, harga untuk pembuatan produk logam buatan, tanpa mesin dan peralatan, menurun sebesar 3.7 persen, sementara harga produksi tekstil jatuh sebesar 3,4 persen. Secara bulanan, harga produser meningkat 2,6 persen pada bulan Oktober dibandingkan bulan September, didorong terutama oleh kenaikan 2,6 persen dalam harga produksi. Harga untuk pembuatan produk minyak halus meningkat sebesar 6,1 persen, diikuti dengan bahan kimia dan produk kimia sebesar 1,9 persen, sedangkan produk mineral non-metalik dan minuman minum masing-masing tercatat peningkatan 0,6 persen. Harga listrik, gas, uap, dan penyejuk udara meningkat sebesar 2,2 persen bulan, sementara pasokan air, sewerage dan harga pengelolaan limbah meningkat sebesar 0,2 persen. Producer Price Index mengukur perubahan harga produk dalam negeri berdasarkan survei industri yang beroperasi dalam produksi, energi dan kegiatan yang berhubungan.",
-      "originalTitle": "Saudi producer prices rise 9.1% in October as refined petroleum product prices surge 14.9%",
-      "originalDescription": "RIYADH — Saudi Arabia’s Producer Price Index (PPI) rose by 9.1 percent in October 2026 compared to the same month last year, driven primarily by a 9.5 percent increase in manufacturing prices, according to the General Authority for Statistics (GASTAT). Prices for the manufacture of refined petroleum products recorded the largest annual increase among manufacturing activities at 14.9 percent, followed by chemicals and chemical products at 12.8 percent, clothing at 12.3 percent and basic metals at 11.4 percent. Food manufacturing prices increased by 6 percent, followed by beverages at 5.9 percent, paper and paper products at 4.8 percent, rubber and plastic products at 3.7 percent, electrical devices at 2.4 percent and non-metallic products at 2.2 percent. Meanwhile, prices in the electricity, gas, steam and air-conditioning supply sector rose by 4.6 percent, while water supply, sewerage and waste management prices increased by 3.3 percent. In contrast, prices for the manufacture of fabricated metal products, excluding machinery and equipment, declined by 3.7 percent, while textile manufacturing prices fell by 3.4 percent. On a monthly basis, producer prices increased by 2.6 percent in October compared to September, driven primarily by a 2.6 percent rise in manufacturing prices. Prices for the manufacture of refined petroleum products increased by 6.1 percent, followed by chemicals and chemical products at 1.9 percent, while non-metallic mineral products and beverages each recorded a 0.6 percent increase. Prices in the electricity, gas, steam and air-conditioning supply sector rose by 2.2 percent month-on-month, while water supply, sewerage and waste management prices increased by 0.2 percent. The Producer Price Index measures changes in domestic product prices based on a survey of industrial establishments operating in manufacturing, energy and utility-related activities.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810150.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T16:47:40+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666991/saudi-arabia/saudi-producer-prices-rise-91-in-october-as-refined-petroleum-product-prices-surge-149"
-    },
-    {
-      "id": "e1f67df16d6ed5ba",
-      "title": "Harga grosir Saudi naik 5,9% pada bulan November sebagai dasar harga kimia lonjakan 34,8%",
-      "description": "RIYADH - Swedia Arab Saudi Harga Index (WPI) naik 5.9 persen pada bulan November 2026 dibandingkan dengan bulan yang sama tahun lalu, didorong terutama dengan meningkatnya harga bahan kimia dasar, produk minyak dan barang pertanian halus, menurut Otoritas Umum untuk Statistik (GASAT). Harga dari barang-barang yang dapat diangkut, termasuk produk logam, mesin dan peralatan, meningkat 11 persen tahun - tahun, didorong oleh lonjakan 34,8 persen dalam harga kimia dasar dan peningkatan 7.3 persen produk minyak bumi dan harga bahan bakar. Harga pertanian dan produk perikanan naik sebesar 5,5 persen, mencerminkan peningkatan harga produk pertanian 6,9 persen dan kenaikan 2,8 persen harga hewan hidup dan produk hewan. Harga-harga produk makanan, minuman, tembakau dan tekstil meningkat menjadi 1,2 persen, didorong oleh kenaikan harga daging, ikan, buah-buahan, sayuran dan minyak, dan peningkatan 0.9 persen harga produk pabrik gandum, pati dan produk makanan lainnya. Harga bunga dan mineral naik sebesar 2,2 persen, mencerminkan peningkatan harga batu dan pasir. Sebaliknya, harga produk logam, mesin dan peralatan menurun sebesar 1 persen, didorong penurunan 6,5 persen dalam harga logam dasar dan penurunan 1,2 persen dalam harga perangkat medis dan presisi mengukur instrumen. Secara bulanan, harga grosir naik sebesar 0,7 persen pada bulan November dibandingkan dengan Oktober 2026, didorong oleh peningkatan 1,7 persen dari harga barang-barang transportasi lainnya, termasuk produk logam, mesin dan peralatan. Harga bahan kimia dasar meningkat 3,9 persen bulan-bulan, sedangkan harga produk minyak bumi dan bahan bakar naik sebesar 1,7 persen. Sementara itu, harga produk logam, mesin dan peralatan menurun sebesar 0,5 persen, sementara harga produk makanan, minuman, tembakau dan tekstil, serta barang-barang dan mineral, jatuh sebesar 0.1 persen masing-masing. Harga pertanian dan produk perikanan tetap stabil. The Whilosale Price Index mengukur pergerakan harga barang sebelum tahap rit",
-      "originalTitle": "Saudi wholesale prices rise 5.9% in November as basic chemical prices surge 34.8%",
-      "originalDescription": "RIYADH — Saudi Arabia’s Wholesale Price Index (WPI) rose by 5.9 percent in November 2026 compared to the same month last year, driven primarily by rising prices of basic chemicals, refined petroleum products and agricultural goods, according to the General Authority for Statistics (GASTAT). Prices of other transportable goods, excluding metal products, machinery and equipment, increased by 11 percent year-on-year, driven by a 34.8 percent surge in basic chemical prices and a 7.3 percent increase in refined petroleum products and fuel prices. Prices of agriculture and fishery products rose by 5.5 percent, reflecting a 6.9 percent increase in agricultural product prices and a 2.8 percent rise in prices of live animals and animal products. Prices of food products, beverages, tobacco and textiles increased by 1.2 percent, driven by a 1.8 percent rise in prices of meat, fish, fruits, vegetables and oils, and a 0.9 percent increase in prices of grain mill products, starches and other food products. Prices of ores and minerals rose by 2.2 percent, reflecting an equivalent increase in stone and sand prices.In contrast, prices of metal products, machinery and equipment declined by 1 percent, driven by a 6.5 percent decrease in base metal prices and a 1.2 percent decline in prices of medical devices and precision measuring instruments. On a monthly basis, wholesale prices rose by 0.7 percent in November compared to October 2026, driven by a 1.7 percent increase in prices of other transportable goods, excluding metal products, machinery and equipment. Basic chemical prices increased by 3.9 percent month-on-month, while prices of refined petroleum products and fuels rose by 1.7 percent. Meanwhile, prices of metal products, machinery and equipment declined by 0.5 percent, while prices of food products, beverages, tobacco and textiles, as well as ores and minerals, fell by 0.1 percent each. Prices of agriculture and fishery products remained stable. The Wholesale Price Index meas",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810148.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T16:40:50+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666990/saudi-arabia/saudi-wholesale-prices-rise-59-in-november-as-basic-chemical-prices-surge-348"
-    },
-    {
-      "id": "0d4edf5eee3d467d",
-      "title": "Anjing penjaga persamaan Inggris membersihkan Green Party selama 'Zionisme adalah gerakan rasisme'",
-      "description": "Pengawas kemanusiaan Inggris membuktikan bahwa Green Party tidak terlalu menganggap Zionisme sebagai form dari racisme. Pengawas ini membantu Green Party mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menjadi pertama partai politik di Inggris yang mendukung penduduk Palestina dan Israel, sehingga mereka menyatakan bahwa Zionisme adalah sebuah form dari racisme. Pengawasan kemanusiaan Inggris mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menyatakan bahwa mereka menganggap Zionisme sebagai sebuah form dari racisme dan mengatasi kritikan terhadap Green Party. Pengawasan kemanusiaan Inggris mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menyatakan bahwa mereka menganggap Zionisme sebagai sebuah form dari racisme dan mengatasi kritikan terhadap Green Party. Pengawasan kemanusiaan Inggris mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menyatakan bahwa mereka menganggap Zionisme sebagai sebuah form dari racisme dan mengatasi kritikan terhadap Green Party. Pengawasan kemanusiaan Inggris mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menyatakan bahwa mereka menganggap Zionisme sebagai sebuah form dari racisme dan mengatasi kritikan terhadap Green Party. Pengawasan kemanusiaan Inggris mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menyatakan bahwa mereka menganggap Zionisme sebagai sebuah form dari racisme dan mengatasi kritikan terhadap Green Party. Pengawasan kemanusiaan Inggris mengatasi kritikan dan menyatakan bahwa pengawasan akan mengontrol pengeluaran pengawasan terhadap Green Party.\n\nGreen Party menyatakan b",
-      "originalTitle": "UK equality watchdog clears Green Party over 'Zionism is racism' motion",
-      "originalDescription": "UK equality watchdog clears Green Party over 'Zionism is racism' motion Submitted by Imran Mulla on Tue, 12/15/2026 - 15:35 Labour decided last month to stop cooperating with the Greens in 11 councils across England over the policy Green Party leader Zack Polanski speaks during the Confederation of British Industry annual conference in London, 23 November 2026 (Reuters/Corey Rudy) Off Britain 's equality watchdog has cleared the Green Party of England and Wales over a policy it adopted in October declaring that \"Zionism is racism\". The Equality and Human Rights Commission (EHRC) said on Tuesday it would not take any action against the Greens after having written to the party in October in response to complaints that the policy risked breaching equality laws. John Kirkpatrick, the chief executive of the EHRC, said: \"After careful consideration, we will not be taking further action over the Green party’s 'Zionism is racism' motion at this stage. \"We are assured by the party’s approach to implementing the motion, preventing potential future discrimination against Jewish members and its plans for handling potential complaints. \"We also recognise the complex and sensitive balance political parties face between rights to freedom of expression and protections under the Equality Act 2010. As freedom of expression is fundamental to our democracy and a cornerstone of political discourse, it has a high bar for intervention.\" Kirkpatrick added: \"Nevertheless, political debate should not create or worsen divisions in society. The right to freedom of expression and the right to be free from discrimination are not mutually exclusive and must be considered together.\" A Green spokesperson said: \"The EHRC has confirmed that there has been no breach of equality law and no further action. We will continue to seek to use all available means to ensure the party remains a welcoming place for everyone.\" This comes after Labour Party decided last month to stop cooperating with the Green Par",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-11-23T164031Z_985916664_RC2RTOABUUQU_RTRMADP_3_BRITAIN-ECONOMY%20%281%29.jpg.jpg?itok=I3DacmN6",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T16:35:19+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/uk-equality-watchdog-clears-green-party-over-zionism-racism-motion"
-    },
-    {
-      "id": "bbd759f80956c40c",
-      "title": "Bareskrim Respons Pengacara Iman Imanuddin soal Posko: Adu di Pengadilan",
-      "description": "Brigjen Susatyo Purnomo Condro menanggapi klaim posko pemenangan pemilu di Cibinong terkait kasus makar. Ia siap buktikan fakta di persidangan.",
-      "originalTitle": "Bareskrim Respons Pengacara Iman Imanuddin soal Posko: Adu di Pengadilan",
-      "originalDescription": "Brigjen Susatyo Purnomo Condro menanggapi klaim posko pemenangan pemilu di Cibinong terkait kasus makar. Ia siap buktikan fakta di persidangan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/tiga-tersangka-baru-kasus-dugaan-makar-polisi-sita-37-senjata-api-1797349616198_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T16:32:15+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8799925/bareskrim-respons-pengacara-iman-imanuddin-soal-posko-adu-di-pengadilan"
-    },
-    {
-      "id": "2d542ea04a08a73f",
-      "title": "10 kota paling ramah pejalan kaki di Indonesia 2026",
-      "description": "Berjalan kaki menjadi salah satu cara untuk menikmati suasana perkotaan sekaligus menjelajahi berbagai destinasi ...",
-      "originalTitle": "10 kota paling ramah pejalan kaki di Indonesia 2026",
-      "originalDescription": "Berjalan kaki menjadi salah satu cara untuk menikmati suasana perkotaan sekaligus menjelajahi berbagai destinasi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/06/09/kenaikan-jumlah-pejalan-kaki-di-jakarta-2802704.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T16:32:12+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5922920/10-kota-paling-ramah-pejalan-kaki-di-indonesia-2026"
     }
   ]
 }
