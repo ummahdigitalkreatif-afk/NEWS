@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T02:04:06.145685+00:00",
+  "lastUpdated": "2026-12-18T03:00:28.424878+00:00",
   "total": 500,
-  "newArticles": 234,
+  "newArticles": 251,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 8,
+      "accepted": 10,
+      "filtered": 40,
+      "filteredFootball": 4,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -86,22 +86,22 @@
       "accepted": 10,
       "filtered": 10,
       "filteredFootball": 1,
-      "translated": 12,
-      "translationPartial": 4,
-      "translationFailed": 4,
+      "translated": 15,
+      "translationPartial": 2,
+      "translationFailed": 3,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 8,
-      "filtered": 92,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 49,
+      "accepted": 22,
+      "filtered": 27,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 1,
+      "filtered": 9,
+      "filteredFootball": 2,
       "translated": 0,
-      "translationPartial": 0,
-      "translationFailed": 0,
-      "error": "500 Server Error: Internal Server Error for url: https://www.bernama.com/en/rssfeed.php"
+      "translationPartial": 1,
+      "translationFailed": 9,
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 10,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,216 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en",
     "targetLanguage": "id",
-    "translatedArticles": 181,
+    "translatedArticles": 180,
     "partialArticles": 1,
-    "failedArticles": 10,
-    "cacheEntries": 9937
+    "failedArticles": 9,
+    "cacheEntries": 9949
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "0324d0383f98c32a",
+      "title": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
+      "description": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Jumat pagi bergerak menguat di tengah bank-bank ...",
+      "originalTitle": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
+      "originalDescription": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Jumat pagi bergerak menguat di tengah bank-bank ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/10/IHSG-Akhir-Pekan-220618-sgd-2.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:50:56+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926724/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga"
+    },
+    {
+      "id": "ee0a56cc89c5f9b7",
+      "title": "Tim penyelamat mencari korban selamat setelah longsor maut di Peru",
+      "description": "Tim darurat dan relawan sedang menggali melalui puing‑puing setelah tanah longsor lumpur dan batu.",
+      "originalTitle": "Rescue teams search for survivors after deadly landslide in Peru",
+      "originalDescription": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797561195.jpg?resize=1920%2C1080&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T02:33:21+00:00",
+      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru"
+    },
+    {
+      "id": "be61ef28fb301cb4",
+      "title": "Cathay United Bank Jadi Salah Satu MLAUB dalam Kredit Sindikasi Internasional Techcombank Senilai US$1,45 Miliar",
+      "description": "Cathay United Bank (CUB) ditunjuk sebagai salah satu dari 11 bank yang bertindak sebagai mandated lead arrangers, ...",
+      "originalTitle": "Cathay United Bank Jadi Salah Satu MLAUB dalam Kredit Sindikasi Internasional Techcombank Senilai US$1,45 Miliar",
+      "originalDescription": "Cathay United Bank (CUB) ditunjuk sebagai salah satu dari 11 bank yang bertindak sebagai mandated lead arrangers, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Cathay-Bank-joined-Techcombank.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:31:48+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926706/cathay-united-bank-jadi-salah-satu-mlaub-dalam-kredit-sindikasi-internasional-techcombank-senilai-us145-miliar"
+    },
+    {
+      "id": "5bbb8a4e3f8e850f",
+      "title": "Naskah Khutbah Jumat: Menyikapi Kehidupan Dunia",
+      "description": "اَلْحَمْدُ للهِ الَّذِيْ أَنْزَلَ الْفُرْقَانَ لِلْعَالَمِيْنَ بَشِيْرًا وَنَذَيِرًا. أَشْهَدُ أَنْ لَا إِلَهَ إِلاَّ اللهُ وَحْدَهُ لَا شَرِيْكَ لَهُ. وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ الْمَبْعُوْثُ الَّذِيْ أَنْزَلَ عَلَيْنَا بِأَنْوَاعِ النِّعَمِ...",
+      "originalTitle": "Naskah Khutbah Jumat: Menyikapi Kehidupan Dunia",
+      "originalDescription": "اَلْحَمْدُ للهِ الَّذِيْ أَنْزَلَ الْفُرْقَانَ لِلْعَالَمِيْنَ بَشِيْرًا وَنَذَيِرًا. أَشْهَدُ أَنْ لَا إِلَهَ إِلاَّ اللهُ وَحْدَهُ لَا شَرِيْكَ لَهُ. وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ الْمَبْعُوْثُ الَّذِيْ أَنْزَلَ عَلَيْنَا بِأَنْوَاعِ النِّعَمِ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/026212100-1753702668-830-556.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:25:54+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq7yr6366/naskah-khutbah-jumat-menyikapi-kehidupan-dunia"
+    },
+    {
+      "id": "66eac539cb097285",
+      "title": "Rupiah pada Jumat pagi menguat jadi Rp18.431 per dolar AS",
+      "description": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak menguat 17 poin atau 0,09 persen ...",
+      "originalTitle": "Rupiah pada Jumat pagi menguat jadi Rp18.431 per dolar AS",
+      "originalDescription": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak menguat 17 poin atau 0,09 persen ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/13/rupiah-ditutup-menguat-ke-rp18.206-per-dolar-asA-2906511.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:20:40+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926691/rupiah-pada-jumat-pagi-menguat-jadi-rp18431-per-dolar-as"
+    },
+    {
+      "id": "0f5c040bd12d50a0",
+      "title": "IHSG Jumat dibuka menguat 33,11 poin ke 5.094,39",
+      "description": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Jumat pagi dibuka menguat 33,11 poin atau 0,65 ...",
+      "originalTitle": "IHSG Jumat dibuka menguat 33,11 poin ke 5.094,39",
+      "originalDescription": "Indeks Harga Saham Gabungan (IHSG) Bursa Efek Indonesia (BEI) pada Jumat pagi dibuka menguat 33,11 poin atau 0,65 ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/11/ihsg-ditutup-melemah-2928591.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:15:48+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926685/ihsg-jumat-dibuka-menguat-3311-poin-ke-509439"
+    },
+    {
+      "id": "0c46849d54ca7373",
+      "title": "Presiden PKS titip empat bekal bagi santri masa depan",
+      "description": "Presiden Partai Keadilan Sejahtera (PKS) Almuzzammil Yusuf meminta para santri membekali diri dengan iman, ilmu, ...",
+      "originalTitle": "Presiden PKS titip empat bekal bagi santri masa depan",
+      "originalDescription": "Presiden Partai Keadilan Sejahtera (PKS) Almuzzammil Yusuf meminta para santri membekali diri dengan iman, ilmu, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/22/1001757997.jpg",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T02:15:36+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5926682/presiden-pks-titip-empat-bekal-bagi-santri-masa-depan"
+    },
+    {
+      "id": "88e8f5a685ab4437",
+      "title": "Board of Peace dan Cairo menandatangani kesepakatan untuk melatih pasukan polisi Gaza baru di Mesir.",
+      "description": "Kekuatan sipil baru akan membantu mengatur Gaza di bawah rencana transfer kekuasaan dari Hamas.",
+      "originalTitle": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "originalDescription": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T02:02:10+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_campaign=rss&at_medium=RSS"
+    },
     {
       "id": "4a9c2a06d3e8cd03",
       "title": "Muhammadiyah itu Asy‘ariyah, Maturidiyah, atau Salafi? Ini Penjelasannya",
@@ -513,6 +713,31 @@
       "originalUrl": "https://www.antaranews.com/berita/5926619/lima-lokasi-pelayanan-sim-keliling-di-jakarta-jumat-ini"
     },
     {
+      "id": "2d53f336bb0785df",
+      "title": "STPN dan PWNU DIY Jalin Kerja Sama Percepat Sertifikasi Tanah Wakaf",
+      "description": "STPN dan PWNU DIY menjalin kerja sama pengelolaan serta percepat sertifikasi tanah wakaf. Kolaborasi menyasar pendataan dan legalitas aset wakaf.",
+      "originalTitle": "STPN dan PWNU DIY Jalin Kerja Sama Percepat Sertifikasi Tanah Wakaf",
+      "originalDescription": "STPN dan PWNU DIY menjalin kerja sama pengelolaan serta percepat sertifikasi tanah wakaf. Kolaborasi menyasar pendataan dan legalitas aset wakaf.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ttd-kerja-sama-stpn-pwnu-diy-news-18122026_1797558615.webp",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-18T00:00:30+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/stpn-dan-pwnu-diy-jalin-kerja-sama-percepat-sertifikasi-tanah-wakaf-BgVul"
+    },
+    {
       "id": "66bf43ac19d66757",
       "title": "Perang Iran langsung: Delapan kapal tanker minyak diserang di Selat Hormuz, menorehkan korban dalam satu hari tertinggi dalam sejarah",
       "description": "Iran menyerang setidaknya delapan kapal tanker minyak dalam 24 jam, menandai rekor jumlah harian tertinggi sejak dimulainya perang Amerika Serikat-Israel.",
@@ -636,6 +861,31 @@
       "region": "",
       "publishedAt": "2026-12-17T23:07:05+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says"
+    },
+    {
+      "id": "5a3640a96484ba32",
+      "title": "KH Khoirul Hafidz dan KH Hamim Kholili Nahkodai PCNU Kabupaten Malang 2026-2031",
+      "description": "KH Khoirul Hafidz dan KH Hamim Kholili terpilih pimpin PCNU Kabupaten Malang periode 2026-2031. Keduanya berkomitmen memperkuat khidmah organisasi.",
+      "originalTitle": "KH Khoirul Hafidz dan KH Hamim Kholili Nahkodai PCNU Kabupaten Malang 2026-2031",
+      "originalDescription": "KH Khoirul Hafidz dan KH Hamim Kholili terpilih pimpin PCNU Kabupaten Malang periode 2026-2031. Keduanya berkomitmen memperkuat khidmah organisasi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ketua-nu-malang-2026-2031-news-19-12-2026-noj_1797557247.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-17T23:00:13+00:00",
+      "originalUrl": "https://www.nu.or.id/daerah/kh-khoirul-hafidz-dan-kh-hamim-kholili-nahkodai-pcnu-kabupaten-malang-2026-2031-3fNFa"
     },
     {
       "id": "4f11ce43f4feb150",
@@ -1166,14 +1416,14 @@
     },
     {
       "id": "1b5e9fb14553abb0",
-      "title": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip",
-      "description": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip Israeli Foreign Minister Yair Lapid on Thursday visited the United Arab Emirates on his first official trip abroad, as he called for expanding ties with the key regional partner. Lapid held \"extensive talks\" with his Emirati counterpart Abdullah bin Zayed Nahyan, the Israeli foreign ministry said in a statement that came only after he was returning to Israel. Lapid called for the revival of two groupings launched with the US when the centrist politician was last in power during a short-lived 2021-22 government. Among the initiatives are the Negev Forum, which brought together Israel with the US and the UAE, Bahrain and Morocco - Arab nations that joined the Abraham Accords, normalising ties with Israel two years earlier. The other is I2U2, a four-way economic bloc linking the UAE and Israel with India and the US. \"They also discussed ways to build on existing agreements and further deepen bilateral cooperation between Israel and the United Arab Emirates,\" the foreign ministry said. Israel's new Foreign Minister Yair Lapid speaks at a handover ceremony at the foreign ministry headquarters in Jerusalem, on 13 December 2026 (AFP)",
+      "title": "Yisrael mengatakan baru Menlu Lapid mengunjungi UAE pada pertama kali perjalanan eksternal\n\nYisrael menyatakan bahwa baru Menlu Lapid telah mengunjungi UAE sebagai pertama kali perjalanan eksternal mereka.",
+      "description": "Israel menyatakan bahwa Baru-baru ini, Ministru Luar Negeri Baru Lapid mengunjungi UAE dalam pertama kalinya sebagai tugas luar negeri. Ministru Luar Negeri Israel Yair Lapid mengunjungi الإمارات العربية المتحدة (Emirat Arab Untuk) pada hari Jumat sebagai tugas luar negeri pertama kalinya, sebagai tindakan untuk meningkatkan hubungan dengan partner regional penting. Lapid mengajak untuk mengkembangkan dua grup yang ditelaah dengan Amerika Serikat ketika politik tersebut berada di bawah pemerintah pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pendudukan pe",
       "originalTitle": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip",
       "originalDescription": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip Israeli Foreign Minister Yair Lapid on Thursday visited the United Arab Emirates on his first official trip abroad, as he called for expanding ties with the key regional partner. Lapid held \"extensive talks\" with his Emirati counterpart Abdullah bin Zayed Nahyan, the Israeli foreign ministry said in a statement that came only after he was returning to Israel. Lapid called for the revival of two groupings launched with the US when the centrist politician was last in power during a short-lived 2021-22 government. Among the initiatives are the Negev Forum, which brought together Israel with the US and the UAE, Bahrain and Morocco - Arab nations that joined the Abraham Accords, normalising ties with Israel two years earlier. The other is I2U2, a four-way economic bloc linking the UAE and Israel with India and the US. \"They also discussed ways to build on existing agreements and further deepen bilateral cooperation between Israel and the United Arab Emirates,\" the foreign ministry said. Israel's new Foreign Minister Yair Lapid speaks at a handover ceremony at the foreign ministry headquarters in Jerusalem, on 13 December 2026 (AFP)",
-      "translated": false,
-      "translationStatus": "failed",
+      "translated": true,
+      "translationStatus": "success",
       "originalLanguage": "en",
-      "language": "en",
+      "language": "id",
       "image": "https://www.middleeasteye.net/sites/default/files/Israel%27s%20new%20Foreign%20Minister%20Yair%20Lapid%20speaks%20at%20a%20handover%20ceremony%20at%20the%20foreign%20ministry%20headquarters%20in%20Jerusalem%20on%20December%2013%2C%202026%20AFP.jpg",
       "category": "Palestina",
       "tags": [
@@ -4245,31 +4495,6 @@
       "region": "",
       "publishedAt": "2026-12-17T07:58:34+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5925560/bayar-dam-di-tanah-air-jadi-salah-satu-syarat-pengajuan-visa-haji"
-    },
-    {
-      "id": "b86e9b0651acedff",
-      "title": "Cathay United Bank Jadi MLAUB dan Bank Agen dalam Kredit Sindikasi Internasional Perdana ACB Senilai US$500 Juta",
-      "description": "Cathay United Bank (CUB) ditunjuk sebagai salah satu dari enam bank yang bertindak sebagai mandated lead ...",
-      "originalTitle": "Cathay United Bank Jadi MLAUB dan Bank Agen dalam Kredit Sindikasi Internasional Perdana ACB Senilai US$500 Juta",
-      "originalDescription": "Cathay United Bank (CUB) ditunjuk sebagai salah satu dari enam bank yang bertindak sebagai mandated lead ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/17/Cathay-United-joined-ACB.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T07:58:16+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5925554/cathay-united-bank-jadi-mlaub-dan-bank-agen-dalam-kredit-sindikasi-internasional-perdana-acb-senilai-us500-juta"
     },
     {
       "id": "fbcf539f0142eac2",
@@ -12576,231 +12801,6 @@
       "region": "",
       "publishedAt": "2026-12-15T15:39:14+00:00",
       "originalUrl": "https://indonesian.ajel.sa/ekonomi/zaw52jboo"
-    },
-    {
-      "id": "787f3ad2c4c39981",
-      "title": "Bagaimana penindakan Florida terhadap CAIR dapat memiliki konsekuensi di luar Muslim AS",
-      "description": "Kelompok hak sipil dipaksa menutup di Florida setelah penetapan 'terorisme', dampaknya mungkin tidak terbatas pada Muslim.",
-      "originalTitle": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-      "originalDescription": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/2025-12-09T194456Z_2137874383_RC21DIAXQCTI_RTRMADP_3_USA-FLORIDA-MUSLIM-1765315518.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T15:37:36+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims"
-    },
-    {
-      "id": "570e46c5b821193c",
-      "title": "1.015 Calon Jemaah Haji Asal Sumbar belum lunasi BIPIH",
-      "description": "ANTARA - Kantor Wilayah Kementerian Haji dan Umrah (Kemenhaj) Sumatera Barat mencatat hingga penutupan pelunasan biaya ...",
-      "originalTitle": "1.015 Calon Jemaah Haji Asal Sumbar belum lunasi BIPIH",
-      "originalDescription": "ANTARA - Kantor Wilayah Kementerian Haji dan Umrah (Kemenhaj) Sumatera Barat mencatat hingga penutupan pelunasan biaya ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_1.015-CALON-JEMAAH-HAJI-ASAL-SUMBAR-BELUM-LUNASI-BIPIH.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T15:36:44+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5922845/1015-calon-jemaah-haji-asal-sumbar-belum-lunasi-bipih"
-    },
-    {
-      "id": "6e73969caed12790",
-      "title": "Gus Kikin: Konsolidasi PBNU Harus Bermuara pada Penguatan Ranting dan Khidmah kepada Umat",
-      "description": "Gus Kikin menekankan penguatan ranting dan perluasan khidmah NU hingga akar rumput. Ia mengajak pengurus menjaga persatuan berlandaskan Qanun Asasi.",
-      "originalTitle": "Gus Kikin: Konsolidasi PBNU Harus Bermuara pada Penguatan Ranting dan Khidmah kepada Umat",
-      "originalDescription": "Gus Kikin menekankan penguatan ranting dan perluasan khidmah NU hingga akar rumput. Ia mengajak pengurus menjaga persatuan berlandaskan Qanun Asasi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-kikin-3_1797350791.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T15:30:28+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/gus-kikin-konsolidasi-pbnu-harus-bermuara-pada-penguatan-ranting-dan-khidmah-kepada-umat-tLTgm"
-    },
-    {
-      "id": "c492e12d24916330",
-      "title": "Bukuriyah tundukkan Jeddah 3-0, akhiri rentetan 5 kekalahan di Liga Yelo",
-      "description": "Bukuriyah meraih kemenangan telak 3-0 atas Jeddah pada pekan ke-15 Liga Yelo, sekaligus memutus lima kekalahan beruntun dan mengumpulkan 9 poin.",
-      "originalTitle": "Bukuriyah tundukkan Jeddah 3-0, akhiri rentetan 5 kekalahan di Liga Yelo",
-      "originalDescription": "Bukuriyah meraih kemenangan telak 3-0 atas Jeddah pada pekan ke-15 Liga Yelo, sekaligus memutus lima kekalahan beruntun dan mengumpulkan 9 poin.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/match-1604094-post-match-logo-2-1797348130612-gmD9Xe0k.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T15:23:10+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/swqawacw7"
-    },
-    {
-      "id": "46694163ed71c230",
-      "title": "Bertemu Imam Besar Al-Azhar, Muzani Sampaikan Salam Hangat Prabowo",
-      "description": "Ketua MPR RI Ahmad Muzani bertemu Grand Syekh Al-Azhar di Kairo, membahas kerjasama pendidikan dan apresiasi terhadap pelajar Indonesia.",
-      "originalTitle": "Bertemu Imam Besar Al-Azhar, Muzani Sampaikan Salam Hangat Prabowo",
-      "originalDescription": "Ketua MPR RI Ahmad Muzani bertemu Grand Syekh Al-Azhar di Kairo, membahas kerjasama pendidikan dan apresiasi terhadap pelajar Indonesia.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/ketua-mpr-ri-ahmad-muzani-dan-delegasi-bertemu-imam-besar-al-azhar-ahmed-el-tayeb-dalam-kunjungan-kerjanya-ke-kairo-mesir-gibr-1797347888092_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T15:19:11+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8799876/bertemu-imam-besar-al-azhar-muzani-sampaikan-salam-hangat-prabowo"
-    },
-    {
-      "id": "b7aefb1eee0ccb5b",
-      "title": "Registrasi komersial dalam tanggal pemrosesan lonjakan 62% di Q3 2026",
-      "description": "RIYADH - Departemen Perdagangan melaporkan pertumbuhan dalam registrasi komersial untuk kegiatan pertanian pada tahun 2026, mencerminkan peningkatan partisipasi sektor swasta dan industri untuk mendukung Saudi Vision 2030 tujuan keamanan pangan. Registrasi untuk pengolahan tanggal dan produk meningkat 62 persen menjadi 5.393 pada akhir kuartal ketiga 2026, naik dari 3,319 setahun sebelumnya. Registrasi aktif dalam pertanian sayur naik 38 persen menjadi 5,660 pada akhir Q3 2026, dari 4,096 setahun sebelumnya. Pertanian unggas tumbuh 14 persen hingga 10,296, naik dari 9002, sementara produksi lebah dan madu tumbuh 48 persen menjadi 2.730 dari 1.838.",
-      "originalTitle": "Commercial registrations in date processing surge 62% in Q3 2026",
-      "originalDescription": "RIYADH — The Ministry of Commerce reported growth in commercial registrations for agricultural activities in 2026, reflecting increased private-sector participation and industry expansion to support Saudi Vision 2030 food security goals.Registrations for date processing and products increased 62 percent to 5,393 by the end of the third quarter of 2026, up from 3,319 a year earlier. Active registrations in vegetable farming rose 38 percent to 5,660 by the end of Q3 2026, from 4,096 a year earlier. Poultry farming grew 14 percent to 10,296, up from 9,002, while beekeeping and honey production grew 48 percent to 2,730 from 1,838.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2810101.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-15T15:19:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/666986/saudi-arabia/commercial-registrations-in-date-processing-surge-62-in-q3-2026"
-    },
-    {
-      "id": "dcdc237f0aedc0ee",
-      "title": "PBNU Lantik Pengurus Lembaga dan Badan Khusus Masa Khidmah 2026-2031",
-      "description": "PBNU melantik pengurus lembaga dan badan khusus masa khidmah 2026-2031. Para pengurus berikrar menjalankan amanah dan berkhidmah bagi umat NU.",
-      "originalTitle": "PBNU Lantik Pengurus Lembaga dan Badan Khusus Masa Khidmah 2026-2031",
-      "originalDescription": "PBNU melantik pengurus lembaga dan badan khusus masa khidmah 2026-2031. Para pengurus berikrar menjalankan amanah dan berkhidmah bagi umat NU.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/pelantikan-lembaga-dan-badan-pbnu-amar_1797349283.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-15T15:09:25+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/pbnu-lantik-pengurus-lembaga-dan-badan-khusus-masa-khidmah-2026-2031-JgIo0"
-    },
-    {
-      "id": "8c37756058ec1a8b",
-      "title": "Kembar bayi bersatu di Gaza membutuhkan evakuasi segera.",
-      "description": "Kembar bayi bersatu di Gaza memerlukan evakuasi segera untuk operasi kompleks yang tidak tersedia di wilayah tersebut.",
-      "originalTitle": "Gaza’s conjoined newborn twins need urgent evacuation",
-      "originalDescription": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-14.55.48-1797346845.png?resize=1200%2C630",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T15:02:43+00:00",
-      "originalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation"
-    },
-    {
-      "id": "877400b5ee875215",
-      "title": "Rencana AS untuk menurunkan senjata Hezbollah menimbulkan kekhawatiran tentang koordinasi militer langsung antara Lebanon dan Israel",
-      "description": "Plan US untuk membangun Hezbollah menggerakkan kejutan di Beirut, menyebabkan kejutan di Beirut. Pengundangan ini mengambil aliran dari pengundangan US untuk membantu pembatasan militer di Lebanon dan Israel. \"Kepolisian militer Lebanon dan Israel akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata pengundangan US. \"Kami akan mengambil aliran dari pengundangan ini,\" kata",
-      "originalTitle": "US plan to disarm Hezbollah raises fears of direct Lebanon-Israel military coordination",
-      "originalDescription": "US plan to disarm Hezbollah raises fears of direct Lebanon-Israel military coordination Submitted by MEE correspondent on Tue, 12/15/2026 - 13:01 A leaked US initiative, which seeks international backing against Hezbollah, has fuelled fears in Beirut that Washington is seeking to pressure the Lebanese army into direct coordination with Israel A Hezbollah supporter arrives at a protest outside Lebanon's Justice Palace in Beirut on 15 December 2026 (Reuters/Mohamed Azakir) Off A leaked US initiative to disarm Hezbollah has raised fears in Beirut that Washington is seeking to draw the Lebanese army into direct military coordination with Israel . The draft, titled the \"Lebanon Sovereignty Initiative\" , emerged days before the UN Security Council is expected to decide the future of its peacekeeping mission in southern Lebanon. The Security Council voted in August 2025, under Resolution 2790, to end the mandate of the UN Interim Force in Lebanon (Unifil) on 31 December 2026, with a withdrawal to follow within a year. Council members are now discussing a French draft that would allow peacekeepers to continue monitoring ceasefire violations and escorting humanitarian convoys during the drawdown, ahead of an expected vote on 17 December. The leaked document, a copy of which Middle East Eye has seen, describes the initiative as an ad hoc grouping of states, convened by the US and modelled on the \"Friends of Lebanon\" group formed after the 2006 war. Its purpose would be to coordinate support for the Lebanese government as it moves to establish a state monopoly on arms. Washington’s Lebanon framework has turned sovereignty on its head Read More » It presents itself as a response to paragraph four of the Trilateral Framework signed by Lebanon, Israel and the US in Washington on 26 June, under which Beirut requested international and Arab support, under US leadership, to disarm all non-state armed groups. So far, the draft has not been adopted by any Lebanese party, and the gover",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/lebanon-hezbollah-supporter-arrives-protest-15-dec-2026-reuters.jpg.jpg?itok=K7UV6XvB",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-15T15:00:16+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/us-plan-disarm-hezbollah-raises-fears-direct-lebanon-israel-military-coordination"
     }
   ]
 }
