@@ -86,6 +86,18 @@ ARABIC_SCRIPT_PATTERN = re.compile(
     r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]"
 )
 
+def has_excessive_arabic_script(text, max_ratio=0.25):
+    text = str(text or "").strip()
+    if not text:
+        return False
+    arabic_chars = len(ARABIC_SCRIPT_PATTERN.findall(text))
+    if arabic_chars == 0:
+        return False
+    latin_chars = len(re.findall(r"[a-zA-Z]", text))
+    if latin_chars == 0:
+        return True
+    return (arabic_chars / (arabic_chars + latin_chars)) > max_ratio
+
 # Huruf khas Jawi / Pegon (Arab-Melayu) yang tidak ada di abjad Arab standar
 JAWI_PEGON_CHARS_PATTERN = re.compile(r"[چڠڤݢڽۏ]")
 
@@ -351,66 +363,25 @@ def detect_source_language(declared_language, title, description=""):
     lang = normalize_language_code(declared_language)
     combined = f"{title or ''} {description or ''}".strip()
 
-    if ARABIC_SCRIPT_PATTERN.search(combined):
+    if has_excessive_arabic_script(combined, max_ratio=0.25):
         if lang in ("ms", "ms-arab", "id") or JAWI_PEGON_CHARS_PATTERN.search(combined):
             return "ms-arab"
         return "ar"
+
+    # Cegah salah deteksi saat feed berlabel ar/ms-arab tetapi itemnya berbahasa Inggris/Latin
+    if lang in ("ar", "ms-arab") and re.search(r"[A-Za-z]{4,}", combined):
+        return "en"
 
     return lang
 
 
 def is_corrupted_arabic_malay_article(article, target_mode="id"):
-    if not isinstance(article, dict):
-        return False
-
-    orig_lang = normalize_language_code(
-        article.get("originalLanguage", article.get("language", "id"))
-    )
-    title = str(article.get("title") or "")
-    desc = str(article.get("description") or "")
-    orig_title = str(article.get("originalTitle") or "")
-    orig_desc = str(article.get("originalDescription") or "")
-
-    if orig_lang == "en":
-        if (
-            ARABIC_SCRIPT_PATTERN.search(title)
-            or ARABIC_SCRIPT_PATTERN.search(desc)
-            or ARABIC_SCRIPT_PATTERN.search(orig_title)
-            or ARABIC_SCRIPT_PATTERN.search(orig_desc)
-        ):
-            return True
-
-    if target_mode in ("id", "en"):
-        if ARABIC_SCRIPT_PATTERN.search(title) or ARABIC_SCRIPT_PATTERN.search(desc):
-            return True
-
+    # Pertahankan artikel Arab/Jawi/Pegon dan istilah Arab; jangan dihapus.
     return False
 
 
 def purge_invalid_arabic_articles(articles, target_mode="id", label="articles"):
-    if not isinstance(articles, list):
-        return []
-
-    cleaned = []
-    removed = []
-
-    for article in articles:
-        if is_corrupted_arabic_malay_article(article, target_mode=target_mode):
-            removed.append(
-                f"{article.get('id', '?')}:{str(article.get('title', ''))[:70]}"
-            )
-            continue
-        cleaned.append(article)
-
-    if removed:
-        logging.warning(
-            "Menghapus %d artikel Arab/Arab-Melayu tidak valid pada %s: %s",
-            len(removed),
-            label,
-            ", ".join(removed[:10])
-        )
-
-    return cleaned
+    return list(articles) if isinstance(articles, list) else []
 
 
 # =========================================================
@@ -428,9 +399,6 @@ def load_translation_cache():
 
         for key, value in raw_cache.items():
             if not isinstance(value, str) or not value.strip():
-                removed += 1
-                continue
-            if ARABIC_SCRIPT_PATTERN.search(value):
                 removed += 1
                 continue
             cleaned_cache[key] = value
@@ -558,7 +526,7 @@ def is_translation_valid(original, translated, source_language, target_language)
     target_language = normalize_language_code(target_language)
 
     if target_language in ("id", "en"):
-        if ARABIC_SCRIPT_PATTERN.search(translated):
+        if has_excessive_arabic_script(translated, max_ratio=0.25):
             return False
         if not re.search(r"[a-zA-Z]", translated):
             return False
@@ -805,11 +773,20 @@ def translate_text(text, source_language, target_language):
 
     cached = cache.get(key)
     if isinstance(cached, str) and cached.strip():
-        if is_translation_valid(original, cached, source_language, target_language):
+        if (
+            target_language in ("id", "en")
+            and has_excessive_arabic_script(cached, max_ratio=0.25)
+            and has_excessive_arabic_script(original, max_ratio=0.25)
+        ):
+            logging.info(
+                "Cache %s-%s masih beraksara Arab; menerjemahkan ulang ke Latin.",
+                source_language, target_language
+            )
+        elif is_translation_valid(original, cached, source_language, target_language):
             return cached.strip()
-
-        cache.pop(key, None)
-        TRANSLATION_CACHE_DIRTY = True
+        else:
+            cache.pop(key, None)
+            TRANSLATION_CACHE_DIRTY = True
 
     translated = translate_with_groq(original, source_language, target_language)
 
@@ -1534,6 +1511,16 @@ def is_non_muslim_topic(
     return contains_complete_keyword(normalized, NON_MUSLIM_KEYWORDS)
 
 
+ENTERTAINMENT_NOISE_KEYWORDS = [
+    "konser", "concert", "kpop", "k-pop", "nct", "taeyong", "idol",
+    "boyband", "girlband", "selebriti", "artis", "aktor", "aktris",
+    "film", "box office", "drama korea", "drakor", "trailer", "album",
+    "lagu", "penyanyi", "festival musik", "red carpet", "grammy",
+    "otomotif", "mobil listrik", "motor listrik", "giias", "gadget",
+    "smartphone", "review hp", "rekor dunia", "hiburan", "gaya hidup"
+]
+
+
 def is_strictly_islamic_news(
     title,
     description,
@@ -1551,17 +1538,19 @@ def is_strictly_islamic_news(
     if not normalized:
         return False
 
-    if is_football_news(title, description, original_title, original_description):
-        return False
-
+    # 1. Tolak topik non-Muslim yang jelas
     if is_non_muslim_topic(title, description, original_title, original_description):
         return False
 
+    # 2. Jika jelas berkaitan dengan Islam, tetap masukkan meski ada kata umum/hiburan/olahraga
     if has_islamic_context(normalized):
         return True
 
-    if isinstance(tags, list) and any(isinstance(t, str) and t.strip() for t in tags):
-        return True
+    # 3. Tanpa konteks Islam, tolak noise hiburan, gaya hidup, dan olahraga
+    if contains_complete_keyword(normalized, ENTERTAINMENT_NOISE_KEYWORDS):
+        return False
+    if is_football_news(title, description, original_title, original_description):
+        return False
 
     return False
 
@@ -1703,7 +1692,10 @@ def fetch_source(source, categories):
             elif status == "failed":
                 result["translationFailed"] += 1
 
-            if is_football_news(
+            combined_check_norm = normalize_text(
+                f"{title} {description} {translation.get('originalTitle', '')} {translation.get('originalDescription', '')}"
+            )
+            if not has_islamic_context(combined_check_norm) and is_football_news(
                 title=title,
                 description=description,
                 original_title=translation.get("originalTitle", ""),
