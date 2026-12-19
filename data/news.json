@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T03:35:32.580263+00:00",
-  "total": 242,
-  "newArticles": 160,
+  "lastUpdated": "2026-12-19T03:56:35.465158+00:00",
+  "total": 243,
+  "newArticles": 169,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 6,
       "filtered": 44,
-      "filteredFootball": 7,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 2,
-      "filtered": 98,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 10,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 10,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
+      "error": null
     },
     {
       "name": "Muslim World League",
@@ -252,13 +252,13 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 75,
+    "translatedArticles": 76,
     "partialArticles": 0,
     "failedArticles": 0,
-    "cacheEntries": 10596
+    "cacheEntries": 10598
   },
   "images": {
-    "found": 242,
+    "found": 243,
     "missing": 0
   },
   "articles": [
@@ -6353,6 +6353,32 @@
       "region": "",
       "publishedAt": "2026-12-13T04:23:57+00:00",
       "originalUrl": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque"
+    },
+    {
+      "id": "185babed471f3a47",
+      "title": "Arab Saudi Memperkenalkan Denda Baru untuk Musim Haji 2027, Maksimal 50.000 Riyal Saudi untuk Hotel",
+      "description": "Informasi Islam Arab Saudi Memperkenalkan Denda Baru Musim Haji 2027 hingga SAR 50.000 untuk Hotel\n\nHotel-hotel di Makkah dan Madinah kini menghadapi jadwal denda khusus untuk musim haji, yang mencakup kontrak, utilitas, penggunaan kamar, pemeliharaan, dan dokumen, dengan pelanggaran terberat yang dapat mengakibatkan pencabutan izin bagi operator. Arab Saudi Memperkenalkan Denda Baru Musim Haji 2027 hingga SAR 50.000 untuk Hotel. Mohammad bin Abdullah.",
+      "originalTitle": "Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels",
+      "originalDescription": "The Islamic Information Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Hotels in Makkah and Madinah now face a dedicated penalty schedule for the Hajj season, covering contracts, utilities, room use, maintenance and paperwork, with the heaviest breaches costing operators their licenses. Saudi Arabia Introduces New Hajj 2027 Season Fines of Up to SAR 50,000 for Hotels Mohammad bin Abdullah .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/HOTEL-IN-MAKKAH-2026.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-12T10:10:53+00:00",
+      "originalUrl": "https://theislamicinformation.com/news/hajj-2027-season-fines"
     }
   ]
 }
