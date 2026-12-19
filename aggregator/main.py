@@ -1,4 +1,6 @@
 import os
+os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
+
 import re
 import json
 import html
@@ -87,19 +89,26 @@ GROQ_DISABLED = False
 def _ensure_torch_load_compat():
     try:
         import torch
+        import torch.serialization as ts
 
         if getattr(torch.load, "_kabar_ummah_patched", False):
             return
 
         orig_torch_load = torch.load
+        orig_ts_load = getattr(ts, "load", None)
 
         def _patched_torch_load(*args, **kwargs):
-            if "weights_only" not in kwargs:
-                kwargs["weights_only"] = False
+            kwargs.setdefault("weights_only", False)
             return orig_torch_load(*args, **kwargs)
 
         _patched_torch_load._kabar_ummah_patched = True
         torch.load = _patched_torch_load
+
+        if callable(orig_ts_load):
+            def _patched_ts_load(*args, **kwargs):
+                kwargs.setdefault("weights_only", False)
+                return orig_ts_load(*args, **kwargs)
+            ts.load = _patched_ts_load
     except Exception as error:
         logging.debug("Patch kompatibilitas torch.load dilewati: %s", error)
 
@@ -414,7 +423,6 @@ def initialize_translator():
         return False
 
 
-
 def is_translation_valid(original, translated, source_language, target_language):
     original = str(original or "").strip()
     translated = str(translated or "").strip()
@@ -426,8 +434,6 @@ def is_translation_valid(original, translated, source_language, target_language)
     target_language = normalize_language_code(target_language)
 
     if source_language == "en" and target_language == "id":
-        # Kata fungsi bahasa Inggris yang biasanya tertinggal ketika model
-        # hanya menerjemahkan sebagian kalimat.
         english_markers = {
             "the", "and", "with", "against", "from", "for", "of", "to",
             "in", "on", "at", "by", "as", "is", "are", "was", "were",
@@ -444,12 +450,11 @@ def is_translation_valid(original, translated, source_language, target_language)
             english_count = sum(1 for word in words if word in english_markers)
             english_ratio = english_count / len(words)
 
-            # Dua atau lebih kata fungsi Inggris dengan proporsi nyata
-            # menunjukkan hasil campuran, bukan sekadar nama/tempat asing.
             if english_count >= 2 and english_ratio >= 0.08:
                 return False
 
     return True
+
 
 def translate_with_groq(text, source_language, target_language):
     global GROQ_DISABLED
@@ -471,7 +476,6 @@ def translate_with_groq(text, source_language, target_language):
     source_name = language_names.get(source_language, source_language)
     target_name = language_names.get(target_language, target_language)
 
-    # Hilangkan model duplikat tanpa mengubah urutan prioritas.
     models_to_try = list(dict.fromkeys(PREFERRED_GROQ_MODELS))
 
     for model_name in models_to_try:
@@ -561,9 +565,10 @@ def translate_with_groq(text, source_language, target_language):
                 model_name, error
             )
 
+    GROQ_DISABLED = True
     logging.warning(
         "Semua model Groq dalam PREFERRED_GROQ_MODELS gagal/tidak tersedia. "
-        "Beralih ke Argos Translate."
+        "Groq dinonaktifkan untuk sisa sesi; beralih ke Argos Translate."
     )
     return None
 
@@ -800,8 +805,6 @@ def build_english_output_articles(articles):
             article["translated"] = status == "success"
             article["translationStatus"] = status
 
-        # Terjemahkan category dan tags hanya pada salinan untuk news_en.json.
-        # Artikel sumber (news.json) tidak diubah.
         if "category" in article:
             article["category"] = translate_category_or_tags(article["category"])
 
@@ -811,6 +814,7 @@ def build_english_output_articles(articles):
         english_articles.append(article)
 
     return english_articles
+
 
 def translate_article(title, description, language):
     original_title = str(title or "").strip()
@@ -1114,471 +1118,94 @@ def refresh_missing_images(articles):
 # =========================================================
 
 ISLAMIC_CONTEXT_KEYWORDS = [
-    # Umum & identitas keislaman
-    "islam",
-    "islamic",
-    "muslim",
-    "muslims",
-    "muslimah",
-    "muslimin",
-    "kaum muslim",
-    "kaum muslimin",
-    "umat islam",
-    "umat muslim",
-    "masyarakat muslim",
-    "dunia islam",
-    "muslim world",
-    "islamic world",
-    "ummah",
-    "umat",
-    "syahadat",
-    "shahada",
-    "rukun islam",
-    "rukun iman",
-
-    # Akidah, tauhid & nama/sifat allah
-    "tauhid",
-    "tawhid",
-    "aqidah",
-    "akidah",
-    "iman",
-    "takwa",
-    "taqwa",
-    "ihsan",
-    "allah",
-    "subhanahu wa ta ala",
-    "subhanahu wa ta'ala",
-    "asmaul husna",
-    "asma al husna",
-    "malaikat",
-    "angels in islam",
-    "jibril",
-    "mikail",
-    "israfil",
-    "izrail",
-    "kitabullah",
-    "taurat",
-    "zabur",
-    "injil dalam islam",
-    "qada dan qadar",
-    "takdir",
-    "syirik",
-    "bidah",
-    "bid'ah",
-    "kufur",
-    "munafik",
-    "niat",
-    "ikhlas",
-    "tawakal",
-    "istighfar",
-    "taubat",
-    "repentance in islam",
-
-    # Al-quran, hadis & ilmu keislaman
-    "al quran",
-    "al-quran",
-    "alquran",
-    "quran",
-    "koran",
-    "holy quran",
-    "quranic",
-    "ayat",
-    "surah",
-    "sura",
-    "juz",
-    "mushaf",
-    "tilawah",
-    "tajwid",
-    "tahfidz",
-    "hafiz",
-    "hafidz",
-    "tafsir",
-    "hadis",
-    "hadith",
-    "sunnah",
-    "atsar",
-    "sanad",
-    "matan",
-    "shahih bukhari",
-    "sahih bukhari",
-    "shahih muslim",
-    "sahih muslim",
-    "sunan abu dawud",
-    "sunan at tirmidhi",
-    "sunan an nasai",
-    "sunan ibn majah",
-    "riyad us saliheen",
-    "ushul fiqh",
-    "usul al fiqh",
-    "maqashid syariah",
-    "maqasid al shariah",
-    "ijma",
-    "qiyas",
-    "ijtihad",
-    "fatwa",
-    "shara man qablana",
-    "syar man qablana",
-
-    # Fikih & ibadah
-    "syariat",
-    "syariah",
-    "sharia",
-    "fiqh",
-    "fikih",
-    "halal",
-    "haram",
-    "mubah",
-    "makruh",
-    "wajib",
-    "sunat",
-    "fardhu",
-    "fardu",
-    "thaharah",
-    "taharah",
-    "bersuci",
-    "wudu",
-    "wudhu",
-    "ablution",
-    "tayammum",
-    "mandi wajib",
-    "junub",
-    "najis",
-    "shalat",
-    "sholat",
-    "salat",
-    "salah",
-    "prayer in islam",
-    "adzan",
-    "azan",
-    "iqamah",
-    "iqamat",
-    "shaf",
-    "imam shalat",
-    "makmum",
-    "khutbah",
-    "jumat",
-    "jumaat",
-    "friday prayer",
-    "shalat jumat",
-    "shalat id",
-    "idul fitri",
-    "eid al fitr",
-    "idul adha",
-    "eid al adha",
-    "qurban",
-    "korban",
-    "udhiyah",
-    "zakat",
-    "zakat fitrah",
-    "zakat mal",
-    "infak",
-    "infaq",
-    "sedekah",
-    "sadaqah",
-    "wakaf",
-    "waqf",
-    "puasa",
-    "shaum",
-    "sawm",
-    "fasting in ramadan",
-    "ramadan",
-    "ramadhan",
-    "sahur",
-    "suhur",
-    "berbuka",
-    "iftar",
-    "tarawih",
-    "lailatul qadar",
-    "itikaf",
-    "i'tikaf",
-    "haji",
-    "hajj",
-    "umrah",
-    "umroh",
-    "miqat",
-    "ihram",
-    "thawaf",
-    "tawaf",
-    "sai",
-    "sa'i",
-    "wukuf",
-    "arafah",
-    "muzdlifah",
-    "mina",
-    "lempar jumrah",
-    "ka'bah",
-    "kaaba",
-    "kabah",
-    "masjidil haram",
-    "masjid nabawi",
-    "masjid al aqsa",
-    "al aqsa",
-    "nikah",
-    "pernikahan islam",
-    "islamic marriage",
-    "mahar",
-    "walimah",
-    "talak",
-    "iddah",
-    "waris",
-    "faraidh",
-    "muamalah",
-    "riba",
-    "gharar",
-    "maysir",
-    "bank syariah",
-    "ekonomi syariah",
-    "keuangan syariah",
-    "islamic finance",
-    "islamic banking",
-    "sukuk",
-    "takaful",
-    "jenazah",
-    "sholat jenazah",
-    "doa",
-    "dzikir",
-    "dhikr",
-    "wirid",
-    "kaffarah",
-    "nadzar",
-    "nazar",
-
-    # Para nabi & rasul dalam islam
-    "nabi",
-    "rasul",
-    "rasulullah",
-    "prophet muhammad",
-    "prophet jesus",
-    "nabi muhammad",
-    "nabi adam",
-    "nabi idris",
-    "nabi nuh",
-    "nabi hud",
-    "nabi shaleh",
-    "nabi ibrahim",
-    "nabi ismail",
-    "nabi ishaq",
-    "nabi yaqub",
-    "nabi yusuf",
-    "nabi ayyub",
-    "nabi syuaib",
-    "nabi musa",
-    "nabi harun",
-    "nabi dzulkifli",
-    "nabi daud",
-    "nabi sulaiman",
-    "nabi ilyas",
-    "nabi ilyasa",
-    "nabi yunus",
-    "nabi zakariya",
-    "nabi yahya",
-    "nabi isa",
-    "isa almasih",
-    "isa ibn maryam",
-    "maryam",
-    "ahlul bait",
-    "keluarga nabi",
-    "istri nabi",
-    "ummul mukminin",
-    "khadijah",
-    "aisha",
-    "fatimah az zahra",
-
-    # Sahabat nabi & ulama besar
-    "sahabat nabi",
-    "companions of the prophet",
-    "khulafaur rasyidin",
-    "rashidun",
-    "abu bakar",
-    "abu bakr",
-    "umar bin al khattab",
-    "umar bin khattab",
-    "umar ibn al khattab",
-    "umar",
-    "utsman bin affan",
-    "uthman ibn affan",
-    "ali bin abi thalib",
-    "ali ibn abi talib",
-    "umar bin abd al aziz",
-    "umar ibn abd al aziz",
-    "bilal bin rabah",
-    "khalid bin walid",
-    "salman al farisi",
-    "abdullah bin masud",
-    "abdullah bin abbas",
-    "anas bin malik",
-    "abu hurairah",
-    "imam abu hanifah",
-    "imam malik",
-    "imam syafii",
-    "imam shafi'i",
-    "imam ahmad",
-    "imam ahmad bin hanbal",
-    "imam al ghazali",
-    "al ghazali",
-    "ibnu taimiyah",
-    "ibn taymiyyah",
-    "ibnu katsir",
-    "ibn kathir",
-    "imam nawawi",
-    "al bukhari",
-    "muslim bin al hajjaj",
-    "wali songo",
-    "ulama",
-    "kyai",
-    "kiai",
-    "ustaz",
-    "ustadz",
-    "habib",
-    "mufti",
-    "qadi",
-    "qadhi",
-    "dai",
-    "da'i",
-    "muballigh",
-    "dakwah",
-    "dawah",
-
-    # Sejarah, kekhalifahan & peradaban islam
-    "sejarah islam",
-    "islamic history",
-    "peradaban islam",
-    "islamic civilization",
-    "golden age of islam",
-    "zaman keemasan islam",
-    "sirah nabawiyah",
-    "seerah",
-    "hijrah",
-    "fathu mekkah",
-    "perang badar",
-    "perang uhud",
-    "perang khandaq",
-    "perjanjian hudaibiyah",
-    "perjanjian umar",
-    "pact of umar",
-    "khilafah",
-    "kalifah",
-    "khalifah",
-    "caliphate",
-    "caliph",
-    "kekhalifahan",
-    "daulah islamiyah",
-    "umayyad",
-    "umayyah",
-    "bani umayyah",
-    "abbasid",
-    "abbasiyah",
-    "bani abbasiyah",
-    "ottoman",
-    "utsmaniyah",
-    "kekaisaran ottoman",
-    "kesultanan utsmaniyah",
-    "andalusia",
-    "al andalus",
-    "cordoba",
-    "granada",
-    "baitul hikmah",
-    "house of wisdom",
-    "salahuddin al ayyubi",
-    "saladin",
-    "muhammad al fatih",
-    "mehmeth ii",
-    "konstantinopel",
-    "constantinople",
-    "istanbul",
-    "baghdad",
-    "damaskus",
-    "kairo",
-    "al azhar",
-    "masjid",
-    "mosque",
-    "mushola",
-    "surau",
-    "menara masjid",
-    "kubah masjid",
-    "mimbar",
-    "mihrab",
-
-    # Pendidikan, organisasi & kemasyarakatan islam
-    "pesantren",
-    "pondok pesantren",
-    "santri",
-    "santriwati",
-    "madrasah",
-    "madrasa",
-    "sekolah islam",
-    "islamic school",
-    "islamic boarding school",
-    "universitas islam",
-    "islamic university",
-    "majelis taklim",
-    "majelis ulama",
-    "mui",
-    "kementerian agama",
-    "kemenag",
-    "nahdlatul ulama",
-    "muhammadiyah",
-    "islamic relief",
-    "bantuan kemanusiaan muslim",
-    "pengungsi muslim",
-    "muslim refugees",
-    "muslim minority",
-    "minoritas muslim",
-    "islamophobia",
-    "islamofobia",
-    "anti muslim",
-    "anti-muslim",
-
-    # Eskatologi, akhir zaman & akhirat
-    "akhir zaman",
-    "akhirat",
-    "yaumul akhir",
-    "yaumul qiyamah",
-    "qiyamah",
-    "hari kiamat",
-    "hari akhir",
-    "hari pembalasan",
-    "hari kebangkitan",
-    "day of judgment",
-    "day of judgement",
-    "day of resurrection",
-    "islamic eschatology",
-    "end times in islam",
-    "islamic end times",
-    "signs of qiyamah",
-    "signs of judgment day",
-    "signs of the day of judgment",
-    "tanda kiamat",
-    "tanda-tanda kiamat",
-    "tanda kiamat besar",
-    "tanda kiamat kecil",
-    "kiamat kubra",
-    "kiamat sugra",
-    "dajjal",
-    "fitnah dajjal",
-    "imam mahdi",
-    "al mahdi",
-    "turunnya nabi isa",
-    "yajuj majuj",
-    "ya'juj ma'juj",
-    "ya'juj and ma'juj",
-    "gog and magog",
-    "dukhan",
-    "dukhon",
-    "malhamah kubra",
-    "perang akhir zaman",
-    "alam kubur",
-    "barzakh",
-    "sirath",
-    "shirath",
-    "hisab",
-    "mizan",
-    "syafaat",
-    "surga",
-    "jannah",
-    "neraka",
-    "jahannam",
-    "bidadari"
+    "islam", "islamic", "muslim", "muslims", "muslimah", "muslimin",
+    "kaum muslim", "kaum muslimin", "umat islam", "umat muslim",
+    "masyarakat muslim", "dunia islam", "muslim world", "islamic world",
+    "ummah", "umat", "syahadat", "shahada", "rukun islam", "rukun iman",
+    "tauhid", "tawhid", "aqidah", "akidah", "iman", "takwa", "taqwa", "ihsan",
+    "allah", "subhanahu wa ta ala", "subhanahu wa ta'ala", "asmaul husna",
+    "asma al husna", "malaikat", "angels in islam", "jibril", "mikail",
+    "israfil", "izrail", "kitabullah", "taurat", "zabur", "injil dalam islam",
+    "qada dan qadar", "takdir", "syirik", "bidah", "bid'ah", "kufur",
+    "munafik", "niat", "ikhlas", "tawakal", "istighfar", "taubat",
+    "repentance in islam", "al quran", "al-quran", "alquran", "quran",
+    "koran", "holy quran", "quranic", "ayat", "surah", "sura", "juz",
+    "mushaf", "tilawah", "tajwid", "tahfidz", "hafiz", "hafidz", "tafsir",
+    "hadis", "hadith", "sunnah", "atsar", "sanad", "matan",
+    "shahih bukhari", "sahih bukhari", "shahih muslim", "sahih muslim",
+    "sunan abu dawud", "sunan at tirmidhi", "sunan an nasai", "sunan ibn majah",
+    "riyad us saliheen", "ushul fiqh", "usul al fiqh", "maqashid syariah",
+    "maqasid al shariah", "ijma", "qiyas", "ijtihad", "fatwa",
+    "shara man qablana", "syar man qablana", "syariat", "syariah", "sharia",
+    "fiqh", "fikih", "halal", "haram", "mubah", "makruh", "wajib", "sunat",
+    "fardhu", "fardu", "thaharah", "taharah", "bersuci", "wudu", "wudhu",
+    "ablution", "tayammum", "mandi wajib", "junub", "najis", "shalat",
+    "sholat", "salat", "salah", "prayer in islam", "adzan", "azan", "iqamah",
+    "iqamat", "shaf", "imam shalat", "makmum", "khutbah", "jumat", "jumaat",
+    "friday prayer", "shalat jumat", "shalat id", "idul fitri", "eid al fitr",
+    "idul adha", "eid al adha", "qurban", "korban", "udhiyah", "zakat",
+    "zakat fitrah", "zakat mal", "infak", "infaq", "sedekah", "sadaqah",
+    "wakaf", "waqf", "puasa", "shaum", "sawm", "fasting in ramadan",
+    "ramadan", "ramadhan", "sahur", "suhur", "berbuka", "iftar", "tarawih",
+    "lailatul qadar", "itikaf", "i'tikaf", "haji", "hajj", "umrah", "umroh",
+    "miqat", "ihram", "thawaf", "tawaf", "sai", "sa'i", "wukuf", "arafah",
+    "muzdlifah", "mina", "lempar jumrah", "ka'bah", "kaaba", "kabah",
+    "masjidil haram", "masjid nabawi", "masjid al aqsa", "al aqsa", "nikah",
+    "pernikahan islam", "islamic marriage", "mahar", "walimah", "talak",
+    "iddah", "waris", "faraidh", "muamalah", "riba", "gharar", "maysir",
+    "bank syariah", "ekonomi syariah", "keuangan syariah", "islamic finance",
+    "islamic banking", "sukuk", "takaful", "jenazah", "sholat jenazah",
+    "doa", "dzikir", "dhikr", "wirid", "kaffarah", "nadzar", "nazar",
+    "nabi", "rasul", "rasulullah", "prophet muhammad", "prophet jesus",
+    "nabi muhammad", "nabi adam", "nabi idris", "nabi nuh", "nabi hud",
+    "nabi shaleh", "nabi ibrahim", "nabi ismail", "nabi ishaq", "nabi yaqub",
+    "nabi yusuf", "nabi ayyub", "nabi syuaib", "nabi musa", "nabi harun",
+    "nabi dzulkifli", "nabi daud", "nabi sulaiman", "nabi ilyas", "nabi ilyasa",
+    "nabi yunus", "nabi zakariya", "nabi yahya", "nabi isa", "isa almasih",
+    "isa ibn maryam", "maryam", "ahlul bait", "keluarga nabi", "istri nabi",
+    "ummul mukminin", "khadijah", "aisha", "fatimah az zahra", "sahabat nabi",
+    "companions of the prophet", "khulafaur rasyidin", "rashidun", "abu bakar",
+    "abu bakr", "umar bin al khattab", "umar bin khattab", "umar ibn al khattab",
+    "umar", "utsman bin affan", "uthman ibn affan", "ali bin abi thalib",
+    "ali ibn abi talib", "umar bin abd al aziz", "umar ibn abd al aziz",
+    "bilal bin rabah", "khalid bin walid", "salman al farisi", "abdullah bin masud",
+    "abdullah bin abbas", "anas bin malik", "abu hurairah", "imam abu hanifah",
+    "imam malik", "imam syafii", "imam shafi'i", "imam ahmad",
+    "imam ahmad bin hanbal", "imam al ghazali", "al ghazali", "ibnu taimiyah",
+    "ibn taymiyyah", "ibnu katsir", "ibn kathir", "imam nawawi", "al bukhari",
+    "muslim bin al hajjaj", "wali songo", "ulama", "kyai", "kiai", "ustaz",
+    "ustadz", "habib", "mufti", "qadi", "qadhi", "dai", "da'i", "muballigh",
+    "dakwah", "dawah", "sejarah islam", "islamic history", "peradaban islam",
+    "islamic civilization", "golden age of islam", "zaman keemasan islam",
+    "sirah nabawiyah", "seerah", "hijrah", "fathu mekkah", "perang badar",
+    "perang uhud", "perang khandaq", "perjanjian hudaibiyah", "perjanjian umar",
+    "pact of umar", "khilafah", "kalifah", "khalifah", "caliphate", "caliph",
+    "kekhalifahan", "daulah islamiyah", "umayyad", "umayyah", "bani umayyah",
+    "abbasid", "abbasiyah", "bani abbasiyah", "ottoman", "utsmaniyah",
+    "kekaisaran ottoman", "kesultanan utsmaniyah", "andalusia", "al andalus",
+    "cordoba", "granada", "baitul hikmah", "house of wisdom", "salahuddin al ayyubi",
+    "saladin", "muhammad al fatih", "mehmeth ii", "konstantinopel",
+    "constantinople", "istanbul", "baghdad", "damaskus", "kairo", "al azhar",
+    "masjid", "mosque", "mushola", "surau", "menara masjid", "kubah masjid",
+    "mimbar", "mihrab", "pesantren", "pondok pesantren", "santri", "santriwati",
+    "madrasah", "madrasa", "sekolah islam", "islamic school",
+    "islamic boarding school", "universitas islam", "islamic university",
+    "majelis taklim", "majelis ulama", "mui", "kementerian agama", "kemenag",
+    "nahdlatul ulama", "muhammadiyah", "islamic relief",
+    "bantuan kemanusiaan muslim", "pengungsi muslim", "muslim refugees",
+    "muslim minority", "minoritas muslim", "islamophobia", "islamofobia",
+    "anti muslim", "anti-muslim", "akhir zaman", "akhirat", "yaumul akhir",
+    "yaumul qiyamah", "qiyamah", "hari kiamat", "hari akhir", "hari pembalasan",
+    "hari kebangkitan", "day of judgment", "day of judgement",
+    "day of resurrection", "islamic eschatology", "end times in islam",
+    "islamic end times", "signs of qiyamah", "signs of judgment day",
+    "signs of the day of judgment", "tanda kiamat", "tanda-tanda kiamat",
+    "tanda kiamat besar", "tanda kiamat kecil", "kiamat kubra", "kiamat sugra",
+    "dajjal", "fitnah dajjal", "imam mahdi", "al mahdi", "turunnya nabi isa",
+    "yajuj majuj", "ya'juj ma'juj", "ya'juj and ma'juj", "gog and magog",
+    "dukhan", "dukhon", "malhamah kubra", "perang akhir zaman", "alam kubur",
+    "barzakh", "sirath", "shirath", "hisab", "mizan", "syafaat", "surga",
+    "jannah", "neraka", "jahannam", "bidadari"
 ]
 
 NON_MUSLIM_KEYWORDS = [
@@ -1595,222 +1222,62 @@ NON_MUSLIM_KEYWORDS = [
 ]
 
 FOOTBALL_DIRECT_KEYWORDS = [
-    "sepak bola",
-    "football",
-    "soccer",
-    "fifa",
-    "uefa",
-    "fifa world cup",
-    "world cup qualifiers",
-    "kualifikasi piala dunia",
-    "piala dunia sepak bola",
-    "world cup football",
-    "timnas",
-    "timnas indonesia",
-    "timnas malaysia",
-    "timnas arab saudi",
-    "tim nasional sepak bola",
-    "national football team",
-    "national soccer team",
-    "afc asian cup",
-    "piala asia sepak bola",
-    "asian football",
-    "afc champions league",
-    "afc cup",
-    "uefa champions league",
-    "champions league",
-    "europa league",
-    "conference league",
-    "copa america",
-    "copa del rey",
-    "euro 2028",
-    "uefa nations league",
-    "premier league",
-    "english premier league",
-    "la liga",
-    "serie a",
-    "bundesliga",
-    "ligue 1",
-    "saudi pro league",
-    "liga arab saudi",
-    "liga inggris",
-    "liga spanyol",
-    "liga italia",
-    "liga jerman",
-    "liga prancis",
-    "liga indonesia",
-    "liga 1 indonesia",
-    "bri liga 1",
-    "liga 2 indonesia",
-    "pertandingan sepak bola",
-    "laga sepak bola",
-    "skor sepak bola",
-    "hasil pertandingan sepak bola",
-    "jadwal sepak bola",
-    "klasemen sepak bola",
-    "transfer pemain sepak bola",
-    "bursa transfer sepak bola",
-    "striker",
-    "center forward",
-    "centre forward",
-    "goalkeeper",
-    "penjaga gawang",
-    "kiper",
-    "bek tengah",
-    "bek sayap",
-    "gelandang",
-    "winger",
-    "penalti",
-    "offside",
-    "hat trick",
-    "clean sheet",
-    "kick off",
-    "kickoff",
-    "extra time",
-    "adu penalti",
-    "tendangan bebas",
-    "tendangan sudut",
-    "kartu merah",
-    "kartu kuning",
-    "olahraga",
-    "olah raga"
+    "sepak bola", "football", "soccer", "fifa", "uefa",
+    "fifa world cup", "world cup qualifiers", "kualifikasi piala dunia",
+    "piala dunia sepak bola", "world cup football", "timnas",
+    "timnas indonesia", "timnas malaysia", "timnas arab saudi",
+    "tim nasional sepak bola", "national football team", "national soccer team",
+    "afc asian cup", "piala asia sepak bola", "asian football",
+    "afc champions league", "afc cup", "uefa champions league",
+    "champions league", "europa league", "conference league", "copa america",
+    "copa del rey", "euro 2028", "uefa nations league", "premier league",
+    "english premier league", "la liga", "serie a", "bundesliga", "ligue 1",
+    "saudi pro league", "liga arab saudi", "liga inggris", "liga spanyol",
+    "liga italia", "liga jerman", "liga prancis", "liga indonesia",
+    "liga 1 indonesia", "bri liga 1", "liga 2 indonesia",
+    "pertandingan sepak bola", "laga sepak bola", "skor sepak bola",
+    "hasil pertandingan sepak bola", "jadwal sepak bola", "klasemen sepak bola",
+    "transfer pemain sepak bola", "bursa transfer sepak bola", "striker",
+    "center forward", "centre forward", "goalkeeper", "penjaga gawang",
+    "kiper", "bek tengah", "bek sayap", "gelandang", "winger", "penalti",
+    "offside", "hat trick", "clean sheet", "kick off", "kickoff",
+    "extra time", "adu penalti", "tendangan bebas", "tendangan sudut",
+    "kartu merah", "kartu kuning", "olahraga", "olah raga"
 ]
 
 FOOTBALL_TEAM_KEYWORDS = [
-    # Klub internasional
-    "real madrid",
-    "barcelona",
-    "atletico madrid",
-    "manchester united",
-    "manchester city",
-    "liverpool",
-    "arsenal",
-    "chelsea",
-    "tottenham hotspur",
-    "tottenham",
-    "bayern munich",
-    "borussia dortmund",
-    "paris saint germain",
-    "paris saint-germain",
-    "psg",
-    "juventus",
-    "inter milan",
-    "ac milan",
-    "napoli",
-    "ajax",
-    "benfica",
-    "porto",
-    "sporting lisbon",
-
-    # Klub Arab Saudi
-    "al nassr",
-    "al hilal",
-    "al ittihad",
-    "al ahli",
-    "al shabab",
-    "al fateh",
-    "al ettifaq",
-
-    # Klub Indonesia
-    "persib bandung",
-    "persija jakarta",
-    "persebaya surabaya",
-    "psm makassar",
-    "arema fc",
-    "borneo fc",
-    "bali united",
-    "persik kediri",
-    "persis solo",
-    "psis semarang",
-    "madura united",
-    "dewa united"
+    "real madrid", "barcelona", "atletico madrid", "manchester united",
+    "manchester city", "liverpool", "arsenal", "chelsea",
+    "tottenham hotspur", "tottenham", "bayern munich", "borussia dortmund",
+    "paris saint germain", "paris saint-germain", "psg", "juventus",
+    "inter milan", "ac milan", "napoli", "ajax", "benfica", "porto",
+    "sporting lisbon", "al nassr", "al hilal", "al ittihad", "al ahli",
+    "al shabab", "al fateh", "al ettifaq", "persib bandung", "persija jakarta",
+    "persebaya surabaya", "psm makassar", "arema fc", "borneo fc",
+    "bali united", "persik kediri", "persis solo", "psis semarang",
+    "madura united", "dewa united"
 ]
 
 STRONG_FOOTBALL_MARKERS = [
-    "sepak bola",
-    "football",
-    "soccer",
-    "fifa",
-    "uefa",
-    "piala dunia",
-    "world cup",
-    "liga inggris",
-    "premier league",
-    "la liga",
-    "serie a",
-    "bundesliga",
-    "ligue 1",
-    "saudi pro league",
-    "liga arab saudi",
-    "liga 1 indonesia",
-    "bri liga 1",
-    "champions league",
-    "europa league",
-    "timnas",
-    "striker",
-    "goalkeeper",
-    "penjaga gawang",
-    "kiper",
-    "offside",
-    "hat trick",
-    "clean sheet",
-    "kick off",
-    "kickoff",
-    "adu penalti",
-    "tendangan bebas",
-    "tendangan sudut",
-    "kartu merah",
-    "kartu kuning",
-    "mencetak gol",
-    "cetak gol",
-    "gol kemenangan",
-    "top skor"
+    "sepak bola", "football", "soccer", "fifa", "uefa", "piala dunia",
+    "world cup", "liga inggris", "premier league", "la liga", "serie a",
+    "bundesliga", "ligue 1", "saudi pro league", "liga arab saudi",
+    "liga 1 indonesia", "bri liga 1", "champions league", "europa league",
+    "timnas", "striker", "goalkeeper", "penjaga gawang", "kiper", "offside",
+    "hat trick", "clean sheet", "kick off", "kickoff", "adu penalti",
+    "tendangan bebas", "tendangan sudut", "kartu merah", "kartu kuning",
+    "mencetak gol", "cetak gol", "gol kemenangan", "top skor"
 ] + FOOTBALL_TEAM_KEYWORDS
 
 FOOTBALL_CONTEXT_KEYWORDS = [
-    "pemain",
-    "pelatih",
-    "klub",
-    "tim",
-    "liga",
-    "pertandingan",
-    "laga",
-    "kompetisi",
-    "transfer",
-    "penyerang",
-    "mencetak gol",
-    "cetak gol",
-    "gol kemenangan",
-    "menang",
-    "kalah",
-    "imbang",
-    "imbang tanpa gol",
-    "skor",
-    "klasemen",
-    "juara",
-    "runner up",
-    "top skor",
-    "pencetak gol",
-    "kapten",
-    "debut",
-    "kartu merah",
-    "kartu kuning",
-    "penalti",
-    "babak pertama",
-    "babak kedua",
-    "semifinal",
-    "final",
-    "balap",
-    "balapan",
-    "race",
-    "mma",
-    "championship",
-    "bursa saham",
-    "bursa",
-    "olympiade",
-    "olahraga",
-    "olah raga",
-    "olimpiade"
+    "pemain", "pelatih", "klub", "tim", "liga", "pertandingan", "laga",
+    "kompetisi", "transfer", "penyerang", "mencetak gol", "cetak gol",
+    "gol kemenangan", "menang", "kalah", "imbang", "imbang tanpa gol",
+    "skor", "klasemen", "juara", "runner up", "top skor", "pencetak gol",
+    "kapten", "debut", "kartu merah", "kartu kuning", "penalti",
+    "babak pertama", "babak kedua", "semifinal", "final", "balap",
+    "balapan", "race", "mma", "championship", "bursa saham", "bursa",
+    "olympiade", "olahraga", "olah raga", "olimpiade"
 ]
 
 
@@ -1856,12 +1323,9 @@ def is_football_news(
     if not normalized:
         return False
 
-    # Penanda kuat sepak bola selalu ditolak.
     if contains_complete_keyword(normalized, STRONG_FOOTBALL_MARKERS):
         return True
 
-    # Jika memiliki konteks Islami yang jelas dan bukan penanda sepak bola kuat,
-    # izinkan tetap masuk agar tidak terblokir oleh istilah umum.
     if has_islamic_context(normalized):
         return False
 
@@ -1876,28 +1340,12 @@ def is_football_news(
     has_football_anchor = contains_complete_keyword(
         normalized,
         [
-            "football",
-            "soccer",
-            "sepak bola",
-            "fifa",
-            "uefa",
-            "liga inggris",
-            "liga spanyol",
-            "liga italia",
-            "liga arab saudi",
-            "saudi pro league",
-            "premier league",
-            "la liga",
-            "bundesliga",
-            "serie a",
-            "liga 1 indonesia",
-            "bri liga 1",
-            "afc champions league",
-            "champions league",
-            "timnas",
-            "tim nasional sepak bola",
-            "liga pro",
-            "pro league"
+            "football", "soccer", "sepak bola", "fifa", "uefa",
+            "liga inggris", "liga spanyol", "liga italia", "liga arab saudi",
+            "saudi pro league", "premier league", "la liga", "bundesliga",
+            "serie a", "liga 1 indonesia", "bri liga 1",
+            "afc champions league", "champions league", "timnas",
+            "tim nasional sepak bola", "liga pro", "pro league"
         ]
     )
 
@@ -1920,7 +1368,6 @@ def is_non_muslim_topic(
     if not normalized:
         return False
 
-    # Jika konteks Islami sangat dominan (misalnya kisah nabi/sejarah Islam), jangan ditolak.
     if has_islamic_context(normalized) and not contains_complete_keyword(
         normalized,
         ["gereja", "wihara", "vihara", "pura", "klenteng", "misa", "kebaktian", "perayaan natal", "paskah"]
@@ -2049,7 +1496,6 @@ def fetch_source(source, categories):
                 result["filtered"] += 1
                 continue
 
-            # PENTING: terjemahkan terlebih dahulu, baru filter & kategorisasi.
             translation = translate_article(
                 original_title,
                 original_description,
@@ -2066,10 +1512,6 @@ def fetch_source(source, categories):
                 result["translationPartial"] += 1
             elif status == "failed":
                 result["translationFailed"] += 1
-
-            # =====================================================
-            # FILTER SEPAK BOLA & TOPIK NON-MUSLIM
-            # =====================================================
 
             if is_football_news(
                 title=title,
@@ -2098,10 +1540,6 @@ def fetch_source(source, categories):
                     title[:150]
                 )
                 continue
-
-            # =====================================================
-            # KATEGORISASI BERITA
-            # =====================================================
 
             category, tags = categorize(
                 title,
@@ -2707,3 +2145,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+```[cite: 1]
