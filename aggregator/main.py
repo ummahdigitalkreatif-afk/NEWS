@@ -72,12 +72,9 @@ GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 GROQ_MODEL = "llama-3.3-70b-versatile"
 PREFERRED_GROQ_MODELS = [
     GROQ_MODEL,
-    "llama-3.3-70b-versatile",
     "qwen/qwen3-32b",
-    "qwen/qwen3.8-27b",
     "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
-    "allam-2-7b",
     "llama-3.1-8b-instant",
 ]
 GROQ_DISABLED = False
@@ -803,6 +800,9 @@ def translate_text(text, source_language, target_language):
         )
         return original
 
+    if target_language in ("id", "en") and has_excessive_arabic_script(translated, max_ratio=0.25):
+        return translated
+
     cache[key] = translated
     TRANSLATION_CACHE_DIRTY = True
     return translated
@@ -896,7 +896,7 @@ def build_english_output_articles(articles):
             article["description"] = (
                 translated_description if description_ok else original_description
             )[:2000]
-            article["language"] = "en" if title_ok else source_language
+            article["language"] = "en" if status == "success" else source_language
             article["translated"] = status == "success"
             article["translationStatus"] = status
 
