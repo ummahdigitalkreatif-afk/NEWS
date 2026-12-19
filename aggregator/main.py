@@ -1,5 +1,6 @@
 import os
-os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
+os.environ.pop("TORCH_FORCE_WEIGHTS_ONLY_LOAD", None)
+os.environ["TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD"] = "1"
 
 import re
 import json
@@ -87,30 +88,48 @@ GROQ_DISABLED = False
 # =========================================================
 
 def _ensure_torch_load_compat():
+    os.environ.pop("TORCH_FORCE_WEIGHTS_ONLY_LOAD", None)
+    os.environ["TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD"] = "1"
     try:
         import torch
         import torch.serialization as ts
 
-        if getattr(torch.load, "_kabar_ummah_patched", False):
-            return
+        if not getattr(torch.load, "_kabar_ummah_patched", False):
+            orig_torch_load = torch.load
 
-        orig_torch_load = torch.load
+            def _patched_torch_load(*args, **kwargs):
+                kwargs["weights_only"] = False
+                return orig_torch_load(*args, **kwargs)
+
+            _patched_torch_load._kabar_ummah_patched = True
+            torch.load = _patched_torch_load
+
         orig_ts_load = getattr(ts, "load", None)
-
-        def _patched_torch_load(*args, **kwargs):
-            kwargs.setdefault("weights_only", False)
-            return orig_torch_load(*args, **kwargs)
-
-        _patched_torch_load._kabar_ummah_patched = True
-        torch.load = _patched_torch_load
-
-        if callable(orig_ts_load):
+        if callable(orig_ts_load) and not getattr(orig_ts_load, "_kabar_ummah_patched", False):
             def _patched_ts_load(*args, **kwargs):
-                kwargs.setdefault("weights_only", False)
+                kwargs["weights_only"] = False
                 return orig_ts_load(*args, **kwargs)
+
+            _patched_ts_load._kabar_ummah_patched = True
             ts.load = _patched_ts_load
     except Exception as error:
         logging.debug("Patch kompatibilitas torch.load dilewati: %s", error)
+
+
+def _patch_stanza_torch_load():
+    try:
+        import stanza.models.common.utils as stanza_utils
+
+        orig_stanza_load = getattr(stanza_utils, "torch_load", None)
+        if callable(orig_stanza_load) and not getattr(orig_stanza_load, "_kabar_ummah_patched", False):
+            def _patched_stanza_load(filename, *args, **kwargs):
+                kwargs["weights_only"] = False
+                return orig_stanza_load(filename, *args, **kwargs)
+
+            _patched_stanza_load._kabar_ummah_patched = True
+            stanza_utils.torch_load = _patched_stanza_load
+    except Exception:
+        pass
 
 
 # =========================================================
@@ -360,6 +379,7 @@ def initialize_translator():
         _ensure_torch_load_compat()
         import argostranslate.package
         import argostranslate.translate
+        _patch_stanza_torch_load()
 
         from_code = TRANSLATION_SOURCE_LANGUAGE
         to_code = TRANSLATION_TARGET_LANGUAGE
@@ -579,6 +599,8 @@ def translate_with_argos(text, source_language, target_language):
             return None
 
         try:
+            _ensure_torch_load_compat()
+            _patch_stanza_torch_load()
             translated = str(TRANSLATION_MODEL.translate(text) or "").strip()
             return (
                 translated
@@ -593,6 +615,7 @@ def translate_with_argos(text, source_language, target_language):
         _ensure_torch_load_compat()
         import argostranslate.package
         import argostranslate.translate
+        _patch_stanza_torch_load()
 
         def find_translation():
             languages = argostranslate.translate.get_installed_languages()
