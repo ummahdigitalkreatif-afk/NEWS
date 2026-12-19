@@ -790,6 +790,9 @@ def translate_text(text, source_language, target_language):
     if not translated and source_language == "ms-arab":
         translated = translate_with_argos(original, "ar", target_language)
 
+    if not translated and source_language == "ms":
+        translated = translate_with_argos(original, "id", target_language)
+
     if not translated:
         translated = translate_with_argos(original, source_language, target_language)
 
@@ -860,7 +863,7 @@ def build_english_output_articles(articles):
             translated_title = translate_text(original_title, source_language, "en")
             if (
                 not is_translation_valid(original_title, translated_title, source_language, "en")
-                and source_language in ("ar", "ms-arab")
+                and source_language in ("ms", "ar", "ms-arab")
                 and is_translation_valid(original_title, article.get("title", ""), source_language, "id")
             ):
                 translated_title = translate_text(article.get("title", ""), "id", "en")
@@ -870,7 +873,7 @@ def build_english_output_articles(articles):
                 translated_description = translate_text(original_description, source_language, "en")
                 if (
                     not is_translation_valid(original_description, translated_description, source_language, "en")
-                    and source_language in ("ar", "ms-arab")
+                    and source_language in ("ms", "ar", "ms-arab")
                     and is_translation_valid(original_description, article.get("description", ""), source_language, "id")
                 ):
                     translated_description = translate_text(article.get("description", ""), "id", "en")
