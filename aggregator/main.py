@@ -81,6 +81,30 @@ GROQ_DISABLED = False
 
 
 # =========================================================
+# KOMPATIBILITAS PYTORCH 2.6+ UNTUK ARGOS / STANZA
+# =========================================================
+
+def _ensure_torch_load_compat():
+    try:
+        import torch
+
+        if getattr(torch.load, "_kabar_ummah_patched", False):
+            return
+
+        orig_torch_load = torch.load
+
+        def _patched_torch_load(*args, **kwargs):
+            if "weights_only" not in kwargs:
+                kwargs["weights_only"] = False
+            return orig_torch_load(*args, **kwargs)
+
+        _patched_torch_load._kabar_ummah_patched = True
+        torch.load = _patched_torch_load
+    except Exception as error:
+        logging.debug("Patch kompatibilitas torch.load dilewati: %s", error)
+
+
+# =========================================================
 # JSON
 # =========================================================
 
@@ -324,6 +348,7 @@ def initialize_translator():
         return False
 
     try:
+        _ensure_torch_load_compat()
         import argostranslate.package
         import argostranslate.translate
 
@@ -560,6 +585,7 @@ def translate_with_argos(text, source_language, target_language):
             return None
 
     try:
+        _ensure_torch_load_compat()
         import argostranslate.package
         import argostranslate.translate
 
@@ -1785,7 +1811,6 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "olahraga",
     "olah raga",
     "olimpiade"
-    
 ]
 
 
