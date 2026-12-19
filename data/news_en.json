@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-18T23:46:10.302851+00:00",
+  "lastUpdated": "2026-12-19T01:14:10.669133+00:00",
   "total": 500,
-  "newArticles": 252,
+  "newArticles": 242,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 8,
-      "filtered": 17,
+      "accepted": 6,
+      "filtered": 19,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -23,8 +23,8 @@
       "name": "BBC World",
       "status": "success",
       "raw": 22,
-      "accepted": 1,
-      "filtered": 21,
+      "accepted": 0,
+      "filtered": 22,
       "filteredFootball": 0,
       "translated": 22,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 7,
+      "accepted": 8,
+      "filtered": 42,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -86,22 +86,22 @@
       "accepted": 15,
       "filtered": 5,
       "filteredFootball": 1,
-      "translated": 15,
+      "translated": 16,
       "translationPartial": 1,
-      "translationFailed": 4,
+      "translationFailed": 3,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 9,
-      "filtered": 41,
-      "filteredFootball": 10,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,191 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms",
     "targetLanguage": "en",
-    "translatedArticles": 121,
+    "translatedArticles": 116,
     "partialArticles": 10,
-    "failedArticles": 168,
-    "cacheEntries": 10235
+    "failedArticles": 172,
+    "cacheEntries": 10259
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "2d931f906bbb79e1",
+      "title": "Iran says US continues to arm insurgents, 500 weapons seized",
+      "description": "Iran says US continues to arm insurgents, 500 weapons seized The United States continues to arm insurgents in Iran, according to Iran's state broadcaster, Islamic Republic of Iran Broadcasting. In a brief post on X, Irib said that in the past month alone, \"nearly 500 smuggled weapons have been discovered and seized by Iran’s Ministry of Intelligence\". Tehran has repeatedly accused the US and Israel of instigating and funding anti-government protests that rocked the country last year. In April 2026, Donald Trump admitted that the United States covertly armed protesters inside Iran weeks before launching military strikes.",
+      "originalTitle": "Iran says US continues to arm insurgents, 500 weapons seized",
+      "originalDescription": "Iran says US continues to arm insurgents, 500 weapons seized The United States continues to arm insurgents in Iran, according to Iran's state broadcaster, Islamic Republic of Iran Broadcasting. In a brief post on X, Irib said that in the past month alone, \"nearly 500 smuggled weapons have been discovered and seized by Iran’s Ministry of Intelligence\". Tehran has repeatedly accused the US and Israel of instigating and funding anti-government protests that rocked the country last year. In April 2026, Donald Trump admitted that the United States covertly armed protesters inside Iran weeks before launching military strikes.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T01:09:10+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-continues-arm-insurgents-500-weapons-seized"
+    },
+    {
+      "id": "1568d76869d3e68a",
+      "title": "Rekomendasi kegiatan akhir pekan, JSSE hingga Festival Rumah Kaca",
+      "description": "Kota Jakarta menyajikan beragam fasilitas lengkap dan terbaru untuk menarik wisatawan. Maka, tak salah jika Anda ...",
+      "originalTitle": "Rekomendasi kegiatan akhir pekan, JSSE hingga Festival Rumah Kaca",
+      "originalDescription": "Kota Jakarta menyajikan beragam fasilitas lengkap dan terbaru untuk menarik wisatawan. Maka, tak salah jika Anda ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Jakarta-Student-Sustainability-Expo-2026-181226-sth-05.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:53:17+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928443/rekomendasi-kegiatan-akhir-pekan-jssehingga-festival-rumah-kaca"
+    },
+    {
+      "id": "7ffac3210d3bafdb",
+      "title": "Sungai Cileungsi dan Cikeas meluap, warga Villa Nusa Indah dievakuasi",
+      "description": "Relawan mengevakuasi warga korban banjir menggunakan perahu karet di Perumahan Villa Nusa Indah 1, Gunung Putri, ...",
+      "originalTitle": "Sungai Cileungsi dan Cikeas meluap, warga Villa Nusa Indah dievakuasi",
+      "originalDescription": "Relawan mengevakuasi warga korban banjir menggunakan perahu karet di Perumahan Villa Nusa Indah 1, Gunung Putri, ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/Banjir-kembali-rendam-Perumahan-Villa-Nusa-Indah-1-191226-ryl-7.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:48:09+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5928434/sungai-cileungsi-dan-cikeas-meluap-warga-villa-nusa-indah-dievakuasi"
+    },
+    {
+      "id": "6bbeb390f4af1ccf",
+      "title": "Gus Ipang dan Gagasan NU Digital Native: Catatan Rekernas PBNU di Pesantren Kempek",
+      "description": "Transformasi digital native NU bukan soal mengganti tradisi, tapi memangkas kolesterol birokrasi. Saatnya melompat, mendahului zaman.",
+      "originalTitle": "Gus Ipang dan Gagasan NU Digital Native: Catatan Rekernas PBNU di Pesantren Kempek",
+      "originalDescription": "Transformasi digital native NU bukan soal mengganti tradisi, tapi memangkas kolesterol birokrasi. Saatnya melompat, mendahului zaman.",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/digital-native-1_1797642066.webp",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:40:51+00:00",
+      "originalUrl": "https://www.nu.or.id/opini/gus-ipang-dan-gagasan-nu-digital-native-catatan-rekernas-pbnu-di-pesantren-kempek-bEeGj"
+    },
+    {
+      "id": "3fcaf7f8b74fe074",
+      "title": "Tehran denies links to two Iranians sentenced to prison in UK for spying",
+      "description": "Tehran denies links to two Iranians sentenced to prison in UK for spying Iran's embassy in London has said that \"no substantiated link\" existed between the Iranian government and the activities of two Iranian nationals who were found guilty of spying for Tehran by a British court last month. On Thursday, a court sentenced the two men to a combined 13 years in prison in the UK. \"The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia,\" the statement said. The statement added that \"this is a pattern that has been repeated over the past two years and appears to remain part of the British agenda\". Press Release by the Embassy of the Islamic Republic of Iran in London 18 December 2026 The Embassy of the Islamic Republic of Iran in London wishes to emphasise, regarding the conviction of two Iranian nationals by a British court, that no substantiated link whatsoever exists between the activities of the convicted individuals and the Government of the Islamic Republic of Iran. The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia. This is a pattern that has been repeated over the past two years and appears to remain part of the British agenda. It is deeply regrettable that the British Government’s failure to properly assess the nature of domestic threats has further undermined mutual trust between the two countries. Any considerations on the part of the British Government could have been addressed on the basis of credible evidence, through appropriate cooperation with the competent authorities of the Islamic Republic of Iran, suitable interaction and dialogue, and away from media sensationalism. The Islamic Republic of Iran has consistently upheld the principle of non-interference in the internal affairs of other countries and respected their national sovereignty. It i",
+      "originalTitle": "Tehran denies links to two Iranians sentenced to prison in UK for spying",
+      "originalDescription": "Tehran denies links to two Iranians sentenced to prison in UK for spying Iran's embassy in London has said that \"no substantiated link\" existed between the Iranian government and the activities of two Iranian nationals who were found guilty of spying for Tehran by a British court last month. On Thursday, a court sentenced the two men to a combined 13 years in prison in the UK. \"The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia,\" the statement said. The statement added that \"this is a pattern that has been repeated over the past two years and appears to remain part of the British agenda\". Press Release by the Embassy of the Islamic Republic of Iran in London 18 December 2026 The Embassy of the Islamic Republic of Iran in London wishes to emphasise, regarding the conviction of two Iranian nationals by a British court, that no substantiated link whatsoever exists between the activities of the convicted individuals and the Government of the Islamic Republic of Iran. The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia. This is a pattern that has been repeated over the past two years and appears to remain part of the British agenda. It is deeply regrettable that the British Government’s failure to properly assess the nature of domestic threats has further undermined mutual trust between the two countries. Any considerations on the part of the British Government could have been addressed on the basis of credible evidence, through appropriate cooperation with the competent authorities of the Islamic Republic of Iran, suitable interaction and dialogue, and away from media sensationalism. The Islamic Republic of Iran has consistently upheld the principle of non-interference in the internal affairs of other countries and respected their national sovereignty. It i",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-19T00:40:34+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/tehran-denies-links-two-iranians-sentenced-prison-uk-spying"
+    },
+    {
+      "id": "ab13a5f602e5fc39",
+      "title": "Ketum terpilih ajak kader HMI jaga persatuan dan muruah organisasi",
+      "description": "Ketua Umum Pengurus Besar Himpunan Mahasiswa Islam (PB HMI) terpilih Muhammad Hakiki mengajak para kader HMI kembali ...",
+      "originalTitle": "Ketum terpilih ajak kader HMI jaga persatuan dan muruah organisasi",
+      "originalDescription": "Ketua Umum Pengurus Besar Himpunan Mahasiswa Islam (PB HMI) terpilih Muhammad Hakiki mengajak para kader HMI kembali ...",
+      "translated": false,
+      "translationStatus": "failed",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/1000711072.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T00:17:13+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5928413/ketum-terpilih-ajak-kader-hmi-jaga-persatuan-dan-muruah-organisasi"
+    },
+    {
+      "id": "c389d1f34dc85b18",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "description": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "originalTitle": "Canada’s commitment to international law stops at Palestine",
+      "originalDescription": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24b34a8f522-1797567306.jpg?resize=1920%2C1440",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T23:55:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine"
+    },
     {
       "id": "0d27eea314eb9661",
       "title": "Kuala Lumpur Bermunajat 2026 platform hidupkan sunnah Rasulullah",
@@ -1190,31 +1365,6 @@
       "originalUrl": "https://www.arabnews.com/sport/king-saud-cup-to-feature-unbeaten-al-haram-3016943"
     },
     {
-      "id": "b3b291546d05706f",
-      "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
-      "description": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . Read more: Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images)",
-      "originalTitle": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
-      "originalDescription": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . Read more: Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images)",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/israel-elbit-hermes-900-drone-afp_0.jpg",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T18:26:50+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its"
-    },
-    {
       "id": "8e2329836004c55c",
       "title": "Saudi foreign minister joins regional counterparts in Berlin for talks on Gaza",
       "description": "RIYADH: The Saudi foreign minister, Prince Faisal bin Farhan, joined his counterparts from Pakistan, Jordan, Egypt and Turkiye for talks in Berlin on Friday about the humanitarian crisis in Gaza and other developments in the occupied Palestinian territories. Ishaq Dar, Ayman Safadi, Badr Abdelatty and Hakan Fidan, the foreign ministers of Pakistan, Jordan, Egypt and Turkiye respectively, and Prince Faisal were joined in the meeting by representatives of the Organization of Islamic Cooperation-Ar",
@@ -1716,6 +1866,31 @@
       "region": "",
       "publishedAt": "2026-12-18T16:33:04+00:00",
       "originalUrl": "https://www.antaranews.com/video/5928302/kejari-tarakan-tahan-kontraktor-tersangka-korupsi-tpa-juata-kerikil"
+    },
+    {
+      "id": "a910bfb2323d4863",
+      "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+      "description": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . Read more: Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images)",
+      "originalTitle": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+      "originalDescription": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . Read more: Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images)",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/israel-elbit-hermes-900-drone-afp.jpg.jpg?itok=yz75K0Y3",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-18T16:25:52+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide"
     },
     {
       "id": "77637cc1a69c1fd5",
@@ -12623,181 +12798,6 @@
       "region": "",
       "publishedAt": "2026-12-16T14:30:00+00:00",
       "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-memuliakan-rajab-dan-mempersiapkan-diri-menyambut-ramadhan-tLaXG"
-    },
-    {
-      "id": "59505e5290f3617d",
-      "title": "'A hunt against Arabs': Israeli anti-government protesters attack Palestinians in Jerusalem",
-      "description": "'A hunt against Arabs': Israeli anti-government protesters attack Palestinians in Jerusalem Submitted by Nadav Rapaport on Wed, 12/16/2026 - 13:59 Hundreds of rioters target Palestinian drivers and vehicles, chanting racist abuse and calling for the death of Palestinian MP Ahmad Tibi Demonstrators block a highway as they burn tyres during right-wing protest against Israel's new government, in Tel Aviv on 12 December 2026 (Ilia Yefimovich/AFP) Off Anti-government Israeli protesters attacked Palestinians in Jerusalem on Tuesday, leading to injuries and damage to vehicles. Around 300 people gathered at night on one of Jerusalem's main roads, attacking drivers, vehicles and police officers while chanting racist, anti-Palestinian abuse. According to Israeli news website Ynet , a Palestinian woman driver, a Palestinian bus driver and Palestinian motorcyclists were among those targeted in what was described as \"a hunt against Arabs\". The bus driver received medical treatment, while one motorcyclist was involved in an accident as a result of the attacks. The Palestinian woman's car was also heavily damaged by the rioters. As the protesters attacked more cars and buses in the area, they also called for the death of Knesset member Ahmad Tibi, a veteran MP from the Palestinian-led Joint List alliance. According to Israeli public broadcaster Kan 11, police believe the rioters are members of the armed settler group known as the Hilltop Youth. Members of the group have terrorised Palestinian communities across the occupied West Bank in recent years, killing and injuring Palestinians and forcing indigenous communities from their homeland. Police told Kan 11 that the rioters had disrupted public order in Jerusalem, saying that \"some of them are violent, clash with the police and with civilians and disrupt traffic\". On Wednesday, police said they had arrested four people suspected of taking part in the riots. Three were arrested on suspicion of attacking police officers, while the f",
-      "originalTitle": "'A hunt against Arabs': Israeli anti-government protesters attack Palestinians in Jerusalem",
-      "originalDescription": "'A hunt against Arabs': Israeli anti-government protesters attack Palestinians in Jerusalem Submitted by Nadav Rapaport on Wed, 12/16/2026 - 13:59 Hundreds of rioters target Palestinian drivers and vehicles, chanting racist abuse and calling for the death of Palestinian MP Ahmad Tibi Demonstrators block a highway as they burn tyres during right-wing protest against Israel's new government, in Tel Aviv on 12 December 2026 (Ilia Yefimovich/AFP) Off Anti-government Israeli protesters attacked Palestinians in Jerusalem on Tuesday, leading to injuries and damage to vehicles. Around 300 people gathered at night on one of Jerusalem's main roads, attacking drivers, vehicles and police officers while chanting racist, anti-Palestinian abuse. According to Israeli news website Ynet , a Palestinian woman driver, a Palestinian bus driver and Palestinian motorcyclists were among those targeted in what was described as \"a hunt against Arabs\". The bus driver received medical treatment, while one motorcyclist was involved in an accident as a result of the attacks. The Palestinian woman's car was also heavily damaged by the rioters. As the protesters attacked more cars and buses in the area, they also called for the death of Knesset member Ahmad Tibi, a veteran MP from the Palestinian-led Joint List alliance. According to Israeli public broadcaster Kan 11, police believe the rioters are members of the armed settler group known as the Hilltop Youth. Members of the group have terrorised Palestinian communities across the occupied West Bank in recent years, killing and injuring Palestinians and forcing indigenous communities from their homeland. Police told Kan 11 that the rioters had disrupted public order in Jerusalem, saying that \"some of them are violent, clash with the police and with civilians and disrupt traffic\". On Wednesday, police said they had arrested four people suspected of taking part in the riots. Three were arrested on suspicion of attacking police officers, while the f",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261213__E2CT8YM__v1__HighRes__IsraelPoliticsProtest%20%281%29.jpg.jpg?itok=RCdWZx4d",
-      "category": "Palestine",
-      "tags": [
-        "Palestine"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-16T14:28:07+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israeli-anti-government-protesters-attack-palestinians-jerusalem"
-    },
-    {
-      "id": "f6e999332cdab835",
-      "title": "Saudi Kecam Terrorist Attack Near a Police Station in Sindh, Pakistan",
-      "description": "Saudi Foreign Ministry of Arabia denounced a violent terrorist attack in Balochistan and explosion around Akri police station, Sindh, Pakistan.",
-      "originalTitle": "Arab Saudi Kecam Serangan Teroris di Dekat Kantor Polisi di Sindh, Pakistan",
-      "originalDescription": "Kementerian Luar Negeri Arab Saudi mengecam keras serangan teroris di Balochistan dan ledakan di sekitar kantor polisi Akri, Sindh, Pakistan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797430871619-zsuH1lAe.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:22:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u18f9o2qh"
-    },
-    {
-      "id": "0647d587d8c5c798",
-      "title": "Arabian Oryx: From the brink of extinction to success of conservation drive",
-      "description": "TAIF — Recognizable by its white coat and long, slender horns, the Arabian oryx stands as a symbol of Saudi natural heritage and wildlife. After the animal disappeared from the wild, conservation efforts led by the National Center for Wildlife brought it back to its native habitat, including the Imam Saud bin Abdulaziz Royal Reserve. A tour of the reserve captures images of the oryx in its environment, reflecting decades of work to restore Saudi Arabia's natural legacy, the Saudi Press Agency reported. **media[2810653]** Driven to extinction in the wild by overhunting in the early 1970s, the species was revived through captive breeding programs at the King Khalid Wildlife Research Center in Thumamah and the Prince Saud Al-Faisal Wildlife Research Center in Taif, leading to a landmark 1990 release into the reserve to establish self-sustaining populations. **media[2810654]** Beyond its ecological significance, the oryx holds a prominent place in Arab culture. Poets have long celebrated its wide, clear eyes, and \"eyes of the oryx\" became a familiar image of beauty. The oryx's recovery from near extinction unites its cultural legacy with a powerful example of successful conservation, making it a symbol of wildlife recovery.",
-      "originalTitle": "Arabian Oryx: From the brink of extinction to success of conservation drive",
-      "originalDescription": "TAIF — Recognizable by its white coat and long, slender horns, the Arabian oryx stands as a symbol of Saudi natural heritage and wildlife. After the animal disappeared from the wild, conservation efforts led by the National Center for Wildlife brought it back to its native habitat, including the Imam Saud bin Abdulaziz Royal Reserve. A tour of the reserve captures images of the oryx in its environment, reflecting decades of work to restore Saudi Arabia's natural legacy, the Saudi Press Agency reported. **media[2810653]** Driven to extinction in the wild by overhunting in the early 1970s, the species was revived through captive breeding programs at the King Khalid Wildlife Research Center in Thumamah and the Prince Saud Al-Faisal Wildlife Research Center in Taif, leading to a landmark 1990 release into the reserve to establish self-sustaining populations. **media[2810654]** Beyond its ecological significance, the oryx holds a prominent place in Arab culture. Poets have long celebrated its wide, clear eyes, and \"eyes of the oryx\" became a familiar image of beauty. The oryx's recovery from near extinction unites its cultural legacy with a powerful example of successful conservation, making it a symbol of wildlife recovery.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810655.webp",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:18:53+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667012/saudi-arabia/arabian-oryx-from-the-brink-of-extinction-to-success-of-conservation-drive"
-    },
-    {
-      "id": "34588583a1503eba",
-      "title": "Rakernas, request ranks follow seven priority policies",
-      "description": "The Minister of Religion (Menag) Nasaruddin Umar requests that all of his services in the Ministry of Religion carry out seven policies...",
-      "originalTitle": "Rakernas, Menag minta jajaran laksanakan tujuh kebijakan prioritas",
-      "originalDescription": "Menteri Agama (Menag) Nasaruddin Umar meminta seluruh jajarannya di Kementerian Agama melaksanakan tujuh kebijakan ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/23260.jpg",
-      "category": "National Islam",
-      "tags": [
-        "National Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:07:29+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924630/rakernas-menag-minta-jajaran-laksanakan-tujuh-kebijakan-prioritas"
-    },
-    {
-      "id": "c7f3992c344a0ff3",
-      "title": "Milad to -9 BPKH, Muhahadh Effendy.",
-      "description": "Muhahave Effendy, congratulate Milad-9 Haji Finance Fund. He hopes that the BPKH continues to grow and benefits more and more for the people through secure and responsible financial management of the pilgrimage. The post Milad to -9 BPKH, Muhahad Effective Management Fund Haji Enhanced and Useful Appeared First on Mustasiyah.",
-      "originalTitle": "Milad ke-9 BPKH, Muhadjir Effendy Harapkan Pengelolaan Dana Haji Semakin Amanah dan Bermanfaat",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Pimpinan Pusat (PP) Muhammadiyah, Muhadjir Effendy, menyampaikan ucapan selamat atas Milad ke-9 Badan Pengelola Keuangan Haji (BPKH). Ia berharap BPKH terus berkembang dan memberikan manfaat yang semakin besar bagi umat melalui pengelolaan keuangan haji yang amanah dan bertanggung jawab. Ucapan tersebut disampaikan Muhadjir dalam Rapat Kerja dan Tasyakuran Milad ke-9 BPKH […] The post Milad ke-9 BPKH, Muhadjir Effendy Harapkan Pengelolaan Dana Haji Semakin Amanah dan Bermanfaat appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Milad-ke-9-BPKH-Muhadjir-Effendy-Harapkan-Pengelolaan-Dana-Haji-Semakin-Amanah-dan-Bermanfaat.jpeg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:04:52+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/milad-ke-9-bpkh-muhadjir-effendy-harapkan-pengelolaan-dana-haji-semakin-amanah-dan-bermanfaat"
-    },
-    {
-      "id": "46886232dbdcce59",
-      "title": "Syria and Saudi Arabia during joint military training",
-      "description": "The Syrian Ministry of Defense, Wednesday, announced that a series of military training along with Saudi Arabia that...",
-      "originalTitle": "Suriah dan Arab Saudi segara latihan militer bersama",
-      "originalDescription": "Kementerian Pertahanan Suriah, Rabu, mengumumkan bahwa serangkaian pelatihan militer bersama dengan Arab Saudi yang ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/08/CjkinzN000016_20261108_CBMFN0A001a.jpg",
-      "category": "Saudi Arabia",
-      "tags": [
-        "Saudi Arabia"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:04:29+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5924627/suriah-dan-arab-saudi-segara-latihan-militer-bersama"
-    },
-    {
-      "id": "50854dbf7776c688",
-      "title": "Haedar Nashir Adventures 9 Year Travel BPKH, Push for Haji Finance Equipment · Global Voices",
-      "description": "MuhammadisahOR.JACARTA - General Chairman of the Central (PP) Mulamadiyah, Haedar Nashir, congratulating the 9th Milad Treasury of Haji. Haedar appreciates BPKH travel in building a secure, transparent, professional, accountable financial management. The post Haedar Travel of the Nine Years BPKH, Push for the Enhancement of Manage and Finance Set Haji appeared first on Mufmadiyah.",
-      "originalTitle": "Haedar Nashir Apresiasi Perjalanan 9 Tahun BPKH, Dorong Penguatan Tata Kelola Keuangan Haji",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, menyampaikan ucapan selamat atas Milad ke-9 Badan Pengelola Keuangan Haji (BPKH). Haedar mengapresiasi perjalanan BPKH dalam membangun tata kelola keuangan haji yang amanah, transparan, profesional, dan akuntabel. Apresiasi tersebut disampaikan Haedar Dalam sambutannya pada Pembukaan Rapat Kerja dan Tasyakuran Milad ke-9 BPKH yang berlangsung […] The post Haedar Nashir Apresiasi Perjalanan 9 Tahun BPKH, Dorong Penguatan Tata Kelola Keuangan Haji appeared first on Muhammadiyah .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Haedar-Nashir-Apresiasi-Perjalanan-9-Tahun-BPKH-Dorong-Penguatan-Tata-Kelola-Keuangan-Haji.jpeg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-16T14:02:10+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-apresiasi-perjalanan-9-tahun-bpkh-dorong-penguatan-tata-kelola-keuangan-haji"
     }
   ]
 }
