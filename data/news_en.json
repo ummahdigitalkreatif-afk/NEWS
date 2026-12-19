@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T20:46:36.922398+00:00",
-  "total": 246,
-  "newArticles": 168,
+  "lastUpdated": "2026-12-19T22:44:03.322443+00:00",
+  "total": 248,
+  "newArticles": 169,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 8,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 100,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 23,
+      "filteredFootball": 25,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 202,
+    "translatedArticles": 204,
     "partialArticles": 4,
     "failedArticles": 0,
-    "cacheEntries": 11014
+    "cacheEntries": 11032
   },
   "images": {
-    "found": 296,
+    "found": 300,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f1d30e50d3748b97",
+      "title": "Reason is to help cook, keep the boy's friend broken leg, couple choked on khalwat",
+      "description": "The reason for coming to a boyfriend's house to help cook and guard it is said to have broken hands, failed to save a couple of lovers rather than being arrested by the state of Jainar (JainJ) for being treated.",
+      "originalTitle": "Alasan bantu masak, jaga teman lelaki patah kaki, pasangan dicekup khalwat",
+      "originalDescription": "JOHOR BAHRU: Alasan datang ke rumah teman lelaki untuk bantu memasak dan menjaganya yang dikatakan patah tangan, gagal `menyelamatkan’ sepasang kekasih daripada ditahan Jabatan Agama Islam Negeri Johor (JAINJ) kerana disyaki berkhalwat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH19ALASANN-O_BHfield_image_listing_featured_v2.var_1797687063.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-19T21:31:03+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1767794/alasan-bantu-masak-jaga-teman-lelaki-patah-kaki-pasangan-dicekup-khalwat"
+    },
+    {
+      "id": "6fc2faa0fb20c6e5",
+      "title": "The Islamic bank restored some of the biMB mobile service, the customer could shoot the account",
+      "description": "KUALA LUMUR: Malaysia Bhd Islamic Bank (Islamic Bank) recovered a part of digital banking service using BIMB Mobile apps, which now allows customers to shoot each other's paper.",
+      "originalTitle": "Bank Islam pulihkan sebahagian perkhidmatan BIMB Mobile, pelanggan boleh semak baki akaun",
+      "originalDescription": "KUALA LUMPUR: Bank Islam Malaysia Bhd (Bank Islam) memulihkan sebahagian perkhidmatan perbankan digital menerusi aplikasi BIMB Mobile, yang kini membolehkan pelanggan menyemak baki akaun masing-masing.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bimb19dis_BHfield_image_listing_featured_v2.var_1797684801.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-19T20:53:45+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1767752/bank-islam-pulihkan-sebahagian-perkhidmatan-bimb-mobile-pelanggan"
+    },
     {
       "id": "86d0c8af830b8137",
       "title": "Jerusalem’s Latin Patriarch visits Gaza City",
