@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-19T03:56:35.465158+00:00",
-  "total": 198,
-  "newArticles": 169,
+  "lastUpdated": "2026-12-19T04:50:54.979237+00:00",
+  "total": 199,
+  "newArticles": 168,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 6,
-      "filtered": 44,
-      "filteredFootball": 5,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 8,
-      "filtered": 12,
+      "accepted": 9,
+      "filtered": 11,
       "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 100,
       "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "filtered": 100,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -155,9 +155,9 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
-      "filteredFootball": 2,
+      "accepted": 2,
+      "filtered": 8,
+      "filteredFootball": 1,
       "translated": 8,
       "translationPartial": 2,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 8,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,41 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 164,
+    "translatedArticles": 165,
     "partialArticles": 4,
     "failedArticles": 0,
-    "cacheEntries": 10625
+    "cacheEntries": 10641
   },
   "images": {
-    "found": 243,
+    "found": 245,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "e63c1c5ffcca2f79",
+      "title": "\"O Officer Haji, Jamaah Mabur is our destination.\"",
+      "description": "First set foot in Haji House Gede, East Jakarta, on Saturday (28 / 11 / 2026), and then, I received a number of friendly TNI and Polri soldiers. They help with the suitcases...",
+      "originalTitle": "Wahai Petugas Haji, Jamaah Mabrur adalah Tujuan Kita",
+      "originalDescription": "Pertama kali menginjakkan kaki di Asrama Haji Pondok Gede, Jakarta Timur, pada Sabtu (28/11/2026) lalu, saya disambut sejumlah Prajurit TNI dan Polri yang ramah menyapa. Mereka membantu merapikan koper-koper...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/_261215090950-329.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T04:23:26+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tq9yv2502/wahai-petugas-haji-jamaah-mabrur-adalah-tujuan-kita"
+    },
     {
       "id": "78e41f269232a07c",
       "title": "Listen again for the taeyong NCT concert, Danza Z record",
