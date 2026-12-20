@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-20T17:06:31.419204+00:00",
-  "total": 335,
-  "newArticles": 152,
+  "lastUpdated": "2026-12-20T18:59:03.558248+00:00",
+  "total": 338,
+  "newArticles": 169,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 1,
       "filtered": 24,
-      "filteredFootball": 3,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -45,39 +45,39 @@
     },
     {
       "name": "ANTARA Terkini",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 17,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/terkini.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7f2188559e80>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Dunia",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 5,
+      "filtered": 15,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/dunia.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7f20937f6180>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "ANTARA Humaniora",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 20,
+      "accepted": 10,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.antaranews.com', port=443): Max retries exceeded with url: /rss/humaniora.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.antaranews.com', port=443) at 0x7f20937f1490>, 'Connection to www.antaranews.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Middle East Eye",
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 49,
+      "raw": 48,
       "accepted": 25,
-      "filtered": 24,
+      "filtered": 23,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -255,13 +255,113 @@
     "translatedArticles": 103,
     "partialArticles": 0,
     "failedArticles": 1,
-    "cacheEntries": 11427
+    "cacheEntries": 11447
   },
   "images": {
-    "found": 335,
+    "found": 338,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6ee7ca37689c6e0c",
+      "title": "Pengurus Bamusi Banten dilantik dalam Rakerda I DPD PDI Perjuangan",
+      "description": "Kepengurusan Badan Kebudayaan Muslim Indonesia (Bamusi) Provinsi Banten dilantik dalam rangkaian Rapat Kerja Daerah ...",
+      "originalTitle": "Pengurus Bamusi Banten dilantik dalam Rakerda I DPD PDI Perjuangan",
+      "originalDescription": "Kepengurusan Badan Kebudayaan Muslim Indonesia (Bamusi) Provinsi Banten dilantik dalam rangkaian Rapat Kerja Daerah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/1000865904.jpg",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T17:44:04+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930060/pengurus-bamusi-banten-dilantik-dalam-rakerda-i-dpd-pdi-perjuangan"
+    },
+    {
+      "id": "d93db2a7ca283466",
+      "title": "Keluarga Allahyarham Wan Ahmad Faris saman Yayasan Islam Kelantan, sekolah tahfiz, bekas pengetua",
+      "description": "KOTA BHARU: Keluarga Allahyarham Wan Ahmad Faris yang ditemukan meninggal dunia di sekolah maahad tahfiz di Kok Lanas pada Disember 2013, menyerahkan surat saman kepada Yayasan Islam Kelantan (YIK), sekolah dan bekas pengetua (ketika kejadian), hari ini.",
+      "originalTitle": "Keluarga Allahyarham Wan Ahmad Faris saman Yayasan Islam Kelantan, sekolah tahfiz, bekas pengetua",
+      "originalDescription": "KOTA BHARU: Keluarga Allahyarham Wan Ahmad Faris yang ditemukan meninggal dunia di sekolah maahad tahfiz di Kok Lanas pada Disember 2013, menyerahkan surat saman kepada Yayasan Islam Kelantan (YIK), sekolah dan bekas pengetua (ketika kejadian), hari ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH20SAMANG-O_BHfield_image_listing_featured_v2.var_1797759229.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-20T17:33:50+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1768865/keluarga-allahyarham-wan-ahmad-faris-saman-yayasan-islam-kelantan-sekolah"
+    },
+    {
+      "id": "8c2258822e3b7ed4",
+      "title": "Menbud: Inovasi digital jadikan budaya relevan bagi generasi muda",
+      "description": "Menteri Kebudayaan Fadli Zon mengatakan inovasi digital salah satu cara menjaga relevansi kebudayaan Indonesia di ...",
+      "originalTitle": "Menbud: Inovasi digital jadikan budaya relevan bagi generasi muda",
+      "originalDescription": "Menteri Kebudayaan Fadli Zon mengatakan inovasi digital salah satu cara menjaga relevansi kebudayaan Indonesia di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/WhatsApp-Image-2026-12-20-at-22.59.15.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T16:20:26+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930024/menbud-inovasi-digital-jadikan-budaya-relevan-bagi-generasi-muda"
+    },
+    {
+      "id": "23c9855f95ab0495",
+      "title": "Arab Saudi meluncurkan inisiatif keranjang makanan Ramadan senilai $14 juta di 26 negara.",
+      "description": "RIYADH - Pengawas Umum Bantuan dan Pusat Bantuan Manusia Salman (KSreef) Dr. Abdullah Al- Rabeeah meluncurkan inisiatif 2027 Ramadan untuk mendistribusikan keranjang makanan di 26 negara, menguntungkan 1,332.052 individu dengan total biaya $14,080,900. Dr Al- Rabeeah menyoroti dukungan bahwa pekerjaan kemanusiaan menerima dari kepemimpinan Kingdom, mencatat bahwa dukungan ini telah memungkinkan ekspansi inisiatif bantuan disediakan untuk populasi yang membutuhkan. Dia juga meninjau kontribusi KSleef terhadap program kemanusiaan di berbagai sektor. Pusat telah melakukan 1.202 proyek dalam keamanan pangan dan pertanian, dengan total biaya melebihi 2,319 miliar dolar. Dia menjelaskan bahwa inisiatif bertujuan untuk menyediakan keranjang makanan untuk keluarga yang paling rentan, membantu mereka memenuhi kebutuhan gizi mereka selama bulan suci Ramadhan dan meringankan beban sehari-hari mereka.",
+      "originalTitle": "Saudi Arabia rolls out $14 million Ramadan food basket initiative in 26 countries",
+      "originalDescription": "RIYADH — Supervisor General of the King Salman Humanitarian Aid and Relief Center (KSrelief) Dr. Abdullah Al-Rabeeah launched the 2027 Ramadan initiative to distribute food baskets in 26 countries, benefiting 1,332,052 individuals at a total cost of $14,080,900. Dr. Al-Rabeeah highlighted the backing that humanitarian work receives from the Kingdom’s leadership, noting that this support has enabled the expansion of relief initiatives provided to populations in need. He also reviewed KSrelief’s contributions to humanitarian programs across various sectors. The center has carried out 1,202 projects in food security and agriculture, at a total cost exceeding $2.319 billion. He explained that the initiative aims to provide food baskets to the most vulnerable families, helping them meet their nutritional needs during the holy month of Ramadan and easing some of their daily burdens.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/20/2812708.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T16:19:20+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667108/saudi-arabia/saudi-arabia-launches-initiative-to-distribute-ramadan-food-baskets-costing-14-million-in-26-countries"
+    },
     {
       "id": "3b125329e3ec02f1",
       "title": "Kuba memperingatkan terhadap invasi AS: Akankah Trump menggulingkan pemerintahan komunis?",
@@ -8658,31 +8758,6 @@
       "region": "",
       "publishedAt": "2026-12-14T01:41:39+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5918979/hukum-merayakan-tahun-baru-masehi-dalam-islam-boleh-atau-haram"
-    },
-    {
-      "id": "62180e8068e40b57",
-      "title": "Jadwal Imam untuk Masjid Haram dan Nabawi (Diperbarui)",
-      "description": "Schedule Imam Informasi Islam untuk Masjid Haram dan Nabawi (Dimutakhirkan jadwal Imam untuk Masjid Besar dan Masjid Nabi. Jadwal Imam untuk Masjid Haram dan Nabawi (Dimutakhirkan) Zahra Ashfaq.",
-      "originalTitle": "Imam Schedule For Masjid al Haram and Nabawi (Updated)",
-      "originalDescription": "The Islamic Information Imam Schedule For Masjid al Haram and Nabawi (Updated) Updated Imam schedule for Grand Mosque and Prophet's Mosque. Imam Schedule For Masjid al Haram and Nabawi (Updated) Zahra Ashfaq .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2024/04/imam-schedule-masjid-al-haram-and-masjid-an-nabawi-jpg.webp",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-13T18:42:24+00:00",
-      "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
     }
   ]
 }
