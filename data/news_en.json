@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-20T04:53:00.173016+00:00",
-  "total": 255,
-  "newArticles": 169,
+  "lastUpdated": "2026-12-20T07:02:37.833093+00:00",
+  "total": 260,
+  "newArticles": 148,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 23,
+      "raw": 22,
       "accepted": 0,
-      "filtered": 23,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 23,
+      "translated": 22,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 3,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 50,
-      "accepted": 20,
-      "filtered": 30,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 21,
+      "filteredFootball": 20,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
-      "accepted": 2,
-      "filtered": 8,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 8,
-      "translationPartial": 2,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f1ead2f14c0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 3,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,117 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 211,
+    "translatedArticles": 213,
     "partialArticles": 4,
     "failedArticles": 0,
-    "cacheEntries": 11148
+    "cacheEntries": 11180
   },
   "images": {
-    "found": 309,
+    "found": 314,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "0b3a84067f787a9e",
+      "title": "Islamic Cooperative Organization Officials: We utilize Saudi Future Experience in Digital Transformation and Artificial Intelligence · Global Voices",
+      "description": "Dr. Hadi Al-Yami, Executive Director of the Independent Commission of Human Rights Organization of Islamic Coalition, said his side is exploiting Saudi Arabia's first experience in digital transformation and artificial intelligence.",
+      "originalTitle": "Pejabat Organisasi Kerja Sama Islam: Kami Memanfaatkan Pengalaman Terdepan Arab Saudi dalam Transformasi Digital dan Kecerdasan Buatan",
+      "originalDescription": "Dr. Hadi Al-Yami, Direktur Eksekutif Komisi Independen Hak Asasi Manusia Organisasi Kerja Sama Islam, mengatakan pihaknya memanfaatkan pengalaman terdepan Arab Saudi dalam transformasi digital dan kecerdasan buatan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797746542093-aiC6BzPc.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T06:29:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9mu0jcrsc"
+    },
+    {
+      "id": "640f8dd7afc286fd",
+      "title": "Israeli airstrike kills two, wounds several others in Gaza",
+      "description": "Israeli airstrike kills two, wounds several others in Gaza Two people have been killed and several others wounded in an Israeli airstrike south of Deir el-Balah in the central Gaza Strip, Al Jazeera reported, citing a source at Al-Aqsa Martyrs Hospital. The deaths bring the number of Palestinians killed in Israeli strikes on Gaza since Saturday morning to 12.",
+      "originalTitle": "Israeli airstrike kills two, wounds several others in Gaza",
+      "originalDescription": "Israeli airstrike kills two, wounds several others in Gaza Two people have been killed and several others wounded in an Israeli airstrike south of Deir el-Balah in the central Gaza Strip, Al Jazeera reported, citing a source at Al-Aqsa Martyrs Hospital. The deaths bring the number of Palestinians killed in Israeli strikes on Gaza since Saturday morning to 12.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T06:20:41+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza"
+    },
+    {
+      "id": "bb6a9b47e246bf3d",
+      "title": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues",
+      "description": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues Iran’s Foreign Minister Abbas Araghchi and his Pakistani counterpart, Mohammad Ishaq Dar, have discussed “bilateral issues and the latest regional developments in a phone call” on Saturday. Pakistan’s Ministry of Foreign Affairs said on X that the two diplomats also discussed the meeting held between the ministers of Egypt, Pakistan, Saudi Arabia, Turkiye, France, Germany Italy and the United Kingdom on Friday. “They exchanged views on recent regional developments, particularly the situation in Palestine, and ongoing diplomatic efforts to promote peace and stability in the region,” the ministry wrote. Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar @MIshaqDar50 held a telephone conversation with the Foreign Minister of the Islamic Republic of Iran, H.E. Seyyed Abbas Araghchi @araghchi, today. The two leaders discussed the R4 and R4+E4 Ministerial Meetings held in Berlin yesterday. They exchanged views on recent regional developments, particularly the situation in Palestine, and ongoing diplomatic efforts to promote peace and stability in the region. The DPM/FM reiterated Pakistan’s principled position that dialogue and diplomacy remain the only viable means of addressing outstanding issues and achieving lasting peace. He reaffirmed Pakistan’s commitment to continuing its constructive role in support of these efforts. The two Foreign Ministers underscored the importance of continued consultations on matters of mutual interest and looked forward to meeting soon. — Ministry of Foreign Affairs - Pakistan (@ForeignOfficePk) December 19, 2026",
+      "originalTitle": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues",
+      "originalDescription": "Foreign ministers of Iran and Pakistan discuss bilateral, regional issues Iran’s Foreign Minister Abbas Araghchi and his Pakistani counterpart, Mohammad Ishaq Dar, have discussed “bilateral issues and the latest regional developments in a phone call” on Saturday. Pakistan’s Ministry of Foreign Affairs said on X that the two diplomats also discussed the meeting held between the ministers of Egypt, Pakistan, Saudi Arabia, Turkiye, France, Germany Italy and the United Kingdom on Friday. “They exchanged views on recent regional developments, particularly the situation in Palestine, and ongoing diplomatic efforts to promote peace and stability in the region,” the ministry wrote. Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar @MIshaqDar50 held a telephone conversation with the Foreign Minister of the Islamic Republic of Iran, H.E. Seyyed Abbas Araghchi @araghchi, today. The two leaders discussed the R4 and R4+E4 Ministerial Meetings held in Berlin yesterday. They exchanged views on recent regional developments, particularly the situation in Palestine, and ongoing diplomatic efforts to promote peace and stability in the region. The DPM/FM reiterated Pakistan’s principled position that dialogue and diplomacy remain the only viable means of addressing outstanding issues and achieving lasting peace. He reaffirmed Pakistan’s commitment to continuing its constructive role in support of these efforts. The two Foreign Ministers underscored the importance of continued consultations on matters of mutual interest and looked forward to meeting soon. — Ministry of Foreign Affairs - Pakistan (@ForeignOfficePk) December 19, 2026",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine",
+        "Saudi Arabia"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T05:45:01+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-ministers-iran-and-pakistan-discuss-bilateral-regional-issues"
+    },
+    {
+      "id": "ffd57ded364cc0c3",
+      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "description": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "originalTitle": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "originalDescription": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797163547.jpg?resize=1920%2C1440",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-20T05:17:46+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg"
+    },
     {
       "id": "bc64174f1f7758bb",
       "title": "The United Nations adopted a incremental UNIFIL withdrawal resolution from Lebanon",
@@ -2441,6 +2542,31 @@
       "region": "",
       "publishedAt": "2026-12-18T16:12:07+00:00",
       "originalUrl": "https://www.antaranews.com/video/5928278/tangki-50-tahun-diduga-bocor-gas-amonia-paksa-sepuluh-kk-mengungsi"
+    },
+    {
+      "id": "95d8fa028c364554",
+      "title": "On the International Day of the Arabic Language, we are proud of the richness of the Arab in its language and suffering, the beauty of its statement, and of God &apos; s summing it from the drop of its generous book; to remain a language that carries the gift message, and to pride itself on the treasures of knowledge and language.",
+      "description": "On World Arabic Language Day, we take pride in the richness of the Arabic language in its vocabulary and meanings, the beauty of its expression, and the distinction Allah Almighty be stowed upon it by revealing His Holy Book in Arabic, so that it may remain a language that carries the message of guidance and abounds in treasures of knowledge and eloquence. Di s cover some of the MWL’s efforts to serve the Arabic language, promote its teaching, and strengthen its presence and reach around the world. Post date 12/18/2026 - 08:34",
+      "originalTitle": "في اليوم الدولي للغة العربية، نعتزُّ بِثَراءِ العربيّةِ في ألفاظِها ومعانِيها، وجمال بيانِها، وبما خَصَّها اللهُ بِهِ من إنزال كتابِه الكريم بِها؛ لتظلَّ لغةً تحمِلُ رسالةَ الهداية، وتزخَرُ بكُنُوز المَعرِفة والبَلاغة.",
+      "originalDescription": "On World Arabic Language Day, we take pride in the richness of the Arabic language in its vocabulary and meanings, the beauty of its expression, and the distinction Allah Almighty bestowed upon it by revealing His Holy Book in Arabic, so that it may remain a language that carries the message of guidance and abounds in treasures of knowledge and eloquence. Discover some of the MWL’s efforts to serve the Arabic language, promote its teaching, and strengthen its presence and reach around the world. Post date 12/18/2026 - 08:34",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ar",
+      "language": "en",
+      "image": "https://themwl.org/sites/default/files/styles/image_800x600_/public/video_thumbnails/1256519551.jpg?itok=mJ8DhQKV",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Muslim World League",
+      "sources": [
+        "Muslim World League"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-18T15:53:33+00:00",
+      "originalUrl": "https://themwl.org/ar/fy-alywm-aldwly-llght-alrbyt-ntzwu-bitharai-alrbywti-fy-alfaziha-wmaniyha-wjmal-byaniha-wbma"
     },
     {
       "id": "80bbdda149c2d38d",
