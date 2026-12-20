@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-20T07:02:37.833093+00:00",
-  "total": 260,
-  "newArticles": 148,
+  "lastUpdated": "2026-12-20T08:53:49.447900+00:00",
+  "total": 266,
+  "newArticles": 163,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,8 +47,8 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
+      "accepted": 0,
+      "filtered": 50,
       "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 7,
-      "filtered": 13,
+      "accepted": 5,
+      "filtered": 15,
       "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 1,
+      "filtered": 99,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 21,
+      "filtered": 29,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 20,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 18,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
+      "status": "success",
+      "raw": 10,
       "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "filtered": 10,
+      "filteredFootball": 1,
+      "translated": 9,
+      "translationPartial": 1,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7f1ead2f14c0>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
-      "filteredFootball": 0,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 213,
+    "translatedArticles": 219,
     "partialArticles": 4,
     "failedArticles": 0,
-    "cacheEntries": 11180
+    "cacheEntries": 11226
   },
   "images": {
-    "found": 314,
+    "found": 320,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "4cc257b9eae08477",
+      "title": "If the lease is still valid, does it take an electric bill to get the help of the Citizen Accounts program?",
+      "description": "A follower asked the Citizen Accounts program: \"If I have a still-valid lease, does it need an electric bill or just a contract?\"",
+      "originalTitle": "Jika memiliki kontrak sewa yang masih berlaku, apakah perlu tagihan listrik untuk mendapatkan bantuan program Citizen Account (Hisab Al-Muwatin)?",
+      "originalDescription": "Seorang pengikut bertanya kepada program Citizen Account (Hisab Al-Muwatin): \"Jika saya memiliki kontrak sewa yang masih berlaku, apakah perlu tagihan listrik atau cukup kontrak saja?\"",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797756236753-TZYmd_6u.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T08:50:26+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/i417swzts"
+    },
+    {
+      "id": "08e3f9a203f2b979",
+      "title": "Young Kader NU Bring the spirit of Science Innovation up to Entrepreneurship",
+      "description": "JAKARTA -- the young Kader Nahdltul Ulama (NU), Muchamad Ravi Ramadhani, S.Si., is officially part of the Strategic Disorder Nahdlatul Ulau (BRISNU) for service 2026-2031. Custody...",
+      "originalTitle": "Kader Muda NU Bawa Semangat Inovasi Sains hingga Entrepreneurship",
+      "originalDescription": "JAKARTA -- Kader muda Nahdlatul Ulama (NU), Muchamad Ravi Ramadhani, S.Si., resmi menjadi bagian dari Badan Riset dan Inovasi Strategis Nahdlatul Ulama (BRISNU) untuk masa khidmat 2026–2031. Pengukuhan kepengurusan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kader-muda-nahdlatul-ulama-nu-muchamad-ravi-ramadhani_261220150311-386.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T08:04:10+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqc3qy430/kader-muda-nu-bawa-semangat-inovasi-sains-hingga-entrepreneurship"
+    },
     {
       "id": "0b3a84067f787a9e",
       "title": "Islamic Cooperative Organization Officials: We utilize Saudi Future Experience in Digital Transformation and Artificial Intelligence · Global Voices",
@@ -288,6 +338,31 @@
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9mu0jcrsc"
     },
     {
+      "id": "e838049eb8719e51",
+      "title": "Brother Modus Governor Kaltim Set Tender Case Alkes, Request a 30% Fee",
+      "description": "This case also ensnared Governor Kaltim's younger brother Rudy Mas'ud, Boss'ud. What's the M.O. of the suspect?",
+      "originalTitle": "Modus Adik Gubernur Kaltim Atur Tender Kasus Alkes, Minta Fee 30%",
+      "originalDescription": "Kasus ini turut menjerat adik Gubernur Kaltim Rudy Mas'ud, Hijrah Mas'ud. Bagaimana modus yang dilakukan oleh tersangka?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/jumpa-pers-kejagung-kasus-dugaan-korupsi-alat-kesehatan-kaltim-1797746045781_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T06:23:16+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806043/modus-adik-gubernur-kaltim-atur-tender-kasus-alkes-minta-fee-30"
+    },
+    {
       "id": "640f8dd7afc286fd",
       "title": "Israeli airstrike kills two, wounds several others in Gaza",
       "description": "Israeli airstrike kills two, wounds several others in Gaza Two people have been killed and several others wounded in an Israeli airstrike south of Deir el-Balah in the central Gaza Strip, Al Jazeera reported, citing a source at Al-Aqsa Martyrs Hospital. The deaths bring the number of Palestinians killed in Israeli strikes on Gaza since Saturday morning to 12.",
@@ -311,6 +386,31 @@
       "region": "",
       "publishedAt": "2026-12-20T06:20:41+00:00",
       "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza"
+    },
+    {
+      "id": "e356d44bf512f77c",
+      "title": "Takzir directed at Santri Boding as Positive Discipline Attempt",
+      "description": "The trend order at DIY is a positive discipline, Takzir is directed at the Santri Boding",
+      "originalTitle": "Takzir Diarahkan pada Pembinaan Santri sebagai Upaya Disiplin Positif",
+      "originalDescription": "Pesantren di DIY Rumuskan Disiplin Positif, Takzir Diarahkan pada Pembinaan Santri",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/perbedaan_1797586574.webp",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T06:00:26+00:00",
+      "originalUrl": "https://www.nu.or.id/jateng/takzir-diarahkan-pada-pembinaan-santri-sebagai-upaya-disiplin-positif-zGhFF"
     },
     {
       "id": "bb6a9b47e246bf3d",
@@ -362,6 +462,31 @@
       "region": "",
       "publishedAt": "2026-12-20T05:17:46+00:00",
       "originalUrl": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg"
+    },
+    {
+      "id": "7bc5b4ab54876cd7",
+      "title": "BPJPH Gasp Enhancing College Mosque Harmonization",
+      "description": "BPJPH hired halal education based on college mosques. academic collaboration and UMK are expected to strengthen literacy and halal ecosystem.",
+      "originalTitle": "BPJPH Gagas Penguatan Literasi Halal Berbasis Masjid Kampus",
+      "originalDescription": "BPJPH menggagas edukasi halal berbasis masjid kampus. Kolaborasi akademisi dan UMK diharapkan memperkuat literasi serta ekosistem halal.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/bpjph-news-20122026_1797749260.webp",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T05:00:35+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/bpjph-gagas-penguatan-literasi-halal-berbasis-masjid-kampus-Wtgs5"
     },
     {
       "id": "bc64174f1f7758bb",
@@ -563,6 +688,31 @@
       "region": "",
       "publishedAt": "2026-12-20T00:04:05+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5929406/sekolah-rakyat-dari-rintisan-menuju-permanen-untuk-memutus-kemiskinan"
+    },
+    {
+      "id": "f709779f0ddf8ffc",
+      "title": "Keeping Trust Behind The Way to Holy Land",
+      "description": "JAKARTA -- credence is an important capital for the organizers of the Umrah pilgrimage. It's not just about delivering the ceremony to the Holy Land, but also about making sure the journey is safe, comfortable, and it gives....",
+      "originalTitle": "Menjaga Kepercayaan di Balik Perjalanan ke Tanah Suci",
+      "originalDescription": "JAKARTA -- Kepercayaan jamaah menjadi modal penting bagi penyelenggara perjalanan ibadah umrah. Bukan hanya soal mengantarkan jamaah ke Tanah Suci, tetapi juga memastikan perjalanan berlangsung aman, nyaman, dan memberikan...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://static.republika.co.id/uploads/images/detailnews/kepercayaan-jamaah-menjadi-modal-penting-bagi-penyelenggara-perjalanan-ibadah_261220145917-467.jpeg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-19T22:56:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqc3jq415/menjaga-kepercayaan-di-balik-perjalanan-ke-tanah-suci"
     },
     {
       "id": "de08ee1c0640d58f",
