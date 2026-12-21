@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-21T05:09:03.435556+00:00",
-  "total": 296,
-  "newArticles": 167,
+  "lastUpdated": "2026-12-21T07:34:44.108317+00:00",
+  "total": 303,
+  "newArticles": 169,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 0,
-      "filtered": 25,
-      "filteredFootball": 1,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -26,8 +26,8 @@
       "accepted": 1,
       "filtered": 21,
       "filteredFootball": 0,
-      "translated": 20,
-      "translationPartial": 2,
+      "translated": 22,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 2,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 2,
-      "filtered": 98,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 49,
-      "accepted": 21,
-      "filtered": 28,
+      "accepted": 22,
+      "filtered": 27,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -157,9 +157,9 @@
       "raw": 10,
       "accepted": 0,
       "filtered": 10,
-      "filteredFootball": 1,
-      "translated": 8,
-      "translationPartial": 2,
+      "filteredFootball": 0,
+      "translated": 9,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 0,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,193 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 241,
+    "translatedArticles": 248,
     "partialArticles": 5,
     "failedArticles": 0,
-    "cacheEntries": 11693
+    "cacheEntries": 11740
   },
   "images": {
-    "found": 357,
+    "found": 365,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "208a84f115c8b705",
+      "title": "Don't take it lightly, not necessarily.",
+      "description": "Say: 'I do not believe in what you say. Don't let the gravity of the judgment hurt the innocent.",
+      "originalTitle": "Jangan Mudah Menuduh, Belum Tentu Prasangka Kita Benar",
+      "originalDescription": "Islam melarang umatnya berprasangka buruk dan menuduh tanpa bukti. Jangan sampai ketergesaan dalam menilai justru merugikan orang yang tidak bersalah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-06-02t111100968_1797834955.webp",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T07:30:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/jangan-mudah-menuduh-belum-tentu-prasangka-kita-benar-Eg5fX"
+    },
+    {
+      "id": "433ab87a9bb0dde2",
+      "title": "The prevention of violence begins with a corrective environment of boarding trends.",
+      "description": "Directorate General Pesantris of the Ministry of Religion continues to encourage reinforcement of sanitation through policy...",
+      "originalTitle": "Pencegahan kekerasan dimulai dari pembenahan lingkungan pesantren",
+      "originalDescription": "Direktorat Jenderal Pesantren Kementerian Agama terus mendorong penguatan perlindungan santri melalui kebijakan ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/23853.jpg",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah",
+        "National Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T07:22:37+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930624/pencegahan-kekerasan-dimulai-dari-pembenahan-lingkungan-pesantren"
+    },
+    {
+      "id": "4bf269a932a27edb",
+      "title": "KDKMP is on the move, from the village to the national economy",
+      "description": "The city's economic reinforcement became one goal in the form of the Village Cooperative and White Repentance....",
+      "originalTitle": "KDKMP mulai bergerak, dari desa untuk ekonomi nasional",
+      "originalDescription": "ANTARA - Penguatan ekonomi desa menjadi salah satu tujuan dibentuknya Koperasi Desa dan Kelurahan Merah Putih. ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/Thumbnail-KDKMP.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T07:05:14+00:00",
+      "originalUrl": "https://www.antaranews.com/video/5930549/kdkmp-mulai-bergerak-dari-desa-untuk-ekonomi-nasional"
+    },
+    {
+      "id": "8ae2aab77f2d09b7",
+      "title": "The Ministry of Directors 24 of the UMI professors became Chief Lektor.",
+      "description": "The Ministry of High Education, Science and Technology raised 24 Muslim University professors...",
+      "originalTitle": "Kemendiktisaintek angkat 24 dosen UMI jadi Lektor Kepala",
+      "originalDescription": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemendiktisaintek) mengangkat 24 dosen Universitas Muslim ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/IMG_20261221_101555.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T06:38:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930540/kemendiktisaintek-angkat-24-dosen-umi-jadi-lektor-kepala"
+    },
+    {
+      "id": "2483878166d4a82d",
+      "title": "The law says hello and opens the door during prayer.",
+      "description": "Viral videos of praying men and then walk up to the door when someone knocks and says hello. May it be done, and what is the status of the prayer?",
+      "originalTitle": "Hukum Menjawab Salam dan Membukakan Pintu Saat Shalat",
+      "originalDescription": "Viral video orang shalat lalu berjalan membukakan pintu saat ada yang mengetuk dan mengucap salam. Bolehkah dilakukan, dan bagaimana status shalatnya?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-02-19t093401591_1797832526.webp",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T06:30:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/bahtsul-masail/hukum-menjawab-salam-dan-membukakan-pintu-saat-shalat-4l2Wx"
+    },
+    {
+      "id": "a68671b41c719c99",
+      "title": "Department of Plan for Enforcement in KlN, Land of Five Hectare.",
+      "description": "The Ministry is planning a trend in the lKN with five hectare land support. In the Pesantrends there are also outlined services and sanitary protection.",
+      "originalTitle": "Kemenag Rencanakan Pendirian Pesantren di IKN, Lahan Lima Hektare Disiapkan",
+      "originalDescription": "Kemenag rencanakan pesantren di IKN dengan dukungan lahan lima hektare. Ditjen Pesantren juga paparkan capaian layanan serta perlindungan santri.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/basnang-said-suci_1797836116.webp",
+      "category": "Pesantren and Madrasah",
+      "tags": [
+        "Pesantren and Madrasah",
+        "National Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T06:00:41+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/kemenag-rencanakan-pendirian-pesantren-di-ikn-lahan-lima-hektare-disiapkan-2odsg"
+    },
+    {
+      "id": "11d0dc39c136afdd",
+      "title": "Six",
+      "description": "Six years without fasting. Five How do I change it?",
+      "originalTitle": "6 Tahun tidak Puasa Wajib dan Tidak Shalat Tarawih, Bagaimana Cara Menggantinya?",
+      "originalDescription": "Enam tahun tidak ikut puasa. Lima tahun tidak shalat tarawih. Bagaimana cara menggantinya?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-02-19t090649217_1797831338.webp",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T05:35:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/bahtsul-masail/6-tahun-tidak-puasa-wajib-dan-tidak-shalat-tarawih-bagaimana-cara-menggantinya-Z8VXQ"
+    },
     {
       "id": "d1f0c5d635059242",
       "title": "Mummadiyah Strengthen Dam Hadji Services, The Church Now Easier Paying From the Fatherland · Global Voices",
