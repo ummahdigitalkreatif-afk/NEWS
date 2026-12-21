@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-20T22:57:31.667065+00:00",
-  "total": 282,
+  "lastUpdated": "2026-12-21T01:41:50.731290+00:00",
+  "total": 290,
   "newArticles": 171,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "accepted": 0,
+      "filtered": 25,
       "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 18,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 15,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 3,
+      "filtered": 97,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
+      "raw": 49,
       "accepted": 25,
-      "filtered": 23,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -157,7 +157,7 @@
       "raw": 10,
       "accepted": 2,
       "filtered": 8,
-      "filteredFootball": 1,
+      "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 16,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 14,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "success",
-      "raw": 10,
-      "accepted": 10,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 10,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
     },
     {
       "name": "Muslim World League",
@@ -237,31 +237,156 @@
     },
     {
       "name": "Arab News",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 4,
+      "translated": 48,
+      "translationPartial": 2,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
+      "error": null
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 231,
+    "translatedArticles": 235,
     "partialArticles": 5,
     "failedArticles": 0,
-    "cacheEntries": 11485
+    "cacheEntries": 11613
   },
   "images": {
-    "found": 340,
+    "found": 350,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "3b5a3be1d3677a21",
+      "title": "UNA launch an AI ethics guide for the 57th state media OKI",
+      "description": "The United News Organization Islamic Cooperative Organization (UNA) launched a practical guide on the ethics of using sense...",
+      "originalTitle": "UNA luncurkan panduan etika AI bagi media 57 negara OKI",
+      "originalDescription": "Persatuan Kantor Berita Organisasi Kerja Sama Islam (UNA) meluncurkan panduan praktis tentang etika penggunaan akal ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/21/767653.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T01:32:02+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930162/una-luncurkan-panduan-etika-ai-bagi-media-57-negara-oki"
+    },
+    {
+      "id": "78320e303e0284cf",
+      "title": "OKI launched a strategic plan in the 28th trial",
+      "description": "The Independent Human Rights Commission of Islamic Cooperative Organization (IPHRC-OKI) opened its 28th regular trial at...",
+      "originalTitle": "OKI luncurkan rencana strategis di sidang ke-28",
+      "originalDescription": "Komisi Independen Permanen Hak Asasi Manusia Organisasi Kerja Sama Islam (IPHRC-OKI) membuka sidang reguler ke-28 di ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2025/08/06/create-antaranews-logo.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T01:12:47+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930153/oki-luncurkan-rencana-strategis-di-sidang-ke-28"
+    },
+    {
+      "id": "53293fe1f9ffe7d7",
+      "title": "Yesterday, the government focused on energy-energy to the unity of Nataru.",
+      "description": "A number of strategic issues became government attention on Sunday (20 / 12), starting with the absorption of Muslim aspirations...",
+      "originalTitle": "Kemarin, pemerintah fokus pangan-energi hingga persatuan jelang Nataru",
+      "originalDescription": "Sejumlah isu strategis menjadi perhatian pemerintah pada Minggu (20/12), mulai dari penyerapan aspirasi tokoh Muslim ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/20/1000048079_1.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-21T01:03:13+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5930147/kemarin-pemerintah-fokus-pangan-energi-hingga-persatuan-jelang-nataru"
+    },
+    {
+      "id": "f5953eddc1a1cf5e",
+      "title": "Five Facts of Corruption Alkes the Straighten of Governor Kaltim's Brother So Suspect",
+      "description": "Governor Kaltim's younger brother, Hizhima Mas'ud, was appointed as a suspected of corruption procurement. The chain confiscated money and documents related to this case.",
+      "originalTitle": "5 Fakta Korupsi Alkes yang Jerat Adik Gubernur Kaltim Jadi Tersangka",
+      "originalDescription": "Adik Gubernur Kaltim, Hijrah Mas'ud, ditetapkan sebagai tersangka korupsi pengadaan alat kesehatan. Kejagung menyita uang dan dokumen terkait kasus ini.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/jumpa-pers-kejagung-kasus-dugaan-korupsi-alat-kesehatan-kaltim-1797746045781_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T23:45:12+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806758/5-fakta-korupsi-alkes-yang-jerat-adik-gubernur-kaltim-jadi-tersangka"
+    },
+    {
+      "id": "68d09d9de201f977",
+      "title": "Two vessels struck, set ablaze in Hormuz: maritime agency",
+      "description": "DUBAI, United Arab Emirates: Two vessels were struck by “unknown” projectiles in the Strait of Hormuz, sparking fires on board both ships on Sunday, the British maritime agency UKMTO said. Since the start of the Middle East war in late February, Tehran has sought to restrict traffic through the strategic waterway, insisting vessels use only routes approved by the Islamic republic. Iran has regularly targeted ships that transit the strait without its authorization. UKMTO said in a post on X it “r",
+      "originalTitle": "Two vessels struck, set ablaze in Hormuz: maritime agency",
+      "originalDescription": "DUBAI, United Arab Emirates: Two vessels were struck by “unknown” projectiles in the Strait of Hormuz, sparking fires on board both ships on Sunday, the British maritime agency UKMTO said. Since the start of the Middle East war in late February, Tehran has sought to restrict traffic through the strategic waterway, insisting vessels use only routes approved by the Islamic republic. Iran has regularly targeted ships that transit the strait without its authorization. UKMTO said in a post on X it “r",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797817180355-e3ab657916d423f4.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T23:44:57+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3017218"
+    },
     {
       "id": "62180e8068e40b57",
       "title": "Imam Schedule For Masjid al Haram and Nabawi (Updated)",
@@ -286,6 +411,31 @@
       "region": "",
       "publishedAt": "2026-12-20T22:03:46+00:00",
       "originalUrl": "https://theislamicinformation.com/more/imam-schedule-masjid-al-haram-nabawi"
+    },
+    {
+      "id": "931a82e8d2be77f5",
+      "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+      "description": "HAIFA, Israel: Cheerful families thronged streets festooned in twinkling lights to celebrate “the holidays of holidays” over the weekend in this northern Israeli city home to Jews, Muslims and Christians. The festival brings together Christmas, the Hanukkah celebration that ended a few days ago and Ramadan arriving in less than two months. But it’s happening just as tensions between Israel’s Jewish and Arab citizens worsen to levels of rhetoric and violence unseen for years. For festivalgoers",
+      "originalTitle": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+      "originalDescription": "HAIFA, Israel: Cheerful families thronged streets festooned in twinkling lights to celebrate “the holidays of holidays” over the weekend in this northern Israeli city home to Jews, Muslims and Christians. The festival brings together Christmas, the Hanukkah celebration that ended a few days ago and Ramadan arriving in less than two months. But it’s happening just as tensions between Israel’s Jewish and Arab citizens worsen to levels of rhetoric and violence unseen for years. For festivalgoers",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797797305468-18161e9983a67f97.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T20:09:08+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/israeli-city-celebrates-interfaith-holiday-even-as-arab-jewish-tensions-escalate-3017209"
     },
     {
       "id": "6ee7ca37689c6e0c",
@@ -337,6 +487,31 @@
       "region": "",
       "publishedAt": "2026-12-20T17:33:50+00:00",
       "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1768865/keluarga-allahyarham-wan-ahmad-faris-saman-yayasan-islam-kelantan-sekolah"
+    },
+    {
+      "id": "52227b84c9daaf05",
+      "title": "The Geger of the Baby's Body in the Bogor Page, there is a Bogor Request Letter",
+      "description": "The baby's body was found wrapped in a cloth in red plastic at the Tenjo mosque, Bogor. Found the money and a petition for burial.",
+      "originalTitle": "Geger Penemuan Mayat Bayi di Halaman Masjid Bogor, Ada Surat Minta Dikuburkan",
+      "originalDescription": "Mayat bayi ditemukan terbungkus kain dalam plastik merah di masjid Tenjo, Bogor. Ditemukan uang dan surat permintaan untuk penguburan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/ad74c05f-f503-42fe-812b-0e539c1e0926_169.jpg?w=360&q=90",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-20T17:10:36+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8806681/geger-penemuan-mayat-bayi-di-halaman-masjid-bogor-ada-surat-minta-dikuburkan"
     },
     {
       "id": "8c2258822e3b7ed4",
@@ -465,6 +640,32 @@
       "originalUrl": "https://www.antaranews.com/berita/5929952/wamenkeu-ri-sebut-jaringan-luas-hingga-pelosok-negeri-jadi-keunggulan-bri-dalam-melayani-masyarakat"
     },
     {
+      "id": "ea6165e327d0e1c0",
+      "title": "Grand Mosque mobility system wins gold award",
+      "description": "JEDDAH: The General Authority for the Care of the Affairs of the Grand Mosque and the Prophet’s Mosque has won the gold award for Best CX in Transportation and Logistics at the Saudi Customer Experience Awards. The award recognizes the authority’s efforts to develop the mobility system at the Grand Mosque in Makkah and improve worshippers’ experience, helping them perform their rituals with ease, the Saudi Press Agency reported. The authority said the achievement reflects its focus on beneficiar",
+      "originalTitle": "Grand Mosque mobility system wins gold award",
+      "originalDescription": "JEDDAH: The General Authority for the Care of the Affairs of the Grand Mosque and the Prophet’s Mosque has won the gold award for Best CX in Transportation and Logistics at the Saudi Customer Experience Awards. The award recognizes the authority’s efforts to develop the mobility system at the Grand Mosque in Makkah and improve worshippers’ experience, helping them perform their rituals with ease, the Saudi Press Agency reported. The authority said the achievement reflects its focus on beneficiar",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797764897536-7745a05f0d86cd15.jpeg",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization",
+        "Saudi Arabia"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T14:03:05+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/grand-mosque-mobility-system-wins-gold-award-3017157"
+    },
+    {
       "id": "513a114df6392e7f",
       "title": "Can we pray in a soggy state after Wudhu?",
       "description": "May I pray when hands, legs, and limbs are still wet after Wudhu? Look at the description of the law and the priesthood's vision.",
@@ -513,6 +714,32 @@
       "region": "",
       "publishedAt": "2026-12-20T12:55:01+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5ull19ku0"
+    },
+    {
+      "id": "7a4f64a941729df2",
+      "title": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
+      "description": "RIYADH: Saudi Arabia has $232.6 billion in bonds and sukuk maturing between 2027 and 2031, the largest total in the Gulf Cooperation Council, as higher interest rates raise refinancing costs, according to Kamco Invest. The Kingdom’s maturities include $140.5 billion in government bonds and sukuk. Across the GCC, outstanding bonds and sukuk scheduled to mature during the five-year period total $629.7 billion, the investment firm’s December report showed. The Gulf’s borrowing requirements come a",
+      "originalTitle": "Saudi Arabia leads GCC with $232.6bn in debt maturities through 2031",
+      "originalDescription": "RIYADH: Saudi Arabia has $232.6 billion in bonds and sukuk maturing between 2027 and 2031, the largest total in the Gulf Cooperation Council, as higher interest rates raise refinancing costs, according to Kamco Invest. The Kingdom’s maturities include $140.5 billion in government bonds and sukuk. Across the GCC, outstanding bonds and sukuk scheduled to mature during the five-year period total $629.7 billion, the investment firm’s December report showed. The Gulf’s borrowing requirements come a",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797770462761-f64b34f65830c042.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Islamic Economics"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-20T12:38:00+00:00",
+      "originalUrl": "https://www.arabnews.com/business/saudi-arabia-leads-gcc-with-2326bn-in-debt-maturities-through-2031-3017165"
     },
     {
       "id": "8643a14fdccc5d2d",
@@ -7320,31 +7547,6 @@
       "region": "",
       "publishedAt": "2026-12-14T02:06:20+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5919027/8-rekomendasi-kado-hari-ibu-yang-bermanfaat-dan-berkesan"
-    },
-    {
-      "id": "97e9d359974dc9ce",
-      "title": "The ruling on celebrating the Gregorian New Year in Islam: is it permissible or forbidden?",
-      "description": "The transition to the new Gregorian year is one of the moments most anticipated by the public. As January 1 approaches, ...",
-      "originalTitle": "Hukum merayakan Tahun Baru Masehi dalam Islam, boleh atau haram?",
-      "originalDescription": "Pergantian tahun Masehi menjadi salah satu momen yang banyak dinantikan masyarakat. Setiap menjelang 1 Januari, ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/02/16/1000237536.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Humaniora",
-      "sources": [
-        "ANTARA Humaniora"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-14T01:41:39+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5918979/hukum-merayakan-tahun-baru-masehi-dalam-islam-boleh-atau-haram"
     }
   ]
 }
