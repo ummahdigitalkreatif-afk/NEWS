@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-22T20:57:06.858398+00:00",
-  "total": 485,
-  "newArticles": 158,
+  "lastUpdated": "2026-12-22T22:50:15.025566+00:00",
+  "total": 490,
+  "newArticles": 165,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 0,
       "filtered": 25,
-      "filteredFootball": 4,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
+      "raw": 30,
       "accepted": 1,
-      "filtered": 28,
+      "filtered": 29,
       "filteredFootball": 1,
-      "translated": 29,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 1,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 12,
+      "filtered": 88,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -143,9 +143,9 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 20,
-      "filtered": 30,
-      "filteredFootball": 4,
+      "accepted": 21,
+      "filtered": 29,
+      "filteredFootball": 3,
       "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "success",
-      "raw": 10,
-      "accepted": 10,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 9,
-      "translationPartial": 1,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
     },
     {
       "name": "Muslim World League",
@@ -237,31 +237,81 @@
     },
     {
       "name": "Arab News",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 7,
+      "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
+      "error": null
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 144,
+    "translatedArticles": 149,
     "partialArticles": 1,
     "failedArticles": 3,
-    "cacheEntries": 12702
+    "cacheEntries": 12841
   },
   "images": {
-    "found": 485,
+    "found": 490,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "c69b8252316bff35",
+      "title": "Rusia membuka patung untuk pasukan Korea Utara melawan Kyiv",
+      "description": "Rusia pada hari Selasa mengeluarkan patung untuk menghormati pasukan Korea Utara yang tewas membantunya melawan serangan 2024 Ukraina di wilayah Kursk, memanggil sebuah \"persahabatan yang tak terpecahkan\" dengan tetangga rahasianya. Korea Selatan memperkirakan 2.000 orang Korea Utara tewas berjuang untuk Rusia, sementara Kyiv menempatkan jumlah mereka jauh lebih tinggi. Pyongyang telah menjadi salah satu tentara terdekat Rusia dan sekutu politik sejak Moskow mengirim pasukan ke Ukraina pada tahun 2022. Pada tahun 2024, pasukan Ukraina meluncurkan serangan balik.",
+      "originalTitle": "Russia unveils statue for North Korean troops fighting Kyiv",
+      "originalDescription": "MOSCOW: Russia on Tuesday unveiled a statue to honor North Korean troops killed helping it fight Ukraine’s 2024 incursion into its Kursk region, hailing an “unbreakable friendship” with its secretive neighbor. South Korea estimates some 2,000 North Koreans were killed fighting for Russia, while Kyiv puts the number far higher. Pyongyang has become one of Russia’s closest military and political allies since Moscow sent troops to Ukraine in 2022. In 2024, Ukrainian troops launched a counterattack",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797977841438-cb727b99bcb4c054.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-22T22:24:34+00:00",
+      "originalUrl": "https://www.arabnews.com/world/russia-unveils-statue-for-north-korean-troops-fighting-kyiv-3017466"
+    },
+    {
+      "id": "d3ec2b7862ff79e8",
+      "title": "Mantan perdana menteri Lebanon dan presiden di antara mereka didakwa lebih dari 2020 Ledakan pelabuhan Beirut",
+      "description": "Mantan perdana menteri Lebanon dan presiden di antara mereka yang didakwa lebih dari 2020 Ledakan pelabuhan Beirut Dikirimkan oleh staf MEE pada Tue, 12 / 22 / 2026 - 20: 38 Sebuah tuduhan menyapu dugaan lebih dari 50 pejabat, termasuk mantan kepala intelijen yang kuat Abbas Ibrahim, bersalah karena kelalaian dan, dalam beberapa kasus, pembunuhan Lebanon mantan Presiden Michel Aboun, mantan Perdana Menteri Hassan Diab dan mantan kepala keamanan Umum Abbas Ibrahim merupakan salah satu pejabat yang didakwa atas ledakan pelabuhan Beirut (AFP) oleh seorang hakim Lebian pada hari Senin didakwa lebih dari 50 mantan pejabat untuk pembunuhan dan tuduhan lainnya atas ledakan pelabuhan 2020 Beirut, termasuk mantan Perdana Menteri Hassan Diab, mantan Kepala Intelejen Ibrahim dan pejabat yang kuat. Tuduhan menemukan bahwa ledakan, salah satu ledakan nuklir terbesar dalam sejarah, adalah kecelakaan tapi disebabkan oleh kelalaian pada bagian dari puluhan mantan pejabat. Efeknya sejauh Suriah, Israel dan Siprus. Gelombang kejut bergelora melintasi rawa bersejarah pusat kota dan East Beirut, menewaskan setidaknya 218 orang dan meninggalkan setidaknya 7.000 terluka. Itu meninggalkan setidaknya 300.000 orang tunawisma dan menyebabkan kerusakan melebihi $15bn. Tuduhan yang dituduhkan pada Aoun atas kelalaian dan pembunuhan Diab karena gagal bertindak ketika tidak bertindak bisa memiliki hasil yang fatal. Karena mantan presiden tidak dapat diadili di pengadilan biasa, hakim, Tarek Bitar, disebut kasus Aoun untuk parlemen, yang akan memutuskan pengadilan mana ia harus diadili sebelumnya. Beberapa mantan militer dan petugas keamanan ditangkap pada hari Senin, termasuk Ibrahim, yang ditahan di rumah sakit di Beirut, dan surat perintah dikeluarkan untuk penangkapan Diab. Perdana Menteri Lebanon Nawaf Salam menyerukan dakwaan dari anggota elit Lebanon di garis sektarian sebagai saat yang monumental. \"Kami mengambil langkah penting menuju kebenaran dan keadilan\", ia menulis pada X \"Tidak ada",
+      "originalTitle": "Former Lebanese prime minister and president among those indicted over 2020 Beirut port blast",
+      "originalDescription": "Former Lebanese prime minister and president among those indicted over 2020 Beirut port blast Submitted by MEE staff on Tue, 12/22/2026 - 20:38 A sweeping indictment alleged more than 50 officials, including a powerful former intelligence chief, were guilty of negligence and, in some cases, homicide Lebanon's former President Michel Aoun, former Prime Minister Hassan Diab and former General Security chief Abbas Ibrahim are among the officials indicted over the Beirut port blast (AFP) Off A Lebanese judge on Monday indicted more than 50 former officials for murder and other charges over the 2020 Beirut port explosion, including former Prime Minister Hassan Diab, former President Michel Aoun and the powerful former head of intelligence Abbas Ibrahim. The indictment found that the explosion, one of the largest non-nuclear explosions in history, was an accident but was caused by negligence on the part of dozens of former officials. The effects were felt as far as Syria, Israel and Cyprus. The shockwaves rippled across a swathe of historic downtown and East Beirut, killing at least 218 people and leaving at least 7,000 injured. It left at least 300,000 people homeless and caused damage exceeding $15bn. The indictment accused Aoun of negligence and Diab of homicide for failing to act when inaction could have had a fatal outcome. Because former presidents cannot be tried in ordinary courts, the judge, Tarek Bitar, referred Aoun's case to parliament, which will decide which court he should stand trial before. Several former military and security officials were arrested on Monday, including Ibrahim, who was detained at a hospital in Beirut, and a warrant was issued for Diab's arrest. Lebanese Prime Minister Nawaf Salam heralded the indictment of members of Lebanon's elite across sectarian lines as a monumental moment. \"We are taking an essential step toward truth and justice,\" he wrote on X. \"No official will be shielded, whatever their position might be.\" Aoun wrote on X on",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Lebanon-leaders-indictment-port-blast-2026.jpg.jpg?itok=iHYC_D1u",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-22T21:08:56+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast"
+    },
     {
       "id": "66b2abf1f79ee8a3",
       "title": "Mengapa Universitas Toronto menolak sendiri laporan diskriminasi terhadap Muslim dan Palestina?",
@@ -316,6 +366,31 @@
       "originalUrl": "https://www.middleeasteye.net/news/saudi-arabia-purchase-satellite-ballistic-missile-early-warning-system-amid-houthi-attacks"
     },
     {
+      "id": "eac7abe9f16becb6",
+      "title": "2026 Tahun Dalam Review: Bagaimana penutupan Selat Hormuz mengganggu ekonomi global",
+      "description": "Pada hari Jumat, Februari 27, 2026, 65 kapal - termasuk 37 tangki minyak - melewati Selat Hormuz. Itu, menurut pemantauan satelit dan data pelacakan kapal yang dikompilasi oleh proyek International Monetary Fund PortWatch, adalah hari biasa untuk salah satu koridor perdagangan paling penting di dunia. Keesokan harinya, bagaimanapun, AS dan Israel meluncurkan serangan bersama mereka terhadap Iran. Dalam waktu tiga hari, aliran pengiriman telah melambat ke tetesan dan, meskipun berkelanjutan upaya untuk memulihkan",
+      "originalTitle": "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy",
+      "originalDescription": "On Friday, Feb. 27, 2026, 65 ships — including 37 oil tankers— passed through the Strait of Hormuz. That, according to satellite monitoring and vessel tracking data compiled by the International Monetary Fund’s PortWatch project, was a typical day for one of the world’s most important trade corridors. The following day, however, the US and Israel launched their joint offensive against Iran. Within three days, the flow of shipping had slowed to a trickle and, despite sustained efforts to restore",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797945566094-5fea4d909cc34d82.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-22T18:26:34+00:00",
+      "originalUrl": "https://www.arabnews.com/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3017383"
+    },
+    {
       "id": "12f14da0990c8d49",
       "title": "Eks Stafsus Yaqut dan 2 Swasta Divonis 2 hingga 6 Tahun di Kasus Kuota Haji",
       "description": "Majelis Hakim vonis mantan staf khusus Menag Yaqut Cholil dan dua pihak swasta dalam kasus korupsi kuota haji. Hukuman berkisar 2-6 tahun penjara.",
@@ -339,6 +414,31 @@
       "region": "",
       "publishedAt": "2026-12-22T18:24:26+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8810056/eks-stafsus-yaqut-dan-2-swasta-divonis-2-hingga-6-tahun-di-kasus-kuota-haji"
+    },
+    {
+      "id": "2bf263c22f106427",
+      "title": "Eksekutif Saudi bernama salah satu inovator IP top",
+      "description": "RIYADH: Forbes Jepang telah menamai eksekutif Saudi Essam Bukhary dalam daftar \"IP Innovators 100\" berikutnya, mengakui perannya dalam membentuk masa depan ekonomi kekayaan intelektual dalam industri hiburan. Bukhary adalah CEO dari Manga Productions, anak perusahaan dari Yayasan Misk. Dia juga manajer umum dan editor- kepala suku Manga Arabia, bagian dari Saudi Research dan Media Group. Daftar itu diterbitkan di Dek. 15 dalam suplemen khusus berjudul \"Dimana IP bootts\", yang memeriksa econo",
+      "originalTitle": "Saudi executive named among top IP innovators",
+      "originalDescription": "RIYADH: Forbes Japan has named Saudi executive Essam Bukhary in its “Next IP Innovators 100” list, recognizing his role in shaping the future of the intellectual property economy in the entertainment industry. Bukhary is CEO of Manga Productions, a subsidiary of the Misk Foundation. He is also general manager and editor-in-chief of Manga Arabia, part of Saudi Research and Media Group. The list was published on Dec. 15 in a special supplement titled “Where the IP boosts,” which examines the econo",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797961392823-24c89cdb3d5ff41d.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-22T17:48:05+00:00",
+      "originalUrl": "https://www.arabnews.com/saudi-arabia/saudi-executive-named-among-top-ip-innovators-3017404"
     },
     {
       "id": "62f67eb0ce5dd5ef",
@@ -440,6 +540,31 @@
       "region": "",
       "publishedAt": "2026-12-22T17:01:18+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/tony-blair-and-netanyahu-backed-ellisons-ambitions-dominate-us-media"
+    },
+    {
+      "id": "6e98b233aed491a5",
+      "title": "Mayat lain ditemukan dari Lampedusa Italia setelah kecelakaan kapal migran",
+      "description": "ROME: Rescuers menemukan tubuh seorang anak di lepas pantai pulau Italia Lampedusa, di mana dua orang dilaporkan hilang setelah kecelakaan kapal migran minggu lalu mengklaim 19 nyawa, juru bicara untuk Palang Merah Italia mengatakan pada hari Selasa. Kapal karam itu terjadi dalam satu malam Jumat lalu, sewaktu sebuah perahu kecil karet yang telah berangkat dari Libya menabrak batu sambil mendekati Lampedusa, beberapa 32 orang diselamatkan di laut lepas pantai, sementara 19 mayat, sebagian besar wanita dan anak-anak, w",
+      "originalTitle": "Another body found off Italy’s Lampedusa after migrant shipwreck",
+      "originalDescription": "ROME: Rescuers found the body of a child off the coast of the Italian island of Lampedusa, where two people had been reported missing following a migrant shipwreck that last week claimed 19 lives, a spokesperson for the Italian Red Cross said on Tuesday. The shipwreck happened overnight ⁠into last Friday, ⁠as a rubber dinghy that had set off from Libya crashed on to rocks while approaching Lampedusa, Some 32 people were rescued at ⁠sea and ashore, while 19 bodies, mostly women and children, w",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797690970716-fcea4f600967e5ad.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Arab News",
+      "sources": [
+        "Arab News"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-22T17:00:56+00:00",
+      "originalUrl": "https://www.arabnews.com/world/another-body-found-off-italys-lampedusa-after-migrant-shipwreck-3017427"
     },
     {
       "id": "bc6eb7930fb6852d",

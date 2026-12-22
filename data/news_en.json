@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-22T20:57:06.858398+00:00",
+  "lastUpdated": "2026-12-22T22:50:15.025566+00:00",
   "total": 412,
-  "newArticles": 158,
+  "newArticles": 165,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 0,
       "filtered": 25,
-      "filteredFootball": 4,
+      "filteredFootball": 1,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
+      "raw": 30,
       "accepted": 1,
-      "filtered": 28,
+      "filtered": 29,
       "filteredFootball": 1,
-      "translated": 29,
+      "translated": 30,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 1,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 12,
+      "filtered": 88,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -143,9 +143,9 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 20,
-      "filtered": 30,
-      "filteredFootball": 4,
+      "accepted": 21,
+      "filtered": 29,
+      "filteredFootball": 3,
       "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,8 +167,8 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "success",
-      "raw": 10,
-      "accepted": 10,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 9,
-      "translationPartial": 1,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
     },
     {
       "name": "Muslim World League",
@@ -237,15 +237,15 @@
     },
     {
       "name": "Arab News",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 7,
+      "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
+      "error": null
     }
   ],
   "translation": {
@@ -255,10 +255,10 @@
     "translatedArticles": 334,
     "partialArticles": 6,
     "failedArticles": 0,
-    "cacheEntries": 12702
+    "cacheEntries": 12841
   },
   "images": {
-    "found": 485,
+    "found": 490,
     "missing": 0
   },
   "articles": [
