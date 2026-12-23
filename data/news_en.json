@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-23T17:01:56.286876+00:00",
-  "total": 432,
-  "newArticles": 182,
+  "lastUpdated": "2026-12-23T19:03:06.482927+00:00",
+  "total": 431,
+  "newArticles": 176,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 0,
       "filtered": 25,
-      "filteredFootball": 4,
+      "filteredFootball": 5,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 29,
+      "raw": 27,
       "accepted": 4,
-      "filtered": 25,
+      "filtered": 23,
       "filteredFootball": 1,
-      "translated": 29,
+      "translated": 27,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 1,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -85,7 +85,7 @@
       "raw": 20,
       "accepted": 8,
       "filtered": 12,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 3,
-      "filtered": 97,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -143,8 +143,8 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 21,
-      "filtered": 29,
+      "accepted": 17,
+      "filtered": 33,
       "filteredFootball": 3,
       "translated": 50,
       "translationPartial": 0,
@@ -252,16 +252,41 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 350,
+    "translatedArticles": 349,
     "partialArticles": 7,
     "failedArticles": 0,
-    "cacheEntries": 13373
+    "cacheEntries": 13408
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "8f5a08a96f9fd97b",
+      "title": "The Indonesian Bank Museum presents educational exhibition until entertainment",
+      "description": "The Indonesian Bank Museum in the Old Jakarta City region presents an exhibition as one of the educational tourist options...",
+      "originalTitle": "Museum Bank Indonesia hadirkan pameran edukasi hingga hiburan",
+      "originalDescription": "Museum Bank Indonesia (MuBI) di kawasan Kota Tua Jakarta menghadirkan pameran sebagai salah satu pilihan wisata edukasi ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/23/IMG_8265.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-23T17:10:51+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5935361/museum-bank-indonesia-hadirkan-pameran-edukasi-hingga-hiburan"
+    },
     {
       "id": "13571ac3c4bc2583",
       "title": "KPK: 1 in 27 LHKPN findings indicated corruption is section chief",
@@ -11088,56 +11113,6 @@
       "region": "",
       "publishedAt": "2026-12-17T19:11:53+00:00",
       "originalUrl": "https://theislamicinformation.com/more/listen-masjid-an-nabawi-friday-khutbah"
-    },
-    {
-      "id": "2432b8e02f4b00c6",
-      "title": "Moved understaffed employees is not a completion, the intelligence of a common service.",
-      "description": "Perpetrator: The move on workers under the influence of the case is misbehaved seriously without putting on a proper act of order, at risk of cramming intelligence and the reputation of Malaysian civil service.",
-      "originalTitle": "Pindah pegawai terbabit salah laku bukan penyelesaian, jejas integriti perkhidmatan awam",
-      "originalDescription": "PUTRAJAYA: Tindakan memindahkan pegawai yang terbabit kes salah laku serius tanpa mengenakan tindakan tatatertib sewajarnya, berisiko menjejaskan integriti dan reputasi perkhidmatan awam Malaysia.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH17TAKSELESAI-O_BHfield_image_listing_featured_v2.var_1797505629.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-17T19:07:10+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1764861/pindah-pegawai-terbabit-salah-laku-bukan-penyelesaian-jejas"
-    },
-    {
-      "id": "e17c2a091d0ba297",
-      "title": "NU Online Retract the 2026 PR Award for the Ministry of Honor, Innovation and Quality Journalism Committee.",
-      "description": "NU Online is back at PR in the Ministry of Honor 2026. This award becomes a more innovative motivation and increases the quality of journalism.",
-      "originalTitle": "NU Online Kembali Raih Penghargaan Humas Kemenag Award 2026, Komitmen Inovasi dan Jurnalisme Berkualitas",
-      "originalDescription": "NU Online kembali meraih Humas Kemenag Award 2026. Penghargaan ini menjadi motivasi semakin inovatif dan meningkatkan kualitas jurnalisme.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/humas-kemenag-award-2026-nu-online_1797536244.webp",
-      "category": "National Islam",
-      "tags": [
-        "National Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-17T19:00:52+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/nu-online-kembali-raih-penghargaan-humas-kemenag-award-2026-komitmen-inovasi-dan-jurnalisme-berkualitas-pUhIc"
     }
   ]
 }
