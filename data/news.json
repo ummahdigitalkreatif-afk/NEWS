@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-24T07:17:20.998417+00:00",
+  "lastUpdated": "2026-12-24T09:03:16.681859+00:00",
   "total": 500,
-  "newArticles": 172,
+  "newArticles": 149,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 16,
+  "sourcesFailed": 4,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 1,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -117,15 +117,15 @@
     },
     {
       "name": "NU Online",
-      "status": "success",
-      "raw": 44,
-      "accepted": 23,
-      "filtered": 21,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
     },
     {
       "name": "Ajel Indonesia",
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "success",
-      "raw": 10,
+      "status": "error",
+      "raw": 0,
       "accepted": 0,
-      "filtered": 10,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 8,
-      "translationPartial": 2,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7fe25b25ae70>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 1,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,166 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 140,
+    "translatedArticles": 139,
     "partialArticles": 1,
     "failedArticles": 1,
-    "cacheEntries": 13669
+    "cacheEntries": 13705
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "6f16e4b3febfdb05",
+      "title": "IRGC sebut empat kapal tanker minyak terbakar saat melintasi Hormuz",
+      "description": "Empat kapal tanker minyak baru-baru ini terbakar saat melintasi Selat Hormuz, kata Korps Garda Revolusi Islam Iran ...",
+      "originalTitle": "IRGC sebut empat kapal tanker minyak terbakar saat melintasi Hormuz",
+      "originalDescription": "Empat kapal tanker minyak baru-baru ini terbakar saat melintasi Selat Hormuz, kata Korps Garda Revolusi Islam Iran ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/01/Ship-fires-in-Hormuz-strait.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T08:22:22+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5935985/irgc-sebut-empat-kapal-tanker-minyak-terbakar-saat-melintasi-hormuz"
+    },
+    {
+      "id": "35fb95112cf96fb1",
+      "title": "Guru besar UMY usul pilkada lewat DPRD demi moral publik",
+      "description": "Guru Besar Ilmu Politik Universitas Muhammadiyah Yogyakarta (UMY) Ridho Al-Hamdi mengusulkan pemilihan kepala daerah ...",
+      "originalTitle": "Guru besar UMY usul pilkada lewat DPRD demi moral publik",
+      "originalDescription": "Guru Besar Ilmu Politik Universitas Muhammadiyah Yogyakarta (UMY) Ridho Al-Hamdi mengusulkan pemilihan kepala daerah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000414222.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T08:11:59+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5935973/guru-besar-umy-usul-pilkada-lewat-dprd-demi-moral-publik"
+    },
+    {
+      "id": "02c0db4b5785ef0f",
+      "title": "Pakar UMY sebut regenerasi petani muda jadi tantangan ketahanan pangan",
+      "description": "Dekan Fakultas Pertanian Universitas Muhammadiyah Yogyakarta (UMY) Innaka Ageng Rineksane menyebutkan bahwa porsi ...",
+      "originalTitle": "Pakar UMY sebut regenerasi petani muda jadi tantangan ketahanan pangan",
+      "originalDescription": "Dekan Fakultas Pertanian Universitas Muhammadiyah Yogyakarta (UMY) Innaka Ageng Rineksane menyebutkan bahwa porsi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000414231.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T08:10:38+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5935967/pakar-umy-sebut-regenerasi-petani-muda-jadi-tantangan-ketahanan-pangan"
+    },
+    {
+      "id": "5691c4bfbdde2103",
+      "title": "Sambut libur Nataru, BRI hadirkan promo cashback dan diskon di berbagai merchant",
+      "description": "Liburan Natal dan Tahun Baru menjadi salah satu momen yang dinantikan banyak orang untuk melepas penat setelah ...",
+      "originalTitle": "Sambut libur Nataru, BRI hadirkan promo cashback dan diskon di berbagai merchant",
+      "originalDescription": "Liburan Natal dan Tahun Baru menjadi salah satu momen yang dinantikan banyak orang untuk melepas penat setelah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000114092.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T08:05:01+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5935961/sambut-libur-nataru-bri-hadirkan-promo-cashback-dan-diskon-di-berbagai-merchant"
+    },
+    {
+      "id": "2c855ded229b1d98",
+      "title": "Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi?",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Pelaksanaan salat Idulfitri dan Iduladha di rumah selama pandemi COVID-19 pernah menimbulkan pertanyaan di tengah umat Islam. Sebab, Nabi Muhammad Saw tidak pernah diriwayatkan melaksanakan salat Id di rumah. Lantas, apakah praktik tersebut bertentangan dengan sunah Nabi? Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan persoalan tersebut melalui konsep sunah tarkiyah dalam […] The post Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi? appeared first on Muhammadiyah .",
+      "originalTitle": "Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi?",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Pelaksanaan salat Idulfitri dan Iduladha di rumah selama pandemi COVID-19 pernah menimbulkan pertanyaan di tengah umat Islam. Sebab, Nabi Muhammad Saw tidak pernah diriwayatkan melaksanakan salat Id di rumah. Lantas, apakah praktik tersebut bertentangan dengan sunah Nabi? Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan persoalan tersebut melalui konsep sunah tarkiyah dalam […] The post Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi? appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/Jelang-Ramadan-Perlukah-Salat-Arbain-Dilakukan-di-luar-Masjid-Nabawi.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T07:40:09+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/mengapa-salat-id-di-rumah-selama-covid-19-tidak-bertentangan-dengan-sunah-nabi"
+    },
+    {
+      "id": "aaa1040dd95a1e28",
+      "title": "Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan kedudukan sunah tarkiyah dalam bangunan sunah Nabi dan penggunaannya sebagai salah satu argumentasi hukum dalam Manhaj Tarjih Muhammadiyah. Penjelasan tersebut disampaikan dalam Pengajian Tarjih edisi ke-378, Rabu (23/12). Syamsul menerangkan, sunah secara umum terbagi menjadi tiga bentuk, yaitu sunah qauliyah, fi’liyah, dan taqririyah. Sunah […] The post Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah appeared first on Muhammadiyah .",
+      "originalTitle": "Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan kedudukan sunah tarkiyah dalam bangunan sunah Nabi dan penggunaannya sebagai salah satu argumentasi hukum dalam Manhaj Tarjih Muhammadiyah. Penjelasan tersebut disampaikan dalam Pengajian Tarjih edisi ke-378, Rabu (23/12). Syamsul menerangkan, sunah secara umum terbagi menjadi tiga bentuk, yaitu sunah qauliyah, fi’liyah, dan taqririyah. Sunah […] The post Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/Syamsul-Anwar-3.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T07:31:35+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/syamsul-anwar-jelaskan-kedudukan-sunah-tarkiyah-dalam-manhaj-tarjih-muhammadiyah"
+    },
     {
       "id": "87fe4ee4655082b0",
       "title": "Menteri Luar Negeri Bahas Perkembangan Regional dengan Menlu Pakistan",
@@ -12702,157 +12852,6 @@
       "region": "",
       "publishedAt": "2026-12-18T06:30:00+00:00",
       "originalUrl": "https://www.antaranews.com/infografik/5927015/ekonomi-indonesia-tumbuh-dari-pelosok"
-    },
-    {
-      "id": "3d98f7498fd9b62d",
-      "title": "JD Vance salah tentang NHS",
-      "description": "Sistem perawatan kesehatan Inggris yang sedang berjuang masih memiliki banyak hal untuk diajarkan kepada AS.",
-      "originalTitle": "JD Vance is wrong about the NHS",
-      "originalDescription": "The UK’s struggling healthcare system still has much to teach the US.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/getty_6996de2d83-1771494957.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T06:05:51+00:00",
-      "originalUrl": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs"
-    },
-    {
-      "id": "f4ba7a2a3d05002e",
-      "title": "Kemenag laporkan lima juta siswa madrasah terima bantuan PIP",
-      "description": "Kementerian Agama mencatat sebanyak 5.180.170 siswa madrasah menerima bantuan Program Indonesia Pintar (PIP) dengan ...",
-      "originalTitle": "Kemenag laporkan lima juta siswa madrasah terima bantuan PIP",
-      "originalDescription": "Kementerian Agama mencatat sebanyak 5.180.170 siswa madrasah menerima bantuan Program Indonesia Pintar (PIP) dengan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/23438.jpg",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Pendidikan Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T05:36:49+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926913/kemenag-laporkan-lima-juta-siswa-madrasah-terima-bantuan-pip"
-    },
-    {
-      "id": "c9dd86a7b29d2e79",
-      "title": "BPJPH sebut aspek halal jadi bagian dari prioritas utama dalam usaha",
-      "description": "Kepala Badan Penyelenggara Jaminan Produk Halal (BPJPH) Ahmad Haikal Hasan menegaskan bahwa aspek halal perlu menjadi ...",
-      "originalTitle": "BPJPH sebut aspek halal jadi bagian dari prioritas utama dalam usaha",
-      "originalDescription": "Kepala Badan Penyelenggara Jaminan Produk Halal (BPJPH) Ahmad Haikal Hasan menegaskan bahwa aspek halal perlu menjadi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/10/26/1000808416.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T05:20:03+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926886/bpjph-sebut-aspek-halal-jadi-bagian-dari-prioritas-utama-dalam-usaha"
-    },
-    {
-      "id": "a59552e154a107ad",
-      "title": "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI",
-      "description": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid mengatakan bahwa diplomasi di G20 menjadi salah satu sarana ...",
-      "originalTitle": "Menkomdigi: Diplomasi di G20 buka peluang penguatan ekosistem AI RI",
-      "originalDescription": "Menteri Komunikasi dan Digital (Menkomdigi) Meutya Hafid mengatakan bahwa diplomasi di G20 menjadi salah satu sarana ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1001020738.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T05:17:12+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926883/menkomdigi-diplomasi-di-g20-buka-peluang-penguatan-ekosistem-ai-ri"
-    },
-    {
-      "id": "88944733f2da7d6f",
-      "title": "Wamenkop dorong kopontren libatkan pelaku UMKM sekitar pesantren",
-      "description": "Wakil Menteri Koperasi (Wamenkop) Farida Farichah mendorong koperasi pondok pesantren (kopontren) membuka ruang ...",
-      "originalTitle": "Wamenkop dorong kopontren libatkan pelaku UMKM sekitar pesantren",
-      "originalDescription": "Wakil Menteri Koperasi (Wamenkop) Farida Farichah mendorong koperasi pondok pesantren (kopontren) membuka ruang ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/1001719680.jpg",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T05:13:46+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5926877/wamenkop-dorong-kopontren-libatkan-pelaku-umkm-sekitar-pesantren"
-    },
-    {
-      "id": "9c8341e48d4775ef",
-      "title": "SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak",
-      "description": "MUHAMMADIYAH.OR.ID, SURABAYA – SD Muhammadiyah 4 Pucang Surabaya meraih Rekor dari Museum Rekor-Dunia Indonesia (MURI) kategori Penerbitan Buku Terbanyak Karya Guru dan Murid dari Satu Sekolah, dengan menerbitkan 1.742 buku. Piagam Rekor MURI diberikan pada (15/12) di BG Junction Lantai 2 Surabaya diterima oleh Kepala Sekolah SD Muhammadiyah 4 Pucang Surabaya, Edy Susanto. Dia menjelaskan, […] The post SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak appeared first on Muhammadiyah .",
-      "originalTitle": "SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, SURABAYA – SD Muhammadiyah 4 Pucang Surabaya meraih Rekor dari Museum Rekor-Dunia Indonesia (MURI) kategori Penerbitan Buku Terbanyak Karya Guru dan Murid dari Satu Sekolah, dengan menerbitkan 1.742 buku. Piagam Rekor MURI diberikan pada (15/12) di BG Junction Lantai 2 Surabaya diterima oleh Kepala Sekolah SD Muhammadiyah 4 Pucang Surabaya, Edy Susanto. Dia menjelaskan, […] The post SD Muhammadiyah 4 Pucang Surabaya Raih Rekor MURI Kategori Penerbitan Buku Terbanyak appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/SD-Muhammadiyah-4-Pucang-Surabaya-Raih-Rekor-MURI-Kategori-Penerbitan-Buku-Terbanyak.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T04:37:21+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/sd-muhammadiyah-4-pucang-surabaya-raih-rekor-muri-kategori-penerbitan-buku-terbanyak"
     }
   ]
 }
