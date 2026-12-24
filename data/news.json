@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-24T19:00:20.307777+00:00",
+  "lastUpdated": "2026-12-24T20:53:45.156892+00:00",
   "total": 500,
-  "newArticles": 188,
+  "newArticles": 185,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 1,
       "filtered": 24,
-      "filteredFootball": 4,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 2,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 9,
-      "filtered": 41,
-      "filteredFootball": 5,
+      "accepted": 10,
+      "filtered": 40,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,67 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 155,
+    "translatedArticles": 154,
     "partialArticles": 2,
     "failedArticles": 1,
-    "cacheEntries": 14028
+    "cacheEntries": 14061
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "5574b42929725f84",
+      "title": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
+      "description": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
+      "originalTitle": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
+      "originalDescription": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798143510275-gbxX_VNL.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-24T20:19:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6vwpp5bt7"
+    },
+    {
+      "id": "bb80d7de8eb31deb",
+      "title": "Rahim & Co Chestertons tawar peluang miliki hartanah di Makkah, Madinah",
+      "description": "KUALA LUMPUR: Rahim & Co Chestertons bakal menawarkan peluang pemilikan hartanah di Makkah dan Madinah kepada pembeli Muslim di Malaysia menerusi pengenalan tiga projek hartanah pada Januari 2027.",
+      "originalTitle": "Rahim & Co Chestertons tawar peluang miliki hartanah di Makkah, Madinah",
+      "originalDescription": "KUALA LUMPUR: Rahim & Co Chestertons bakal menawarkan peluang pemilikan hartanah di Makkah dan Madinah kepada pembeli Muslim di Malaysia menerusi pengenalan tiga projek hartanah pada Januari 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bizh-makkah_BHfield_image_listing_featured_v2.var_1798112244.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-24T19:37:25+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/hartanah/2026/12/1774700/rahim-co-chestertons-tawar-peluang-miliki-hartanah-di-makkah-madinah"
+    },
     {
       "id": "1f3cc5076c10e030",
       "title": "Persiapan jemaah haji domestik untuk musim haji 2027 dimulai, simak langkah pendaftarannya",
@@ -286,6 +337,31 @@
       "region": "",
       "publishedAt": "2026-12-24T18:54:15+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/ybwvk5fsz"
+    },
+    {
+      "id": "5e701fb9a649bcda",
+      "title": "Astronaut melakukan spacewalk untuk memperbaiki peralatan pendingin International Space Station",
+      "description": "Astronot Amerika Serikat dan Kanada berada di misi pertama dalam rangkaian keluar ruang angkasa untuk mengganti pompa yang rusak pada salah satu dari dua sistem pendingin.",
+      "originalTitle": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "originalDescription": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d5cf2460e-1798135026.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-24T18:51:14+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
     },
     {
       "id": "0787e55f316c3e3c",
@@ -746,10 +822,10 @@
     },
     {
       "id": "048c0a98a999202f",
-      "title": "Apakah Pembelian Tanah untuk Pertama Kali Bebas Pajak Properti? Otoritas Zakat dan Bea Cukai Saudi Beri Penjelasan",
-      "description": "Otoritas Zakat, Pajak, dan Bea Cukai menerima pertanyaan seorang pengikut tentang pembebasan pajak pembelian tanah pertama kali untuk membangun rumah pertama.",
-      "originalTitle": "Apakah Pembelian Tanah untuk Pertama Kali Bebas Pajak Properti? Otoritas Zakat dan Bea Cukai Saudi Beri Penjelasan",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai menerima pertanyaan seorang pengikut tentang pembebasan pajak pembelian tanah pertama kali untuk membangun rumah pertama.",
+      "title": "Apakah Pembelian Tanah Pertama Kali Bebas Pajak Properti? Otoritas Zakat dan Bea Cukai Beri Penjelasan",
+      "description": "Seorang pengikut bertanya kepada Otoritas Zakat, Pajak, dan Bea Cukai apakah pembelian tanah pertama kali bebas pajak, terutama jika tanah itu untuk membangun rumah pertama.",
+      "originalTitle": "Apakah Pembelian Tanah Pertama Kali Bebas Pajak Properti? Otoritas Zakat dan Bea Cukai Beri Penjelasan",
+      "originalDescription": "Seorang pengikut bertanya kepada Otoritas Zakat, Pajak, dan Bea Cukai apakah pembelian tanah pertama kali bebas pajak, terutama jika tanah itu untuk membangun rumah pertama.",
       "translated": false,
       "translationStatus": "not_required",
       "originalLanguage": "id",
@@ -12785,81 +12861,6 @@
       "region": "",
       "publishedAt": "2026-12-18T16:35:22+00:00",
       "originalUrl": "https://saudigazette.com.sa/article/667071/saudi-arabia/uzbekistan-signs-participation-contract-for-expo-2030-riyadh"
-    },
-    {
-      "id": "ebd1f842fc34e9bd",
-      "title": "Masjid-masjid di Inggris diperingatkan untuk tetap waspada setelah ancaman bom: Apa yang kita ketahui",
-      "description": "Polisi antiterorisme menyatakan bahwa email-email tersebut “jelas dirancang untuk menimbulkan ketakutan dan kepanikan yang besar”.",
-      "originalTitle": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "originalDescription": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b252ad4d4931-1797597908.jpg?resize=1920%2C1440",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T16:34:30+00:00",
-      "originalUrl": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know"
-    },
-    {
-      "id": "cd06698f8d140dfd",
-      "title": "Kejari Tarakan tahan kontraktor tersangka korupsi TPA Juata Kerikil",
-      "description": "ANTARA - Kejaksaan Negeri Tarakan resmi menahan kontraktor pelaksana berinisial C-K pada Jumat (18/12/2026) terkait ...",
-      "originalTitle": "Kejari Tarakan tahan kontraktor tersangka korupsi TPA Juata Kerikil",
-      "originalDescription": "ANTARA - Kejaksaan Negeri Tarakan resmi menahan kontraktor pelaksana berinisial C-K pada Jumat (18/12/2026) terkait ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-18-232202.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T16:33:04+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5928302/kejari-tarakan-tahan-kontraktor-tersangka-korupsi-tpa-juata-kerikil"
-    },
-    {
-      "id": "a910bfb2323d4863",
-      "title": "Jerman menyewa Elbit Israel sebanyak $5 miliar dolaran dalam kontrak, meskipun menghabiskan protest terhadap peran mereka dalam pembersihan Gaza",
-      "description": "Jerman memberikan kontrak Elbit $5bn kepada Israel, meskipun protes atas perannya di Gaza, dipersembahkan oleh Elis Gjevori di Fri, 12 / 18 / 2026 - 15: 55 Berlin akan memproduksi misil Israel yang dirancang di tanah Jerman dengan sistem Elbit, sebuah pesawat udara berawak 900 terlihat di pangkalan udara Israel Palmahim, pada 5 Juli 2023 (Jack Guez / AFP via Getty) Off Jerman diatur untuk memperdalam ketergantungan pada teknologi militer Israel setelah produsen senjata Israel Elbit Systems dijamin kontrak hampir $5bn untuk memasok rudal dipandu dan mendirikan garis produksi di tanah Jerman. Koran keuangan Jerman Handelsblatt sebelumnya menempatkan nilai dari kerangka yang lebih luas kesepakatan di sekitar €6.4bn ($7.5bn), dengan pembayaran muka melebihi €1.6bn ($1.7bn) karena sebelum akhir 2026 dan sisa pembayaran yang tersebar selama dekade berikutnya sampai 2036. Kesepakatan ini membuat kesepakatan $3.1bn dua negara menandatangani Desember lalu untuk Israel untuk memasok Jerman dengan 3 Arrow sistem pertahanan rudal. Perjanjian itu berisi kesepakatan 3.5bn yang sama yang ditandatangani oleh dua negara tiga tahun lalu. Kontrak terbaru menjanjikan peningkatan besar untuk industri senjata Israel sebagai negara menghadapi isolasi internasional atas genosida di Gaza. Pengadilan Pidana Internasional telah mengeluarkan surat perintah penangkapan untuk mantan Perdana Menteri Israel Benjamin Netanyahu dan mantan Menteri Pertahanan Yoav Gallant atas dugaan kejahatan perang dan kejahatan terhadap kemanusiaan di Gaza. Elbit dikonfirmasi pada hari Kamis bahwa itu telah dijamin dua kontrak senilai hampir $5bn setelah parlemen Jerman disetujui pendanaan untuk pembelian Joint-Training roket dan kecepatan EXTRA rudal dipandu. Di bawah perjanjian pertama, senilai sekitar $9.55m, Israel akan memasok angkatan bersenjata Jerman dengan rudal dan roket pelatihan sampai dua negara membangun garis produksi khusus di Jerman. Di bawah kontrak kedua, senilai hampir $4bn, Elbit akan bekerja d",
-      "originalTitle": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
-      "originalDescription": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide Submitted by Elis Gjevori on Fri, 12/18/2026 - 15:55 Berlin will manufacture Israeli-designed missiles on German soil under a decade-long agreement with Elbit Systems An Elbit Hermes 900 unmanned aerial vehicle is seen at Israel's Palmachim airbase, on 5 July 2023 (Jack Guez/AFP via Getty Images) Off Germany is set to deepen its dependence on Israeli military technology after Israeli weapons manufacturer Elbit Systems secured contracts worth nearly $5bn to supply precision-guided missiles and establish a production line on German soil. German financial newspaper Handelsblatt previously put the value of the wider framework agreement at around €6.4bn ($7.5bn), with advance payments exceeding €1.6bn ($1.7bn) due before the end of 2026 and the remaining payments spread over the next decade until 2036. The deal dwarfs a $3.1bn agreement the two countries signed last December for Israel to supply Germany with Arrow 3 missile defence systems. That agreement followed a similar $3.5bn deal the two countries signed three years ago. The latest contracts promise a major boost to Israel’s arms industry as the country faces growing international isolation over its genocide in Gaza . The International Criminal Court has issued arrest warrants for former Israeli Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant over alleged war crimes and crimes against humanity in Gaza. Elbit confirmed on Thursday that it had secured two contracts worth nearly $5bn after Germany’s parliament approved funding for the purchase of Joint-Training rockets and EXTRA precision-guided missiles. Under the first agreement, worth approximately $955m, Israel will supply the German armed forces with missiles and training rockets until the two countries establish a dedicated production line in Germany. Under the second contract, worth nearly $4bn, Elbit will work with privately owned German w",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/israel-elbit-hermes-900-drone-afp.jpg.jpg?itok=yz75K0Y3",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-18T16:25:52+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-24T19:00:20.307777+00:00",
-  "total": 433,
-  "newArticles": 188,
+  "lastUpdated": "2026-12-24T20:53:45.156892+00:00",
+  "total": 434,
+  "newArticles": 185,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 1,
       "filtered": 24,
-      "filteredFootball": 4,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 2,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 9,
-      "filtered": 41,
-      "filteredFootball": 5,
+      "accepted": 10,
+      "filtered": 40,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,67 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 337,
+    "translatedArticles": 338,
     "partialArticles": 6,
     "failedArticles": 0,
-    "cacheEntries": 14034
+    "cacheEntries": 14067
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "5574b42929725f84",
+      "title": "Guard of the Two Sacred Mosque Send a letter to the President of China",
+      "description": "Guard of the Two Holy Mosque sent letters to the President of the People's Republic of China, which the Secretary of Defense handed over when accepted Chinese Vice President in Beijing, discussing strategic relations and security and zoning stability.",
+      "originalTitle": "Penjaga Dua Masjid Suci Kirim Surat kepada Presiden China",
+      "originalDescription": "Penjaga Dua Masjid Suci mengirim surat kepada Presiden Republik Rakyat China, yang diserahkan Menteri Pertahanan saat diterima Wakil Presiden China di Beijing, membahas hubungan strategis serta keamanan dan stabilitas kawasan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798143510275-gbxX_VNL.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-24T20:19:02+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/6vwpp5bt7"
+    },
+    {
+      "id": "bb80d7de8eb31deb",
+      "title": "Rahim & Co Chestertons offer opportunity to own harlands in Makkah, Medina",
+      "description": "The KUALA LupurR: Rahim & Co Chestertons will offer the chance of owning land in Makkah and Medina to Muslim buyers in Malaysia to identify three land projects in January 2027.",
+      "originalTitle": "Rahim & Co Chestertons tawar peluang miliki hartanah di Makkah, Madinah",
+      "originalDescription": "KUALA LUMPUR: Rahim & Co Chestertons bakal menawarkan peluang pemilikan hartanah di Makkah dan Madinah kepada pembeli Muslim di Malaysia menerusi pengenalan tiga projek hartanah pada Januari 2027.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bizh-makkah_BHfield_image_listing_featured_v2.var_1798112244.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-24T19:37:25+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/hartanah/2026/12/1774700/rahim-co-chestertons-tawar-peluang-miliki-hartanah-di-makkah-madinah"
+    },
     {
       "id": "1f3cc5076c10e030",
       "title": "The preparation of the domestic pilgrimage for the season of 2027 begins, and sees the steps of the enrollment.",
@@ -667,10 +718,10 @@
     },
     {
       "id": "048c0a98a999202f",
-      "title": "Is Earth Purchases for the First Free Tax Property? Saudi Customs and Zalat Authority.",
-      "description": "The authority of the Zalat, the Taxes, and Customs received the question of a follower about the release of tax purchases of land first to build the first house.",
-      "originalTitle": "Apakah Pembelian Tanah untuk Pertama Kali Bebas Pajak Properti? Otoritas Zakat dan Bea Cukai Saudi Beri Penjelasan",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai menerima pertanyaan seorang pengikut tentang pembebasan pajak pembelian tanah pertama kali untuk membangun rumah pertama.",
+      "title": "Is the First Free Land Purchases Tax Property? The authority of Zakal and Customs Exposition",
+      "description": "A follower asked the Zalat, Tax, and Customs Authority whether to purchase the land first tax-free, especially if it was to build the first house.",
+      "originalTitle": "Apakah Pembelian Tanah Pertama Kali Bebas Pajak Properti? Otoritas Zakat dan Bea Cukai Beri Penjelasan",
+      "originalDescription": "Seorang pengikut bertanya kepada Otoritas Zakat, Pajak, dan Bea Cukai apakah pembelian tanah pertama kali bebas pajak, terutama jika tanah itu untuk membangun rumah pertama.",
       "translated": true,
       "translationStatus": "success",
       "originalLanguage": "id",
@@ -11145,31 +11196,6 @@
       "region": "",
       "publishedAt": "2026-12-18T16:46:31+00:00",
       "originalUrl": "https://www.antaranews.com/video/5928311/ri-as-sepakati-tarif-18-persen-turun-dari-ancaman-awal-32-persen"
-    },
-    {
-      "id": "cd06698f8d140dfd",
-      "title": "Tarkan's head is holding contractor suspected of corruption TPA Juata Gravel",
-      "description": "The State Attorney's office officially arrested C-K's initial executive contractor on Friday (18 / 12 / 2026) related...",
-      "originalTitle": "Kejari Tarakan tahan kontraktor tersangka korupsi TPA Juata Kerikil",
-      "originalDescription": "ANTARA - Kejaksaan Negeri Tarakan resmi menahan kontraktor pelaksana berinisial C-K pada Jumat (18/12/2026) terkait ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/Screenshot-2026-12-18-232202.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T16:33:04+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5928302/kejari-tarakan-tahan-kontraktor-tersangka-korupsi-tpa-juata-kerikil"
     }
   ]
 }
