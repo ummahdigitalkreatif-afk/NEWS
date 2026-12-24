@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-24T09:03:16.681859+00:00",
+  "lastUpdated": "2026-12-24T11:03:11.817630+00:00",
   "total": 434,
-  "newArticles": 149,
+  "newArticles": 165,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 16,
-  "sourcesFailed": 4,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 2,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 5,
-      "filtered": 15,
-      "filteredFootball": 1,
+      "accepted": 9,
+      "filtered": 11,
+      "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -117,23 +117,23 @@
     },
     {
       "name": "NU Online",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 44,
+      "accepted": 23,
+      "filtered": 21,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://islam.nu.or.id/rss.xml"
+      "error": null
     },
     {
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 8,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -153,23 +153,23 @@
     },
     {
       "name": "Bernama",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 2,
+      "filtered": 8,
+      "filteredFootball": 1,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='www.bernama.com', port=443): Max retries exceeded with url: /en/rssfeed.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bernama.com', port=443) at 0x7fe25b25ae70>, 'Connection to www.bernama.com timed out. (connect timeout=25)'))"
+      "error": null
     },
     {
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 2,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "success",
-      "raw": 10,
-      "accepted": 10,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 9,
-      "translationPartial": 1,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
     },
     {
       "name": "Muslim World League",
@@ -252,16 +252,193 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 354,
+    "translatedArticles": 350,
     "partialArticles": 7,
     "failedArticles": 0,
-    "cacheEntries": 13717
+    "cacheEntries": 13774
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d1d48aba0894e6c4",
+      "title": "Do you know that the volcano at the World Prevention is the Army of God? This is an Explanation of the Koran.",
+      "description": "JACARTA - The mountains are one of God's soldiers..",
+      "originalTitle": "Tahukah Kita Gunung-Gunung Berapi di Penjuru Dunia adalah Tentara Allah SWT? Ini Penjelasan Alquran",
+      "originalDescription": "JAKARTA— Gunung-gunung berapi merupakan salah satu bala tentara Allah SWT. Dia mengirimkannya kepada siapa saja di antara hamba-hamba-Nya yang Dia kehendaki, kapan pun dan dengan cara apa pun yang...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/036377600-1778393427-830-556.jpg",
+      "category": "The Quran and Hadith",
+      "tags": [
+        "The Quran and Hadith"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T10:36:44+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqjph8320/tahukah-kita-gununggunung-berapi-di-penjuru-dunia-adalah-tentara-allah-swt-ini-penjelasan-alquran"
+    },
+    {
+      "id": "144fa9ea1acc1b55",
+      "title": "Gaza’s last specialist children’s hospital faces closure within 24 hours",
+      "description": "Gaza’s last specialist children’s hospital faces closure within 24 hours Gaza’s only functioning specialist children’s hospital will have to close its doors unless it receives fuel within 24 hours, its director tells Al Jazeera. Dr Ayman al-Zahar, who heads al-Rantisi Children’s Hospital, said: “We warned in advance about the crisis we are facing today to prevent the generators from shutting down completely.” Earlier, Al-Aqsa Martyrs Hospital in Deir el-Balah announced it had run out of the medical supplies needed to admit patients with infectious diseases. Hamas says Israel has allowed fewer humanitarian aid trucks into Gaza since Gadi Eisenkot took office as prime minister earlier this month.",
+      "originalTitle": "Gaza’s last specialist children’s hospital faces closure within 24 hours",
+      "originalDescription": "Gaza’s last specialist children’s hospital faces closure within 24 hours Gaza’s only functioning specialist children’s hospital will have to close its doors unless it receives fuel within 24 hours, its director tells Al Jazeera. Dr Ayman al-Zahar, who heads al-Rantisi Children’s Hospital, said: “We warned in advance about the crisis we are facing today to prevent the generators from shutting down completely.” Earlier, Al-Aqsa Martyrs Hospital in Deir el-Balah announced it had run out of the medical supplies needed to admit patients with infectious diseases. Hamas says Israel has allowed fewer humanitarian aid trucks into Gaza since Gadi Eisenkot took office as prime minister earlier this month.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-24T10:30:26+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours"
+    },
+    {
+      "id": "da30e9cc6c5eca17",
+      "title": "'Butlerian Jihad': How Dune explores Islam, AI and anti-imperialist violence",
+      "description": "'Butlerian Jihad': How Dune explores Islam, AI and anti-imperialist violence Submitted by Imran Mulla on Wed, 12/23/2026 - 15:27 Frank Herbert's novels contain a deeper and more profound engagement with the Islamic world than the films Anya Taylor-Joy and Timothee Chalamet appear in Dune: Part Three (Screengrab/X) Off “Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them,” reads the most famous line in Frank Herbert's Dune . In the past few years, the United States of America has both armed the genocide of Gaza and launched a war to try to topple the government of Iran , throwing the Middle East and the global economy into chaos. During this period, one of Hollywood’s most successful movie franchises has been a science fiction epic centred on a violent revolt by a desert people based on Muslims against their imperial overlords. The third Dune movie, directed by Denis Villeneuve, was released last week and made $462.2m in its opening weekend. A cultural phenomenon, Dune is a rare film series that sparks philosophical conversation (the new Marvel film Avengers: Doomsday has also done so, but that is a different sort of conversation). Dune: Part Three' s release is coincidentally prescient. Aside from being an anti-colonial and anti-authoritarian epic, the series touches on the issue of sentient artificial intelligence. The settings and action in the films are remarkably analogue, unusually so for a sci-fi story and even more so than the real world. That is because of Dune ’s backstory, described by Frank Herbert in the original books , in which a manipulative technocratic class created thinking machines to control the masses of humanity. Humans then rose up and fought a bloody war against the machines, the “Butlerian Jihad” (probably an allusion to an 1872 novel by Samuel Butler which depicted an anti-machine war). After sentient AI was destroyed in Herbert’s fictiona",
+      "originalTitle": "'Butlerian Jihad': How Dune explores Islam, AI and anti-imperialist violence",
+      "originalDescription": "'Butlerian Jihad': How Dune explores Islam, AI and anti-imperialist violence Submitted by Imran Mulla on Wed, 12/23/2026 - 15:27 Frank Herbert's novels contain a deeper and more profound engagement with the Islamic world than the films Anya Taylor-Joy and Timothee Chalamet appear in Dune: Part Three (Screengrab/X) Off “Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them,” reads the most famous line in Frank Herbert's Dune . In the past few years, the United States of America has both armed the genocide of Gaza and launched a war to try to topple the government of Iran , throwing the Middle East and the global economy into chaos. During this period, one of Hollywood’s most successful movie franchises has been a science fiction epic centred on a violent revolt by a desert people based on Muslims against their imperial overlords. The third Dune movie, directed by Denis Villeneuve, was released last week and made $462.2m in its opening weekend. A cultural phenomenon, Dune is a rare film series that sparks philosophical conversation (the new Marvel film Avengers: Doomsday has also done so, but that is a different sort of conversation). Dune: Part Three' s release is coincidentally prescient. Aside from being an anti-colonial and anti-authoritarian epic, the series touches on the issue of sentient artificial intelligence. The settings and action in the films are remarkably analogue, unusually so for a sci-fi story and even more so than the real world. That is because of Dune ’s backstory, described by Frank Herbert in the original books , in which a manipulative technocratic class created thinking machines to control the masses of humanity. Humans then rose up and fought a bloody war against the machines, the “Butlerian Jihad” (probably an allusion to an 1872 novel by Samuel Butler which depicted an anti-machine war). After sentient AI was destroyed in Herbert’s fictiona",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Screenshot%202026-12-23%20at%20155858.jpg.jpg?itok=Taiqz0Uk",
+      "category": "International Islam",
+      "tags": [
+        "International Islam",
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-24T10:22:59+00:00",
+      "originalUrl": "https://www.middleeasteye.net/discover/butlerian-jihad-how-dune-explores-islam-ai-and-anti-imperialist-violence"
+    },
+    {
+      "id": "d5866ebdcdf4cd93",
+      "title": "Iran says it has shot down 60 US Reaper drones",
+      "description": "Iran says it has shot down 60 US Reaper drones Iran’s Islamic Revolutionary Guard Corps (IRGC) says it has downed another US MQ-9 Reaper drone south of the Iranian port city of Jask, bringing its tally to 60. In a statement carried by Iran’s state news agency IRNA, the IRGC said it was “constantly monitoring the launch sites of US aircraft, including flights associated with al-Dhafra airbase” in the United Arab Emirates. The IRGC warned that Iran “reserves the right to respond defensively without geographical restrictions”.",
+      "originalTitle": "Iran says it has shot down 60 US Reaper drones",
+      "originalDescription": "Iran says it has shot down 60 US Reaper drones Iran’s Islamic Revolutionary Guard Corps (IRGC) says it has downed another US MQ-9 Reaper drone south of the Iranian port city of Jask, bringing its tally to 60. In a statement carried by Iran’s state news agency IRNA, the IRGC said it was “constantly monitoring the launch sites of US aircraft, including flights associated with al-Dhafra airbase” in the United Arab Emirates. The IRGC warned that Iran “reserves the right to respond defensively without geographical restrictions”.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-24T09:58:29+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-has-shot-down-60-us-reaper-drones"
+    },
+    {
+      "id": "d5240a757444d55a",
+      "title": "Saudi leadership sends congratulations to the Libyan president of the Presidential Council for the warning of his country's independence.",
+      "description": "The two guardians of the Holy Mosque King Salman bin Abdulaziz Al Saud sent a telegram to the Libyan Presidential Chairman Dr. Mohammed Younes Al-Messi for the warning of his country's independence.",
+      "originalTitle": "Jajaran pimpinan Saudi sampaikan ucapan selamat kepada Ketua Dewan Kepresidenan Libya atas peringatan kemerdekaan negaranya",
+      "originalDescription": "Penjaga Dua Masjid Suci Raja Salman bin Abdulaziz Al Saud mengirimkan telegram ucapan selamat kepada Ketua Dewan Kepresidenan Libya Dr. Mohammed Younes Al-Menfi atas peringatan kemerdekaan negaranya.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798104692824-f0xriA4C.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-24T09:45:29+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/9sjcsdiz2"
+    },
+    {
+      "id": "4825da2a0c1d0db0",
+      "title": "The earthquake-based hotel in YIA continues in 2027.",
+      "description": "The members of the House of the Golkar Party Sangratmoko say the establishment of the Hajama-based chain...",
+      "originalTitle": "Embarkasi haji berbasis hotel di YIA tetap berlanjut pada 2027",
+      "originalDescription": "Anggota DPR RI dari Fraksi Partai Golkar Singgih Januratmoko mengatakan penyelenggaraan embarkasi haji berbasis hotel ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000414660.jpg",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T09:38:00+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5936129/embarkasi-haji-berbasis-hotel-di-yia-tetap-berlanjut-pada-2027"
+    },
+    {
+      "id": "90f421225f3c3be3",
+      "title": "This Christmas, spare a thought for Gaza",
+      "description": "This Christmas, spare a thought for Gaza Submitted by Mimi Syed on Wed, 12/23/2026 - 15:21 Just miles from Bethlehem, the birthplace of the holiday’s story of hope and peace, the reality on the ground in Gaza stands in stark, devastating contrast to the season’s celebratory spirit Displaced Palestinian children carry a hot meal distributed by a charity kitchen at the Nuseirat refugee camp in the central Gaza Strip on 17 December, 2026 (Eyad Baba/AFP) Off Across much of the western world, December arrives wrapped in a familiar script: aisles overflowing with seasonal excess, warm homes humming with holiday music, and the comforting predictability of family traditions. Yet as we gather around tables laden with abundance, a profound moral dissonance hangs in the air. Just miles from Bethlehem, the birthplace of the holiday’s story of hope and peace, the reality on the ground in Gaza stands in stark, devastating contrast to the season’s celebratory spirit. During my 2024 medical missions in the Strip, travelling to work as an emergency physician at Al-Aqsa and Nasser hospitals, I witnessed crimes and injuries I never thought I would see in my career. I saw things that will be etched into my memory forever. But I also witnessed love and joy I never expected to find in these conditions. One such moment took place on Christmas Eve. The air was not filled with the silent, holy night of carols but with the lingering threat of death and the suffocating weight of deprivation. It was my final week at Al-Aqsa Hospital and I was wrestling with a creeping, parasitic guilt over holding a plane ticket back to hot water and soft beds. Waiting for the foreign physicians at the doctors’ living quarters was a group of displaced children living in the tents surrounding the hospital grounds. These starving children held flimsy plastic picnic plates loaded with food - pasta dotted with cubes of processed cheese, a few wrinkled olives, a piece of torn pita, and a scoop of canned fava beans.",
+      "originalTitle": "This Christmas, spare a thought for Gaza",
+      "originalDescription": "This Christmas, spare a thought for Gaza Submitted by Mimi Syed on Wed, 12/23/2026 - 15:21 Just miles from Bethlehem, the birthplace of the holiday’s story of hope and peace, the reality on the ground in Gaza stands in stark, devastating contrast to the season’s celebratory spirit Displaced Palestinian children carry a hot meal distributed by a charity kitchen at the Nuseirat refugee camp in the central Gaza Strip on 17 December, 2026 (Eyad Baba/AFP) Off Across much of the western world, December arrives wrapped in a familiar script: aisles overflowing with seasonal excess, warm homes humming with holiday music, and the comforting predictability of family traditions. Yet as we gather around tables laden with abundance, a profound moral dissonance hangs in the air. Just miles from Bethlehem, the birthplace of the holiday’s story of hope and peace, the reality on the ground in Gaza stands in stark, devastating contrast to the season’s celebratory spirit. During my 2024 medical missions in the Strip, travelling to work as an emergency physician at Al-Aqsa and Nasser hospitals, I witnessed crimes and injuries I never thought I would see in my career. I saw things that will be etched into my memory forever. But I also witnessed love and joy I never expected to find in these conditions. One such moment took place on Christmas Eve. The air was not filled with the silent, holy night of carols but with the lingering threat of death and the suffocating weight of deprivation. It was my final week at Al-Aqsa Hospital and I was wrestling with a creeping, parasitic guilt over holding a plane ticket back to hot water and soft beds. Waiting for the foreign physicians at the doctors’ living quarters was a group of displaced children living in the tents surrounding the hospital grounds. These starving children held flimsy plastic picnic plates loaded with food - pasta dotted with cubes of processed cheese, a few wrinkled olives, a piece of torn pita, and a scoop of canned fava beans.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Displaced%20Palestinian%20children%20carry%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%20December%2017%2C%202026%20afp.jpg.jpg?itok=aLIElNLj",
+      "category": "Palestine",
+      "tags": [
+        "Palestine"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-24T09:20:07+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/this-christmas-spare-a-thought-for-gaza"
+    },
     {
       "id": "6f16e4b3febfdb05",
       "title": "The IRGC called the four oil tankers on fire as they crossed Hormuz.",
@@ -361,6 +538,31 @@
       "region": "",
       "publishedAt": "2026-12-24T08:05:01+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5935961/sambut-libur-nataru-bri-hadirkan-promo-cashback-dan-diskon-di-berbagai-merchant"
+    },
+    {
+      "id": "7f089fe60257a366",
+      "title": "When the Prophet Muhammad and the Friends maintain relationships with different religions",
+      "description": "The Prophet and those who are with him have made peace among themselves. That attitude is reflected in dialogue, worship, and protection.",
+      "originalTitle": "Ketika Nabi Muhammad dan Para Sahabat Menjaga Hubungan dengan Umat Berbeda Agama",
+      "originalDescription": "Nabi Muhammad dan para sahabat memberi teladan hidup rukun dengan umat berbeda agama. Sikap itu tercermin dalam dialog, ibadah, dan perlindungan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/muhammad-nu-online_1798105995.webp",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-24T08:00:29+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/ketika-nabi-muhammad-dan-para-sahabat-menjaga-hubungan-dengan-umat-berbeda-agama-Yptx7"
     },
     {
       "id": "2c855ded229b1d98",
@@ -10989,206 +11191,6 @@
       "region": "",
       "publishedAt": "2026-12-18T08:05:41+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5927258/wamenag-rakernas-kemenag-perkuat-penyelarasan-program-dengan-astacita"
-    },
-    {
-      "id": "12ff52bcdb5f7302",
-      "title": "Al-Faisaly faces the Al-Taawoun in Buraharah with a 5-point lead and a history stretch.",
-      "description": "Al-Taawoun at 16 is hosting his neighbor, al-Faisily at 13th, Friday at the Roshn Saudi League, with a five-point guest team.",
-      "originalTitle": "Al-Faisaly hadapi Al-Taawoun di Buraidah dengan keunggulan 5 poin dan ganjalan sejarah",
-      "originalDescription": "Al-Taawoun di posisi 16 menjamu tetangganya, Al-Faisaly di peringkat 13, Jumat di Buraidah pada pekan 16 Roshn Saudi League, dengan tim tamu unggul 5 poin.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/football/cards/2026-12/pitch-1603115-h2h-battle-logo-2-1797580537112-AWBXfmvf.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-18T07:56:56+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/olahraga/tgcx10cbz"
-    },
-    {
-      "id": "6bca6491d2927e04",
-      "title": "Good news year off! The second sexy balance of 24.18 km is officially open free from today",
-      "description": "The air-photo of the Celles Toll on the Second Street. Wijaya PT...",
-      "originalTitle": "Kabar gembira libur akhir tahun! Tol Serang-Panimbang seksi II sepanjang 24,18 km resmi dibuka gratis mulai hari ini",
-      "originalDescription": "Foto udara Gerbang Tol Cileles di jalan tol Serang-Panimbang seksi II di Lebak, Banten, Jumat (18/12/2026). PT Wijaya ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Tol-Serang-Panimbang-seksi-II-dibuka-secara-fungsional-dan-gratis-181226-Fhs-4.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T07:50:39+00:00",
-      "originalUrl": "https://www.antaranews.com/foto/5927216/kabar-gembira-libur-akhir-tahun-tol-serang-panimbang-seksi-ii-sepanjang-2418-km-resmi-dibuka-gratis-mulai-hari-ini"
-    },
-    {
-      "id": "a956e11454573674",
-      "title": "BPKH Push Haji Fund So Trusted and Global Fund",
-      "description": "There is one fundamental question in the management of the pilgrimage that should be public concern: how to change the funds born of...",
-      "originalTitle": "BPKH Dorong Dana Haji Jadi Trusted and Global Fund",
-      "originalDescription": "JAKARTA — Oleh: Assoc Prof Dr Indra Gunawan, FEB UIII Ada satu pertanyaan fundamental dalam pengelolaan dana haji yang seharusnya menjadi perhatian publik: bagaimana mengubah dana yang lahir dari...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261218143514-884.png",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T07:35:42+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq8d3i423/bpkh-dorong-dana-haji-jadi-trusted-and-global-fund"
-    },
-    {
-      "id": "e65d9bbcd357a978",
-      "title": "House Zalat Bring Child Expression Creativity in International Disality Day Warning",
-      "description": "JACARTA - every child has an imagination, creativity, and a way of expressing himself. It is the spirit that is brought to the House of Zalat with the Autistic House of the Cape Priok, North Jakarta, through themed activities...",
-      "originalTitle": "Rumah Zakat Ajak Anak Ekspresikan Kreativitas dalam Peringatan Hari Disabilitas Internasional",
-      "originalDescription": "JAKARTA – Setiap anak memiliki imajinasi, kreativitas, dan cara tersendiri untuk mengekspresikan diri. Semangat inilah yang dihadirkan Rumah Zakat bersama Rumah Autis Cabang Tanjung Priok, Jakarta Utara, melalui kegiatan bertema...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/_261218142732-723.png",
-      "category": "Islamic Economics",
-      "tags": [
-        "Islamic Economics"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T07:30:26+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tq8cuq490/rumah-zakat-ajak-anak-ekspresikan-kreativitas-dalam-peringatan-hari-disabilitas-internasional"
-    },
-    {
-      "id": "633293b574effe7b",
-      "title": "Keep the situation conducive, Congress 33rd HMI transferred to Yonif 7 Marines",
-      "description": "Steering Committee (SC) Congress of Islamic Student Union (HMI) in the Lampung Province moving the location of Congress...",
-      "originalTitle": "Jaga situasi kondusif, Kongres Ke-33 HMI dipindah ke Yonif 7 Marinir",
-      "originalDescription": "Steering Committee (SC) Kongres Ke-33 Himpunan Mahasiswa Islam (HMI) di Provinsi Lampung memindahkan lokasi kongres ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/Logo-Kongres-HMI-Lampung.jpeg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T07:27:54+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5927183/jaga-situasi-kondusif-kongres-ke-33-hmi-dipindah-ke-yonif-7-marinir"
-    },
-    {
-      "id": "589b623830cce79e",
-      "title": "BOJ raised interest rates to the highest level in 31 years",
-      "description": "The Japanese (BOJ) Central Bank on Friday raised the interest rates for the third time to 1.5 percent of the previous...",
-      "originalTitle": "BOJ naikkan suku bunga acuan ke level tertinggi dalam 31 tahun",
-      "originalDescription": "Bank Sentral Jepang (BOJ) pada Jumat menaikkan suku bunga acuan untuk ketiga kalinya menjadi 1,5 persen dari sebelumnya ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/07/31/Bendera-Jepang-2.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T06:56:31+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5927120/boj-naikkan-suku-bunga-acuan-ke-level-tertinggi-dalam-31-tahun"
-    },
-    {
-      "id": "924fbccb5babf527",
-      "title": "The moment of West Friday Salad Massesneg at the Vice House Mosque",
-      "description": "His first Friday as Vice President of Vice President's Palace, accompanied by Secretary Prasetyo Hadi.",
-      "originalTitle": "Momen Amran Salat Jumat Bareng Mensesneg di Masjid Istana Wapres",
-      "originalDescription": "Andi Amran Sulaiman melaksanakan salat Jumat pertamanya sebagai Wakil Presiden di Istana Wapres, didampingi Mensesneg Prasetyo Hadi. Koordinasi tugas dibahas.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/amran-salat-jumat-bareng-mensesneg-di-masjid-istana-wapres-1797576481280_169.jpeg?w=360&q=90",
-      "category": "Mosques and Civilization",
-      "tags": [
-        "Mosques and Civilization"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T06:48:27+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8803680/momen-amran-salat-jumat-bareng-mensesneg-di-masjid-istana-wapres"
-    },
-    {
-      "id": "729b9444c625ac21",
-      "title": "Indonesia's economy grew out of thin air",
-      "description": "Economic alignment became one of President Prabowo Subianto's development agenda. Various areas of...",
-      "originalTitle": "Ekonomi Indonesia tumbuh dari pelosok",
-      "originalDescription": "Pemerataan ekonomi menjadi salah satu agenda pembangunan pemerintahan Presiden Prabowo Subianto. Berbagai daerah di ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/18/20261218-Ekonomi-Indonesia-tumbuh-dari-pelosok.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-18T06:30:00+00:00",
-      "originalUrl": "https://www.antaranews.com/infografik/5927015/ekonomi-indonesia-tumbuh-dari-pelosok"
     }
   ]
 }
