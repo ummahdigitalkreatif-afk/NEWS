@@ -1,21 +1,21 @@
 {
-  "status": "success",
-  "lastUpdated": "2026-12-25T09:05:17.399185+00:00",
+  "status": "partial",
+  "lastUpdated": "2026-12-25T10:57:31.747586+00:00",
   "total": 500,
-  "newArticles": 195,
+  "newArticles": 191,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 20,
-  "sourcesFailed": 0,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
+      "accepted": 2,
+      "filtered": 23,
       "filteredFootball": 1,
-      "translated": 24,
-      "translationPartial": 1,
+      "translated": 25,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 0,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 44,
+      "raw": 45,
       "accepted": 20,
-      "filtered": 24,
+      "filtered": 25,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
+      "accepted": 11,
+      "filtered": 39,
       "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
@@ -145,7 +145,7 @@
       "raw": 50,
       "accepted": 17,
       "filtered": 33,
-      "filteredFootball": 4,
+      "filteredFootball": 3,
       "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,11 +155,11 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 3,
-      "filtered": 7,
-      "filteredFootball": 0,
-      "translated": 9,
-      "translationPartial": 1,
+      "accepted": 0,
+      "filtered": 10,
+      "filteredFootball": 1,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
       "error": null
     },
@@ -237,31 +237,232 @@
     },
     {
       "name": "Arab News",
-      "status": "success",
-      "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 5,
-      "translated": 47,
-      "translationPartial": 3,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
+      "translated": 0,
+      "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "403 Client Error: Forbidden for url: https://www.arabnews.com/rss.xml"
     }
   ],
   "translation": {
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 151,
+    "translatedArticles": 154,
     "partialArticles": 2,
     "failedArticles": 1,
-    "cacheEntries": 14405
+    "cacheEntries": 14456
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "0aaab856e4807c8b",
+      "title": "Libur Natal dan tahun baru, Semarang targetkan dua juta wisatawan",
+      "description": "Wisatawan berkunjung di kawasan Cagar Budaya Nasional Kota Lama, Semarang, Jawa Tengah, Jumat (25/12/2026). Pemerintah ...",
+      "originalTitle": "Libur Natal dan tahun baru, Semarang targetkan dua juta wisatawan",
+      "originalDescription": "Wisatawan berkunjung di kawasan Cagar Budaya Nasional Kota Lama, Semarang, Jawa Tengah, Jumat (25/12/2026). Pemerintah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/liburan-nataru-kota-lama-semarang-251226-aaa-1-1.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-25T10:25:01+00:00",
+      "originalUrl": "https://www.antaranews.com/foto/5937260/libur-natal-dan-tahun-baru-semarang-targetkan-dua-juta-wisatawan"
+    },
+    {
+      "id": "0b1a47e260e507af",
+      "title": "China desak AS hentikan ancaman penggunaan kekuatan terhadap Kuba",
+      "description": "Pemerintah China, Jumat, mendesak Amerika Serikat (AS) untuk segera menghentikan ancaman penggunaan kekuatan, blokade, ...",
+      "originalTitle": "China desak AS hentikan ancaman penggunaan kekuatan terhadap Kuba",
+      "originalDescription": "Pemerintah China, Jumat, mendesak Amerika Serikat (AS) untuk segera menghentikan ancaman penggunaan kekuatan, blokade, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/Kuba-masih-diembargo-AS-ekonomi.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-25T10:18:27+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5937254/china-desak-as-hentikan-ancaman-penggunaan-kekuatan-terhadap-kuba"
+    },
+    {
+      "id": "c51c052e03ba38f0",
+      "title": "Mengapa Mesir tidak mampu untuk berjudi pada janji Siri untuk meninggalkan pada tahun 2030",
+      "description": "Mengapa Mesir tidak mampu berjudi pada janji Siri 's untuk meninggalkan pada tahun 2030 Dipersembahkan oleh Islam Lotfy pada Mon, 12 / 21 / 2026 - 17: 47 Dengan 16bn $utang asing dan perang di setiap sisi, tentara yang terus presiden dalam kekuasaan harus menunjuk seorang wakil presiden dan mulai transisi sekarang Presiden Mesir Abdel Fatall-Siri bertemu Presiden AS Donald Trump pada pinggir dari KTT G7 di Evan- Bains, Perancis, pada 17 Juni 2026 (Evelyn Hockstein / Reuters) Off Pada 17 Oktober, Presiden Mesir Abdel Fatel- I mengatakan kepada lulusan Barrid30nya di Akademi Militer. Konstitusi, katanya, \"tidak akan tersentuh\", dan masalah itu \"diselesaikan dan tidak untuk diskusi\". Hampir tidak ada yang percaya padanya, tidak oposisi di rumah atau di pengasingan, tidak masyarakat sipil, tidak ibukota barat dan bahkan tidak Kairo apos; s sekutu regional, yang tahu orang itu dengan baik. Presiden yang memerintah di bawah konstitusi 2014, yang membatasi presiden untuk dua jangka empat tahun, adalah presiden yang sama yang mendorong melalui amandemen 2019 yang membentang istilah sampai enam tahun dan disesuaikan klausul transisi untuk memberinya sepertiga. Ketidakpercayaan kita tidak pesimis, karena orang berjanji untuk tidak menyentuh konstitusi sudah menyentuhnya. Semua orang bisa menebak apakah Siri akan menepati janjinya. Pertanyaan sebenarnya adalah apakah Mesir mampu menunggu lebih dari tiga tahun untuk mencari tahu. Mesir sekarang dikelilingi oleh sabuk api. Di selatan, perang menghancurkan di Sudan mengamuk di perbatasan kita dan sepanjang Sungai Nil. Di bagian barat, Libya, sudah lama terpecah, telah mengambil langkah-langkah menuju penyatuan kembali dan telah melayang keluar dari orbit di mana pemerintah Siri mencoba untuk mempertahankannya. Di timur terdapat perang genosida di Gaza, sementara Israel semakin ekstrim dari hari ke hari. UAE memperluas melalui intervensi yang bahkan sekutu-sekutunya berjuang untuk memahami, dan Teluk itu sendiri telah menjadi meda",
+      "originalTitle": "Why Egypt cannot afford to gamble on Sisi's promise to leave in 2030",
+      "originalDescription": "Why Egypt cannot afford to gamble on Sisi's promise to leave in 2030 Submitted by Islam Lotfy on Mon, 12/21/2026 - 17:47 With $166bn of foreign debt and wars on every side, the army that kept the president in power should press him to appoint a vice president and begin the transition now Egyptian President Abdel Fattah el-Sisi meets US President Donald Trump on the sidelines of the G7 summit in Evian-les-Bains, France, on 17 June 2026 (Evelyn Hockstein/Reuters) Off On 17 October, Egyptian President Abdel Fattah el-Sisi told graduating cadets at the Military Academy in the New Administrative Capital that 2030 would mark the end of his presidency, \"if I am still alive\". The constitution, he said, \"will not be touched\", and the matter was \"settled and not up for discussion\". Almost no one believed him, not the opposition at home or in exile, not civil society, not western capitals and not even Cairo's regional allies, who know the man well. The president who governed under the 2014 constitution, which limited presidents to two four-year terms, is the same president who pushed through the 2019 amendments that stretched the term to six years and tailored a transitional clause to give him a third. Our disbelief is not pessimism, since the man promising not to touch the constitution has already touched it. Everyone can guess whether Sisi will keep his word. The real question is whether Egypt can afford to wait more than three years to find out. Egypt is now encircled by a belt of fire. To the south, a devastating war in Sudan rages on our border and along the Nile. To the west, Libya , long divided , has taken steps towards reunification and has drifted out of the orbit in which Sisi's government tried to keep it. To the east lies the genocidal war in Gaza , while Israel grows more extreme by the day. The UAE is expanding through interventions that even its allies struggle to understand, and the Gulf itself has become a battleground between Iran on one side and the US , Is",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/France-Egyptian-President-Abdel-Fattah-el-Sisi-US-President-Donald-Trump-G7-summit-Evian-les-Bains-17-June-2026-Reuters.jpg.jpg?itok=eiHP8RDm",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-25T09:51:34+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy"
+    },
+    {
+      "id": "6e5aa4e7fcf1404a",
+      "title": "Penulis: Pembukaan pendaftaran data sejak bulan Rajab memberi instansi terkait waktu yang cukup untuk menampung jemaah haji",
+      "description": "Penulis dan jurnalis Khalid Al-Husaini mengatakan pembukaan pendaftaran data calon jemaah haji sejak bulan Rajab memberi instansi terkait waktu yang cukup untuk menampung jemaah.",
+      "originalTitle": "Penulis: Pembukaan pendaftaran data sejak bulan Rajab memberi instansi terkait waktu yang cukup untuk menampung jemaah haji",
+      "originalDescription": "Penulis dan jurnalis Khalid Al-Husaini mengatakan pembukaan pendaftaran data calon jemaah haji sejak bulan Rajab memberi instansi terkait waktu yang cukup untuk menampung jemaah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798188062940-3EuZr1oF.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-25T09:29:07+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5vtjgmjbg"
+    },
+    {
+      "id": "9d5e5b1e035b73db",
+      "title": "Bahasa Yesus, di bibir anak‑anak Suriah",
+      "description": "Di pegunungan Suriah, umat Kristen dan Muslim berusaha menjaga bahasa bersama mereka tetap hidup.",
+      "originalTitle": "The language of Jesus, on the lips of Syria’s children",
+      "originalDescription": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Aramaic-scripts-Jubaadin-museum-1797854047.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-25T09:28:42+00:00",
+      "originalUrl": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children"
+    },
+    {
+      "id": "480ea1b16cb2c414",
+      "title": "Penyimpanan Lullawi-Nabawi antara gerbang 365 dan 366",
+      "description": "Masjid Informasi Islam - Nabawi Penyimpanan Lullaby adalah antara gerbang 365 dan 366 Gates adalah 365 dan 366. Masjid-Nabawi Penyimpanan Lullawi adalah antara gerbang 365 dan 366 Rukhsar Rehman.",
+      "originalTitle": "Masjid an-Nabawi Luggage Storage Is Between Gates 365 and 366",
+      "originalDescription": "The Islamic Information Masjid an-Nabawi Luggage Storage Is Between Gates 365 and 366 Gates are 365 and 366. Masjid an-Nabawi Luggage Storage Is Between Gates 365 and 366 Rukhsar Rehman .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/Masjid-an-Nabawi-Luggage-Storage-Is-Between-Gates-365-and-366.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Masjid dan Peradaban"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-25T09:23:41+00:00",
+      "originalUrl": "https://theislamicinformation.com/blogs/masjid-an-nabawi-luggage-storage-is-between-gates-365-and-366"
+    },
+    {
+      "id": "67511cd38dfc6440",
+      "title": "Sejak Kapan Kita Menjadi Orang NU?",
+      "description": "Harlah ke-104 NU mengingatkan bahwa sanad ilmu harus berbuah kepedulian nyata. Kemandirian jamiyyah diukur dari kesediaan kita merangkul sesama",
+      "originalTitle": "Sejak Kapan Kita Menjadi Orang NU?",
+      "originalDescription": "Harlah ke-104 NU mengingatkan bahwa sanad ilmu harus berbuah kepedulian nyata. Kemandirian jamiyyah diukur dari kesediaan kita merangkul sesama",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/sejak-kapan-kita-nu-1_1798189373.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-25T09:15:10+00:00",
+      "originalUrl": "https://www.nu.or.id/opini/sejak-kapan-kita-menjadi-orang-nu-rH6dh"
+    },
+    {
+      "id": "2b567480fb130caa",
+      "title": "Jepang tingkatkan pembayaran untuk menampung pasukan AS",
+      "description": "Jepang, Jumat, mengumumkan akan mengalokasikan dana sebesar 1,66 triliun yen (sekitar Rp188,9 triliun) untuk ...",
+      "originalTitle": "Jepang tingkatkan pembayaran untuk menampung pasukan AS",
+      "originalDescription": "Jepang, Jumat, mengumumkan akan mengalokasikan dana sebesar 1,66 triliun yen (sekitar Rp188,9 triliun) untuk ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/02/CjkinzN000032_20261102_CBMFN0A001a.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-25T08:59:03+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5937164/jepang-tingkatkan-pembayaran-untuk-menampung-pasukan-as"
+    },
     {
       "id": "b4975fc2af6cbdf6",
       "title": "Menlu Jepang akan kunjungi Indonesia, paparkan kebijakan keamanan baru",
@@ -12692,208 +12893,6 @@
       "region": "",
       "publishedAt": "2026-12-19T10:45:00+00:00",
       "originalUrl": "https://islam.nu.or.id/nikah-keluarga/menikah-itu-bukan-sekadar-yang-penting-halal-tapi-soal-amanah-KYsGq"
-    },
-    {
-      "id": "2a02075820bd1fd7",
-      "title": "Forum di Makkah Dorong Penguatan Peran Relawan Perempuan di Dua Masjid Suci",
-      "description": "MAKKAH -- Kepresidenan Urusan Keagamaan di Masjidil Haram dan Masjid Nabawi menggelar forum kerja kesukarelawanan di Perpustakaan Masjidil Haram, Makkah, guna memperkuat peran perempuan dalam pelayanan kemasyarakatan bagi jemaah...",
-      "originalTitle": "Forum di Makkah Dorong Penguatan Peran Relawan Perempuan di Dua Masjid Suci",
-      "originalDescription": "MAKKAH -- Kepresidenan Urusan Keagamaan di Masjidil Haram dan Masjid Nabawi menggelar forum kerja kesukarelawanan di Perpustakaan Masjidil Haram, Makkah, guna memperkuat peran perempuan dalam pelayanan kemasyarakatan bagi jemaah...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/jamaah-haji-wanita-di-arab-saudi-_140916151323-363.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T10:16:19+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqaf77430/forum-di-makkah-dorong-penguatan-peran-relawan-perempuan-di-dua-masjid-suci"
-    },
-    {
-      "id": "42b6a12742e8fe04",
-      "title": "AS tambah 47 pihak ke daftar hitam ekspor, beberapa dari Indonesia",
-      "description": "Departemen Perdagangan Amerika Serikat (AS), Jumat (18/12), menambahkan 47 entitas dan perorangan dari 12 negara serta ...",
-      "originalTitle": "AS tambah 47 pihak ke daftar hitam ekspor, beberapa dari Indonesia",
-      "originalDescription": "Departemen Perdagangan Amerika Serikat (AS), Jumat (18/12), menambahkan 47 entitas dan perorangan dari 12 negara serta ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/WhatsApp-Image-2026-12-19-at-12.00.20-1.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T10:12:23+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5928914/as-tambah-47-pihak-ke-daftar-hitam-ekspor-beberapa-dari-indonesia"
-    },
-    {
-      "id": "9a55950e6f1fab77",
-      "title": "Seskab melayat ke rumah prajurit yang gugur dalam insiden heli Ciwidey",
-      "description": "Sekretaris Kabinet (Seskab) Letnan Kolonel Infanteri Teddy Indra Wijaya melayat ke rumah keluarga salah satu prajurit ...",
-      "originalTitle": "Seskab melayat ke rumah prajurit yang gugur dalam insiden heli Ciwidey",
-      "originalDescription": "Sekretaris Kabinet (Seskab) Letnan Kolonel Infanteri Teddy Indra Wijaya melayat ke rumah keluarga salah satu prajurit ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/19/IMG_0400.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T09:51:35+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5928881/seskab-melayat-ke-rumah-prajurit-yang-gugur-dalam-insiden-heli-ciwidey"
-    },
-    {
-      "id": "ef42d757f6d2e935",
-      "title": "Mengenal Crab Mentality dalam Perspektif Islam: Ketika Seseorang Tidak Rela Melihat Orang Lain Sukses",
-      "description": "Crab mentality mirip sifat hasad dalam Islam, yaitu tidak rela melihat orang lain sukses dan berusaha menjatuhkannya, bukan berlomba dalam kebaikan.",
-      "originalTitle": "Mengenal Crab Mentality dalam Perspektif Islam: Ketika Seseorang Tidak Rela Melihat Orang Lain Sukses",
-      "originalDescription": "Crab mentality mirip sifat hasad dalam Islam, yaitu tidak rela melihat orang lain sukses dan berusaha menjatuhkannya, bukan berlomba dalam kebaikan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/crab-mentality_1797670184.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T09:30:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/mengenal-crab-mentality-dalam-perspektif-islam-ketika-seseorang-tidak-rela-melihat-orang-lain-sukses-GoyEu"
-    },
-    {
-      "id": "230af6fd87638ade",
-      "title": "Pemerataan Pembangunan dan Keadilan Ekologis dalam Islam",
-      "description": "Mengapa daerah kaya sumber daya alam justru tertinggal?",
-      "originalTitle": "Pemerataan Pembangunan dan Keadilan Ekologis dalam Islam",
-      "originalDescription": "Mengapa daerah kaya sumber daya alam justru tertinggal?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsulalkcl_1797668736.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T08:30:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/hikmah/pemerataan-pembangunan-dan-keadilan-ekologis-dalam-islam-ctOUH"
-    },
-    {
-      "id": "8193cf057dac22c7",
-      "title": "Rasulullah SAW Ibaratkan Persaudaraan Kaum Muslimin Bagaikan Satu Tubuh",
-      "description": "JAKARTA -- Derasnya arus informasi di ruang digital membuat berbagai persoalan sosial semakin mudah menyebar dan menjadi perbincangan publik. Perbedaan pandangan, persaingan kepentingan, hingga informasi yang belum terverifikasi terkadang...",
-      "originalTitle": "Rasulullah SAW Ibaratkan Persaudaraan Kaum Muslimin Bagaikan Satu Tubuh",
-      "originalDescription": "JAKARTA -- Derasnya arus informasi di ruang digital membuat berbagai persoalan sosial semakin mudah menyebar dan menjadi perbincangan publik. Perbedaan pandangan, persaingan kepentingan, hingga informasi yang belum terverifikasi terkadang...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/umat-muslim-mendengarkan-ceramah-di-masjid-komplek-islamic-center-_170605224142-268.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T08:29:37+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqaa9d430/rasulullah-saw-ibaratkan-persaudaraan-kaum-muslimin-bagaikan-satu-tubuh"
-    },
-    {
-      "id": "05fcaf515e3fb935",
-      "title": "Trump nyatakan keinginan bertemu Kim Jong Un di 2027",
-      "description": "Presiden Amerika Serikat Donald Trump pada Jumat (18/12) menyampaikan harapan dapat melakukan pertemuan dengan pemimpin ...",
-      "originalTitle": "Trump nyatakan keinginan bertemu Kim Jong Un di 2027",
-      "originalDescription": "Presiden Amerika Serikat Donald Trump pada Jumat (18/12) menyampaikan harapan dapat melakukan pertemuan dengan pemimpin ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/16/AFP_20261216_E2MD77P_v1_HighRes_776603215.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-19T08:12:45+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5928773/trump-nyatakan-keinginan-bertemu-kim-jong-un-di-2027"
-    },
-    {
-      "id": "c0b71b8c4b95ad3f",
-      "title": "Harga Emas di Arab Saudi Hari Ini Sabtu 10-7-1448 Setelah Turun Secara Global",
-      "description": "Harga emas di Arab Saudi turun hari ini, Sabtu 10-7-1448, dibandingkan Jumat kemarin; emas 21 karat turun menjadi 385.85 riyal Saudi per gram.",
-      "originalTitle": "Harga Emas di Arab Saudi Hari Ini Sabtu 10-7-1448 Setelah Turun Secara Global",
-      "originalDescription": "Harga emas di Arab Saudi turun hari ini, Sabtu 10-7-1448, dibandingkan Jumat kemarin; emas 21 karat turun menjadi 385.85 riyal Saudi per gram.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797664924519-Zltxxat5.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-19T07:58:59+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/dunia/h38bjlmhk"
     }
   ]
 }
