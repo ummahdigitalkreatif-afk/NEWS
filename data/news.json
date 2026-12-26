@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-26T07:06:27.361061+00:00",
+  "lastUpdated": "2026-12-26T08:54:42.103507+00:00",
   "total": 500,
-  "newArticles": 194,
+  "newArticles": 189,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 1,
       "filtered": 24,
-      "filteredFootball": 0,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 23,
-      "accepted": 2,
-      "filtered": 21,
+      "raw": 25,
+      "accepted": 3,
+      "filtered": 22,
       "filteredFootball": 0,
-      "translated": 23,
+      "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -83,9 +83,9 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 14,
-      "filtered": 6,
-      "filteredFootball": 0,
+      "accepted": 13,
+      "filtered": 7,
+      "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 7,
-      "filtered": 93,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
-      "accepted": 22,
+      "raw": 49,
+      "accepted": 23,
       "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 10,
-      "filtered": 40,
+      "accepted": 11,
+      "filtered": 39,
       "filteredFootball": 5,
       "translated": 0,
       "translationPartial": 0,
@@ -157,7 +157,7 @@
       "raw": 10,
       "accepted": 0,
       "filtered": 10,
-      "filteredFootball": 1,
+      "filteredFootball": 0,
       "translated": 7,
       "translationPartial": 3,
       "translationFailed": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 2,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,291 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 180,
+    "translatedArticles": 182,
     "partialArticles": 2,
     "failedArticles": 1,
-    "cacheEntries": 14962
+    "cacheEntries": 15009
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "dfcfca247931e52a",
+      "title": "Boko Haram membunuh 56 tentara Chad di dekat perbatasan Niger, kata tentara.",
+      "description": "Serangan itu, di wilayah Danau Chad, muncul kembali kekerasan jihad yang mempengaruhi beberapa negara Afrika Barat.",
+      "originalTitle": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "originalDescription": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T08:34:20+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "e30644d6bb9cd5db",
+      "title": "Apakah kenaikan baru tunjangan bulanan sebesar 500 riyal Saudi dihitung sebagai pendapatan dalam program Citizen Account (Hisab Al-Muwatin)? Ini jawaban pengelola",
+      "description": "Program Citizen Account (Hisab Al-Muwatin) menjelaskan dampak kenaikan tunjangan bulanan yang dijadwalkan berlaku Januari mendatang terhadap pendapatan yang tercatat dalam program.",
+      "originalTitle": "Apakah kenaikan baru tunjangan bulanan sebesar 500 riyal Saudi dihitung sebagai pendapatan dalam program Citizen Account (Hisab Al-Muwatin)? Ini jawaban pengelola",
+      "originalDescription": "Program Citizen Account (Hisab Al-Muwatin) menjelaskan dampak kenaikan tunjangan bulanan yang dijadwalkan berlaku Januari mendatang terhadap pendapatan yang tercatat dalam program.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798273875090-6RriOEZO.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T08:33:14+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/5qi66tbgk"
+    },
+    {
+      "id": "fa35c5cb69e94c48",
+      "title": "Terowongan Silaturahim dalam Natal di hari Jumat",
+      "description": "Terowongan itu hanya dibuka sampai pukul 10.30. Pada Jumat, 25 Desember 2026, lorong bawah tanah yang menghubungkan ...",
+      "originalTitle": "Terowongan Silaturahim dalam Natal di hari Jumat",
+      "originalDescription": "Terowongan itu hanya dibuka sampai pukul 10.30. Pada Jumat, 25 Desember 2026, lorong bawah tanah yang menghubungkan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/08/19/tempImagegGvVTM.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T08:32:06+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5938034/terowongan-silaturahim-dalam-natal-di-hari-jumat"
+    },
+    {
+      "id": "d0961ce8a723f98a",
+      "title": "Tabrakan dua kapal tanker picu tumpahan minyak di Korsel",
+      "description": "Dua kapal tanker bertabrakan di perairan lepas wilayah Jindo, bagian barat daya Korea Selatan, Jumat, yang menyebabkan ...",
+      "originalTitle": "Tabrakan dua kapal tanker picu tumpahan minyak di Korsel",
+      "originalDescription": "Dua kapal tanker bertabrakan di perairan lepas wilayah Jindo, bagian barat daya Korea Selatan, Jumat, yang menyebabkan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2016/09/20160927150955aminyak.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T08:31:15+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5938031/tabrakan-dua-kapal-tanker-picu-tumpahan-minyak-di-korsel"
+    },
+    {
+      "id": "77e665aeea1d6bbe",
+      "title": "Harga emas di Arab Saudi hari ini Sabtu 17-7-1448 untuk semua kadar dan emas batangan",
+      "description": "Harga emas di Arab Saudi hari ini Sabtu 17-7-1448 stabil dibandingkan dengan level yang tercatat kemarin Jumat, dengan harga emas 21 karat sekitar 383.",
+      "originalTitle": "Harga emas di Arab Saudi hari ini Sabtu 17-7-1448 untuk semua kadar dan emas batangan",
+      "originalDescription": "Harga emas di Arab Saudi hari ini Sabtu 17-7-1448 stabil dibandingkan dengan level yang tercatat kemarin Jumat, dengan harga emas 21 karat sekitar 383.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798271305214-0CGq2qXW.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-26T08:09:59+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/5s2hzx4wf"
+    },
+    {
+      "id": "ed757f85d6c7c17e",
+      "title": "Rekap pagi",
+      "description": "Pagi rekap Good Morning pembaca Middle East Eye, Jika Anda baru saja bergabung dengan kami, inilah perkembangan kunci dari seluruh wilayah dan seterusnya: * Menteri Luar Negeri Iran Abbas Araghchi mengatakan Teheran tidak terlibat dalam negosiasi serius dengan AS selama gencatan senjata. * Menteri Pertahanan Israel Avigdor Liberman telah meminta Jaksa Agung Gali Baharav- Miara untuk menyelidiki apakah Benjamin Netanyahu melanggar hukum dengan memerintahkan militer pada 9 Desember 9, hari terakhirnya sebagai perdana menteri, untuk menyerang Iran dalam waktu tiga hari. * Hampir 48 persen rumah tangga Palestina di Gaza telah pergi tidur kelaparan setidaknya sekali di bulan Oktober, menurut World Food Programme (WFP) laporan, dikutip oleh Kantor PBB untuk koordinasi Urusan Kemanusiaan (Ocha). Paus Leo XIV berdoa untuk korban sipil di Gaza, Sudan, Ukraina dan konflik di seluruh dunia dalam berkat Natal tradisional pada hari Jumat, menyerukan akhir dari \"kegelapan kemanusiaan\". * Kementerian Luar Negeri Iran telah menunjuk Angkatan Laut Australia sebagai organisasi teroris, sebagai pembalasan atas keputusan Canberra untuk memberi label Korps Garda Revolusi Islam (IRGC) sebagai organisasi teroris. * Al Jazeera mengkritik keputusan Pakistan untuk menghentikan operasi sebagai \"eskalasi serius\" pada hari Jumat, sebagai Islamabad memukul keluar di penyiar selama liputan serangan militan. * Yayasan Rajab Hind (HRF) telah mengajukan keluhan kriminal di Argentina terhadap tentara Israel Matan Werker atas keterlibatannya dalam kejahatan perang di Lebanon selatan, termasuk penghancuran Bint Jbeil. * Pasukan Suriah mengatakan pada hari Jumat mereka telah menangkap mantan wakil menteri pertahanan di bawah Presiden Bashar al- Assad.",
+      "originalTitle": "Morning recap",
+      "originalDescription": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *The Islamic Revolutionary Guard Corps (IRGC) has said four oil tankers exploded and caught fire in the Strait of Hormuz after hitting naval mines since Friday morning. *Iran’s Foreign Minister Abbas Araghchi has said Tehran is not engaging in any serious negotiations with the US over a ceasefire. *Israeli Defense Minister Avigdor Liberman has asked Attorney General Gali Baharav-Miara to investigate whether Benjamin Netanyahu broke the law by ordering the military on 9 December 9, his last full day as prime minister, to attack Iran within three days. *Nearly 48 percent of Palestinians households in Gaza had gone to bed hungry at least once in October, according to a World Food Programme (WFP) report, cited by the United Nations Office for the Coordination of Humanitarian Affairs (Ocha). *Pope Leo XIV prayed for civilian victims in Gaza, Sudan, Ukraine and conflicts around the world in his traditional Christmas blessing on Friday, calling for an end to the \"darkness of humanity\". *Iran’s foreign ministry has designated the Australian Navy as a terrorist organisation, in retaliation for Canberra's decision to label the Islamic Revolutionary Guard Corps (IRGC) as a terrorist organisation. *Al Jazeera criticised Pakistan's decision to stop its operations as a \"serious escalation\" on Friday, as Islamabad hit out at the broadcaster over its coverage of a militant attack. *The Hind Rajab Foundation (HRF) has filed a criminal complaint in Argentina against Israeli soldier Matan Werker over his involvement in war crimes in southern Lebanon, including the destruction of Bint Jbeil. *Syrian forces said on Friday they had arrested a former deputy defence minister under ousted president Bashar al-Assad.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T08:06:35+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183"
+    },
+    {
+      "id": "c6e8ff91a4b041b5",
+      "title": "Apakah Nama Seseorang Menentukan Ia Masuk Surga atau Neraka?",
+      "description": "Islam menganjurkan pemberian nama yang baik. Namun, benarkah nama seseorang dapat menentukan keselamatannya di akhirat?",
+      "originalTitle": "Apakah Nama Seseorang Menentukan Ia Masuk Surga atau Neraka?",
+      "originalDescription": "Islam menganjurkan pemberian nama yang baik. Namun, benarkah nama seseorang dapat menentukan keselamatannya di akhirat?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-7_1798078289.webp",
+      "category": "Akhir zaman",
+      "tags": [
+        "Akhir zaman"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T08:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/hikmah/apakah-nama-seseorang-menentukan-ia-masuk-surga-atau-neraka-JLN4W"
+    },
+    {
+      "id": "0014b0d2b6158e64",
+      "title": "Serangan artileri Israel membunuh dua orang Palestina di Gaza Utara",
+      "description": "Serangan artileri Israel membunuh dua orang Palestina di utara Gaza, serangan artileri Israel terhadap Beit Lahia, di Utara Jalur Gaza, membunuh dua orang Palestina dan melukai beberapa orang lainnya, Al Jazeera melaporkan, mengutip sumber medis lokal. Sebelumnya, petugas medis di Rumah Sakit Al- Aqsa mengatakan kepada Al Jazeera bahwa pasukan Israel telah menembak dan melukai seorang wanita tua di timur Deir El- Balah di pusat Jalur Gaza.",
+      "originalTitle": "Israeli artillery attack kills two Palestinians in northern Gaza",
+      "originalDescription": "Israeli artillery attack kills two Palestinians in northern Gaza Israeli artillery attack on Beit Lahia, in the northern Gaza Strip, killed two Palestinians and wounded several others, Al Jazeera reported, citing local medical sources. Earlier, medics at Al-Aqsa Hospital have told Al Jazeera that Israeli forces have shot and injured an elderly woman east of Deir el-Balah in the central Gaza Strip.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T07:46:23+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza"
+    },
+    {
+      "id": "7d20daabd194fca7",
+      "title": "7 faktor yang memengaruhi usia baterai kendaraan listrik",
+      "description": "Baterai menjadi salah satu komponen terpenting dalam kendaraan listrik karena berfungsi sebagai sumber tenaga utama ...",
+      "originalTitle": "7 faktor yang memengaruhi usia baterai kendaraan listrik",
+      "originalDescription": "Baterai menjadi salah satu komponen terpenting dalam kendaraan listrik karena berfungsi sebagai sumber tenaga utama ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/23/PLN-siapkan-SPKLU-untuk-mudik-Natal-dan-Tahun-Baru-231226-ryl-2.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T07:32:09+00:00",
+      "originalUrl": "https://otomotif.antaranews.com/berita/5937983/7-faktor-yang-memengaruhi-usia-baterai-kendaraan-listrik"
+    },
+    {
+      "id": "9e99803848764edc",
+      "title": "Tips menjaga kesehatan baterai mobil listrik agar tahan lama",
+      "description": "Baterai merupakan salah satu komponen paling penting sekaligus paling mahal pada mobil listrik. Karena itu, menjaga ...",
+      "originalTitle": "Tips menjaga kesehatan baterai mobil listrik agar tahan lama",
+      "originalDescription": "Baterai merupakan salah satu komponen paling penting sekaligus paling mahal pada mobil listrik. Karena itu, menjaga ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/23/PLN-siapkan-SPKLU-untuk-mudik-Natal-dan-Tahun-Baru-231226-ryl-3.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-26T07:15:17+00:00",
+      "originalUrl": "https://otomotif.antaranews.com/berita/5937968/tips-menjaga-kesehatan-baterai-mobil-listrik-agar-tahan-lama"
+    },
+    {
+      "id": "ef45ebed6e94d828",
+      "title": "Dokter Inggris diskors atas 'tidak cukup' Bayi Palestina membunuh komentar",
+      "description": "Dokter Inggris diskors atas 'tidak cukup' Bayi Palestina membunuh komentar Seorang dokter Inggris yang memicu kemarahan dengan komentar media sosial tentang pembunuhan bayi Palestina telah ditangguhkan dari praktek pengobatan di Inggris. Menurut Medical Practitioners Tribunal Service, Dr Eastland Staveley ditangguhkan pada 14 Desember selama sembilan bulan, subjek untuk meninjau, sementara, hampir tujuh bulan setelah lebih dari 11.000 orang menandatangani petisi menuntut tindakan regulasi terhadap dirinya. Menurut rekaman media sosial, Staveley diduga menjawab \"tidak cukup tapi aku yakin mereka bisa menambahkan dua lagi\" ketika bertanya berapa banyak bayi yang telah dia sniped. Dalam komentar lain, dia dilaporkan meminta Israel untuk meratakan Gaza dan merebut Tepi Barat. Klinik swasta di mana ia bekerja dihapus dia dari daftar setelah komentar pergi virus pada bulan Januari, tapi ia tinggal di daftar medis selama berbulan-bulan, Quds News Network melaporkan. Sementara itu, teman-teman Al- Aqsa (FAA) menerima keputusan. Awal tahun ini, FOA meluncurkan kampanye memanggil Dewan Medis Umum (GMC) dan Layanan Kesehatan DHU untuk menyelidiki dan menangguhkan Dr Staveley, mengumpulkan ribuan tanda tangan. \"Sementara kami menyambut perkembangan ini, sangat dalam tentang bahwa telah mengambil bulan untuk tindakan tersebut akan diambil\", kata FAA dalam posting media sosial. \"Dukungan kekerasan terhadap anak-anak pada dasarnya tidak cocok dengan prinsip-prinsip etis dari profesi medis. Setiap pasien, terlepas dari etnis, iman atau kebangsaan, layak untuk memiliki kepercayaan pada mereka yang dipercayakan dengan perawatan mereka,\" tambah.",
+      "originalTitle": "British doctor suspended over 'not enough' Palestinian baby killing remarks",
+      "originalDescription": "British doctor suspended over 'not enough' Palestinian baby killing remarks A British doctor who sparked outrage with social media comments about killing Palestinian babies has been suspended from practicing medicine in the UK. According to the Medical Practitioners Tribunal Service, Dr. Eastland Staveley was suspended on 14 December for nine months, subject to review, on interim basis, nearly seven months after more than 11,000 people signed a petition demanding regulatory action against him. According to social media footage, Staveley allegedly replied \"not enough but I'm sure they can add two more\" when asked how many babies he had sniped. In another comment, he reportedly called on Israel to raze Gaza and the occupied West Bank to the ground. The private clinic where he worked removed him from its roster after the comments went viral in January, but he stayed on the medical register for months, Quds News Network reported. Meanwhile, the Friends of Al-Aqsa (FOA) welcomed the decision. Earlier this year, FOA launched a campaign calling on the General Medical Council (GMC) and DHU Healthcare to investigate and suspend Dr Staveley, gathering thousands of signatures. \"Whilst we welcome this development, it is deeply concerning that it has taken months for such action to be taken,\" FOA said in a social media post. \"The endorsement of violence against children is fundamentally incompatible with the ethical principles of the medical profession. Every patient, regardless of ethnicity, faith or nationality, deserves to have confidence in those entrusted with their care,\" it added.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/israel_16x9.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-26T07:13:04+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/british-doctor-suspended-over-not-enough-palestinian-baby-killing"
+    },
     {
       "id": "450e53c4e272759f",
       "title": "Fitnah atau Gonjang-ganjing Akhir Zaman Mulai Tampak, Ini 9 Pelindung dari Bahayanya",
@@ -5750,31 +6025,6 @@
       "region": "",
       "publishedAt": "2026-12-24T13:52:47+00:00",
       "originalUrl": "https://indonesian.ajel.sa/dunia/e25tgup7y"
-    },
-    {
-      "id": "e3129b0cfeb053ce",
-      "title": "Serangan Israel membunuh tiga orang Palestina di Gaza, luka 11",
-      "description": "Serangan Israel membunuh tiga orang Palestina di Gaza, melukai 11 orang Israel membunuh tiga orang Palestina dan melukai 11 orang lainnya di Gaza sejak hari Kamis, sumber medis memberitahu Al Jazeera. Di antara mereka yang tewas adalah orang Palestina yang meninggal dalam serangan pesawat tak berawak Israel terhadap Deir dan Balah di pusat Gaza, menurut Rumah Sakit Al- Aqsa Martir.",
-      "originalTitle": "Israeli attacks kill three Palestinians in Gaza, wound 11",
-      "originalDescription": "Israeli attacks kill three Palestinians in Gaza, wound 11 Israeli forces have killed three Palestinians and injured 11 others across Gaza since the start of Thursday, medical sources tell Al Jazeera. Among those killed was a Palestinian man who died in an Israeli drone attack on Deir el-Balah in central Gaza, according to Al-Aqsa Martyrs Hospital.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-24T13:41:32+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-three-palestinians-gaza-wound-11"
     },
     {
       "id": "3fe4a90d40387856",
@@ -12715,256 +12965,6 @@
       "region": "",
       "publishedAt": "2026-12-21T12:16:06+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tqea2u430/dalam-urusan-sosial-siapa-manusia-terbaik-menurut-rasulullah-saw"
-    },
-    {
-      "id": "8a3868dbe43cc1b9",
-      "title": "Peluru Israel menghantam gudang PBB di Gaza, menewaskan tiga orang.",
-      "description": "Peluru Israel menghantam gudang PBB di Gaza, menewaskan tiga orang Israel yang menyerang pusat bantuan PBB yang melindungi warga Palestina di Gaza menewaskan tiga orang, termasuk seorang anak, pada hari Senin, menurut otoritas lokal Palestina. Pertahanan Sipil Gaza mengatakan timnya menemukan mayat seorang pria, seorang wanita dan seorang anak dari sebuah gudang milik UNRWA, agen PBB untuk pengungsi Palestina. Bangunan yang telah rusak digunakan sebagai tempat penampungan untuk pengungsi Palestina ketika diserang oleh artileri Israel. Unrwa mengatakan bahwa menurut informasi awal ia telah menerima, dua kerang memukul salah satu pusat distribusi di Tuffah, di Gaza City. \"Fasilitas saat ini tidak beroperasi, dan tidak ada staf UNRWA ditempatkan di sana. Kami tidak menerima laporan korban dari staf UNRWA sehubungan dengan insiden,\" seorang juru bicara Unrwa mengatakan. Pelaporan oleh Reuters",
-      "originalTitle": "Israeli shells hit UN warehouse in Gaza, killing three",
-      "originalDescription": "Israeli shells hit UN warehouse in Gaza, killing three An Israeli strike on a UN aid centre sheltering displaced Palestinians in Gaza killed three people, including a child, on Monday, according to local Palestinian authorities. Gaza's Civil Defence said its teams recovered the bodies of a man, a woman and a child from a warehouse belonging to UNRWA, the UN agency for Palestinian refugees. The disused building was being used as a shelter for displaced Palestinians when it was struck by Israeli artillery fire. Unrwa said that according to preliminary information it has received, two shells hit one of its distribution centres in Tuffah, in Gaza City. \"The facility is currently non-operational, and no UNRWA staff were stationed there. We have received no reports of casualties among UNRWA staff in connection with the incident,\" an Unrwa spokesperson said. Reporting by Reuters",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E2ZD6PL__v2__HighRes__PalestinianIsraelGazaConflict.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-21T12:12:29+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-shells-hit-un-warehouse-gaza-killing-three"
-    },
-    {
-      "id": "03f853be8a2d83b8",
-      "title": "Kemendagri Terima Pendaftaran Front Persaudaraan Islam sebagai Ormas",
-      "description": "Ditjen Polpum Kemendagri terima pendaftaran Front Persaudaraan Islam sebagai ormas. Mendagri Tito Karnavian pastikan semua persyaratan terpenuhi.",
-      "originalTitle": "Kemendagri Terima Pendaftaran Front Persaudaraan Islam sebagai Ormas",
-      "originalDescription": "Ditjen Polpum Kemendagri terima pendaftaran Front Persaudaraan Islam sebagai ormas. Mendagri Tito Karnavian pastikan semua persyaratan terpenuhi.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kemendagri-terima-pendaftaran-front-persaudaraan-islam-sebagai-ormas-1797854895374_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T12:10:12+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8808073/kemendagri-terima-pendaftaran-front-persaudaraan-islam-sebagai-ormas"
-    },
-    {
-      "id": "344fd52542471964",
-      "title": "Ditjen Pesantren Diminta Terus Perkuat Rekognisi, Proteksi, dan Pemberdayaan Pondok Pesantren",
-      "description": "Ismail paparkan 5 ekspektasi publik dan sepuluh prospek pengembangan pesantren. Ia juga minta Ditjen Pesantren bergerak cepat menjawab kebutuhan.",
-      "originalTitle": "Ditjen Pesantren Diminta Terus Perkuat Rekognisi, Proteksi, dan Pemberdayaan Pondok Pesantren",
-      "originalDescription": "Ismail paparkan 5 ekspektasi publik dan sepuluh prospek pengembangan pesantren. Ia juga minta Ditjen Pesantren bergerak cepat menjawab kebutuhan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ismail-cawidu-kemenag_1797857450.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T12:00:50+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/ditjen-pesantren-diminta-terus-perkuat-rekognisi-proteksi-dan-pemberdayaan-pondok-pesantren-0uf8U"
-    },
-    {
-      "id": "39490ea1b4311407",
-      "title": "Muhammadiyah Dorong Masjid hingga Amal Usaha Lebih Ramah Difabel",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Muhammadiyah terus memperkuat layanannya bagi difabel melalui jaringan organisasi dan amal usaha hingga merasuk kepada cabang, ranting, masjid, sekolah hingga lingkungan kemasyarakatan. Langkah dalam mendukung layanan penyandang difabel ini merupakan langkah penting untuk memperoleh kesempatan dan kehidupan setara bagi semua khususnya dalam akses layanan pendidikan, keagamaan, kesehatan, hingga fasilitas-fasilitas sosial. Wakil Ketua […] The post Muhammadiyah Dorong Masjid hingga Amal Usaha Lebih Ramah Difabel appeared first on Muhammadiyah .",
-      "originalTitle": "Muhammadiyah Dorong Masjid hingga Amal Usaha Lebih Ramah Difabel",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Muhammadiyah terus memperkuat layanannya bagi difabel melalui jaringan organisasi dan amal usaha hingga merasuk kepada cabang, ranting, masjid, sekolah hingga lingkungan kemasyarakatan. Langkah dalam mendukung layanan penyandang difabel ini merupakan langkah penting untuk memperoleh kesempatan dan kehidupan setara bagi semua khususnya dalam akses layanan pendidikan, keagamaan, kesehatan, hingga fasilitas-fasilitas sosial. Wakil Ketua […] The post Muhammadiyah Dorong Masjid hingga Amal Usaha Lebih Ramah Difabel appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Muhammadiyah-Dorong-Masjid-hingga-Amal-Usaha-Lebih-Ramah-Difabel.jpeg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:51:15+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-dorong-masjid-hingga-amal-usaha-lebih-ramah-difabel"
-    },
-    {
-      "id": "6c76541e0aebaf0e",
-      "title": "Hilman Latief Tekankan Pentingnya Manajemen Risiko dalam Penguatan Sinergi Ekonomi",
-      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Bendahara Umum Pimpinan Pusat (PP) Muhammadiyah, Hilman Latief, menekankan pentingnya manajemen risiko dan integrasi lintas sektor dalam mengoptimalkan potensi ekonomi Indonesia. Hal tersebut disampaikan dalam Seminar Ekonomi DAM bertajuk Tantangan dan Peluang Sinergi Pembangunan Asta Cita Indonesia pada Senin (21/12) di Aula Achmad Subianto Lantai 5, Gedung BAZNAS RI, Matraman, Jakarta. Hilman […] The post Hilman Latief Tekankan Pentingnya Manajemen Risiko dalam Penguatan Sinergi Ekonomi appeared first on Muhammadiyah .",
-      "originalTitle": "Hilman Latief Tekankan Pentingnya Manajemen Risiko dalam Penguatan Sinergi Ekonomi",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Bendahara Umum Pimpinan Pusat (PP) Muhammadiyah, Hilman Latief, menekankan pentingnya manajemen risiko dan integrasi lintas sektor dalam mengoptimalkan potensi ekonomi Indonesia. Hal tersebut disampaikan dalam Seminar Ekonomi DAM bertajuk Tantangan dan Peluang Sinergi Pembangunan Asta Cita Indonesia pada Senin (21/12) di Aula Achmad Subianto Lantai 5, Gedung BAZNAS RI, Matraman, Jakarta. Hilman […] The post Hilman Latief Tekankan Pentingnya Manajemen Risiko dalam Penguatan Sinergi Ekonomi appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Hilman-Latief-3.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:49:09+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/hilman-latief-tekankan-pentingnya-manajemen-risiko-dalam-penguatan-sinergi-ekonomi"
-    },
-    {
-      "id": "14d44a6f8093b6a1",
-      "title": "Ketika Dilanda Bencana, Bagaimana Seorang Muslim Semestinya Bersikap?",
-      "description": "JAKARTA -- Hujan deras yang mengguyur sejumlah wilayah Indonesia pada penghujung Desember 2026 kembali mengingatkan masyarakat akan besarnya risiko bencana hidrometeorologi pada musim hujan. Di Jakarta, hujan dengan intensitas...",
-      "originalTitle": "Ketika Dilanda Bencana, Bagaimana Seorang Muslim Semestinya Bersikap?",
-      "originalDescription": "JAKARTA -- Hujan deras yang mengguyur sejumlah wilayah Indonesia pada penghujung Desember 2026 kembali mengingatkan masyarakat akan besarnya risiko bencana hidrometeorologi pada musim hujan. Di Jakarta, hujan dengan intensitas...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/065881700-1797846941-830-556.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:47:31+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqe8r7430/ketika-dilanda-bencana-bagaimana-seorang-muslim-semestinya-bersikap"
-    },
-    {
-      "id": "9e9e8ecf6b732f9d",
-      "title": "Akidah Islam Menghadapi Tantangan Zaman, Apa yang Perlu Diperbarui?",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Muhammadiyah tengah menyusun Risalah Akidah Islam sebagai panduan yang lebih sistematis mengenai pokok-pokok keyakinan Islam. Dokumen ini disiapkan untuk menjelaskan pandangan akidah Muhammadiyah sekaligus menjawab persoalan keimanan yang berkembang pada masa kini. Sekretaris Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Muhamad Rofiq Muzakkir, menjelaskan hal tersebut dalam Pengajian Tarjih pada Rabu (16/12). […] The post Akidah Islam Menghadapi Tantangan Zaman, Apa yang Perlu Diperbarui? appeared first on Muhammadiyah .",
-      "originalTitle": "Akidah Islam Menghadapi Tantangan Zaman, Apa yang Perlu Diperbarui?",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Muhammadiyah tengah menyusun Risalah Akidah Islam sebagai panduan yang lebih sistematis mengenai pokok-pokok keyakinan Islam. Dokumen ini disiapkan untuk menjelaskan pandangan akidah Muhammadiyah sekaligus menjawab persoalan keimanan yang berkembang pada masa kini. Sekretaris Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Muhamad Rofiq Muzakkir, menjelaskan hal tersebut dalam Pengajian Tarjih pada Rabu (16/12). […] The post Akidah Islam Menghadapi Tantangan Zaman, Apa yang Perlu Diperbarui? appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/02/manhaj-tarjih-dan-rekonstruksi-pemahaman-akidah-islam.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:45:53+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/akidah-islam-menghadapi-tantangan-zaman-apa-yang-perlu-diperbarui"
-    },
-    {
-      "id": "ddad2ce3aaa628f2",
-      "title": "Tiga Karakter Akidah yang Menggerakkan Umat Menuju Kemajuan",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Muhammadiyah merumuskan tiga karakteristik akidah Islam yang menjadi identitas gerakan, yakni ahlul haq wasunah, rahamutiyah, dan taqaddumiyah. Ketiganya menegaskan bahwa keyakinan kepada Allah harus mendorong umat Islam menghadirkan kebaikan dan kemajuan dalam kehidupan. Hal tersebut disampaikan Sekretaris Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Muhamad Rofiq Muzakkir, dalam Pengajian Tarjih pada Rabu […] The post Tiga Karakter Akidah yang Menggerakkan Umat Menuju Kemajuan appeared first on Muhammadiyah .",
-      "originalTitle": "Tiga Karakter Akidah yang Menggerakkan Umat Menuju Kemajuan",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Muhammadiyah merumuskan tiga karakteristik akidah Islam yang menjadi identitas gerakan, yakni ahlul haq wasunah, rahamutiyah, dan taqaddumiyah. Ketiganya menegaskan bahwa keyakinan kepada Allah harus mendorong umat Islam menghadirkan kebaikan dan kemajuan dalam kehidupan. Hal tersebut disampaikan Sekretaris Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Muhamad Rofiq Muzakkir, dalam Pengajian Tarjih pada Rabu […] The post Tiga Karakter Akidah yang Menggerakkan Umat Menuju Kemajuan appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2025/09/Rofiq.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:44:18+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/tiga-karakter-akidah-yang-menggerakkan-umat-menuju-kemajuan"
-    },
-    {
-      "id": "1bc915ec9f4fa555",
-      "title": "Mengapa Muhammadiyah Mengembangkan Fatwa Kolektif? Ini Penjelasan Ketua Majelis Tarjih",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Dinamika kehidupan masyarakat terus melahirkan persoalan baru yang membutuhkan jawaban keagamaan. Muhammadiyah merespons kebutuhan tersebut melalui Majelis Tarjih dan Tajdid yang mengembangkan tradisi pengambilan keputusan keagamaan secara kolektif dengan melibatkan ulama dan ahli dari berbagai disiplin ilmu. Ketua Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Ustadi Hamsah, menjelaskan bahwa kehadiran Majelis Tarjih […] The post Mengapa Muhammadiyah Mengembangkan Fatwa Kolektif? Ini Penjelasan Ketua Majelis Tarjih appeared first on Muhammadiyah .",
-      "originalTitle": "Mengapa Muhammadiyah Mengembangkan Fatwa Kolektif? Ini Penjelasan Ketua Majelis Tarjih",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Dinamika kehidupan masyarakat terus melahirkan persoalan baru yang membutuhkan jawaban keagamaan. Muhammadiyah merespons kebutuhan tersebut melalui Majelis Tarjih dan Tajdid yang mengembangkan tradisi pengambilan keputusan keagamaan secara kolektif dengan melibatkan ulama dan ahli dari berbagai disiplin ilmu. Ketua Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Ustadi Hamsah, menjelaskan bahwa kehadiran Majelis Tarjih […] The post Mengapa Muhammadiyah Mengembangkan Fatwa Kolektif? Ini Penjelasan Ketua Majelis Tarjih appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/10/munas-tarjih-ke-33-siap-bahas-lima-agenda-strategis-dari-fikih-lansia-hingga-kedaulatan-pangan.jpeg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:42:32+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/mengapa-muhammadiyah-mengembangkan-fatwa-kolektif-ini-penjelasan-ketua-majelis-tarjih"
-    },
-    {
-      "id": "a5f861c031d9e282",
-      "title": "ChatHPT Bukan Pengganti Ulama, tetapi Instrumen Memudahkan Akses Fatwa Muhammadiyah",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Perkembangan kecerdasan buatan (artificial intelligence/AI) membuka peluang baru dalam penyebaran pengetahuan keagamaan. Namun, kemudahan teknologi perlu diimbangi dengan keterlibatan ulama agar masyarakat tidak mencukupkan pemahaman agama dari jawaban mesin. Ketua Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Ustadi Hamsah, menegaskan bahwa teknologi seperti chatbot dan media sosial tetap berfungsi sebagai instrumen. Kehadiran […] The post ChatHPT Bukan Pengganti Ulama, tetapi Instrumen Memudahkan Akses Fatwa Muhammadiyah appeared first on Muhammadiyah .",
-      "originalTitle": "ChatHPT Bukan Pengganti Ulama, tetapi Instrumen Memudahkan Akses Fatwa Muhammadiyah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Perkembangan kecerdasan buatan (artificial intelligence/AI) membuka peluang baru dalam penyebaran pengetahuan keagamaan. Namun, kemudahan teknologi perlu diimbangi dengan keterlibatan ulama agar masyarakat tidak mencukupkan pemahaman agama dari jawaban mesin. Ketua Majelis Tarjih dan Tajdid Pimpinan Pusat Muhammadiyah, Ustadi Hamsah, menegaskan bahwa teknologi seperti chatbot dan media sosial tetap berfungsi sebagai instrumen. Kehadiran […] The post ChatHPT Bukan Pengganti Ulama, tetapi Instrumen Memudahkan Akses Fatwa Muhammadiyah appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/11/muhammadiyah-luncurkan-chathpt-ai-keagamaan-yang-tidak-mengambil-alih-kewenangan-fatwa.jpeg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-21T11:40:47+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/chathpt-bukan-pengganti-ulama-tetapi-instrumen-memudahkan-akses-fatwa-muhammadiyah"
     }
   ]
 }
