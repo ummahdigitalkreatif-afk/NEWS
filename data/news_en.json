@@ -1,32 +1,32 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-27T14:47:48.645093+00:00",
-  "total": 442,
-  "newArticles": 162,
+  "lastUpdated": "2026-12-27T16:49:31.702737+00:00",
+  "total": 441,
+  "newArticles": 159,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
-      "filteredFootball": 3,
-      "translated": 25,
-      "translationPartial": 0,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 1,
+      "translated": 24,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
+      "raw": 26,
       "accepted": 1,
-      "filtered": 24,
+      "filtered": 25,
       "filteredFootball": 1,
-      "translated": 25,
+      "translated": 26,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 6,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 2,
       "translated": 19,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 14,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -157,9 +157,9 @@
       "raw": 10,
       "accepted": 0,
       "filtered": 10,
-      "filteredFootball": 0,
-      "translated": 9,
-      "translationPartial": 1,
+      "filteredFootball": 1,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
       "error": null
     },
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 0,
       "filtered": 50,
-      "filteredFootball": 6,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,94 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 304,
+    "translatedArticles": 303,
     "partialArticles": 9,
     "failedArticles": 0,
-    "cacheEntries": 15617
+    "cacheEntries": 15673
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a51b6be52bb2fea5",
+      "title": "Abdul Mu'ti: Mukmadiyah developed into international movement",
+      "description": "General Secretary of the Central Chief (PP) Mukmadiyah, Abdul Mu'ti revealed that Mukmadiyah has...",
+      "originalTitle": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
+      "originalDescription": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Abdul-Mu-ti.jpg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-27T16:20:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5939093/abdul-muti-muhammadiyah-berkembang-menjadi-gerakan-internasional"
+    },
+    {
+      "id": "aa8efaf995404dd3",
+      "title": "Deputy Governor Riyadh patrolling the two women who died in a terrorist terrorist attack on a civilian object",
+      "description": "The deputy governor of Riyadh put together two women who died in the attack of the Houthi terrorist militia against civilian objects in Riyadh, at the Al@@",
+      "originalTitle": "Wakil Gubernur wilayah Riyadh salatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil",
+      "originalDescription": "Wakil Gubernur wilayah Riyadh menyalatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil di Riyadh, di Masjid Al-Rajhi, serta menyampaikan belasungkawa kepemimpinan kepada keluarga mereka.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798383626122-1yNlE43r.jpg",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-27T15:14:09+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bb42arucq"
+    },
+    {
+      "id": "8653083f91ca5687",
+      "title": "Riyadh deputy emir performs funeral prayers for two women killed in Houthi terrorist attack",
+      "description": "RIYADH — Riyadh Deputy Emir Prince Mohammed bin Abdulrahman performed funeral prayers on Sunday for two women killed in the terrorist Houthi militia’s attack targeting civilian facilities in Riyadh.The funeral prayers for Egyptian national Rania Mohammed Gad Abdel Rabbo and Syrian national Fatima Ahmed Tarou were held at Al-Rajhi Mosque in Riyadh following the Asr prayer.Egyptian Ambassador to Saudi Arabia Hatem Abdel Qader, Syrian Consul General Mohammed Nahed Mahayri, relatives of the two victims, officials and a number of citizens joined the deputy emir in performing the prayers.Following the prayers, Prince Mohammed conveyed the condolences and sympathies of Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman to the families of the two victims.He prayed for Allah to grant the deceased mercy and eternal peace and to preserve the Kingdom’s security and stability under its leadership.The families expressed their gratitude and appreciation to the Saudi leadership for its condolences and the care and support extended to the families of the victims. They also thanked the deputy emir for his condolences and sympathy.The two women were killed and 24 other people were injured by falling debris following the interception and destruction of a Houthi missile targeting the Riyadh region. Widespread condemnation of Houthi attacks Gulf and Arab countries, as well as regional and international organizations, condemned the continued Houthi attacks against Saudi Arabia, calling for decisive international action to halt the attacks and hold those responsible accountable.Kuwait, Qatar, the United Arab Emirates and Bahrain described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a breach of international law and international humanitarian law.They reaffirmed their full solidarity with Saudi Arabia and support for all measures taken by the Kingdom to safeguard its sovereignty, security and stability, stressing th",
+      "originalTitle": "Riyadh deputy emir performs funeral prayers for two women killed in Houthi terrorist attack",
+      "originalDescription": "RIYADH — Riyadh Deputy Emir Prince Mohammed bin Abdulrahman performed funeral prayers on Sunday for two women killed in the terrorist Houthi militia’s attack targeting civilian facilities in Riyadh.The funeral prayers for Egyptian national Rania Mohammed Gad Abdel Rabbo and Syrian national Fatima Ahmed Tarou were held at Al-Rajhi Mosque in Riyadh following the Asr prayer.Egyptian Ambassador to Saudi Arabia Hatem Abdel Qader, Syrian Consul General Mohammed Nahed Mahayri, relatives of the two victims, officials and a number of citizens joined the deputy emir in performing the prayers.Following the prayers, Prince Mohammed conveyed the condolences and sympathies of Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman to the families of the two victims.He prayed for Allah to grant the deceased mercy and eternal peace and to preserve the Kingdom’s security and stability under its leadership.The families expressed their gratitude and appreciation to the Saudi leadership for its condolences and the care and support extended to the families of the victims. They also thanked the deputy emir for his condolences and sympathy.The two women were killed and 24 other people were injured by falling debris following the interception and destruction of a Houthi missile targeting the Riyadh region. Widespread condemnation of Houthi attacks Gulf and Arab countries, as well as regional and international organizations, condemned the continued Houthi attacks against Saudi Arabia, calling for decisive international action to halt the attacks and hold those responsible accountable.Kuwait, Qatar, the United Arab Emirates and Bahrain described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a breach of international law and international humanitarian law.They reaffirmed their full solidarity with Saudi Arabia and support for all measures taken by the Kingdom to safeguard its sovereignty, security and stability, stressing th",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/27/2816109.webp",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Mosques and Civilization",
+        "International Islam",
+        "Hajj and Umrah"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-27T15:13:20+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667255/saudi-arabia/riyadh-deputy-emir-performs-funeral-prayers-for-victims-of-houthi-terrorist-attack"
+    },
     {
       "id": "a10dd44fb342aa10",
       "title": "Guard of the Two Sacred Mosque Publishes a Royal Order to appoint 5 High Administrative Court members of Diwan al-Mayuk",
@@ -11394,107 +11472,6 @@
       "region": "",
       "publishedAt": "2026-12-22T10:14:02+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8809497/yaqut-bagi-kuota-haji-tambahan-50-50-melawan-hukum-untung-travel-tidak-sah"
-    },
-    {
-      "id": "eec09f8569060301",
-      "title": "In the shade of Mother's Day, why do you have to spend all day with her?",
-      "description": "The day of mothers, Islam teaches them that they are not mere words, but they are a duty for the whole world.",
-      "originalTitle": "Memaknai Hari Ibu, Mengapa Berbakti kepada Ibu Harus Sepanjang Hayat?",
-      "originalDescription": "Memaknai Hari Ibu, Islam mengajarkan bahwa berbakti kepada ibu bukan sekadar ucapan, melainkan kewajiban sepanjang hayat.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/30639_1797958924.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T09:55:07+00:00",
-      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/memaknai-hari-ibu-mengapa-berbakti-kepada-ibu-harus-sepanjang-hayat-JvPM0"
-    },
-    {
-      "id": "cbd674673c9bdfcd",
-      "title": "Unacceptable Haji Acceleration Duits So Things Reduce Yaqut Vonis",
-      "description": "Yaqut was sentenced to 6 years in the case of corruption in additional hajji bills. The thing about Yaqut is he didn't get any money in the case.",
-      "originalTitle": "Tak Terima Duit Percepatan Haji Jadi Hal Meringankan Vonis Yaqut",
-      "originalDescription": "Yaqut divonis 6 tahun penjara dalam kasus korupsi pembagian kuota haji tambahan. Hal meringankan Yaqut ialah tidak ada uang yang diterimanya dalam kasus ini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/ketok-palu-eks-menag-yaqut-dijatuhi-hukuman-6-tahun-penjara-1797930546046_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T09:18:21+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8809375/tak-terima-duit-percepatan-haji-jadi-hal-meringankan-vonis-yaqut"
-    },
-    {
-      "id": "79de931e6fc4151a",
-      "title": "Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled",
-      "description": "The Islamic Information Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled Saudi Arabia proposes a three-hour deadline for hotels to relocate pilgrims or issue refunds if their booked accommodation becomes unavailable during Ramadan and Hajj. Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled Samira Yusuf .",
-      "originalTitle": "Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled",
-      "originalDescription": "The Islamic Information Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled Saudi Arabia proposes a three-hour deadline for hotels to relocate pilgrims or issue refunds if their booked accommodation becomes unavailable during Ramadan and Hajj. Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled Samira Yusuf .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "en",
-      "language": "en",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/makkah-hotel-inside-view-2026.webp",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-22T09:15:27+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/saudi-arabia-proposes-3-hour-deadline-for-hotels-to-relocate-pilgrims-or-refund-if-bookings-are-cancelled"
-    },
-    {
-      "id": "7743531441f527c3",
-      "title": "Judge: Yaqut Eliminate Haji Regular Rights For Years · Global Voices",
-      "description": "The judge sentenced the six-year sentence of prison to former Minister of Religion Yaqut Choll Qoumas in the case of an additional pilgrimage quota 2023-2024.",
-      "originalTitle": "Hakim: Yaqut Hilangkan Hak Jemaah Haji Reguler yang Nunggu Bertahun-tahun",
-      "originalDescription": "Hakim menjatuhkan vonis 6 tahun penjara kepada mantan Menteri Agama (Menag) Yaqut Cholil Qoumas dalam perkara kuota haji tambahan 2023-2024.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/mantan-menag-yaqut-kurniawandetikcom-1797930526910_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T09:08:59+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8809347/hakim-yaqut-hilangkan-hak-jemaah-haji-reguler-yang-nunggu-bertahun-tahun"
     }
   ]
 }

@@ -1,32 +1,32 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-27T14:47:48.645093+00:00",
+  "lastUpdated": "2026-12-27T16:49:31.702737+00:00",
   "total": 500,
-  "newArticles": 162,
+  "newArticles": 159,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
-      "filteredFootball": 3,
-      "translated": 25,
-      "translationPartial": 0,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 1,
+      "translated": 24,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 25,
+      "raw": 26,
       "accepted": 1,
-      "filtered": 24,
+      "filtered": 25,
       "filteredFootball": 1,
-      "translated": 25,
+      "translated": 26,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 6,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 2,
       "translated": 19,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 14,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -157,9 +157,9 @@
       "raw": 10,
       "accepted": 0,
       "filtered": 10,
-      "filteredFootball": 0,
-      "translated": 9,
-      "translationPartial": 1,
+      "filteredFootball": 1,
+      "translated": 8,
+      "translationPartial": 2,
       "translationFailed": 0,
       "error": null
     },
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 0,
       "filtered": 50,
-      "filteredFootball": 6,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,119 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 186,
+    "translatedArticles": 187,
     "partialArticles": 1,
     "failedArticles": 1,
-    "cacheEntries": 15609
+    "cacheEntries": 15669
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a51b6be52bb2fea5",
+      "title": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
+      "description": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
+      "originalTitle": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
+      "originalDescription": "Sekretaris Umum Pimpinan Pusat (PP) Muhammadiyah, Abdul Mu’ti mengungkapkan bahwa Muhammadiyah telah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/Abdul-Mu-ti.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-27T16:20:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5939093/abdul-muti-muhammadiyah-berkembang-menjadi-gerakan-internasional"
+    },
+    {
+      "id": "aa8efaf995404dd3",
+      "title": "Wakil Gubernur wilayah Riyadh salatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil",
+      "description": "Wakil Gubernur wilayah Riyadh menyalatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil di Riyadh, di Masjid Al-Rajhi, serta menyampaikan belasungkawa kepemimpinan kepada keluarga mereka.",
+      "originalTitle": "Wakil Gubernur wilayah Riyadh salatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil",
+      "originalDescription": "Wakil Gubernur wilayah Riyadh menyalatkan dua perempuan yang gugur dalam serangan milisi teroris Houthi terhadap objek sipil di Riyadh, di Masjid Al-Rajhi, serta menyampaikan belasungkawa kepemimpinan kepada keluarga mereka.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798383626122-1yNlE43r.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-27T15:14:09+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/bb42arucq"
+    },
+    {
+      "id": "8653083f91ca5687",
+      "title": "Deputi Riyadh Emir melakukan doa pemakaman untuk dua wanita tewas dalam serangan teroris Houthi",
+      "description": "RIYADH - Riyadh Deputi Emir Pangeran Mohammed bin Abdulrahman melakukan doa pemakaman pada hari Minggu karena dua wanita tewas dalam teroris milisi Houthi ini menargetkan fasilitas sipil di Riyadh. Doa pemakaman untuk Mesir nasional Rania Mohammed Gad Abdel Rabbo dan Suriah nasional Fatima Ahmed Tarou diselenggarakan di Al- Rajhi Masjid di Riyadh berikut doa Asr. Duta Besar Mesir bagi Arab Saudi Hatem Abdel Qader, Konsul Suriah Jenderal Mohammed Mahayri, kerabat dari dua korban, pejabat dan sejumlah warga bergabung dengan wakil emir dalam melakukan doa. Setelah doa-doa, Pangeran Mohammed menyampaikan belasungkawa dan simpati dari Penjaga Dua Masjid Suci Raja Salman dan Putra Mahkota dan Perdana Menteri Mohammed bin Salman kepada keluarga dari dua korban. (Dan ia memohon kepada Allah agar diberi rahmat) yakni rezeki (dan kesejahteraan) atas anak-anak itu (serta keamanan) dari musuh-musuh (serta tetap di bawah pengawasan-Nya) dalam hal tersebut. Para keluarga menyatakan rasa terima kasih dan apresiasi mereka kepada pimpinan Saudi atas belasungkawa dan dukungan yang diberikan kepada keluarga korban. Mereka juga berterima kasih kepada wakil emir atas belasungkawa dan simpatinya. Kedua wanita itu tewas dan 24 orang lainnya terluka akibat jatuhnya puing-puing akibat serangan dan penghancuran rudal Houthi yang menargetkan wilayah Riyadh. Hukuman atas serangan Houthi terhadap negara-negara Teluk dan Arab, serta organisasi regional dan internasional, mengutuk terus serangan Houthi terhadap Arab Saudi, menyerukan tindakan internasional yang menentukan untuk menghentikan serangan dan memegang tanggung jawab mereka. Kuwait, Qatar, Uni Emirat Arab dan Bahrain menggambarkan serangan itu sebagai pelanggaran berat atas kedaulatan Arab Saudi dan pelanggaran hukum internasional dan hukum kemanusiaan internasional. Mereka menegaskan kembali solidaritas penuh mereka dengan Arab Saudi dan dukungan untuk segala tindakan yang diambil oleh Kerajaan untuk menjaga kedaulatan, keamanan dan st",
+      "originalTitle": "Riyadh deputy emir performs funeral prayers for two women killed in Houthi terrorist attack",
+      "originalDescription": "RIYADH — Riyadh Deputy Emir Prince Mohammed bin Abdulrahman performed funeral prayers on Sunday for two women killed in the terrorist Houthi militia’s attack targeting civilian facilities in Riyadh.The funeral prayers for Egyptian national Rania Mohammed Gad Abdel Rabbo and Syrian national Fatima Ahmed Tarou were held at Al-Rajhi Mosque in Riyadh following the Asr prayer.Egyptian Ambassador to Saudi Arabia Hatem Abdel Qader, Syrian Consul General Mohammed Nahed Mahayri, relatives of the two victims, officials and a number of citizens joined the deputy emir in performing the prayers.Following the prayers, Prince Mohammed conveyed the condolences and sympathies of Custodian of the Two Holy Mosques King Salman and Crown Prince and Prime Minister Mohammed bin Salman to the families of the two victims.He prayed for Allah to grant the deceased mercy and eternal peace and to preserve the Kingdom’s security and stability under its leadership.The families expressed their gratitude and appreciation to the Saudi leadership for its condolences and the care and support extended to the families of the victims. They also thanked the deputy emir for his condolences and sympathy.The two women were killed and 24 other people were injured by falling debris following the interception and destruction of a Houthi missile targeting the Riyadh region. Widespread condemnation of Houthi attacks Gulf and Arab countries, as well as regional and international organizations, condemned the continued Houthi attacks against Saudi Arabia, calling for decisive international action to halt the attacks and hold those responsible accountable.Kuwait, Qatar, the United Arab Emirates and Bahrain described the attack as a flagrant violation of Saudi Arabia’s sovereignty and a breach of international law and international humanitarian law.They reaffirmed their full solidarity with Saudi Arabia and support for all measures taken by the Kingdom to safeguard its sovereignty, security and stability, stressing th",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/27/2816109.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Masjid dan Peradaban",
+        "Internasional Islam",
+        "Haji dan Umrah"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-27T15:13:20+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667255/saudi-arabia/riyadh-deputy-emir-performs-funeral-prayers-for-victims-of-houthi-terrorist-attack"
+    },
+    {
+      "id": "4b36a7496700c57c",
+      "title": "Houthis menyerang pembangkit listrik di Jeddah, Arab Saudi",
+      "description": "Houthis menyerang pembangkit listrik di Jeddah, Arab Saudi Sebuah rudal Houthi telah memukul transformator di sebuah pembangkit listrik di Arab Saudi, menurut juru bicara untuk Saudi-dipimpin pasukan koalisi, Mayor Jenderal Turki al- Maliki. Al- Maliki mengatakan rudal menghantam pembangkit listrik di Jeddah, yang merupakan salah satu kota terbesar di negara ini. Koalisi mengatakan dua rudal dicegat dan hancur sebelumnya pada hari Minggu.",
+      "originalTitle": "Houthis hit power station in Jeddah, Saudi Arabia",
+      "originalDescription": "Houthis hit power station in Jeddah, Saudi Arabia A Houthi missile has hit a transformer at a power station in Saudi Arabia, according to the spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki. Al-Maliki said the missile hit a power station in Jeddah, which is one of the country's largest cities. The coalition said two missiles were intercepted and destroyed earlier on Sunday.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-27T15:12:21+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
+    },
     {
       "id": "a10dd44fb342aa10",
       "title": "Penjaga Dua Masjid Suci Terbitkan Perintah Kerajaan untuk Menunjuk 5 Anggota Mahkamah Administratif Tertinggi di Diwan al-Mazalim",
@@ -12855,107 +12958,6 @@
       "region": "",
       "publishedAt": "2026-12-22T10:14:02+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8809497/yaqut-bagi-kuota-haji-tambahan-50-50-melawan-hukum-untung-travel-tidak-sah"
-    },
-    {
-      "id": "eec09f8569060301",
-      "title": "Memaknai Hari Ibu, Mengapa Berbakti kepada Ibu Harus Sepanjang Hayat?",
-      "description": "Memaknai Hari Ibu, Islam mengajarkan bahwa berbakti kepada ibu bukan sekadar ucapan, melainkan kewajiban sepanjang hayat.",
-      "originalTitle": "Memaknai Hari Ibu, Mengapa Berbakti kepada Ibu Harus Sepanjang Hayat?",
-      "originalDescription": "Memaknai Hari Ibu, Islam mengajarkan bahwa berbakti kepada ibu bukan sekadar ucapan, melainkan kewajiban sepanjang hayat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/30639_1797958924.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T09:55:07+00:00",
-      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/memaknai-hari-ibu-mengapa-berbakti-kepada-ibu-harus-sepanjang-hayat-JvPM0"
-    },
-    {
-      "id": "cbd674673c9bdfcd",
-      "title": "Tak Terima Duit Percepatan Haji Jadi Hal Meringankan Vonis Yaqut",
-      "description": "Yaqut divonis 6 tahun penjara dalam kasus korupsi pembagian kuota haji tambahan. Hal meringankan Yaqut ialah tidak ada uang yang diterimanya dalam kasus ini.",
-      "originalTitle": "Tak Terima Duit Percepatan Haji Jadi Hal Meringankan Vonis Yaqut",
-      "originalDescription": "Yaqut divonis 6 tahun penjara dalam kasus korupsi pembagian kuota haji tambahan. Hal meringankan Yaqut ialah tidak ada uang yang diterimanya dalam kasus ini.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/ketok-palu-eks-menag-yaqut-dijatuhi-hukuman-6-tahun-penjara-1797930546046_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T09:18:21+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8809375/tak-terima-duit-percepatan-haji-jadi-hal-meringankan-vonis-yaqut"
-    },
-    {
-      "id": "79de931e6fc4151a",
-      "title": "Arab Saudi Proposes 3- Hour Deadline untuk Hotels untuk Pelepasan Peziarah atau Pengembalian Jika Bookings Dibatalkan",
-      "description": "Informasi Islam Arab Saudi Proposes 3-Hour Deadline untuk Hotels untuk Pelepasan Pedagang atau Refunts jika Bookings Apakah Arab Saudi Dibatalkan tenggat waktu tiga jam untuk hotel-hotel untuk relokasi peziarah atau isu pengembalian uang jika akomodasi dipesan mereka menjadi tidak tersedia selama Ramadan dan dan haji. Arab Saudi Proposes 3- Jam Deadline Hotels untuk Pelepasan Peziarah atau Refunts Jika Bookings Apakah Samira Dibatalkan Yusuf.",
-      "originalTitle": "Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled",
-      "originalDescription": "The Islamic Information Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled Saudi Arabia proposes a three-hour deadline for hotels to relocate pilgrims or issue refunds if their booked accommodation becomes unavailable during Ramadan and Hajj. Saudi Arabia Proposes 3-Hour Deadline for Hotels to Relocate Pilgrims or Refund if Bookings Are Cancelled Samira Yusuf .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/makkah-hotel-inside-view-2026.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-22T09:15:27+00:00",
-      "originalUrl": "https://theislamicinformation.com/news/saudi-arabia-proposes-3-hour-deadline-for-hotels-to-relocate-pilgrims-or-refund-if-bookings-are-cancelled"
-    },
-    {
-      "id": "7743531441f527c3",
-      "title": "Hakim: Yaqut Hilangkan Hak Jemaah Haji Reguler yang Nunggu Bertahun-tahun",
-      "description": "Hakim menjatuhkan vonis 6 tahun penjara kepada mantan Menteri Agama (Menag) Yaqut Cholil Qoumas dalam perkara kuota haji tambahan 2023-2024.",
-      "originalTitle": "Hakim: Yaqut Hilangkan Hak Jemaah Haji Reguler yang Nunggu Bertahun-tahun",
-      "originalDescription": "Hakim menjatuhkan vonis 6 tahun penjara kepada mantan Menteri Agama (Menag) Yaqut Cholil Qoumas dalam perkara kuota haji tambahan 2023-2024.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/mantan-menag-yaqut-kurniawandetikcom-1797930526910_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T09:08:59+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8809347/hakim-yaqut-hilangkan-hak-jemaah-haji-reguler-yang-nunggu-bertahun-tahun"
     }
   ]
 }
