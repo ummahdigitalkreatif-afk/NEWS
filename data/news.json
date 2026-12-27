@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-27T02:59:03.534467+00:00",
+  "lastUpdated": "2026-12-27T05:00:51.000691+00:00",
   "total": 500,
-  "newArticles": 162,
+  "newArticles": 171,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -25,7 +25,7 @@
       "raw": 31,
       "accepted": 2,
       "filtered": 29,
-      "filteredFootball": 0,
+      "filteredFootball": 1,
       "translated": 31,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 2,
       "filtered": 48,
-      "filteredFootball": 7,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 10,
-      "filtered": 10,
+      "accepted": 8,
+      "filtered": 12,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 3,
-      "filtered": 17,
+      "accepted": 7,
+      "filtered": 13,
       "filteredFootball": 0,
       "translated": 20,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 5,
-      "filtered": 95,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -119,8 +119,8 @@
       "name": "NU Online",
       "status": "success",
       "raw": 50,
-      "accepted": 20,
-      "filtered": 30,
+      "accepted": 21,
+      "filtered": 29,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 6,
       "filtered": 44,
-      "filteredFootball": 12,
+      "filteredFootball": 14,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 1,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 11,
+      "accepted": 3,
+      "filtered": 47,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -213,15 +213,15 @@
     },
     {
       "name": "The Islamic Information",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 10,
       "filtered": 0,
       "filteredFootball": 0,
-      "translated": 0,
-      "translationPartial": 0,
+      "translated": 9,
+      "translationPartial": 1,
       "translationFailed": 0,
-      "error": "403 Client Error: Forbidden for url: https://theislamicinformation.com/feed/"
+      "error": null
     },
     {
       "name": "Muslim World League",
@@ -252,16 +252,191 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 177,
+    "translatedArticles": 181,
     "partialArticles": 1,
     "failedArticles": 1,
-    "cacheEntries": 15342
+    "cacheEntries": 15384
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "f7dff9ce5d7b3c7a",
+      "title": "Serangan Israel di Gaza menewaskan seorang anak, melukai beberapa lainnya.",
+      "description": "Serangan Israel di Gaza membunuh seorang anak, melukai beberapa orang lain  \nSeorang anak tewas dan beberapa orang lain terluka dalam serangan udara pada fajar di kawasan Zeitoun, Kota Gaza, menurut Al Jazeera, yang mengutip sumber di Rumah Sakit Al Ahli.  \nPembunuhan tersebut meningkatkan jumlah korban tewas Palestina akibat serangan Israel sejak Jumat pagi menjadi 11.",
+      "originalTitle": "Israeli strike on Gaza kills child, wounds several others",
+      "originalDescription": "Israeli strike on Gaza kills child, wounds several others A child was killed and several other people were injured in a dawn air strike on the Zeitoun neighbourhood of Gaza City, Al Jazeera reported, citing a source at the Al Ahli Hospital. The killing takes the death toll of Palestinians killed in Israeli strikes since Friday morning to 11.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-27T04:54:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others"
+    },
+    {
+      "id": "d83b303dfed4f4f2",
+      "title": "Sinopsis film \"Datang Akan Pergi\", kisah teror sekte di hutan",
+      "description": "Film Indonesia berjudul \"Datang Akan Pergi\" menjadi salah satu tontonan horor dan misteri yang hadir di ...",
+      "originalTitle": "Sinopsis film \"Datang Akan Pergi\", kisah teror sekte di hutan",
+      "originalDescription": "Film Indonesia berjudul \"Datang Akan Pergi\" menjadi salah satu tontonan horor dan misteri yang hadir di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/27/datang-akan-pergi.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-27T04:47:40+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5938610/sinopsis-film-datang-akan-pergi-kisah-teror-sekte-di-hutan"
+    },
+    {
+      "id": "ab47e5cba9f22b81",
+      "title": "25 kata motivasi tahun baru 2027 untuk awali lembaran baru",
+      "description": "Pergantian tahun menjadi salah satu momen yang sering dimanfaatkan banyak orang untuk melakukan refleksi diri sekaligus ...",
+      "originalTitle": "25 kata motivasi tahun baru 2027 untuk awali lembaran baru",
+      "originalDescription": "Pergantian tahun menjadi salah satu momen yang sering dimanfaatkan banyak orang untuk melakukan refleksi diri sekaligus ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/14/dekorasi-natal-di-silang-monas-2930459.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-27T04:33:55+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5938592/25-kata-motivasi-tahun-baru-2027-untuk-awali-lembaran-baru"
+    },
+    {
+      "id": "ecb3b8c4004d00e1",
+      "title": "Hezbollah mengonfirmasi bahwa kepala staf Bilal Abou Issa tewas dalam serangan Israel.",
+      "description": "Hezbollah mengonfirmasi bahwa kepala stafnya, Bilal Abou Issa, tewas dalam serangan Israel di wilayah Mount Lebanon. \"Hezbollah mengumumkan kepada rakyat gerakan perlawanan dan rakyat Lebanon kita martir komandan Jihadi senior Mohammad Ali Sharaf, yang dikenal sebagai 'Hajj Abu Issa',\" kata kelompok tersebut, menambahkan kematiannya terjadi setelah serangan Israel yang licik di daerah Doha al-Hoss di Mount Lebanon. Axios, sebuah outlet AS, mengatakan bahwa Amerika Serikat diberitahu sebelum serangan. Abou Issa adalah ketiga kepala staf Hezbollah dalam sekitar tiga tahun. Dia menggantikan Haytham Ali Tabatabai, yang dibunuh oleh Israel pada November lalu. Tabatabai menjabat selama sekitar satu tahun setelah pendahulunya, Ali Karaki, juga dibunuh.",
+      "originalTitle": "Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike",
+      "originalDescription": "Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike Hezbollah has confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon area. \"Hezbollah announces to the people of the resistance and our Lebanese people the martyrdom of senior Jihadi commander Mohammad Ali Sharaf, known as 'Hajj Abu Issa',\" the group said, adding his death had occurred \"following a treacherous Israeli attack on the Doha al-Hoss area of Mount Lebanon\". Axios, a US outlet, said the US was notified ahead of the strike. Abou Issa is Hezbollah’s third chief of staff in about three years. He replaced Haytham Ali Tabatabai, whom Israel assassinated last November. Tabatabai had the job for about a year after his predecessor, Ali Karaki, was also killed.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-27T04:31:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike"
+    },
+    {
+      "id": "793ad51d515d11c1",
+      "title": "Polisi Israel menangkap tiga orang atas ancaman terhadap Eisenkot, Golan, anggota Knesset",
+      "description": "Polisi Israel menahan tiga orang atas ancaman terhadap Eisenkot, Golan, anggota Knesset  \nPolisi Israel mengumumkan penahanan dua orang atas ancaman terhadap nyawa Menteri Keamanan Publik Yair Golan dan anggota Knesset koalisi Yonatan Shalev, lapor The Times of Israel.  \nAgensi mata-mata Israel, Shin Bet, juga menahan pada hari Jumat seorang pemukim Tepi Barat berusia 20 tahun atas rencana menargetkan Perdana Menteri Gadi Eisenkot, laporannya.  \nDia telah dilarang mengakses pengacara dan akan tetap berada di penahanan Shin Bet hingga 3 Januari, menurut kelompok bantuan hukum kanan Honenu.  \nPenahanan ini terjadi hanya beberapa hari setelah pria lain didakwa atas ancaman pembunuhan Eisenkot.  \nPada malam Sabtu, polisi Israel mengatakan seorang pria berusia 29 tahun ditangkap pada malam Jumat di Bat Yam karena membuat ancaman terhadap pejabat terpilih.  \nMedia Ibrani mengatakan ancaman tersebut ditujukan kepada Golan, lapor The Times of Israel.",
+      "originalTitle": "Israeli police arrests three for threats against Eisenkot, Golan, Knesset member",
+      "originalDescription": "Israeli police arrests three for threats against Eisenkot, Golan, Knesset member Israeli police have announced the arrests of two people for threatening the lives of Public Security Minister Yair Golan and coalition Knesset member Yonatan Shalev, The Times of Israel reported. Israeli spy agency Shin Bet also arrested on Friday a 20-year-old West Bank settler for planning to target Prime Minister Gadi Eisenkot, the report said. He has been denied access to an attorney and will remain in Shin Bet detention until 3 January, according to the right-wing Honenu legal aid group. The arrests come just days after a different man was indicted for threatening to murder Eisenkot. On Saturday evening, Israeli police said a 29-year-old man was arrested on late Friday night in Bat Yam for making threats against an elected official. Hebrew media said the threats were made against Golan, The Times of Israel reported.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-27T04:06:40+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset"
+    },
+    {
+      "id": "3bf85dcd0f1232e8",
+      "title": "Militer Israel mengklaim 'militan' tewas dalam serangan di Suriah Selatan",
+      "description": "Militer Israel mengklaim 'militan' tewas dalam serangan di Suriah Selatan militer Israel mengklaim pada hari Minggu angkatan udara telah menyerang dan membunuh seorang pria bersenjata yang telah menembak salah satu pos keamanan di Suriah selatan. \"Setelah laporan awal dari tembakan terdengar dekat pos IDF di Suriah Selatan, sebuah pesawat Angkatan Udara Israel mengeliminasi teroris untuk menghapus ancaman,\" kata militer dalam sebuah pernyataan, menambahkan bahwa tentara terus untuk mencari daerah untuk ancaman lebih lanjut. Israel, di bawah mantan perdana Benjamin Netanyahu, mengirim pasukan ke zona penyangga UN- patroli di Suriah dua tahun yang lalu, merebut tanah di dalam salah satu musuh bersejarah segera setelah menggulingkan penguasa lama Bashar al- Assad. Zona penyangga didirikan antara Suriah dan Golan Heights, yang Israel sita pada tahun 1967 dan kemudian annexed dalam gerakan yang tidak dikenali oleh sebagian besar dunia yang menganggap itu secara ilegal diduduki. Israel mengatakan Selasa lalu itu akan mengubah aturan keterlibatan di Suriah setelah pasukannya membunuh empat pasukan Nepal ditempatkan di sana dengan pasukan perdamaian PBB dalam apa yang digambarkan sebagai serangan disengaja. Pembunuhan pasukan penjaga perdamaian datang hari ke masa jabatan Perdana Menteri baru Gadi Eisenkot, yang telah berusaha untuk meningkatkan hubungan dengan seluruh dunia. Pelaporan oleh AFP",
+      "originalTitle": "Israeli military claims 'militant' killed in strike in southern Syria",
+      "originalDescription": "Israeli military claims 'militant' killed in strike in southern Syria Israel's military claimed on Sunday its air force had struck and killed a gunman who had fired at one of its security posts in southern Syria. \"Following the initial report of gunfire heard near an IDF post in southern Syria, an Israeli Air Force aircraft eliminated the terrorist in order to remove the threat,\" the military said in a statement, adding that soldiers continued to search the area for any further threats. Israel, under former premier Benjamin Netanyahu, sent troops into a UN-patrolled buffer zone in Syria two years ago, seizing land inside one of its historic adversaries immediately after the overthrow of longtime ruler Bashar al-Assad. The buffer zone was set up between Syria and the Golan Heights, which Israel seized in 1967 and later annexed in a move not recognised by most of the world which considers it illegally occupied. Israel said last Tuesday it would change its rules of engagement in Syria after its forces killed four Nepalese troops stationed there with a UN peacekeeping force in what it described as an accidental strike. The killing of the peacekeepers came days into the tenure of new Prime Minister Gadi Eisenkot, who has sought to improve relations with the rest of the world. Reporting by AFP",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-27T03:00:19+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria"
+    },
+    {
+      "id": "ae83823e57084423",
+      "title": "Gus Kautsar Dorong Pesantren Tingkatkan Kepedulian terhadap Bahaya Pinjol",
+      "description": "Gus Kautsar kritik minimnya kepedulian sosial pesantren pada masyarakat yang terjerat pinjol Ia mendorong pesantren hadirkan solusi nyata bagi umat.",
+      "originalTitle": "Gus Kautsar Dorong Pesantren Tingkatkan Kepedulian terhadap Bahaya Pinjol",
+      "originalDescription": "Gus Kautsar kritik minimnya kepedulian sosial pesantren pada masyarakat yang terjerat pinjol Ia mendorong pesantren hadirkan solusi nyata bagi umat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-kautsar-news-27122026_1798342499.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-27T02:00:53+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/gus-kautsar-dorong-pesantren-tingkatkan-kepedulian-terhadap-bahaya-pinjol-3H43S"
+    },
     {
       "id": "75bb932ea4a1b326",
       "title": "Sambut Raja Adat Batumerah, Umar Kei serukan jaga kerukunan",
@@ -12783,183 +12958,6 @@
       "region": "",
       "publishedAt": "2026-12-22T03:21:52+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5932151/mendagri-apresiasi-gerak-kemenag-dalam-pemulihan-pasca-banjir-sumatera"
-    },
-    {
-      "id": "0b444e2e56d7291a",
-      "title": "Belasan KBIHU yang Izinnya Dicabut Kemenhaj Berasal dari Jakarta, Ini Klarifikasi Jubir KBIHU",
-      "description": "JAKARTA – Kementerian Haji dan Umrah (Kemenhaj) mencabut izin penyelenggaraan belasan Kelompok Bimbingan Ibadah Haji dan Umrah (KBIHU) dan melayangkan teguran tertulis kepada empat lainnya. Sekretaris Direktorat Jenderal Bina Penyelenggaraan...",
-      "originalTitle": "Belasan KBIHU yang Izinnya Dicabut Kemenhaj Berasal dari Jakarta, Ini Klarifikasi Jubir KBIHU",
-      "originalDescription": "JAKARTA – Kementerian Haji dan Umrah (Kemenhaj) mencabut izin penyelenggaraan belasan Kelompok Bimbingan Ibadah Haji dan Umrah (KBIHU) dan melayangkan teguran tertulis kepada empat lainnya. Sekretaris Direktorat Jenderal Bina Penyelenggaraan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://static.republika.co.id/uploads/images/detailnews/latihan-manasik-haji-ilustrasi-_140314172926-881.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T03:14:41+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqffoh483/belasan-kbihu-yang-izinnya-dicabut-kemenhaj-berasal-dari-jakarta-ini-klarifikasi-jubir-kbihu"
-    },
-    {
-      "id": "4e1e97ea4f555bbe",
-      "title": "Kemenag Siapkan Akses PPG bagi Guru Pesantren dan Dosen Ma’had Aly",
-      "description": "Kemenag siapkan akses PPG bagi guru pesantren dan dosen Ma’had Aly. Pemerintah juga mendorong kesetaraan ijazah serta pemberdayaan ekonomi pesantren.",
-      "originalTitle": "Kemenag Siapkan Akses PPG bagi Guru Pesantren dan Dosen Ma’had Aly",
-      "originalDescription": "Kemenag siapkan akses PPG bagi guru pesantren dan dosen Ma’had Aly. Pemerintah juga mendorong kesetaraan ijazah serta pemberdayaan ekonomi pesantren.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ditjen-pendis-basnang-news-22122026_1797909994.webp",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T03:00:39+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/kemenag-siapkan-akses-ppg-bagi-guru-pesantren-dan-dosen-ma-had-aly-MAd4I"
-    },
-    {
-      "id": "25b69a0391853a2c",
-      "title": "Peserta korporasi DPLK Syariah Muamalat capai 1.009 per November 2026",
-      "description": "Dana Pensiun Lembaga Keuangan (DPLK) Syariah Muamalat mencatat peningkatan peserta korporasi dengan jumlah perusahaan ...",
-      "originalTitle": "Peserta korporasi DPLK Syariah Muamalat capai 1.009 per November 2026",
-      "originalDescription": "Dana Pensiun Lembaga Keuangan (DPLK) Syariah Muamalat mencatat peningkatan peserta korporasi dengan jumlah perusahaan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/22/DPLK-2.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T02:58:00+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5932121/peserta-korporasi-dplk-syariah-muamalat-capai-1009-per-november-2026"
-    },
-    {
-      "id": "70e22ff5e9667f4c",
-      "title": "Hadapi Era AI, Kiai Imjaz Dorong NU Perkuat SDM dan Teknologi",
-      "description": "Kiai Imjaz dorong NU percepat transformasi organisasi melalui penguatan SDM dan teknologi. Fokus pada adaptasi dan nilai-nilai keislaman untuk masa depan.",
-      "originalTitle": "Hadapi Era AI, Kiai Imjaz Dorong NU Perkuat SDM dan Teknologi",
-      "originalDescription": "Kiai Imjaz dorong NU percepat transformasi organisasi melalui penguatan SDM dan teknologi. Fokus pada adaptasi dan nilai-nilai keislaman untuk masa depan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/hadapi-era-ai-kiai-imjaz-dorong-nu-perkuat-sdm-dan-teknologi-1797907545801.png?w=360&q=90",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T02:46:34+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8808552/hadapi-era-ai-kiai-imjaz-dorong-nu-perkuat-sdm-dan-teknologi"
-    },
-    {
-      "id": "8b79c033dfe4a556",
-      "title": "ZATCA mengimbau pelaku usaha menyampaikan SPT pajak pertambahan nilai (PPN) untuk bulan lalu",
-      "description": "Otoritas Zakat, Pajak, dan Bea Cukai (ZATCA) mengimbau pelaku usaha wajib PPN dengan penyerahan barang dan jasa tahunan melebihi 40 juta riyal Saudi agar menyampaikan SPT.",
-      "originalTitle": "ZATCA mengimbau pelaku usaha menyampaikan SPT pajak pertambahan nilai (PPN) untuk bulan lalu",
-      "originalDescription": "Otoritas Zakat, Pajak, dan Bea Cukai (ZATCA) mengimbau pelaku usaha wajib PPN dengan penyerahan barang dan jasa tahunan melebihi 40 juta riyal Saudi agar menyampaikan SPT.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1797895148424-pTwXT3b7.jpg",
-      "category": "Ekonomi Syariah",
-      "tags": [
-        "Ekonomi Syariah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-22T02:35:06+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/ekonomi/ok8kqow3v"
-    },
-    {
-      "id": "aadfeea00001693b",
-      "title": "Keamanan pangan tak cukup sidak",
-      "description": "Meja makan menjadi salah satu ruang yang paling dinantikan saat Natal dan pergantian tahun. Hidangan disiapkan, parsel ...",
-      "originalTitle": "Keamanan pangan tak cukup sidak",
-      "originalDescription": "Meja makan menjadi salah satu ruang yang paling dinantikan saat Natal dan pergantian tahun. Hidangan disiapkan, parsel ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/22/parsel.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T02:25:16+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5932088/keamanan-pangan-tak-cukup-sidak"
-    },
-    {
-      "id": "63b2b41017a822e6",
-      "title": "Mendagri Puji Kemenag Pulihkan Rumah Ibadah-Madrasah Pascabencana Sumatera",
-      "description": "Mendagri Tito Karnavian apresiasi Kemenag dalam pemulihan rumah ibadah dan madrasah pascabencana di Sumatera. 98% rumah ibadah telah beroperasi kembali.",
-      "originalTitle": "Mendagri Puji Kemenag Pulihkan Rumah Ibadah-Madrasah Pascabencana Sumatera",
-      "originalDescription": "Mendagri Tito Karnavian apresiasi Kemenag dalam pemulihan rumah ibadah dan madrasah pascabencana di Sumatera. 98% rumah ibadah telah beroperasi kembali.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/mendagri-puji-kemenag-pulihkan-rumah-ibadah-madrasah-pascabencana-sumatera-1797905927978_169.jpeg?w=360&q=90",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Pendidikan Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T02:20:03+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8808524/mendagri-puji-kemenag-pulihkan-rumah-ibadah-madrasah-pascabencana-sumatera"
     }
   ]
 }
