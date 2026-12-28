@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-28T05:19:52.491401+00:00",
+  "lastUpdated": "2026-12-28T07:39:25.834794+00:00",
   "total": 500,
-  "newArticles": 164,
+  "newArticles": 158,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 24,
+      "raw": 22,
       "accepted": 0,
-      "filtered": 24,
+      "filtered": 22,
       "filteredFootball": 1,
-      "translated": 24,
+      "translated": 22,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 2,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
-      "accepted": 18,
+      "raw": 49,
+      "accepted": 19,
       "filtered": 30,
       "filteredFootball": 0,
       "translated": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 11,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,9 +155,9 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
-      "filteredFootball": 0,
+      "accepted": 1,
+      "filtered": 9,
+      "filteredFootball": 1,
       "translated": 9,
       "translationPartial": 1,
       "translationFailed": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 7,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 183,
+    "translatedArticles": 181,
     "partialArticles": 1,
     "failedArticles": 1,
-    "cacheEntries": 15857
+    "cacheEntries": 15920
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "b89f988bde30bf11",
+      "title": "Hukum Joki Mencium Hajar Aswad, Apakah Diperbolehkan?",
+      "description": "Jasa cium hajar Aswad di Masjidil Haram, apakah boleh?",
+      "originalTitle": "Hukum Joki Mencium Hajar Aswad, Apakah Diperbolehkan?",
+      "originalDescription": "Jasa cium hajar Aswad di Masjidil Haram, apakah boleh?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1620173093_1798431227.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/hukum-joki-mencium-hajar-aswad-apakah-diperbolehkan-wiSTO"
+    },
+    {
+      "id": "6e53da6c84df6236",
+      "title": "Kaleidoskop 2026: NU Online Super App Himpun Zakat Mal Rp1,7 Miliar",
+      "description": "NU Online Super App menjadi kanal zakat mal dan kurban sepanjang 2026. Penyalurannya terus menjangkau banyak penerima manfaat di berbagai daerah.",
+      "originalTitle": "Kaleidoskop 2026: NU Online Super App Himpun Zakat Mal Rp1,7 Miliar",
+      "originalDescription": "NU Online Super App menjadi kanal zakat mal dan kurban sepanjang 2026. Penyalurannya terus menjangkau banyak penerima manfaat di berbagai daerah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/nu-online-super-app-nuo-toni_1798441505.webp",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T06:00:14+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/kaleidoskop-2026-nu-online-super-app-himpun-zakat-mal-rp1-7-miliar-XYtUL"
+    },
     {
       "id": "1dbbfd2b4956aba1",
       "title": "Hilman Latief: Gagasan Organisasi Harus Diukur dengan Hasil Nyata",
@@ -363,6 +413,31 @@
       "region": "",
       "publishedAt": "2026-12-28T04:27:07+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tchm9tl2t"
+    },
+    {
+      "id": "d7de24eba67ace23",
+      "title": "Pemerintah Fasilitasi Dua Pilihan Dam, Jamaah Diminta Segera Lunasi Sebelum Tenggat",
+      "description": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia mencatat progres pembayaran dam jamaah haji reguler tahun 1448 H/2027 M telah mencapai 61,9 persen hingga Senin (28/12/2026) pukul 07.38 WIB....",
+      "originalTitle": "Pemerintah Fasilitasi Dua Pilihan Dam, Jamaah Diminta Segera Lunasi Sebelum Tenggat",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia mencatat progres pembayaran dam jamaah haji reguler tahun 1448 H/2027 M telah mencapai 61,9 persen hingga Senin (28/12/2026) pukul 07.38 WIB....",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261228112051-207.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:21:39+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqqms3423/pemerintah-fasilitasi-dua-pilihan-dam-jamaah-diminta-segera-lunasi-sebelum-tenggat"
     },
     {
       "id": "a910b1ba5ec086af",
@@ -12882,82 +12957,6 @@
       "region": "",
       "publishedAt": "2026-12-22T20:12:30+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians"
-    },
-    {
-      "id": "1964f438f0c97a8a",
-      "title": "Arab Saudi untuk membeli rudal balistik sistem peringatan awal di tengah serangan Houthi",
-      "description": "Arab Saudi untuk membeli rudal balistik sistem peringatan awal di tengah serangan Houthi Dikirimkan oleh Sean Mathews pada Tue, 12 / 22 / 2026 - 18: 28 Pembelian $12bn datang saat Riyadh terlihat untuk mengusir serangan Houthi yang telah memilih dari pencakar langit dan target militer Menara Taawoyah di Riyadh menunjukkan kerusakan pada 3 Desember 2026, setelah pihak berwenang Saudi melaporkan mencegat rudal Houthi (AFP) dari Departemen Luar Negeri AS telah memberitahu Kongres bahwa rencana untuk menjual Arab Saudi peringatan rudal balistik dan komunikasi satelit, sebagai kerajaan berjuang untuk mencegah rudal dan serangan drone dari Houthis Yaman. Harga penjualan diperkirakan sebesar $12bn dan termasuk satelit peringatan rudal balistik, stasiun kontrol darat dan unit enkripsi ruang angkasa bersama dengan suku cadang. AS juga akan menyediakan pelatihan dan layanan dukungan pelatihan ke kerajaan untuk pembelian. \"Penjualan yang diusulkan ini akan berkontribusi pada tujuan kebijakan luar negeri dan tujuan keamanan nasional Amerika Serikat dengan meningkatkan keamanan Mayor Non- NATO Ally,\" kata Departemen Luar Negeri dalam pernyataan pada hari Senin. Arab Saudi telah menjadi salah satu pemboros pertahanan tertinggi di dunia, mengalokasikan 6,5 persen dari PDB untuk pengeluaran militer pada tahun 2025, menurut Institut Penelitian Perdamaian Internasional Stockholm. Mata Timur Tengah adalah yang pertama untuk mengungkapkan bahwa Arab Saudi telah pada senjata membeli kesenangan karena bersumpah untuk mendorong kembali Houthis sebelum negosiasi dengan kelompok. Kerajaan telah meminta Turki dan negara-negara bagian barat untuk persenjataan. Pemberitahuan kongres datang setelah Menteri Pertahanan Saudi Khalid bin Salman bertemu Presiden AS Donald Trump di sela-sela pertemuan G20 di Miami. Kerajaan telah mencoba, tanpa manfaat, untuk meyakinkan AS untuk campur tangan terhadap Houthis bahkan karena menyerukan solusi politik untuk perang di Iran. Sementara itu, pemerintahan Tr",
-      "originalTitle": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
-      "originalDescription": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks Submitted by Sean Mathews on Tue, 12/22/2026 - 18:28 The $12bn purchase comes as Riyadh looks to repel Houthi attacks that have picked off skyscrapers and military targets The Taawanyah Tower in Riyadh shows damage on 3 December 2026, after Saudi authorities reported intercepting a Houthi missile (AFP) Off The US State Department has notified Congress that it plans to sell Saudi Arabia a ballistic missile warning and satellite communications system, as the kingdom struggles to repel missile and drone strikes from Yemen's Houthis. The sale price is estimated at $12bn and includes ballistic missile warning satellites, ground control stations and ground-to-space encryption units along with spare parts. The US will also provide training and training support services to the kingdom for the purchase. \"This proposed sale will contribute to the foreign policy goals and national security objectives of the United States by improving the security of a Major Non-NATO Ally,\" the State Department said in a statement on Monday. Saudi Arabia is already one of the highest defence spenders in the world, allocating an estimated 6.5 percent of its GDP to military spending in 2025, according to the Stockholm International Peace Research Institute. Middle East Eye was the first to reveal that Saudi Arabia has been on a weapons-buying spree as it vows to push back the Houthis before any negotiations with the group. The kingdom has asked Turkey and western states for armaments. The congressional notification comes after Saudi Defence Minister Khalid bin Salman met US President Donald Trump on the sidelines of the G20 summit in Miami. The kingdom has tried, to no avail, to convince the US to intervene against the Houthis even as it calls for a political solution to the war on Iran. Meanwhile, the Trump administration is pressing Saudi Arabia to join the Abraham Accords, a move the kingdom says is a non-start",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Saudi-Arabia-Riyadh-AFP-2026.jpg.jpg?itok=HUdLjxe2",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-22T19:39:00+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/saudi-arabia-purchase-satellite-ballistic-missile-early-warning-system-amid-houthi-attacks"
-    },
-    {
-      "id": "eac7abe9f16becb6",
-      "title": "2026 Tahun Dalam Review: Bagaimana penutupan Selat Hormuz mengganggu ekonomi global",
-      "description": "Pada hari Jumat, Februari 27, 2026, 65 kapal - termasuk 37 tangki minyak - melewati Selat Hormuz. Itu, menurut pemantauan satelit dan data pelacakan kapal yang dikompilasi oleh proyek International Monetary Fund PortWatch, adalah hari biasa untuk salah satu koridor perdagangan paling penting di dunia. Keesokan harinya, bagaimanapun, AS dan Israel meluncurkan serangan bersama mereka terhadap Iran. Dalam waktu tiga hari, aliran pengiriman telah melambat ke tetesan dan, meskipun berkelanjutan upaya untuk memulihkan",
-      "originalTitle": "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy",
-      "originalDescription": "On Friday, Feb. 27, 2026, 65 ships — including 37 oil tankers— passed through the Strait of Hormuz. That, according to satellite monitoring and vessel tracking data compiled by the International Monetary Fund’s PortWatch project, was a typical day for one of the world’s most important trade corridors. The following day, however, the US and Israel launched their joint offensive against Iran. Within three days, the flow of shipping had slowed to a trickle and, despite sustained efforts to restore",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797945566094-5fea4d909cc34d82.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-22T18:26:34+00:00",
-      "originalUrl": "https://www.arabnews.com/middle-east/2026-year-in-review-how-closure-of-the-strait-of-hormuz-disrupted-the-global-economy-3017383"
-    },
-    {
-      "id": "12f14da0990c8d49",
-      "title": "Eks Stafsus Yaqut dan 2 Swasta Divonis 2 hingga 6 Tahun di Kasus Kuota Haji",
-      "description": "Majelis Hakim vonis mantan staf khusus Menag Yaqut Cholil dan dua pihak swasta dalam kasus korupsi kuota haji. Hukuman berkisar 2-6 tahun penjara.",
-      "originalTitle": "Eks Stafsus Yaqut dan 2 Swasta Divonis 2 hingga 6 Tahun di Kasus Kuota Haji",
-      "originalDescription": "Majelis Hakim vonis mantan staf khusus Menag Yaqut Cholil dan dua pihak swasta dalam kasus korupsi kuota haji. Hukuman berkisar 2-6 tahun penjara.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/majelis-hakim-pengadilan-tipikor-jakarta-menjatuhkan-vonis-kepada-mantan-staf-khusus-mantan-menag-yaqut-cholil-qoumas-dan-dua--1797963829750_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T18:24:26+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8810056/eks-stafsus-yaqut-dan-2-swasta-divonis-2-hingga-6-tahun-di-kasus-kuota-haji"
     }
   ]
 }

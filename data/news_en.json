@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-28T05:19:52.491401+00:00",
-  "total": 441,
-  "newArticles": 164,
+  "lastUpdated": "2026-12-28T07:39:25.834794+00:00",
+  "total": 443,
+  "newArticles": 158,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 24,
+      "raw": 22,
       "accepted": 0,
-      "filtered": 24,
+      "filtered": 22,
       "filteredFootball": 1,
-      "translated": 24,
+      "translated": 22,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 2,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
-      "filteredFootball": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 48,
-      "accepted": 18,
+      "raw": 49,
+      "accepted": 19,
       "filtered": 30,
       "filteredFootball": 0,
       "translated": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 11,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,9 +155,9 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
-      "filteredFootball": 0,
+      "accepted": 1,
+      "filtered": 9,
+      "filteredFootball": 1,
       "translated": 9,
       "translationPartial": 1,
       "translationFailed": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 7,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,66 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 307,
+    "translatedArticles": 309,
     "partialArticles": 9,
     "failedArticles": 0,
-    "cacheEntries": 15879
+    "cacheEntries": 15925
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "b89f988bde30bf11",
+      "title": "The Law of Joki Kiss Beat Aswad, Is it allowed?",
+      "description": "Kiss-ass Ashwad at the Sacred Mosque, is that okay?",
+      "originalTitle": "Hukum Joki Mencium Hajar Aswad, Apakah Diperbolehkan?",
+      "originalDescription": "Jasa cium hajar Aswad di Masjidil Haram, apakah boleh?",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/1620173093_1798431227.webp",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/hukum-joki-mencium-hajar-aswad-apakah-diperbolehkan-wiSTO"
+    },
+    {
+      "id": "6e53da6c84df6236",
+      "title": "Kaleidoscope 2026: NU Online Super App Himp",
+      "description": "The NU Online Super App became a charity canal mall and a sacrifice of 2026. It continues to reach many beneficiaries in different areas.",
+      "originalTitle": "Kaleidoskop 2026: NU Online Super App Himpun Zakat Mal Rp1,7 Miliar",
+      "originalDescription": "NU Online Super App menjadi kanal zakat mal dan kurban sepanjang 2026. Penyalurannya terus menjangkau banyak penerima manfaat di berbagai daerah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/nu-online-super-app-nuo-toni_1798441505.webp",
+      "category": "Islamic Economics",
+      "tags": [
+        "Islamic Economics"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T06:00:14+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/kaleidoskop-2026-nu-online-super-app-himpun-zakat-mal-rp1-7-miliar-XYtUL"
+    },
     {
       "id": "1dbbfd2b4956aba1",
       "title": "Hilman Latief: Organizational Ideas Must be Measured by Real Results · Global Voices",
@@ -363,6 +413,31 @@
       "region": "",
       "publishedAt": "2026-12-28T04:27:07+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tchm9tl2t"
+    },
+    {
+      "id": "d7de24eba67ace23",
+      "title": "The government facilitates Two Dam Options, Jamaah asked to pay off immediately before the deadline",
+      "description": "JAKARTA -- Ministry of Haji and Urah the Republic of Indonesia record payments and regular pilgrimage in 1448 H / 2027 M has reached 61.9 percent by Monday (28 / 12 / 2026) at 07.38 pm....",
+      "originalTitle": "Pemerintah Fasilitasi Dua Pilihan Dam, Jamaah Diminta Segera Lunasi Sebelum Tenggat",
+      "originalDescription": "JAKARTA -- Kementerian Haji dan Umrah Republik Indonesia mencatat progres pembayaran dam jamaah haji reguler tahun 1448 H/2027 M telah mencapai 61,9 persen hingga Senin (28/12/2026) pukul 07.38 WIB....",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261228112051-207.png",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-28T04:21:39+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqqms3423/pemerintah-fasilitasi-dua-pilihan-dam-jamaah-diminta-segera-lunasi-sebelum-tenggat"
     },
     {
       "id": "a910b1ba5ec086af",
@@ -11450,31 +11525,6 @@
       "region": "",
       "publishedAt": "2026-12-22T20:12:30+00:00",
       "originalUrl": "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians"
-    },
-    {
-      "id": "12f14da0990c8d49",
-      "title": "Eks Stafsus Yaqut and 2nd Private were convicted 2 to 6 years in the Haji Quota Case",
-      "description": "The Judge's Council sentences former special staff menag Yaqut Choll and two private parties in the corruption of the pilgrim quota. The punishment is 2- 6 years in prison.",
-      "originalTitle": "Eks Stafsus Yaqut dan 2 Swasta Divonis 2 hingga 6 Tahun di Kasus Kuota Haji",
-      "originalDescription": "Majelis Hakim vonis mantan staf khusus Menag Yaqut Cholil dan dua pihak swasta dalam kasus korupsi kuota haji. Hukuman berkisar 2-6 tahun penjara.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/majelis-hakim-pengadilan-tipikor-jakarta-menjatuhkan-vonis-kepada-mantan-staf-khusus-mantan-menag-yaqut-cholil-qoumas-dan-dua--1797963829750_169.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-22T18:24:26+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8810056/eks-stafsus-yaqut-dan-2-swasta-divonis-2-hingga-6-tahun-di-kasus-kuota-haji"
     }
   ]
 }
