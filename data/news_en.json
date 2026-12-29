@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-29T18:03:26.426580+00:00",
-  "total": 448,
-  "newArticles": 148,
+  "lastUpdated": "2026-12-29T23:39:59.949061+00:00",
+  "total": 443,
+  "newArticles": 111,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,9 +11,9 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 0,
-      "filtered": 25,
-      "filteredFootball": 2,
+      "accepted": 2,
+      "filtered": 23,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 27,
+      "raw": 28,
       "accepted": 1,
-      "filtered": 26,
+      "filtered": 27,
       "filteredFootball": 1,
-      "translated": 26,
+      "translated": 27,
       "translationPartial": 1,
       "translationFailed": 0,
       "error": null
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 6,
+      "accepted": 0,
+      "filtered": 50,
+      "filteredFootball": 13,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
-      "filteredFootball": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 6,
+      "filtered": 94,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 6,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 3,
       "filtered": 47,
-      "filteredFootball": 9,
+      "filteredFootball": 12,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -177,15 +177,15 @@
     },
     {
       "name": "Islamiqate",
-      "status": "success",
-      "raw": 50,
-      "accepted": 44,
-      "filtered": 6,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 50,
+      "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "404 Client Error: Not Found for url: https://islamiqate.com/feed/qa.rss"
     },
     {
       "name": "Salaf.Com",
@@ -252,16 +252,168 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "id/ms/ar/ms-arab",
     "targetLanguage": "en",
-    "translatedArticles": 288,
-    "partialArticles": 12,
+    "translatedArticles": 283,
+    "partialArticles": 11,
     "failedArticles": 0,
-    "cacheEntries": 16681
+    "cacheEntries": 16778
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "7a2721f7b18e0586",
+      "title": "MUI Properties seal business same wake up 142 refinery in Ninth State",
+      "description": "KUALA LupurR: The MUI Properties Bhd (MUIP), West Synergy Sdn Bhd (WSSB) signed a similar business agreement with Century Marque Sdn BMSB (CMSB) to wake up 142 llang in two fasa in six towns of free ground in Bandar Springhill, Country Nine.",
+      "originalTitle": "MUI Properties meterai usaha sama bangunkan 142 kilang di Negeri Sembilan",
+      "originalDescription": "KUALA LUMPUR: Anak syarikat MUI Properties Bhd (MUIP), West Synergy Sdn Bhd (WSSB) memeterai perjanjian usaha sama dengan Century Marque Sdn Bhd (CMSB) untuk membangunkan 142 kilang dalam dua fasa di enam lot tanah pegangan bebas di Bandar Springhill, Negeri Sembilan.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/bizh-muiprop_BHfield_image_listing_featured_v2.var_1798554291.jpg",
+      "category": "National Islam",
+      "tags": [
+        "National Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-29T22:24:51+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1781239/mui-properties-meterai-usaha-sama-bangunkan-142-kilang-di-negeri"
+    },
+    {
+      "id": "49fab91de92d7d59",
+      "title": "AIA extends the benefits of Taaful affecting 'Thanks Together'",
+      "description": "Kuala Lumpur: The eventful Taaful concept of principles of helping each other and responsibility has now progressed past the protection of the wilds if a customer's engagement is to open up a room to contribute to the well-being of society.",
+      "originalTitle": "AIA perluas manfaat Takaful menerusi 'Berkat Sama-Sama'",
+      "originalDescription": "Kuala Lumpur: Konsep Takaful yang berteraskan prinsip saling membantu dan tanggungjawab bersama kini berkembang melangkaui perlindungan kewangan apabila penyertaan pelanggan turut membuka ruang untuk menyumbang kepada kesejahteraan masyarakat.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/listing/Thumbnail%20HM%202.jpeg",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-29T19:12:54+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/nasional/2026/12/1781027/aia-perluas-manfaat-takaful-menerusi-berkat-sama-sama"
+    },
+    {
+      "id": "ae501c3cca0c1f09",
+      "title": "MUI Specify Sesame LDII, Menko PM: No Discrimination and Humiliation · Global Voices",
+      "description": "Menko PM Muhaimin Iswam asked no argument against LDII which was declared perverted by MUI.",
+      "originalTitle": "MUI Nyatakan LDII Sesat, Menko PM: Tak Boleh Ada Diskriminasi dan Saling Hujat",
+      "originalDescription": "Menko PM Muhaimin Iskandar minta tidak ada persekusi terhadap LDII yang dinyatakan sesat oleh MUI. Dia menekankan pentingnya saling menghormati.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/05/18/temu-nasional-pesantren-soroti-pencegahan-kekerasan-seksual-1779118549193_169.jpeg?w=360&q=90",
+      "category": "National Islam",
+      "tags": [
+        "National Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T19:07:53+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8819245/mui-nyatakan-ldii-sesat-menko-pm-tak-boleh-ada-diskriminasi-dan-saling-hujat"
+    },
+    {
+      "id": "b8ffc3ac73bebd3c",
+      "title": "The spirit of the ustaz wants to be held at the throat of a child's belly.",
+      "description": "\"The spirit has told me that if he wants to expand as much religious science as possible to anyone, and if he dies, bury him near the soul of his dead son 11 years ago,\" said Zuraida Itam, 59.",
+      "originalTitle": "Arwah ustaz mahu disemadikan berhampiran pusara anak",
+      "originalDescription": "SUNGAI PETANI: “Arwah ada beritahu, kalau boleh dia nak luaskan ilmu agama sebanyak mungkin kepada sesiapa jua dan jika dia meninggal, kebumikan dia berhampiran pusara arwah anaknya yang meninggal kira-kira 11 tahun lalu, ” kata Zuraida Itam, 59.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "ms",
+      "language": "en",
+      "image": "https://assets.bharian.com.my/images/articles/BH29KABOR-O_BHfield_image_listing_featured_v2.var_1798545116.jpg",
+      "category": "Dakwah and Scholars",
+      "tags": [
+        "Dakwah and Scholars"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-29T18:58:48+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1780997/arwah-ustaz-mahu-disemadikan-berhampiran-pusara-anak"
+    },
+    {
+      "id": "51cde3d728bbd397",
+      "title": "Guards of the Two Sacred Mosque received letters from the President of China regarding the bilateral relations of both countries",
+      "description": "Guard of the Two Holy Mosque King Salman bin Abdulaziz Al Saud received a letter from the President of the People's Republic of China Xi Jinping regarding the bilateral ties of both countries.",
+      "originalTitle": "Penjaga Dua Masjid Suci terima surat dari Presiden China terkait hubungan bilateral kedua negara",
+      "originalDescription": "Penjaga Dua Masjid Suci Raja Salman bin Abdulaziz Al Saud menerima surat dari Presiden Republik Rakyat China Xi Jinping terkait hubungan bilateral kedua negara.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798566109304-C-gruQUr.jpg",
+      "category": "Saudi Arabia",
+      "tags": [
+        "Saudi Arabia",
+        "Mosques and Civilization"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-29T18:31:47+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tvr9o1fvw"
+    },
+    {
+      "id": "b13f3bfb51df86d8",
+      "title": "Hajj Ministry launches program to attract startups and entrepreneurs for 2027 Hajj service",
+      "description": "MAKKAH — The Ministry of Hajj and Umrah announced on Monday the opening of registration for the Innovation and Entrepreneurship Program for the 2027 Hajj season.The program aims to enable startups and entrepreneurs to present innovative solutions and products that help improve services for the pilgrims, and to give them opportunities to apply these in the field during Hajj in cooperation with service providers. The program allows startups to showcase their products and innovative solutions to companies serving pilgrims from abroad and explore opportunities for cooperation and contracting. This helps address operational challenges, encourage the adoption of innovative solutions, and raise the quality of pilgrim services. The program covers six areas: artificial intelligence, transportation and logistics, crowd management, waste management, catering, and direct and indirect services for pilgrims. These offer startups and innovators opportunities to develop products that meet the needs and operational requirements of the Hajj system. To qualify, a company must be based in Saudi Arabia, must not have previously participated in the program, must be able to serve at least 50,000 pilgrims, and must have solutions or products that can be applied during the Hajj season. The process includes registration and application, initial screening, final judging, and the announcement of results. Shortlisted companies’ solutions will then be presented to service providers, paving the way for agreements and field trials during the 2027 Hajj season and measurement of their impact on the pilgrim experience. Entries will be evaluated on criteria including relevance to the needs of the Hajj system, operational readiness, level of innovation, applicability during the season, the team’s ability to deliver, cost and scalability, and expected impact on the pilgrim experience. The ministry invited eligible startups and entrepreneurs to register through the Nabtaker portal until January 16, 2027,",
+      "originalTitle": "Hajj Ministry launches program to attract startups and entrepreneurs for 2027 Hajj service",
+      "originalDescription": "MAKKAH — The Ministry of Hajj and Umrah announced on Monday the opening of registration for the Innovation and Entrepreneurship Program for the 2027 Hajj season.The program aims to enable startups and entrepreneurs to present innovative solutions and products that help improve services for the pilgrims, and to give them opportunities to apply these in the field during Hajj in cooperation with service providers. The program allows startups to showcase their products and innovative solutions to companies serving pilgrims from abroad and explore opportunities for cooperation and contracting. This helps address operational challenges, encourage the adoption of innovative solutions, and raise the quality of pilgrim services. The program covers six areas: artificial intelligence, transportation and logistics, crowd management, waste management, catering, and direct and indirect services for pilgrims. These offer startups and innovators opportunities to develop products that meet the needs and operational requirements of the Hajj system. To qualify, a company must be based in Saudi Arabia, must not have previously participated in the program, must be able to serve at least 50,000 pilgrims, and must have solutions or products that can be applied during the Hajj season. The process includes registration and application, initial screening, final judging, and the announcement of results. Shortlisted companies’ solutions will then be presented to service providers, paving the way for agreements and field trials during the 2027 Hajj season and measurement of their impact on the pilgrim experience. Entries will be evaluated on criteria including relevance to the needs of the Hajj system, operational readiness, level of innovation, applicability during the season, the team’s ability to deliver, cost and scalability, and expected impact on the pilgrim experience. The ministry invited eligible startups and entrepreneurs to register through the Nabtaker portal until January 16, 2027,",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "en",
+      "language": "en",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/29/2817291.webp",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah",
+        "Saudi Arabia"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-29T17:33:26+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667311/saudi-arabia/hajj-ministry-launches-program-to-attract-startups-and-entrepreneurs-for-2027-hajj-service"
+    },
     {
       "id": "827f74b21e0cb1e3",
       "title": "What Does Yalla Hajji Mean? Why Masjid al-Haram Security Guards Keep Saying It?",
@@ -418,6 +570,31 @@
       "region": "",
       "publishedAt": "2026-12-29T14:28:05+00:00",
       "originalUrl": "https://indonesian.ajel.sa/arab-saudi/o4cc4j128"
+    },
+    {
+      "id": "11ccd3ca80a7b9f4",
+      "title": "Golkar Secretary Request LDII Advised Permanently: Not marginalized",
+      "description": "The Golkar Sarmuji Secretary encouraged MUI to guide the LDII after being branded deviant. He emphasized the importance of coaching to keep the LDII positive.",
+      "originalTitle": "Sekjen Golkar Minta LDII Dibimbing Usai Dicap Sesat: Bukan Dipinggirkan",
+      "originalDescription": "Sekjen Golkar Sarmuji mendorong MUI untuk membimbing LDII setelah dicap sesat. Ia menekankan pentingnya pembinaan agar LDII tetap berkontribusi positif.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/14/sekjen-partai-golkar-sarmuji-1794665642344_169.jpeg?w=360&q=90",
+      "category": "National Islam",
+      "tags": [
+        "National Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T13:33:31+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8819079/sekjen-golkar-minta-ldii-dibimbing-usai-dicap-sesat-bukan-dipinggirkan"
     },
     {
       "id": "f5eb4204e8e10a5c",
@@ -599,6 +776,81 @@
       "originalUrl": "https://khazanah.republika.co.id/berita/tqt1bk320/tukang-sapu-yang-dishalati-rasulullah-saw-dan-petuah-agar-jangan-remehkan-amalan-sekecil-apapun"
     },
     {
+      "id": "e352ce6fdebcde31",
+      "title": "Yaqut Appeals Vonis 6 Years Bui, KPK Select Accept",
+      "description": "KPK received the verdict regarding the verdict of Yaqut Choll Qoumas and three accused of hoon quota corruption. KPK didn't file an appeal.",
+      "originalTitle": "Yaqut Banding Vonis 6 Tahun Bui, KPK Pilih Terima",
+      "originalDescription": "KPK terima putusan hakim terkait vonis Yaqut Cholil Qoumas dan tiga terdakwa korupsi kuota haji. KPK tidak mengajukan permohonan banding.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/yaqut-cholil-qoumas-kurniawandetikcom-1797911020840_169.jpeg?w=360&q=90",
+      "category": "Hajj and Umrah",
+      "tags": [
+        "Hajj and Umrah"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T10:19:04+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8818780/yaqut-banding-vonis-6-tahun-bui-kpk-pilih-terima"
+    },
+    {
+      "id": "53810459f1f9f292",
+      "title": "The moment the drug boss Ledi raided, Santi cried out 'What Our Wrong.'",
+      "description": "Polri and BNN combined teams tore up the Ledi drug cartel at the PALI.",
+      "originalTitle": "Momen Ledi Bos Narkoba Digerebek, Santi Teriak 'Apa Salah Kami'",
+      "originalDescription": "Tim gabungan Polri dan BNN membongkar kartel narkoba Ledi di PALI. Istrinya, Santi, ditangkap karena menikmati hasil penjualan narkoba.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/santi-istri-ledi-bandar-narkoba-teriak-histeris-saat-suami-digerebek-polisi-1798538732824_169.png?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T10:07:22+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8818754/momen-ledi-bos-narkoba-digerebek-santi-teriak-apa-salah-kami"
+    },
+    {
+      "id": "8333d68735b67b41",
+      "title": "The Attorney General requests Gampol's Board eradicate Corruption in 2027",
+      "description": "Burhanuddin requests that the eradication of corruption remain one of the main jobs that was completed in 2027.",
+      "originalTitle": "Jaksa Agung Minta Jajaran Gaspol Berantas Korupsi di 2027",
+      "originalDescription": "Burhanuddin meminta agar pemberantasan korupsi tetap menjadi salah satu pekerjaan utama yang dituntaskan jajarannya pada 2027.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/18/jaksa-agung-ri-st-burhanuddin-dok-istimewa-1797565080320_169.jpeg?w=360&q=90",
+      "category": "International Islam",
+      "tags": [
+        "International Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T09:52:19+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8818710/jaksa-agung-minta-jajaran-gaspol-berantas-korupsi-di-2027"
+    },
+    {
       "id": "d35aedb92692ba9b",
       "title": "Umrah Visa Deadlines Before Hajj 2027",
       "description": "The Islamic Information Umrah Visa Deadlines Before Hajj 2027 Umrah visas for 1448 close on 9 March 2027. Pilgrims must enter Saudi Arabia by 23 March and leave by 7 April. Check all deadlines. Umrah Visa Deadlines Before Hajj 2027 Mohammad bin Abdullah .",
@@ -648,6 +900,31 @@
       "region": "",
       "publishedAt": "2026-12-29T09:28:14+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5941367/pelni-ambon-jadi-hub-penghubung-wilayah-3tp-indonesia-timur"
+    },
+    {
+      "id": "3df92bf167397954",
+      "title": "Big Fire Story in Rubber:",
+      "description": "Hundreds of people were affected by fires in the Tengsin Rubber, Brother Land, Jakarta Center. Some of the fire victims fled the mosques and tents at GOR.",
+      "originalTitle": "Cerita Ngeri Kebakaran Besar di Karet: Api Nyambar, Udara Panas, Ada Ledakan",
+      "originalDescription": "Ratusan orang terdampak kebakaran di Karet Tengsin, Tanah Abang, Jakarta Pusat. Sebagian korban kebakaran mengungsi di masjid dan tenda-tenda di GOR.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "id",
+      "language": "en",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/bangunan-lapak-semipermanen-di-karet-jakarta-pusat-dilanda-kebakaran-lebih-dari-110-petugas-pemadam-kebakaran-damkar-dikerahka-1798460719553_169.jpeg?w=360&q=90",
+      "category": "Mosques and Civilization",
+      "tags": [
+        "Mosques and Civilization"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T09:08:26+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8818607/cerita-ngeri-kebakaran-besar-di-karet-api-nyambar-udara-panas-ada-ledakan"
     },
     {
       "id": "4baf8d1ff58216f5",
@@ -1015,7 +1292,8 @@
       "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/01/Bukan-Hanya-Urusan-Duniawi-Tahun-Baru-2026-Juga-Perlu-Adanya-Resolusi-Ukhrawi.webp",
       "category": "Mosques and Civilization",
       "tags": [
-        "Mosques and Civilization"
+        "Mosques and Civilization",
+        "International Islam"
       ],
       "source": "Muhammadiyah",
       "sources": [
@@ -2543,7 +2821,8 @@
       "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/Muhammadiyah-dan-Kemlu-Perkuat-Sinergi-Diplomasi-Kemanusiaan-hingga-Pendidikan-Global-1.webp",
       "category": "Dakwah and Scholars",
       "tags": [
-        "Dakwah and Scholars"
+        "Dakwah and Scholars",
+        "International Islam"
       ],
       "source": "Muhammadiyah",
       "sources": [
@@ -2568,7 +2847,8 @@
       "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/terima-kunjungan-menlu-ri-muhammadiyah-perkuat-kolaborasi-untuk-peran-global-indonesia-1.webp",
       "category": "Dakwah and Scholars",
       "tags": [
-        "Dakwah and Scholars"
+        "Dakwah and Scholars",
+        "International Islam"
       ],
       "source": "Muhammadiyah",
       "sources": [
@@ -2618,7 +2898,8 @@
       "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/doa-yang-diajarkan-nabi-di-malam-lailatul-qadr-1.jpeg",
       "category": "Mosques and Civilization",
       "tags": [
-        "Mosques and Civilization"
+        "Mosques and Civilization",
+        "International Islam"
       ],
       "source": "Muhammadiyah",
       "sources": [
@@ -11311,409 +11592,6 @@
       "region": "",
       "publishedAt": "2026-12-24T02:25:03+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tqj2pr430/baru-diresmikan-ruang-sholat-umat-islam-di-serbia-utara-dirusak"
-    },
-    {
-      "id": "9b00248dc4e1b714",
-      "title": "Ha@@",
-      "description": "JAKARTA -- Chairman of the Haji Komnas, Mustrosulah Siradj, alleging the alleged coercion of an Indonesian citizen (WNI) in offering aid to the Aswad in Makkah. Action...",
-      "originalTitle": "Komnas Haji Sayangkan Insiden Pemaksaan Cium Hajar Aswad",
-      "originalDescription": "JAKARTA -- Ketua Komnas Haji, Mustolih Siradj, menyayangkan dugaan pemaksaan yang dilakukan seorang warga negara Indonesia (WNI) dalam menawarkan jasa bantuan mencium Hajar Aswad di Masjidil Haram, Makkah. Tindakan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/077883300-1715591461-830-556.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:20:15+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqj2hr430/komnas-haji-sayangkan-insiden-pemaksaan-cium-hajar-aswad"
-    },
-    {
-      "id": "ddb1d3b31e57a8c0",
-      "title": "Saudi Defense Minister Arrives in China's capital, Beijing, for an official visit",
-      "description": "At the behest of the leaders - may Allah strengthen them - the Defense Minister Khalid bin Salman bin Abdulaziz and his delegation arrive today at the capital of China, Beijing, for an official visit.",
-      "originalTitle": "Menteri Pertahanan Saudi Tiba di Ibu Kota China, Beijing, untuk Kunjungan Resmi",
-      "originalDescription": "Atas arahan pimpinan—semoga Allah menguatkan mereka—Menteri Pertahanan Pangeran Khalid bin Salman bin Abdulaziz beserta delegasi pendamping tiba hari ini di ibu kota China, Beijing, untuk kunjungan resmi.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798077695495-dnu5n2lr.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:03:26+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4f9uajagq"
-    },
-    {
-      "id": "5c7a88528d70f1f2",
-      "title": "Don't make anyone else's pain a happy day.",
-      "description": "Islam teaches us to empathize with the misfortune of others, not make their difficulties a source of happiness.",
-      "originalTitle": "Khutbah Jumat: Jangan Jadikan Penderitaan Orang Lain sebagai Kebahagiaan",
-      "originalDescription": "Islam mengajarkan kita untuk berempati terhadap musibah orang lain, bukan menjadikan kesusahan mereka sebagai sumber kebahagiaan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-51_1798067044.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-jangan-jadikan-penderitaan-orang-lain-sebagai-kebahagiaan-CE7oG"
-    },
-    {
-      "id": "4c73b5b54ab9dc0a",
-      "title": "Parent Lantic 2026-2031, IPHI: Enhanced Value - Haji Enforcement Value",
-      "description": "JACARTA - General Chairman of the Center of the Indonesian Haji Brotherhood (PP IPHI)",
-      "originalTitle": "Lantik Pengurus Pusat 2026-2031, IPHI: Perkuat Nilai-Nilai Kemabruran Haji",
-      "originalDescription": "JAKARTA — Ketua Umum Pengurus Pusat Ikatan Persaudaraan Haji Indonesia (PP IPHI) Masa Bakti 2026–2031, Mayjen TNI (Purn) Dr. H. Ahmad Yani Basuki, menegaskan, IPHI memiliki peran penting dalam...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ketua-umum-pp-ikatan-persaudaraan-haji-indonesia-iphi-mayjen_261224083931-886.jpeg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T01:40:05+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqj0mt483/lantik-pengurus-pusat-20262031-iphi-perkuat-nilainilai-kemabruran-haji"
-    },
-    {
-      "id": "0da6efa354ab3b71",
-      "title": "Kiai Said Push Perpetual Education Acceleration",
-      "description": "Kiai Said Aqil prompted an acceleration of Indonesian education-al- al- Azhar, including the development of dorms and reinforcement of student management.",
-      "originalTitle": "Kiai Said Dorong Percepatan Kerja Sama Pendidikan Indonesia-Al-Azhar dan Pembangunan Asrama Mahasiswa RI",
-      "originalDescription": "Kiai Said Aqil mendorong percepatan kerja sama pendidikan Indonesia-Al-Azhar, termasuk pembangunan asrama dan penguatan tata kelola mahasiswa.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kh-said-aqil-siroj-di-mesir_1798078525.webp",
-      "category": "Dakwah and Scholars",
-      "tags": [
-        "Dakwah and Scholars"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T01:30:52+00:00",
-      "originalUrl": "https://www.nu.or.id/internasional/kiai-said-dorong-percepatan-kerja-sama-pendidikan-indonesia-al-azhar-dan-pembangunan-asrama-mahasiswa-ri-1fBYt"
-    },
-    {
-      "id": "fc491ba6cb618d64",
-      "title": "Viral of Indonesia, Dahnil: Humiliating Nation and Country · Global Voices",
-      "description": "JaKARTA - Vice Minister Haji and Urah Dahnil Anzar Simanjunga are not responding to the virulent Indonesian slang offering the umrah to kiss the Aslad in the Grand Mosque, Makkah. He confirmed,",
-      "originalTitle": "Tindak Tegas Calo Hajar Aswad Asal Indonesia yang Viral, Dahnil: Mempermalukan Bangsa dan Negara",
-      "originalDescription": "JAKARTA — Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak merespons viralnya calo asal Indonesia yang menawarkan jamaah umrah untuk mencium Hajar Aswad di Masjidil Haram, Makkah. Ia menegaskan,...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261205050642-883.png",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T01:23:49+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqizvp483/tindak-tegas-calo-hajar-aswad-asal-indonesia-yang-viral-dahnil-mempermalukan-bangsa-dan-negara"
-    },
-    {
-      "id": "aa0cd8ebfa6e5891",
-      "title": "Objective Public Request Objective Attendance of Vice President Amran and Haji Isam",
-      "description": "Rikal Dikri Observation invites people objectively judge Vice President Amran's relationship and businessman Haji Isam, emphasizing the importance of fact in criticism and supervision",
-      "originalTitle": "Pengamat Minta Publik Objektif Sikapi Hubungan Wapres Amran dan Haji Isam",
-      "originalDescription": "Pengamat Rikal Dikri mengajak masyarakat objektif menilai hubungan Wapres Amran dan pengusaha Haji Isam, menekankan pentingnya fakta dalam kritik dan pengawasan",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/rapat-terbatas-di-istana-wapres-bahas-percepatan-pembangunan-papua-1797824233934.jpeg?w=360&q=90",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T01:22:04+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8811704/pengamat-minta-publik-objektif-sikapi-hubungan-wapres-amran-dan-haji-isam"
-    },
-    {
-      "id": "ec32a61c2e7478c5",
-      "title": "Kiss Beat Aswad, this is Stone History from Heaven That",
-      "description": "Beat Ashwad recently into the spotlight after a viral Indonesian calo video that offers him the smell of rocks from heaven. However, regardless of the viral video, it's interesting to us...",
-      "originalTitle": "Mencium Hajar Aswad, Begini Sejarah Batu dari Surga Itu",
-      "originalDescription": "Hajar Aswad akhir-akhir ini menjadi sorotan setelah viralnya video calo asal Indonesia yang menawarkan jasa mencium batu dari surga tersebut. Namun, terlepas dari viralnya video tersebut, menarik untuk kita...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/019179000-1682868325-830-556.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T01:08:43+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqiz6j483/mencium-hajar-aswad-begini-sejarah-batu-dari-surga-itu"
-    },
-    {
-      "id": "d8b179ed45dbd281",
-      "title": "Manasik Haji Akbar at SU GBK will be followed by thousands of Jamaians, the Ministry of Justice:",
-      "description": "JACARTA - Ministry of Haji and Urah (Ministry of Justice) ensures the creation of the great apron at Gelora Bor (GBK), Jakarta, on January 5, 2027 not just a ceremonial activity....",
-      "originalTitle": "Manasik Haji Akbar di SU GBK akan Diikuti Ribuan Orang Jamaah, Kemenhaj: Tak Bebani BPIH",
-      "originalDescription": "JAKARTA — Kementerian Haji dan Umrah (Kemenhaj) memastikan pelaksanaan manasik haji akbar di Stadion Utama Gelora Bung Karno (GBK), Jakarta, pada 5 Januari 2027 tidak sekadar menjadi kegiatan seremonial....",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/044659000-1771141719-830-556.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T00:56:43+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqiymj483/manasik-haji-akbar-di-su-gbk-akan-diikuti-ribuan-orang-jamaah-kemenhaj-tak-bebani-bpih"
-    },
-    {
-      "id": "0b9595da1f2958d3",
-      "title": "How is the operation plan 2027? It's the government's focus.",
-      "description": "The Ministry of Haji and Urah (the Ministry of Justice) continues to enact operational pilgrimage 1448 Hijrah / 2027...",
-      "originalTitle": "Bagaimana rencana operasional haji 2027? Ini fokus pemerintah",
-      "originalDescription": "Kementerian Haji dan Umrah (Kemenhaj) terus mematangkan operasional penyelenggaraan ibadah haji 1448 Hijriah/2027 ...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://img.antaranews.com/cache/800x533/2026/06/09/jamaah-haji-laksanakan-tawaf-wada-090626-4.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T00:28:21+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935490/bagaimana-rencana-operasional-haji-2027-ini-fokus-pemerintah"
-    },
-    {
-      "id": "bd5e5bd5047ce9a0",
-      "title": "Kupbah Friday: Desire is greater than Word of Liance · Global Voices",
-      "description": "Whatever our role in society, our persistence in deeds is far more meaningful than just advice and verbal.",
-      "originalTitle": "Khutbah Jumat: Keteladanan Lebih Bermakna daripada Ucapan Lisan",
-      "originalDescription": "Apa pun peran kita di tengah masyarakat, keteladanan dalam perbuatan jauh lebih bermakna daripada sekadar nasihat dan ucapan lisan.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-76_1798066368.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T00:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-keteladanan-lebih-bermakna-daripada-ucapan-lisan-MRb9p"
-    },
-    {
-      "id": "8e1d2f88b2273afe",
-      "title": "TFC revival for Kuching City gasp",
-      "description": "The KUGANU:",
-      "originalTitle": "Kebangkitan TFC buat Kuching City terkedu",
-      "originalDescription": "KUALA TERENGGANU: Terengganu FC (TFC) mempamerkan semangat juang tinggi apabila bangkit daripada ketinggalan dua gol sebelum menang 3-2 menewaskan Kuching City FC (KCFC) pada aksi Liga Super di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam ini.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/ten2312_BHfield_image_listing_featured_v2.var_1798038685.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-23T23:11:26+00:00",
-      "originalUrl": "https://www.bharian.com.my/sukan/bola/2026/12/1773601/kebangkitan-tfc-buat-kuching-city-terkedu"
-    },
-    {
-      "id": "daa707dd1555f0b5",
-      "title": "Fridays of Jumping through Weeks of Heaven became a Kaltara Police dialogue room.",
-      "description": "ANTARA - Polda Kaltara mengoptimalkan program Jumat Keliling, Subuh Keliling, dan Minggu Kasih sebagai ruang dialog ...",
-      "originalTitle": "Jumat Keliling hingga Minggu Kasih jadi ruang dialog Polda Kaltara",
-      "originalDescription": "ANTARA - Polda Kaltara mengoptimalkan program Jumat Keliling, Subuh Keliling, dan Minggu Kasih sebagai ruang dialog ...",
-      "translated": false,
-      "translationStatus": "partial",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/AYM_JUMAT-KELILING-HINGGA-MINGGU-KASIH.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T23:06:24+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5935433/jumat-keliling-hingga-minggu-kasih-jadi-ruang-dialog-polda-kaltara"
-    },
-    {
-      "id": "6c4d8f0d53c7b4e3",
-      "title": "Mother also has a right to rest, this Islamic view",
-      "description": "To honor a mother not only praise her sacrifice, but also to appreciate her right to rest, to learn, to develop.",
-      "originalTitle": "Ibu Juga Berhak Beristirahat, Begini Pandangan Islam",
-      "originalDescription": "Memuliakan ibu bukan sekadar memuji pengorbanannya, tetapi juga menghargai haknya untuk beristirahat, belajar, dan mengembangkan diri.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-23t141324364_1798065591.webp",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T22:45:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/nikah-keluarga/ibu-juga-berhak-beristirahat-begini-pandangan-islam-oaPSE"
-    },
-    {
-      "id": "eff99a199154e238",
-      "title": "SPRM received false indictment report on Boustead Pflotions.",
-      "description": "The KUALA LupurR: Surjaya Prevention of the Malaysian (SPRM) Messenger (SPRM) has received reports of wrongful indictment in the service of publishing the Berhad Boustead Pflotions.",
-      "originalTitle": "SPRM terima laporan dakwaan salah guna kuasa Boustead Plantations",
-      "originalDescription": "KUALA LUMPUR: Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) sudah menerima laporan berhubung dakwaan salah guna kuasa dalam urus niaga membabitkan Boustead Plantations Berhad.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "ms",
-      "language": "en",
-      "image": "https://assets.bharian.com.my/images/articles/BH23BOSTED-O_BHfield_image_listing_featured_v2.var_1798034198.jpg",
-      "category": "International Islam",
-      "tags": [
-        "International Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-23T21:55:23+00:00",
-      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1773517/sprm-terima-laporan-dakwaan-salah-guna-kuasa-boustead-plantations"
-    },
-    {
-      "id": "5bebca8426b801d6",
-      "title": "Ketum Hamph revealed Modus Caso Bak Aswad, which turns out to be quite expensive.",
-      "description": "JAKARTA - a practice of colluding to assist in the kiss of the Assaad in the Mosque, Makkah, is still going on until now. It even involves a number of people working in groups with....",
-      "originalTitle": "Ketum Himpuh Ungkap Modus Calo Hajar Aswad, Ternyata Tarifnya Lumayan Mahal",
-      "originalDescription": "JAKARTA – Praktik percaloan untuk membantu jamaah mencium Hajar Aswad di Masjidil Haram, Makkah, ternyata masih berlangsung hingga kini. Praktik tersebut bahkan melibatkan sejumlah orang yang bekerja secara berkelompok dengan...",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "id",
-      "language": "en",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ketum-himpuh-muhammad-firman-taufik_261224042346-937.jpg",
-      "category": "Hajj and Umrah",
-      "tags": [
-        "Hajj and Umrah",
-        "Saudi Arabia"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-23T21:24:10+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqiosa320/ketum-himpuh-ungkap-modus-calo-hajar-aswad-ternyata-tarifnya-lumayan-mahal"
     }
   ]
 }
