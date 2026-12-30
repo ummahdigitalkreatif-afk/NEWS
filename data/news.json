@@ -1,8 +1,8 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-29T23:39:59.949061+00:00",
+  "lastUpdated": "2026-12-30T06:25:48.396339+00:00",
   "total": 500,
-  "newArticles": 111,
+  "newArticles": 153,
   "sourcesChecked": 20,
   "sourcesSucceeded": 18,
   "sourcesFailed": 2,
@@ -11,23 +11,23 @@
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 2,
-      "filtered": 23,
-      "filteredFootball": 0,
-      "translated": 25,
-      "translationPartial": 0,
+      "accepted": 3,
+      "filtered": 22,
+      "filteredFootball": 1,
+      "translated": 24,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 28,
+      "raw": 29,
       "accepted": 1,
-      "filtered": 27,
+      "filtered": 28,
       "filteredFootball": 1,
-      "translated": 27,
-      "translationPartial": 1,
+      "translated": 26,
+      "translationPartial": 3,
       "translationFailed": 0,
       "error": null
     },
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 12,
-      "filtered": 3,
+      "accepted": 11,
+      "filtered": 4,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
-      "filteredFootball": 13,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -59,8 +59,8 @@
       "name": "ANTARA Dunia",
       "status": "success",
       "raw": 20,
-      "accepted": 5,
-      "filtered": 15,
+      "accepted": 6,
+      "filtered": 14,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 6,
-      "filtered": 94,
-      "filteredFootball": 3,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 50,
-      "accepted": 12,
-      "filtered": 38,
+      "raw": 47,
+      "accepted": 13,
+      "filtered": 34,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 8,
+      "accepted": 6,
+      "filtered": 44,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -157,9 +157,9 @@
       "raw": 10,
       "accepted": 0,
       "filtered": 10,
-      "filteredFootball": 1,
-      "translated": 5,
-      "translationPartial": 5,
+      "filteredFootball": 2,
+      "translated": 7,
+      "translationPartial": 3,
       "translationFailed": 0,
       "error": null
     },
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 3,
-      "filtered": 47,
-      "filteredFootball": 12,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -177,15 +177,15 @@
     },
     {
       "name": "Islamiqate",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 50,
+      "accepted": 43,
+      "filtered": 7,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "404 Client Error: Not Found for url: https://islamiqate.com/feed/qa.rss"
+      "error": null
     },
     {
       "name": "Salaf.Com",
@@ -252,16 +252,446 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 205,
+    "translatedArticles": 218,
     "partialArticles": 1,
     "failedArticles": 1,
-    "cacheEntries": 16758
+    "cacheEntries": 16904
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "aa4839040e6517d4",
+      "title": "Jawab: bagaimana saya memilih sebuah ziarah atau perusahaan Umrah?",
+      "description": "Dalam Nutshell: Bagaimana Anda buku haji tergantung pada di mana Anda tinggal: melalui otoritas resmi haji negara Anda, atau melalui platform Haji Saudi Arabia di mana tidak ada. Periksa setiap perusahaan sebelum Anda membayar. - Tanyakan apakah perusahaan berlisensi untuk menjual haji atau Umrah perjalanan di mana Anda tinggal, dan memeriksa daftar resmi sendiri. - Bayar perusahaan itu sendiri, dengan metode dilacak, dan mendapatkan setiap janji secara tertulis. - Berjalan jauh dari siapa pun menawarkan tempat haji di luar rute resmi. Haji dan Umrah dipesan berbeda Ini adalah hal pertama yang benar, karena banyak masalah dimulai di sini. Tidak ada satu pun cara untuk Haji buku. Banyak negara memiliki misi haji resmi atau otoritas yang menerima kuota tempat dan memutuskan siapa yang melakukan perjalanan, sering melalui daftar pendaftaran sendiri dan operator berlisensi. Arab Saudi menjalankan Program Haji Langsung bagi warga negara yang tidak bekerja seperti itu. Mereka mendaftar, memilih paket dan membayar pada platform Nasak haji di haji. Nusuk. sa, dimana Kementerian Haji Saudi dan Umrah menggambarkan sebagai satu-satunya saluran resmi untuk program ini. Jadi cari tahu rute mana yang berlaku di mana Anda tinggal sebelum Anda berbicara dengan penjual apapun. Sebuah toko, WhatsApp kontak atau teman dari seorang teman yang mengatakan dia bisa mendapatkan Anda tempat haji beberapa cara lain meminta Anda untuk mengambil risiko yang bisa biaya uang dan perjalanan. Umrah berbeda. Hal ini dapat dilakukan di luar musim haji, pengaturan visa tergantung pada kebangsaan Anda, dan banyak orang perjalanan dengan perusahaan yang mengatur penerbangan, hotel dan transportasi. Beberapa mengatur semuanya sendiri. Sebuah perusahaan berguna jika Anda ingin satu titik kontak, pemimpin kelompok atau membantu orang tua, tapi itu bukan persyaratan agama. Beberapa perusahaan dan guru menawarkan bantuan sekitar haji, seperti kelas persiapan, saran vaksinasi atau asuransi perjalanan. Itu la",
+      "originalTitle": "Answered: How do I choose a Hajj or Umrah company?",
+      "originalDescription": "In a Nutshell : How you book Hajj depends on where you live: through your country's official Hajj authority, or through Saudi Arabia's Nusuk Hajj platform where there is none. Check any company before you pay. - Ask whether the company is licensed to sell Hajj or Umrah travel where you live, and check the official list yourself. - Pay the company itself, by a traceable method, and get every promise in writing. - Walk away from anyone offering a Hajj place outside the official route. Hajj and Umrah are booked differently This is the first thing to get right, because much of the trouble begins here. There is no single way to book Hajj. Many countries have an official Hajj mission or authority which receives a quota of places and decides who travels, often through its own registration list and licensed operators. Saudi Arabia runs a Direct Hajj Programme for residents of countries which do not work that way. They register, choose a package and pay on the Nusuk Hajj platform at hajj.nusuk.sa, which the Saudi Ministry of Hajj and Umrah describes as the only official channel for the programme. So find out which route applies where you live before you speak to any seller. A shop, a WhatsApp contact or a friend of a friend who says he can get you a Hajj place some other way is asking you to take a risk that could cost you the money and the journey. Umrah is different. It can be performed outside the Hajj season, the visa arrangements depend on your nationality, and many people travel with a company which arranges flights, hotels and transport. Some arrange everything themselves. A company is useful if you want one point of contact, a group leader or help for an elderly parent, but it is not a religious requirement. Some firms and teachers offer help around Hajj, such as preparation classes, vaccination advice or travel insurance. That can be worth paying for. It is a different thing from selling you a Hajj place, and a good firm will say so plainly. Check the company before",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T05:58:29+00:00",
+      "originalUrl": "https://www.islamiqate.com/12143/how-do-i-choose-a-hajj-or-umrah-company?show=12144"
+    },
+    {
+      "id": "4d6eaac8771523d5",
+      "title": "Anthony Davis menuju Warriors dalam perdagangan besar Wizards – laporan",
+      "description": "Bintang Wizards Davis, 33, adalah pemain yang terpilih All‑NBA lima kali dan salah satu big men paling dominan dalam permainan.",
+      "originalTitle": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+      "originalDescription": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T210338Z_1513180150_MT1USATODAY30636974_RTRMADP_3_NBA-WASHINGTON-WIZARDS-AT-BROOKLYN-NETS-1798607248_e3d2b6-1798607534.jpg?resize=1200%2C630&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T05:31:31+00:00",
+      "originalUrl": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba"
+    },
+    {
+      "id": "39a5d6ac58e729fb",
+      "title": "Gen Z dan milenial jadi penggerak ekonomi Jakarta",
+      "description": "Badan Pusat Statistik (BPS) menyebutkan generasi Z dan milenial menjadi salah satu penggerak aktivitas ekonomi ...",
+      "originalTitle": "Gen Z dan milenial jadi penggerak ekonomi Jakarta",
+      "originalDescription": "Badan Pusat Statistik (BPS) menyebutkan generasi Z dan milenial menjadi salah satu penggerak aktivitas ekonomi ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001220767.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T05:06:32+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5942444/gen-z-dan-milenial-jadi-penggerak-ekonomi-jakarta"
+    },
+    {
+      "id": "54f8678a4ae60be2",
+      "title": "Bagaimana saya bisa memeriksa badan amal sebelum memberikan zakat atau salam?",
+      "description": "Dalam Nutshell: Periksa bahwa amal terdaftar, ketik alamat sendiri dan bertanya bagaimana menangani zakat sebelum Anda berikan. - Nomor pendaftaran adalah awal, bukan segel kualitas. - Sumbangan telah tetap penerima, jadi tanyakan apakah itu disimpan selain hadiah lainnya. - Sebuah amal yang baik menyambut pertanyaan tentang biaya, mitra dan hasil. Mengapa layak sepuluh menit amal adalah salah satu dari lima pilar Islam. Hal ini berutang, dan berutang kepada orang-orang tertentu. Menyerahkannya kepada siapa pun yang membuat daya tarik paling bergerak tidak cukup jika uang tidak pernah mencapai mereka. Relawan amal, sadaqah, memberikan kebebasan lebih, tetapi masih kepercayaan. (Dan sesungguhnya Alquran itu benar-benar bacaan yang terang-terangan) maksudnya, terang-terangan (dan terang-terangan) memancarkan Alquran dari sudut pandang dan keyakinan. Merawat di mana ia pergi adalah bagian dari memberikan dengan baik. Langkah pertama: apakah itu badan amal yang terdaftar? Di Inggris dan Wales, cari nama atau nomor di gov.uk / checkamal. Kebanyakan amal dengan pendapatan £5.000 atau lebih harus terdaftar dengan Komisi Amal. Skotlandia dan Irlandia Utara memiliki regulator amal mereka sendiri, sehingga menggunakan mereka untuk amal berbasis di sana. Baca entri, tidak hanya nomor. Apa nama itu cocok dengan bandingnya? Apakah tujuan yang dinyatakan menutupi apa yang ia minta? Apakah rekeningnya dan pengembalian tahunan diajukan tepat waktu? Apakah ada catatan bahwa regulator telah membuka penyelidikan? Fraudsters menyalin nama dan nomor badan amal yang sebenarnya, jadi nomor pada selebaran tidak menunjukkan bahwa leaflet berasal dari badan amal itu. Cari juga lencana Regulator Fundraising dan periksa badan amal di direktori regulator. Pendaftaran di sana berarti badan amal telah berkomitmen untuk kode etik tentang bagaimana meminta uang. Langkah kedua: raihlah dengan rutemu sendiri Ketik alamat situs sendiri, gunakan yang ditampilkan pada register, daripada mengikuti link d",
+      "originalTitle": "Answered: How can I check a charity before giving my zakat or sadaqah?",
+      "originalDescription": "In a Nutshell : Check that the charity is registered, type its address yourself and ask how it handles zakat before you give. - A registration number is a start, not a seal of quality. - Zakat has fixed recipients, so ask whether it is kept apart from other gifts. - A good charity welcomes questions about costs, partners and results. Why it is worth ten minutes Zakat is one of the five pillars of Islam. It is owed, and it is owed to particular people. Handing it to whoever makes the most moving appeal is not enough if the money never reaches them. Voluntary charity, sadaqah, gives more freedom, but it is still a trust. The Qur'an praises giving both openly and in private (2:271) and asks believers to give from what is good (2:267). Taking care over where it goes is part of giving well. Step one: is it a registered charity? In England and Wales, search the name or number at gov.uk/checkcharity . Most charities with an income of £5,000 or more must be registered with the Charity Commission. Scotland and Northern Ireland have their own charity regulators, so use theirs for charities based there. Read the entry, not just the number. Does the name match the appeal exactly? Do its stated purposes cover what it is asking for? Are its accounts and annual return filed on time? Is there a note that the regulator has opened an inquiry? Fraudsters copy the names and numbers of real charities, so a number on a leaflet does not show that the leaflet came from that charity. Look also for the Fundraising Regulator's badge and check the charity in the regulator's directory. Registration there means the charity has committed to a code of conduct on how it asks for money. Step two: reach it by your own route Type the website address yourself, using the one shown on the register, instead of following a link in a message or an advert. Be careful with QR codes on posters. A genuine collector should be able to show identification and, for public collections, the permission needed to colle",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Sosial dan Kemanusiaan",
+      "tags": [
+        "Sosial dan Kemanusiaan",
+        "Al-Qur'an dan Hadis",
+        "Ekonomi Syariah"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T05:01:06+00:00",
+      "originalUrl": "https://www.islamiqate.com/12138/how-can-i-check-a-charity-before-giving-my-zakat-or-sadaqah?show=12141"
+    },
+    {
+      "id": "bfcddfbd52db534a",
+      "title": "Bagaimana saya memilih sebuah haji atau perusahaan Umrah dari Inggris?",
+      "description": "",
+      "originalTitle": "How do I choose a Hajj or Umrah company from the UK?",
+      "originalDescription": "",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T05:01:05+00:00",
+      "originalUrl": "https://www.islamiqate.com/12137/how-do-i-choose-a-hajj-or-umrah-company-from-the-uk"
+    },
+    {
+      "id": "1ffdce4f78b743f5",
+      "title": "Hukum Aqiqah Saat Mengganti Nama",
+      "description": "Mengganti nama anak sering dianggap harus disertai aqiqah ulang. Benarkah demikian? Simak penjelasan ulama tentang hubungan pemberian nama dan aqiqah.",
+      "originalTitle": "Hukum Aqiqah Saat Mengganti Nama",
+      "originalDescription": "Mengganti nama anak sering dianggap harus disertai aqiqah ulang. Benarkah demikian? Simak penjelasan ulama tentang hubungan pemberian nama dan aqiqah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsulakka_1798599468.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T05:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/hukum-aqiqah-saat-mengganti-nama-50tRA"
+    },
+    {
+      "id": "9be6d43756e52a87",
+      "title": "Kiai Dahlan Menanggalkan Gelar Raden dan Habibnya Memilih Menyatu untuk Mencerahkan Umat",
+      "description": "MUHAMMADIYAH.OR.ID, MATARAM – Kiai Haji Ahmad Dahlan memiliki latar belakang keluarga terpandang, baik dari lingkungan Keraton Yogyakarta maupun dari jalur nasab keturunannya. Namun, kebesaran latar belakang tersebut tidak The post Kiai Dahlan Menanggalkan Gelar Raden dan Habibnya Memilih Menyatu untuk Mencerahkan Umat appeared first on Muhammadiyah .",
+      "originalTitle": "Kiai Dahlan Menanggalkan Gelar Raden dan Habibnya Memilih Menyatu untuk Mencerahkan Umat",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, MATARAM – Kiai Haji Ahmad Dahlan memiliki latar belakang keluarga terpandang, baik dari lingkungan Keraton Yogyakarta maupun dari jalur nasab keturunannya. Namun, kebesaran latar belakang tersebut tidak The post Kiai Dahlan Menanggalkan Gelar Raden dan Habibnya Memilih Menyatu untuk Mencerahkan Umat appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/Abdul-Muti-Pendidikan-Bermutu-Lahir-dari-Sinergi-Sekolah-dan-Masyarakat.jpeg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama",
+        "Haji dan Umrah"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T03:20:32+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/kiai-dahlan-menanggalkan-gelar-raden-dan-habibnya-memilih-menyatu-untuk-mencerahkan-umat"
+    },
+    {
+      "id": "bffbae1bc79c44ce",
+      "title": "Haedar Nashir: Muktamar Bukan Ajang Perebutan Kekuasaan, tetapi Ruang Pengabdian",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menjelang pelaksanaan Muktamar Ikatan Mahasiswa Muhammadiyah (IMM) dan Pemuda Muhammadiyah yang dijadwalkan berlangsung pada Januari dan Februari 2027, Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar The post Haedar Nashir: Muktamar Bukan Ajang Perebutan Kekuasaan, tetapi Ruang Pengabdian appeared first on Muhammadiyah .",
+      "originalTitle": "Haedar Nashir: Muktamar Bukan Ajang Perebutan Kekuasaan, tetapi Ruang Pengabdian",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Menjelang pelaksanaan Muktamar Ikatan Mahasiswa Muhammadiyah (IMM) dan Pemuda Muhammadiyah yang dijadwalkan berlangsung pada Januari dan Februari 2027, Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar The post Haedar Nashir: Muktamar Bukan Ajang Perebutan Kekuasaan, tetapi Ruang Pengabdian appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/haedar-nashir-muktamar-bukan-ajang-perebutan-kekuasaan-tetapi-ruang-pengabdian.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T03:16:44+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-muktamar-bukan-ajang-perebutan-kekuasaan-tetapi-ruang-pengabdian"
+    },
+    {
+      "id": "55db8392c49febbc",
+      "title": "Haruskah Seorang Muslim Memiliki Nama Islami?",
+      "description": "Nama Muslim tidak harus berbahasa Arab. Simak kriteria nama baik menurut syariat, contoh yang dihindari, serta dalil dan penjelasan ulama.",
+      "originalTitle": "Haruskah Seorang Muslim Memiliki Nama Islami?",
+      "originalDescription": "Nama Muslim tidak harus berbahasa Arab. Simak kriteria nama baik menurut syariat, contoh yang dihindari, serta dalil dan penjelasan ulama.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsulas_1798598156.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T03:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/hikmah/haruskah-seorang-muslim-memiliki-nama-islami-wfFTn"
+    },
+    {
+      "id": "3c1e9a9ef9cfcc2b",
+      "title": "Ajak Elit Bangsa “Mengheningkan Cipta Politik”, Haedar Nashir: Jangan Sampai Kekuasaan Mengikis Moralitas",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, mengajak seluruh elite bangsa untuk melakukan refleksi politik di penghujung tahun 2026. Ajakan yang disebutnya sebagai “mengheningkan The post Ajak Elit Bangsa “Mengheningkan Cipta Politik”, Haedar Nashir: Jangan Sampai Kekuasaan Mengikis Moralitas appeared first on Muhammadiyah .",
+      "originalTitle": "Ajak Elit Bangsa “Mengheningkan Cipta Politik”, Haedar Nashir: Jangan Sampai Kekuasaan Mengikis Moralitas",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, mengajak seluruh elite bangsa untuk melakukan refleksi politik di penghujung tahun 2026. Ajakan yang disebutnya sebagai “mengheningkan The post Ajak Elit Bangsa “Mengheningkan Cipta Politik”, Haedar Nashir: Jangan Sampai Kekuasaan Mengikis Moralitas appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/ajak-elit-bangsa-mengheningkan-cipta-politik-haedar-nashir-jangan-sampai-kekuasaan-mengikis-moralitas-1.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T02:46:48+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/ajak-elit-bangsa-mengheningkan-cipta-politik-haedar-nashir-jangan-sampai-kekuasaan-mengikis-moralitas"
+    },
+    {
+      "id": "7c4846d706c18819",
+      "title": "Bolehkan Memberi Nama Anak dengan Nama Para Nabi?",
+      "description": "Memberi nama anak dengan nama para nabi hukumnya boleh bahkan dianjurkan. Simak dalil hadits, penjelasan ulama, dan 4 hikmah di baliknya.",
+      "originalTitle": "Bolehkan Memberi Nama Anak dengan Nama Para Nabi?",
+      "originalDescription": "Memberi nama anak dengan nama para nabi hukumnya boleh bahkan dianjurkan. Simak dalil hadits, penjelasan ulama, dan 4 hikmah di baliknya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-9_1798596634.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T02:10:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/bolehkan-memberi-nama-anak-dengan-nama-para-nabi-n2IQL"
+    },
+    {
+      "id": "494fd901015e320b",
+      "title": "Larangan Saling Menghina Sesama Umat Islam",
+      "description": "JAKARTA -- Al-Qur'an telah memberikan tuntunan agar perbedaan tidak berubah menjadi penghinaan, permusuhan, maupun tindakan yang merusak persaudaraan. Allah SWT berfirman dalam Surah Al-Hujurat ayat 11: يَا أَيُّهَا الَّذِينَ آمَنُوا...",
+      "originalTitle": "Larangan Saling Menghina Sesama Umat Islam",
+      "originalDescription": "JAKARTA -- Al-Qur'an telah memberikan tuntunan agar perbedaan tidak berubah menjadi penghinaan, permusuhan, maupun tindakan yang merusak persaudaraan. Allah SWT berfirman dalam Surah Al-Hujurat ayat 11: يَا أَيُّهَا الَّذِينَ آمَنُوا...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/bersalaman-ilustrasi-_151221220916-713.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T01:03:26+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqu2xq430/larangan-saling-menghina-sesama-umat-islam"
+    },
+    {
+      "id": "752c8633cc149fa5",
+      "title": "Muslim di kota Jerman kehilangan ruang doa setelah resolusi AfD",
+      "description": "Pemimpin Muslim dan Kristen Velten mengkritik keputusan dewan kota untuk membatalkan sewa doa kelompok.",
+      "originalTitle": "Muslims in German town to lose prayer space after AfD resolution",
+      "originalDescription": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2020/09/GettyImages-1147890133.jpg?resize=1920%2C1440",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-30T00:56:56+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution"
+    },
+    {
+      "id": "4e365f5fe6becd8e",
+      "title": "Jelang Pergantian Tahun, Bekal Akhirat Kita Sudah Sejauh Mana?",
+      "description": "JAKARTA -- Menjelang berakhirnya tahun 2026, berbagai pusat keramaian mulai bersiap menyambut pergantian kalender menuju 2027. Sebagian orang merencanakan liburan, menghadiri pesta perayaan, atau menyusun berbagai target untuk kehidupan...",
+      "originalTitle": "Jelang Pergantian Tahun, Bekal Akhirat Kita Sudah Sejauh Mana?",
+      "originalDescription": "JAKARTA -- Menjelang berakhirnya tahun 2026, berbagai pusat keramaian mulai bersiap menyambut pergantian kalender menuju 2027. Sebagian orang merencanakan liburan, menghadiri pesta perayaan, atau menyusun berbagai target untuk kehidupan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ilustrasi-masjid-tempat-ibadah-umat_210413191558-451.jpeg",
+      "category": "Akhir zaman",
+      "tags": [
+        "Akhir zaman"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T00:52:47+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqu2fz430/jelang-pergantian-tahun-bekal-akhirat-kita-sudah-sejauh-mana"
+    },
+    {
+      "id": "97fb36ce0bca4b96",
+      "title": "Perbedaan KIP Kuliah dan beasiswa prestasi, ini syaratnya",
+      "description": "Biaya pendidikan menjadi salah satu pertimbangan penting bagi calon mahasiswa yang ingin melanjutkan studi ke perguruan ...",
+      "originalTitle": "Perbedaan KIP Kuliah dan beasiswa prestasi, ini syaratnya",
+      "originalDescription": "Biaya pendidikan menjadi salah satu pertimbangan penting bagi calon mahasiswa yang ingin melanjutkan studi ke perguruan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/09/15/919896.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-30T00:43:02+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5942222/perbedaan-kip-kuliah-dan-beasiswa-prestasi-ini-syaratnya"
+    },
+    {
+      "id": "5b29bfee488f5f0d",
+      "title": "45 Kontribusi Gol Kuartet Portugal Jelang Derbi Ibu Kota antara Al Nassr dan Al Hilal",
+      "description": "Perhatian tertuju pada duel Al Nassr melawan Al Hilal, Jumat malam mendatang di Stadion Al Awwal Park, Riyadh, pada pekan ke-17 Roshn Saudi League, yang diwarnai kehadiran menonjol pemain Portugal.",
+      "originalTitle": "45 Kontribusi Gol Kuartet Portugal Jelang Derbi Ibu Kota antara Al Nassr dan Al Hilal",
+      "originalDescription": "Perhatian tertuju pada duel Al Nassr melawan Al Hilal, Jumat malam mendatang di Stadion Al Awwal Park, Riyadh, pada pekan ke-17 Roshn Saudi League, yang diwarnai kehadiran menonjol pemain Portugal.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798578320916-yUPiusv8.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-30T00:26:46+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/c32diy7ax"
+    },
+    {
+      "id": "e0ef82deb246b42b",
+      "title": "Sejarah Kuba pasca-1991: Dari krisis ekonomi hingga pemulihan",
+      "description": "Runtuhnya Uni Soviet pada 1991 menjadi salah satu peristiwa yang memberikan dampak besar terhadap perjalanan sejarah ...",
+      "originalTitle": "Sejarah Kuba pasca-1991: Dari krisis ekonomi hingga pemulihan",
+      "originalDescription": "Runtuhnya Uni Soviet pada 1991 menjadi salah satu peristiwa yang memberikan dampak besar terhadap perjalanan sejarah ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/29/XxjpbeE000400_20261228_PEPFN0A001.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Dunia",
+      "sources": [
+        "ANTARA Dunia"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-29T23:47:08+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5942144/sejarah-kuba-pasca-1991-dari-krisis-ekonomi-hingga-pemulihan"
+    },
     {
       "id": "c08ec418429a646f",
       "title": "Trump diberitahu tentang intelijen Israel yang menyatakan ancaman pesawat tanpa awak Kuba: laporan",
@@ -336,6 +766,227 @@
       "region": "",
       "publishedAt": "2026-12-29T21:06:31+00:00",
       "originalUrl": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+    },
+    {
+      "id": "c13483fa60bef9ab",
+      "title": "Apa blog yang baik ada tentang sejarah Islam?",
+      "description": "Dalam Nutshell: baik Islam sejarah online biasanya ditemukan melalui proyek universitas, spesialis podcast dan penulis yang mengutip sumber mereka. Pair blog apapun dengan satu riwayat umum padat sehingga Anda dapat memberitahu di mana sebuah posting cocok dan apakah itu overstates. - Sebuah buku umum memberikan bingkai bahwa pos pendek tidak bisa. - Penulis favorit yang mengatakan apa bukti mereka. - Waspadalah terhadap sejarah yang ditulis hanya untuk menginspirasi atau hanya untuk menuduh. Mengapa bingkai datang pertama Sebuah posting blog biasanya mengambil satu orang, pertempuran atau ide dan menceritakannya sendiri. Tanpa rasa keseluruhan, pembaca tidak bisa mengatakan apakah itu khas atau luar biasa. Luangkan waktu dulu dengan satu sejarah luas. Marshall Hodgson 's The Venture of Islam (1974) adalah klasik dalam tiga volume, kaya dan menuntut. Ira Lapidus, A History of Islamic Socieces, adalah volume tunggal yang menyeluruh. Hugh Kennedy' s The Prophet dan Zaman Caliphates adalah akun yang jelas dari abad pertama. Takim Ansary Destiny Disrupted (2009) menceritakan kisah dalam suara hidup dari sudut pandang dunia Muslim. Masing-masing memiliki sudut. Membaca dua lebih baik dari satu. Sumber daya online dengan substansi Untuk referensi, Ensiklopedia Islam diterbitkan oleh Brill adalah standar karya ilmiah; itu adalah dengan berlangganan, dan banyak perpustakaan universitas memberikan akses. The Ottoman History Podcast mempersembahkan wawancara dengan para peneliti pada jangkauan yang jauh lebih luas daripada namanya. The New Books Network memiliki saluran wawancara dengan penulis buku baru-baru ini dalam studi Islam. Situs Warisan Muslim, dijalankan oleh Yayasan Ilmu Pengetahuan, Teknologi, dan Peradaban, berkonsentrasi pada ilmu pengetahuan dan teknologi di masyarakat Islam; menikmati kisaran dan memeriksa klaim yang lebih besar terhadap pekerjaan spesialis. Untuk pembaca muda, cari bahan yang disiapkan oleh museum, universitas dan kepercayaan pendidikan, deng",
+      "originalTitle": "Answered: What good blogs are there about Islamic history?",
+      "originalDescription": "In a Nutshell : Good Islamic history online is usually found through university projects, specialist podcasts and writers who cite their sources. Pair any blog with one solid general history so that you can tell where a post fits and whether it overstates. - A general book gives the frame that short posts cannot. - Favour authors who say what their evidence is. - Be wary of history written only to inspire or only to accuse. Why a frame comes first A blog post usually takes one person, battle or idea and tells it on its own. Without a sense of the whole, a reader cannot tell whether it is typical or exceptional. Spend some time first with one broad history. Marshall Hodgson's The Venture of Islam (1974) is a classic in three volumes, rich and demanding. Ira Lapidus, A History of Islamic Societies , is a thorough single volume. Hugh Kennedy's The Prophet and the Age of the Caliphates is a clear account of the first centuries. Tamim Ansary's Destiny Disrupted (2009) tells the story in a lively voice from the point of view of the Muslim world. Each has its angle. Reading two is better than one. Online resources with substance For reference, the Encyclopaedia of Islam published by Brill is the standard scholarly work; it is by subscription, and many university libraries provide access. The Ottoman History Podcast presents interviews with researchers on a range far wider than its name suggests. The New Books Network has a channel of interviews with authors of recent books in Islamic studies. The Muslim Heritage website, run by the Foundation for Science, Technology and Civilisation, concentrates on science and technology in Muslim societies; enjoy its range and check its larger claims against specialist work. For younger readers, look for material prepared by museums, universities and educational trusts, with maps and timelines which fix places and dates. A map consulted while reading does a great deal to make a distant dynasty intelligible, and a simple timeline on the w",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Al-Qur'an dan Hadis",
+        "Internasional Islam"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:30:12+00:00",
+      "originalUrl": "https://www.islamiqate.com/1493/what-good-blogs-are-there-about-islamic-history?show=12132"
+    },
+    {
+      "id": "4c388c3da9758540",
+      "title": "Apa blog yang baik di luar sana pada Al-Qur 'an?",
+      "description": "Dalam Nutshell: daripada bergantung pada satu blog, menggabungkan situs teks dan terjemahan yang dapat dipercaya, komentar yang diakui, sumber daya akademik dan seorang guru. Quraisy .com, Tanzil, Corpus Coranicum dan Quraisy Corpus Arab adalah tempat suara untuk memulai. - Periksa siapa yang berdiri di belakang situs sebelum mengambil interpretasinya. - Terjemahan berbeda; membandingkan lebih dari satu. - Pembacaan online tidak menggantikan bacaan belajar dari seseorang. Untuk teks dan terjemahan Tanzil.net menyediakan teks Arab dengan hati-hati diperiksa dan banyak terjemahan, dan teks digunakan kembali oleh proyek lain. Qura.com mudah digunakan, dengan terjemahan berdampingan, audio dari beberapa pembaca dan tautan ke komentar. Membandingkan tiga versi Inggris dari ayat menunjukkan dengan cepat di mana Arab memungkinkan lebih dari satu membaca. M. A. S. Abdel Haleem terjemahan untuk Oxford University Press jelas bahasa Inggris modern; Marmaduke Pickthall 's lebih tua, lebih formal dan dekat dengan kata-kata tersebut; The Study Qur' an, diedit oleh Seyyed Hossein Nasr dan lainnya, menambahkan catatan ekstensif yang digambar oleh komentator klasik. Tidak ada terjemahan Al-Qur 'an itu sendiri. Ini adalah upaya pembaca untuk menyampaikan maknanya. Untuk bahasa Arab Corpus Islam Islam, dimulai di University of Leeds oleh Kais Dukes, menunjukkan tata bahasa dari kata teks dengan kata dan memungkinkan Anda melacak akar melalui setiap tempat itu terjadi. Ini adalah bantuan studi dengan sesekali analysis yang dapat diperdebatkan, sehingga memperlakukannya seperti Anda akan menjadi tata bahasa referensi yang baik. Corpus Coranicum, sebuah proyek dari Akademi Ilmu Berlin- Brandenburg, mengumpulkan informasi pada naskah awal, bacaan varian dan teks dari akhir jaman dahulu. Hal ini ilmiah dan sebagian dalam bahasa Jerman, dan berguna untuk pertanyaan tentang sejarah teks tertulis. Untuk pujian adalah di mana banyak pembaca sesat online, dengan mengangkat satu pendapat dan men",
+      "originalTitle": "Answered: What good blogs are out there on the Qur'an?",
+      "originalDescription": "In a Nutshell : Rather than rely on any one blog, combine a trustworthy text and translation site, a recognised commentary, an academic resource and a teacher. Quran.com, Tanzil, Corpus Coranicum and the Quranic Arabic Corpus are sound places to begin. - Check who stands behind a site before taking its interpretation. - Translations differ; compare more than one. - Online reading does not replace learning recitation from a person. For the text and translations Tanzil.net provides a carefully checked Arabic text and many translations, and its text is reused by other projects. Quran.com is easy to use, with translations side by side, audio from several reciters and links to commentary. Comparing three English versions of a verse shows quickly where the Arabic allows more than one reading. M. A. S. Abdel Haleem's translation for Oxford University Press is clear modern English; Marmaduke Pickthall's is older, more formal and close to the wording; The Study Quran , edited by Seyyed Hossein Nasr and others, adds extensive notes drawn from classical commentators. No translation is the Qur'an itself. It is one reader's attempt to convey its meaning. For the Arabic The Quranic Arabic Corpus, begun at the University of Leeds by Kais Dukes, shows the grammar of the text word by word and lets you trace a root through every place it occurs. It is a study aid with occasional debatable analyses, so treat it as you would a good reference grammar. Corpus Coranicum, a project of the Berlin-Brandenburg Academy of Sciences, gathers information on early manuscripts, variant readings and texts from late antiquity. It is scholarly and partly in German, and useful for questions about the history of the written text. For commentary Tafsir is where many readers go astray online, by lifting one opinion and presenting it as the only one. Altafsir.com, supported by the Royal Aal al-Bayt Institute in Jordan, offers a large library of commentaries from several schools, mostly in Arabic. In Englis",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis",
+        "Dakwah dan Ulama",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:30:12+00:00",
+      "originalUrl": "https://www.islamiqate.com/1737/what-good-blogs-are-out-there-on-the-quran?show=12131"
+    },
+    {
+      "id": "e9dae83f694b2b78",
+      "title": "Bagaimana Anda menemukan hidup di Amerika sebagai seorang Muslim?",
+      "description": "Dalam Nutshell: Bagi banyak Muslim Amerika menawarkan kebebasan luas untuk menyembah, belajar dan bekerja, bersama-sama dengan periode kecurigaan dan insiden prasangka. Pengalaman sangat bervariasi oleh negara dan kota, oleh ras dan oleh bagaimana terlihat orang berlatih. Kebebasan beragama memiliki konstitusional dan perlindungan hukum. - Penelitian mencatat baik diskriminasi dan dukungan ramah. - Latihan harian bisa dikelola dengan perencanaan dan sedikit penjelasan. Sebuah komunitas bervariasi Tidak ada khas Amerika Muslim. Komunitas ini termasuk keluarga Afrika-Amerika yang telah menjadi Muslim selama beberapa generasi, imigran dari Asia Selatan, dunia Arab, Iran, Afrika, dan tempat-tempat lain, Amerika mereka lahir anak-anak dan mengubah setiap latar belakang. Survei Pew 2017 menemukan bahwa tidak ada kelompok ras atau etnis yang terdiri dari mayoritas, dan bahwa sebagian besar orang dewasa lahir di Amerika Serikat. Itu berarti bahwa pinggiran kota Detroit dengan banyak masjid dan toko halal dan kota pedesaan kecil dengan tidak menawarkan kehidupan yang sangat berbeda. Jawaban ini diambil dari penelitian dan catatan publik, bukan dari ingatan satu orang. Berlatih setiap hari. Lima doa sehari-hari biasanya dapat dipasang di sekitar pekerjaan dan belajar. Banyak universitas, rumah sakit dan bandara memiliki ruang doa atau refleksi. Jumat doa jatuh dalam jam kerja, sehingga karyawan sering setuju istirahat makan siang lebih lama atau membuat waktu. Ramadhan di musim panas berarti panjang hari puasa, di musim dingin adalah lebih mudah. Dua festival Idul Fitri bukan liburan nasional, meskipun sejumlah distrik sekolah sekarang dekat untuk mereka atau alasan absen. Makanan halal dijual secara luas di kota-kota besar dan dapat ditemukan online di tempat lain. Islam sekolah, kelas akhir pekan dan kamp pemuda melayani keluarga, sementara kebanyakan anak-anak Muslim menghadiri negara biasa atau sekolah swasta. Hukum, bekerja dan belajar Amandemen Pertama melarang pemerint",
+      "originalTitle": "Answered: How do you find living in America as a Muslim?",
+      "originalDescription": "In a Nutshell : For many Muslims America offers wide freedom to worship, study and work, together with periods of suspicion and incidents of prejudice. Experience varies greatly by state and town, by race and by how visibly a person practises. - Religious freedom has constitutional and statutory protection. - Surveys record both discrimination and neighbourly support. - Daily practice is manageable with planning and a little explanation. A varied community There is no typical Muslim American. The community includes African-American families who have been Muslim for generations, immigrants from South Asia, the Arab world, Iran, Africa and elsewhere, their American-born children and converts of every background. Pew's 2017 survey found that no single racial or ethnic group made up a majority, and that a substantial share of adults were born in the United States. That variety means that a suburb of Detroit with many mosques and halal shops and a small rural town with none offer quite different lives. This answer is drawn from research and public record, not from one person's memories. Practising day to day The five daily prayers can usually be fitted around work and study. Many universities, hospitals and airports have prayer or reflection rooms. Friday prayer falls in working hours, so employees often agree a longer lunch break or make up time. Ramadan in summer means long fasting days; in winter it is easier. The two Eid festivals are not national holidays, though a number of school districts now close for them or excuse absence. Halal food is widely sold in large cities and can be found online elsewhere. Islamic schools, weekend classes and youth camps serve families, while most Muslim children attend ordinary state or private schools. The law, work and study The First Amendment forbids government to prohibit the free exercise of religion or to establish one. Employers covered by Title VII must accommodate religious practice unless it would cause undue hardship, a s",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Dunia Muslim",
+        "Haji dan Umrah"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:30:11+00:00",
+      "originalUrl": "https://www.islamiqate.com/1376/how-do-you-find-living-in-america-as-a-muslim?show=12126"
+    },
+    {
+      "id": "e5b7c7e042f49ee6",
+      "title": "Apa film terbaik dalam Islam?",
+      "description": "Dalam sebuah Nutshell: tempat yang baik untuk memulai adalah Pesan (1976) untuk kehidupan komunitas awal, Le Grand Voyage (2004) untuk ziarah dan keluarga, Al-Quran dengan hati (2011) untuk kenangan anak-anak dan Wadjda (2012) untuk kehidupan sehari-hari. Tidak ada film adalah sumber pengetahuan agama itu sendiri. Dramas sejarah compress dan menciptakan. / Periksa rating usia dan isi sebelum menonton dengan anak-anak. - Beberapa Muslim keberatan untuk potret tertentu, dan yang layak diketahui terlebih dahulu. Bagaimana untuk memilih dan apa yang digambarkan 'Film pada Islam' dapat berarti cerita tentang Muslim pertama, gambar kehidupan Muslim hari ini atau dokumenter menjelaskan keyakinan dan praktek. Ini membantu untuk memutuskan yang Anda inginkan. Sebuah drama dapat membuat periode yang jelas, tetapi juga memilih, memperpendek dan membayangkan. Perlakukan sebagai undangan untuk membaca dan bukan sebagai bukti apa yang terjadi. Catatan juga yang memproduksinya. Sebuah drama studio, epik yang didanai oleh negara bagian, kisah keluarga direktur independen dan animasi seorang pendeta memiliki tujuan yang berbeda, dan mengetahui tujuannya membantu menjelaskan apa yang dimasukkan dan apa yang ditinggalkan. Pembaca baru ini mungkin bertanya-tanya mengapa tokoh utama agama tidak muncul dalam film yang paling dikenal. Kebanyakan ulama Muslim memegang bahwa nabi tidak boleh digambarkan oleh aktor, untuk menghormati dan untuk menghindari menempel wajah dan cara kepada mereka yang akan ditemukan. Perluas ini ke teman terdekat. Pandangan yang berbeda antara komunitas, terutama tentang tokoh-tokoh lain, dan tradisi lukisan di Persia dan Turki kadang-kadang menunjukkan Nabi (saw), seringkali dengan terselubung wajah. Pentonton tidak harus menyelesaikan argumen untuk memahami mengapa beberapa keluarga akan menonton satu film dan bukan yang lain. Komunitas awal Pesan (1976), disutradarai oleh Moustapha Akkad, tetap yang terbaik diketahui. Ini menceritakan kisah dari wahyu pertama",
+      "originalTitle": "Answered: What are the best movies on Islam?",
+      "originalDescription": "In a Nutshell : Good places to start are The Message (1976) for the life of the early community, Le Grand Voyage (2004) for pilgrimage and family, Koran by Heart (2011) for children's memorisation and Wadjda (2012) for daily life. No film is a source of religious knowledge in itself. - Historical dramas compress and invent. - Check the age rating and content before watching with children. - Some Muslims object to certain portrayals, and that is worth knowing in advance. How to choose and what is depicted 'Films on Islam' can mean stories about the first Muslims, pictures of Muslim life today or documentaries explaining belief and practice. It helps to decide which you want. A drama can make a period vivid, but it also selects, shortens and imagines. Treat it as an invitation to read and not as evidence of what happened. Note also who produced it. A studio drama, a state-funded epic, an independent director's family story and a preacher's animation have different aims, and knowing the aim helps to explain what was put in and what was left out. Readers new to this may wonder why the central figure of a religion does not appear in its best known film. Most Muslim scholars hold that prophets should not be portrayed by actors, out of respect and to avoid attaching a face and manner to them which would be invented. Many extend this to the closest Companions. Views differ between communities, especially about other figures, and painting traditions in Persia and Turkey did at times show the Prophet (saw), often with the face veiled. A viewer does not have to settle the argument to understand why some families will watch one film and not another. The early community The Message (1976), directed by Moustapha Akkad, remains the best known. It tells the story from the first revelation to the conquest of Mecca and was made in separate English and Arabic versions. Following widespread Muslim practice, the Prophet (saw) is neither shown nor heard; scenes are filmed from his point ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Al-Qur'an dan Hadis",
+        "Haji dan Umrah",
+        "Masjid dan Peradaban",
+        "Akhir zaman",
+        "Dakwah dan Ulama"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:30:11+00:00",
+      "originalUrl": "https://www.islamiqate.com/1057/what-are-the-best-movies-on-islam?show=12128"
+    },
+    {
+      "id": "5fe43f721d7199ac",
+      "title": "Dapatkah Anda ceritakan tentang beberapa blog yang baik meliputi filsafat Islam?",
+      "description": "Dalam Nutshell: Untuk gratis dan terpercaya awal, membaca Stanford Ensiklopedia dari Filosophy pada pemikir individu dan mendengarkan sejarah Peter Adamson Filsafat Tanpa Gaps. Pindah dari ini ke rekan ilmiah dan kemudian untuk para pemikir 'sendiri bekerja dalam terjemahan. - Blogs datang dan pergi; referensi karya dan universal-linked proyek lama lagi. Filsafat (falsafa) dan teologi (kalam) tumpang tindih tapi tidak sama. - Baca kritis: beberapa situs mendorong garis tanpa mengatakan begitu. Mulai dengan pekerjaan referensi Sumber daya bebas yang paling diandalkan dalam bahasa Inggris adalah Stanford Encyclopedia dari Filsafat. Artikel ditulis oleh spesialis, ditinjau dan direvisi, dan masing-masing berakhir dengan bibliografi. Cari al- kindhi, al- Farabi, Ibnu Sina (Avicenna), al- Ghazali, Ibn Rushd (Averroes), Ibn Bajja, Ibnu Tufalil dan Mulla Sabra, atau entri broader pada filosofi dalam dunia Arab dan Islam. Tulisan ini dapat menuntut, tetapi memberitahu Anda apa yang sebenarnya tidak setuju oleh para ulama. Ensiklopedia Internet Filsafat, juga tinjauan bebas dan rekan, sering lebih mudah bagi pendatang baru. Membaca kedua artikel pada pemikir yang sama adalah cara yang baik untuk melihat di mana interpretasi dimulai. Dengar dan ikuti cerita podcast Peter Adamson, Sejarah Filsafat Tanpa Gaps, memiliki jangka panjang dari episode pendek tentang filsafat di dunia Islam, termasuk Yahudi dan penulis Kristen yang bekerja di dalamnya. It goes dalam rangka, sehingga pendengar melihat bagaimana satu argumen menjawab lain, dan tidak memperlakukan subjek sebagai berakhir dengan Ibn Rushd. Banyak episode termasuk wawancara dengan spesialis. Hal ini juga muncul dalam bentuk buku dari Oxford University Press. Tampilkan catatan biasanya daftar bacaan lebih lanjut, yang merupakan jalan pintas berguna untuk buku yang tepat pada pemikir tertentu. Sebuah podcast adalah cara yang menyenangkan, tapi berhenti sekarang dan kemudian untuk menuliskan argumen dalam kata-kata Anda send",
+      "originalTitle": "Answered: Can you tell me about some good blogs covering Islamic philosophy?",
+      "originalDescription": "In a Nutshell : For a free and reliable start, read the Stanford Encyclopedia of Philosophy on individual thinkers and listen to Peter Adamson's History of Philosophy Without Any Gaps. Move from these to a scholarly companion and then to the thinkers' own works in translation. - Blogs come and go; reference works and university-linked projects last longer. - Philosophy (falsafa) and theology (kalam) overlap but are not the same. - Read critically: some sites push a line without saying so. Start with a reference work The most dependable free resource in English is the Stanford Encyclopedia of Philosophy. Its articles are written by specialists, reviewed and revised, and each ends with a bibliography. Look up al-Kindi, al-Farabi, Ibn Sina (Avicenna), al-Ghazali, Ibn Rushd (Averroes), Ibn Bajja, Ibn Tufayl and Mulla Sadra, or the broader entry on philosophy in the Arabic and Islamic world. The writing can be demanding, but it tells you what scholars actually disagree about. The Internet Encyclopedia of Philosophy, also free and peer reviewed, is often a little easier for a newcomer. Reading both articles on the same thinker is a good way to notice where interpretation begins. Listen and follow a story Peter Adamson's podcast, History of Philosophy Without Any Gaps , has a long run of short episodes on philosophy in the Islamic world, including Jewish and Christian writers who worked within it. It goes in order, so a listener sees how one argument answers another, and it does not treat the subject as ending with Ibn Rushd. Many episodes include interviews with specialists. It has also appeared in book form from Oxford University Press. Show notes usually list further reading, which is a useful shortcut to the right book on a particular thinker. A podcast is a pleasant way in, but stop now and then to write down an argument in your own words. If you cannot, listen again or read the source. Books which work like a guide Three are worth knowing. The Cambridge Companion to ",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam",
+        "Dakwah dan Ulama",
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:30:11+00:00",
+      "originalUrl": "https://www.islamiqate.com/143/can-tell-about-some-good-blogs-covering-islamic-philosophy?show=12130"
+    },
+    {
+      "id": "1840b02206c229cf",
+      "title": "Apa rasanya menjadi seorang Muslim kulit putih di Inggris?",
+      "description": "Dalam Nutshell: Tidak ada pengalaman tunggal. Muslim kulit putih di Inggris meliputi perubahan dan orang-orang lahir ke dalam keluarga Muslim Balkan, Turki, Arab dan latar belakang lainnya. Penelitian dengan mengubah laporan kepuasan nyata dalam keyakinan bersama ketegangan dengan keluarga, perhatian yang tidak diinginkan dan, untuk beberapa, kesulitan menemukan tempat di kedua komunitas. - Muslim Putih adalah minoritas kecil antara Muslim Inggris. - Percakapan sering membutuhkan praktis dan dukungan sosial lama setelah hari mereka menerima Islam. - Banyak tergantung pada keluarga, lokal, seks dan gaun terlihat. Siapa yang dimaksudkan Frase mencakup orang yang sangat berbeda. Sebuah keluarga Bosnia atau Albania menetap di London mungkin putih dan Muslim selama beberapa generasi. Jadi mungkin orang Turki, Kurdi atau Arab keturunan yang menggambarkan diri mereka seperti itu. Lalu ada perubahan dari bahasa Inggris, Skotlandia, Welsh, Irlandia atau latar belakang Eropa lainnya, yang pengalamannya biasanya sesuai dengan pertanyaannya. Sensus 2021 mencatat sekitar 3,9 juta Muslim di Inggris dan Wales, sekitar 6,5 persen dari populasi, sebagian besar dari mereka dengan silsilah keluarga di Asia Selatan, Timur Tengah atau Afrika. Wajah putih di hari Jumat doa bisa karena itu masih menarik tampilan kedua di banyak kota, meskipun jauh lebih sedikit dalam masjid kota campuran. Jawaban ini menarik penelitian diterbitkan dan observasi umum. Ini bukan kesaksian satu orang, dan cerita sendiri mungkin berbeda. Apa penelitian telah menemukan Studi Inggris yang paling dikenal adalah Narratives of Conversion to Islam di Inggris: Perempuan Persepsi, diterbitkan pada tahun 2013 oleh Pusat Studi Islam di Cambridge dengan Proyek Baru Muslim di Markfield. Ini menarik pada diskusi dengan sekitar 50 wanita mengubah usia yang berbeda dan latar belakang. Karena mempelajari perempuan, tidak bisa berbicara untuk laki-laki. Salah satu temanya adalah perhatian yang tidak seimbang yang diberikan pa",
+      "originalTitle": "Answered: What is it like to be a white Muslim in Britain?",
+      "originalDescription": "In a Nutshell : There is no single experience. White Muslims in Britain include converts and people born into Muslim families of Balkan, Turkish, Arab and other backgrounds. Research with converts reports real satisfaction in the faith alongside strain with family, unwanted attention and, for some, difficulty finding a place in either community. - White Muslims are a small minority among British Muslims. - Converts often need practical and social support long after the day they accept Islam. - Much depends on family, locality, sex and visible dress. Who is meant The phrase covers very different people. A Bosnian or Albanian family settled in London may be white and Muslim for generations. So may people of Turkish, Kurdish or Arab descent who describe themselves that way on a form. Then there are converts from English, Scottish, Welsh, Irish or other European backgrounds, whose experience is usually what the question has in mind. The 2021 census recorded about 3.9 million Muslims in England and Wales, some 6.5 per cent of the population, most of them with family roots in South Asia, the Middle East or Africa. A white face at Friday prayers can therefore still attract a second look in many towns, though far less in a mixed city mosque. This answer draws on published research and general observation. It is not one person's testimony, and anyone's own story may differ. What research has found The best known British study is Narratives of Conversion to Islam in Britain: Female Perspectives , published in 2013 by the Centre of Islamic Studies at Cambridge with the New Muslims Project in Markfield. It drew on discussions with around 50 women converts of different ages and backgrounds. Because it studied women, it cannot speak for men. One of its themes was the unequal attention given to white converts. The project leader, Yasir Suleiman, noted that they could be treated as prizes and used as tokens, while African-Caribbean converts were often overlooked. Both responses fai",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis",
+        "Masjid dan Peradaban",
+        "Dunia Muslim",
+        "Keluarga dan Muslim"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:30:10+00:00",
+      "originalUrl": "https://www.islamiqate.com/2513/what-is-it-like-to-be-a-white-muslim-in-britain?show=12124"
+    },
+    {
+      "id": "c28ea6952514d324",
+      "title": "Apa itu Ka 'bah?",
+      "description": "Ka 'ba adalah batu berbentuk batu bangunan di pusat Masjid di Mekah. (Dan Alquran ini) yakni Alquran (menyeru manusia) lafal ayat ini berkedudukan menjadi Hal atau kata keterangan keadaan bagi dhamir yang terkandung di dalam lafal Tabnuuna (dan dikatakan) kepada orang-orang kafir: (\"Ia) yakni Nabi Muhammad (adalah termasuk orang yang dibesarkan oleh Ibrahim dan Ismail). Sesungguhnya yang demikian itu termasuk hal-hal yang diwajibkan (oleh Allah). - Muslim berjalan di sekitarnya tujuh kali dalam ritual tawa. - Lafal al-husna adalah bentuk muannats dari lafal al-ahsan. - Telah rusak dan dibangun kembali beberapa kali. Bangunan Ka' ba adalah sebuah lubang, kira-kira struktur kubik batu abu-abu, sekitar 13 meter tinggi, dengan sisi sekitar 11 sampai 13 meter. Namanya terkait dengan Arab untuk sesuatu yang cube- seperti atau dibesarkan. Memiliki satu pintu, diatur di atas permukaan tanah di sisi utara timur. Batu hitam ini tetap di sudut timur. Sebuah dinding melengkung rendah di samping satu wajah membungkus ruang yang disebut Hijr. Seluruh tertutup oleh kain hitam, kiwa, bordir dengan ayat-ayat dalam benang emas dan diganti setiap tahun. Interior ini polos: pilar yang mendukung atap, lampu gantung dan dinding yang telah berjajar dan ditulis oleh berbagai penguasa. Hal ini dibuka hanya kadang-kadang, terutama untuk mencuci. Tidak ada gambar, peninggalan atau objek ibadah di dalam. Apa yang Al-Qur 'an katakan (Sesungguhnya rumah yang mula-mula dibangun) untuk tempat ibadah (di Becca adalah tempat yang diberkati) tempat yang paling diberkati (dan petunjuk) maksudnya tempat yang dapat dijadikan sebagai tempat berlindung di surga. Di dalamnya terkandung pelajaran yang amat berharga bagi yang memiliki hati nurani bersih. Kami juga menyediakan sarana-sarana lain untuk mempertahankan hidup. (Dan) ingatlah (Ibrahim ketika ia diseru): (\" Hai manusia! Allah menjadikan rumah suci itu sebagai rujukan bagi seluruh makhluk dan tempat perlindungan yang damai. Muslim tidak terus bahwa ",
+      "originalTitle": "Answered: What is the Kaaba?",
+      "originalDescription": "In a Nutshell : The Ka'ba is the cube-shaped stone building at the centre of the Sacred Mosque in Mecca. The Qur'an calls it the first house of worship set up for people and says that it was raised by Ibrahim and Isma'il. It is the direction of Muslim prayer and the centre of the pilgrimage. - Muslims walk around it seven times in the rite of tawaf. - It is honoured as God's house, but it is not worshipped. - It has been damaged and rebuilt several times. The building The Ka'ba is a hollow, roughly cubic structure of grey stone, about 13 metres high, with sides of around 11 to 13 metres. Its name is linked to the Arabic for something cube-like or raised. It has one door, set above ground level on the north-east side. The black stone is fixed in the eastern corner. A low curved wall beside one face encloses a space called the Hijr. The whole is covered by a black cloth, the kiswa, embroidered with verses in gold thread and replaced each year. The interior is plain: pillars supporting the roof, hanging lamps and walls which have been lined and inscribed by various rulers. It is opened only occasionally, chiefly for washing. There is no image, relic or object of worship inside. What the Qur'an says The book places the Ka'ba at the beginning of public worship: Lo! the first Sanctuary appointed for mankind was that at Becca, a blessed place, a guidance to the peoples (Qur'an 3:96) It describes Ibrahim and his son raising its foundations while praying that God would accept the work (2:127), and says that the house was to be kept clean for those who circle it, stay in it and bow in prayer (2:125). Ibrahim was told to proclaim the pilgrimage, so that people would come on foot and on every lean mount from distant tracks (22:26-27). It calls it the Sacred House and a standard, or means of support, for people (5:97). Muslims do not hold that the stones have power of their own. The command is to 'worship the Lord of this House' (106:3). The caliph 'Umar kissed the black stone w",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis",
+        "Arab Saudi",
+        "Haji dan Umrah",
+        "Masjid dan Peradaban",
+        "Palestina"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:28:34+00:00",
+      "originalUrl": "https://www.islamiqate.com/1275/what-is-the-kaaba?show=12123"
+    },
+    {
+      "id": "c727613c4eb96f33",
+      "title": "Bisa Muslim menggunakan minyak CBD untuk tujuan medis?",
+      "description": "Dalam Nutshell: Banyak ulama mengizinkan produk CBD untuk kebutuhan medis asli jika tidak memabukkan, adalah sah di mana Anda tinggal, memiliki bahan-bahan hukum dan aman untuk Anda. Beberapa lebih berhati-hati, dan produk bervariasi. - Cannabis digunakan untuk mendapatkan mabuk dilarang; CBD adalah berbeda, tidak-memabukkan senyawa dari tanaman yang sama. - Di Inggris, THC dikendalikan ketat dan produk pangan CBD diatur sebagai makanan baru. - Bicara pada dokter atau apoteker dulu, terutama jika kau minum obat lagi. Apa CBD adalah Cannabis berisi banyak senyawa yang disebut ganja. Yang terutama bertanggung jawab untuk 'tinggi' adalah THC (tetrahydrocanabinol). CBD (ganja) itu lain, dan itu sendiri tidak memabukkan. Produk yang dijual sebagai minyak CBD adalah ekstrak tanaman, biasanya dilarutkan dalam minyak pembawa. Beberapa berisi CBD saja, sering disebut mengisolasi; lain, digambarkan sebagai spektrum penuh, menjaga rentang senyawa tanaman dan mungkin termasuk jejak THC. Perbedaan itu penting bagi hukum dan agama. Sebuah obat berlisensi yang terbuat dari CBD, diresepkan untuk bentuk tertentu epilepsi parah, adalah produk diuji kekuatan yang diketahui. Sebuah botol yang dibeli secara online mungkin berisi lebih atau kurang dari label mengatakan, dan kadang-kadang berisi hal-hal label tidak menyebutkan. Diambil dalam beberapa cara: seperti tetes di bawah lidah, dalam kapsul, dalam permen dan minuman dan krim yang dicampurkan ke kulit. Rutenya penting. Apa yang ditelan adalah makanan untuk tujuan regulasi dan, untuk tujuan agama, sesuatu dikonsumsi. Krim diterapkan secara eksternal, dan ulama umumnya lebih santai tentang penggunaan eksternal zat yang tidak ritual kotor. Posisi hukum di Inggris CBD itu sendiri bukan zat yang dikendalikan. THC adalah, dan produk yang berisi dalam lebih dari jumlah yang sangat terbatas toleransi hukum adalah ilegal untuk memiliki atau menjual. CBD dijual dalam makanan dan minuman, termasuk minyak diambil oleh mulut, diperlakukan sebag",
+      "originalTitle": "Answered: Can Muslims use CBD oil for medical purposes?",
+      "originalDescription": "In a Nutshell : Many scholars permit a CBD product for a genuine medical need if it does not intoxicate, is lawful where you live, has lawful ingredients and is safe for you. Some are more cautious, and products vary widely. - Cannabis used to get intoxicated is forbidden; CBD is a different, non-intoxicating compound from the same plant. - In the United Kingdom, THC is tightly controlled and CBD food products are regulated as novel foods. - Speak to a doctor or pharmacist first, especially if you take other medicines. What CBD is Cannabis contains many compounds called cannabinoids. The one chiefly responsible for the 'high' is THC (tetrahydrocannabinol). CBD (cannabidiol) is another, and on its own it does not intoxicate. Products sold as CBD oil are extracts of the plant, usually dissolved in a carrier oil. Some contain CBD alone, often called isolate; others, described as full spectrum, keep a range of the plant's compounds and may include a trace of THC. The difference matters for both law and religion. A licensed medicine made from CBD, prescribed for particular forms of severe epilepsy, is a tested product of known strength. A bottle bought online may contain more or less than the label says, and sometimes contains things the label does not mention. It is taken in several ways: as drops under the tongue, in capsules, in chewable sweets and drinks and in creams applied to the skin. The route matters. What is swallowed is food for regulatory purposes and, for religious purposes, something consumed. A cream is applied externally, and scholars are generally more relaxed about external use of substances that are not ritually impure. The legal position in the United Kingdom CBD itself is not a controlled substance. THC is, and a product containing it in more than the very limited amounts the law tolerates is illegal to possess or sell. CBD sold in food and drink, including oils taken by mouth, is treated as a novel food, which needs authorisation. In September 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis",
+        "Dakwah dan Ulama"
+      ],
+      "source": "Islamiqate",
+      "sources": [
+        "Islamiqate"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-29T20:26:24+00:00",
+      "originalUrl": "https://www.islamiqate.com/6697/can-muslims-use-cbd-oil-for-medical-purposes?show=12122"
     },
     {
       "id": "e89e9100838d5723",
@@ -586,7 +1237,8 @@
       "source": "Saudi Gazette",
       "sources": [
         "Saudi Gazette",
-        "The Islamic Information"
+        "The Islamic Information",
+        "Ajel Indonesia"
       ],
       "country": "Saudi Arabia",
       "sourceCountry": "Saudi Arabia",
@@ -12403,634 +13055,6 @@
       "region": "",
       "publishedAt": "2026-12-24T08:21:44+00:00",
       "originalUrl": "https://news.detik.com/berita/d-8812248/wni-calo-hajar-aswad-di-masjidil-haram-ditangkap"
-    },
-    {
-      "id": "35fb95112cf96fb1",
-      "title": "Guru besar UMY usul pilkada lewat DPRD demi moral publik",
-      "description": "Guru Besar Ilmu Politik Universitas Muhammadiyah Yogyakarta (UMY) Ridho Al-Hamdi mengusulkan pemilihan kepala daerah ...",
-      "originalTitle": "Guru besar UMY usul pilkada lewat DPRD demi moral publik",
-      "originalDescription": "Guru Besar Ilmu Politik Universitas Muhammadiyah Yogyakarta (UMY) Ridho Al-Hamdi mengusulkan pemilihan kepala daerah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000414222.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T08:11:59+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935973/guru-besar-umy-usul-pilkada-lewat-dprd-demi-moral-publik"
-    },
-    {
-      "id": "02c0db4b5785ef0f",
-      "title": "Pakar UMY sebut regenerasi petani muda jadi tantangan ketahanan pangan",
-      "description": "Dekan Fakultas Pertanian Universitas Muhammadiyah Yogyakarta (UMY) Innaka Ageng Rineksane menyebutkan bahwa porsi ...",
-      "originalTitle": "Pakar UMY sebut regenerasi petani muda jadi tantangan ketahanan pangan",
-      "originalDescription": "Dekan Fakultas Pertanian Universitas Muhammadiyah Yogyakarta (UMY) Innaka Ageng Rineksane menyebutkan bahwa porsi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000414231.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T08:10:38+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935967/pakar-umy-sebut-regenerasi-petani-muda-jadi-tantangan-ketahanan-pangan"
-    },
-    {
-      "id": "5691c4bfbdde2103",
-      "title": "Sambut libur Nataru, BRI hadirkan promo cashback dan diskon di berbagai merchant",
-      "description": "Liburan Natal dan Tahun Baru menjadi salah satu momen yang dinantikan banyak orang untuk melepas penat setelah ...",
-      "originalTitle": "Sambut libur Nataru, BRI hadirkan promo cashback dan diskon di berbagai merchant",
-      "originalDescription": "Liburan Natal dan Tahun Baru menjadi salah satu momen yang dinantikan banyak orang untuk melepas penat setelah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/1000114092.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T08:05:01+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935961/sambut-libur-nataru-bri-hadirkan-promo-cashback-dan-diskon-di-berbagai-merchant"
-    },
-    {
-      "id": "7f089fe60257a366",
-      "title": "Ketika Nabi Muhammad dan Para Sahabat Menjaga Hubungan dengan Umat Berbeda Agama",
-      "description": "Nabi Muhammad dan para sahabat memberi teladan hidup rukun dengan umat berbeda agama. Sikap itu tercermin dalam dialog, ibadah, dan perlindungan.",
-      "originalTitle": "Ketika Nabi Muhammad dan Para Sahabat Menjaga Hubungan dengan Umat Berbeda Agama",
-      "originalDescription": "Nabi Muhammad dan para sahabat memberi teladan hidup rukun dengan umat berbeda agama. Sikap itu tercermin dalam dialog, ibadah, dan perlindungan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/muhammad-nu-online_1798105995.webp",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T08:00:29+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/ketika-nabi-muhammad-dan-para-sahabat-menjaga-hubungan-dengan-umat-berbeda-agama-Yptx7"
-    },
-    {
-      "id": "c6e9fde787edeaf8",
-      "title": "Ketum MUI Apresiasi Polri Berantas Judol, Doakan Kapolri Dilindungi Allah",
-      "description": "Ketua MUI Anwar Iskandar apresiasi Polri dalam pemberantasan judi online dan pinjaman online. Dia mendorong tindakan tegas terhadap sindikat tersebut.",
-      "originalTitle": "Ketum MUI Apresiasi Polri Berantas Judol, Doakan Kapolri Dilindungi Allah",
-      "originalDescription": "Ketua MUI Anwar Iskandar apresiasi Polri dalam pemberantasan judi online dan pinjaman online. Dia mendorong tindakan tegas terhadap sindikat tersebut.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/01/28/ketum-mui-kh-anwar-iskandar-1769590840364_169.jpeg?w=360&q=90",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T07:59:58+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8812196/ketum-mui-apresiasi-polri-berantas-judol-doakan-kapolri-dilindungi-allah"
-    },
-    {
-      "id": "2c855ded229b1d98",
-      "title": "Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi?",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Pelaksanaan salat Idulfitri dan Iduladha di rumah selama pandemi COVID-19 pernah menimbulkan pertanyaan di tengah umat Islam. Sebab, Nabi Muhammad Saw tidak pernah diriwayatkan melaksanakan salat Id di rumah. Lantas, apakah praktik tersebut bertentangan dengan sunah Nabi? Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan persoalan tersebut melalui konsep sunah tarkiyah dalam […] The post Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi? appeared first on Muhammadiyah .",
-      "originalTitle": "Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi?",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Pelaksanaan salat Idulfitri dan Iduladha di rumah selama pandemi COVID-19 pernah menimbulkan pertanyaan di tengah umat Islam. Sebab, Nabi Muhammad Saw tidak pernah diriwayatkan melaksanakan salat Id di rumah. Lantas, apakah praktik tersebut bertentangan dengan sunah Nabi? Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan persoalan tersebut melalui konsep sunah tarkiyah dalam […] The post Mengapa Salat Id di Rumah Selama COVID-19 Tidak Bertentangan dengan Sunah Nabi? appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/Jelang-Ramadan-Perlukah-Salat-Arbain-Dilakukan-di-luar-Masjid-Nabawi.jpg",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T07:40:09+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/mengapa-salat-id-di-rumah-selama-covid-19-tidak-bertentangan-dengan-sunah-nabi"
-    },
-    {
-      "id": "aaa1040dd95a1e28",
-      "title": "Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan kedudukan sunah tarkiyah dalam bangunan sunah Nabi dan penggunaannya sebagai salah satu argumentasi hukum dalam Manhaj Tarjih Muhammadiyah. Penjelasan tersebut disampaikan dalam Pengajian Tarjih edisi ke-378, Rabu (23/12). Syamsul menerangkan, sunah secara umum terbagi menjadi tiga bentuk, yaitu sunah qauliyah, fi’liyah, dan taqririyah. Sunah […] The post Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah appeared first on Muhammadiyah .",
-      "originalTitle": "Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA — Ketua Pimpinan Pusat (PP) Muhammadiyah Syamsul Anwar menjelaskan kedudukan sunah tarkiyah dalam bangunan sunah Nabi dan penggunaannya sebagai salah satu argumentasi hukum dalam Manhaj Tarjih Muhammadiyah. Penjelasan tersebut disampaikan dalam Pengajian Tarjih edisi ke-378, Rabu (23/12). Syamsul menerangkan, sunah secara umum terbagi menjadi tiga bentuk, yaitu sunah qauliyah, fi’liyah, dan taqririyah. Sunah […] The post Syamsul Anwar Jelaskan Kedudukan Sunah Tarkiyah dalam Manhaj Tarjih Muhammadiyah appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/Syamsul-Anwar-3.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T07:31:35+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/syamsul-anwar-jelaskan-kedudukan-sunah-tarkiyah-dalam-manhaj-tarjih-muhammadiyah"
-    },
-    {
-      "id": "99a1296c19449818",
-      "title": "Muhammadiyah Apresiasi Polri Sikat Sindikat Judol: Bikin Rakyat Susah",
-      "description": "PP Muhammadiyah apresiasi Polri yang membongkar sindikat judol dan pinjol. Mereka mendukung tindakan tegas untuk melindungi masyarakat dari dampak negatifnya.",
-      "originalTitle": "Muhammadiyah Apresiasi Polri Sikat Sindikat Judol: Bikin Rakyat Susah",
-      "originalDescription": "PP Muhammadiyah apresiasi Polri yang membongkar sindikat judol dan pinjol. Mereka mendukung tindakan tegas untuk melindungi masyarakat dari dampak negatifnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/30/ketua-pp-muhammadiyah-dadang-kahmad-1774849318503_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T07:18:11+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8812119/muhammadiyah-apresiasi-polri-sikat-sindikat-judol-bikin-rakyat-susah"
-    },
-    {
-      "id": "87fe4ee4655082b0",
-      "title": "Menteri Luar Negeri Bahas Perkembangan Regional dengan Menlu Pakistan",
-      "description": "Menteri Luar Negeri Pangeran Faisal bin Farhan bin Abdullah menerima telepon dari Wakil Perdana Menteri sekaligus Menteri Luar Negeri Republik Islam Pakistan, Senator Muhammad Ishaq Dar.",
-      "originalTitle": "Menteri Luar Negeri Bahas Perkembangan Regional dengan Menlu Pakistan",
-      "originalDescription": "Menteri Luar Negeri Pangeran Faisal bin Farhan bin Abdullah menerima telepon dari Wakil Perdana Menteri sekaligus Menteri Luar Negeri Republik Islam Pakistan, Senator Muhammad Ishaq Dar.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798094308577-cPgEjN0P.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T06:46:56+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/haq9xpykj"
-    },
-    {
-      "id": "16e429125176fceb",
-      "title": "KH Ma’ruf Amin Kenang Gus Dur Gemar Sowan dan Mendengarkan Nasihat Ulama",
-      "description": "KH Ma’ruf Amin mengenang Gus Dur gemar sowan kepada ulama dan menyerap nasihat kiai. Ia mengajak nahdliyin menjaga keteguhan paham serta tradisi NU.",
-      "originalTitle": "KH Ma’ruf Amin Kenang Gus Dur Gemar Sowan dan Mendengarkan Nasihat Ulama",
-      "originalDescription": "KH Ma’ruf Amin mengenang Gus Dur gemar sowan kepada ulama dan menyerap nasihat kiai. Ia mengajak nahdliyin menjaga keteguhan paham serta tradisi NU.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/maruf-amin_1798094168.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T06:30:00+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/kh-ma-ruf-amin-kenang-gus-dur-gemar-sowan-dan-mendengarkan-nasihat-ulama-RkVnW"
-    },
-    {
-      "id": "4beba1a8a8aa5ca5",
-      "title": "Menjaga surplus, membuka pasar dunia",
-      "description": "Perdagangan luar negeri menjadi salah satu sektor yang mencatatkan sejumlah perkembangan sepanjang 2026. Di tengah ...",
-      "originalTitle": "Menjaga surplus, membuka pasar dunia",
-      "originalDescription": "Perdagangan luar negeri menjadi salah satu sektor yang mencatatkan sejumlah perkembangan sepanjang 2026. Di tengah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2025/09/26/IMG_1865.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T06:12:55+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935796/menjaga-surplus-membuka-pasar-dunia"
-    },
-    {
-      "id": "1c745088fd5c78f5",
-      "title": "Khutbah Jumat: Ketika Hidup Berjalan Tidak Sesuai Harapan",
-      "description": "Ketika hidup tidak sesuai harapan, Islam mengajarkan kita untuk bersikap qana’ah, ridha, dan berprasangka baik kepada Allah tanpa berhenti berikhtiar.",
-      "originalTitle": "Khutbah Jumat: Ketika Hidup Berjalan Tidak Sesuai Harapan",
-      "originalDescription": "Ketika hidup tidak sesuai harapan, Islam mengajarkan kita untuk bersikap qana’ah, ridha, dan berprasangka baik kepada Allah tanpa berhenti berikhtiar.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-23_1798069942.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T06:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-ketika-hidup-berjalan-tidak-sesuai-harapan-0tvT9"
-    },
-    {
-      "id": "6c81d427edd6a3f0",
-      "title": "Muslim Ikut Belanja Promo Natal dan Tahun Baru, Apakah Halal?",
-      "description": "Menjelang Natal dan tahun baru 2027 Masehi, banyak marketplace dan toko di supermarket menawarkan diskon menarik. Meski demikian, apakah sebagai Muslim kita boleh ikut memanfaatkan promo tersebut? Pakar Fikih Muamalah, Ustaz...",
-      "originalTitle": "Muslim Ikut Belanja Promo Natal dan Tahun Baru, Apakah Halal?",
-      "originalDescription": "Menjelang Natal dan tahun baru 2027 Masehi, banyak marketplace dan toko di supermarket menawarkan diskon menarik. Meski demikian, apakah sebagai Muslim kita boleh ikut memanfaatkan promo tersebut? Pakar Fikih Muamalah, Ustaz...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ustaz-oni-sahroni-_190520152654-131.jpg",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T05:46:18+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqjc16483/muslim-ikut-belanja-promo-natal-dan-tahun-baru-apakah-halal"
-    },
-    {
-      "id": "b56704258e3671ae",
-      "title": "Baznas kirim 100.000 liter air bersih amanah warga RI untuk Palestina",
-      "description": "Badan Amil Zakat Nasional (Baznas) RI menyalurkan amanah masyarakat Indonesia berupa 100.000 liter air bersih ke ...",
-      "originalTitle": "Baznas kirim 100.000 liter air bersih amanah warga RI untuk Palestina",
-      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI menyalurkan amanah masyarakat Indonesia berupa 100.000 liter air bersih ke ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG_20261224_094109.jpg-1.jpeg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Ekonomi Syariah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T05:25:42+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935733/baznas-kirim-100000-liter-air-bersih-amanah-warga-ri-untuk-palestina"
-    },
-    {
-      "id": "9aefdb43b275086d",
-      "title": "Baznas salurkan 2.000 porsi makanan untuk pengungsi Palestina",
-      "description": "Badan Amil Zakat Nasional (Baznas) RI kembali mendistribusikan 2.000 porsi makanan hangat kepada warga Palestina di ...",
-      "originalTitle": "Baznas salurkan 2.000 porsi makanan untuk pengungsi Palestina",
-      "originalDescription": "Badan Amil Zakat Nasional (Baznas) RI kembali mendistribusikan 2.000 porsi makanan hangat kepada warga Palestina di ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/IMG_20261224_094148.jpg.jpeg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina",
-        "Ekonomi Syariah"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T05:22:12+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5935730/baznas-salurkan-2000-porsi-makanan-untuk-pengungsi-palestina"
-    },
-    {
-      "id": "e804f7cd4c714c2c",
-      "title": "Khofifah Kenang Perhatian Ibunda Gus Dur terhadap Kesejahteraan Keluarga",
-      "description": "Khofifah mengenang perhatian Nyai Sholihah terhadap keluarga dan kesejahteraan. Amanah itu menjadi salah satu jalan pengabdiannya di BKKBN RI.",
-      "originalTitle": "Khofifah Kenang Perhatian Ibunda Gus Dur terhadap Kesejahteraan Keluarga",
-      "originalDescription": "Khofifah mengenang perhatian Nyai Sholihah terhadap keluarga dan kesejahteraan. Amanah itu menjadi salah satu jalan pengabdiannya di BKKBN RI.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/khofifah-haul-gus-dur_1798085628.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T04:30:09+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/khofifah-kenang-perhatian-ibunda-gus-dur-terhadap-kesejahteraan-keluarga-0y6HM"
-    },
-    {
-      "id": "a432cc3562bf3720",
-      "title": "Haedar Nashir: Spiritualitas Keagamaan Harus Berdampak bagi Kehidupan Kebangsaan",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, mengajak umat Kristiani menjadikan momentum Natal sebagai wahana untuk menumbuhkan spiritualitas luhur yang diwujudkan melalui cinta kasih terhadap sesama, toleransi, persaudaraan, dan kebersamaan dalam kehidupan beragama maupun berbangsa. Pesan tersebut disampaikan Haedar pada Kamis (24/12) di Yogyakarta. Menurutnya, nilai-nilai luhur yang tumbuh dalam kehidupan […] The post Haedar Nashir: Spiritualitas Keagamaan Harus Berdampak bagi Kehidupan Kebangsaan appeared first on Muhammadiyah .",
-      "originalTitle": "Haedar Nashir: Spiritualitas Keagamaan Harus Berdampak bagi Kehidupan Kebangsaan",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, mengajak umat Kristiani menjadikan momentum Natal sebagai wahana untuk menumbuhkan spiritualitas luhur yang diwujudkan melalui cinta kasih terhadap sesama, toleransi, persaudaraan, dan kebersamaan dalam kehidupan beragama maupun berbangsa. Pesan tersebut disampaikan Haedar pada Kamis (24/12) di Yogyakarta. Menurutnya, nilai-nilai luhur yang tumbuh dalam kehidupan […] The post Haedar Nashir: Spiritualitas Keagamaan Harus Berdampak bagi Kehidupan Kebangsaan appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/10/Refleksi-Akhir-Tahun-Haedar-Nashir.png",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T04:03:59+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-spiritualitas-keagamaan-harus-berdampak-bagi-kehidupan-kebangsaan"
-    },
-    {
-      "id": "15a1ffad1f915caf",
-      "title": "Khutbah Jumat: Menemukan Ketenangan tanpa Bergantung pada Pujian Manusia",
-      "description": "Dewasa ini, tidak sedikit orang menggantungkan suasana hatinya pada penilaian orang lain.",
-      "originalTitle": "Khutbah Jumat: Menemukan Ketenangan tanpa Bergantung pada Pujian Manusia",
-      "originalDescription": "Dewasa ini, tidak sedikit orang menggantungkan suasana hatinya pada penilaian orang lain.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/mukjizat-al-quran_1798070972.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T04:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-menemukan-ketenangan-tanpa-bergantung-pada-pujian-manusia-WsgLN"
-    },
-    {
-      "id": "316fad3b0eb0eb12",
-      "title": "Muhammadiyah Perluas Kiprah Kemanusiaan dan Perdamaian hingga Tingkat Global",
-      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Muhammadiyah tidak pernah berhenti memperluas kiprahnya dalam usaha advokasi serta merespons berbagai persoalan kemanusiaan dan perdamaian global. Tidak hanya melalui penyaluran bantuan kemanusiaan, Muhammadiyah juga mengembangkan program pembangunan kapasitas masyarakat, khususnya generasi muda yang terdampak konflik di berbagai belahan dunia. Hal tersebut disampaikan Sekretaris Lembaga Hubungan dan Kerja Sama Internasional Pimpinan Pusat […] The post Muhammadiyah Perluas Kiprah Kemanusiaan dan Perdamaian hingga Tingkat Global appeared first on Muhammadiyah .",
-      "originalTitle": "Muhammadiyah Perluas Kiprah Kemanusiaan dan Perdamaian hingga Tingkat Global",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Muhammadiyah tidak pernah berhenti memperluas kiprahnya dalam usaha advokasi serta merespons berbagai persoalan kemanusiaan dan perdamaian global. Tidak hanya melalui penyaluran bantuan kemanusiaan, Muhammadiyah juga mengembangkan program pembangunan kapasitas masyarakat, khususnya generasi muda yang terdampak konflik di berbagai belahan dunia. Hal tersebut disampaikan Sekretaris Lembaga Hubungan dan Kerja Sama Internasional Pimpinan Pusat […] The post Muhammadiyah Perluas Kiprah Kemanusiaan dan Perdamaian hingga Tingkat Global appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/12/muhammadiyah-perluas-kiprah-kemanusiaan-dan-perdamaian-hingga-tingkat-global.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T03:16:34+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-perluas-kiprah-kemanusiaan-dan-perdamaian-hingga-tingkat-global"
-    },
-    {
-      "id": "837ae16f7c3e6c55",
-      "title": "Muhammadiyah Kian Dipercaya dan Menjadi Harapan Publik",
-      "description": "MUHAMMADIYAH.OR.ID, MALANG – Dalam pemantauan Drone Emprit, ketika banyak institusi sosial, politik, pemerintah, termasuk beberapa ormas mengalami penurunan kepercayaan dan sentimen negatif, Muhammadiyah justru semakin dipercaya dan menjadi harapan publik. Hal itu disampaikan Founder Drone Emprit, sekaligus Wakil Ketua Majelis Pustaka Informasi (MPI) Pimpinan Pusat (PP) Muhammadiyah, Ismail Fahmi pada Selasa (22/12) dalam Refleksi Akhir […] The post Muhammadiyah Kian Dipercaya dan Menjadi Harapan Publik appeared first on Muhammadiyah .",
-      "originalTitle": "Muhammadiyah Kian Dipercaya dan Menjadi Harapan Publik",
-      "originalDescription": "MUHAMMADIYAH.OR.ID, MALANG – Dalam pemantauan Drone Emprit, ketika banyak institusi sosial, politik, pemerintah, termasuk beberapa ormas mengalami penurunan kepercayaan dan sentimen negatif, Muhammadiyah justru semakin dipercaya dan menjadi harapan publik. Hal itu disampaikan Founder Drone Emprit, sekaligus Wakil Ketua Majelis Pustaka Informasi (MPI) Pimpinan Pusat (PP) Muhammadiyah, Ismail Fahmi pada Selasa (22/12) dalam Refleksi Akhir […] The post Muhammadiyah Kian Dipercaya dan Menjadi Harapan Publik appeared first on Muhammadiyah .",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/10/bendera-muhammadiyah.jpeg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muhammadiyah",
-      "sources": [
-        "Muhammadiyah"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T03:13:20+00:00",
-      "originalUrl": "https://muhammadiyah.or.id/2026/12/muhammadiyah-kian-dipercaya-dan-menjadi-harapan-publik"
-    },
-    {
-      "id": "d1b12f8e0ceb0c0b",
-      "title": "Kamar Dagang Madinah Bahas Pengembangan Sektor Haji dan Umrah serta Peningkatan Kualitas Layanan",
-      "description": "Kamar Dagang Madinah melalui Komite Haji dan Umrah menggelar pertemuan antara Komite Nasional Pelayanan Jemaah di Federasi Kamar Dagang Saudi dan pelaku sektor haji dan umrah Madinah.",
-      "originalTitle": "Kamar Dagang Madinah Bahas Pengembangan Sektor Haji dan Umrah serta Peningkatan Kualitas Layanan",
-      "originalDescription": "Kamar Dagang Madinah melalui Komite Haji dan Umrah menggelar pertemuan antara Komite Nasional Pelayanan Jemaah di Federasi Kamar Dagang Saudi dan pelaku sektor haji dan umrah Madinah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798061293173-2GoD0QSY.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-24T03:09:49+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/zlk97gapx"
-    },
-    {
-      "id": "db46f9f6395dc10c",
-      "title": "87 Persen Calon Jamaah Haji Jatim Telah Lunasi Biaya Haji",
-      "description": "KEDIRI -- Kantor Wilayah Kementerian Haji dan Umrah Provinsi Jawa Timur mencatat sekitar 87 persen dari total 42.409 calon haji asal provinsi ini telah melunasi Biaya Perjalanan Ibadah Haji...",
-      "originalTitle": "87 Persen Calon Jamaah Haji Jatim Telah Lunasi Biaya Haji",
-      "originalDescription": "KEDIRI -- Kantor Wilayah Kementerian Haji dan Umrah Provinsi Jawa Timur mencatat sekitar 87 persen dari total 42.409 calon haji asal provinsi ini telah melunasi Biaya Perjalanan Ibadah Haji...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/099023200-1780331347-830-556.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:46:31+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqj3pj366/87-persen-calon-jamaah-haji-jatim-telah-lunasi-biaya-haji"
-    },
-    {
-      "id": "9a0f59d9cd8afcd7",
-      "title": "Meneladani Semangat Ilmuwan Muslim dalam Menuntut Ilmu di Era Digital",
-      "description": "JAKARTA -- Kemajuan teknologi digital membuat manusia semakin mudah memperoleh informasi. Melalui telepon genggam, berbagai pengetahuan dapat diakses dalam hitungan detik. Kehadiran kecerdasan buatan atau artificial intelligence (AI) bahkan...",
-      "originalTitle": "Meneladani Semangat Ilmuwan Muslim dalam Menuntut Ilmu di Era Digital",
-      "originalDescription": "JAKARTA -- Kemajuan teknologi digital membuat manusia semakin mudah memperoleh informasi. Melalui telepon genggam, berbagai pengetahuan dapat diakses dalam hitungan detik. Kehadiran kecerdasan buatan atau artificial intelligence (AI) bahkan...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ulama-hadits-ilustrasi-_140219113532-356.jpg",
-      "category": "Sains dan Teknologi Islam",
-      "tags": [
-        "Sains dan Teknologi Islam"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:40:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqj35g430/meneladani-semangat-ilmuwan-muslim-dalam-menuntut-ilmu-di-era-digital"
-    },
-    {
-      "id": "597601a4066309c6",
-      "title": "Temui Wapres Diyanet, Wamenhaj Pelajari Skema Fullboard Layanan Syarikah Turki",
-      "description": "JAKARTA — Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak bertemu Wakil Presiden Diyanet Turki, Fatih Mehmet Karaca, di Istanbul, Turki, yang menjadi bagian dari upaya Indonesia mempelajari strategi...",
-      "originalTitle": "Temui Wapres Diyanet, Wamenhaj Pelajari Skema Fullboard Layanan Syarikah Turki",
-      "originalDescription": "JAKARTA — Wakil Menteri Haji dan Umrah Dahnil Anzar Simanjuntak bertemu Wakil Presiden Diyanet Turki, Fatih Mehmet Karaca, di Istanbul, Turki, yang menjadi bagian dari upaya Indonesia mempelajari strategi...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261111082450-613.png",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:35:33+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqj379483/temui-wapres-diyanet-wamenhaj-pelajari-skema-fullboard-layanan-syarikah-turki"
-    },
-    {
-      "id": "c4c6647b15839421",
-      "title": "Baru Diresmikan, Ruang Sholat Umat Islam di Serbia Utara Dirusak",
-      "description": "BELGRADO -- Sebuah ruang shalat Muslim yang baru dibuka di Serbia utara menjadi sasaran vandalisme berupa kepala babi dan grafiti bernada ancaman. Hal itu memicu kecaman keras dari organisasi...",
-      "originalTitle": "Baru Diresmikan, Ruang Sholat Umat Islam di Serbia Utara Dirusak",
-      "originalDescription": "BELGRADO -- Sebuah ruang shalat Muslim yang baru dibuka di Serbia utara menjadi sasaran vandalisme berupa kepala babi dan grafiti bernada ancaman. Hal itu memicu kecaman keras dari organisasi...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/islamofobia-ilustrasi-_120501141404-460.jpg",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-24T02:25:03+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqj2pr430/baru-diresmikan-ruang-sholat-umat-islam-di-serbia-utara-dirusak"
     }
   ]
 }
