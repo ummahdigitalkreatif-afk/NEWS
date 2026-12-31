@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-31T11:47:44.553191+00:00",
+  "lastUpdated": "2026-12-31T12:20:24.336075+00:00",
   "total": 500,
-  "newArticles": 142,
+  "newArticles": 155,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 17,
-  "sourcesFailed": 3,
+  "sourcesSucceeded": 19,
+  "sourcesFailed": 1,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 0,
-      "filtered": 25,
-      "filteredFootball": 3,
+      "accepted": 1,
+      "filtered": 24,
+      "filteredFootball": 2,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -26,8 +26,8 @@
       "accepted": 1,
       "filtered": 31,
       "filteredFootball": 0,
-      "translated": 30,
-      "translationPartial": 2,
+      "translated": 32,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -85,23 +85,23 @@
       "raw": 20,
       "accepted": 5,
       "filtered": 15,
-      "filteredFootball": 0,
-      "translated": 19,
+      "filteredFootball": 1,
+      "translated": 20,
       "translationPartial": 0,
-      "translationFailed": 1,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 100,
+      "accepted": 2,
+      "filtered": 98,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
+      "error": null
     },
     {
       "name": "Muhammadiyah",
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 2,
       "filtered": 48,
-      "filteredFootball": 10,
+      "filteredFootball": 7,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 1,
-      "filtered": 9,
+      "accepted": 0,
+      "filtered": 10,
       "filteredFootball": 1,
       "translated": 9,
       "translationPartial": 1,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 2,
+      "accepted": 4,
+      "filtered": 46,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -225,15 +225,15 @@
     },
     {
       "name": "Muslim World League",
-      "status": "error",
-      "raw": 0,
-      "accepted": 0,
-      "filtered": 0,
+      "status": "success",
+      "raw": 10,
+      "accepted": 9,
+      "filtered": 1,
       "filteredFootball": 0,
-      "translated": 0,
+      "translated": 9,
       "translationPartial": 0,
-      "translationFailed": 0,
-      "error": "HTTPSConnectionPool(host='themwl.org', port=443): Read timed out. (read timeout=25)"
+      "translationFailed": 1,
+      "error": null
     },
     {
       "name": "Arab News",
@@ -252,16 +252,93 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 208,
+    "translatedArticles": 205,
     "partialArticles": 0,
     "failedArticles": 2,
-    "cacheEntries": 17449
+    "cacheEntries": 17508
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "05ea89d1dbf24c1e",
+      "title": "Khutbah Jumat: Muhasabah Pergantian Tahun",
+      "description": "Khutbah Jumat ini mengajak umat Islam menjadikan pergantian tahun sebagai momentum muhasabah, memperbaiki diri, dan mempersiapkan bekal akhirat.",
+      "originalTitle": "Khutbah Jumat: Muhasabah Pergantian Tahun",
+      "originalDescription": "Khutbah Jumat ini mengajak umat Islam menjadikan pergantian tahun sebagai momentum muhasabah, memperbaiki diri, dan mempersiapkan bekal akhirat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-19_1798716842.webp",
+      "category": "Akhir zaman",
+      "tags": [
+        "Akhir zaman"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T11:35:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-muhasabah-pergantian-tahun-TX7cg"
+    },
+    {
+      "id": "b7405d45587f6be8",
+      "title": "Jalan Mohamed Salah: Wali Kota Membela Usulan Mengganti Nama Jalan Menjadi Nama Pemain Sepak Bola",
+      "description": "Penyerang Mesir telah membantu tim Liga Super Turki Trabzonspor dalam perjuangan mereka merebut gelar.",
+      "originalTitle": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+      "originalDescription": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?resize=1200%2C630&quality=80",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T11:31:33+00:00",
+      "originalUrl": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig"
+    },
+    {
+      "id": "e150640c50f7ae5d",
+      "title": "Raja Salman mengundang Sultan Oman dan Emir dari Kuwait ke Konferensi GCC Riyadh",
+      "description": "RIYADH - Penjaga dari dua Masjid Suci Raja Salman telah mengirim pesan tertulis kepada Sultan Haitham bin Tarik dari Oman, mengundangnya untuk menghadiri sesi tetap ke-47 dari Dewan Kolaborasi Teluk (GCC), dijadwalkan diadakan di Riyadh pada hari Kamis, 7 Januari 2027. Duta Besar Saudi kepada Sultanat Oman Ibrahim bin Saad bin Bishan menyampaikan pesan tersebut kepada Menteri Luar Negeri Omani Sayyid Badar bin Hamad Albusaidi selama pertemuan mereka di Muscat. Raja Salman juga mengirim pesan tertulis untuk Emir dari Kuwait Sheikh Meshal Al- Ahmad Al- Jaber Al- Sabah, mengundang dia untuk menghadiri Konferensi GCC 47. Duta Besar Saudi ke Kuwait Pangeran Sultan bin Saad bin Khalid menyampaikan pesan kepada Emir selama resepsi di Bayan Palace di Kuwait City.",
+      "originalTitle": "King Salman invites Sultan of Oman and Emir of Kuwait to Riyadh GCC Summit",
+      "originalDescription": "RIYADH — Custodian of the Two Holy Mosques King Salman has sent a written message to Sultan Haitham bin Tarik of Oman, inviting him to attend the 47th regular session of the Supreme Council of the Gulf Cooperation Council (GCC), scheduled to be held in Riyadh on Thursday, January 7, 2027.Saudi Ambassador to the Sultanate of Oman Ibrahim bin Saad bin Bishan delivered the message to Omani Minister of Foreign Affairs Sayyid Badr bin Hamad Albusaidi during their meeting in Muscat. King Salman also sent a written message to Emir of Kuwait Sheikh Meshal Al-Ahmad Al-Jaber Al-Sabah, inviting him to attend the 47th GCC Summit. Saudi Ambassador to Kuwait Prince Sultan bin Saad bin Khalid delivered the message to the Emir during a reception at Bayan Palace in Kuwait City.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/31/2818124.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Haji dan Umrah",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T11:06:32+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667350/saudi-arabia/king-salman-invites-sultan-of-oman-and-emir-of-kuwait-to-riyadh-gcc-summit"
+    },
     {
       "id": "95e733033dfb81eb",
       "title": "Menhaj resmikan Gedung PLHUT di Garut yang dibangun dari dana SBSN",
@@ -286,6 +363,31 @@
       "region": "",
       "publishedAt": "2026-12-31T10:45:43+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5944807/menhaj-resmikan-gedung-plhut-di-garut-yang-dibangun-dari-dana-sbsn"
+    },
+    {
+      "id": "31122f0c6b9b25a5",
+      "title": "MUI Jelaskan Awal Mula Polemik LDII hingga Dicap Sesat",
+      "description": "MUI mengungkap sejarah polemik LDII yang dicap sesat, dimulai dari pelarangan ajaran Islam Jamaah pada 1971. MUI menegaskan fatwa 1978 masih berlaku.",
+      "originalTitle": "MUI Jelaskan Awal Mula Polemik LDII hingga Dicap Sesat",
+      "originalDescription": "MUI mengungkap sejarah polemik LDII yang dicap sesat, dimulai dari pelarangan ajaran Islam Jamaah pada 1971. MUI menegaskan fatwa 1978 masih berlaku.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/10/16/ketua-mui-bidang-fatwa-kh-asrorun-niam-sholeh-dok-mui-1792127841052_169.webp?w=360&q=90",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T09:07:54+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8821878/mui-jelaskan-awal-mula-polemik-ldii-hingga-dicap-sesat"
     },
     {
       "id": "b81d83ccbb4ef890",
@@ -686,6 +788,31 @@
       "region": "",
       "publishedAt": "2026-12-31T04:28:00+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tqw4l5430/20-peserta-ikuti-tot-alquran-isyarat-siapkan-pengajar-untuk-anak-penyandang-disabilitas"
+    },
+    {
+      "id": "dae015f8e1c9e5b9",
+      "title": "GP Ansor DKI Jakarta Dukung Sikap Tegas MUI soal LDII Sesat",
+      "description": "GP Ansor DKI Jakarta menanggapi putusan MUI yang menyatakan LDII sesat. Ahmad Faisol menyerukan dialog dan menghormati hak warga LDII sebagai saudara sebangsa.",
+      "originalTitle": "GP Ansor DKI Jakarta Dukung Sikap Tegas MUI soal LDII Sesat",
+      "originalDescription": "GP Ansor DKI Jakarta menanggapi putusan MUI yang menyatakan LDII sesat. Ahmad Faisol menyerukan dialog dan menghormati hak warga LDII sebagai saudara sebangsa.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2022/05/24/ilustrasi-gedung-mui_169.jpeg?w=360&q=90",
+      "category": "Nasional Islam",
+      "tags": [
+        "Nasional Islam"
+      ],
+      "source": "Detik",
+      "sources": [
+        "Detik"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T04:10:29+00:00",
+      "originalUrl": "https://news.detik.com/berita/d-8821201/gp-ansor-dki-jakarta-dukung-sikap-tegas-mui-soal-ldii-sesat"
     },
     {
       "id": "2644783d6fe7138a",
@@ -12919,140 +13046,6 @@
       "region": "",
       "publishedAt": "2026-12-25T07:23:14+00:00",
       "originalUrl": "https://www.islamiqate.com/482/do-shia-believe-imam-ali-is-god?show=10948"
-    },
-    {
-      "id": "444b57c338056373",
-      "title": "(Jawab mereka, \"Apakah di dalam Alquran itu ada perumpamaan) yakni ciri-ciri Nabi Muhammad saw. (atau yang di dalamnya terdapat perumpamaan?\") seperti halnya orang-orang Yahudi dan Nasrani.",
-      "description": "(Tidak ada perubahan pada kalimat-kalimat Allah) janji-janji Allah tidak akan diingkari. Nama-nama yang akrab; apa yang mereka bela di luar pengalaman saat ini. - Al-Qur 'an menggambarkan taman, sungai-sungai, buah-buahan, rumah-rumah dan sebagai fakta kehidupan berikutnya. - Sebuah hathren mengatakan Allah telah mempersiapkan apa yang tidak ada mata telah melihat dan tidak ada hati yang membayangkan. - Beberapa filsuf membaca deskripsi fisik sebagai simbol; sebagian besar sarjana menolak membaca makna polos. Apa yang dijelaskan teks (Dan Alquran ini) lafal ayat ini berkedudukan menjadi Mubtada (adalah perkataan yang serupa) lafal ayat ini menjadi Khabar Muqaddam (di antara kebun-kebun) lafal ayat ini menjadi Khabar dari Mubtada, sedangkan Khabarnya ialah (yang mengalir sungai-sungai di bawahnya, di bawahnya mengalir buah-buahan, dan makanan-makanan yang baik) yaitu buah-buahan yang bermacam-macam di atas mereka (dan kesejahteraan) atas orang-orang yang beriman. (Perumpamaan) gambaran tentang (surga yang dijanjikan kepada orang-orang yang bertakwa) dan yang menjadi milik bersama bagi orang-orang yang memasukinya. Lafal ayat ini menjadi Mubtada, sedangkan Khabarnya ialah (yang di dalamnya ada sungai-sungai dari air yang tiada berubah rasa dan baunya) dapat dibaca Aasinin atau Asinin, jika dibaca Aasinin wazannya sama dengan lafal Dhaaribin, jika dibaca Asinin Wazannya sama dengan lafal Hadzirun. Dengan demikian, ayat ini telah menjelaskan hal itu jauh beberapa abad sebelum ditemukannya mikroskop. Kini, setelah ditemukan mikroskop, orang dapat mengetahui bahwa pada air yang tidak mengalir dan berubah terdapat jutaan bakteri yang dan virus yang membahayakan kesehatan manusia dan hewan melalui berbagai macam penyakit. Ayat ini terbuka dengan menyebut ini sebuah mathal, sebuah contoh. Kata itu adalah pusat dari pertanyaan. Oleh karena itu pertanyaan dibesarkan oleh kata-kata Al-Qur' an sendiri, dan itu dibahas oleh umat Islam jauh sebelum keraguan modern tentang kehidupa",
-      "originalTitle": "Answered: Is the heaven described in Qur'an a metaphor or literal?",
-      "originalDescription": "In a Nutshell : The mainstream position is that Paradise is real and its delights are real, but that the words describing them do not convey what they are like. The names are familiar; what they stand for is beyond present experience. - The Qur'an describes gardens, rivers, fruit, homes and companionship as facts of the next life. - A hadith says God has prepared what no eye has seen and no heart has imagined. - Some philosophers read the physical descriptions as symbols; most scholars rejected reading away the plain meaning. What the text describes The Qur'an speaks of gardens with rivers flowing beneath them, shade, fruit within reach, fine clothing, peace and the company of family who did right. One passage gives this picture: A similitude of the Garden which those who keep their duty (to Allah) are promised: Therein are rivers of water unpolluted, and rivers of milk whereof the flavour changeth not, and rivers of wine delicious to the drinkers, and rivers of clear-run honey; therein for them is every kind of fruit, with pardon from their Lord. (Are those who enjoy all this) like those who are immortal in the Fire and are given boiling water to drink so that it teareth their bowels (Qur'an 47:15) The verse opens by calling this a mathal , a similitude. That word is at the centre of the question. The question is therefore raised by the Qur'an's own wording, and it was discussed by Muslims long before modern doubts about a physical afterlife. It matters for faith, because what a person expects shapes what he hopes and works for. Real, yet unlike what we know Two statements in the sources stand beside the vivid detail. The first is that nobody can grasp the reward in advance: No soul knoweth what is kept hid for them of joy, as a reward for what they used to do (Qur'an 32:17) The second is the hadith in which God says he has prepared for his righteous servants what no eye has seen, no ear has heard and no human heart has conceived (Sahih al-Bukhari 3244). When the p",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:14+00:00",
-      "originalUrl": "https://www.islamiqate.com/554/is-the-heaven-described-in-quran-a-metaphor-or-literal?show=10945"
-    },
-    {
-      "id": "15e9ca28191b838b",
-      "title": "Apa sumber-sumber dasar dari keyakinan Islam dan praktek?",
-      "description": "(Sesungguhnya pada yang demikian itu) maksudnya yang disebutkan tadi (menjadi pelajaran bagi orang yang mempunyai mata hati). Konsensus dan analogi secara luas diterima sumber lebih lanjut yang tersisa pada mereka berdua. Al-Qur 'ân itu diturunkan dari sisi Allah dengan bahasa yang terang. Al-Qur' ân itu juga mengandung ukuran yang benar dan jujur antara yang benar dan yang palsu. - Praktek (apa Muslim lakukan) menarik pada teks yang sama, diterapkan melalui metode yang disepakati. - Sekolah berbeda atas sumber sekunder seperti preferensi juristik, custom dan kepentingan publik. Wahyu pertama Islam terletak pada klaim bahwa Allah telah berbicara. Segala sesuatu yang lain dalam hukum dan keyakinan diukur terhadap itu. (Hai orang-orang yang beriman! Kemudian jika kamu berlainan pendapat tentang sesuatu, maka kembalikanlah ia kepada Allah (Al Quran) dan Rasul (sunnahnya), jika kamu benar-benar beriman kepada Allah dan hari kemudian. Yang demikian itu lebih utama (bagimu) dan lebih baik akibatnya. (Adalah taat kepada Allah dan mengikuti kitab-Nya) yakni Alquran (dan perintah Rasul) yakni Nabi Muhammad saw. (agar Rasul itu patuh) atau melaksanakan apa yang diperintahkan oleh Rabbnya (kepada keduanya. Dan Allah Maha Kuasa atas segala sesuatu). Urutan dalam ayat itu adalah akar dari seluruh ilmu pengetahuan teori hukum. (Sesungguhnya apa yang diajarkan kepada Rasul itu) yakni Nabi Muhammad saw. (adalah apa yang dikatakannya) yang disampaikannya tadi (dan apa yang dikatakannya) apa yang disampaikannya kepada kalian (sedangkan Alquran itu) apa yang disampaikannya kepada kalian (sedangkan Alquran itu) apa yang dikatakannya itu (terbuka) nyata lagi dapat dilihat, kemudian dikatakan kepadanya (dan apa yang tidak dikerjakan oleh seseorang pun) seperti apa yang dikatakannya. Al-Qur 'an adalah, dalam iman, ucapan Allah diturunkan kepada Muhammad (Muhammad) melalui Jibril selama lebih dari 23 tahun. Hal ini telah diturunkan oleh begitu banyak orang di setiap generasi, dalam memori ",
-      "originalTitle": "Answered: What are the foundational sources of Islamic beliefs and practices?",
-      "originalDescription": "In a Nutshell : The two foundational sources are the Qur'an and the Sunna of the Prophet (saw). Consensus and analogy are widely accepted further sources that rest on those two. - Creed (what Muslims believe) is taken from clear revelation; reason supports and explains it. - Practice (what Muslims do) draws on the same texts, applied through agreed methods. - Schools differ over secondary sources such as juristic preference, custom and public interest. Revelation first Islam rests on the claim that God has spoken. Everything else in its law and belief is measured against that. The Qur'an sets the order of reference: O ye who believe! Obey Allah, and obey the messenger and those of you who are in authority; and if ye have a dispute concerning any matter, refer it to Allah and the messenger if ye are (in truth) believers in Allah and the Last Day. That is better and more seemly in the end (Qur'an 4:59) Obedience to God means following his book, obedience to the Messenger means following his teaching, and disputes are to be taken back to both. The order in that verse is the root of the whole science of legal theory. Its questions are how we know what God has said, how we know what the Messenger taught, what to do when the wording is open and what to do when nothing is said. The Qur'an The Qur'an is, in Muslim belief, the speech of God revealed to Muhammad (saw) through the angel Jibril over about 23 years. It has been handed down by so many people in each generation, in memory and in writing, that Muslims regard its text as certain. It states of itself: And (bethink you of) the day when We raise in every nation a witness against them of their own folk, and We bring thee (Muhammad) as a witness against these. And We reveal the Scripture unto thee as an exposition of all things, and a guidance and a mercy and good tidings for those who have surrendered (to Allah) (Qur'an 16:89) 'Exposition of all things' is understood to mean all that is needed for guidance, set out in d",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Arab Saudi",
-        "Akhir zaman",
-        "Dakwah dan Ulama",
-        "Ekonomi Syariah"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:14+00:00",
-      "originalUrl": "https://www.islamiqate.com/1174/what-are-the-foundational-sources-islamic-beliefs-practices?show=10947"
-    },
-    {
-      "id": "5742fde011f025cb",
-      "title": "Allah berfirman (dengan perantaraan Jibril): \"Mengapa Allah firman-Nya\" Dia (Muhammad) adalah orang-orang yang di dalam Al Quran \".",
-      "description": "Dalam Nutshell: Al-Qur 'an menggunakan huwa (' he ') karena Arab hanya memiliki dua gender tata bahasa dan tidak ada neuter. Maskulin adalah bentuk dasar dan mengatakan apa-apa tentang Allah menjadi laki-laki. - Arab memberikan setiap kata benda bentuk maskulin atau feminin, termasuk objek tanpa seks biologis. - Al-Qur' an menyatakan bahwa tidak ada yang seperti Allah, dan keyakinan Muslim menyangkal bahwa ia adalah laki-laki atau perempuan. - 'Ini' akan menyarankan kekuatan impersonal, sedangkan Al-Qur 'an menyajikan Allah sebagai mengetahui, bersedia dan berbicara. Sebuah masalah tata bahasa pertama Inggris memisahkan dia, dia dan itu. Arab tidak. Memiliki huwa dan hiya untuk orang ketiga tunggal, dan setiap kata benda harus mengambil satu atau lainnya. Sebuah buku (kitab) adalah \"he\" dan matahari (shams) adalah \"dia\". Baik laki-laki atau perempuan. Pilihan mengikuti kelas tata bahasa kata, bukan sifat dari hal tersebut. Dalam sistem tersebut para maskulin adalah apa yang disebut para ahli bahasa dalam bentuk yang tidak bertanda: yang digunakan ketika seks tidak relevan, tidak diketahui atau dicampur. Allah telah menetapkan ketentuan yang berlaku sejak dahulu bagi makhluk-Nya yaitu bahwa kemenangan itu adalah untuk Rasul-Nya dan orang-orang Mukmin. (Bagi orang-orang Arab bazir) yaitu orang-orang Arab yang memiliki ciri khas tersendiri seperti kaum laki-laki dan perempuan. Kata-kata lain yang digunakan Allah titik menjadi jelas ketika seseorang melihat pada kata-kata lain yang digunakan dalam koneksi dengan Allah. Rahma, belas kasihan, adalah secara tata bahasa feminin. Begitu juga dhat, kata teolog digunakan untuk esensi Allah. Ketika kalimat memiliki rahmat Allah atau esensi sebagai subjek, kata kerja atau pronoun mungkin feminin. Tidak ada yang menyimpulkan bahwa bagian dari Allah adalah perempuan. Perjanjian mengikuti kata benda dalam kalimat. Hal yang sama berlaku dalam pidato sehari-hari, di mana kata-kata untuk bumi, jiwa dan perang adalah feminin. Sebuah ka",
-      "originalTitle": "Answered: Why is Allah addressed as \"He\" and not \"it\" in the Qur'an?",
-      "originalDescription": "In a Nutshell : The Qur'an uses huwa ('he') because Arabic has only two grammatical genders and no neuter. The masculine is the default form and says nothing about God being male. - Arabic gives every noun a masculine or feminine form, including objects with no biological sex. - The Qur'an states that nothing is like God, and Muslim creed denies that he is male or female. - 'It' would suggest an impersonal force, whereas the Qur'an presents God as knowing, willing and speaking. A matter of grammar first English separates he , she and it . Arabic does not. It has huwa and hiya for the third person singular, and every noun must take one or the other. A book ( kitab ) is 'he' and the sun ( shams ) is 'she'. Neither is male or female. The choice follows the grammatical class of the word, not the nature of the thing. Within that system the masculine is what linguists call the unmarked form: it is the one used when sex is irrelevant, unknown or mixed. The word Allah takes masculine agreement, so the pronouns and verbs that refer to him do the same. An Arabic speaker hearing huwa for God draws no conclusion about gender. Other words used of God The point becomes clearer when one looks at the other nouns used in connection with God. Rahma , mercy, is grammatically feminine. So is dhat , the word theologians use for God's essence. When a sentence has God's mercy or essence as its subject, the verb or pronoun may be feminine. Nobody concludes that part of God is female. The agreement follows the noun in the sentence. The same is true in everyday speech, where the words for earth, soul and war are feminine. A word such as khalifa , a successor or ruler, has a feminine ending although it was used of men, and several words for parts of the body are feminine although they belong to men and women alike. A speaker of Arabic learns gender as a feature of words long before meeting any theology. French and German readers will recognise this: a table being 'she' in French says nothing ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:13+00:00",
-      "originalUrl": "https://www.islamiqate.com/153/why-is-allah-addressed-as-he-and-not-it-in-the-quran?show=10942"
-    },
-    {
-      "id": "a0a11c3b484bab2c",
-      "title": "Apakah ada daftar yang memisahkan Sura Mekah dan Medinan?",
-      "description": "Dalam Nutshell: dalam umum digunakan Mesir edisi standar, 86 surah yang disumpah sebagai Mekah dan 28 sebagai Medinan. 'Mekah' biasanya berarti mengungkapkan sebelum migrasi ke Madinah, di mana pun Nabi (saw) itu. - Beberapa surat berisi ayat-ayat dari periode lain. - Para cendekiawan tidak setuju tentang klasifikasi sejumlah surat. - Tabel di bawah ini memberikan kedua daftar dengan tempat mereka dalam urutan wahyu. Apa artinya tiga definisi muncul dalam buku ilmu Qur 'an. Yang paling umum berjalan oleh waktu: apa pun yang datang sebelum Hijra adalah Mekah dan apa pun yang datang setelah Medinan, bahkan jika mengungkapkan di Mekah di penaklukan atau pada ziarah perpisahan. Satu detik berlalu, yang meninggalkan beberapa bagian di kedua kelas. Sepertiga berlalu oleh siapa yang dibahas. Definisi waktu adalah yang digunakan di sini. Definisi kedua, dengan tempat, akan disebut bagian Mekah jika turun di Mekah atau sekitarnya bahkan setelah migrasi, dan akan membutuhkan kelas ketiga untuk apa yang terungkap pada perjalanan, seperti untuk Taduk. Definisi ketiga, oleh penonton, terletak pada pengamatan bahwa' O umat manusia 'sering di Mekah dan' Anda yang percaya 'di Madinah, itu gagal sebagai aturan yang ketat, karena Medinan surat seperti al- Baqara juga alamat semua orang (2: 21). Al- Suyuti mencatat tiga ini dan mencatat bahwa definisi oleh waktu adalah yang terbaik yang diketahui. Surat Medinan 28 kali sebelumnya adalah Medinan: Bab nomor Surah Ayat-ayat mengungkapkan 2 hari Baqara 286 87 3. Membaca kolom terakhir menunjukkan bahwa al- Baqara adalah surah pertama dari periode Medinan untuk memulai dan bahwa al- Nasr menutup daftar. Membaca catatan ayat menunjukkan berapa banyak buku yang ada di surat-surat ini: Al-Baqara sendiri memiliki 286 ayat, paling lama dalam Al-Qur' an, sementara al- Nasr memiliki tiga. The Meccan surat AE86 yang tersisa adalah: Ayat-ayat Surah yang menyatakan 1 sama dengan-Fatiha 7 6 sama sama dengan 1677777777777777777777777777777777717777777",
-      "originalTitle": "Answered: Is there a list separating the Meccan and Medinan suras?",
-      "originalDescription": "In a Nutshell : In the widely used Egyptian standard edition, 86 surahs are classed as Meccan and 28 as Medinan. 'Meccan' usually means revealed before the migration to Medina, wherever the Prophet (saw) then was. - Some surahs contain verses from the other period. - Scholars disagree about the classification of a number of surahs. - The tables below give both lists with their place in the order of revelation. What the terms mean Three definitions appear in the books of Qur'anic sciences. The most common goes by time: whatever came before the Hijra is Meccan and whatever came after is Medinan, even if revealed in Mecca at the conquest or on the farewell pilgrimage. A second goes by place, which leaves some passages in neither class. A third goes by who is addressed. The time definition is the one used here. The second definition, by place, would call a passage Meccan if it came down in Mecca or its surroundings even after the migration, and would need a third class for what was revealed on journeys, such as to Tabuk. The third definition, by audience, rests on the observation that 'O mankind' is frequent in Mecca and 'you who believe' in Medina; it fails as a strict rule, since Medinan surahs such as al-Baqara also address all people (2:21). Al-Suyuti records these three and notes that the definition by time is the best known. The Medinan surahs The 28 surahs classed as Medinan are: Chapter number Surah Verses Order revealed 2 al-Baqara 286 87 3 Al Imran 200 89 4 al-Nisa' 176 92 5 al-Ma'ida 120 112 8 al-Anfal 75 88 9 al-Tawba 129 113 13 al-Ra'd 43 96 22 al-Hajj 78 103 24 al-Nur 64 102 33 al-Ahzab 73 90 47 Muhammad 38 95 48 al-Fath 29 111 49 al-Hujurat 18 106 55 al-Rahman 78 97 57 al-Hadid 29 94 58 al-Mujadila 22 105 59 al-Hashr 24 101 60 al-Mumtahana 13 91 61 al-Saff 14 109 62 al-Jumu'a 11 110 63 al-Munafiqun 11 104 64 al-Taghabun 18 108 65 al-Talaq 12 99 66 al-Tahrim 12 107 76 al-Insan 31 98 98 al-Bayyina 8 100 99 al-Zalzala 8 93 110 al-Nasr 3 114 Reading down the ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Arab Saudi",
-        "Haji dan Umrah",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:08+00:00",
-      "originalUrl": "https://www.islamiqate.com/3506/is-there-a-list-separating-the-meccan-and-medinan-suras?show=10941"
-    },
-    {
-      "id": "b0e62d487948a792",
-      "title": "Richard meninggalkan Tottenham untuk bergabung dengan Trabzonspor, menghubungkan dengan Silah",
-      "description": "Richarlison, yang memiliki sisa enam bulan pada kontrak Tottenham nya, adalah peringkat atas klub musim lalu.",
-      "originalTitle": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "originalDescription": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2288573881-1798180706_cd9642-1798181203.jpg?resize=1200%2C630&quality=80",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:11:28+00:00",
-      "originalUrl": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer"
     }
   ]
 }
