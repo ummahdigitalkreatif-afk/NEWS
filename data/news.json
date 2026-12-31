@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-31T12:20:24.336075+00:00",
+  "lastUpdated": "2026-12-31T20:01:22.618286+00:00",
   "total": 500,
-  "newArticles": 155,
+  "newArticles": 147,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 1,
-      "filtered": 24,
-      "filteredFootball": 2,
+      "accepted": 0,
+      "filtered": 25,
+      "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 32,
+      "raw": 34,
       "accepted": 1,
-      "filtered": 31,
+      "filtered": 33,
       "filteredFootball": 0,
-      "translated": 32,
+      "translated": 34,
       "translationPartial": 0,
       "translationFailed": 0,
       "error": null
@@ -49,7 +49,7 @@
       "raw": 50,
       "accepted": 1,
       "filtered": 49,
-      "filteredFootball": 1,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 5,
-      "filtered": 15,
+      "accepted": 6,
+      "filtered": 14,
       "filteredFootball": 1,
       "translated": 20,
       "translationPartial": 0,
@@ -95,8 +95,8 @@
       "name": "Detik",
       "status": "success",
       "raw": 100,
-      "accepted": 2,
-      "filtered": 98,
+      "accepted": 1,
+      "filtered": 99,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,9 +131,9 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 2,
-      "filtered": 48,
-      "filteredFootball": 7,
+      "accepted": 5,
+      "filtered": 45,
+      "filteredFootball": 8,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -143,9 +143,9 @@
       "name": "Saudi Gazette",
       "status": "success",
       "raw": 50,
-      "accepted": 19,
-      "filtered": 31,
-      "filteredFootball": 3,
+      "accepted": 18,
+      "filtered": 32,
+      "filteredFootball": 4,
       "translated": 50,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -157,9 +157,9 @@
       "raw": 10,
       "accepted": 0,
       "filtered": 10,
-      "filteredFootball": 1,
-      "translated": 9,
-      "translationPartial": 1,
+      "filteredFootball": 0,
+      "translated": 10,
+      "translationPartial": 0,
       "translationFailed": 0,
       "error": null
     },
@@ -169,7 +169,7 @@
       "raw": 50,
       "accepted": 4,
       "filtered": 46,
-      "filteredFootball": 1,
+      "filteredFootball": 6,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -225,15 +225,15 @@
     },
     {
       "name": "Muslim World League",
-      "status": "success",
-      "raw": 10,
-      "accepted": 9,
-      "filtered": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 9,
+      "translated": 0,
       "translationPartial": 0,
-      "translationFailed": 1,
-      "error": null
+      "translationFailed": 0,
+      "error": "HTTPSConnectionPool(host='themwl.org', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Arab News",
@@ -252,16 +252,421 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 205,
+    "translatedArticles": 198,
     "partialArticles": 0,
     "failedArticles": 2,
-    "cacheEntries": 17508
+    "cacheEntries": 17647
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "a98c1c3358b5bbd0",
+      "title": "PGA tahan 5 warga Myanmar, termasuk 3 kanak-kanak disyaki masuk Malaysia secara haram",
+      "description": "KOTA BHARU: Lima warga Myanmar termasuk tiga kanak-kanak dipercayai memasuki Malaysia secara haram, ditahan bersama lelaki tempatan di Jalan Tuan Guru Nik Abdul Aziz, di sini, awal pagi tadi.",
+      "originalTitle": "PGA tahan 5 warga Myanmar, termasuk 3 kanak-kanak disyaki masuk Malaysia secara haram",
+      "originalDescription": "KOTA BHARU: Lima warga Myanmar termasuk tiga kanak-kanak dipercayai memasuki Malaysia secara haram, ditahan bersama lelaki tempatan di Jalan Tuan Guru Nik Abdul Aziz, di sini, awal pagi tadi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh31budakmyanmar-o_BHfield_image_listing_featured_v2.var_1798718732.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-31T20:05:33+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2026/12/1784013/pga-tahan-5-warga-myanmar-termasuk-3-kanak-kanak-disyaki-masuk-malaysia"
+    },
+    {
+      "id": "69d30c203b2193bd",
+      "title": "Kamaruddin Taib dilantik sebagai Pengerusi baharu Alliance Islamic Bank",
+      "description": "KUALA LUMPUR: Alliance Islamic Bank Bhd melantik Datuk Kamaruddin Taib sebagai Pengerusi baharunya berkuat kuasa 2 Januari 2027.",
+      "originalTitle": "Kamaruddin Taib dilantik sebagai Pengerusi baharu Alliance Islamic Bank",
+      "originalDescription": "KUALA LUMPUR: Alliance Islamic Bank Bhd melantik Datuk Kamaruddin Taib sebagai Pengerusi baharunya berkuat kuasa 2 Januari 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/alliance31dis_BHfield_image_listing_featured_v2.var_1798718009.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2026-12-31T19:53:30+00:00",
+      "originalUrl": "https://www.bharian.com.my/bisnes/korporat/2026/12/1783982/kamaruddin-taib-dilantik-sebagai-pengerusi-baharu-alliance-islamic"
+    },
+    {
+      "id": "7e82fffce2b3068e",
+      "title": "Iran memperingatkan itu adalah 'terkunci dan dimuat' karena serangan baru AS berat",
+      "description": "Iran memperingatkan bahwa 'terkunci dan dimuat' sebagai serangan AS yang diperbarui Dipersembahkan oleh Presiden AS Donald Trump berbicara dengan anggota media saat dia berangkat ke Phoenix, Arizona, dan Simi Valley, California, di Selatan Lawn of the White House di Washington, DC, pada tanggal 4 Desember, \"Setiap agresi akan menerima cepat dan tegas respon,\" Araghchi menulis pada X \"Dan setiap ancaman oleh AS tak diragukan lagi terhadap seluruh wilayah\". \"Motif utama dari mereka yang mencari eskalasi adalah untuk melemahkan inisiatif regional saat ini\", tambahnya. Laporan NYT, yang muncul akhir-akhir hari Rabu, mengatakan Trump mengadakan pertemuan mengenai Iran dengan pejabat seniornya sebelumnya, sementara Wakil Presiden JD Vance mengadakan pertemuan terpisah sebelumnya dalam minggu ini termasuk penasihat keamanan nasional Israel, Nitzan Alon. Para pejabat pertahanan Israel yang tidak bernama mengatakan kepada NYT bahwa Israel telah menerima update tentang Trump bersiap-siap untuk serangan besar di Iran, dan bahwa militer Israel dalam siaga tinggi. Kali ini, bagaimanapun, Trump berada di kursi pengemudi, daripada Israel dan mantan perdana menteri, Benjamin Netanyahu, yang memimpin unjuk rasa untuk perang awal tahun ini, NYT diberitahu. Ini bukan pertama kalinya Trump mempertimbangkan dan juga mengancam pemboman baru Iran dan asetnya di wilayah ini, dan dalam kasus ini, dia belum membuat keputusan akhir, yang dicatat NYT. Pertemuan tersebut mengikuti pengeboman AS yang belum pernah terjadi sebelumnya di Kuba, yang berlangsung pada hari Senin dini. Pemimpin Kongres telah diberitahu, tapi mereka tidak diberitahu atau berkonsultasi sebelum serangan itu. Sama seperti bagaimana Trump diwujudkan pada bulan Januari setelah pemboman Venezuela dan penculikan presiden, Nicolas Maduro, sebelum 28 Februari perang di Iran, tampaknya ada kasus serupa dengan Kuba. Sebuah gencatan senjata atau 'runtuh menjadi perang' AS dan Iran saat ini terkunci dalam situasi yang bukan keadaan ",
+      "originalTitle": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
+      "originalDescription": "Iran warns it is 'locked and loaded' as US weighs renewed attacks Submitted by MEE staff on Thu, 12/31/2026 - 17:29 A New York Times report indicates that while Israel initiated the war earlier this year, Trump is now the one taking the lead US President Donald Trump speaks with members of the media as he departs for Phoenix, Arizona, and Simi Valley, California, on the South Lawn of the White House in Washington, DC, on 4 December 2026 (Kylie Cooper/Reuters) Off Iranian Foreign Minister Abbas Araghchi warned on Thursday that the Islamic Republic is \"locked and loaded\", following a New York Times (NYT) report saying US President Donald Trump is \"seriously weighing\" a renewed war alongside Israel. \"Any aggression will receive a prompt and decisive response,\" Araghchi wrote on X. \"And any threat by the US is doubtlessly against the whole region.\" \"The main motive of those who seek escalation is to undermine the current regional initiatives,\" he added. The NYT's reporting, which emerged late on Wednesday, said Trump held a meeting regarding Iran with his senior officials earlier in the day, while Vice President JD Vance held a separate meeting earlier in the week that included Israel’s national security adviser, Nitzan Alon. Unnamed Israeli defence officials told the NYT that Israel has received updates on Trump gearing up for a major attack on Iran, and that the Israeli military is on high alert. This time, however, Trump is in the driver's seat, rather than Israel and its former prime minister, Benjamin Netanyahu, who led the march to war earlier this year, the NYT was told. This is not the first time Trump has considered and also threatened renewed bombings of Iran and its assets in the region, and in this case, he has not yet made a final decision, the NYT noted. The meetings follow the unprecedented US bombing of Cuba , which took place in the early hours of Monday. Congressional leaders were alerted, but they were not briefed or consulted prior to the attack. Muc",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2026-12-04T141224Z_1451362569_RC211PAR1CT5_RTRMADP_3_USA-TRUMP-2.jpg.jpg?itok=D_LykMrp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T19:42:23+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks"
+    },
+    {
+      "id": "eef65ad225061524",
+      "title": "Dengarkan Masjid Nabawi Jumat Khutbah di berbagai bahasa (1 Januari 2027)",
+      "description": "Informasi Islam mendengarkan Masjid Nabawi Jumat Khutbah dalam bahasa yang berbeda (1 Januari, 2027) Jumat Khutbah (Serbia) dari Masjid Prohet dalam bahasa Arab, Inggris, Urdu, Perancis, Farsi, Malay, Indonesia, Hausa, Turki, Rusia, Hindi dan Cina. Dengar Masjid Nabawi Jumat Khutbah di berbagai bahasa (1 Januari 2027) Zahra Ashfaq.",
+      "originalTitle": "Listen Masjid an Nabawi Friday Khutbah in Different Languages (1 January, 2027)",
+      "originalDescription": "The Islamic Information Listen Masjid an Nabawi Friday Khutbah in Different Languages (1 January, 2027) Friday Khutbah (Sermon) from Prohet's Mosque in Arabic, English, Urdu, French, Farsi, Malay, Indonesian, Hausa, Turkish, Russian, Hindi and Chinese. Listen Masjid an Nabawi Friday Khutbah in Different Languages (1 January, 2027) Zahra Ashfaq .",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://theislamicinformation.com/wp-content/uploads/2026/07/Friday-sermon-jummah-khutbah-masjid-an-nabawi-e1785486244923.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Haji dan Umrah"
+      ],
+      "source": "The Islamic Information",
+      "sources": [
+        "The Islamic Information"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T18:47:14+00:00",
+      "originalUrl": "https://theislamicinformation.com/more/listen-masjid-an-nabawi-friday-khutbah"
+    },
+    {
+      "id": "df61234e0c457c1b",
+      "title": "Ribuan rakyat Malaysia rayakan malam pergantian tahun di Kuala Lumpur",
+      "description": "Ribuan rakyat Malaysia merayakan malam pergantian Tahun Baru 2027 di Dataran Merdeka, Kuala Lumpur, Malaysia, Jumat, 1 ...",
+      "originalTitle": "Ribuan rakyat Malaysia rayakan malam pergantian tahun di Kuala Lumpur",
+      "originalDescription": "Ribuan rakyat Malaysia merayakan malam pergantian Tahun Baru 2027 di Dataran Merdeka, Kuala Lumpur, Malaysia, Jumat, 1 ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1001222948.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T17:09:35+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945551/ribuan-rakyat-malaysia-rayakan-malam-pergantian-tahun-di-kuala-lumpur"
+    },
+    {
+      "id": "37214799b548d7da",
+      "title": "Kementerian Haji dan Umrah Hentikan Operasional 11 Perusahaan karena Jemaah Umrah Tidak Memiliki Program Terdaftar dalam Sistem",
+      "description": "Kementerian Haji dan Umrah menghentikan operasional 11 perusahaan karena jemaah mereka tidak memiliki program terdaftar dalam sistem, serta menyerahkan perusahaan tersebut kepada komite penanganan pengaduan jemaah umrah.",
+      "originalTitle": "Kementerian Haji dan Umrah Hentikan Operasional 11 Perusahaan karena Jemaah Umrah Tidak Memiliki Program Terdaftar dalam Sistem",
+      "originalDescription": "Kementerian Haji dan Umrah menghentikan operasional 11 perusahaan karena jemaah mereka tidak memiliki program terdaftar dalam sistem, serta menyerahkan perusahaan tersebut kepada komite penanganan pengaduan jemaah umrah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798736489408-9BSFaZGG.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T17:01:48+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/4h9no3ho2"
+    },
+    {
+      "id": "050dcabac6a1e59c",
+      "title": "Arab Saudi berduka melewati sejarawan lisan terkenal Al- Sowayan",
+      "description": "RIYADH - terkenal sebagai antropolog Saudi, sosiolog, dan sejarawan oral Dr. Saad bin Abdullah Al- Sowayan meninggal pada usia 82 tahun pada hari Kamis. Dia adalah seorang peneliti terkemuka dan otoritas akademik terkemuka pada puisi Nabati dan warisan Badui. Karir akademik terkenal Al- Sowayan mencapai lebih dari empat dekade, di mana ia pindah antara aula kuliah universitas, pertemuan dongeng tradisional, dan perkemahan Badui, didorong oleh komitmen yang tak tergoyahkan untuk mengungkap memori kolektif dari Semenanjung Arab dan mendokumentasikan budaya dan warisan sosial mereka, Okaz koran dilaporkan. Al- Sowayan lahir di Unaizah tahun 1944. Dia mendapatkan gelar sarjana di sosiologi pada tahun 1971 dan gelar master di antropologi pada tahun 1974 dari Universitas Illinois Utara. Pada tahun 1982, ia memperoleh gelar PhD dalam antropologi, cerita rakyat, dan studi Timur Dekat dari University of California, Berkeley. Disertasi doktoralnya, yang berfokus pada puisi Nabati di Semenanjung Arab, diterbitkan oleh universitas Inggris pada tahun 1985. Pada tahun 1982, ia bergabung dengan King Saud University sebagai asisten profesor. Selama masa jabatannya, ia mengawasi Museum of Folk Heritage di College of Arts dan menjabat sebagai ketua Departemen Ilmu Sosial, akhirnya mencapai peringkat penuh profesor pada tahun 2003. Antara tahun 1983 dan 1990, Al- Sowayan mempelopori inisiatif ilmiah untuk mengumpulkan puisi Nabati langsung dari sumber lisan. Sebagai bagian dari pekerjaan yang luas ini, dia merekam ratusan jam wawancara dengan pendeteksi Badui dan tetua, mendokumentasikan puisi, cerita, silsilah, tanda suku, lokasi geografis, sumber air, dan berbagai aspek kehidupan sosial yang sebelumnya menerima sedikit perhatian dalam catatan tertulis. Upaya perintis-Nya memainkan peran penting dalam membawa warisan rakyat dari bidang transmisi lisan ke domain penelitian akademis sistematis. Dengan menerapkan metodologi ilmiah modern untuk kekayaan materi ini, ia mendirikan nilainya",
+      "originalTitle": "Saudi Arabia mourns passing of renowned oral historian Al-Sowayan",
+      "originalDescription": "RIYADH — Renowned Saudi anthropologist, sociologist, and oral historian Dr. Saad bin Abdullah Al-Sowayan passed away at the age of 82 on Thursday. He was a distinguished researcher and foremost academic authority on Nabati poetry and Bedouin heritage.Al-Sowayan’s illustrious academic career spanned more than four decades, during which he moved between university lecture halls, traditional storytelling gatherings, and Bedouin encampments, driven by an unwavering commitment to uncovering the collective memory of the people of the Arabian Peninsula and documenting their cultural and social heritage, Okaz newspaper reported.Al-Sowayan was born in Unaizah in 1944. He earned a bachelor’s degree in sociology in 1971 and a master’s degree in anthropology in 1974 from Northern Illinois University. In 1982, he obtained his PhD in anthropology, folklore, and Near Eastern studies from the University of California, Berkeley. His doctoral dissertation, which focused on Nabati poetry in the Arabian Peninsula, was published by the university in English in 1985.In 1982, he joined King Saud University as an assistant professor. During his tenure, he supervised the Museum of Folk Heritage at the College of Arts and served as chairman of the Department of Social Studies, eventually attaining the rank of full professor in 2003.Between 1983 and 1990, Al-Sowayan spearheaded a scholarly initiative to collect Nabati poetry directly from its oral sources. As part of this extensive undertaking, he recorded hundreds of hours of interviews with Bedouin narrators and elders, documenting poems, stories, genealogies, tribal marks, geographical locations, water sources, and diverse aspects of social life that had previously received little attention in written records.His pioneering efforts played a pivotal role in bringing folk heritage from the realm of oral transmission into the domain of systematic academic research. By applying modern scientific methodologies to this wealth of material, he est",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/31/2818372.webp",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T16:33:44+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667366/saudi-arabia/saudi-arabia-mourns-passing-of-renowned-oral-historian-al-sowayan"
+    },
+    {
+      "id": "23dec2de1fd5f2a6",
+      "title": "Jazan: Pembangunan kian pesat dan ambisi membentuk masa depan",
+      "description": "Wilayah Jazan memasuki babak baru pembangunan, ditandai percepatan proyek, pertumbuhan investasi, serta optimalisasi potensi ekonomi dan alam untuk memperkuat posisinya sebagai salah satu wilayah menjanjikan dalam transformasi nasional.",
+      "originalTitle": "Jazan: Pembangunan kian pesat dan ambisi membentuk masa depan",
+      "originalDescription": "Wilayah Jazan memasuki babak baru pembangunan, ditandai percepatan proyek, pertumbuhan investasi, serta optimalisasi potensi ekonomi dan alam untuk memperkuat posisinya sebagai salah satu wilayah menjanjikan dalam transformasi nasional.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798734393828-ZCb2eXUW.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T16:27:15+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/ekonomi/efdope65j"
+    },
+    {
+      "id": "be46cf2396766dc8",
+      "title": "Tiga Teladan Nabi Muhammad dalam Toleransi Antarumat Beragama",
+      "description": "Salah satu ajaran Islam dalam kehidupan bermasyarakat adalah menghormati sesama manusia, termasuk mereka yang berbeda keyakinan",
+      "originalTitle": "Tiga Teladan Nabi Muhammad dalam Toleransi Antarumat Beragama",
+      "originalDescription": "Salah satu ajaran Islam dalam kehidupan bermasyarakat adalah menghormati sesama manusia, termasuk mereka yang berbeda keyakinan",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-27_1798719110.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T16:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/hikmah/tiga-teladan-nabi-muhammad-dalam-toleransi-antarumat-beragama-vHA17"
+    },
+    {
+      "id": "e62724635ceb7999",
+      "title": "Kementerian haji menangguhkan 11 perusahaan untuk pelanggaran",
+      "description": "MakKAH - Kementerian Haji dan Umrah telah menghentikan 11 perusahaan layanan Umrah karena melanggar persyaratan peraturan setelah mengungkap kasus yang melibatkan peziarah yang program Umrah belum terdaftar dalam sistem resmi. Aksi ini mendasari upaya intensifkan pelayanan untuk menegakkan kepatuhan, menjaga hak-hak peziarah, dan memastikan pengiriman layanan Umrah yang handal dan berkualitas. Sebagai bagian dari upaya pengawasan yang sedang berlangsung untuk menegakkan peraturan dan meningkatkan kualitas pelayanan, menteri mengatakan pelanggaran tersebut mempengaruhi beberapa peziarah Umrah, mendorong suspensi segera perusahaan dan rujukan mereka ke komite keluhan untuk penyelidikan dan tuntutan hukuman yang sesuai. Departemen menegaskan kembali komitmennya untuk bidang dan pemantauan digital perusahaan Umrah, penyedia layanan, dan agen eksternal untuk memastikan persetujuan regulasi dan pengiriman layanan yang dikontrak, serta mengambil tindakan hukum terhadap pelanggar hukum. Menteri menekankan bahwa perusahaan-perusahaan dan agen-agen eksternal Saudi harus mematuhi peraturan dan memenuhi kewajiban mereka kepada para peziarah Umrah, untuk mendukung Program Pengalaman Pilgrim di bawah Saudi Vision 2030.",
+      "originalTitle": "Hajj Ministry suspends 11 companies for violations",
+      "originalDescription": "MAKKAH — The Ministry of Hajj and Umrah has suspended 11 Umrah service companies for violating regulatory requirements after uncovering cases involving pilgrims whose Umrah programs had not been registered in the official system. The action underscores the ministry’s intensified efforts to enforce compliance, safeguard pilgrims’ rights, and ensure the delivery of reliable, high-quality Umrah services.As part of its ongoing oversight efforts to enforce regulations and improve service quality, the ministry said the violations affected several Umrah pilgrims, prompting the immediate suspension of the companies and their referral to the complaints committee for investigation and the imposition of appropriate penalties. The ministry reaffirmed its commitment to field and digital monitoring of Umrah companies, service providers, and external agents to ensure regulatory compliance and the delivery of contracted services, as well as to take legal action against violators. The ministry stressed that Saudi Umrah companies and external agents must comply with regulations and fulfill their obligations to Umrah pilgrims, in support of the Pilgrim Experience Program under Saudi Vision 2030.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/31/2818362.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah",
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T15:55:34+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667365/saudi-arabia/hajj-ministry-suspends-11-companies-for-violations"
+    },
+    {
+      "id": "6c7a5af72a4ed9ab",
+      "title": "Palestina-dipimpin Daftar Bersama memanggil Fifa untuk menyelidiki rasisme-Arab di stadion Israel",
+      "description": "Palestina-dipimpin Daftar Bersama memanggil Fifa untuk menyelidiki anti-Arab rasisme di stadion Israel Diberikan oleh Mera Aladam, 12 / 31 / 2026 - 10: 01 Fans dari Beitar Jerusalem FC terlihat meneriakkan slogan rasis, termasuk menyerukan pembakaran desa-desa Palestina dan kematian bagi penggemar sepak bola Israel Arab menampilkan kepala babi palsu dengan keffiYeh Palestina dipaku ke bendera Israel selama pertandingan sepak bola di 29 Desember 2026 (Screenshot / X) Off Partai Daftar Gabungan pada hari Rabu mengajukan keluhan resmi dengan Figa atas bukti peningkatan rasisme dan Islammophobia di Israel. Keputusan berikut pertandingan di mana penggemar Beitar Yerusalem FC, dikenal karena sejarahnya dari slurs sayap kanan dan kekerasan, menghasut terhadap Arab selama pertandingan pada hari Selasa dengan Bnei Sakhnin, salah satu klub sepak bola top Israel Palestina. Selama pertandingan, pengikut Beitar menyanyikan slogan rasis bersama dengan tampilan kepala babi palsu yang terbungkus dalam keffiyeh dan spanduk yang menggambarkan Menteri Keamanan Nasional Yair Golan sebagai perwira Nazi. Fans menghadiri acara ini juga terlihat menampilkan bendera dalam mendukung Kahanisme, gerakan supremasi Yahudi yang jauh di sebelah kanan yang melarang Israel pada tahun 1994 untuk terorisme. Beberapa panggilan termasuk nyanyian untuk pembakaran desa-desa Palestina dan memohon kematian politisi Palestina Ahmad Tibi, serta penghinaan melemparkan tentang Nabi Muhammad. Bloc menggambarkan tindakan sebagai \"terang-terangan menghina Islam dan identitas Arab\", dan mengatakan bahwa nyanyian menargetkan Tibi sebesar \"dorongan langsung terhadap kekerasan dan pembunuhan terhadap seorang anggota parlemen terpilih\". \"Selama pertandingan... pendukung Beitar Yerusalem sekali lagi dinyanyikan secara terbuka rasis dan kejam slogan, termasuk 'kita benci semua orang Arab', 'mungkin desa Anda terbakar', 'mungkin Shuafat [sebuah daerah Palestina] membakar' [dan] 'Ahmad Tibi sudah mati'. Nyanyian terakhir..",
+      "originalTitle": "Palestinian-led Joint List calls on Fifa to investigate anti-Arab racism in Israeli stadiums",
+      "originalDescription": "Palestinian-led Joint List calls on Fifa to investigate anti-Arab racism in Israeli stadiums Submitted by Mera Aladam on Thu, 12/31/2026 - 10:01 Fans from Beitar Jerusalem FC were seen chanting racist slogans, including calling for the burning of Palestinian villages and death to Arabs Israeli football fans display a fake pig’s head with a Palestinian keffiyeh nailed to an Israeli flag during a football match on 29 December 2026 (Screenshot/X) Off The Palestinian -led Joint List party on Wednesday filed a formal complaint with Fifa over evidence of increasing racism and Islamophobia in Israeli stadiums. The decision follows a match where fans of Beitar Jerusalem FC, known for its history of right-wing slurs and violence, incited against Arabs during a match on Tuesday with Bnei Sakhnin, one of Israel's top Palestinian football clubs. During the match, Beitar followers chanted racist slogans alongside the display of a fake pig’s head draped in a keffiyeh and a banner depicting National Security Minister Yair Golan as a Nazi officer. Fans attending the event were also seen displaying flags in support of Kahanism, a far-right Jewish supremacist movement that Israel outlawed in 1994 for terrorism. Some of the chants included calls for the burning of Palestinian villages and invoking the death of Palestinian politician Ahmad Tibi, as well as insults hurled about the Prophet Muhammad. The bloc described the actions as a \"blatant insult to Islam and Arab identity\", and said that the chants targeting Tibi amounted to \"direct incitement to violence and murder against an elected lawmaker\". \"During the match … Beitar Jerusalem supporters once again chanted openly racist and violent slogans, including ‘we hate all Arabs’, ‘may your village burn’, ‘may Shuafat [a Palestinian neighbourhood of Jerusalem] burn’ [and] ‘Ahmad Tibi is dead’. The latter chant … constitutes, in its context, a grave expression of incitement to violence and murder,\" the letter read. Among those in attenda",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/israel-jerusalem-beitar-racist-slogans-kefiyyeh-pig-december-2026-screenshot.jpg.jpg?itok=mIJt7Hix",
+      "category": "Palestina",
+      "tags": [
+        "Palestina",
+        "Islamofobia dan Diskriminasi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T15:03:23+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/palestinian-led-joint-list-calls-fifa-investigate-racism-islamophobia-israeli-stadiums"
+    },
+    {
+      "id": "8778e05dd7a84d0c",
+      "title": "Derbi Riyadh.. Absennya sejumlah pemain Al Nassr dan kelelahan skuad membuka peluang bagi Al Hilal dalam laga akbar Tahun Baru",
+      "description": "Prediksi analis untuk derbi Riyadh antara Al Nassr dan Al Hilal besok malam, Jumat, berkisar antara hasil imbang dan kemenangan Al Hilal pada awal 2027.",
+      "originalTitle": "Derbi Riyadh.. Absennya sejumlah pemain Al Nassr dan kelelahan skuad membuka peluang bagi Al Hilal dalam laga akbar Tahun Baru",
+      "originalDescription": "Prediksi analis untuk derbi Riyadh antara Al Nassr dan Al Hilal besok malam, Jumat, berkisar antara hasil imbang dan kemenangan Al Hilal pada awal 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798724949821-3kvcKGfc.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T14:43:51+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/olahraga/in19jok8r"
+    },
+    {
+      "id": "ba72fc887f54df54",
+      "title": "Israel 's' kebebasan 'Mahkamah Agung telah lama disahkan dipenjara Palestina tanpa pengadilan",
+      "description": "Mahkamah Agung Israel 'liberal' Mahkamah Agung telah lama melegitimasi mahasiswa Universitas Ibrani Mahdi Tounsi adalah salah satu dari 3.000 warga Palestina yang ditahan tanpa biaya di bawah sistem di luar Fri Mandate pada Fri, 12 / 25 / 20 - 05: 15 mahasiswa Universitas Ibrani Mahdi Tounsi, yang ditahan di luar Pengadilan Internasional, 24 November (Ifate Protection) Ditangkap di asrama universitasnya pada 8 November, Mahdi ditahan tanpa biaya atau pengadilan. Baik dia maupun pengacaranya telah diberikan akses penuh ke bukti di mana penahanannya didasarkan. Mahkamah Agung menolak bandingnya pada 27 Desember, dan dia harus ditahan sampai 7 Mei 2027. Penangkapannya telah mendorong mobilisasi signifikan di kalangan akademisi, mahasiswa dan aktivis politik, menimbulkan pertanyaan tentang kedua tanggung jawab universitas terhadap murid-muridnya dan tanggung jawab pengadilan Israel. Status politik dan hukum Mahdi sangat penting, karena dia adalah penduduk Yerusalem Timur yang diduduki, bukan warga Israel. Membentuk kasusnya sebagai isu tentang \"masyarakat Arab\", istilah yang umum digunakan di Israel untuk merujuk kepada warga Palestina, mengaburkan status Yerusalem Timur sebagai wilayah pendudukan dan risiko menormalkan aneksasi. Secara historis, penahanan administratif telah digunakan terutama terhadap Palestina di Tepi Barat yang diduduki, Yerusalem Timur dan Gaza, dan untuk tingkat yang lebih rendah terhadap warga Palestina Israel. Perjuangan untuk pembebasan Mahdi harus dilihat sebagai bagian dari perjuangan yang lebih luas melawan penahanan administratif di Palestina yang berbeda hukum dan status politik. Diskusi dari keputusan pengadilan distrik berfokus pada identifikasi ideologis hakim dengan hak, serta penyitaan hukum yang sedang berlangsung dan pengambilan alih hak hukum dan lembaga keamanan. Tanpa mengabaikan penjelasan ini, saya bertanya apakah berkonsentrasi pada transformasi politik baru-baru ini menghalangi kondisi sejarah dan institusi yang telah mengakt",
+      "originalTitle": "Israel's 'liberal' Supreme Court has long legitimised jailing Palestinians without trial",
+      "originalDescription": "Israel's 'liberal' Supreme Court has long legitimised jailing Palestinians without trial Submitted by Areej Sabbagh-Khoury on Fri, 12/25/2026 - 05:15 Hebrew University student Mahdi Tounsi is one of nearly 3,000 Palestinians held without charge under a system dating back to British Mandate Protesters outside the Jerusalem District Court demand the release of Mahdi Tounsi and all political prisoners on 24 November 2026 (Ilia Yefimovich/AFP) Off On 6 December 2026, Jerusalem District Court Judge Tamar Bazak-Rappaport upheld a six-month administrative detention order against Mahdi Tounsi, a Palestinian student of sociology and criminology at the Hebrew University of Jerusalem. Arrested in his university dormitory on 8 November, Mahdi is being held without charge or trial. Neither he nor his lawyers have been granted full access to the evidence on which his detention is based. The Supreme Court rejected his appeal on 27 December, and he is to be held until 7 May 2027. His arrest has prompted significant mobilisation among academics, students and political activists, raising questions about both the university's responsibility towards its students and the responsibility of the Israeli judiciary. Mahdi's political and legal status is particularly important, as he is a resident of occupied East Jerusalem, not an Israeli citizen. Framing his case as an issue concerning \"Arab society\", a term generally used in Israel to refer to Palestinian citizens , obscures East Jerusalem's status as occupied territory and risks normalising its annexation. Historically, administrative detention has been used primarily against Palestinians in the occupied West Bank, East Jerusalem and Gaza, and to a lesser extent against Palestinian citizens of Israel. The struggle for Mahdi's release must therefore be viewed as part of the broader struggle against administrative detention across Palestinians' different legal and political statuses. Discussion of the district court's decision has focused o",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261124__D8FL6V3__v3__HighRes__TopshotIsraelPalestinianConflictDemo%281%29.jpg.jpg?itok=Dc5UnL62",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T14:05:53+00:00",
+      "originalUrl": "https://www.middleeasteye.net/opinion/mahdi-tounsi-administrative-detention-israel-liberal-judiciary-hebrew-university"
+    },
+    {
+      "id": "c3d9820fa8d9b560",
+      "title": "Riyadh Metro 's National Museum Station bernama di antara dunia yang paling indah untuk 2026",
+      "description": "RIYADH - Riyadh Metro National Museum Station telah mendapatkan tempat yang bergengsi di 2026 daftar Stasiun Paling Indah Dunia, lebih lanjut memprediksikan ibukota Saudi tumbuh perawakan internasional sebagai pertunjukan global untuk keunggulan arsitektur, inovasi perkotaan, dan transportasi umum kelas dunia. Riyadh Metro diawasi oleh Komisi Kerajaan untuk Kota Riyadh (RCRC). Stasiun menang dalam kategori stasiun penumpang Prix Versailles 2026 arsitektur global dan penghargaan desain, yang diumumkan di markas UNESCO di Paris. Kemenangan meluas kehadiran stasiun Riyadh Metro pada platform internasional keunggulan arsitektur. Juri internasional mengakui keunggulan stasiun dalam beberapa arsitektur, perkotaan dan kriteria lingkungan. Ini termasuk inovasi desain dan kreativitas, perwujudan identitas lokal dan warisan, efisiensi lingkungan dan kontribusi untuk lanskap kota sekitarnya. Dirancang oleh perusahaan teknik Arup, stasiunnya menampilkan susunan beton yang terinspirasi oleh topografi Gunung Tuwaiq. Pembukaan segitiga menggambarkan arsitektur tradisional Najdi, menggabungkan karakter lokal dengan persyaratan desain perkotaan modern. Arab Saudi memiliki entri kedua pada daftar tujuh stasiun: Riyadh Metro Stasiun Barat. Dirancang oleh Omrania, atap bergelombang yang terinspirasi oleh formasi gundukan pasir. Ini menyediakan naungan untuk daerah-daerah yang berisi toko-toko, masjid dan plaza pejalan kaki, penekanan kebutuhan transportasi dengan berbagai penggunaan perkotaan. Menang menambahkan catatan stasiun Riyadh di Prix Versailles. Stasiun KAFD memenangkan penghargaan Stasiun Terbaik Dunia untuk 2025, sementara stasiun Qasr Al Hokm juga dinominasikan untuk daftar tersebut. Hal ini mencerminkan keragaman arsitektur stasiun metro dan fokus proyek pada menggabungkan fungsi perkotaan dengan identitas arsitektur kota. Daftar 2026 juga termasuk stasiun Colosseo Italia di Roma dan Monte Sant 'Angelo di Naples, Lyon Part- Dieu di Perancis, Stasiun Balai Kota di Melbourne",
+      "originalTitle": "Riyadh Metro’s National Museum Station named among world’s most beautiful for 2026",
+      "originalDescription": "RIYADH — Riyadh Metro’s National Museum Station has earned a prestigious place on the 2026 list of the World’s Most Beautiful Stations, further cementing the Saudi capital’s growing international stature as a global showcase for architectural excellence, urban innovation, and world-class public transport. Riyadh Metro is overseen by the Royal Commission for Riyadh City (RCRC). The station won in the passenger stations category of the Prix Versailles 2026 global architecture and design awards, which were announced at the UNESCO headquarters in Paris. The win extends the presence of Riyadh Metro stations on international platforms of architectural excellence. The international jury recognized the station’s excellence in several architectural, urban and environmental criteria. These included design innovation and creativity, embodiment of local identity and heritage, environmental efficiency and contribution to the surrounding urban landscape. Designed by engineering firm Arup, the station features a concrete lattice facade inspired by the topography of Tuwaiq Mountain. Its triangular openings draw on traditional Najdi architecture, blending local character with the requirements of modern urban design. Saudi Arabia had a second entry on the list of seven stations: the Riyadh Metro’s Western Station. Designed by Omrania, its undulating roof is inspired by sand dune formations. It provides shade for areas containing shops, a mosque and pedestrian plazas, integrating transportation needs with diverse urban uses. The win adds to the record of Riyadh’s stations in the Prix Versailles. KAFD station won a World’s Most Beautiful Stations award for 2025, while Qasr Al Hokm station was also nominated for the list. This reflects the architectural diversity of the metro’s stations and the project’s focus on combining urban function with the city’s architectural identity. The 2026 list also included Italy’s Colosseo station in Rome and Monte Sant’Angelo in Naples, Lyon Part-Dieu in",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/31/2818210.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Arab Saudi"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T14:05:03+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667360/saudi-arabia/riyadh-metros-national-museum-station-named-among-worlds-most-beautiful-for-2026"
+    },
+    {
+      "id": "69306ff7b0acdd20",
+      "title": "Perlukah memperbarui data keuangan dalam program Citizen Account (Hisab Al-Muwatin) dan menambahkan kenaikan baru 500 riyal Saudi? Pengelola program menjawab",
+      "description": "Seorang pengikut menanyakan kepada akun resmi layanan penerima manfaat program Citizen Account (Hisab Al-Muwatin) apakah data keuangan perlu diperbarui dengan mencantumkan bantuan 500 riyal Saudi yang disetujui Raja.",
+      "originalTitle": "Perlukah memperbarui data keuangan dalam program Citizen Account (Hisab Al-Muwatin) dan menambahkan kenaikan baru 500 riyal Saudi? Pengelola program menjawab",
+      "originalDescription": "Seorang pengikut menanyakan kepada akun resmi layanan penerima manfaat program Citizen Account (Hisab Al-Muwatin) apakah data keuangan perlu diperbarui dengan mencantumkan bantuan 500 riyal Saudi yang disetujui Raja.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798724624943-Zj4Y6mRa.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T14:02:57+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/dunia/6kf0y5nmr"
+    },
+    {
+      "id": "377a0c6dcefb5d77",
+      "title": "10 juta pengunjung Masjid Qiblatain di Madinah selama 2026",
+      "description": "Jumlah jemaah salat di Masjid Qiblatain selama 2026 melampaui 10 juta orang, meningkat lebih dari 100% dibandingkan 2025.",
+      "originalTitle": "10 juta pengunjung Masjid Qiblatain di Madinah selama 2026",
+      "originalDescription": "Jumlah jemaah salat di Masjid Qiblatain selama 2026 melampaui 10 juta orang, meningkat lebih dari 100% dibandingkan 2025.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798719343379-L4rck6Dk.jpg",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T12:58:46+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/u8tgfi8ut"
+    },
     {
       "id": "05ea89d1dbf24c1e",
       "title": "Khutbah Jumat: Muhasabah Pergantian Tahun",
@@ -363,6 +768,31 @@
       "region": "",
       "publishedAt": "2026-12-31T10:45:43+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5944807/menhaj-resmikan-gedung-plhut-di-garut-yang-dibangun-dari-dana-sbsn"
+    },
+    {
+      "id": "dc3e9d38691beb15",
+      "title": "LPBH PBNU Siapkan Platform Konsultasi dan Pengaduan Hukum bagi Nahdliyin",
+      "description": "LPBH PBNU siapkan platform pengaduan hukum dan hotline 999. Lembaga ini juga memperkuat perlindungan santri dari kekerasan pesantren.",
+      "originalTitle": "LPBH PBNU Siapkan Platform Konsultasi dan Pengaduan Hukum bagi Nahdliyin",
+      "originalDescription": "LPBH PBNU siapkan platform pengaduan hukum dan hotline 999. Lembaga ini juga memperkuat perlindungan santri dari kekerasan pesantren.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/lpbhnu-tentang-persiapan-platform-laporan-news-31122026-aji_1798719718.webp",
+      "category": "Pesantren dan Madrasah",
+      "tags": [
+        "Pesantren dan Madrasah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T10:30:23+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/lpbh-pbnu-siapkan-platform-konsultasi-dan-pengaduan-hukum-bagi-nahdliyin-jd5pn"
     },
     {
       "id": "31122f0c6b9b25a5",
@@ -12593,459 +13023,6 @@
       "region": "",
       "publishedAt": "2026-12-25T08:59:03+00:00",
       "originalUrl": "https://www.antaranews.com/berita/5937164/jepang-tingkatkan-pembayaran-untuk-menampung-pasukan-as"
-    },
-    {
-      "id": "b4975fc2af6cbdf6",
-      "title": "Menlu Jepang akan kunjungi Indonesia, paparkan kebijakan keamanan baru",
-      "description": "Menteri Luar Negeri (Menlu) Jepang Toshimitsu Motegi mengatakan pada Jumat (25/12) bahwa ia berencana untuk mengunjungi ...",
-      "originalTitle": "Menlu Jepang akan kunjungi Indonesia, paparkan kebijakan keamanan baru",
-      "originalDescription": "Menteri Luar Negeri (Menlu) Jepang Toshimitsu Motegi mengatakan pada Jumat (25/12) bahwa ia berencana untuk mengunjungi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/9-1.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T08:27:38+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937122/menlu-jepang-akan-kunjungi-indonesia-paparkan-kebijakan-keamanan-baru"
-    },
-    {
-      "id": "99867a625d023f49",
-      "title": "Dukung \"Purple Jakarta\", Ancol kasih diskon berpakaian ungu saat Natal",
-      "description": "Sebanyak 69.100 pengunjung menikmati liburan di kawasan wisata Taman Impian Jaya Ancol pada Jumat siang, bertepatan ...",
-      "originalTitle": "Dukung \"Purple Jakarta\", Ancol kasih diskon berpakaian ungu saat Natal",
-      "originalDescription": "Sebanyak 69.100 pengunjung menikmati liburan di kawasan wisata Taman Impian Jaya Ancol pada Jumat siang, bertepatan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/IMG_20261225_142504.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T08:00:26+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937086/dukung-purple-jakarta-ancol-kasih-diskon-berpakaian-ungu-saat-natal"
-    },
-    {
-      "id": "b1558e67cf8d5f45",
-      "title": "Baca Doa Ini Saat Perjalanan Liburan",
-      "description": "Berlibur ke berbagai destinasi, umat Islam dianjurkan membaca doa naik kendaraan dan doa perjalanan agar diberi keselamatan hingga tujuan.",
-      "originalTitle": "Baca Doa Ini Saat Perjalanan Liburan",
-      "originalDescription": "Berlibur ke berbagai destinasi, umat Islam dianjurkan membaca doa naik kendaraan dan doa perjalanan agar diberi keselamatan hingga tujuan.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/perjalanan-freepik-2_1798180282.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T08:00:15+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/baca-doa-ini-saat-perjalanan-liburan-YUeSf"
-    },
-    {
-      "id": "9c76d190035debce",
-      "title": "Apakah Muslim diizinkan untuk menikahi orang-orang dari agama lain?",
-      "description": "Dalam Hukum Islam klasik Seorang pria Muslim mungkin menikahi seorang Yahudi suci atau wanita Kristen, sedangkan seorang wanita Muslim mungkin menikah hanya seorang pria Muslim. Pernikahan untuk orang-orang musyrik atau ateis tidak diperbolehkan untuk baik. Izin untuk pria berasal dari Al-Qur 'an 5: 5, dan banyak ulama mencegah menggunakannya dalam beberapa kondisi. - Beberapa penulis kontemporer berpendapat pembatasan terhadap perempuan; mereka adalah pandangan minoritas. - Validitas agama dan keabsahan sipil adalah pertanyaan yang terpisah, jadi pasangan harus berurusan dengan keduanya. Aturan umum tidak wed berhala sampai mereka percaya; karena! Dan janganlah kamu kawinkan wanita-wanita musyrik, sebelum mereka beriman. Sesungguhnya budak yang mukmin lebih baik dari orang musyrik, walaupun dia menarik hatimu. Sesungguhnya budak yang beriman lebih baik daripada laki-laki musyrik walaupun ia menarik hatimu) disebabkan harta dan ketampanannya. (Mereka itu) atau ahli syirik (mengajak ke neraka) disebabkan anjuran mereka melakukan perbuatan membawa orang ke dalamnya, hingga tidaklah baik kawin dengan mereka. Hal ini melarang orang-orang musyrik untuk mengawini wanita-wanita mereka. (Demikianlah), maksudnya pembunuhan dan pengusiran (menjadi balasan bagi orang-orang kafir). (Dan jika ia) maksudnya orang yang disaksikan itu (kaya atau miskin, maka Allah lebih utama bagi keduanya) daripada kamu dan lebih tahu kemaslahatan mereka. Dalam masyarakat yang mengatur manusia dengan kelahiran dan kekayaan, intinya adalah bahwa iman melebihi keduanya. Persoalan siapa seorang Muslim boleh kawin oleh sebab itu ia mempunyai dua bagian: pernikahan itu sah dan pilihan yang bijaksana Hukum menjawab yang pertama. Yang kedua tergantung pada orang yang bersangkutan. (Kecuali orang-orang yang diberi Alkitab) yakni orang-orang Yahudi dan Nasrani (maka pada hari ini dihalalkan bagi kamu dan mereka berkata, \"Ya Rabb kami! Makanan (sembelihan) orang-orang yang diberi Al Kitab itu halal bagimu, ",
-      "originalTitle": "Answered: Are Muslims allowed to marry people of other faiths?",
-      "originalDescription": "In a Nutshell : In classical Islamic law a Muslim man may marry a chaste Jewish or Christian woman, while a Muslim woman may marry only a Muslim man. Marriage to polytheists or atheists is not permitted for either. - The permission for men comes from Qur'an 5:5, and many scholars discourage using it in some circumstances. - Some contemporary writers dispute the restriction on women; theirs is a minority view. - Religious validity and civil validity are separate questions, so couples should deal with both. The general rule Wed not idolatresses till they believe; for lo! a believing bondwoman is better than an idolatress though she please you; and give not your daughters in marriage to idolaters till they believe, for lo! a believing slave is better than an idolater though he please you. These invite unto the Fire, and Allah inviteth unto the Garden, and unto forgiveness by His grace, and expoundeth His revelations to mankind that haply they may remember (Qur'an 2:221) This forbids marriage with mushrikun , those who associate partners with God. Jurists apply the prohibition with at least equal force to those who deny God altogether. The verse adds that a believing bondwoman is better than a free idolatress, and a believing slave than a free idolater, even if the other attracts you. In a society that ranked people by birth and wealth, the point was that faith outweighed both. The question of whom a Muslim may marry therefore has two parts: which marriages are valid and which choices are wise. The law answers the first. The second depends on the people concerned. The exception for the People of the Book This day are (all) good things made lawful for you. The food of those who have received the Scripture is lawful for you, and your food is lawful for them. And so are the virtuous women of the believers and the virtuous women of those who received the Scripture before you (lawful for you) when ye give them their marriage portions and live with them in honour, not in forn",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Dakwah dan Ulama",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:17+00:00",
-      "originalUrl": "https://www.islamiqate.com/937/are-muslims-allowed-to-marry-people-of-other-faiths?show=10960"
-    },
-    {
-      "id": "e479d7e3a4ae1851",
-      "title": "Berfirman Allah: \"Apakah Allah terlihat seperti?\"",
-      "description": "Dalam Nutshell: Muslim tidak tahu apa yang Tuhan terlihat seperti dan tidak membayangkan dia. Al-Qur 'an mengatakan tidak ada seperti dia, dan tidak ada gambar yang dapat mewakili dia. - Pandangan manusia tidak dapat meliputi dia dalam kehidupan ini. Sunni mengajarkan bahwa orang percaya akan melihatnya di akhirat, dengan cara yang kita tidak bisa. - Teks menyebutkan Tuhan' wajah 'atau' tangan 'adalah menegaskan tanpa rupa atau ditafsirkan oleh ulama; mereka tidak lisensi menggambar dia. Batas Dua ayat menggambarkan yang lain. Dia adalah Pencipta langit dan bumi yang sebelumnya tidak ada itu. Dhamir yang ada kembali kepada manusia dan binatang ternak dengan ungkapan yang lebih memprioritaskan manusia. Tidak ada sesuatupun yang serupa dengan Dia, dan Dialah yang Maha Mendengar dan Melihat. Dia tidak dapat dicapai oleh penglihatan mata, sedang Dia dapat melihat segala yang kelihatan. Dia Mahatahu, maka tak ada sesuatu yang tidak diketahui-Nya. Apa pun yang dibayangkan seseorang, memiliki bentuk, warna, ukuran atau posisi seperti hal-hal yang telah dilihatnya, adalah oleh fakta bahwa bukan Tuhan. Inilah sebabnya seni Islam tidak pernah menggambarkan dia dan mengapa anak-anak Muslim diajarkan untuk tidak memikirkan orang tua di langit. Pertanyaannya alami. Orang-orang membayangkan apa yang mereka pikirkan, dan anak-anak pada khususnya meminta gambar. Jawaban Islam bukanlah bahwa pertanyaan itu dilarang tapi bahwa tidak ada gambar yang bisa menjawabnya. Penglihatan mengambil dalam hal-hal yang memiliki tepi dan permukaan dan yang berdiri di suatu tempat dalam kaitannya dengan kami. Pencipta ruang, warna dan bentuk tidak satu lagi objek di dalamnya. Para teolog mengatakannya secara singkat: apapun yang terjadi di pikiran Anda, Tuhan lebih dari itu. (Dan Musa berkata, \"Hai Musa! Tatkala ia datang untuk bermunajat, Tuhan berbicara langsung kepadanya dalam suatu dialog yang tidak sama dengan pembicaraan yang dilakukan manusia. Mûsâ berkata,\" Tuhanku, perlihatkanlah zat-Mu ke",
-      "originalTitle": "Answered: What does Allah look like?",
-      "originalDescription": "In a Nutshell : Muslims do not know what God looks like and do not picture him. The Qur'an says nothing is like him, and no image can represent him. - Human sight cannot encompass him in this life. - Sunni teaching holds that believers will see him in the Hereafter, in a way we cannot describe. - Texts mentioning God's 'face' or 'hand' are affirmed without likeness or interpreted by scholars; they do not license drawing him. The boundary Two verses frame everything else. The first denies any likeness: The Creator of the heavens and the earth. He hath made for you pairs of yourselves, and of the cattle also pairs, whereby He multiplieth you. Naught is as His likeness; and He is the Hearer, the Seer (Qur'an 42:11) The second speaks of sight: Vision comprehendeth Him not, but He comprehendeth (all) vision. He is the Subtile, the Aware (Qur'an 6:103) Whatever a person imagines, having a shape, colour, size or position like things he has seen, is by that fact not God. This is why Islamic art never depicts him and why Muslim children are taught not to think of an old man in the sky. The question is natural. People picture what they think about, and children in particular ask for a picture. The answer of Islam is not that the question is forbidden but that no picture could answer it. Sight takes in things that have edges and surfaces and that stand somewhere in relation to us. The creator of space, colour and form is not one more object within them. Theologians put it briefly: whatever occurs to your mind, God is other than that. Musa's request Musa (as) asked to see God and was answered: And when Moses came to Our appointed tryst and his Lord had spoken unto him, he said: My Lord! Show me (Thy Self), that I may gaze upon Thee. He said: Thou wilt not see Me, but gaze upon the mountain! If it stand still in its place, then thou wilt see Me. And when his Lord revealed (His) glory to the mountain He sent it crashing down. And Moses fell down senseless. And when he woke he sai",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Masjid dan Peradaban",
-        "Dakwah dan Ulama",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:16+00:00",
-      "originalUrl": "https://www.islamiqate.com/4281/what-does-allah-look-like?show=10957"
-    },
-    {
-      "id": "d5d05c7a61ceb222",
-      "title": "Menjawab: mengapa Ottoman tidak mengadopsi ibukota Arab?",
-      "description": "Dalam Nutshell: Ottoman berkuasa dari Bursa, kemudian Edirne, kemudian Istanbul karena negara mereka dibesarkan di Anatolia barat laut dan Balkan, di mana orang-orang, pendapatan dan perang utama adalah. Pada saat mereka mengambil tanah Arab pada 1516 dan 1517, Istanbul telah modal mereka selama lebih dari enam puluh tahun. - Istanbul duduk antara Eropa dan Asia dan memerintahkan selat. - Agama berdiri datang dari menjaga kota-kota suci, yang tidak membutuhkan tinggal di dekat mereka. - Memindahkan ibukota ke kota Arab akan mengambil pemerintah jauh dari perbatasan yang paling diperdebatkan. Dimana negara mulai Osman 's prinsip muncul sekitar 1300 di perbatasan dengan Byzantium. Bursa, diambil pada 1326, menjadi ibukota besar pertama. Sebagai Ottoman menyeberang ke Eropa, Edirne (Adrianopel) mengambil alih pada abad keempat belas berikutnya. Pada 1453 Mehmed II menaklukkan Konstantinopel dan membuatnya menjadi pemerintahan. Muslim lama berharap untuk mengambil kota, dan membawa prestise ibukota kekaisaran Romawi. Pada pertengahan abad ke-15, kemudian, Ottoman telah menghabiskan satu setengah abad sebagai kekuatan Anatolia Utara dan Eropa Timur. Lembaga-lembaga mereka dibentuk di sana: tanah yang mendukung kavaleri, levy anak laki-laki Kristen untuk istana dan Janissaries dan jaringan hakim dan register pajak. Kota-kota Arab yang kemudian berada di bawah kekuasaan mereka tidak berperan dalam membentuk negara. Tanah Arab datang kemudian Selim Aku mengalahkan Mamluk dan mengambil Suriah, Mesir dan Hijaz pada 1516 dan 1517. Irak diikuti oleh Suleyman. Pertanyaan tentang ibukota Arab karena itu hanya muncul ketika sebuah kerajaan didirikan dengan istana sendiri, korps tentara, arsip dan kelas penguasa sudah ada. Menentang dinasti kadang-kadang pindah kursi mereka, tapi biasanya untuk alasan yang kuat, dan tidak ada. Propinsi baru kaya raya. Mesir khususnya dikirim besar pendapatan dan gandum ke pusat, dan kontrol Hijaz membawa prestise besar. Namun mereka diatur sebagai ",
-      "originalTitle": "Answered: Why did the Ottomans not adopt an Arab capital city?",
-      "originalDescription": "In a Nutshell : The Ottomans ruled from Bursa, then Edirne, then Istanbul because their state grew up in north-western Anatolia and the Balkans, where its people, revenue and main wars were. By the time they took the Arab lands in 1516 and 1517, Istanbul had been their capital for over sixty years. - Istanbul sat between Europe and Asia and commanded the straits. - Religious standing came from guarding the holy cities, which did not require living near them. - Moving the capital to an Arab city would have taken the government far from its most contested frontier. Where the state began Osman's principality arose around 1300 on the frontier with Byzantium. Bursa, taken in 1326, became its first great capital. As the Ottomans crossed into Europe, Edirne (Adrianople) took over in the later fourteenth century. In 1453 Mehmed II conquered Constantinople and made it the seat of government. Muslims had long hoped to take the city, and it carried the prestige of the Roman imperial capital. By the middle of the fifteenth century, then, the Ottomans had spent a century and a half as a power of north-western Anatolia and south-eastern Europe. Their institutions were shaped there: the land grants that supported cavalry, the levy of Christian boys for the palace and the janissaries and the network of judges and tax registers. The Arab cities that later came under their rule had played no part in forming the state. The Arab lands came later Selim I defeated the Mamluks and took Syria, Egypt and the Hijaz in 1516 and 1517. Iraq followed under Suleyman. The question of an Arab capital therefore only arose when an established empire with its own palace, army corps, archive and ruling class already existed. Conquering dynasties have sometimes moved their seat, but usually for a strong reason, and there was none. The new provinces were rich. Egypt in particular sent large revenue and grain to the centre, and control of the Hijaz brought great prestige. Yet they were governed as importa",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:16+00:00",
-      "originalUrl": "https://www.islamiqate.com/2345/why-did-the-ottomans-not-adopt-an-arab-capital-city?show=10955"
-    },
-    {
-      "id": "b83a287a060d9a2f",
-      "title": "Jawab: bagaimana pemikiran di sekolah Laythi berbeda dari 4 sekolah lainnya?",
-      "description": "Dalam Nutshell: sekolah Laythi dinamai setelah al- Layth ibn Sa 'd (d. 175 AH / 791), jurist terkemuka Mesir pada masanya. Ini tidak bertahan sebagai sebuah sekolah, sehingga tidak dapat dibandingkan titik dengan cara keempat sekolah Sunni bisa. - Pendekatannya berdiri dekat dengan orang-orang hazard sementara menggunakan alasan independen. - Dia tidak setuju dengan Malik lebih memperlakukan praktek Madinah sebagai mengikat tempat lain. - Muridnya tidak melestarikan dan mengembangkan pendapatnya ke dalam tubuh hukum terus menerus. Siapa al- Layth, dan bagaimana dia alasan? Al- Layth lahir di Mesir sekitar 94 AH (713) dan belajar dengan banyak ulama terkemuka dari generasi setelah para sahabat, bepergian ke Hijaz di tempat-tempat lain. Dia kaya, murah hati dan cukup dekat dengan gubernur Mesir untuk berkonsultasi tentang masalah publik. Dia kontemporer Abu Hanifa dan Malik. Al- Shafi' i, yang datang ke Mesir setelah kematiannya, dilaporkan telah mengatakan bahwa Al- Layth adalah ahli hukum yang lebih besar dari Malik, tetapi bahwa teman-temannya tidak mengambil karyanya. Tidak ada buku yang menetapkan teori hukumnya telah datang kepada kita. Apa yang kita tahu berasal dari pendapat dikutip dalam karya-karya hukum perbandingan dan dari satu surat yang luar biasa. Titik-titik awal-Nya adalah orang-orang yang bersama oleh ahli-ahli hukum lain dari periode: Al-Qur 'an, Sunna, rufes dari sahabat-sahabat dan beralasan penghakiman di mana mereka diam. Dia juga guru yang hebat. Murid-murid datang kepadanya dari dalam dan luar Mesir, dan sarjana hazelers dari generasi berikutnya mengandalkan pada apa yang ia meninggal. Perawatan dalam transmisi adalah salah satu alasan namanya muncul begitu sering dalam rantai narasi. Di antara mereka dari yang ia dengar adalah Nafi', Ibnu Shihab al- Zuhri dan 'Ata' ibn Abi Rabah, guru peringkat pertama di Madinah dan Mekah. Surat untuk Malik Malik memegang bahwa praktek terus-menerus masyarakat Madinah membawa otoritas khusus, karena mereka ",
-      "originalTitle": "Answered: How does the Laythi school of thought differ from the other 4 schools?",
-      "originalDescription": "In a Nutshell : The Laythi school is named after al-Layth ibn Sa'd (d. 175 AH / 791), the leading jurist of Egypt in his day. It did not survive as a school, so it cannot be compared point by point in the way the four Sunni schools can. - His approach stood close to the people of hadith while using independent reasoning. - He disagreed with Malik over treating the practice of Medina as binding elsewhere. - His students did not preserve and develop his opinions into a continuing body of law. Who was al-Layth, and how did he reason? Al-Layth was born in Egypt around 94 AH (713) and studied with many of the leading scholars of the generation after the Companions, travelling to the Hijaz among other places. He was wealthy, generous and close enough to the governors of Egypt to be consulted on public matters. He was a contemporary of Abu Hanifa and Malik. Al-Shafi'i, who came to Egypt after his death, is reported to have said that al-Layth was a greater jurist than Malik, but that his companions did not take up his work. No book setting out his legal theory has come down to us. What we know comes from opinions quoted in later works of comparative law and from one remarkable letter. His starting points were the ones shared by other jurists of the period: the Qur'an, the Sunna, the rulings of the Companions and reasoned judgement where these were silent. He was also a teacher of great reach. Students came to him from inside and outside Egypt, and the hadith scholars of the next generation relied on what he passed on. His care in transmission is one reason his name appears so often in chains of narration. Among those from whom he heard were Nafi', Ibn Shihab al-Zuhri and 'Ata' ibn Abi Rabah, teachers of the first rank in Medina and Mecca. The letter to Malik Malik held that the continuous practice of the people of Medina carried special authority, since they had inherited it from the Prophet's own city. He wrote to al-Layth concerned that al-Layth was giving rulings at odds",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Dunia Muslim",
-        "Dakwah dan Ulama",
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:16+00:00",
-      "originalUrl": "https://www.islamiqate.com/1443/how-does-the-laythi-school-thought-differ-from-other-schools?show=10954"
-    },
-    {
-      "id": "6b0f5406e6c92d36",
-      "title": "Menjawab: Bagaimana Muslim mengikuti dajjal yang telah diperingatkan tentang dia dan kejahatannya sebelum keberadaannya?",
-      "description": "Dalam sebuah Nutshell: Warnings tidak bekerja secara otomatis. Dajjal akan diikuti oleh orang-orang yang tidak tahu peringatan, yang mengenal mereka tapi tidak menerapkannya atau iman mereka terlalu lemah untuk menolak apa yang dia tawarkan. - The haviant menggambarkan pengadilan melalui kekuasaan, banyak dan jelas keajaiban. - Mengenali dia membutuhkan iman dan pemahaman serta informasi. - Nabi (Muhammad) mengajarkan perlindungan yang praktis. Apa yang kita diberitahu setiap nabi memperingatkan rakyatnya dari Dajjal, penipu besar. Nabi Muhammad SAW tidak menambahkan tanda yang sebelumnya telah diberikan kepadanya, bahwa dia bermata satu, dan bahwa kata kafir ditulis di antara matanya. Kabar panjang tentang Nawwas dia menggambarkan Dia memerintahkan langit untuk hujan dan bumi untuk tumbuh, sehingga mereka yang menerimanya makmur sementara orang-orang kafir tidak memiliki apa-apa (Sahih Muslim 2937). Dia mengaku sebagai Tuan. Dia akan muncul sebelum kiamat, di saat pergolakan. Laporan mengatakan bahwa ia akan melakukan perjalanan luas dan cepat, bahwa tidak ada kota ia tidak akan masuk kecuali Mekah dan Madinah dan bahwa waktunya di bumi terbatas. Nabi Muhammad SAW sering berbicara tentang dirinya dan begitu seriusnya dengan sahabat-sahabatnya sehingga ia menyangka bahwa dirinya telah dekat. Keseriusan adalah bagian dari pesan: ini adalah cobaan orang beriman dimaksudkan untuk berpikir tentang muka. Jadi mengapa ada orang yang mengikuti? Yang pertama adalah tidak tahu. Sebuah peringatan bagi mereka yang telah mempelajarinya. Banyak orang yang menyebut diri mereka Muslim tahu sedikit sumber mereka, dan pengadilan Dajjal tidak hanya untuk umat Islam. Yang kedua adalah mengetahui tanpa mengharapkannya. Orang sering membayangkan bahwa penipuan akan terlihat jelas jahat. Seorang penipu yang datang dengan makanan dalam waktu kelaparan, keamanan dalam waktu ketakutan dan hasil yang dapat dilihat tidak akan melihat seperti itu bagi yang putus asa. Hal ini dimungkinkan untuk",
-      "originalTitle": "Answered: How could Muslims follow the dajjal having been warned about him and his evil prior to his existence?",
-      "originalDescription": "In a Nutshell : Warnings do not work automatically. The Dajjal will be followed by people who do not know the warnings, who know them but do not apply them or whose faith is too weak to resist what he offers. - The hadith describe a trial through power, plenty and apparent wonders. - Recognising him needs faith and understanding as well as information. - The Prophet (saw) taught practical means of protection. What we are told Every prophet warned his people of the Dajjal, the great deceiver. The Prophet (saw) added a sign no earlier prophet had given: that he is one-eyed, that God is not, and that the word kafir is written between his eyes (Sahih al-Bukhari 7131). The long report of al-Nawwas describes him commanding the sky to rain and the earth to grow, so that those who accept him prosper while those who refuse are left with nothing (Sahih Muslim 2937). He claims to be lord. He is to appear before the end of the world, in a time of upheaval. The reports say that he will travel widely and quickly, that there is no town he will not enter except Mecca and Medina and that his time on earth is limited. The Prophet (saw) spoke of him so often and so seriously that some Companions thought he might be nearby (Sahih Muslim 2937). The seriousness is part of the message: this is a trial the believer is meant to think about in advance. So why would anyone follow? The first is simply not knowing. A warning helps those who have learnt it. Many people who call themselves Muslim know little of their sources, and the Dajjal's trial is not only for Muslims. A second is knowing without expecting it. People often imagine that deception will look obviously evil. A deceiver who arrives with food in a time of hunger, security in a time of fear and results that can be seen will not look that way to the desperate. It is possible to know a description by heart and fail to apply it when applying it costs something. A third is trusting oneself too much. A report warns a person who hears of ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Arab Saudi",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:16+00:00",
-      "originalUrl": "https://www.islamiqate.com/1299/could-muslims-follow-dajjal-having-warned-about-existence?show=10958"
-    },
-    {
-      "id": "12365c02ec003a76",
-      "title": "Apa yang Muslim percaya tentang malaikat?",
-      "description": "Dalam Nutshell: Malaikat adalah makhluk diciptakan oleh Allah dari cahaya yang menyembah-Nya dan melaksanakan perintah-Nya. Di dalam kitab suci orang-orang Yahudi terdapat pengukuhan terhadap Nabi Isa dan dalam kitab suci orang Kristen terdapat pengukuhan terhadap Nabi Musa. (Mereka itu sekali-kali bukanlah) yakni orang-orang kafir itu (anak-anak Allah dan sekali-kali mereka bukan) yakni, orang-orang yang menyembah berhala bersama berhala-berhala sesembahan mereka (selain dari Allah) selain-Nya. Di dalamnya terdapat sebagian peninggalan keluarga Mûsâ dan keluarga Hârûn yang datang setelahnya. Mereka itu adalah orang-orang saleh yang datang kemudian dari Allah. Mereka tidak pernah mendurhakai Allah) dengan cara menyekutukan-Nya (dan mereka selalu bersembunyi dari kebenaran). Sesungguhnya apa yang diturunkan kepada Rasulullah, Muhammad, itu adalah kebenaran dari Allah. Ia telah mengimaninya. Semuanya beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya dan rasul-rasul-Nya. Kami tidak membeda-bedakan rasul-rasul-Nya dengan mereka, dan mereka berkata: \"Kami dengar dan kami taat\". (Hibah kami) (Mereka berdoa): \"Ampunilah kami ya Tuhan kami. Kepada Sesungguhnya hanya Engkaulah tempat kembali dan tempat kembali\". Pada zaman Nabi Muhammad saw. berkhutbah akan tetapi kemudian Nabi saw. berkata kepada mereka, \"Terimalah ini untuk selama-lamanya!\" Karena itu, menyangkal malaikat bukanlah masalah kecil. (Tiada lain) tidak lain (mereka itu hanyalah mengingkari Allah, kitab-kitab-Nya dan rasul-rasul-Nya. Wahyu itu sendiri datang melalui malaikat, sehingga untuk menolak mereka akan memotong link dengan mana Muslim percaya Al Qur 'an tiba. Keyakinan itu konkret dalam mengajar Islam. Malaikat adalah makhluk dengan keberadaan mereka sendiri, yang datang dan pergi, berbicara dan bertindak. Mereka bukan tokoh pidato untuk impuls yang baik atau untuk kekuatan alam, meskipun beberapa penulis modern telah mencoba untuk membacanya seperti itu. Posisi klasik, Sunni dan Shi' a sama, ",
-      "originalTitle": "Answered: What do Muslims believe about angels?",
-      "originalDescription": "In a Nutshell : Angels are beings created by God from light who worship him and carry out his commands. Belief in them is one of the articles of Muslim faith. - They are not divine, are not God's daughters and are not to be worshipped. - Jibril brought revelation; others record deeds, guard people, take souls or serve at Paradise and Hell. - They do not disobey God, and they are normally unseen. Part of faith The Qur'an lists the angels directly after God: The messenger believeth in that which hath been revealed unto him from his Lord and (so do) believers. Each one believeth in Allah and His angels and His scriptures and His messengers - We make no distinction between any of His messengers - and they say: We hear, and we obey. (Grant us) Thy forgiveness, our Lord. Unto Thee is the journeying (Qur'an 2:285) In the well-known hadith in which Jibril came in human form to question the Prophet (saw), faith was defined as belief in God, his angels, his books, his messengers, the Last Day and the decree (Sahih Muslim 8). Denying the angels is therefore not a minor matter of detail. The Qur'an names disbelief in them alongside disbelief in God, his scriptures and his messengers (4:136). Revelation itself came through an angel, so to reject them would be to cut the link by which Muslims believe the Qur'an arrived. The belief is concrete in Islamic teaching. Angels are creatures with their own existence, who come and go, speak and act. They are not a figure of speech for good impulses or for the forces of nature, although some modern writers have tried to read them that way. The classical position, Sunni and Shi'a alike, takes them as real beings of the unseen, known to us through revelation and not through observation. What they are like The Prophet (saw) said that the angels were created from light, the jinn from smokeless fire and Adam from what has been described to you (Sahih Muslim 2996). The Qur'an mentions that they have wings: Praise be to Allah, the Creator of the ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Dakwah dan Ulama"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:16+00:00",
-      "originalUrl": "https://www.islamiqate.com/1195/what-do-muslims-believe-about-angels?show=10956"
-    },
-    {
-      "id": "eb1e5f804234a50f",
-      "title": "(Firman-Nya) yakni Allah Taala, (\"Apakah) dapat dibaca Tahqiq dan dapat pula dibaca Tas-hil (yang demikian itu?\") maksudnya sesuatu yang telah disebutkan tadi.",
-      "description": "Allah menghalalkan makanan yang diharamkan oleh Allah untuk kalian. Ini berlaku untuk semua perilaku, termasuk pendapatan, hubungan dan pidato serta daging. - Aturan awal untuk hal-hal dalam kehidupan sehari-hari adalah izin; larangan membutuhkan bukti. - Hanya Allah yang berhak menyatakan sesuatu yang sah atau dilarang. - Antara jelas sah dan jelas melarang kebohongan hal-hal yang diragukan, yang hati-hati orang menghindari. Kata dan lima kategori Akar Arab H-I membawa rasa melepaskan atau melepaskan. Apa yang halal adalah bebas dari pembatasan. Kebalikannya adalah haram, terlarang. (Dan Alquran ini) lafal ayat ini dinashabkan oleh fi 'il yang dijelaskan oleh firman selanjutnya (memberikan kebaikan) atau nikmat (kepada orang yang beriman. Jangan mengikuti jejak langkah setan yang mengajak kalian menyebarkan isu busuk dan maksiat di kalangan kalian. Sesungguhnya syaitan itu musuh yang nyata bagimu. Kalau begitu makanan halal dan enak untuk dimakan Juriss semacam bertindak ke dalam lima kelas: wajib, disarankan, hanya diizinkan, tidak menyukai dan dilarang. Dalam pidato sehari-hari' halal 'mencakup empat pertama, segala sesuatu yang tidak berdosa. Dalam penggunaan teknis' diperbolehkan '(mubah) mengacu pada tindakan yang tidak membawa imbalan atau menyalahkan dalam diri mereka sendiri, meskipun niat baik dapat membuat mereka bermanfaat. Sesungguhnya Nabi saw. selalu melakukan salat sunah sepanjang malam, karena demi melaksanakan perintah Allah secara hati-hati. Dia mengatakan bahwa Allah baik dan menerima hanya apa yang baik, dan menggambarkan seorang musafir, kusut dan berdebu, mengangkat tangannya dalam doa sementara makanan, minuman dan pakaian berasal dari sumber-sumber yang melanggar hukum, dan bertanya bagaimana doa bisa dijawab. Halal adalah masalah seluruh hidup, dan tidak label di rak tunggal. Izin adalah titik awal (Dan tiadalah sebagian besar dari orang-orang yang alim) yaitu orang-orang Yahudi (di antara ahli kitab) mereka adalah pendeta-pendeta mereka. S",
-      "originalTitle": "Answered: What is meant by the term halal?",
-      "originalDescription": "In a Nutshell : Halal means lawful or permitted by God. It applies to all conduct, including earnings, relationships and speech as well as to meat. - The starting rule for things in daily life is permission; prohibition needs evidence. - Only God has the authority to declare something lawful or forbidden. - Between the clearly lawful and clearly forbidden lie doubtful matters, which careful people avoid. The word and the five categories The Arabic root h-l-l carries the sense of untying or releasing. What is halal is free of restriction. Its opposite is haram , forbidden. The Qur'an joins the lawful with the wholesome: O mankind! Eat of that which is lawful and wholesome in the earth, and follow not the footsteps of the devil. Lo! he is an open enemy for you (Qur'an 2:168) Food, then, is to be lawful in itself and in how it was obtained, and also good and fit to eat. Jurists sort acts into five classes: obligatory, recommended, merely permitted, disliked and forbidden. In everyday speech 'halal' covers the first four, everything that is not sinful. In technical usage 'permissible' ( mubah ) refers to acts that carry neither reward nor blame in themselves, though a good intention can make them rewarding. The Prophet (saw) linked what a person consumes with the acceptance of his worship. He said that God is good and accepts only what is good, and described a traveller, dishevelled and dusty, raising his hands in prayer while his food, drink and clothing came from unlawful sources, and asked how such a prayer could be answered (Sahih Muslim 1015). Halal is therefore a matter of the whole life, and not a label on a single shelf. Permission is the starting point The majority of jurists hold that things in worldly life are allowed unless evidence forbids them, citing: He it is Who created for you all that is in the earth. Then turned He to the heaven, and fashioned it as seven heavens. And He is knower of all things (Qur'an 2:29) Acts of worship work the other way round: ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Dakwah dan Ulama"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:15+00:00",
-      "originalUrl": "https://www.islamiqate.com/1238/what-is-meant-by-the-term-halal?show=10950"
-    },
-    {
-      "id": "c923b279bcb35c4c",
-      "title": "Jawab: Mengapa ada referensi dalam Al Qur 'an yang sangat kritis orang Kristen dan Yahudi?",
-      "description": "Dalam Nutshell: Al-Qur 'an mengkritik keyakinan dan perilaku tertentu, bukan orang untuk kelahiran mereka, dan memuji orang lain di antara Yahudi dan Kristen. Itu berbeda dari antisemitisme, yang bermusuhan dengan orang Yahudi sebagai orang Yahudi. Buku yang sama menegur Muslim, munafik dan orang Arab pagan, sering lebih parah. - Dikatakan bahwa orang-orang Kitab Suci tidak sama. - Beberapa ayat telah disalahgunakan untuk membenarkan prasangka, membaca mereka dalam konteks adalah tugas. Apa maksudnya Anti- Semitisme berarti prasangka, permusuhan atau diskriminasi terhadap orang Yahudi karena mereka orang Yahudi. bentuk modern Its menambahkan teori ras dan kontrol dunia rahasia. Mengkritik doktrin agama, atau tindakan yang dilakukan oleh orang tertentu pada waktu tertentu, adalah hal yang berbeda, meskipun dapat digunakan sebagai penutup untuk yang pertama. Jadi pertanyaan untuk setiap teks adalah apakah itu menghukum orang untuk apa yang mereka atau untuk apa yang mereka katakan telah dilakukan, dan apakah cara untuk menyetujui terbuka bagi mereka. Al-Qur' an adalah sebuah buku argumen sebanyak hukum. Menyebutkan berhala, Yahudi, Kristen, munafik dan pengikutnya, memuji dan menyalahkan masing-masing. Hal ini dilakukan dalam bahasa nabi-nabi Ibrani, yang langsung dan pada kali sengit. Apa jenis kritik Al-Qur 'an keluhan terhadap kelompok-kelompok Yahudi dan Kristen adalah jenis yang diakui: melanggar perjanjian, mengubah kitab suci, membunuh nabi-nabi, pemimpin agama, mengambil kekayaan orang-orang yang salah, mengklaim status menyelamatkan dengan kelahiran dan, dalam kasus Kristen', membesarkan Yesus kepada ilahi. Masing-masing adalah muatan tentang apa yang diyakini atau dilakukan. Tidak ada tuduhan bahwa orang korup oleh darah. Banyak dari itu bergema Alkitab Ibrani dan Injil sendiri, di mana nabi dan Yesus menegur komunitas mereka sendiri dalam hal yang kuat. Kritikan sendiri dalam tradisi bukanlah kebencian. Ini membantu untuk melihat seberapa sering kata-kata t",
-      "originalTitle": "Answered: Why are there references in the Qur'an that are highly critical of Christians and Jews?",
-      "originalDescription": "In a Nutshell : The Qur'an criticises particular beliefs and conduct, not people for their birth, and it praises others among Jews and Christians. That is different from anti-Semitism, which is hostility to Jews as Jews. - The same book rebukes Muslims, hypocrites and pagan Arabs, often more severely. - It says the People of the Book are not all alike. - Some verses have been misused to justify prejudice; reading them in context is a duty. What the words mean Anti-Semitism means prejudice, hostility or discrimination against Jews because they are Jews. Its modern forms add theories of race and of secret world control. Criticising a religious doctrine, or an act done by particular people at a particular time, is a different thing, although it can be used as cover for the first. The question for any text is therefore whether it condemns people for what they are or for what they are said to have done, and whether the way to approval is open to them. The Qur'an is a book of argument as much as of law. It addresses idol worshippers, Jews, Christians, hypocrites and its own followers, praising and blaming each. It does so in the language of the Hebrew prophets, which is direct and at times fierce. What kind of criticism The Qur'an's complaints against groups of Jews and Christians are of a recognisable kind: breaking a covenant, changing or concealing scripture, killing prophets, religious leaders taking people's wealth wrongly, claiming a saving status by birth and, in the Christians' case, raising Jesus to divinity. Each is a charge about what was believed or done. None is a charge that a people is corrupt by blood. Much of it echoes the Hebrew Bible and the Gospels themselves, where prophets and Jesus rebuke their own communities in strong terms. Self-criticism within a tradition is not hatred of it. It helps to notice how often the wording is limited. The Qur'an speaks of 'a party of them', 'many of them' or 'those among them who did wrong'. Such phrases are how a wri",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Arab Saudi",
-        "Dunia Muslim",
-        "Akhir zaman",
-        "Dakwah dan Ulama",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:15+00:00",
-      "originalUrl": "https://www.islamiqate.com/1315/there-references-quran-that-highly-critical-christians-jews?show=10949"
-    },
-    {
-      "id": "43a54fa2c96a8acb",
-      "title": "Mengapa orang Muslim tidak memakai jilbab?",
-      "description": "Dalam Nutshell: Islam membutuhkan kesopanan pria dan wanita, dan alamat laki-laki pertama. Rincian gaun berbeda antara jenis kelamin, sehingga tugas yang sama tidak berarti pakaian identik. - Pria harus menurunkan pandangan mereka dan menjaga kesucian mereka. - Hukum klasik membutuhkan seorang pria untuk menutupi setidaknya dari pusar ke lutut, dan lebih dengan adat dan kesopanan. - Pakaian dalam bentuk demikian itu akan lebih layak dan lebih benar agar mereka mudah dikenal dan tidak mudah diganggu. Pria ditangani pertama Bagian yang paling sering dikutip tentang jilbab dimulai dengan instruksi kepada laki-laki: (Katakanlah kepada orang laki-laki yang beriman, \"Hendaklah mereka menahan pandangannya) dari apa-apa yang tidak dihalalkan bagi mereka melihatnya. Itu bersih bagi mereka. Sesungguhnya Allah Maha Mengetahui segala sesuatu. Sesungguhnya Allah Maha Mengetahui apa yang mereka kerjakan. Ayat berikutnya memberikan wanita yang sama dua tugas, rendah mata dan menjaga kesucian, dan kemudian menambahkan instruksi tentang perhiasan dan pakaian. (Dan katakanlah kepada wanita-wanita yang beriman,\" Hendaklah mereka menahan pandangannya) dari apa-apa yang tidak dihalalkan bagi mereka melihatnya. Huruf Min di sini adalah Zaidah (dan memelihara kemaluannya) daripada hal-hal yang tidak dihalalkan untuknya (yang demikian itu adalah lebih suci) adalah lebih baik (bagi mereka, dan janganlah mereka menampakkan) memperlihatkan (perhiasannya, kecuali yang biasa mereka kerjakan \".) yaitu perhiasannya. Dan janganlah mereka memukulkan kakinyua agar diketahui perhiasan yang mereka sembunyikan. Bertobatlah kalian semua kepada Allah, wahai orang-orang Mukmin, atas segala kesalahan kalian. Lakukanlah selalu etika-etika agama agar kalian memperoleh kebahagiaan di dunia dan di akhirat. Menurunkan tatapan tidak berarti berjalan dengan mata di lantai atau menolak untuk berbicara dengan perempuan. Ini berarti tidak melihat dengan keinginan dan tidak membiarkan sekilas menjadi tatapan. Ketika ",
-      "originalTitle": "Answered: Why don't Muslim men wear hijab?",
-      "originalDescription": "In a Nutshell : Islam requires modesty of men and women, and addresses men first. The details of dress differ between the sexes, so equal duty does not mean an identical garment. - Men must lower their gaze and guard their chastity. - Classical law requires a man to cover at least from navel to knee, and more by custom and courtesy. - The head covering is specified for women; many scholars recommend it for men in prayer and as custom, without making it compulsory. Men are addressed first The passage most often quoted about hijab begins with an instruction to men: Tell the believing men to lower their gaze and be modest. That is purer for them. Lo! Allah is aware of what they do (Qur'an 24:30) The next verse gives women the same two duties, lowering the gaze and guarding chastity, and then adds instructions about adornment and coverings: And tell the believing women to lower their gaze and be modest, and to display of their adornment only that which is apparent, and to draw their veils over their bosoms, and not to reveal their adornment save to their own husbands or fathers or husbands' fathers, or their sons or their husbands' sons, or their brothers or their brothers' sons or sisters' sons, or their women, or their slaves, or male attendants who lack vigour, or children who know naught of women's nakedness. And let them not stamp their feet so as to reveal what they hide of their adornment. And turn unto Allah together, O believers, in order that ye may succeed (Qur'an 24:31) A man who stares and then blames what a woman wears has skipped the verse addressed to him. Lowering the gaze does not mean walking with eyes on the floor or refusing to speak to women. It means not looking with desire and not letting a glance become a stare. When al-Fadl ibn Abbas, riding behind the Prophet (saw) at the pilgrimage, kept looking at a woman, the Prophet (saw) turned al-Fadl's face to the other side (Sahih al-Bukhari 1513). The duty applies on a screen as much as in a street, w",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Masjid dan Peradaban",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:15+00:00",
-      "originalUrl": "https://www.islamiqate.com/1365/why-dont-muslim-men-wear-hijab?show=10951"
-    },
-    {
-      "id": "338e2dd12279fcd1",
-      "title": "Qur 'an mengutuk alkohol jadi mengapa dikatakan akan ditemukan di surga?",
-      "description": "(Di dalam surga itu) maksudnya, dalam kedua surga itu dan pada gedung-gedung dan istana-istana yang ada di dalamnya (ada sungai-sungai) dapat dijadikan sebagai tempat minum (yang berdampingan dengan khamar) artinya, sebagian dari khamar (yang ada di dalamnya ada sungai-sungai) yang mengalir di dalamnya. Al-Qur 'an mengatakan itu tidak menyebabkan keracunan, sakit kepala atau dosa. - Sesungguhnya kehinaan dan hukuman diperuntukkan bagi orang-orang yang menentang Allah dengan mengerjakan salat secara sempurna, tanpa mengingat dan tanpa mengingat Allah. - Mereka itulah orang-orang yang dijerumuskan ke dalam neraka. - Sebuah halpot link abstaining sekarang dengan menikmati minum nanti. Mengapa anggur dilarang di sini Larangan datang secara bertahap. (Dan Alquran ini) yakni yang diturunkan sebelum Alquran (pertama kali dikatakan kepadamu, \"Anggur adalah minuman yang lebih bermanfaat) lebih bermanfaat (dan dosa yang lebih besar\".) daripada khamar di dunia. (Sesungguhnya apa yang dilakukan) yang dilakukan oleh (setan itu) yakni yang menyesatkan manusia (adalah perbuatan keji yang nyata) kebohongan yang keji. Dengan demikian, kalian menjadi lemah dengan hilangnya rasa kasih sayang di antara kalian dan pecahnya persatuan yang disebabkan oleh tipu daya setan yang berupa meminum minuman yang memabukkan dan berjudi. Setan berbuat seperti itu juga untuk merintangi kalian dari menyembah Allah dan melaksanakan salat sehingga kehidupan kalian di dunia dan akhirat menjadi buruk. Jika demikian halnya, mengapa kalian masih mengingkari keesaan Sang Pencipta dan Pemberi rezeki dan mempersekutukan-Nya? Semakin lama disimpan, minuman itu semakin bertambah lezat aromanya. Hendaknya manusia saling berlomba untuk mendapatkan kesenangan seperti itu. Pendekatan yang dipentaskan adalah instruksi. Menurut pendapat yang lain dikatakan, bahwa jumlah mereka ada tujuh puluh orang; dan menurut pendapat yang lain dikatakan bahwa jumlah mereka ada empat puluh orang, sedangkan menurut yang lainnya lagi ",
-      "originalTitle": "Answered: The Qur'an condemns alcohol so why does it say it will be found in heaven?",
-      "originalDescription": "In a Nutshell : The drink promised in Paradise shares a name with wine but not the qualities for which wine is forbidden. The Qur'an says it causes no intoxication, headache or sin. - The ban in this life is tied to harm: loss of reason, hostility and neglect of prayer. - Those harms are expressly denied of the drink of Paradise. - A hadith links abstaining now with enjoying the drink later. Why wine is forbidden here The prohibition came in stages. The Qur'an first said that wine holds some benefit but greater sin (2:219), then forbade praying while drunk (4:43) and finally ordered believers to keep away from it: O ye who believe! Strong drink and games of chance and idols and divining arrows are only an infamy of Satan's handiwork. Leave it aside in order that ye may succeed Satan seeketh only to cast among you enmity and hatred by means of strong drink and games of chance, and to turn you from remembrance of Allah and from (His) worship. Will ye then have done (Qur'an 5:90-91) The reasons given are what drink does: it stirs up enmity and turns people away from remembering God and from prayer. The staged approach is instructive. Aisha (ra) is reported to have said that had the first thing revealed been 'do not drink wine', people would have said that they would never give it up. Faith and the thought of the next life came first; the prohibition followed when hearts were ready to accept it, and Muslims in Medina poured their stores into the streets when the final verse reached them. The Prophet (saw) also extended responsibility beyond the drinker to those who make, carry, serve and sell it (Sunan Abi Dawud 3674). The concern is with what drink does to a whole society. What is promised there, and why the same word The Qur'an describes a drink from a flowing spring: A cup from a gushing spring is brought round for them White, delicious to the drinkers Wherein there is no headache nor are they made mad thereby (Qur'an 37:45-47) Another passage repeats the point: With",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Arab Saudi",
-        "Akhir zaman"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:15+00:00",
-      "originalUrl": "https://www.islamiqate.com/2163/the-quran-condemns-alcohol-so-why-does-say-will-found-heaven?show=10953"
-    },
-    {
-      "id": "13a9a707122dd5a1",
-      "title": "Apakah Imam Hasan ingin menjadi khalifah setelah Muawiya?",
-      "description": "Dalam Nutshell: sumber awal setuju bahwa al- Hasan menyerah aturan Mu 'awiya dalam 41 AH (661) untuk menghentikan pertumpahan darah Muslim. Mereka tidak setuju tentang apa yang dia tetapkan, termasuk aturan adalah untuk kembali kepadanya. - Sebuah hallaby memuji dia di muka sebagai salah satu melalui siapa Allah akan mendamaikan dua kelompok Muslim besar. - Beberapa laporan mengatakan aturan adalah untuk lulus ke al- Hasan setelah Mu' awiya; yang lain mengatakan itu harus diselesaikan oleh konsultasi. - Dia meninggal sebelum Mu 'awiya, jadi pertanyaannya tidak pernah diuji. Latar belakang dan perdamaian Setelah pembunuhan Ali (ra) di 40 AH, pendukungnya di Irak berjanji setia kepada anaknya al- Hasan (ra). Mu' awiya (ra), Gubernur Suriah sejak sebelum perang saudara, mengklaim kepemimpinan dan maju dengan tentara. Al- Hasan sendiri pasukan dibagi, dan ia diserang dan terluka oleh orang-orang dari dalam mereka. Al- Hasan al- Basri rekening, direkam oleh al- Bukhari, menggambarkan al- Hasan mendekati dengan kekuatan seperti gunung, Mu 'awiya' s samping mengakui bahwa tidak ada tentara akan mundur tanpa kehilangan berat dan utusan yang dikirim untuk bernegosiasi (Sahih al- Bukhari 2704). (Sesungguhnya pembicaraan) tentang (Nabi) secara rahasia (tentang anak yatim) menurut suatu pendapat dikatakan bahwa Nabi saw. tidak ada di rumah, dan ternyata Nabi saw. di rumah-rumah itu berada di dalam rumah. Ada pula yang mengatakan bahwa yang dimaksud dengan antara kedua orang tadi adalah Nabi saw. dan kaum Ansar. Tahun datang untuk disebut 'Am al- Jama' a, tahun persatuan. Ini membantu untuk mengatur adegan. Masyarakat telah melalui pembunuhan Uthman (ra), pertempuran Camel dan Siffin, arbitrase dan kebangkitan Khawarij, semua dalam waktu sekitar lima tahun. Ribuan Muslim telah meninggal di tangan Muslim lainnya. Al-Hasan berusia 30 tahun. Dia telah melihat pada perempat dekat betapa sulitnya bagi ayahnya untuk terus bersama tentara Irak, dan segera setelah aksesi sendiri beberap",
-      "originalTitle": "Answered: Did Imam Hasan wish to be Caliph after Muawiya?",
-      "originalDescription": "In a Nutshell : The early sources agree that al-Hasan gave up rule to Mu'awiya in 41 AH (661) to stop Muslim bloodshed. They disagree about what terms he set, including whether rule was to return to him. - A hadith praised him in advance as the one through whom God would reconcile two great Muslim groups. - Some reports say rule was to pass to al-Hasan after Mu'awiya; others say it was to be settled by consultation. - He died before Mu'awiya, so the question was never put to the test. Background and the peace After the killing of Ali (ra) in 40 AH, his supporters in Iraq pledged allegiance to his son al-Hasan (ra). Mu'awiya (ra), governor of Syria since before the civil war, claimed leadership and advanced with an army. Al-Hasan's own forces were divided, and he was attacked and wounded by men from within them. Al-Hasan al-Basri's account, recorded by al-Bukhari, describes al-Hasan approaching with forces like mountains, Mu'awiya's side recognising that neither army would withdraw without heavy loss and envoys being sent to negotiate (Sahih al-Bukhari 2704). The narration closes with the Prophet's words about the child al-Hasan: that he was a leader and that God might make peace through him between two great groups of Muslims. The year came to be called 'Am al-Jama'a , the year of unity. It helps to set the scene. The community had been through the killing of Uthman (ra), the battles of the Camel and Siffin, the arbitration and the rise of the Khawarij, all within about five years. Thousands of Muslims had died at the hands of other Muslims. Al-Hasan was in his late thirties. He had seen at close quarters how hard it had been for his father to hold together the army of Iraq, and soon after his own accession some of the same men turned on him. A war against the disciplined forces of Syria would have been long and its outcome doubtful. The people of Iraq who pledged to him were not one body. Some were devoted to the family of the Prophet, some were tribal leaders weig",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Dakwah dan Ulama",
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:15+00:00",
-      "originalUrl": "https://www.islamiqate.com/783/did-imam-hasan-wish-to-be-caliph-after-muawiya?show=10952"
-    },
-    {
-      "id": "f4545ea4e49caeb2",
-      "title": "\"Apakah Yesus Allah atau nabi?\"",
-      "description": "Sesungguhnya Isa itu benar-benar utusan Allah dan Al Masih putera Maryam. Dia bukan Tuhan, bukan anak Tuhan dan bukan bagian dari Trinitas. - Al-Qur 'an menegaskan nya ajaib lahir, mukjizat dan peringkat tinggi. - (Ia berkata, \"Hai kaumku! - Kebanyakan orang Kristen memegang bahwa ia adalah Tuhan sepenuhnya dan manusia penuh, jadi ini adalah perbedaan nyata yang harus dibahas dengan jujur dan hormat. Apa Islam menegaskan tentang dia Muslim tidak bisa Muslim sementara menolak Yesus. Percaya pada semua nabi adalah bagian dari iman. Al-Qur' ân menyebutnya 'Al Masih', sebuah firman dari Allah dan wahyu yang diturunkan-Nya kepada ibunya. (Dan) ingatlah (ketika Malaikat berkata kepada Maryam,\" Hai Maryam! Sesungguhnya Allah Maha Mengetahui segala sesuatu. Allah memposisikan 'Isâ di dunia sebagai orang yang terhormat dengan menjadikannya sebagai nabi dan terbebas dari cela. Sedangkan di akhirat, dengan memasukkannya ke dalam kelompok nabi-nabi pilihan yang dekat kepada Allah, yaitu ulû al-' azm. Dia bertanya bagaimana dia bisa memiliki anak ketika tidak ada yang menyentuhnya, dan diberitahu bahwa Allah menciptakan apa yang dia inginkan. Al-Qur 'an melaporkan bahwa Yesus berbicara sebagai bayi, menyembuhkan orang buta dan penderita kusta dan menghidupkan orang mati, setiap kali dengan izin Allah. Allah berfirman: \"Sesungguhnya Aku adalah hamba Allah\". Allah akan memilihku menjadi seorang nabi. Dia menyebut dirinya seorang hamba Allah sebelum ia menyebut dirinya seorang nabi. Mengapa Islam mengatakan dia bukan Allah Al-Qur' an memberikan beberapa alasan. Yang pertama adalah bahwa kelahiran yatim adalah tanda kekuasaan Tuhan dan tidak membuat anak ilahi. Demikian pula halnya dengan Isa di sisi Allah. Allah menciptakan Adam dari tanah, kemudian Allah berfirman kepadanya: \"Jadilah\" (seorang manusia), maka jadilah dia. 'Isâ putra Maryam tidak lain hanyalah seorang hamba yang dikaruniakan risalah oleh Allah, sebagaimana yang telah Allah karuniakan kepada hamba-hamba sebelumnya. B",
-      "originalTitle": "Answered: Is Jesus God or a prophet?",
-      "originalDescription": "In a Nutshell : In Islam Jesus (Isa, peace be upon him) is a prophet and messenger of God and the Messiah, born of the Virgin Mary. He is not God, not God's son and not part of a trinity. - The Qur'an affirms his miraculous birth, his miracles and his high rank. - It denies his divinity on the ground that he was a created human being who worshipped God. - Most Christians hold that he is both fully God and fully man, so this is a real difference that should be discussed honestly and respectfully. What Islam affirms about him Muslims cannot be Muslims while rejecting Jesus. Belief in all the prophets is part of faith. The Qur'an calls him the Messiah, a word from God and a spirit from him, and gives his mother a whole chapter. The angel announces the birth to Mary: (And remember) when the angels said: O Mary! Lo! Allah giveth thee glad tidings of a word from him, whose name is the Messiah, Jesus, son of Mary, illustrious in the world and the Hereafter, and one of those brought near (unto Allah) (Qur'an 3:45) She asks how she can have a child when no man has touched her, and is told that God creates what he wills. The Qur'an reports that Jesus spoke as an infant, healed the blind and the leper and raised the dead, each time by God's permission. His first words in Surat Maryam set out who he is: He spake: Lo! I am the slave of Allah. He hath given me the Scripture and hath appointed me a Prophet (Qur'an 19:30) He calls himself a servant of God before he calls himself a prophet. Why Islam says he is not God The Qur'an gives several reasons. The first is that a fatherless birth is a sign of God's power and does not make the child divine. Adam had neither father nor mother: Lo! the likeness of Jesus with Allah is as the likeness of Adam. He created him of dust, then He said unto him: Be! and he is (Qur'an 3:59) The second is that Jesus and his mother lived as human beings live: The Messiah, son of Mary, was no other than a messenger, messengers (the like of whom) had passe",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Akhir zaman",
-      "tags": [
-        "Akhir zaman",
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:14+00:00",
-      "originalUrl": "https://www.islamiqate.com/238/is-jesus-god-or-a-prophet?show=10943"
-    },
-    {
-      "id": "86dcc4e06f7794dc",
-      "title": "Apa gunanya \"kehendak bebas\" jika semuanya ditakdirkan?",
-      "description": "Dalam Nutshell: Tuhan mengetahui apa yang akan kita pilih tidak memaksa pilihan. Islam memegang bersama-sama dua hal: Tuhan tahu dan memutuskan segalanya, dan manusia benar-benar memilih dan menjawab untuk apa yang mereka pilih. (Dan Dia memberi balasan kepada mereka di hari kiamat dengan apa yang dahulu mereka kerjakan) ayat ini merupakan ancaman buat mereka yang membatalkan sumpahnya. Nabi (Muhammad) berkata kepada orang-orang yang bertanya-tanya, \"Mengapa mereka dapat mengerjakan perbuatan-perbuatan (yang buruk)?\" - Bagaimana dekrit dan pilihan cocok bersama telah diperdebatkan oleh teolog, yang setuju bahwa tidak mungkin ditolak. Kalau tidaklah karena sesuatu ketetapan yang telah ada dari Allah dahulunya (untuk menangguhkan azab) sampai kepada waktu yang ditentukan, pastilah mereka telah dibinasakan. Pertanyaannya ada dua bagian. Seseorang bertanya apakah pengetahuan tentang pilihan menghapus pilihan. Yang lain bertanya apa gunanya hidup jika hasilnya diketahui. Ini adalah pertanyaan lama dan satu adil. Hal ini dimasukkan ke dalam bentuk yang lebih sederhana, membagi teolog awal dan masih mengganggu orang-orang yang cemas tentang akhir mereka sendiri. Allah menjelaskan bahwa Dia tidak merasa enggan seperti yang dirasakan manusia, maka Dia tidak segan-segan untuk menggambarkan bagi hamba-hamba-Nya segala sesuatu yang dikehendaki-Nya meskipun dengan hal-hal yang sangat kecil. Allah dapat menjadikan nyamuk atau yang lebih rendah dari itu sebagai perumpamaan. Menjatuhkan kedua set menghasilkan jawaban rapi yang tidak Al-Qur 'an. Mengetahui tidak memaksa seorang guru mungkin cukup yakin murid mana yang akan gagal ujian. Keyakinannya tidak menulis jawaban yang salah. Sesungguhnya pengetahuan Allah meliputi segala sesuatu. Dia mengetahui apa yang tampak dan tidak tampak oleh kita. Tuhan tahu bahwa seseorang akan bebas melakukan sesuatu, dan apa yang dia tahu termasuk kebebasan. (Dan Alquran ini) Alquran ini (telah menjelaskan kepada manusia jalan yang benar) yaitu jala",
-      "originalTitle": "Answered: What good is \"free will\" if everything is predestined?",
-      "originalDescription": "In a Nutshell : God's knowing what we will choose does not force the choice. Islam holds together two things: God knows and decrees everything, and human beings really choose and answer for what they choose. - Paradise and Hell are given for what people actually do, not for what God knew they would do. - The Prophet (saw) told those who asked why they should bother acting to carry on acting. - How decree and choice fit together has been debated by theologians, who agree that neither may be denied. The question If God already knows who will end in Paradise and who in Hell, why not put them there at once? The question has two parts. One asks whether knowledge of a choice removes the choice. The other asks what the point of living is if the result is known. It is an old question and a fair one. It was put to the Prophet (saw) in a simpler form, it divided the early theologians and it still troubles people who are anxious about their own end. An answer has to do justice to two sets of verses that the Qur'an places side by side: those saying that nothing happens outside God's will, and those telling people to choose, strive and repent. Dropping either set produces a tidy answer that is not the Qur'an's. Knowing is not forcing A teacher may be quite sure which pupil will fail an examination. Her certainty does not write the wrong answers. God's knowledge is unlike hers in being perfect and timeless, but the logic holds: knowledge follows the thing known. God knows that a person will freely do something, and what he knows includes the freedom. The Qur'an describes human beings as shown the way and left to respond: Lo! We have shown him the way, whether he be grateful or disbelieving (Qur'an 76:3) Say: (It is) the truth from the Lord of you (all). Then whosoever will, let him believe, and whosoever will, let him disbelieve. Lo! We have prepared for disbelievers Fire. Its tent encloseth them. If they ask for showers, they will be showered with water like to molten lead which",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Akhir zaman",
-      "tags": [
-        "Akhir zaman",
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:14+00:00",
-      "originalUrl": "https://www.islamiqate.com/1235/what-good-is-free-will-if-everything-is-predestined?show=10946"
-    },
-    {
-      "id": "5915d3ba2b9531b1",
-      "title": "Apakah Shi 'a percaya Imam Ali adalah Tuhan?",
-      "description": "Dalam Nutshell: Sebagian besar Shi 'a, Twelvers bersama dengan Zaydis dan Ismalis, jangan percaya Ali adalah Tuhan. Twelvers terus bahwa ia adalah hamba Allah dan Imam sah pertama. - Memanggil Ali ilahi dianggap oleh ulama Shi' a sendiri sebagai melebih-lebihkan (shuluww) yang mengambil seseorang di luar Islam. - Kelompok kecil dalam sejarah memang menyatakan keilahian kepadanya, dan mereka bukan perwakilan. - Perbedaan nyata antara Sunni dan Shi 'a keprihatinan kepemimpinan setelah Nabi (saw), otoritas dan beberapa titik hukum dan teologi. Apa Muslim Shi' a mengatakan The Twelver Shi 'a, kelompok Shi' a terbesar, menyatakan bahwa tidak ada Tuhan selain Allah dan bahwa Muhammad adalah utusan-Nya. Mereka pun selalu melaksanakan salat dengan khusyuk, tepat pada waktunya dan lengkap dengan rukun-rukunnya, hingga benar-benar melaksanakannya sesuai tujuan salat, yaitu mencegah kejahatan dan kemungkaran. Banyak yang menambahkan doa untuk sebuah kesaksian bahwa Ali adalah wali Allah, yang berarti sahabatnya dan wali orang-orang yang percaya. Ahli hukum mereka menyatakan bahwa penambahan ini bukan bagian wajib dari adhan. (Janganlah sekali-kali kamu menyangka) ada yang membaca 'yuhzinka' dan ada pula 'yahzunka', berasal dari kata 'ahzanahu' (bahwa sesungguhnya Alquran itu) maksudnya, Alquran itu (digunakan oleh orang-orang yang beriman). Keyakinan Shi 'a menyatakan bahwa Ali dipilih untuk memimpin setelah Nabi (saw), bahwa dia dan beberapa keturunannya dilindungi dari dosa dan memiliki pengetahuan khusus yang diberikan oleh Allah, dan untuk meminta syafaat. Sunni Muslim tidak setuju dengan klaim ini, beberapa dari mereka kuat. Tak satu pun dari mereka adalah klaim bahwa Ali menciptakan dunia atau layak disembah. Zaydis dari Yaman menahan Ali untuk menjadi pemimpin yang paling layak sementara mereka tetap dekat dengan latihan Sunni. Ismail memberikan Imam tempat pusat dalam menafsirkan iman. Baik mengajarkan bahwa Ali adalah Tuhan. Batas terbagi Katakanlah: \"Dialah Allah, Ya",
-      "originalTitle": "Answered: Do Shi'a believe Imam Ali is God?",
-      "originalDescription": "In a Nutshell : No. The great majority of Shi'a, the Twelvers together with the Zaydis and Ismailis, do not believe that Ali is God. Twelvers hold that he was a servant of God and the first rightful Imam. - Calling Ali divine is regarded by Shi'a scholars themselves as exaggeration ( ghuluww ) that takes a person outside Islam. - Small groups in history did ascribe divinity to him, and they are not representative. - The real differences between Sunni and Shi'a concern leadership after the Prophet (saw), authority and some points of law and theology. What Shi'a Muslims say The Twelver Shi'a, the largest Shi'a group, profess that there is no god but God and that Muhammad is his Messenger. They pray to God, fast, pay alms and make pilgrimage to his House. Many add to the call to prayer a testimony that Ali is the wali of God, meaning his close friend and the guardian of the believers. Their jurists state that this addition is not an obligatory part of the adhan. Wali is not a word for a deity; the Qur'an uses it of believers. Shi'a creed holds that Ali was chosen to lead after the Prophet (saw), that he and certain of his descendants were protected from sin and had special knowledge granted by God, and that they may be asked to intercede. Sunni Muslims disagree with these claims, some of them strongly. None of them is a claim that Ali created the world or deserves worship. The Zaydis of Yemen hold Ali to have been the most deserving of leadership while remaining close to Sunni practice on many points. The Ismailis give the Imam a central place in interpreting the faith. Neither teaches that Ali is God. The shared boundary The Qur'an leaves no room for a human god: Say: He is Allah, the One Allah, the eternally Besought of all He begetteth not nor was begotten And there is none comparable unto Him (Qur'an 112:1-4) It also warns that no one given scripture and prophethood would tell people to worship him: It is not (possible) for any human being unto whom Allah had given",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Dakwah dan Ulama",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T07:23:14+00:00",
-      "originalUrl": "https://www.islamiqate.com/482/do-shia-believe-imam-ali-is-god?show=10948"
     }
   ]
 }
