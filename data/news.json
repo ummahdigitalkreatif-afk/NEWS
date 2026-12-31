@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-31T02:43:29.083154+00:00",
+  "lastUpdated": "2026-12-31T11:47:44.553191+00:00",
   "total": 500,
-  "newArticles": 151,
+  "newArticles": 142,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -13,7 +13,7 @@
       "raw": 25,
       "accepted": 0,
       "filtered": 25,
-      "filteredFootball": 1,
+      "filteredFootball": 3,
       "translated": 25,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -22,11 +22,11 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 27,
-      "accepted": 0,
-      "filtered": 27,
+      "raw": 32,
+      "accepted": 1,
+      "filtered": 31,
       "filteredFootball": 0,
-      "translated": 25,
+      "translated": 30,
       "translationPartial": 2,
       "translationFailed": 0,
       "error": null
@@ -35,8 +35,8 @@
       "name": "Republika",
       "status": "success",
       "raw": 15,
-      "accepted": 13,
-      "filtered": 2,
+      "accepted": 14,
+      "filtered": 1,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
-      "filteredFootball": 5,
+      "accepted": 1,
+      "filtered": 49,
+      "filteredFootball": 1,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -59,8 +59,8 @@
       "name": "ANTARA Dunia",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 7,
+      "filtered": 13,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 5,
-      "filtered": 15,
+      "accepted": 10,
+      "filtered": 10,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -83,8 +83,8 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
+      "accepted": 5,
+      "filtered": 15,
       "filteredFootball": 0,
       "translated": 19,
       "translationPartial": 0,
@@ -93,15 +93,15 @@
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 2,
-      "filtered": 98,
-      "filteredFootball": 2,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 50,
-      "accepted": 12,
-      "filtered": 38,
+      "raw": 41,
+      "accepted": 8,
+      "filtered": 33,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -131,8 +131,8 @@
       "name": "Ajel Indonesia",
       "status": "success",
       "raw": 50,
-      "accepted": 7,
-      "filtered": 43,
+      "accepted": 2,
+      "filtered": 48,
       "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
@@ -155,11 +155,11 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
-      "filteredFootball": 0,
-      "translated": 8,
-      "translationPartial": 2,
+      "accepted": 1,
+      "filtered": 9,
+      "filteredFootball": 1,
+      "translated": 9,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 0,
-      "filtered": 50,
-      "filteredFootball": 13,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 2,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -225,15 +225,15 @@
     },
     {
       "name": "Muslim World League",
-      "status": "success",
-      "raw": 10,
-      "accepted": 9,
-      "filtered": 1,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
-      "translated": 9,
+      "translated": 0,
       "translationPartial": 0,
-      "translationFailed": 1,
-      "error": null
+      "translationFailed": 0,
+      "error": "HTTPSConnectionPool(host='themwl.org', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Arab News",
@@ -255,13 +255,538 @@
     "translatedArticles": 208,
     "partialArticles": 0,
     "failedArticles": 2,
-    "cacheEntries": 17349
+    "cacheEntries": 17449
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "95e733033dfb81eb",
+      "title": "Menhaj resmikan Gedung PLHUT di Garut yang dibangun dari dana SBSN",
+      "description": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meresmikan Gedung Pusat Layanan Haji dan Umrah Terpadu (PLHUT) di ...",
+      "originalTitle": "Menhaj resmikan Gedung PLHUT di Garut yang dibangun dari dana SBSN",
+      "originalDescription": "Menteri Haji dan Umrah (Menhaj) Mochamad Irfan Yusuf meresmikan Gedung Pusat Layanan Haji dan Umrah Terpadu (PLHUT) di ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_20261231_173050.jpg",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T10:45:43+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944807/menhaj-resmikan-gedung-plhut-di-garut-yang-dibangun-dari-dana-sbsn"
+    },
+    {
+      "id": "b81d83ccbb4ef890",
+      "title": "Mengambil Cuti Bukan Berarti Melalaikan Pekerjaan, Begini Pandangan Islam",
+      "description": "Islam memandang cuti sebagai hak pekerja yang harus dihormati sesuai kesepakatan kerja, sejalan dengan prinsip keadilan dan kemaslahatan.",
+      "originalTitle": "Mengambil Cuti Bukan Berarti Melalaikan Pekerjaan, Begini Pandangan Islam",
+      "originalDescription": "Islam memandang cuti sebagai hak pekerja yang harus dihormati sesuai kesepakatan kerja, sejalan dengan prinsip keadilan dan kemaslahatan.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-14_1798692567.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T09:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/tasawuf-akhlak/mengambil-cuti-bukan-berarti-melalaikan-pekerjaan-begini-pandangan-islam-lH8AL"
+    },
+    {
+      "id": "6d33a8b9a652d96c",
+      "title": "Hujan ringan mengguyur Jubail, masih berpeluang berlanjut",
+      "description": "Hujan ringan mengguyur Kota Jubail hari ini dan, atas kehendak Allah, masih berpeluang berlanjut, menurut Kantor Berita Arab Saudi (SPA).",
+      "originalTitle": "Hujan ringan mengguyur Jubail, masih berpeluang berlanjut",
+      "originalDescription": "Hujan ringan mengguyur Kota Jubail hari ini dan, atas kehendak Allah, masih berpeluang berlanjut, menurut Kantor Berita Arab Saudi (SPA).",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/ajel-tpl-person-1-1798704967958-USqjQ5dt.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T08:44:12+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/sgpmrdy8o"
+    },
+    {
+      "id": "c85cbfd89210ce19",
+      "title": "LPBH PBNU Dorong Transparansi dan Perlindungan Dana dalam Revisi UU Pengelolaan Keuangan Haji",
+      "description": "LPBH PBNU dorong transparansi dan akuntabilitas pengelolaan dana haji dalam RUU. Perlindungan dana pokok dan keadilan jamaah harus diperkuat.",
+      "originalTitle": "LPBH PBNU Dorong Transparansi dan Perlindungan Dana dalam Revisi UU Pengelolaan Keuangan Haji",
+      "originalDescription": "LPBH PBNU dorong transparansi dan akuntabilitas pengelolaan dana haji dalam RUU. Perlindungan dana pokok dan keadilan jamaah harus diperkuat.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/lpbhnu-tentang-revsi-keuangan-haji-news-31122026-aji_1798706736.webp",
+      "category": "Haji dan Umrah",
+      "tags": [
+        "Haji dan Umrah"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T07:30:20+00:00",
+      "originalUrl": "https://www.nu.or.id/nasional/lpbh-pbnu-dorong-transparansi-dan-perlindungan-dana-dalam-revisi-uu-pengelolaan-keuangan-haji-Uu2se"
+    },
+    {
+      "id": "90e2470f6cb98fd6",
+      "title": "Trump menandatangani undang-undang untuk melarang mobil-mobil Cina dari pasar AS",
+      "description": "Pengukuran, salah satu aksi industri motor terbesar oleh Washington dalam beberapa dekade, mengikuti kekhawatiran tentang keamanan nasional dan pekerjaan.",
+      "originalTitle": "Trump signs legislation to ban Chinese cars from US market",
+      "originalDescription": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T07:20:23+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "bdc9b6491ffc5b79",
+      "title": "KIP Kuliah 2027: Jadwal pendaftaran, syarat, dan cara daftar",
+      "description": "Pendaftaran Kartu Indonesia Pintar (KIP) Kuliah 2027 menjadi salah satu informasi yang perlu diperhatikan siswa kelas ...",
+      "originalTitle": "KIP Kuliah 2027: Jadwal pendaftaran, syarat, dan cara daftar",
+      "originalDescription": "Pendaftaran Kartu Indonesia Pintar (KIP) Kuliah 2027 menjadi salah satu informasi yang perlu diperhatikan siswa kelas ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/1000578493.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T07:10:23+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944208/kip-kuliah-2027-jadwal-pendaftaran-syarat-dan-cara-daftar"
+    },
+    {
+      "id": "82fa0c04703a2276",
+      "title": "Dukung Kecaman Delapan Menlu atas Serangan ke Gaza, Muhammadiyah Desak Perlindungan Palestina",
+      "description": "MUHAMMADIYAH.OR.ID, JAKARTA – Pimpinan Pusat (PP) Muhammadiyah melalui Lembaga Hubungan dan Kerja Sama Internasional (LHKI) menyampaikan apresiasi sekaligus atas sikap tegas delapan Menteri Luar Negeri negara Islam yang The post Dukung Kecaman Delapan Menlu atas Serangan ke Gaza, Muhammadiyah Desak Perlindungan Palestina appeared first on Muhammadiyah .",
+      "originalTitle": "Dukung Kecaman Delapan Menlu atas Serangan ke Gaza, Muhammadiyah Desak Perlindungan Palestina",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, JAKARTA – Pimpinan Pusat (PP) Muhammadiyah melalui Lembaga Hubungan dan Kerja Sama Internasional (LHKI) menyampaikan apresiasi sekaligus atas sikap tegas delapan Menteri Luar Negeri negara Islam yang The post Dukung Kecaman Delapan Menlu atas Serangan ke Gaza, Muhammadiyah Desak Perlindungan Palestina appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2025/11/Palestina.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T06:17:06+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/dukung-kecaman-delapan-menlu-atas-serangan-ke-gaza-muhammadiyah-desak-perlindungan-palestina"
+    },
+    {
+      "id": "606177c5fcb8aa47",
+      "title": "Baru Sebulan Dikukuhkan, PRIM Austria Langsung Buka Peluang Studi Doktoral di Eropa",
+      "description": "MUHAMMADIYAH.OR.ID, AUSTRIA – Meski baru dikukuhkan pada November 2026, Pimpinan Ranting Istimewa Muhammadiyah (PRIM) Austria mulai menjalankan sejumlah program untuk memperkuat dakwah sekaligus membuka peluang pendidikan dan penelitian The post Baru Sebulan Dikukuhkan, PRIM Austria Langsung Buka Peluang Studi Doktoral di Eropa appeared first on Muhammadiyah .",
+      "originalTitle": "Baru Sebulan Dikukuhkan, PRIM Austria Langsung Buka Peluang Studi Doktoral di Eropa",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, AUSTRIA – Meski baru dikukuhkan pada November 2026, Pimpinan Ranting Istimewa Muhammadiyah (PRIM) Austria mulai menjalankan sejumlah program untuk memperkuat dakwah sekaligus membuka peluang pendidikan dan penelitian The post Baru Sebulan Dikukuhkan, PRIM Austria Langsung Buka Peluang Studi Doktoral di Eropa appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/05/bendera-muhammadiyah.jpeg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T06:12:46+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/baru-sebulan-dikukuhkan-prim-austria-langsung-buka-peluang-studi-doktoral-di-eropa"
+    },
+    {
+      "id": "fc1d2b246a0f747f",
+      "title": "Khutbah Jumat: Beres-Beres Urusan Sesama di Momen Pergantian Tahun",
+      "description": "Khutbah Jumat ini mengajak umat Islam memaknai pergantian tahun dengan melunasi utang, menunaikan hak sesama, dan memperbaiki kualitas ibadah.",
+      "originalTitle": "Khutbah Jumat: Beres-Beres Urusan Sesama di Momen Pergantian Tahun",
+      "originalDescription": "Khutbah Jumat ini mengajak umat Islam memaknai pergantian tahun dengan melunasi utang, menunaikan hak sesama, dan memperbaiki kualitas ibadah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-12_1798689263.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T06:10:38+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-beres-beres-urusan-sesama-di-momen-pergantian-tahun-3yyY0"
+    },
+    {
+      "id": "ec1763d985e61957",
+      "title": "KIP Kuliah 2027: Syarat ekonomi, desil DTSEN, dan cara daftar",
+      "description": "Program Kartu Indonesia Pintar (KIP) Kuliah kembali menjadi salah satu bantuan pendidikan yang ditunggu calon mahasiswa ...",
+      "originalTitle": "KIP Kuliah 2027: Syarat ekonomi, desil DTSEN, dan cara daftar",
+      "originalDescription": "Program Kartu Indonesia Pintar (KIP) Kuliah kembali menjadi salah satu bantuan pendidikan yang ditunggu calon mahasiswa ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/26/1000578493.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T06:08:23+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944121/kip-kuliah-2027-syarat-ekonomi-desil-dtsen-dan-cara-daftar"
+    },
+    {
+      "id": "9be8850906571b04",
+      "title": "Syarat lansia penerima PKH 2027, cek kriteria dan cara daftar",
+      "description": "Pemerintah kembali menyalurkan bantuan sosial melalui Program Keluarga Harapan (PKH) pada 2027. Salah satu kelompok ...",
+      "originalTitle": "Syarat lansia penerima PKH 2027, cek kriteria dan cara daftar",
+      "originalDescription": "Pemerintah kembali menyalurkan bantuan sosial melalui Program Keluarga Harapan (PKH) pada 2027. Salah satu kelompok ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/06/polri-agen-perlinsos-2900827.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T05:59:14+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944088/syarat-lansia-penerima-pkh-2027-cek-kriteria-dan-cara-daftar"
+    },
+    {
+      "id": "6fecf9290d15bcf8",
+      "title": "Mengenal Fidel Castro, sosok revolusioner yang mengubah wajah Kuba",
+      "description": "Fidel Castro merupakan salah satu tokoh revolusioner paling berpengaruh dalam sejarah abad ke-20. Namanya dikenal luas ...",
+      "originalTitle": "Mengenal Fidel Castro, sosok revolusioner yang mengubah wajah Kuba",
+      "originalDescription": "Fidel Castro merupakan salah satu tokoh revolusioner paling berpengaruh dalam sejarah abad ke-20. Namanya dikenal luas ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/28/ilustrasi-Kuba.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Dunia",
+      "sources": [
+        "ANTARA Dunia"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T05:58:41+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944085/mengenal-fidel-castro-sosok-revolusioner-yang-mengubah-wajah-kuba"
+    },
+    {
+      "id": "37e59eca386b0470",
+      "title": "BLT Dana Desa 2027: Syarat penerima, nominal, dan cara ceknya",
+      "description": "Bantuan Langsung Tunai (BLT) Dana Desa kembali menjadi salah satu program pemerintah untuk membantu masyarakat miskin ...",
+      "originalTitle": "BLT Dana Desa 2027: Syarat penerima, nominal, dan cara ceknya",
+      "originalDescription": "Bantuan Langsung Tunai (BLT) Dana Desa kembali menjadi salah satu program pemerintah untuk membantu masyarakat miskin ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/13/Portal-1200x800-24.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T05:54:19+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944070/blt-dana-desa-2027-syarat-penerima-nominal-dan-cara-ceknya"
+    },
+    {
+      "id": "12ea08cf370ca960",
+      "title": "15 PTN dengan jurusan sains data untuk SNBP 2027, ini daftarnya",
+      "description": "Sains Data menjadi salah satu program studi yang bisa dipertimbangkan calon mahasiswa dalam Seleksi Nasional ...",
+      "originalTitle": "15 PTN dengan jurusan sains data untuk SNBP 2027, ini daftarnya",
+      "originalDescription": "Sains Data menjadi salah satu program studi yang bisa dipertimbangkan calon mahasiswa dalam Seleksi Nasional ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2023/05/27/WhatsApp-Image-2023-05-27-at-13.31.11_1.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T05:50:31+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944061/15-ptn-dengan-jurusan-sains-data-untuk-snbp-2027-ini-daftarnya"
+    },
+    {
+      "id": "9da815047fe0b87d",
+      "title": "Ingin kuliah kriminologi? Ini daftar kampus negeri dan jenjangnya",
+      "description": "Kriminologi menjadi salah satu bidang studi yang menarik bagi calon mahasiswa yang ingin mempelajari kejahatan, ...",
+      "originalTitle": "Ingin kuliah kriminologi? Ini daftar kampus negeri dan jenjangnya",
+      "originalDescription": "Kriminologi menjadi salah satu bidang studi yang menarik bagi calon mahasiswa yang ingin mempelajari kejahatan, ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1001803779.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Humaniora",
+      "sources": [
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T05:45:29+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5944052/ingin-kuliah-kriminologi-ini-daftar-kampus-negeri-dan-jenjangnya"
+    },
+    {
+      "id": "bed4ab9f31e37b20",
+      "title": "Hukum Menerima Hadiah Natal dari Teman Non-Muslim",
+      "description": "Bolehkah menerima hadiah natal dari kolega nonmuslim?",
+      "originalTitle": "Hukum Menerima Hadiah Natal dari Teman Non-Muslim",
+      "originalDescription": "Bolehkah menerima hadiah natal dari kolega nonmuslim?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-13_1798690621.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T05:10:46+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/hukum-menerima-hadiah-natal-dari-teman-non-muslim-ZmBPV"
+    },
+    {
+      "id": "3acc51be50363487",
+      "title": "20 Peserta Ikuti TOT Alquran Isyarat, Siapkan Pengajar untuk Anak Penyandang Disabilitas",
+      "description": "TANGERANG SELATAN – Ruang Amal Indonesia berkolaborasi dengan PT Jasa Raharja ‘ program Training of Trainer (TOT) Al-Qur’an Isyarat untuk Penyandang Disabilitas Rungu di Aula Kantor Kelurahan Jurang Mangu...",
+      "originalTitle": "20 Peserta Ikuti TOT Alquran Isyarat, Siapkan Pengajar untuk Anak Penyandang Disabilitas",
+      "originalDescription": "TANGERANG SELATAN – Ruang Amal Indonesia berkolaborasi dengan PT Jasa Raharja ‘ program Training of Trainer (TOT) Al-Qur’an Isyarat untuk Penyandang Disabilitas Rungu di Aula Kantor Kelurahan Jurang Mangu...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/20-peserta-ikuti-tot-alquran-isyarat-siapkan-pengajar-untuk_261231103345-303.jpg",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T04:28:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqw4l5430/20-peserta-ikuti-tot-alquran-isyarat-siapkan-pengajar-untuk-anak-penyandang-disabilitas"
+    },
+    {
+      "id": "2644783d6fe7138a",
+      "title": "Khutbah Jumat: Seni Menjaga Konsistensi dalam Kebaikan Kecil",
+      "description": "Khutbah Jumat ini mengajak umat Islam memaknai pergantian tahun dengan menjaga istiqamah dalam kebaikan kecil, bukan sekadar menyusun banyak resolusi.",
+      "originalTitle": "Khutbah Jumat: Seni Menjaga Konsistensi dalam Kebaikan Kecil",
+      "originalDescription": "Khutbah Jumat ini mengajak umat Islam memaknai pergantian tahun dengan menjaga istiqamah dalam kebaikan kecil, bukan sekadar menyusun banyak resolusi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-2026-03-05t124044223_1798687585.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T04:10:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-seni-menjaga-konsistensi-dalam-kebaikan-kecil-xCaVq"
+    },
+    {
+      "id": "0d2798e3d598c409",
+      "title": "Hari Ini, Persimpangan Jalan Khalifah Umar bin Khattab dengan Jalan Raja Fahd di Dammam Ditutup",
+      "description": "Persimpangan Jalan Khalifah Umar bin Khattab dengan Jalan Raja Fahd di Dammam ditutup hari ini untuk pemeliharaan dalam tiga tahap.",
+      "originalTitle": "Hari Ini, Persimpangan Jalan Khalifah Umar bin Khattab dengan Jalan Raja Fahd di Dammam Ditutup",
+      "originalDescription": "Persimpangan Jalan Khalifah Umar bin Khattab dengan Jalan Raja Fahd di Dammam ditutup hari ini untuk pemeliharaan dalam tiga tahap.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798668381023-rQhv84HP.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T04:08:56+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/624u9sgtw"
+    },
+    {
+      "id": "55f19d133906130a",
+      "title": "Haedar Nashir: Jadikan Tahun 2027 Momentum Menebar Makna dan Kemaslahatan bagi Sesama",
+      "description": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, mengajak seluruh elemen bangsa menjadikan tahun baru 2027 sebagai momentum untuk memperkuat kebermaknaan hidup dan memperluas kemaslahatan The post Haedar Nashir: Jadikan Tahun 2027 Momentum Menebar Makna dan Kemaslahatan bagi Sesama appeared first on Muhammadiyah .",
+      "originalTitle": "Haedar Nashir: Jadikan Tahun 2027 Momentum Menebar Makna dan Kemaslahatan bagi Sesama",
+      "originalDescription": "MUHAMMADIYAH.OR.ID, YOGYAKARTA – Ketua Umum Pimpinan Pusat (PP) Muhammadiyah, Haedar Nashir, mengajak seluruh elemen bangsa menjadikan tahun baru 2027 sebagai momentum untuk memperkuat kebermaknaan hidup dan memperluas kemaslahatan The post Haedar Nashir: Jadikan Tahun 2027 Momentum Menebar Makna dan Kemaslahatan bagi Sesama appeared first on Muhammadiyah .",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://media.muhammadiyah.or.id/wp-content/uploads/2026/03/haedar-nashir-idulfitri-momentum-berbagi-dan-bangun-persaudaraan-melintas.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Muhammadiyah",
+      "sources": [
+        "Muhammadiyah"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T03:34:29+00:00",
+      "originalUrl": "https://muhammadiyah.or.id/2026/12/haedar-nashir-jadikan-tahun-2027-momentum-menebar-makna-dan-kemaslahatan-bagi-sesama"
+    },
+    {
+      "id": "3b2b98e9a99f4310",
+      "title": "Zakat Bisa Buka Jalan Kemandirian",
+      "description": "JAKARTA – Menutup tahun 2026, Ruang Amal Indonesia mencatatkan capaian melalui program Amal Vokasi. Sejak pertama kali dilaksanakan pada Juni 2024 hingga akhir Desember 2026, program pemberdayaan berbasis pelatihan...",
+      "originalTitle": "Zakat Bisa Buka Jalan Kemandirian",
+      "originalDescription": "JAKARTA – Menutup tahun 2026, Ruang Amal Indonesia mencatatkan capaian melalui program Amal Vokasi. Sejak pertama kali dilaksanakan pada Juni 2024 hingga akhir Desember 2026, program pemberdayaan berbasis pelatihan...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/program-amal-vokasi-telah-diselenggarakan-di-sejumlah_261231102645-256.jpg",
+      "category": "Ekonomi Syariah",
+      "tags": [
+        "Ekonomi Syariah"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T03:31:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqw49v430/zakat-bisa-buka-jalan-kemandirian"
+    },
     {
       "id": "42f67d5955724967",
       "title": "Khutbah Jumat: Pergantian Tahun sebagai Momentum Muhasabah dan Tajdid Diri",
@@ -12528,532 +13053,6 @@
       "region": "",
       "publishedAt": "2026-12-25T07:11:28+00:00",
       "originalUrl": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer"
-    },
-    {
-      "id": "96afc46c47bd414f",
-      "title": "Gus Mus Ingatkan Bahaya Mengaku Beriman tetapi Tak Mengamalkan",
-      "description": "Gus Mus mengingatkan umat Islam agar tidak sekadar mengaku beriman, tetapi mewujudkan ketaatan kepada Allah dalam perilaku sehari-hari.",
-      "originalTitle": "Gus Mus Ingatkan Bahaya Mengaku Beriman tetapi Tak Mengamalkan",
-      "originalDescription": "Gus Mus mengingatkan umat Islam agar tidak sekadar mengaku beriman, tetapi mewujudkan ketaatan kepada Allah dalam perilaku sehari-hari.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/gus-mus_1798182491.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T07:00:53+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/gus-mus-ingatkan-bahaya-mengaku-beriman-tetapi-tak-mengamalkan-S92Di"
-    },
-    {
-      "id": "0369c94e08ee92aa",
-      "title": "Gerbang tol Cikatama terpantau ramai lancar pada libur Natal 2026",
-      "description": "ANTARA - Gerbang Tol Cikampek Utama (Cikatama) terpantau ramai lancar pada hari libur Natal 2026, Jumat (25/12). Dari ...",
-      "originalTitle": "Gerbang tol Cikatama terpantau ramai lancar pada libur Natal 2026",
-      "originalDescription": "ANTARA - Gerbang Tol Cikampek Utama (Cikatama) terpantau ramai lancar pada hari libur Natal 2026, Jumat (25/12). Dari ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/AYM_GERBANG-TOL-CIKATAMA-TERPANTAU-RAMAI.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T06:20:26+00:00",
-      "originalUrl": "https://www.antaranews.com/video/5936969/gerbang-tol-cikatama-terpantau-ramai-lancar-pada-libur-natal-2026"
-    },
-    {
-      "id": "c0a6ba8c06c50c95",
-      "title": "KCIC prediksi volume penumpang pada Hari Natal lampaui 22.000 orang",
-      "description": "PT Kereta Cepat Indonesia China (KCIC) memperkirakan volume penumpang Whoosh pada Jumat atau bertepatan dengan Hari ...",
-      "originalTitle": "KCIC prediksi volume penumpang pada Hari Natal lampaui 22.000 orang",
-      "originalDescription": "PT Kereta Cepat Indonesia China (KCIC) memperkirakan volume penumpang Whoosh pada Jumat atau bertepatan dengan Hari ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/penjualan-tiket-whoosh-periode-angkutan-nataru-2936288.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T06:15:24+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5936972/kcic-prediksi-volume-penumpang-pada-hari-natal-lampaui-22000-orang"
-    },
-    {
-      "id": "4e29fbd1a9b6c11b",
-      "title": "Pusat Meteorologi: Angin pembawa debu dan peluang kabut di sejumlah wilayah Arab Saudi pada Jumat",
-      "description": "Pusat Meteorologi Nasional memprakirakan angin kencang pembawa debu berlanjut di sebagian Makkah, Madinah, Tabuk, meluas ke sebagian Al-Jouf dan Perbatasan Utara, dengan peluang kabut malam dan pagi hari.",
-      "originalTitle": "Pusat Meteorologi: Angin pembawa debu dan peluang kabut di sejumlah wilayah Arab Saudi pada Jumat",
-      "originalDescription": "Pusat Meteorologi Nasional memprakirakan angin kencang pembawa debu berlanjut di sebagian Makkah, Madinah, Tabuk, meluas ke sebagian Al-Jouf dan Perbatasan Utara, dengan peluang kabut malam dan pagi hari.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798179005699-17fkmZjk.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-25T06:11:18+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/fmv66zf7f"
-    },
-    {
-      "id": "f5979c16b019693f",
-      "title": "Begini suasana kepadatan jalur Puncak Bogor saat libur Natal",
-      "description": "Foto udara kendaraan memadati jalur wisata Puncak di kawasan Gadog, Kabupaten Bogor, Jawa Barat, Jumat (25/12/2026). ...",
-      "originalTitle": "Begini suasana kepadatan jalur Puncak Bogor saat libur Natal",
-      "originalDescription": "Foto udara kendaraan memadati jalur wisata Puncak di kawasan Gadog, Kabupaten Bogor, Jawa Barat, Jumat (25/12/2026). ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/Kepadatan-Jalur-Puncak-Bogor-Libur-Natal-2026-251226-ysw-7.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T06:01:27+00:00",
-      "originalUrl": "https://www.antaranews.com/foto/5936957/begini-suasana-kepadatan-jalur-puncak-bogor-saat-libur-natal"
-    },
-    {
-      "id": "e92db558838aad28",
-      "title": "Qadha Puasa di Bulan Rajab, Dapat Pahala Sunnah Sekaligus",
-      "description": "Umat Islam boleh menggabungkan niat puasa qadha Ramadhan dengan puasa sunnah Rajab. Keduanya tetap mendapatkan pahala.",
-      "originalTitle": "Qadha Puasa di Bulan Rajab, Dapat Pahala Sunnah Sekaligus",
-      "originalDescription": "Umat Islam boleh menggabungkan niat puasa qadha Ramadhan dengan puasa sunnah Rajab. Keduanya tetap mendapatkan pahala.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/puasa-nu-online-0_1798179384.webp",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T06:00:08+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/qadha-puasa-di-bulan-rajab-dapat-pahala-sunnah-sekaligus-sxhj2"
-    },
-    {
-      "id": "2b11b0f7f497d9d4",
-      "title": "Natal bersamaan shalat Jumat, Uskup Agung ajak umat jadi penerang",
-      "description": "Uskup Agung Jakarta Ignatius Kardinal Suharyo mengajak umat untuk saling membantu satu sama lain dengan menjadi ...",
-      "originalTitle": "Natal bersamaan shalat Jumat, Uskup Agung ajak umat jadi penerang",
-      "originalDescription": "Uskup Agung Jakarta Ignatius Kardinal Suharyo mengajak umat untuk saling membantu satu sama lain dengan menjadi ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/20261225_090157.jpg",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T05:38:46+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5936933/natal-bersamaan-shalat-jumat-uskup-agung-ajak-umat-jadi-penerang"
-    },
-    {
-      "id": "a2fc4c0870505696",
-      "title": "Pertumbuhan dan percepatan yang menjanjikan menjadi 2027",
-      "description": "Mungkin salah satu hal terbesar di tahun 2026 adalah kecerdasan buatan. Ini membentuk bagaimana perusahaan beroperasi, pasar bergerak, ilmuwan melakukan penelitian, dan orang biasa menangani tugas sehari-hari. Model telah tumbuh lebih mampu, agen mulai mengelola pekerjaan multi- langkah nyata, dan AI bergerak lebih dalam ke dalam video generasi, penemuan ilmiah, coding, keamanan cyber, dan bahkan aplikasi robotika awal. Pada akhir tahun jelas bahwa AI telah bergeser dari teknologi yang menjanjikan menjadi sesuatu yang alr",
-      "originalTitle": "AI’s growth and promising acceleration into 2027",
-      "originalDescription": "Probably one of the biggest things in 2026 was artificial intelligence. It shaped how companies operated, markets moved, scientists conducted research, and ordinary people handled everyday tasks. Models have grown more capable, agents began managing real multi-step work, and AI moved deeper into video generation, scientific discovery, coding, cybersecurity, and even early robotics applications. By the end of the year it was clear that AI had shifted from a promising technology into something alr",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794048713971-24cc6870e1115926.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-25T05:11:04+00:00",
-      "originalUrl": "https://www.arabnews.com/opinion/ais-growth-and-promising-acceleration-into-2027-3017252"
-    },
-    {
-      "id": "ef2e3d0ffda440e9",
-      "title": "Arus lalu lintas Tol Cipali melandai hanya dilintasi 27 ribu kendaraan",
-      "description": "Pengelola Tol Cipali menyebutkan volume kendaraan yang melintasi ruas Tol Cikopo-Palimanan (Cipali) pada Jumat dini ...",
-      "originalTitle": "Arus lalu lintas Tol Cipali melandai hanya dilintasi 27 ribu kendaraan",
-      "originalDescription": "Pengelola Tol Cipali menyebutkan volume kendaraan yang melintasi ruas Tol Cikopo-Palimanan (Cipali) pada Jumat dini ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/IMG-20261225-WA0009.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T04:42:39+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5936909/arus-lalu-lintas-tol-cipali-melandai-hanya-dilintasi-27-ribu-kendaraan"
-    },
-    {
-      "id": "6d507abbb9213ece",
-      "title": "WNI Calo Hajar Aswad di Masjidil Haram Kena Blacklist",
-      "description": "Warga Negara Indonesia (WNI) yang menawarkan praktik percaloan jasa mencium Hajar Aswad di Masjidil Haram, Makkah, Arab Saudi, ditangkap.",
-      "originalTitle": "WNI Calo Hajar Aswad di Masjidil Haram Kena Blacklist",
-      "originalDescription": "Warga Negara Indonesia (WNI) yang menawarkan praktik percaloan jasa mencium Hajar Aswad di Masjidil Haram, Makkah, Arab Saudi, ditangkap.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/03/suasana-di-masjidil-haram-makkah-arab-saudi-haris-fadhildetikcom-1796284566424_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Arab Saudi"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T04:09:57+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8813190/wni-calo-hajar-aswad-di-masjidil-haram-kena-blacklist"
-    },
-    {
-      "id": "68da02c914ea9530",
-      "title": "Tol Japek arah timur Trans Jawa terpantau ramai lancar pada Jumat",
-      "description": "Jalan Tol Jakarta-Cikampek (Japek) menuju arah timur Transjawa terpantau ramai lancar pada Jumat (25/12) atau Hari H ...",
-      "originalTitle": "Tol Japek arah timur Trans Jawa terpantau ramai lancar pada Jumat",
-      "originalDescription": "Jalan Tol Jakarta-Cikampek (Japek) menuju arah timur Transjawa terpantau ramai lancar pada Jumat (25/12) atau Hari H ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/713720.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T04:08:24+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5936897/tol-japek-arah-timur-trans-jawa-terpantau-ramai-lancar-pada-jumat"
-    },
-    {
-      "id": "845e9e9dcc10d65d",
-      "title": "7 Mukjizat Nabi Isa yang Dikisahkan Al-Qur'an",
-      "description": "Al-Qur’an mengisahkan tujuh mukjizat Nabi Isa, mulai dari lahir tanpa ayah, menyembuhkan penyakit, hingga menghidupkan orang mati atas izin Allah.",
-      "originalTitle": "7 Mukjizat Nabi Isa yang Dikisahkan Al-Qur'an",
-      "originalDescription": "Al-Qur’an mengisahkan tujuh mukjizat Nabi Isa, mulai dari lahir tanpa ayah, menyembuhkan penyakit, hingga menghidupkan orang mati atas izin Allah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/nabi-isa-nu-online-3_1798172460.webp",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T04:00:53+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/7-mukjizat-nabi-isa-yang-dikisahkan-al-quran-P6tMY"
-    },
-    {
-      "id": "5e8daf7824f37aaf",
-      "title": "Persis Dukung Kapolri Berantas Judol: Ancaman Serius Ketahanan Keluarga",
-      "description": "Pimpinan Pusat Persatuan Islam (PP Persis) mengapresiasi Polri yang terus membongkar kasus judi online (judol).",
-      "originalTitle": "Persis Dukung Kapolri Berantas Judol: Ancaman Serius Ketahanan Keluarga",
-      "originalDescription": "Pimpinan Pusat Persatuan Islam (PP Persis) mengapresiasi Polri yang terus membongkar kasus judi online (judol).",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2024/11/05/judi-online_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T03:27:17+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8813142/persis-dukung-kapolri-berantas-judol-ancaman-serius-ketahanan-keluarga"
-    },
-    {
-      "id": "0a35c1215435cdb1",
-      "title": "PUI Apresiasi Langkah Polri Bongkar Judol: Demi Melindungi Umat",
-      "description": "Persatuan Ummat Islam (PUI) mendukung penuh langkah Polri dalam membongkar kasus judi online. PUI berharap langkah ini terus diperkuat.",
-      "originalTitle": "PUI Apresiasi Langkah Polri Bongkar Judol: Demi Melindungi Umat",
-      "originalDescription": "Persatuan Ummat Islam (PUI) mendukung penuh langkah Polri dalam membongkar kasus judi online. PUI berharap langkah ini terus diperkuat.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2025/04/09/ketua-umum-dpp-pui-raizal-arifin-1744190427990_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T03:03:43+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8813127/pui-apresiasi-langkah-polri-bongkar-judol-demi-melindungi-umat"
-    },
-    {
-      "id": "efcf9f489f638188",
-      "title": "Kaleidoskop 2026: Karhutla Bikin Jutaan Hektare Lahan Hangus Hingga Langit Menguning",
-      "description": "Kebakaran hutan dan lahan (karhutla) menjadi salah satu bencana besar sepanjang 2026.",
-      "originalTitle": "Kaleidoskop 2026: Karhutla Bikin Jutaan Hektare Lahan Hangus Hingga Langit Menguning",
-      "originalDescription": "Kebakaran hutan dan lahan (karhutla) menjadi salah satu bencana besar sepanjang 2026.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/penanganan-karhutla-di-kalimantan-foto-dok-kementerian-kehutanan-1798162272074_169.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T01:37:17+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8813055/kaleidoskop-2026-karhutla-bikin-jutaan-hektare-lahan-hangus-hingga-langit-menguning"
-    },
-    {
-      "id": "b06d2cf80e37d60c",
-      "title": "KH Muhammad Yasin Surakarta: Berbekal Ilmu Pesantren, Menjadi Hakim dan Dosen IAIN",
-      "description": "KH Muhammad Yasin menjadi penasihat Muktamar ke-23 NU 1962 di Solo. Tanpa kuliah, santri Popongan ini menembus karier birokrat hingga dosen.",
-      "originalTitle": "KH Muhammad Yasin Surakarta: Berbekal Ilmu Pesantren, Menjadi Hakim dan Dosen IAIN",
-      "originalDescription": "KH Muhammad Yasin menjadi penasihat Muktamar ke-23 NU 1962 di Solo. Tanpa kuliah, santri Popongan ini menembus karier birokrat hingga dosen.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kh-muhammad-yasin-surakarta-popongan-1_1798163538.webp",
-      "category": "Pesantren dan Madrasah",
-      "tags": [
-        "Pesantren dan Madrasah"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T01:33:29+00:00",
-      "originalUrl": "https://www.nu.or.id/tokoh/kh-muhammad-yasin-surakarta-berbekal-ilmu-pesantren-menjadi-hakim-dan-dosen-iain-IBUTW"
-    },
-    {
-      "id": "e06c03f6d4382095",
-      "title": "Harga emas Antam kembali naik tipis pada Jumat",
-      "description": "Harga emas Antam yang dipantau dari laman Logam Mulia, Jakarta, Jumat, 07.30 WIB naik tipis dari semula Rp2.440.000 per ...",
-      "originalTitle": "Harga emas Antam kembali naik tipis pada Jumat",
-      "originalDescription": "Harga emas Antam yang dipantau dari laman Logam Mulia, Jakarta, Jumat, 07.30 WIB naik tipis dari semula Rp2.440.000 per ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/07/29/harga-emas-antam-turun-2829987.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T01:16:52+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5936774/harga-emas-antam-kembali-naik-tipis-pada-jumat"
-    },
-    {
-      "id": "548992bfcb8651a7",
-      "title": "Natal, harga tiga jenama emas di Pegadaian kompak naik",
-      "description": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat, pukul 07.00 WIB, menunjukkan harga emas jenama Galeri24, ...",
-      "originalTitle": "Natal, harga tiga jenama emas di Pegadaian kompak naik",
-      "originalDescription": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat, pukul 07.00 WIB, menunjukkan harga emas jenama Galeri24, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/10/31/harga-emas-antam-turun-2829983.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T01:14:48+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5936771/natal-harga-tiga-jenama-emas-di-pegadaian-kompak-naik"
-    },
-    {
-      "id": "177f3afe47640fa9",
-      "title": "PBNU Kecam WNI Calo Hajar Aswad: Tanah Suci Bukan Tempat Memeras Jemaah!",
-      "description": "WNI yang menawarkan jasa mencium Hajar Aswad di Masjidil Haram ditangkap. PBNU mendukung proses hukum untuk memberi efek jera dan melindungi jemaah.",
-      "originalTitle": "PBNU Kecam WNI Calo Hajar Aswad: Tanah Suci Bukan Tempat Memeras Jemaah!",
-      "originalDescription": "WNI yang menawarkan jasa mencium Hajar Aswad di Masjidil Haram ditangkap. PBNU mendukung proses hukum untuk memberi efek jera dan melindungi jemaah.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2023/04/18/jutaan-orang-padati-masjidil-haram-saat-malam-lailatulqadar-2_169.jpeg?w=360&q=90",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T01:11:54+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8813044/pbnu-kecam-wni-calo-hajar-aswad-tanah-suci-bukan-tempat-memeras-jemaah"
-    },
-    {
-      "id": "094cd5309bc03b04",
-      "title": "Kisah Mukjizat Nabi Isa AS dalam Alquran dan Hikmah di Baliknya",
-      "description": "JAKARTA -- Setiap nabi diutus Allah SWT dengan membawa tanda-tanda kekuasaan-Nya (mukjizat) untuk menguatkan kebenaran risalah yang disampaikan. Nabi Musa AS, misalnya, menghadapi masyarakat yang terpesona oleh praktik sihir,...",
-      "originalTitle": "Kisah Mukjizat Nabi Isa AS dalam Alquran dan Hikmah di Baliknya",
-      "originalDescription": "JAKARTA -- Setiap nabi diutus Allah SWT dengan membawa tanda-tanda kekuasaan-Nya (mukjizat) untuk menguatkan kebenaran risalah yang disampaikan. Nabi Musa AS, misalnya, menghadapi masyarakat yang terpesona oleh praktik sihir,...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/ilustrasi-sahabat-nabi_201001151342-305.jpg",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T01:06:00+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqktaw430/kisah-mukjizat-nabi-isa-as-dalam-alquran-dan-hikmah-di-baliknya"
-    },
-    {
-      "id": "c4d5a85ca1b400f2",
-      "title": "Meneladani Kelembutan Hati, Bakti kepada Ibu, dan Kesederhanaan Nabi Isa AS",
-      "description": "JAKARTA -- Penghujung tahun menjadi salah satu waktu yang tepat untuk kembali merenungkan perjalanan hidup dan memperbaiki akhlak. Di tengah kehidupan modern yang serba cepat, manusia kerap disibukkan oleh...",
-      "originalTitle": "Meneladani Kelembutan Hati, Bakti kepada Ibu, dan Kesederhanaan Nabi Isa AS",
-      "originalDescription": "JAKARTA -- Penghujung tahun menjadi salah satu waktu yang tepat untuk kembali merenungkan perjalanan hidup dan memperbaiki akhlak. Di tengah kehidupan modern yang serba cepat, manusia kerap disibukkan oleh...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/infografis-6-hal-tentang-yesus-nabi-isa-dalam_201231180732-198.jpg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T00:52:10+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqkt2y430/meneladani-kelembutan-hati-bakti-kepada-ibu-dan-kesederhanaan-nabi-isa-as"
     }
   ]
 }
