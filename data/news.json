@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "lastUpdated": "2027-01-01T18:16:21.203450+00:00",
-  "total": 483,
+  "lastUpdated": "2027-01-01T23:39:22.089877+00:00",
+  "total": 482,
   "newArticles": 182,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 19,
-  "sourcesFailed": 1,
+  "sourcesSucceeded": 18,
+  "sourcesFailed": 2,
   "sourceStats": [
     {
       "name": "Al Jazeera",
       "status": "success",
       "raw": 25,
-      "accepted": 0,
-      "filtered": 25,
+      "accepted": 1,
+      "filtered": 24,
       "filteredFootball": 0,
       "translated": 25,
       "translationPartial": 0,
@@ -23,11 +23,11 @@
       "name": "BBC World",
       "status": "success",
       "raw": 41,
-      "accepted": 2,
-      "filtered": 39,
+      "accepted": 3,
+      "filtered": 38,
       "filteredFootball": 0,
-      "translated": 40,
-      "translationPartial": 1,
+      "translated": 39,
+      "translationPartial": 2,
       "translationFailed": 0,
       "error": null
     },
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 10,
-      "filtered": 10,
+      "accepted": 9,
+      "filtered": 11,
       "filteredFootball": 0,
-      "translated": 19,
+      "translated": 20,
       "translationPartial": 0,
-      "translationFailed": 1,
+      "translationFailed": 0,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 4,
-      "filtered": 96,
-      "filteredFootball": 2,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
+      "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,8 +118,8 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 39,
-      "accepted": 13,
+      "raw": 40,
+      "accepted": 14,
       "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 7,
       "filtered": 43,
-      "filteredFootball": 10,
+      "filteredFootball": 11,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 5,
-      "filtered": 45,
-      "filteredFootball": 8,
+      "accepted": 7,
+      "filtered": 43,
+      "filteredFootball": 9,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,367 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 167,
+    "translatedArticles": 166,
     "partialArticles": 0,
-    "failedArticles": 3,
-    "cacheEntries": 18004
+    "failedArticles": 2,
+    "cacheEntries": 18095
   },
   "images": {
-    "found": 483,
+    "found": 482,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "7985b6711c1910dd",
+      "title": "Ramadhan Semakin Dekat, Menag Ingatkan Pentingnya Persiapan Sejak Rajab dan Syaban",
+      "description": "DEPOK -- Dalam acara Dzikir Nasional 2026 yang digelar Republika di Masjid At-Thohir, Depok, Kamis (31/12/2026), Menteri Agama (Menag), Prof Nasaruddin Umar mengingatkan umat Islam agar mulai mempersiapkan diri...",
+      "originalTitle": "Ramadhan Semakin Dekat, Menag Ingatkan Pentingnya Persiapan Sejak Rajab dan Syaban",
+      "originalDescription": "DEPOK -- Dalam acara Dzikir Nasional 2026 yang digelar Republika di Masjid At-Thohir, Depok, Kamis (31/12/2026), Menteri Agama (Menag), Prof Nasaruddin Umar mengingatkan umat Islam agar mulai mempersiapkan diri...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261231210419-926.png",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T23:29:00+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqzi9y430/ramadhan-semakin-dekat-menag-ingatkan-pentingnya-persiapan-sejak-rajab-dan-syaban"
+    },
+    {
+      "id": "b39350240edb48a6",
+      "title": "Menag Uraikan Empat Tingkatan Amalan Spiritual: Dzikir, Wirid, Tafakur, dan Tadzakur",
+      "description": "DEPOK -- Menteri Agama (Menag) Prof Nasaruddin Umar menjelaskan empat tingkatan amalan spiritual yang dapat dijalani umat Islam untuk meningkatkan kualitas hubungan dengan Allah SWT. Keempat amalan itu yakni...",
+      "originalTitle": "Menag Uraikan Empat Tingkatan Amalan Spiritual: Dzikir, Wirid, Tafakur, dan Tadzakur",
+      "originalDescription": "DEPOK -- Menteri Agama (Menag) Prof Nasaruddin Umar menjelaskan empat tingkatan amalan spiritual yang dapat dijalani umat Islam untuk meningkatkan kualitas hubungan dengan Allah SWT. Keempat amalan itu yakni...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/_261231210403-351.png",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T23:19:01+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqzi3p430/menag-uraikan-empat-tingkatan-amalan-spiritual-dzikir-wirid-tafakur-dan-tadzakur"
+    },
+    {
+      "id": "1869ed5448c19924",
+      "title": "US dan Israel meluncurkan serangan besar di Iran",
+      "description": "US dan Israel meluncurkan serangan besar di Iran Diberikan oleh staf MEE pada Fri, 01 / 01 / 2027 - 22: 56 Pemogokan Mashad adalah upaya pembunuhan Israel yang bertujuan untuk membunuh seorang pemimpin senior Iran, beberapa outlet berita dilaporkan Off The US dan Israel dilakukan serangan udara pada hari Jumat, militer Israel diumumkan pada hari Sabtu awal setelah ledakan terdengar di beberapa kota di Iran. Serangan terhadap Mashhad adalah upaya pembunuhan Israel terhadap seorang pemimpin senior Iran, Axios dan Al Arabiya dilaporkan. Rekaman serangan udara yang jelas beredar di media sosial menunjukkan menargetkan sebuah bangunan di kota. Militer Israel mengatakan sirene terdengar di seluruh Israel dengan instruksi peringatan dikirim langsung ke perangkat seluler. Sementara itu, angkatan bersenjata Iran mulai \"menembak target\", televisi negara melaporkan awal Sabtu setelah serangan. Militer Israel mengkonfirmasi serangan tersebut, mengatakan bahwa rudal tersebut telah diidentifikasi diluncurkan dari Iran ke wilayah negara bagian Israel. Semua rumah sakit dan pusat medis di Iran sedang waspada, Hossein Kermanpour, kepala hubungan publik di kementrian kesehatan Iran, kata. Dalam sebuah pos di X, Kermanpour mengatakan universitas medis diperlukan untuk memastikan bahwa fasilitas di bawah pengawasan mereka sepenuhnya siap, dengan staf yang cukup, obat-obatan dan peralatan medis untuk mempertahankan layanan kesehatan tanpa gangguan. \"Sistem kesehatan beroperasi dengan kapasitas penuh untuk melayani masyarakat\", katanya. Berita Ketegangan Iran Post Date Override 0 Update Date Mon, 05 / 04 / 2020 - 21: 19 Update Override 0",
+      "originalTitle": "US and Israel launch major strikes on Iran",
+      "originalDescription": "US and Israel launch major strikes on Iran Submitted by MEE staff on Fri, 01/01/2027 - 22:56 The strike on Mashad was an Israeli assassination attempt aimed at killing a senior Iranian leader, several news outlets reported Off The US and Israel conducted air strikes on Iran on Friday, the Israeli military announced on early Saturday after explosions were heard in multiple cities across Iran. The strike on Mashhad was an Israeli assassination attempt on a senior Iranian leader, Axios and Al Arabiya reported. Footage of the apparent air strikes circulated on social media showed targeting of a building in the city. The Israeli military said sirens were sounded throughout Israel with an instruction alert sent directly to cellular devices. Meanwhile, Iranian armed forces began \"firing at targets\", state television reported early Saturday following the strikes. Israeli military confirmed the attacks, saying that it had identified missiles launched from Iran toward the territory of the state of Israel. All hospitals and medical centres across Iran are on alert, Hossein Kermanpour, head of public relations at Iran's health ministry, said. In a post on X, Kermanpour said medical universities were required to ensure that facilities under their supervision are fully prepared, with sufficient staff, medicines and medical equipment to maintain uninterrupted healthcare services. “The healthcare system is operating at full capacity to serve the public,” he said. Iran Tensions News Post Date Override 0 Update Date Mon, 05/04/2020 - 21:19 Update Date Override 0",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/A%20view%20of%20Tehran%20after%20the%20United%20States%20and%20Israel%20launched%20fresh%20strikes%2C%20in%20Tehran%2C%20Iran%2C%20January%202%2C%202027.%20Majid%20Asgaripour%3AWANA%20.JPG.jpg?itok=_-wJ0Y3j",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T23:14:50+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/explosions-heard-irans-mashhad"
+    },
+    {
+      "id": "33b3a5a69f898dd5",
+      "title": "Salah Baca Al-Fatihah Berisiko Batalkan Sholat, Ustadz Furqan Ajak Jamaah Perbaiki Bacaan",
+      "description": "JAKARTA -- Untuk mengisi malam pergantian tahun Republika menggelar acara Dzikir Nasional 2026 bertema \"Menguntai Doa, Menebar Cahaya\" di Masjid At-Thohir, Depok, Kamis (31/12/2026). Salah satu susunan acara dalam...",
+      "originalTitle": "Salah Baca Al-Fatihah Berisiko Batalkan Sholat, Ustadz Furqan Ajak Jamaah Perbaiki Bacaan",
+      "originalDescription": "JAKARTA -- Untuk mengisi malam pergantian tahun Republika menggelar acara Dzikir Nasional 2026 bertema \"Menguntai Doa, Menebar Cahaya\" di Masjid At-Thohir, Depok, Kamis (31/12/2026). Salah satu susunan acara dalam...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.republika.co.id/uploads/images/detailnews/pada-sesi-motivasi-al-fatihah-pendiri-al-fatihah-center-afc-ustadz_270102061313-269.jpg",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama",
+        "Masjid dan Peradaban"
+      ],
+      "source": "Republika",
+      "sources": [
+        "Republika"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T23:14:03+00:00",
+      "originalUrl": "https://khazanah.republika.co.id/berita/tqzhvf430/salah-baca-alfatihah-berisiko-batalkan-sholat-ustadz-furqan-ajak-jamaah-perbaiki-bacaan"
+    },
+    {
+      "id": "33b31f5ad2426089",
+      "title": "Staf sementara ditarik keluar dari kedutaan Inggris di Iran, kata Kantor Luar Negeri",
+      "description": "Gerakan ini datang sebelum laporan di Iran ledakan di kota-kota di seluruh negeri pada Jumat malam.",
+      "originalTitle": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "originalDescription": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "BBC World",
+      "sources": [
+        "BBC World"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T23:06:33+00:00",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "id": "c331ebf170525b27",
+      "title": "US, Israel meluncurkan serangan segar di Iran, reporter Axios mengatakan",
+      "description": "US, Israel meluncurkan serangan segar di Iran, reporter Axios mengatakan Amerika Serikat dan Israel meluncurkan serangan segar di Iran, seorang reporter Axios mengatakan dalam sebuah pos di X pada hari Jumat, mengutip sumber AS dan Israel.",
+      "originalTitle": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "originalDescription": "US, Israel launch fresh strikes on Iran, Axios reporter says The United States and Israel launched fresh strikes on Iran, an Axios reporter said in a post on X on Friday, citing a US and Israeli source.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/Smoke%20rises%20from%20the%20site%20of%20a%20shelling%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20January%201%2C%202027.%20REUTERS.JPG",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T22:50:47+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-launch-fresh-strikes-iran-axios-reporter-says"
+    },
+    {
+      "id": "251c48f72c83f156",
+      "title": "Mengapa Tato Diharamkan? Ini 4 Alasannya dalam Islam",
+      "description": "Islam melarang pembuatan tato permanen berdasarkan sejumlah hadits dan pertimbangan para ulama. Berikut empat alasan di balik keharamannya.",
+      "originalTitle": "Mengapa Tato Diharamkan? Ini 4 Alasannya dalam Islam",
+      "originalDescription": "Islam melarang pembuatan tato permanen berdasarkan sejumlah hadits dan pertimbangan para ulama. Berikut empat alasan di balik keharamannya.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/ia-peninsula-15_1798703191.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T22:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/hikmah/mengapa-tato-diharamkan-ini-4-alasannya-dalam-islam-0Vdpa"
+    },
+    {
+      "id": "92fa988f9c734253",
+      "title": "Palestina meninggal dalam tahanan Israel setelah 19 bulan tanpa tuntutan atau pengadilan",
+      "description": "Palestina meninggal dalam tahanan Israel setelah 19 bulan tanpa tuntutan atau pengadilan narapidana administrasi berusia 40 tahun dari Ubeidiya, timur dari Betlehem di Tepi Barat yang diduduki, meninggal pada hari Jumat setelah 19 bulan ditahan, menurut Sumud Network. Shadi Hasasneh ditempatkan di bawah penahanan administratif pada 28 Mei 2025 dan telah ditahan tanpa biaya atau pengadilan di penjara Ofer sejak itu. Jaringan mengatakan Hasasneh berada dalam kesehatan yang baik ketika ditahan dan didiagnosis dengan kanker sementara dalam tahanan. Menurut Lembaga Tahanan Palestina, dia ditolak perawatan medis yang memadai oleh pihak berwenang penjara Israel meskipun kondisinya memburuk dengan cepat, yang secara kritis tertunda diagnosanya. Hasasana dipindahkan ke Rumah Sakit Shaare Aby di Yerusalem pada 9 Desember 2026, di mana dia meninggal hari ini setelah 23 hari. Hasasneh, yang pernah dipenjara sebelumnya, selamat dari istrinya dan dua anak (Foto: Sumud Network)",
+      "originalTitle": "Palestinian dies in Israeli custody after 19 months without charge or trial",
+      "originalDescription": "Palestinian dies in Israeli custody after 19 months without charge or trial A 40-year-old Palestinian administrative detainee from al-Ubeidiya, east of Bethlehem in the occupied West Bank, died on Friday after 19 months in detention, according to Sumud Network. Shadi Hasasneh was placed under administrative detention on 28 May 2025 and has been held without charge or trial at the Ofer prison since. The network said Hasasneh was in good health when detained and was diagnosed with cancer while in detention. According to the Palestinian Prisoners Society, he was denied adequate medical care by Israeli prison authorities despite his rapidly deteriorating health, which critically delayed his diagnosis. Hasasna was transferred to the Shaare Zedek Hospital in Jerusalem on 9 December 2026, where he died today after 23 days. Hasasneh, who had been imprisoned before, is survived by his wife and two children (Photo: Sumud Network)",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/Palestinian%20detainee.jpg",
+      "category": "Palestina",
+      "tags": [
+        "Palestina"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T21:43:23+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-dies-israeli-custody-after-19-months-without-charge-or-trial"
+    },
+    {
+      "id": "1df296514e431822",
+      "title": "Jumpa mayat terapung tepi Masjid Putrajaya",
+      "description": "PUTRAJAYA: Mayat seorang pemandu khidmat penghantaran ditemukan dalam tasik berhampiran Masjid Tuanku Mizan Zainal Abidin, Presint 3, di sini, petang tadi.",
+      "originalTitle": "Jumpa mayat terapung tepi Masjid Putrajaya",
+      "originalDescription": "PUTRAJAYA: Mayat seorang pemandu khidmat penghantaran ditemukan dalam tasik berhampiran Masjid Tuanku Mizan Zainal Abidin, Presint 3, di sini, petang tadi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/bh1body-o_BHfield_image_listing_featured_v2.var_1798809455.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2027-01-01T21:17:36+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2027/01/1785536/jumpa-mayat-terapung-tepi-masjid-putrajaya"
+    },
+    {
+      "id": "3b1d1235b7df1b16",
+      "title": "Somalia memperingatkan krisis kemanusiaan setelah Trump bans US pengiriman uang ke negara itu",
+      "description": "Somalia memperingatkan krisis kemanusiaan setelah Trump bans US transfer ke negara itu Dikirim oleh staf MEE pada Fri, 01 / 01 / 2027 - 16: 19 Presiden Amerika Serikat telah terpaku pada Somalia dan Somalia sejak jangka pertamanya Pelanggan di Mogadishu, Somalia menunggu untuk dilayani di dalam Bank Premier pada 31 Desember 2026 setelah Presiden AS Donald Trump melarang transfer uang ke Somalia melalui Amerika Serikat, sebagai administration reiterated tuduhan, tanpa bukti, bahwa transfer rutin membantu ekstrimis dan penjahat (Feisal Omar / Recenters) dari kedutaan Somalia di Washington adalah meyakinkan bahwa itu adalah tindakan yang tepat bagi masyarakat \". Trump menandatangani pesanan pada hari Rabu. Ini\" secara efektif merampas keluarga Somalia dari sarana penting keuangan dari kerabat mereka di Amerika Serikat, termasuk warga negara Amerika \", kata kedutaan dalam pernyataan pada hari Kamis.\" Penyewa uang ini mewakili pendapatan swasta yang diperoleh secara resmi ditransfer untuk mendukung keluarga dalam pertemuan kebutuhan penting, termasuk makanan, tempat tinggal, kesehatan dan pendidikan. Membatasi keuangan yang sah ini mengalir risiko memaksakan kesulitan yang parah dan tidak proporsional pada rumah tangga yang tidak bersalah dan rentan, \"tambah.\" Dengan lebih dari lima juta Somalia sudah diproyeksikan untuk menghadapi tingkat krisis pangan yang tidak aman, bantuan kemanusiaan internasional menurun dan bulan suci Ramadan mendekati, gangguan apapun untuk penyebutan uang mengalir risiko memperparah situasi kemanusiaan yang sudah berbahaya. \"Penyewa uang global adalah elemen penting ekonomi Somalia,\" akuntansi untuk sekitar 46 persen dari total aliran \", menurut Somalia 's Central Bank melaporkan dari 2025. Ini menunjukkan bahwa lebih dari $3.1bn mengalir ke ekonomi tahun lalu. Hal ini terutama penting, sebagai AS, biasanya penyedia bantuan terbesar di dunia, telah mengurangi proyek-proyek di seluruh dunia di bawah pemerintahan Trump. Meskipun tidak ada data ya",
+      "originalTitle": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "originalDescription": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country Submitted by MEE staff on Fri, 01/01/2027 - 16:19 The US president has been fixated on Somalia and Somalis since his first term Customers in Mogadishu, Somalia wait to be served inside the Premier Bank on 31 December 2026 after US President Donald Trump barred money transfers to Somalia via the United States, as his administration reiterated accusations, without evidence, that such transfers routinely help extremists and criminals (Feisal Omar/Reuters) Off Somalia's embassy in Washington is assuring its nationals that it will \"pursue all appropriate diplomatic avenues\" to rectify what it said was an \"alarming\" executive order signed by President Donald Trump banning US remittances to Somalia. Trump signed the order on Wednesday . It \"effectively deprives Somali families of a vital means of financial support from their relatives in the United States, including American citizens,\" the embassy said in a statement on Thursday. \"These remittances represent lawfully earned private income transferred to support families in meeting essential needs, including food, shelter, healthcare and education. Restricting these legitimate financial flows risks imposing severe and disproportionate hardship on innocent and vulnerable households,\" it added. \"With more than five million Somalis already projected to face crisis levels of food insecurity, international humanitarian assistance declining and the holy month of Ramadan approaching, any disruption to remittance flows risks exacerbating an already precarious humanitarian situation.\" Global remittances are a critical element of Somalia's economy, \"accounting for approximately 46 percent of total inflows\", according to Somalia's Central Bank report from 2025. It showed that more than $3.1bn flowed into the economy last year. This is especially important, as the US, typically the world's largest aid provider, has heavily cut back its projects around t",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/2027-01-01T132023Z_447166001_RC2XIPAK5JQN_RTRMADP_3_USA-TRUMP-SOMALIA-TRANSFER-2.jpg.jpg?itok=TPOPa26f",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T20:39:04+00:00",
+      "originalUrl": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country"
+    },
+    {
+      "id": "d80f99d79ef2d53f",
+      "title": "Video: Koalisi hancurkan kapal bermuatan peledak milik Houthi dan gagalkan aksi teroris yang segera dilancarkan di selatan Laut Merah",
+      "description": "Juru bicara Koalisi Pendukung Legitimasi di Yaman pada Jumat malam mengumumkan penghancuran kapal bermuatan peledak milik milisi teroris Houthi dan penggagalan aksi teroris yang segera dilancarkan di selatan Laut Merah.",
+      "originalTitle": "Video: Koalisi hancurkan kapal bermuatan peledak milik Houthi dan gagalkan aksi teroris yang segera dilancarkan di selatan Laut Merah",
+      "originalDescription": "Juru bicara Koalisi Pendukung Legitimasi di Yaman pada Jumat malam mengumumkan penghancuran kapal bermuatan peledak milik milisi teroris Houthi dan penggagalan aksi teroris yang segera dilancarkan di selatan Laut Merah.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://cdn.ajel.sa/articles/2027-01/ajel-tpl-person-1-1798832469601-5BHa72Lk.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Ajel Indonesia",
+      "sources": [
+        "Ajel Indonesia"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2027-01-01T19:41:23+00:00",
+      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/tc091hz9i"
+    },
+    {
+      "id": "a3aac277da6c030d",
+      "title": "Lelaki ditemukan lemas di tasik berhampiran Masjid Besi Putrajaya",
+      "description": "PUTRAJAYA: Seorang lelaki ditemukan lemas dipercayai terjatuh ke dalam tasik berhampiran Kompleks Islam Masjid Tuanku Mizan Zainal Abidin atau Masjid Besi di Presint 3, di sini, petang tadi.",
+      "originalTitle": "Lelaki ditemukan lemas di tasik berhampiran Masjid Besi Putrajaya",
+      "originalDescription": "PUTRAJAYA: Seorang lelaki ditemukan lemas dipercayai terjatuh ke dalam tasik berhampiran Kompleks Islam Masjid Tuanku Mizan Zainal Abidin atau Masjid Besi di Presint 3, di sini, petang tadi.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH1LEMASKES-O_BHfield_image_listing_featured_v2.var_1798802608.jpg",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2027-01-01T19:23:28+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/kes/2027/01/1785414/lelaki-ditemukan-lemas-di-tasik-berhampiran-masjid-besi-putrajaya"
+    },
+    {
+      "id": "731b7aa217d90239",
+      "title": "Penangkapan Iran puluhan lebih dugaan link untuk protes antipemerintah",
+      "description": "Puluhan penangkapan Iran atas dugaan terhadap protes anti- pemerintah Iran telah menangkap 33 orang atas dugaan terhadap protes nasional tahun lalu, media negara melaporkan Jumat, sebagai ulang tahun pertama dari puncak demonstrasi antipemerintah dekat. \"Pasukan intelijen... diidentifikasi dan ditangkap 33 tentara bayaran dari Amerika-Zionis musuh di kota Saveh\", di pusat provinsi Markazi, lembaga berita IRNA melaporkan, mengutip pernyataan dari departemen intelijen. Pihak berwenang Iran telah menuduh Amerika Serikat dan Israel dari kerusuhan berbusa di negara tersebut, sementara berulang kali menuduh separatis dan kelompok oposisi untuk bersekutu dengan mereka.",
+      "originalTitle": "Iran arrests dozens over alleged links to anti-government protests",
+      "originalDescription": "Iran arrests dozens over alleged links to anti-government protests Iranian authorities have arrested 33 people over alleged links to nationwide protests last year, state media reported Friday, as the first anniversary of the peak of the anti-government rallies nears. \"Intelligence forces... identified and arrested 33 mercenaries of the American-Zionist enemy in the city of Saveh,\" in central Markazi province, IRNA state news agency reported, quoting a statement from the intelligence ministry. Iranian authorities have accused the United States and Israel of fomenting unrest in the country, while repeatedly accusing separatist and opposition groups of aligning with them.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/Smoke%20rises%20from%20the%20site%20of%20a%20shelling%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20January%201%2C%202027.%20REUTERS.JPG",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T19:12:43+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-arrests-dozens-over-alleged-links-anti-government-protests"
+    },
+    {
+      "id": "544db5f78bb8eb6d",
+      "title": "Pemerintah menuduh Houthis dari masjid Pembenahan di Taiz Yaman",
+      "description": "Tentara Yaman mengatakan telah meluncurkan serangan balik di Mashrata dan Hadnan, di pegunungan menghadap Taiz.",
+      "originalTitle": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "originalDescription": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban"
+      ],
+      "source": "Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2027-01-01T18:19:04+00:00",
+      "originalUrl": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz"
+    },
     {
       "id": "b250eb70df349425",
       "title": "3 mahasiswa UTeM jalani ujian air kencing dipersoal",
@@ -12147,383 +12498,6 @@
       "region": "",
       "publishedAt": "2026-12-25T23:55:16+00:00",
       "originalUrl": "https://khazanah.republika.co.id/berita/tqml44430/harlah-ke104-pbnu-dorong-nu-mandiri-dan-berdaya"
-    },
-    {
-      "id": "d5314d7754ab7ab2",
-      "title": "Politik kemarin, Puan soal Natal hingga bahaya hoaks kasus LSP",
-      "description": "Beragam peristiwa politik pada Jumat (25/12) yang telah ditayangkan redaksi ANTARA layak kembali dibaca ...",
-      "originalTitle": "Politik kemarin, Puan soal Natal hingga bahaya hoaks kasus LSP",
-      "originalDescription": "Beragam peristiwa politik pada Jumat (25/12) yang telah ditayangkan redaksi ANTARA layak kembali dibaca ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/07/perkembangan-penanganan-perkara-dugaan-tindak-pidana-makar-2924703.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T23:37:26+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937707/politik-kemarin-puan-soal-natal-hingga-bahaya-hoaks-kasus-lsp"
-    },
-    {
-      "id": "d076551b98cd2ac1",
-      "title": "Hukum kemarin, DPO penanaman pohon ganja hingga KPK gadungan",
-      "description": "Beragam peristiwa hukum pada Jumat (25/12) yang telah ditayangkan redaksi ANTARA layak kembali dibaca ...",
-      "originalTitle": "Hukum kemarin, DPO penanaman pohon ganja hingga KPK gadungan",
-      "originalDescription": "Beragam peristiwa hukum pada Jumat (25/12) yang telah ditayangkan redaksi ANTARA layak kembali dibaca ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/24/penggerebekan-praktik-penanaman-ganja-di-padalarang-2936507.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T23:29:21+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937701/hukum-kemarin-dpo-penanaman-pohon-ganja-hingga-kpk-gadungan"
-    },
-    {
-      "id": "1fee79136187a24f",
-      "title": "Arab Saudi, Mesir, Yordania, UAE mengutuk serangan pesawat tak berawak di Kuwait",
-      "description": "Arab Saudi, Mesir, Yordania, UAE mengutuk serangan pesawat tak berawak di Kuwait Arab Saudi, Uni Emirat Arab, Mesir dan Yordania mengutuk pada hari Jumat serangan pesawat tak berawak yang menargetkan wilayah Kuwait pada hari Kamis, yang diluncurkan oleh kelompok bersenjata Irak Kataeb Hezbollah. Riyadh mencela \"serangan keji\", sementara UAE dan Jordan menyebut mereka pelanggaran besar atas kedaulatan Kuwait. Mesir mengatakan mereka adalah \"ancaman langsung untuk keamanan dan stabilitas\" Kuwait. Pada hari Jumat, Kataeb Hezbollah Irak mengklaim bertanggung jawab atas serangan Kamis yang menargetkan basis AS di Kuwait, menyebutnya \"respon terhadap agresi Amerika baru-baru ini melawan Irak\".",
-      "originalTitle": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
-      "originalDescription": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait Saudi Arabia, the United Arab Emirates, Egypt and Jordan condemned on Friday the drone attacks that targeted Kuwaiti territory on Thursday, which were launched by the Iraqi armed group Kataeb Hezbollah. Riyadh denounced the \"heinous attacks\", while the UAE and Jordan called them a flagrant violation of Kuwait's sovereignty. Egypt said they were a \"direct threat to the security and stability\" of Kuwait. On Friday, Iraq's Kataeb Hezbollah claimed responsibility for Thursday’s attack targeting a US base in Kuwait, calling it a \"response to the recent American aggression against Iraq\".",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/nablus-christmas.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T23:21:11+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait"
-    },
-    {
-      "id": "a0535afe8ab9914b",
-      "title": "Hadapi Tantangan Global, Wakil Rais Aam Ajak Pengurus Jaga Perahu Besar NU agar Tidak Oleng",
-      "description": "Wakil Rais Aam PBNU KH Anwar Iskandar mengajak pengurus menjaga NU menghadapi tantangan global. Ia mengingatkan pentingnya mewariskan perjuangan ulama kepada generasi mendatang.",
-      "originalTitle": "Hadapi Tantangan Global, Wakil Rais Aam Ajak Pengurus Jaga Perahu Besar NU agar Tidak Oleng",
-      "originalDescription": "Wakil Rais Aam PBNU KH Anwar Iskandar mengajak pengurus menjaga NU menghadapi tantangan global. Ia mengingatkan pentingnya mewariskan perjuangan ulama kepada generasi mendatang.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/kh-anwar-iskandar-news-harlah-104-nu-pbnu-25122026_1798243528.webp",
-      "category": "Dakwah dan Ulama",
-      "tags": [
-        "Dakwah dan Ulama"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T23:00:01+00:00",
-      "originalUrl": "https://www.nu.or.id/nasional/hadapi-tantangan-global-wakil-rais-aam-ajak-pengurus-jaga-perahu-besar-nu-agar-tidak-oleng-hyAA1"
-    },
-    {
-      "id": "7c1cd50996504d71",
-      "title": "Dua kapal tanker menabrak ranjau di timur Hormuz, kata angkatan laut Iran.",
-      "description": "Menurut Angkatan Laut Iran, dua kapal tanker menabrak ranjau di timur Hormuz.\n\nMenurut Angkatan Laut Iran, dua kapal tanker minyak terbakar setelah menabrak ranjau laut di timur Selat Hormuz pada akhir Jumat malam.\n\nKedua kapal tersebut melanggar peraturan maritim dengan mematikan sistem navigasi mereka saat melewati Selat, kata angkatan laut.\n\nAngkatan laut mengajak pemilik tanker untuk menjauh dari perairan terbatas dan mengkoordinasikan rute mereka dengan pasukan bersenjata Iran.",
-      "originalTitle": "Two tankers hit mines east of Hormuz, Iranian navy says",
-      "originalDescription": "Two tankers hit mines east of Hormuz, Iranian navy says Two oil tankers caught fire after striking naval mines east of the Strait of Hormuz late on Friday evening, the Iranian navy said. Both vessels violated maritime regulations by switching off their navigation systems as they passed through the Strait, the navy said. It urged tanker owners to stay out of restricted waters and coordinate their routes with Iran’s armed forces.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/nablus-christmas.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T22:26:26+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says"
-    },
-    {
-      "id": "436c1be55e7ecc8a",
-      "title": "Pandangan Islam tentang Tren Menunda Pernikahan di Kalangan Anak Muda",
-      "description": "Semakin banyak anak muda memilih menunda pernikahan karena belum siap secara mental dan finansial. Bagaimana Islam memandang fenomena ini?",
-      "originalTitle": "Pandangan Islam tentang Tren Menunda Pernikahan di Kalangan Anak Muda",
-      "originalDescription": "Semakin banyak anak muda memilih menunda pernikahan karena belum siap secara mental dan finansial. Bagaimana Islam memandang fenomena ini?",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/untitled-design-13_1798073815.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T22:00:00+00:00",
-      "originalUrl": "https://islam.nu.or.id/hikmah/pandangan-islam-tentang-tren-menunda-pernikahan-di-kalangan-anak-muda-DQ6J4"
-    },
-    {
-      "id": "8508418c47fe9fbd",
-      "title": "Putin kerah 286,000 rakyat Russia sertai khidmat ketenteraan pada 2027",
-      "description": "ISTANBUL: Presiden Russia, Vladimir Putin menandatangani pada Jumaat dekri yang mengarahkan pengerahan seramai 286,000 rakyat negara itu berusia antara 18 hingga 30 tahun untuk menjalani perkhidmatan ketenteraan wajib pada 2027 ketika perang di Ukraine masih berterusan, lapor Anadolu Ajansi (AA).",
-      "originalTitle": "Putin kerah 286,000 rakyat Russia sertai khidmat ketenteraan pada 2027",
-      "originalDescription": "ISTANBUL: Presiden Russia, Vladimir Putin menandatangani pada Jumaat dekri yang mengarahkan pengerahan seramai 286,000 rakyat negara itu berusia antara 18 hingga 30 tahun untuk menjalani perkhidmatan ketenteraan wajib pada 2027 ketika perang di Ukraine masih berterusan, lapor Anadolu Ajansi (AA).",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "ms",
-      "language": "ms",
-      "image": "https://assets.bharian.com.my/images/articles/BH25KEROH-O_BHfield_image_listing_featured_v2.var_1798206647.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Berita Harian",
-      "sources": [
-        "Berita Harian"
-      ],
-      "country": "Malaysia",
-      "sourceCountry": "Malaysia",
-      "region": "",
-      "publishedAt": "2026-12-25T21:50:48+00:00",
-      "originalUrl": "https://www.bharian.com.my/dunia/eropah/2026/12/1775865/putin-kerah-286000-rakyat-russia-sertai-khidmat-ketenteraan-pada-2027"
-    },
-    {
-      "id": "0625fd19bff772d0",
-      "title": "Arab Saudi dengan tegas mengecam serangan drone yang menargetkan Kuwait dari wilayah Irak.",
-      "description": "RIYADH — Arab Saudi dengan tegas mengutuk serangan drone yang menargetkan Kuwait, yang dilakukan oleh kelompok bersenjata dari wilayah Irak. Dalam pernyataan yang dikeluarkan oleh Kementerian Luar Negeri pada hari Jumat, Arab Saudi menegaskan bahwa serangan tersebut merupakan pelanggaran terang-terangan terhadap kedaulatan Kuwait dan eskalasi berbahaya yang merusak keamanan dan stabilitas regional. Kerajaan menegaskan kembali bahwa keamanan Kuwait merupakan bagian integral dari keamanan negara-negara Arab Teluk, menegaskan solidaritas penuh dengan Kuwait dan dukungannya terhadap semua langkah yang bertujuan melindungi keamanan, stabilitas, dan kedaulatan negara tersebut.",
-      "originalTitle": "Saudi Arabia strongly condemns drone attacks targeting Kuwait from Iraqi territory",
-      "originalDescription": "RIYADH — Saudi Arabia strongly condemned the drone attacks targeting Kuwait, carried out by armed groups from Iraqi territory. In a statement issued by the Ministry of Foreign Affairs on Friday, Saudi Arabia stressed that the attacks constitute a flagrant violation of Kuwait’s sovereignty and a dangerous escalation that undermines regional security and stability. The Kingdom reaffirmed that Kuwait’s security is an integral part of the security of the Gulf Arab states, reiterating its full solidarity with Kuwait and its support for all measures aimed at safeguarding the country’s security, stability and sovereignty.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/26/2815189.webp",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Saudi Gazette",
-      "sources": [
-        "Saudi Gazette"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-25T21:18:02+00:00",
-      "originalUrl": "https://saudigazette.com.sa/article/667231/saudi-arabia/saudi-arabia-strongly-condemns-drone-attacks-targeting-kuwait-from-iraqi-territory"
-    },
-    {
-      "id": "0e84940655152b24",
-      "title": "Houthi menuduh Arab Saudi membunuh dua orang dalam serangan di pelabuhan Ras Isa Yaman.",
-      "description": "Houthi menuduh Arab Saudi menewaskan dua orang dalam serangan di pelabuhan Ras Isa Yaman.  \nSebuah serangan udara menabrak sebuah kapal yang mencoba memuat ulang kargo bahan bakar di pelabuhan Ras Isa Yaman pada hari Jumat, lapor Reuters, dengan mengutip dua sumber militer Yaman.  \nAl Masirah TV yang dikelola Houthi mengatakan dua orang tewas dan sepuluh terluka dalam apa yang mereka gambarkan sebagai serangan Saudi di pelabuhan tersebut, mengutip jumlah awal korban.  \nSkala kerusakan masih belum jelas.  \nPusat Komunikasi Internasional Arab Saudi, dalam pernyataan yang dikaitkan dengan koalisi, menolak tuduhan bahwa mereka menargetkan warga sipil di pelabuhan tersebut.  \nTerletak di pantai Laut Merah di provinsi Hodeidah barat Yaman, Ras Isa merupakan titik masuk utama bagi impor bahan bakar ke wilayah yang dikendalikan Houthi.  \nKoalisi yang dipimpin Arab Saudi pada hari Sabtu lalu mengatakan bahwa mereka telah mengambil tindakan terhadap tiga kapal yang mereka tuduh melakukan penyelundupan pasokan ke pelabuhan tersebut, dengan menyatakan bahwa kapal-kapal tersebut telah memasuki perairan Yaman tanpa izin dan melewati mekanisme inspeksi PBB.  \nHouthi kemudian mengancam akan menyerang pelabuhan Laut Merah Arab Saudi, mendorong perusahaan pelayaran untuk menarik kapal mereka dan pekerja untuk evakuasi.  \nKoalisi mengatakan pada akhir November bahwa mereka telah menghancurkan lima “kemampuan operasional” Houthi di Ras Isa, setelah mengeluarkan peringatan evakuasi kepada warga sipil.  \nAgensi berita Saba yang dikelola Houthi juga melaporkan pada hari Jumat bahwa lima drone Arab Saudi yang menargetkan Sana'a dan provinsi-provinsi lain ditangkap di udara dalam 12 jam terakhir.",
-      "originalTitle": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-      "originalDescription": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port An air attack hit a vessel attempting to unload a fuel cargo at Yemen's Ras Isa port on Friday, Reuters reported, citing two Yemeni military sources. Houthi-run Al Masirah TV said two people were killed and ten wounded in what it described as a Saudi attack on the port, citing a preliminary toll. The extent of any damage was unclear. The Saudi Centre for International Communication, in a statement attributed to the coalition, denied allegations that it targeted civilians at the port. Located on the Red Sea coast in Yemen's western Hodeidah province, Ras Isa is a key entry point for fuel imports into Houthi-controlled areas. The Saudi-led coalition said last Saturday that it had taken action against three vessels it accused of smuggling supplies to the port, saying they had entered Yemeni waters without permits and bypassed a UN inspection mechanism. The Houthis subsequently threatened to attack Saudi Red Sea ports, urging shipping companies to withdraw their vessels and workers to evacuate. The coalition said in late November that it had destroyed five Houthi \"operational capabilities\" at Ras Isa, after issuing an evacuation warning to civilians. The Houthi-run Saba news agency also reported on Friday that five Saudi drones targeting Sanaa and other governorates were shot down over the past 12 hours.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T20:43:34+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port"
-    },
-    {
-      "id": "f46817d3f9c27a9e",
-      "title": "Bagaimana universitas-universitas Israel beralih ke India untuk mengimbangi boikot akademik di Eropa",
-      "description": "Bagaimana universitas Israel beralih ke India untuk mengimbangi boikot akademik di Eropa Diwariskan oleh Azad Essa pada Fri, 12 / 18 / 2026 - 20: 09 Para pemimpin universitas dari kedua negara setuju untuk mengejar pendanaan penelitian bersama, pertukaran akademik dan rapat kerjasama teknologi lebih dekat antara Israel dan kepemimpinan universitas India berlangsung pada awal Desember New Delhi (Konstantin Platonov / Linkedin) Off Sebagai pemimpin universitas di Israel memperingatkan konsekuensi yang berpotensi menghancurkan boikot akademik di Eropa atas genosida di Jalur Gaza, gambaran yang berbeda muncul di India. Selama dua tahun terakhir, India telah muncul sebagai titik kunci dalam pencarian Israel untuk menemukan mitra akademis alternatif, kerjasama penelitian dan sumber pendanaan untuk membantu universitas Israel mempertahankan keunggulan kompetitif mereka di panggung global. Sementara akademisi Israel secara teratur dikecualikan dari bersama otoritas dan panel, di India, mereka semakin disambut dengan program pertukaran, ruang untuk sabbaticals dan kolaborasi industri. Pekan lalu, delegasi dari Ben-Gurion University of the Negev melakukan perjalanan ke India selatan untuk bertemu dengan kepemimpinan universitas di empat kota untuk memperdalam ikatan akademis. Kunjungan ini mengikuti pembentukan Forum Kerja Akademik India- Israel (I2I) pada awal Desember setelah perwakilan dari sepuluh universitas penelitian publik bertemu dengan rekan-rekan India mereka di New Delhi untuk memformalisir program jangka panjang akademik dan kerjasama penelitian. Menurut pejabat Israel dan komunikasi universitas yang ditinjau oleh Mata Timur Tengah, bentuk inisiatif dari upaya yang lebih luas untuk menumbuhkan kemitraan akademik di Asia di tengah isolasi Israel yang semakin berkembang di Barat. Pembentukan I2I adalah puncak dari serangkaian keterlibatan antara para pemimpin universitas Israel dan India selama dua tahun terakhir dan dapat dibilang salah satu perkembangan yang pali",
-      "originalTitle": "How Israeli universities are turning to India to offset academic boycotts in Europe",
-      "originalDescription": "How Israeli universities are turning to India to offset academic boycotts in Europe Submitted by Azad Essa on Fri, 12/18/2026 - 20:09 University leaders from both countries agree to pursue joint research funding, academic exchanges and closer technological cooperation Meetings between Israeli and Indian university leadership took place in early December in New Delhi (Konstantin Platonov/Linkedin) Off As university leaders in Israel warn of the potentially devastating consequences of academic boycotts in Europe over the genocide in the Gaza Strip, a different picture is emerging in India . Over the past two years, India has emerged as a key node in Israel's quest to find alternative academic partners, research collaborations and sources of funding to help Israeli universities retain their competitive edge on the global stage. While Israeli academics are being regularly excluded from joint authorship and panels, in India, they are being increasingly welcomed with exchange programmes, space for sabbaticals and industrial collaborations. Last week, a delegation from Ben-Gurion University of the Negev travelled to southern India to meet with university leadership across four cities to deepen academic ties. The visit followed the formation of the India-Israel Academic Cooperation Forum (I2I) in early December after representatives from all ten of Israel's public research universities met with their Indian counterparts in New Delhi to formalise a long-term programme of academic and research collaboration. According to Israeli officials and university communications reviewed by Middle East Eye, the initiative forms part of a broader effort to cultivate academic partnerships in Asia amid Israel's growing isolation in the West. The formation of I2I is the culmination of a series of engagements between Israeli and Indian university leaders over the past two years and is arguably one of the most consequential developments in Israel's effort to build a permanent and structured p",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/israel-indi1.jpg.jpg?itok=GdsZz6aW",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T20:21:50+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/how-israeli-universities-are-looking-expand-their-footprint-india"
-    },
-    {
-      "id": "84505acfa4250031",
-      "title": "Irak Kataeb Hezbollah mengklaim Kamis serangan di Kuwait",
-      "description": "Kataeb Hezbollah Irak mengklaim serangan Kamis di Kuwait kelompok bersenjata Irak Kataeb Hezbollah pada hari Jumat mengaku bertanggung jawab atas serangan Kamis di basis AS di Kuwait, mengatakan serangan itu datang sebagai pembalasan atas serangan AS yang menewaskan empat orang minggu ini. \"Para pejuang kami melakukan operasi yang menargetkan basis AS di Kuwait... dalam menanggapi agresi Amerika terbaru di Irak yang diluncurkan dari sana\", kata kelompok dalam sebuah pernyataan. Pada hari Jumat, Kuwait mengatakan bahwa serangan pesawat tak berawak diluncurkan dari wilayah Irak. Pemerintah Irak telah mendesak untuk membawa faksi bersenjata dan aset militer mereka di negara ini di bawah kontrol negara. Kuwait sebelumnya menuduh kelompok bersenjata meluncurkan serangan dari wilayah Irak sejak Amerika Serikat dan Israel memulai perang di Iran pada Februari.",
-      "originalTitle": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
-      "originalDescription": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait The Iraqi armed group Kataeb Hezbollah on Friday claimed responsibility for Thursday's attack on a US base in Kuwait, saying it came in retaliation for a US strike that killed four people this week. \"Our fighters carried out yesterday an operation targeting a US base in Kuwait... in response to the latest American aggression on Iraq that was launched from there,\" the group said in a statement. Earlier on Friday, Kuwait said that drone attacks were launched from Iraqi territory. The Iraqi government has been pushing to bring armed factions and their military assets in the country under state control. Kuwait has previously accused armed groups of launching attacks against it from Iraqi territory since the United States and Israel started the war on Iran in February.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T20:03:08+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait"
-    },
-    {
-      "id": "0e9e4d3695bfe72b",
-      "title": "‏شاهِدْ لقطاتٍ من افتتاح معالي الأمين العام، رئيس هيئة علماء المسلمين، الشيخ د. محمد العيسى، \"قمّة القيادات الدِّينية في الهند للسِّلم المُجتمعي\"، بحضورٍ ومشاركةٍ واسعةٍ من القيادات الدِّينية ومُمثّلي الهيئات والمؤسسات الدِّينية والمدنية",
-      "description": "Watch highlights from the opening of the \"Religious Leaders' Summit in India for Communal Harmony” by H.E. Sheikh Dr. Mohammed Al-Issa , Secretary-General of the Muslim World League (MWL) and Chairman of the Organization of Muslim Scholars, with broad attendance and participation from religious leaders and representatives of relevant and influential religious and civil bodies and institutions, in addition to an elite group of intellectual and community figures. Post date 12/25/2026 - 23:37",
-      "originalTitle": "‏شاهِدْ لقطاتٍ من افتتاح معالي الأمين العام، رئيس هيئة علماء المسلمين، الشيخ د. محمد العيسى، \"قمّة القيادات الدِّينية في الهند للسِّلم المُجتمعي\"، بحضورٍ ومشاركةٍ واسعةٍ من القيادات الدِّينية ومُمثّلي الهيئات والمؤسسات الدِّينية والمدنية",
-      "originalDescription": "Watch highlights from the opening of the \"Religious Leaders' Summit in India for Communal Harmony” by H.E. Sheikh Dr. Mohammed Al-Issa , Secretary-General of the Muslim World League (MWL) and Chairman of the Organization of Muslim Scholars, with broad attendance and participation from religious leaders and representatives of relevant and influential religious and civil bodies and institutions, in addition to an elite group of intellectual and community figures. Post date 12/25/2026 - 23:37",
-      "translated": false,
-      "translationStatus": "failed",
-      "originalLanguage": "ar",
-      "language": "ar",
-      "image": "https://themwl.org/sites/default/files/styles/image_800x600_/public/video_thumbnails/1257970205.jpg?itok=TisLC1zj",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Muslim World League",
-      "sources": [
-        "Muslim World League"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-25T19:33:22+00:00",
-      "originalUrl": "https://themwl.org/ar/shahid-lqtatin-mn-afttah-maly-alamyn-alam-ryys-hyyt-lma-almslmyn-alshykh-d-mhmd-alysy-qmwt-alqyadat"
-    },
-    {
-      "id": "37990edbbfc96c30",
-      "title": "Penduduk Israel menyerang petani Palestina membajak tanahnya di west bank",
-      "description": "Penduduk Israel menyerang petani Palestina merampok tanahnya di Bank Barat seorang petani Palestina terluka pada hari Jumat setelah dipukuli oleh pemukim Israel di kota Al- Dhahiriya, selatan Hebron di Bank Barat yang diduduki, kantor berita Palestina Wafa melaporkan. Citing lokal sumber, lembaga mengatakan sekelompok pemukim mengalahkan Osama Ahmad al- Tal, 63, dengan tongkat sementara ia membajak tanahnya di daerah Shuweika kota. Palestina Red Crescent Society kru memberinya pertolongan pertama sebelum membawanya ke Rumah Sakit Yatta untuk pengobatan lebih lanjut. Dalam insiden terpisah, traktor milik petani Palestina lain, Badar Mohammad-Adra, terbalik di daerah Hawara, timur dari kota terdekat Yatta, setelah pemukim mengejarnya. Juga pada hari Jumat, 10 orang Palestina, termasuk seorang wanita hamil, menderita menghirup gas air mata selama serangan militer Israel terhadap Nablus. Kendaraan militer Israel menyerang beberapa penduduk Palestina di kota, dengan kekuatan menembakkan amunisi hidup, tabung gas air mata dan granat setrum, penduduk setempat memberitahu Wafa. Penduduk Israel melukai petani Palestina Osama-Tal setelah memukulinya dengan tongkat ketika ia membajak tanahnya di daerah Shweika di Al- Dhahiriya, selatan Hebron, di kawasan Tepi Barat yang diduduki. Hal ini terjadi di tengah penyebaran serangan pemukim Israel terhadap Palestina dan properti mereka. The Palestina Settlement Monitor mendokumentasikan 399 serangan pemukim di seluruh kawasan Tepi Barat dan Yerusalem Timur antara 1 dan 15 Desember 2026, termasuk 61 di pemerintahan Hebron. Serangan itu membunuh satu orang Palestina, melukai enam orang lainnya, dan dengan paksa memindahkan empat keluarga. - Quds News Network (@ QudsNen) December 25, 2026",
-      "originalTitle": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
-      "originalDescription": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank A Palestinian farmer was wounded on Friday after being beaten by Israeli settlers in the town of al-Dhahiriya, south of Hebron in the occupied West Bank, the Palestinian news agency Wafa reported. Citing local sources, the agency said a group of settlers beat Osama Ahmad al-Tal, 63, with sticks while he was ploughing his land in the Shuweika area of the town. Palestine Red Crescent Society crews gave him first aid before taking him to Yatta Governmental Hospital for further treatment. In a separate incident, a tractor belonging to another Palestinian farmer, Badr Mohammad al-Adra, overturned in the Hawara area, east of the nearby town of Yatta, after settlers chased him. Also on Friday, 10 Palestinians, including a pregnant woman, suffered from tear gas inhalation during an Israeli military raid on Nablus. Israeli military vehicles stormed several Palestinian neighbourhoods in the city, with forces firing live ammunition, tear gas canisters and stun grenades, locals told Wafa. Israeli settlers injured Palestinian farmer Osama al-Tal after beating him with sticks while he was plowing his land in the Shweika area of Al-Dhahiriya, south of Hebron, in the occupied West Bank. This comes amid widespread Israeli settler assaults against Palestinians and their property. The Palestinian Settlement Monitor documented 399 settler attacks across the occupied West Bank and East Jerusalem between December 1 and 15, 2026, including 61 in Hebron governorate. The attacks killed one Palestinian, injured six others, and forcibly displaced four families. — Quds News Network (@QudsNen) December 25, 2026",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T19:30:00+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied"
-    },
-    {
-      "id": "6c09cbe58e764ee0",
-      "title": "Houthi menyerang kerusakan 121 rumah di Taiz Yaman sejak Oktober",
-      "description": "Rumah-rumah menyerang 121 rumah di Taiz Yaman sejak Oktober, serangan Houthi telah hancur total atau sebagian 121 rumah di daerah Kohlan di Sabir Al- Mawadim distrik di Taiz sejak Oktober, Kantor Urusan Siege diumumkan pada hari Jumat. Dua puluh tujuh rumah hancur dan 94 sebagian rusak, sementara beberapa peternakan, tangki air dan properti bergerak juga hancur, kantor mengatakan di pos X. Penyerangan perumahan di perumahan Taiz berlanjut, dengan penembak jitu mengincar warga sipil, termasuk wanita dan anak-anak, Afrah Al- Zouba, Menteri Urusan Luar Negeri Yaman, mengatakan pada hari Jumat. \"Militia menggunakan kelaparan sebagai senjata terhadap penduduk kota dengan memblokir jalan dan menyangkal mereka akses ke air minum, makanan dan obat-obatan\", dia menulis di pos X. \"Tindakan ini merupakan kejahatan perang di bawah hukum kemanusiaan internasional dan tidak tunduk pada undang-undang pembatasan. Tidak ada yang merencanakan, memerintahkan atau melakukan kejahatan ini akan dihukum.\" Dia mendesak komunitas internasional untuk menekan Houthis untuk menghentikan serangan dan mengakhiri pengepungan di Taiz. Taiz adalah kota terbesar di Yaman dan telah berada di bawah pengepungan Houthi sejak 2015. Grup menutup telepon dan layanan internet di kota awal bulan ini. Para milisi Houthi teroris, didukung oleh rezim Iran, terus membangun lingkungan perumahan di # Taiz. Penembak jitu nya menargetkan warga sipil, termasuk perempuan dan anak-anak. Militia menggunakan kelaparan sebagai senjata terhadap warga kota dengan memblokir jalan dan menyangkal mereka akses ke air minum, makanan dan obat-obatan. Tindakan ini merupakan kejahatan perang di bawah hukum kemanusiaan internasional dan tidak tunduk pada undang-undang pembatasan. Tidak ada orang yang merencanakan, memerintahkan atau melakukan kejahatan ini akan dihukum. Selama beberapa hari terakhir, dalam panggilan dan pertemuan dengan menteri asing beberapa negara bersaudara dan ramah, saya telah membahas bencana kemanusiaan berla",
-      "originalTitle": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
-      "originalDescription": "Houthi attacks damage 121 houses in Yemen's Taiz since October Houthi attacks have completely or partially destroyed 121 houses in the Kohlan area of Sabir Al-Mawadim district in Taiz since October, Yemen's Office for Siege Affairs announced on Friday. Twenty-seven houses were destroyed and 94 were partially damaged, while several farms, water tanks and movable property were also destroyed, the office said in a post on X. Houthi attacks on residential neighbourhoods in Taiz have continued, with snipers targeting civilians, including women and children, Afrah Al-Zouba, Yemen's minister of foreign affairs, said on Friday. \"The militia is using starvation as a weapon against the city's residents by blocking roads and denying them access to drinking water, food and medicine,\" she wrote in a post on X. \"These acts constitute war crimes under international humanitarian law and are not subject to any statute of limitations. No one who planned, ordered or committed these crimes will go unpunished.\" She urged the international community to pressure the Houthis to halt attacks and end the siege on Taiz. Taiz is Yemen's third-largest city and has been under Houthi siege since 2015. The group shut down phone and internet services in the city earlier this month. The terrorist Houthi militia, backed by the Iranian regime, continues to shell residential neighborhoods in #Taiz. Its snipers target civilians, including women and children. The militia is using starvation as a weapon against the city's residents by blocking roads and denying them access to drinking water, food and medicine. These acts constitute war crimes under international humanitarian law and are not subject to any statute of limitations. No one who planned, ordered or committed these crimes will go unpunished. Over the past few days, in calls and meetings with the foreign ministers of several brotherly and friendly countries, I have discussed the humanitarian catastrophe unfolding in Taiz and ways to mobilize inte",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T18:21:04+00:00",
-      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october"
-    },
-    {
-      "id": "73c9998a1ff97cd1",
-      "title": "14 Peserta Wakili Makkah di Final Penghargaan Raja Salman untuk Hafalan Al-Qur'an",
-      "description": "Sebanyak 14 peserta putra dan putri lolos mewakili wilayah Makkah dalam final Penghargaan Penjaga Dua Masjid Suci Raja Salman bin Abdulaziz untuk hafalan, tilawah, dan tafsir Al-Qur'an.",
-      "originalTitle": "14 Peserta Wakili Makkah di Final Penghargaan Raja Salman untuk Hafalan Al-Qur'an",
-      "originalDescription": "Sebanyak 14 peserta putra dan putri lolos mewakili wilayah Makkah dalam final Penghargaan Penjaga Dua Masjid Suci Raja Salman bin Abdulaziz untuk hafalan, tilawah, dan tafsir Al-Qur'an.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798220481762-9wbrtX2s.jpg",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Al-Qur'an dan Hadis",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-25T18:18:52+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/s0wmdq5yo"
     }
   ]
 }
