@@ -1,11 +1,11 @@
 {
   "status": "partial",
-  "lastUpdated": "2026-12-31T20:01:22.618286+00:00",
+  "lastUpdated": "2027-01-01T01:28:40.017098+00:00",
   "total": 500,
-  "newArticles": 147,
+  "newArticles": 163,
   "sourcesChecked": 20,
-  "sourcesSucceeded": 18,
-  "sourcesFailed": 2,
+  "sourcesSucceeded": 17,
+  "sourcesFailed": 3,
   "sourceStats": [
     {
       "name": "Al Jazeera",
@@ -22,12 +22,12 @@
     {
       "name": "BBC World",
       "status": "success",
-      "raw": 34,
+      "raw": 37,
       "accepted": 1,
-      "filtered": 33,
+      "filtered": 36,
       "filteredFootball": 0,
-      "translated": 34,
-      "translationPartial": 0,
+      "translated": 36,
+      "translationPartial": 1,
       "translationFailed": 0,
       "error": null
     },
@@ -47,9 +47,9 @@
       "name": "ANTARA Terkini",
       "status": "success",
       "raw": 50,
-      "accepted": 1,
-      "filtered": 49,
-      "filteredFootball": 2,
+      "accepted": 15,
+      "filtered": 35,
+      "filteredFootball": 3,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -71,8 +71,8 @@
       "name": "ANTARA Humaniora",
       "status": "success",
       "raw": 20,
-      "accepted": 10,
-      "filtered": 10,
+      "accepted": 9,
+      "filtered": 11,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -83,25 +83,25 @@
       "name": "Middle East Eye",
       "status": "success",
       "raw": 20,
-      "accepted": 6,
-      "filtered": 14,
-      "filteredFootball": 1,
-      "translated": 20,
+      "accepted": 7,
+      "filtered": 13,
+      "filteredFootball": 0,
+      "translated": 19,
       "translationPartial": 0,
-      "translationFailed": 0,
+      "translationFailed": 1,
       "error": null
     },
     {
       "name": "Detik",
-      "status": "success",
-      "raw": 100,
-      "accepted": 1,
-      "filtered": 99,
+      "status": "error",
+      "raw": 0,
+      "accepted": 0,
+      "filtered": 0,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='news.detik.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Muhammadiyah",
@@ -118,9 +118,9 @@
     {
       "name": "NU Online",
       "status": "success",
-      "raw": 41,
-      "accepted": 8,
-      "filtered": 33,
+      "raw": 38,
+      "accepted": 12,
+      "filtered": 26,
       "filteredFootball": 0,
       "translated": 0,
       "translationPartial": 0,
@@ -133,7 +133,7 @@
       "raw": 50,
       "accepted": 5,
       "filtered": 45,
-      "filteredFootball": 8,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -155,8 +155,8 @@
       "name": "Bernama",
       "status": "success",
       "raw": 10,
-      "accepted": 0,
-      "filtered": 10,
+      "accepted": 1,
+      "filtered": 9,
       "filteredFootball": 0,
       "translated": 10,
       "translationPartial": 0,
@@ -167,9 +167,9 @@
       "name": "Berita Harian",
       "status": "success",
       "raw": 50,
-      "accepted": 4,
-      "filtered": 46,
-      "filteredFootball": 6,
+      "accepted": 2,
+      "filtered": 48,
+      "filteredFootball": 10,
       "translated": 0,
       "translationPartial": 0,
       "translationFailed": 0,
@@ -252,16 +252,570 @@
     "engine": "Groq with Argos Translate fallback",
     "sourceLanguage": "en/ar/ms-arab",
     "targetLanguage": "id",
-    "translatedArticles": 198,
+    "translatedArticles": 188,
     "partialArticles": 0,
     "failedArticles": 2,
-    "cacheEntries": 17647
+    "cacheEntries": 17737
   },
   "images": {
     "found": 500,
     "missing": 0
   },
   "articles": [
+    {
+      "id": "d88c61b23aa809f6",
+      "title": "Khutbah Jumat Bahasa Jawa: Rajab lan Larangan Dhalimi Awak Dhewe",
+      "description": "Dala bulan Rajab ada hal yang tak kalah penting dari ibadah lain, tapi sering tidak disampaikan di mimbar pidato: larangan menzalimi diri sendiri.",
+      "originalTitle": "Khutbah Jumat Bahasa Jawa: Rajab lan Larangan Dhalimi Awak Dhewe",
+      "originalDescription": "Dala bulan Rajab ada hal yang tak kalah penting dari ibadah lain, tapi sering tidak disampaikan di mimbar pidato: larangan menzalimi diri sendiri.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/khutbah-ceramah_1798765524.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T01:15:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-bahasa-jawa-rajab-lan-larangan-dhalimi-awak-dhewe-5g7PV"
+    },
+    {
+      "id": "cc876e072a57c70e",
+      "title": "Khutbah Jumat Bahasa Jawa: Pepeling Awal Tahun, Eling Lima Perkara Sakdurunge Teka Lima Perkara",
+      "description": "Sabda dari Nabi saw ini penting untuk senantiasa kita ingat, khususnya di momen pergantian tahun.",
+      "originalTitle": "Khutbah Jumat Bahasa Jawa: Pepeling Awal Tahun, Eling Lima Perkara Sakdurunge Teka Lima Perkara",
+      "originalDescription": "Sabda dari Nabi saw ini penting untuk senantiasa kita ingat, khususnya di momen pergantian tahun.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/khutbah_1798764617.webp",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T01:00:00+00:00",
+      "originalUrl": "https://islam.nu.or.id/khutbah/khutbah-jumat-bahasa-jawa-pepeling-awal-tahun-eling-lima-perkara-sakdurunge-teka-lima-perkara-JO8LQ"
+    },
+    {
+      "id": "95964faa42ceecd2",
+      "title": "Hari pertama 2027 harga emas Antam kini dibanderol Rp2,427 juta/gram",
+      "description": "Harga emas Antam yang dipantau dari laman Logam Mulia, Jakarta, Jumat (1/1/2027) 07.00 WIB, mengalami sedikit kenaikan ...",
+      "originalTitle": "Hari pertama 2027 harga emas Antam kini dibanderol Rp2,427 juta/gram",
+      "originalDescription": "Harga emas Antam yang dipantau dari laman Logam Mulia, Jakarta, Jumat (1/1/2027) 07.00 WIB, mengalami sedikit kenaikan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/31/harga-emas-antam-turun-2829983.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T00:21:20+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945815/hari-pertama-2027-harga-emas-antam-kini-dibanderol-rp2427-juta-gram"
+    },
+    {
+      "id": "9f1ed6744ad9c702",
+      "title": "Daftar harga lengkap emas Galeri24-Antam-UBS di Pegadaian awal 2027",
+      "description": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat (1/1/2027), pukul 06.30 WIB, menunjukkan produk jenama ...",
+      "originalTitle": "Daftar harga lengkap emas Galeri24-Antam-UBS di Pegadaian awal 2027",
+      "originalDescription": "Harga emas di laman Pegadaian dikutip dari Jakarta, Jumat (1/1/2027), pukul 06.30 WIB, menunjukkan produk jenama ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/atm-emas-pertama-di-medan-09112026-yudi-4.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T00:19:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945811/daftar-harga-lengkap-emas-galeri24-antam-ubs-di-pegadaian-awal-2027"
+    },
+    {
+      "id": "c06386e84084588d",
+      "title": "Malam Munajat sambut tahun baharu 2027 di Terengganu",
+      "description": "KUALA NERUS: Lebih 5,000 umat Islam membanjiri Stadium Tertutup Gong Badak, di sini, malam ini, bagi menyertai Program Malam Munajat Terengganu sempena ambang Tahun Baharu 2027.",
+      "originalTitle": "Malam Munajat sambut tahun baharu 2027 di Terengganu",
+      "originalDescription": "KUALA NERUS: Lebih 5,000 umat Islam membanjiri Stadium Tertutup Gong Badak, di sini, malam ini, bagi menyertai Program Malam Munajat Terengganu sempena ambang Tahun Baharu 2027.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "ms",
+      "language": "ms",
+      "image": "https://assets.bharian.com.my/images/articles/BH31MUNA-O_BHfield_image_listing_featured_v2.var_1798733599.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Berita Harian",
+      "sources": [
+        "Berita Harian"
+      ],
+      "country": "Malaysia",
+      "sourceCountry": "Malaysia",
+      "region": "",
+      "publishedAt": "2027-01-01T00:13:19+00:00",
+      "originalUrl": "https://www.bharian.com.my/berita/wilayah/2027/01/1784303/malam-munajat-sambut-tahun-baharu-2027-di-terengganu"
+    },
+    {
+      "id": "2eeab84da17a6882",
+      "title": "Hukum Mengonsumsi Darah Beku atau Saren, Bolehkah?",
+      "description": "Apa hukum mengonsumsi saren atau darah beku dalam Islam? Simak penjelasan Al-Qur’an dan pandangan ulama tentang kehalalan makanan ini.",
+      "originalTitle": "Hukum Mengonsumsi Darah Beku atau Saren, Bolehkah?",
+      "originalDescription": "Apa hukum mengonsumsi saren atau darah beku dalam Islam? Simak penjelasan Al-Qur’an dan pandangan ulama tentang kehalalan makanan ini.",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/whatsapp-image-2026-12-31-at-122717_1798694954.webp",
+      "category": "Dakwah dan Ulama",
+      "tags": [
+        "Dakwah dan Ulama"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T00:02:50+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/hukum-mengonsumsi-darah-beku-atau-saren-bolehkah-4NE9G"
+    },
+    {
+      "id": "1886322657f02f83",
+      "title": "SNBP 2027 ITB, ini 5 komponen penilaian calon mahasiswa",
+      "description": "Institut Teknologi Bandung (ITB) menjadi salah satu perguruan tinggi negeri (PTN) yang membuka penerimaan mahasiswa ...",
+      "originalTitle": "SNBP 2027 ITB, ini 5 komponen penilaian calon mahasiswa",
+      "originalDescription": "Institut Teknologi Bandung (ITB) menjadi salah satu perguruan tinggi negeri (PTN) yang membuka penerimaan mahasiswa ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/10/13/1000038295.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Humaniora"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2027-01-01T00:00:14+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945795/snbp-2027-itb-ini-5-komponen-penilaian-calon-mahasiswa"
+    },
+    {
+      "id": "3f80cae9e4252584",
+      "title": "10 pilihan bank dengan bunga KPR rendah, cek daftarnya",
+      "description": "Kredit Pemilikan Rumah (KPR) masih menjadi salah satu pilihan masyarakat untuk memiliki hunian tanpa harus membayar ...",
+      "originalTitle": "10 pilihan bank dengan bunga KPR rendah, cek daftarnya",
+      "originalDescription": "Kredit Pemilikan Rumah (KPR) masih menjadi salah satu pilihan masyarakat untuk memiliki hunian tanpa harus membayar ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/08/20/pemerintah-tetapkan-bunga-kpr-subsidi-tidak-naik-2846585.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:50:34+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945775/10-pilihan-bank-dengan-bunga-kpr-rendah-cek-daftarnya"
+    },
+    {
+      "id": "5849eac7179b34dd",
+      "title": "Kualitas udara Jakarta tidak sehat pada Jumat pagi",
+      "description": "Kualitas udara Kota Jakarta tercatat tidak sehat bagi kelompok sensitif pada Jumat pagi, dan warga disarankan agar ...",
+      "originalTitle": "Kualitas udara Jakarta tidak sehat pada Jumat pagi",
+      "originalDescription": "Kualitas udara Kota Jakarta tercatat tidak sehat bagi kelompok sensitif pada Jumat pagi, dan warga disarankan agar ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/09/08/polusi-udara-jakarta-tidak-sehat-2859319.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:50:13+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945771/kualitas-udara-jakarta-tidak-sehat-pada-jumat-pagi"
+    },
+    {
+      "id": "ff84cc53d0811074",
+      "title": "Hari pertama 2027, Jakarta berpotensi berawan tebal seharian",
+      "description": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memprakirakan sebagian besar wilayah Jakarta pada Jumat, atau hari ...",
+      "originalTitle": "Hari pertama 2027, Jakarta berpotensi berawan tebal seharian",
+      "originalDescription": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memprakirakan sebagian besar wilayah Jakarta pada Jumat, atau hari ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2027/01/01/125528.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:29:57+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945719/hari-pertama-2027-jakarta-berpotensi-berawan-tebal-seharian"
+    },
+    {
+      "id": "3ea79562b1b93af4",
+      "title": "6 manfaat magnesium bagi tubuh, dari otot hingga kesehatan jantung",
+      "description": "Magnesium merupakan salah satu mineral penting yang dibutuhkan tubuh untuk menjaga berbagai fungsi organ tetap berjalan ...",
+      "originalTitle": "6 manfaat magnesium bagi tubuh, dari otot hingga kesehatan jantung",
+      "originalDescription": "Magnesium merupakan salah satu mineral penting yang dibutuhkan tubuh untuk menjaga berbagai fungsi organ tetap berjalan ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/11/01/shutterstock_375477457.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:29:39+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945715/6-manfaat-magnesium-bagi-tubuh-dari-otot-hingga-kesehatan-jantung"
+    },
+    {
+      "id": "5b94647a5e9b0845",
+      "title": "Iran menjadi tuan rumah pertemuan daerah, dengan Mesir, Arab Saudi di antara peserta yang diharapkan",
+      "description": "Iran untuk menjadi tuan rumah KTT daerah, dengan Mesir, Arab Saudi di antara peserta yang diharapkan Iran akan menjadi tuan rumah sebuah pertemuan di Teheran minggu depan, juru bicara Kementerian Luar Negeri Iran, Emmaeil Baghaei berkata pada hari Jumat. Menteri luar negeri Qatar, Turki, Pakistan, Arab Saudi dan Mesir diperkirakan di Teheran pada hari Minggu, 3 Januari, menurut laporan surat kabar Kuwait, Al- Jarida, mengutip sumber pelayanan asing Iran.",
+      "originalTitle": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
+      "originalDescription": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees Iran will host a regional summit in Tehran next week, Iran’s foreign ministry spokesman Esmaeil Baghaei said on Friday. The foreign ministers of Qatar, Turkey, Pakistan, Saudi Arabia and Egypt were expected in Tehran on Sunday, 3 January, according to a report by Kuwaiti newspaper Al-Jarida, citing an Iranian foreign ministry source.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/A%20man%20looks%20at%20the%20wreckage%20of%20a%20car%20at%20the%20site%20of%20a%20ballistic%20missile%20strike%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20Saudi-backed%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20December%2031%2C%202026.%20REUTERS.JPG",
+      "category": "Arab Saudi",
+      "tags": [
+        "Arab Saudi"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T23:29:15+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees"
+    },
+    {
+      "id": "93a7b25df3ff5514",
+      "title": "10 manfaat oatmeal bagi kesehatan, dari jantung hingga pencernaan",
+      "description": "Oatmeal menjadi salah satu pilihan menu sarapan yang semakin populer karena praktis, mengenyangkan, dan memiliki ...",
+      "originalTitle": "10 manfaat oatmeal bagi kesehatan, dari jantung hingga pencernaan",
+      "originalDescription": "Oatmeal menjadi salah satu pilihan menu sarapan yang semakin populer karena praktis, mengenyangkan, dan memiliki ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2020/05/28/yogurt-1442034_1280.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:22:07+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945703/10-manfaat-oatmeal-bagi-kesehatan-dari-jantung-hingga-pencernaan"
+    },
+    {
+      "id": "19413042fef7fc9b",
+      "title": "6 manfaat beras kencur, jamu tradisional yang kaya khasiatnya",
+      "description": "Beras kencur merupakan salah satu minuman tradisional Indonesia yang masih populer dan digemari berbagai kalangan. Jamu ...",
+      "originalTitle": "6 manfaat beras kencur, jamu tradisional yang kaya khasiatnya",
+      "originalDescription": "Beras kencur merupakan salah satu minuman tradisional Indonesia yang masih populer dan digemari berbagai kalangan. Jamu ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2023/11/07/antarafoto-inovasi-perkuat-ekspor-produk-jamu-6112023-hdk-2.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:20:11+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945699/6-manfaat-beras-kencur-jamu-tradisional-yang-kaya-khasiatnya"
+    },
+    {
+      "id": "c73e8696ba529601",
+      "title": "6 penyebab kekurangan magnesium yang perlu diwaspadai",
+      "description": "Magnesium merupakan salah satu mineral penting yang dibutuhkan tubuh untuk menjaga fungsi otot, saraf, jantung, hingga ...",
+      "originalTitle": "6 penyebab kekurangan magnesium yang perlu diwaspadai",
+      "originalDescription": "Magnesium merupakan salah satu mineral penting yang dibutuhkan tubuh untuk menjaga fungsi otot, saraf, jantung, hingga ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/07/07/IMG-20260707-WA0022.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:16:15+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945691/6-penyebab-kekurangan-magnesium-yang-perlu-diwaspadai"
+    },
+    {
+      "id": "b8f3e61d46a357a5",
+      "title": "Magnesium bisa membantu menurunkan tekanan darah? Ini faktanya",
+      "description": "Magnesium merupakan salah satu mineral penting yang dibutuhkan tubuh untuk menjaga berbagai fungsi organ, termasuk ...",
+      "originalTitle": "Magnesium bisa membantu menurunkan tekanan darah? Ini faktanya",
+      "originalDescription": "Magnesium merupakan salah satu mineral penting yang dibutuhkan tubuh untuk menjaga berbagai fungsi organ, termasuk ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/08/capaian-cek-kesehatan-gratis-di-kupang-2925155.jpeg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:13:25+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945687/magnesium-bisa-membantu-menurunkan-tekanan-darah-ini-faktanya"
+    },
+    {
+      "id": "a080d9220ed6929b",
+      "title": "Magnesium bisa atasi insomnia, mitos atau fakta?",
+      "description": "Magnesium sering disebut sebagai salah satu mineral yang dapat membantu meningkatkan kualitas tidur. Tidak sedikit ...",
+      "originalTitle": "Magnesium bisa atasi insomnia, mitos atau fakta?",
+      "originalDescription": "Magnesium sering disebut sebagai salah satu mineral yang dapat membantu meningkatkan kualitas tidur. Tidak sedikit ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2022/03/18/pexels-shvets-production-8410726.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:08:13+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945679/magnesium-bisa-atasi-insomnia-mitos-atau-fakta"
+    },
+    {
+      "id": "b3fac51905f2ab9a",
+      "title": "5 manfaat magnesium untuk otot, dari kontraksi hingga performa",
+      "description": "Magnesium merupakan salah satu mineral penting yang memiliki peran besar dalam menjaga fungsi otot agar tetap bekerja ...",
+      "originalTitle": "5 manfaat magnesium untuk otot, dari kontraksi hingga performa",
+      "originalDescription": "Magnesium merupakan salah satu mineral penting yang memiliki peran besar dalam menjaga fungsi otot agar tetap bekerja ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2012/01/20120116magnesium.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T23:06:09+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945671/5-manfaat-magnesium-untuk-otot-dari-kontraksi-hingga-performa"
+    },
+    {
+      "id": "510b17672d0a3b4d",
+      "title": "Mengenal Havana, ibu kota Kuba dengan pesona kota klasik",
+      "description": "Havana merupakan salah satu kota yang memiliki daya tarik paling khas di kawasan Karibia. Ibu kota Kuba ini dikenal ...",
+      "originalTitle": "Mengenal Havana, ibu kota Kuba dengan pesona kota klasik",
+      "originalDescription": "Havana merupakan salah satu kota yang memiliki daya tarik paling khas di kawasan Karibia. Ibu kota Kuba ini dikenal ...",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://img.antaranews.com/cache/800x533/2026/12/30/AA-20261229-43485947-43485937-DAILY_LIFE_IN_HAVANA_FOLLOWING_US_STRIKES_ON_CUBA.jpg",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "ANTARA Terkini",
+      "sources": [
+        "ANTARA Terkini",
+        "ANTARA Dunia"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T22:45:24+00:00",
+      "originalUrl": "https://www.antaranews.com/berita/5945647/mengenal-havana-ibu-kota-kuba-dengan-pesona-kota-klasik"
+    },
+    {
+      "id": "fecb73e62ecffca7",
+      "title": "Perdana menteri Irak melakukan Umrah",
+      "description": "MakKAH - Perdana Menteri Irak Ali Faleh Al- Zaidi tampil Umrah pada hari Kamis. Setelah tiba di Masjid Grand di Mekah, ia diterima oleh pejabat senior. Sebelumnya, Deputi Emir Pangeran Saud bin Mishaal dan beberapa pejabat menerima perdana menteri di Bandara Internasional Raja Abdulaziz di Jeddah.",
+      "originalTitle": "Iraqi prime minister performs Umrah",
+      "originalDescription": "MAKKAH — Iraqi Prime Minister Ali Faleh Al-Zaidi performed Umrah on Thursday. Upon arrival at the Grand Mosque in Makkah, he was received by senior officials. Earlier, Deputy Emir of Makkah Prince Saud bin Mishaal and several officials received the prime minister at King Abdulaziz International Airport in Jeddah.",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2027/01/01/2818456.webp",
+      "category": "Masjid dan Peradaban",
+      "tags": [
+        "Masjid dan Peradaban",
+        "Arab Saudi",
+        "Haji dan Umrah"
+      ],
+      "source": "Saudi Gazette",
+      "sources": [
+        "Saudi Gazette"
+      ],
+      "country": "Saudi Arabia",
+      "sourceCountry": "Saudi Arabia",
+      "region": "",
+      "publishedAt": "2026-12-31T22:10:33+00:00",
+      "originalUrl": "https://saudigazette.com.sa/article/667369/saudi-arabia/iraqi-prime-minister-performs-umrah"
+    },
+    {
+      "id": "5b644c0f80e198da",
+      "title": "Shalat Pakai Kantong Sampah Saat Ajang Lari, Sahkah?",
+      "description": "Bagaimana hukum shalat memakai kantong sampah saat ajang lari? Apakah sah menurut fikih Islam jika kantong tersebut digunakan untuk menutup aurat?",
+      "originalTitle": "Shalat Pakai Kantong Sampah Saat Ajang Lari, Sahkah?",
+      "originalDescription": "Bagaimana hukum shalat memakai kantong sampah saat ajang lari? Apakah sah menurut fikih Islam jika kantong tersebut digunakan untuk menutup aurat?",
+      "translated": false,
+      "translationStatus": "not_required",
+      "originalLanguage": "id",
+      "language": "id",
+      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/whatsapp-image-2026-12-31-at-112426_1798691176.webp",
+      "category": "Al-Qur'an dan Hadis",
+      "tags": [
+        "Al-Qur'an dan Hadis"
+      ],
+      "source": "NU Online",
+      "sources": [
+        "NU Online"
+      ],
+      "country": "Indonesia",
+      "sourceCountry": "Indonesia",
+      "region": "",
+      "publishedAt": "2026-12-31T21:10:39+00:00",
+      "originalUrl": "https://islam.nu.or.id/syariah/shalat-pakai-kantong-sampah-saat-ajang-lari-sahkah-qAxLu"
+    },
+    {
+      "id": "95d419bc432339ef",
+      "title": "Iran memperingatkan 'respon langsung dan tidak terbatas' untuk agresi apapun",
+      "description": "Iran memperingatkan 'respon langsung dan tidak terbatas' kepada juru bicara militer Iran yang agresi Mohammad Akaminia mengatakan perang terbatas adalah \"salah satu kesalahan perhitungan musuh\", menambahkan bahwa Teheran tidak akan mentolerir itu. \"Setiap agresi akan dipenuhi dengan respon langsung dan tak terbatas. Kami akan menentukan durasi dan lingkup geografis perang,\" dia menulis tentang X \". Jangan khawatir. - Mohammad Akaminia (@ M _ Akaminia) 31 Desember 2026",
+      "originalTitle": "Iran warns of ‘immediate and unlimited response’ to any aggression",
+      "originalDescription": "Iran warns of ‘immediate and unlimited response’ to any aggression Iranian army spokesperson Mohammad Akraminia said a limited war was “one of the enemy’s miscalculations”, adding that Tehran would not tolerate it. “Any aggression will be met with an immediate and unlimited response. We will determine the duration and geographical scope of the war,” he wrote on X. «جنگ محدود» از جمله محاسبات اشتباه دشمن است که آن را برنمی تابیم. هر تجاوزی، فوری و نامحدود پاسخ داده می شود. دامنه زمانی و جغرافیایی جنگ را ما تعیین خواهیم کرد. — Mohammad Akraminia (@M_Akraminia) December 31, 2026",
+      "translated": true,
+      "translationStatus": "success",
+      "originalLanguage": "en",
+      "language": "id",
+      "image": "https://www.middleeasteye.net/sites/default/files/2027-01/A%20man%20looks%20at%20the%20wreckage%20of%20a%20car%20at%20the%20site%20of%20a%20ballistic%20missile%20strike%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20Saudi-backed%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20December%2031%2C%202026.%20REUTERS.JPG",
+      "category": "Internasional Islam",
+      "tags": [
+        "Internasional Islam"
+      ],
+      "source": "Middle East Eye",
+      "sources": [
+        "Middle East Eye"
+      ],
+      "country": "International",
+      "sourceCountry": "International",
+      "region": "",
+      "publishedAt": "2026-12-31T20:38:01+00:00",
+      "originalUrl": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-immediate-and-unlimited-response-any-aggression"
+    },
     {
       "id": "a98c1c3358b5bbd0",
       "title": "PGA tahan 5 warga Myanmar, termasuk 3 kanak-kanak disyaki masuk Malaysia secara haram",
@@ -12440,589 +12994,6 @@
       "region": "",
       "publishedAt": "2026-12-25T11:38:05+00:00",
       "originalUrl": "https://www.islamiqate.com/2535/what-was-the-purpose-of-elections-in-the-late-ottoman-period?show=10970"
-    },
-    {
-      "id": "8f2258e68bf74dac",
-      "title": "Apakah hadiths dari 5 pilar dan jibreel meccan atau medinan?",
-      "description": "Dalam Nutshell: kedua laporan milik, pada bukti, untuk periode Madinan. - (Yang demikian itu) yang telah disebutkan (adalah nama orang yang berpuasa) menurut suatu pendapat dikatakan, bahwa yang dimaksud dengan enam orang anak yang gemuk-gemuk atau yang gemuk-gemuk. Menurut pendapat yang lain disebutkan, bahwa orang yang berihram itu ialah Nabi Ayub. - Habler dari Jibril biasanya terlambat dalam hidup Nabi. - Baik laporan menyatakan tanggal sendiri, jadi ini bersandar pada kesimpulan. Dua laporan Yang pertama diceritakan oleh Abdullah bin Umar: Islam dibangun di atas lima, kesaksian iman, doa, menunaikan zakat, ziarah dan puasa Ramadan (Sahihari 8). Yang kedua adalah akun yang lebih panjang di mana seorang pria dengan pakaian sangat putih, dengan rambut yang sangat hitam, datang dan duduk berlutut dengan Nabi (saw). Sesungguhnya ia adalah orang yang tulus jiwa, hati dan jasmaninya kepada Allah. Kemudian ia wafat, pada saat itu usianya telah mencapai seratus dua puluh tahun. Versi penuh dikisahkan oleh Umar bin al-Khatab (ra) (Sahi Muslim 8). Abu Hurayra (ra) menceritakan hal lain (Sahi-Bukhari 50). Perbedaan Mekah dan Medinan biasanya diterapkan untuk Al-Qur 'an, tetapi pertanyaan yang sama dapat ditanyakan secara masuk akal dari sebuah hately: apakah ini terjadi sebelum atau setelah migrasi? Tanggal lima pilar Isi poin jelas untuk Madina. Ramadhan telah ditetapkan pada tahun kedua setelah migrasi. Ketetapan haji datang kemudian, para sarjana berbeda antara keenam dan tahun kesembilan. Sebuah pernyataan yang terdaftar baik sebagai dasar Islam paling alami ditempatkan setelah mereka telah dikenakan. Narator menunjuk dengan cara yang sama. Ibn Umar lahir hanya beberapa tahun sebelum migrasi dan datang ke Madina sebagai seorang anak. Sebuah laporan ia mendengar langsung dari Nabi (saw) biasanya akan datang dari tahun Madinan, ketika ia cukup tua untuk menghadiri dan ingat. Doa, sebaliknya, diresepkan di Mekah, dan amal dipuji di sana. Laporan mengumpulkan tugas dari ta",
-      "originalTitle": "Answered: Were the hadiths of 5 pillars and jibreel meccan or medinan?",
-      "originalDescription": "In a Nutshell : Both reports belong, on the evidence, to the Madinan period. - The hadith of the five pillars names fasting and pilgrimage, which were made obligatory after the migration. - The hadith of Jibril is usually placed late in the Prophet's life. - Neither report states its own date, so this rests on inference. The two reports The first is narrated by Abdullah ibn Umar (ra): Islam is built upon five, the testimony of faith, prayer, zakat, pilgrimage and the fast of Ramadan (Sahih al-Bukhari 8). The second is the longer account in which a man in very white clothes, with very black hair, came and sat knee to knee with the Prophet (saw). He asked about Islam, faith and excellence and about the Hour, and after he had gone the Prophet explained that this was Jibril, who had come to teach people their religion. The fullest version is narrated by Umar ibn al-Khattab (ra) (Sahih Muslim 8). Abu Hurayra (ra) narrates another (Sahih al-Bukhari 50). The Meccan and Medinan distinction is normally applied to the Qur'an, but the same question can sensibly be asked of a hadith: did this happen before or after the migration? Dating the five pillars The content points clearly to Madina. The fast of Ramadan was prescribed in the second year after the migration. The obligation of pilgrimage came later still; scholars differ between the sixth and the ninth year. A statement that lists both as foundations of Islam is most naturally placed after they had been imposed. The narrator points the same way. Ibn Umar was born only a few years before the migration and came to Madina as a child. A report he heard directly from the Prophet (saw) would ordinarily come from the Madinan years, when he was old enough to attend and remember. Prayer, by contrast, was prescribed in Makkah, and charity was commended there. The report gathers duties of different dates into one summary. Dating the hadith of Jibril Abu Hurayra accepted Islam and joined the Prophet (saw) in the seventh year after the",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban",
-        "Palestina",
-        "Dakwah dan Ulama",
-        "Al-Qur'an dan Hadis",
-        "Ekonomi Syariah",
-        "Arab Saudi",
-        "Haji dan Umrah"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:05+00:00",
-      "originalUrl": "https://www.islamiqate.com/4322/were-the-hadiths-of-5-pillars-and-jibreel-meccan-or-medinan?show=10969"
-    },
-    {
-      "id": "9639d8388d7ec9b6",
-      "title": "Jawab: Apakah praktis untuk menilai sesuatu sebagai haram atau halal sebelum melakukan setiap tindakan yang kita lakukan?",
-      "description": "Dalam Nutshell: Tidak ada aturan yang terpisah perlu bekerja sebelum setiap tindakan, karena aturan awal untuk hal-hal biasa adalah bahwa mereka diperbolehkan. - Seorang Muslim belajar apa yang diperlukan dan apa yang dilarang di daerah hidupnya benar-benar menyentuh. - Dimana sesuatu yang baru atau meragukan, ia berhenti dan bertanya. - Terus-menerus cemas pemeriksaan bukan kesalehan dan bisa menjadi berbahaya. Mengapa pertanyaan muncul Seseorang yang mulai mengambil agama serius Mungkin merasa bahwa setiap tindakan sekarang membutuhkan label. Boleh aku makan ini? Apakah pekerjaan ini diperbolehkan? Apakah diperbolehkan untuk duduk seperti itu, untuk membeli merek ini, untuk menonton program itu? Di balik pertanyaan adalah keinginan yang baik, tidak meremehkan Allah. Jawabannya adalah bahwa hukum dibangun sehingga seseorang dapat hidup tanpa berhenti di setiap langkah. Ada dua gambar bagaimana aturan bekerja. Dalam satu, tidak ada yang dapat dilakukan sampai izin ditemukan. Di sisi lain, hal-hal yang terbuka kecuali sesuatu menutup mereka. Untuk masalah sehari-hari kehidupan, makanan, pakaian, kerja, perjalanan, teknologi dan adat, Islam teori hukum secara luas mengambil kedua. (Tidaklah kamu mengerti? \") bahwa mereka akan dapat mematahkan alasanmu jika kamu menyebut-nyebut soal itu? Dan apa yang diciptakan manusia adalah halal bagi mereka, kecuali jika ada tanda-tanda (kekuasaan) Allah yang lain. (Dan jika mereka berkata kamu mendengarkan perkataan mereka) karena kefasihan tutur katanya. Rantainya telah didiskusikan, dan prinsipnya diterima secara luas. Al-Qur 'ân juga memperingatkan agar kalian tidak terjerumus dalam kesesatan, yaitu dengan menyatakan bahwa mereka dilarang untuk melakukan hal-hal yang dilarang oleh Allah Dan janganlah kamu mengatakan terhadap apa yang disebut-sebut oleh lidahmu secara dusta\" ini halal dan ini haram \", untuk mengada-adakan kebohongan terhadap Allah. Sesungguhnya orang-orang yang mengada-adakan kebohongan terhadap Allah tiadalah be",
-      "originalTitle": "Answered: Is it practical to judge something as haram or halal before undertaking every action we do?",
-      "originalDescription": "In a Nutshell : No separate ruling needs to be worked out before every act, because the starting rule for ordinary things is that they are permitted. - A Muslim learns what is required and what is forbidden in the areas his life actually touches. - Where something is new or doubtful, he stops and asks. - Constant anxious checking is not piety and can become harmful. Why the question arises Someone who begins to take religion seriously may feel that every act now needs a label. May I eat this? Is this job lawful? Is it allowed to sit like that, to buy this brand, to watch that programme? Behind the questions is a good wish, not to displease God. The answer is that the law is built so that a person can live without stopping at each step. There are two pictures of how rules work. In one, nothing may be done until permission is found. In the other, things are open unless something closes them. For matters of daily life, food, clothing, work, travel, technology and custom, Islamic legal theory broadly takes the second. The presumption of permissibility The Qur'an says of God: 'He it is Who created for you all that is in the earth' (Qur'an 2:29) What was created for people's use is lawful unless there is evidence to the contrary. A report in al-Tirmidhi says that the lawful is what God made lawful in His book, the unlawful what He made unlawful and that what He was silent about is among the things pardoned (Jami' al-Tirmidhi 1726). Its chain has been discussed, and the principle it states is widely accepted. The Qur'an also warns against the opposite error, of declaring things forbidden without authority: And speak not, concerning that which your own tongues qualify (as clean or unclean), the falsehood: 'This is lawful, and this is forbidden,' so that ye invent a lie against Allah. Lo! those who invent a lie against Allah will not succeed (Qur'an 16:116) Calling something haram is a claim about God's judgement and needs proof. Worship works differently. There the rule is ",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:04+00:00",
-      "originalUrl": "https://www.islamiqate.com/2599/practical-judge-something-haram-before-undertaking-action?show=10968"
-    },
-    {
-      "id": "dbf561e2feb08023",
-      "title": "(Jawab mereka, \"Apakah Allah telah menurunkan) dapat dibaca Tahqiq dan dapat pula dibaca Tas-hil (kepada Rasul) yakni Nabi Muhammad saw. (sebagai wahyu) kepada Muhammad dengan membawa Taurat dan Injil (dan untuk berbicara dengan Rasul) yakni Muhammad saw.",
-      "description": "Tidak, Mekah tahun menempatkan iman dan kesatuan Allah pertama, tetapi mereka juga membawa doa, moral, peduli terhadap orang miskin dan beberapa aturan tentang makanan. - Undang-undang yang paling rinci datang di Madina. - Mengajar tentang iman dan ejekan terus di Madina sampai akhir. The penekanan dari tahun Mekah Pertanyaannya memiliki pengamatan suara di balik itu. Dan menurut suatu qiraat lafal Kufira dibaca Kafar, artinya, telah tetap berlaku sampai hari kiamat. Ini berdebat dengan ibadah berhala, menjawab mereka yang mengejek gagasan kebangkitan dan menceritakan kisah-kisah nabi-nabi sebelumnya yang bertemu penolakan yang sama. A 'isha (ra) menjelaskan kebijaksanaan ini. Orang-orang Arab pada jaman jahiliyah menghalalkan bulan-bulan ini untuk membenarkan dilakukannya perperangan. Dia mengatakan bahwa jika wahyu pertama telah dilarang anggur dan cabul, orang akan menjawab bahwa mereka tidak akan pernah menyerah (Sahih Bukhari 4993). Conviction harus datang sebelum disiplin. Jadi benar untuk mengatakan bahwa iman itu pondasi diletakkan di Mekah. Adalah salah untuk mengatakan bahwa tidak ada lagi diletakkan di sana. Mekah Lima hari doa dilakukan pada malam kenaikan, sebelum migrasi (Sahih Bukhari 349). Sebelum terjadi peristiwa perang Ahzâb, orang-orang yang melarikan diri dari medan peperangan itu jauh-jauh telah dilarang untuk tidak ikut berperang. Mekah Al-Qur' an juga berbicara tentang memberi. (Dan orang-orang yang dalam hartanya tersedia bagian tertentu) yakni zakat. Lafal ayat ini berkedudukan menjadi hal atau kata keterangan keadaan bagi fi 'il yang diperkirakan keberadaannya (dan orang-orang yang miskin) yakni orang-orang yang miskin (serta menyuruh orang yang meminta-minta) meminta-minta (dengan segera) meminta kepada Allah supaya diberi rezeki itu kepada mereka. Sistem zakat yang rinci, dengan ambang dan kolektor, milik Madina; tugas untuk berbagi ada dari awal. Membebaskan budak dan memberi makan yang lapar dalam waktu inginkan juga didesak dalam bab ",
-      "originalTitle": "Answered: Did Allah reveal only Imaan and Tawheed in Mecca to the Messenger?",
-      "originalDescription": "In a Nutshell : No. The Meccan years put faith and the oneness of God first, but they also brought prayer, morals, care for the poor and some rules about food. - Most detailed legislation came in Madina. - Teaching about faith and tawhid continued in Madina to the end. The emphasis of the Meccan years The question has a sound observation behind it. For about thirteen years in Makkah the Qur'an returns again and again to the oneness of God, the truth of the messenger and the reality of the Last Day. It argues with idol worship, answers those who mocked the idea of resurrection and tells the stories of earlier prophets who met the same rejection. A'isha (ra) explained the wisdom of this. The first passages to come down spoke of Paradise and Hell, and only when people had turned to Islam did the rulings on lawful and unlawful follow. She said that if the first revelation had forbidden wine and fornication, people would have replied that they would never give them up (Sahih al-Bukhari 4993). Conviction had to come before discipline. So it is right to say that faith was the foundation laid in Makkah. It is wrong to say that nothing else was laid there. Worship in Makkah The five daily prayers were made obligatory on the night of the ascension, before the migration (Sahih al-Bukhari 349). Even earlier, the opening of al-Muzzammil (73) called the Prophet (saw) to stand in prayer through part of the night, and early believers did so with him. The Meccan Qur'an also speaks of giving. It praises those in whose wealth there is a recognised right for the beggar and the destitute (70:24-25), and commands that the due on crops be paid on the day of harvest (6:141). The detailed zakat system, with its thresholds and collectors, belongs to Madina; the duty to share was there from early on. Freeing slaves and feeding the hungry in a time of want are also urged in the early chapters. Morals in Makkah Character was part of the message from the start. The early chapters condemn cheatin",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Arab Saudi",
-      "tags": [
-        "Arab Saudi",
-        "Al-Qur'an dan Hadis",
-        "Akhir zaman",
-        "Masjid dan Peradaban",
-        "Dakwah dan Ulama",
-        "Ekonomi Syariah"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:02+00:00",
-      "originalUrl": "https://www.islamiqate.com/3823/did-allah-reveal-only-imaan-and-tawheed-mecca-the-messenger?show=10965"
-    },
-    {
-      "id": "a1ece962117574ab",
-      "title": "Bagaimana Ottoman Khilafah dihancurkan?",
-      "description": "Dalam sebuah Nutshell: caliphate Ottoman dihapuskan oleh Majelis Nasional Turki pada 3 Maret 1924. Itu adalah akhir dari proses yang panjang, tidak satu pukulan pun. - Kekalahan militer, hutang dan nasionalisme melemahkan kerajaan lebih dari satu abad. - Kekalahan dalam Perang Dunia Pertama menyebabkan pendudukan dan partisi. - Pemimpin Turki baru dihapuskan pertama sultanat dan kemudian caliphate tersebut. Dua hal yang berakhir Ini membantu memisahkan kerajaan dari caliphate. Kekaisaran adalah negara yang dikuasai oleh rumah Osman dari sekitar 1300. Caliphate adalah klaim atas kepemimpinan komunitas Muslim, yang dipakai sultan Ottoman dengan peningkatan penekanan pada abad ke-18 dan 19. Negara hilang di medan perang dan di meja konferensi; kantor itu dihapuskan oleh suara legislator Turki. Membingungkan kedua hal ini, yang membuat sebuah pasukan asing menghapus caliphate, yang bukan apa yang terjadi, meskipun kemenangan luar negeri telah membuatnya mungkin terjadi. Perbedaan juga penting untuk menilai apa yang hilang. Ini membentuk seluruh cerita di bawah ini. The caliphal klaim awal sultan Ottoman diperintah sebagai prajurit dan lawgivers dan tidak beristirahat otoritas mereka terutama pada judul khalifah. Setelah penaklukan Mesir pada tahun 1517 mereka menjadi penjaga kota-kota suci, yang membawa prestise besar. Cerita bahwa Abbasid terakhir khalifah di Kairo secara resmi menyerahkan kantor muncul jauh kemudian dan diragukan oleh sejarawan. Gelar mengambil berat badan baru ketika kekaisaran kehilangan subyek Muslim. Dalam perjanjian Küçük Kaynarca pada tahun 1774 Sultan diakui sebagai memiliki berdiri agama di antara Tartar yang telah pingsan dari kekuasaannya. Abdulhamid II, yang memerintah dari tahun 1876 sampai 1909, membuat caliphate pusat kebijakannya, menyajikan dirinya sebagai pelindung umat Islam di mana-mana, membangun kereta api Hijaz terhadap kota-kota suci dan menerima banding dari sejauh India dan Asia Tenggara. Kekuatan kolonial dengan banyak mata p",
-      "originalTitle": "Answered: How was the Ottoman Khilafah destroyed?",
-      "originalDescription": "In a Nutshell : The Ottoman caliphate was abolished by the Grand National Assembly of Turkey on 3 March 1924. It was the end of a long process, not a single blow. - Military defeat, debt and nationalism weakened the empire over more than a century. - Defeat in the First World War led to occupation and partition. - The new Turkish leadership abolished first the sultanate and then the caliphate. Two things that ended It helps to separate the empire from the caliphate. The empire was a state ruled by the house of Osman from around 1300. The caliphate was a claim to leadership of the Muslim community, which Ottoman sultans used with increasing emphasis in the eighteenth and nineteenth centuries. The state was lost on the battlefield and at the conference table; the office was abolished by a vote of Turkish legislators. Confusing the two leads to the common claim that a foreign army abolished the caliphate, which is not what happened, although foreign victory did much to make it possible. The distinction also matters for judging what was lost. It shapes the whole story below. The caliphal claim Early Ottoman sultans ruled as warriors and lawgivers and did not rest their authority chiefly on the title of caliph. After the conquest of Egypt in 1517 they became guardians of the holy cities, which carried great prestige. Stories that the last Abbasid caliph in Cairo formally handed over the office appear much later and are doubted by historians. The title took on new weight when the empire was losing Muslim subjects. In the treaty of Küçük Kaynarca in 1774 the sultan was recognised as having a religious standing among the Tatars who had passed out of his rule. Abdulhamid II, who reigned from 1876 to 1909, made the caliphate central to his policy, presenting himself as the protector of Muslims everywhere, building the Hijaz railway towards the holy cities and receiving appeals from as far as India and South East Asia. Colonial powers with many Muslim subjects watched this clo",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Nasional Islam",
-      "tags": [
-        "Nasional Islam",
-        "Dunia Muslim",
-        "Sosial dan Kemanusiaan",
-        "Al-Qur'an dan Hadis",
-        "Palestina",
-        "Dakwah dan Ulama",
-        "Arab Saudi",
-        "Masjid dan Peradaban"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:02+00:00",
-      "originalUrl": "https://www.islamiqate.com/564/how-was-the-ottoman-khilafah-destroyed?show=10967"
-    },
-    {
-      "id": "88b68a49d3590c4f",
-      "title": "\"Apa beberapa contoh hukum shari 'a yang baik?\"",
-      "description": "Dalam Nutshell: sebagian besar shari 'a adalah tentang ibadah, kehidupan keluarga, kejujuran dalam bisnis dan bagaimana memperlakukan orang lain. Hukuman pidana adalah bagian kecil dari itu. - Contoh termasuk doa harian, zakat, warisan yang adil, kontrak tertulis, bobot jujur dan perawatan hewan. - Para cendekiawan menggambarkan tujuannya sebagai melindungi agama, kehidupan, kecerdasan, keluarga dan properti. Apa artinya shari' a Kata itu berarti jalan menuju air. Dalam penggunaan agama itu adalah cara Allah telah ditetapkan: iman, menyembah, moral dan hukum. Kemudian Kami jadikan kamu berada di atas suatu syariat (peraturan) dari urusan (agama itu), maka ikutilah syariat itu dan janganlah kamu ikuti hawa nafsu orang-orang yang tidak mengetahui. Fiqh adalah upaya manusia untuk memahami dan menerapkannya. Itu sebabnya para ahli hukum bisa berbeda-beda dengan rincian sementara menyetujui yayasan. Contoh Al-Qur 'an dan Nabi adalah sumber-sumber; konsensus, analogi dan metode lain dari alasan adalah alat untuk menerapkannya untuk kasus teks tidak menyebutkan secara langsung. Ketika kata muncul di berita biasanya mengacu pada hukuman. Seorang Muslim bertemu sari' a jauh lebih sering ketika ia mencuci untuk berdoa, membayar utang atau mengunjungi saudara sakit. Sembah Contoh yang paling jelas adalah pilar. (Dirikanlah salat lima kali sehari) dari waktu yang telah ditentukan itu (untuk mengingat Allah) mengingat salat lima kali lipat. Bergegas dalam Ramadhan kereta menahan diri. Haji mengumpulkan orang sebagai setara. Selain itu, zakat juga digunakan untuk membebaskan budak dan tawanan, melunasi utang orang-orang yang berutang dan tidak mampu membayar--kalau utang itu bukan karena perbuatan dosa, aniaya atau kebodohan. Zakat juga digunakan untuk memasok perbekalan para mujahidin yang berjihad di jalan Allah serta berbagai jalan kebaikan dan ketaatan yang berhubungan dengan jihad. Ini adalah contoh awal dari tugas keagamaan yang bekerja sebagai kesejahteraan sosial. Di samp",
-      "originalTitle": "Answered: What are some good examples of shari'a law?",
-      "originalDescription": "In a Nutshell : Most of the shari'a is about worship, family life, honesty in business and how to treat others. Criminal penalties are a small part of it. - Examples include daily prayer, zakat, fair inheritance, written contracts, honest weights and care for animals. - Scholars describe its aims as protecting religion, life, intellect, family and property. What shari'a means The word means a path to water. In religious usage it is the way God has set out: beliefs, worship, morals and law. And now have We set thee (O Muhammad) on a clear road of (Our) commandment; so follow it, and follow not the whims of those who know not (Qur'an 45:18) Fiqh is the human effort to understand and apply it. That is why jurists can differ on details while agreeing on foundations. The Qur'an and the Prophet's example are the sources; consensus, analogy and other methods of reasoning are the tools for applying them to cases the texts do not mention directly. When the word appears in the news it usually refers to punishments. A Muslim meets the shari'a far more often when he washes for prayer, pays a debt or visits a sick relative. Worship The clearest examples are the pillars. Prayer five times a day orders time around the remembrance of God. Fasting in Ramadan trains self-restraint. Pilgrimage gathers people as equals. Zakat takes a fixed share of surplus wealth, and the Qur'an names who receives it, beginning with the poor and the needy (9:60). It is an early example of a religious duty that works as social welfare. Alongside it stand voluntary charity, the small payment due at the end of Ramadan so that the poor can share in the celebration, and expiations which require feeding people who are hungry when certain duties are missed or oaths broken. Worship in Islam is rarely only a private matter. Personal conduct and manners A great deal of the law concerns things no court would ever hear. Washing before prayer and keeping clean is part of it. So is greeting others and returning a gr",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Ekonomi Syariah",
-        "Internasional Islam",
-        "Haji dan Umrah",
-        "Masjid dan Peradaban",
-        "Sosial dan Kemanusiaan"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:02+00:00",
-      "originalUrl": "https://www.islamiqate.com/660/what-are-some-good-examples-of-sharia-law?show=10966"
-    },
-    {
-      "id": "48d5a716304d4e3b",
-      "title": "Menjawab: Apa urutan tradisional dari ayat-ayat Islam awal (bab)?",
-      "description": "Dalam Nutshell: wahyu pertama adalah membuka lima ayat dari al- 'Alaq (96). Setelah itu perintah hanya diketahui sebagian. Daftar tradisional tempat al- Qalam, al- Muzzammil dan al- Muddathtir (68, 73, 74) berikutnya. - Banyak bagian datang dalam angsuran, sehingga bab tempat dalam daftar biasanya mengacu pada pembukaan. - Urutan dalam Alquran dicetak berbeda dari urutan wahyu. Daftar tradisional Daftar yang paling sering direproduksi hari ini adalah satu dicetak dalam luas digunakan Mesir edisi tahun 1924, yang berikut laporan dikaitkan dengan Ibnu Abbas (ra) dan sarjana awal. Dimulai sebagai berikut. Alaq (96) al- Qalam (68) al- Muzzammil (73) al- Muddathhir (74) Fatiha (1) al- Masad (111) al- Takwir (81) ala' la (87) al- Layl (92) al- Fajr (89) al- Duha (93) al- Sharh (94) Ini terus dengan al- 'Asr, al-' Adiyat, al- Kawthar, al- Takathur, al- Ma 'un, al- Kafirun dan lainnya. Perlakukan sebagai tradisi ilmiah yang dihormati dan bukan sebagai catatan tertentu. Di antara mereka ada yang beriman dan ada pula yang kafir. Beberapa tempat al- Fatiha sebelumnya, lain menempatkan al- Duha dekat awal, dan posisi bab banyak di tengah periode Mekah bervariasi dari satu daftar ke daftar berikutnya. Lima ayat pertama Pada awalnya ada bukti kuat. Sebuah' isha (ra) bercerita bahwa malaikat datang kepada Nabi (saw) dalam gua Hira dan bahwa kata-kata pertama adalah untuk membaca (Sahi-Bukhari 3). Bacalah dengan (menyebut) nama Tuhanmu Yang menciptakan manusia dari segumpal darah. Dan Tuhanmu mempunyai karunia yang besar; Dia mengajarkan kepada manusia apa yang tidak diketahuinya. Sisa bab, yang mengacu pada seorang pria yang mencoba untuk menghentikan penyembah dari berdoa, datang kemudian, setelah Nabi mulai berdoa terbuka. Ini sudah menunjukkan bahwa 'bab pertama' dan 'wahyu pertama' tidak sama. Pertanyaan tentang al- Muddathhir Jabir ibn Abdullah (Ra) dilaporkan telah mengatakan bahwa wahyu pertama adalah al- Muddaththir (Sahi al- Bukhari 4922). Hai orang yang berselimut (Muham",
-      "originalTitle": "Answered: What is the traditional order of the earliest Quranic surahs (chapters)?",
-      "originalDescription": "In a Nutshell : The first revelation was the opening five verses of al-'Alaq (96). After that the order is known only in part. - Traditional lists place al-Qalam , al-Muzzammil and al-Muddaththir (68, 73, 74) next. - Many passages came in instalments, so a chapter's place in a list usually refers to its opening. - The order in the printed Qur'an is different from the order of revelation. The traditional list The list most often reproduced today is the one printed in the widely used Egyptian edition of 1924, which follows reports attributed to Ibn Abbas (ra) and early scholars. It begins as follows. al-'Alaq (96) al-Qalam (68) al-Muzzammil (73) al-Muddaththir (74) al-Fatiha (1) al-Masad (111) al-Takwir (81) al-A'la (87) al-Layl (92) al-Fajr (89) al-Duha (93) al-Sharh (94) It continues with al-'Asr , al-'Adiyat , al-Kawthar , al-Takathur , al-Ma'un , al-Kafirun and others. Treat it as a respected scholarly tradition and not as a certain record. The reports differ among themselves, and several of the chains are weak. Some place al-Fatiha earlier, others put al-Duha near the very start, and the position of many chapters in the middle of the Meccan period varies from one list to the next. The first five verses On the beginning there is strong evidence. A'isha (ra) narrated that the angel came to the Prophet (saw) in the cave of Hira and that the first words were the command to read (Sahih al-Bukhari 3). Read: In the name of thy Lord Who createth Createth man from a clot Read: And thy Lord is the Most Bounteous Who teacheth by the pen Teacheth man that which he knew not (Qur'an 96:1-5) The rest of the chapter, which refers to a man who tries to stop a worshipper from praying, came later, once the Prophet had begun to pray openly. This already shows that 'first chapter' and 'first revelation' are not quite the same thing. The question of al-Muddaththir Jabir ibn Abdullah (ra) is reported to have said that the first revelation was al-Muddaththir (Sahih al-Bukhari 4922). O t",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Dakwah dan Ulama",
-        "Arab Saudi"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:02+00:00",
-      "originalUrl": "https://www.islamiqate.com/3222/what-the-traditional-order-earliest-quranic-surahs-chapters?show=10964"
-    },
-    {
-      "id": "fb887fb78bf66cd9",
-      "title": "Jawab: apa peraturan menumbuhkan jenggot dalam Islam?",
-      "description": "Dalam bentuk: tumbuh jenggot setidaknya baik yang didirikan oleh Nabi (saw). Banyak ahli hukum memegang itu wajib bagi laki-laki. - Pandangan mayoritas di sekolah klasik adalah bahwa mencukur itu tidak diperbolehkan. - Sebuah pandangan diakui, ditemukan di antara kemudian Shafi 'is dan beberapa sarjana modern, adalah bahwa mencukur tidak disukai tetapi tidak berdosa. - Kebajikan seseorang tidak diukur dengan panjang janggutnya. Laporan Bukti berasal dari Sunna. Ibn Umar (Ra) menceritakan bahwa Nabi (saw) mengatakan berbeda dari orang-orang musyrik, untuk membiarkan jenggot tumbuh dan untuk memangkas kumis (Sahih al- Bukhari 5892), dan dengan kata-kata pendek, untuk memotong kumis pendek dan meninggalkan jenggot (Sahih al-Bukhari 5893). A' isha (ra) bercerita bahwa sepuluh hal milik disposisi alami, fitra, dan terdaftar di antara mereka pemangkasan kumis dan membiarkan jenggot tumbuh (Sahi Muslim 261). Al-Qur 'an tidak memberikan perintah langsung tentang jenggot. (Dan) ingatlah (Harun) maksudnya Harun (ketika berkata kepada saudaranya yang tertua di antara mereka: \"Janganlah kamu pegang janggutmu!\" Teman-teman menggambarkan jenggot Nabi sendiri sebagai penuh. Bagaimana para ahli hukum membaca mereka perselisihan beralih pada apa jenis perintah ini. Perintah dalam Al-Qur' an atau Sunna biasanya diperlakukan sebagai kewajiban kecuali sesuatu menunjukkan bahwa itu adalah rekomendasi atau masalah sopan santun. Kebanyakan Hanafi, Maliki dan Hanbali berwenang menerima laporan sebagai instruksi mengikat dan menganggap mencukur seluruh jenggot sebagai dilarang. Dan di antara mereka (orang-orang kafir) ada orang-orang yang menyimpang dari kebenaran dan bukti-bukti yang nyata bahwa mereka adalah wanita-wanita. Dalam sekolah Shafi 'i ada dua pemandangan. Beberapa terus mencukur untuk dilarang. Otoritas kemudian yang pendapat yang luas mengandalkan, termasuk Ibnu Hajar al- Haytami dan al- Ramli, diperlakukan sebagai tidak disukai. Sejumlah sarjana modern pergi lebih jauh ke ara",
-      "originalTitle": "Answered: What is the ruling on growing a beard in Islam?",
-      "originalDescription": "In a Nutshell : Growing the beard is at the least a well-established practice of the Prophet (saw). Many jurists hold it to be obligatory for men. - The majority view in the classical schools is that shaving it off is not permitted. - A recognised view, found among later Shafi'is and some modern scholars, is that shaving is disliked but not sinful. - A man's piety is not measured by the length of his beard. The reports The evidence comes from the Sunna. Ibn Umar (ra) narrated that the Prophet (saw) said to differ from the idolaters, to let the beards grow and to trim the moustaches (Sahih al-Bukhari 5892), and in a shorter wording, to cut the moustaches short and leave the beard (Sahih al-Bukhari 5893). A'isha (ra) narrated that ten things belong to the natural disposition, fitra , and listed among them trimming the moustache and letting the beard grow (Sahih Muslim 261). The Qur'an does not give a direct command about beards. It does mention Harun (as) asking his brother not to seize him by the beard (20:94), which shows that the prophets wore them, and it tells believers that they have in the Messenger an excellent example (33:21). The Companions describe the Prophet's own beard as full. How the jurists read them The disagreement turns on what kind of command this is. A command in the Qur'an or Sunna is normally treated as obligatory unless something shows that it is a recommendation or a matter of manners. Most Hanafi, Maliki and Hanbali authorities take the reports as a binding instruction and regard shaving the whole beard as forbidden. Some add the argument that it imitates the appearance of women, which is separately prohibited. Within the Shafi'i school there are two views. Some hold shaving to be forbidden. Later authorities whose opinions are widely relied upon, including Ibn Hajar al-Haytami and al-Ramli, treated it as disliked. A number of modern scholars go further in this direction, reasoning that the command was tied to distinguishing Muslims from par",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam",
-        "Dakwah dan Ulama"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:01+00:00",
-      "originalUrl": "https://www.islamiqate.com/2823/what-is-the-ruling-on-growing-a-beard-in-islam?show=10961"
-    },
-    {
-      "id": "5ce0a2de20c418b2",
-      "title": "\"Apakah\", lanjut Shâlih, \"rasul mereka, berkata benar-benar telah datang kepada kalian?",
-      "description": "Tidak ada seorang rasul pun yang dapat menolong kalian dari azab Kami. (Dan sesungguhnya kebanyakan dari orang-orang yang alim) yaitu Nabi Muhammad saw. (tidak beriman) kepada Nabi saw. dan Alquran (adalah seorang rasul) karena kebanyakan dari mereka beriman kepada Allah dan Rasul-Nya (tetapi mereka berselisih dalam urusan yang lain) dalam masalah agama, berbeda halnya dengan orang-orang musyrik. - Satu pandangan: Seorang utusan membawa hukum baru atau kitab suci, seorang nabi memelihara yang sebelumnya. (Dan mengutus seorang rasul) yakni Nabi Muhammad saw. - Keduanya menerima wahyu dari Allah, dan percaya pada mereka semua adalah kewajiban. Kata-kata Nabi biasanya terhubung dengan Naba ', berita penting: seorang nabi adalah orang yang diberikan oleh Allah dan menyampaikan itu. Beberapa ahli bahasa menghubungkannya dengan akar yang berarti untuk diangkat atau ditinggikan. Rasul dikirim dengan pesan. Kata-kata tumpang tindih, dan biasa bahasa Inggris sering menggunakan' nabi 'untuk keduanya. Ayat ini diturunkan ketika orang-orang kafir Mekah berkata, bahwa sesungguhnya Muhammad itu pasti akan beriman (\"Kami tidak mengutus seorang rasul pun sebelum kamu dan tidak pula seorang nabi. Setan-setan itu bermaksud untuk menggagalkan dakwah, membuat keragu-raguan dalam sesuatu yang dibacakan itu, dan akhirnya membuat seruan nabi atau rasul itu tidak ada harapan untuk dipenuhi. Tetapi Allah menggagalkan rencana mereka itu, dan kemenangan pun, akhirnya, berada di pihak kebenaran. Allah telah menjelaskan bukti-bukti kekuasaan-Nya. Dan Allah Maha Mengetahui lagi Maha Bijaksana. Ini juga memberikan kedua judul kepada orang yang sama. Sesungguhnya ia adalah seorang yang dipilih dan seorang rasul dan nabi. Muhammad adalah utusan Allah dan penutup para nabi dalam satu ayat. Hukum baru atau tua A diajarkan pandangan luas adalah bahwa seorang utusan diberikan hukum baru, atau kitab suci, sementara seorang nabi menerima wahyu dalam rangka untuk mengajukan dan memperbaharui hukum dibawa ",
-      "originalTitle": "Answered: What is the difference between a prophet and a messenger (nabi and rasool)?",
-      "originalDescription": "In a Nutshell : Every messenger ( rasul ) is a prophet ( nabi ). Most scholars hold that not every prophet is a messenger, though they differ over what marks the difference. - One view: a messenger brings a new law or scripture; a prophet upholds an earlier one. - Another: a messenger is sent to people who reject the truth; a prophet guides those who already accept it. - Both receive revelation from God, and belief in all of them is obligatory. The words themselves Nabi is usually connected with naba' , important news: a prophet is one who is given news by God and conveys it. Some linguists connect it with a root meaning to be raised or elevated. Rasul comes from the root for sending: a messenger is one dispatched with a message. The words overlap, and ordinary English often uses 'prophet' for both. The Qur'an uses the two together in ways which suggest that they are not identical: Never sent We a messenger or a prophet before thee but when He recited (the message) Satan proposed (opposition) in respect of that which he recited thereof. But Allah abolisheth that which Satan proposeth. Then Allah establisheth His revelations. Allah is Knower, Wise (Qur'an 22:52) It also gives both titles to the same person. Musa (as) is described as a messenger and a prophet (19:51), and so is Isma'il (as) (19:54). Muhammad (saw) is called the Messenger of God and the seal of the prophets in one verse (33:40). New law or old A widely taught view is that a messenger is given a new law, or a scripture, while a prophet receives revelation in order to apply and renew the law brought before him. On this view Musa is a messenger, and the many prophets who followed him among the Children of Israel judged by the Torah: 'We did reveal the Torah, wherein is guidance and a light, by which the prophets who surrendered (unto Allah) judged the Jews' (Qur'an 5:44) The Prophet (saw) said that the Children of Israel were led by prophets, and that whenever one died another succeeded him (Sahih al-Bukh",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Haji dan Umrah",
-        "Dakwah dan Ulama"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:01+00:00",
-      "originalUrl": "https://www.islamiqate.com/2150/what-the-difference-between-prophet-messenger-nabi-rasool?show=10962"
-    },
-    {
-      "id": "3ca7095789cd3580",
-      "title": "Mereka menjawab: \"Maha Suci Engkau, tidaklah patut kami memuji (Engkau) atau Kami memberi nikmat kepada nabi di waktu ia disebut namanya.",
-      "description": "(Di dalam kitab) menjadi Khabar dari Mubtada yang tidak disebutkan, yakni, perkaranya tidak seperti apa yang dikatakan oleh orang-orang kafir Mekah (yang memberi nikmat kepada Nabi) yaitu berupa nikmat surga (dan kitab yang aman) dari semua hal-hal yang mungkar. Sesungguhnya Allah Maha Mengetahui segala amal perbuatanmu, dan Dia yang akan memberi balasan kepadamu sesuai dengan amal perbuatan itu. Ini adalah bagian dari duduk dalam doa dan didorong pada banyak kali lain, terutama Jumat. - (Diajarkan oleh nabi) yang dimaksud adalah Nabi Muhammad saw. Sesungguhnya Allah dan malaikat-malaikat-Nya bershalawat untuk Nabi. (Hai orang-orang yang beriman! Maka, wahai orang-orang beriman, panjatkanlah shalawat dan salam pada nabi. Ayat ini diturunkan berkenaan dengan Abu Jahal dan orang-orang sepertinya. Perintah itu memberikan tindakan martabat yang tidak biasa. Seorang beriman yang mengirimkan berkat bergabung dalam sesuatu yang sudah terjadi di atasnya. Para cendekiawan menjelaskan bahwa salat berarti hal yang berbeda menurut siapa yang melakukannya. (Sebagai karunia dari Allah) lafal Fadhlan adalah Mashdar yang dinashabkan oleh Fi 'ilnya yang keberadaannya diperkirakan sebelumnya, yaitu lafal Afdhala (dan nikmat) dari-Nya (dan karunia dari-Nya) dari sisi-Nya (dan bagi para Malaikat) yakni para malaikat yang bersama-sama dengan para malaikat, yaitu Nabi Muhammad saw. () di antara sesama mereka (ada yang bertasbih. Dari para malaikat. Sesungguhnya Allah benar-benar memperkenankan orang-orang Mukmin ketika berjanji setia kepadamu tanpa paksaan di bawah sebuah pohon. Dia mengetahui keikhlasan dan kesetiaan hati mereka kepada risalahmu. Salam yang menemani adalah ucapan damai dan keamanan. Jadi frase umum salla Allah ahu' alayhi wa sallam, sering ditulis sebagai (lihat), adalah sendiri sebuah doa singkat: semoga Tuhan memberkatinya dan memberinya kedamaian. Apa yang dikatakan Nabi: \"Barang siapa yang dikaruniai rahmat oleh Allah sekali, maka sesungguhnya Allah telah memberkati",
-      "originalTitle": "Answered: Is it obligatory that we praise or send blessings on the prophet Muhammad (saw) every time his name is mentioned?",
-      "originalDescription": "In a Nutshell : Sending blessings and peace on the Prophet (saw), known as salawat or durood , is commanded in the Qur'an. - Its reward is multiplied: one blessing brings ten from God. - It is part of the sitting in prayer and is encouraged at many other times, especially Friday. - The best-known wording is the one the Prophet (saw) taught, mentioning Ibrahim (as). The command Lo! Allah and His angels shower blessings on the Prophet. O ye who believe! Ask blessings on him and salute him with a worthy salutation (Qur'an 33:56) The verse opens by telling believers that God Himself and His angels bless the Prophet, and only then asks them to do the same. That order gives the act an unusual dignity. A believer who sends blessings joins in something that is already taking place above him. Scholars explain that the word salat means different things according to who is doing it. From God it is His mercy, favour and praise of the Prophet before the angels. From the angels it is prayer for him. From believers it is asking God to bestow these upon him. The accompanying salam is a greeting of peace and safety. So the common phrase salla Allahu 'alayhi wa sallam , often written as (saw), is itself a short supplication: may God bless him and grant him peace. What it brings The Prophet (saw) said that whoever sends a blessing upon him once, God blesses him ten times over (Sahih Muslim 408). He also said that the people nearest to him on the Day of Resurrection will be those who sent the most blessings upon him (Jami' al-Tirmidhi 484). A Companion, Ubayy ibn Ka'b (ra), asked how much of his supplication he should devote to blessings on the Prophet. He proposed a quarter, then a half, then two thirds, and was told each time that more would be better. When he said that he would give all of it, the Prophet told him that his concerns would then be looked after and his sins forgiven (Jami' al-Tirmidhi 2457). Scholars have not read this as telling people to stop asking God for their nee",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.islamiqate.com/apple-touch-icon-200x200-precomposed.png",
-      "category": "Al-Qur'an dan Hadis",
-      "tags": [
-        "Al-Qur'an dan Hadis",
-        "Akhir zaman",
-        "Masjid dan Peradaban",
-        "Haji dan Umrah"
-      ],
-      "source": "Islamiqate",
-      "sources": [
-        "Islamiqate"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:38:01+00:00",
-      "originalUrl": "https://www.islamiqate.com/3446/obligatory-praise-blessings-prophet-muhammad-every-mentioned?show=10963"
-    },
-    {
-      "id": "dcbe89b3c0114e48",
-      "title": "Menbud perkuat jejak budaya Borobudur dan persahabatan RI-Sri Lanka",
-      "description": "Menteri Kebudayaan RI Fadli Zon mengunjungi Gangaramaya Temple, salah satu pusat keagamaan dan kebudayaan Buddha ...",
-      "originalTitle": "Menbud perkuat jejak budaya Borobudur dan persahabatan RI-Sri Lanka",
-      "originalDescription": "Menteri Kebudayaan RI Fadli Zon mengunjungi Gangaramaya Temple, salah satu pusat keagamaan dan kebudayaan Buddha ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/1000181374.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T11:21:10+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937320/menbud-perkuat-jejak-budaya-borobudur-dan-persahabatan-ri-sri-lanka"
-    },
-    {
-      "id": "fa1478c0285c5bf5",
-      "title": "Israel membatasi bantuan Gaza selama berbulan-bulan dalam pelanggaran gencatan senjata Trump, menunjukkan data militer",
-      "description": "Israel membatasi bantuan Gaza selama berbulan-bulan dalam pelanggaran gencatan senjata Trump, menunjukkan data militer yang dikeluarkan oleh staf MEE pada FRI, 12 / 25 / 2026 - 09: 26 Israel memberlakukan pembatasan pada pasokan penting, termasuk tenda, obat-obatan, dan peralatan-peralatan sanitasi, ketika pengiriman jatuh jauh di bawah persetujuan seorang wanita dan seorang anak duduk di reruntuhan gedung yang ditargetkan oleh Israel di Gaza City 22 Desember (Reuters / Dawloud Abu Alkas) Off Israel telah menyimpan kemanusiaan dan pengiriman ke Gaza selama enam bulan ke bawah, sesuai dengan tingkat militer yang paling sedikit dari para pemimpin di bawah. Angka-angka yang bertentangan baru-baru ini diucapkan oleh Perdana Menteri Gadi Eisenkot dan mengungkapkan sejauh mana batasan Israel pada persediaan penyelamatan hidup, karena PBB memperingatkan bahwa suhu beku, banjir dan penampungan yang tidak memadai telah membunuh anak-anak Palestina di Gaza. Berdasarkan rencana gencatan senjata 20- point yang ditengahi oleh Presiden AS Donald Trump pada bulan Oktober 2025, Israel memerlukan setidaknya 600 truk berisi bantuan kemanusiaan dan barang-barang komersial ke Gaza setiap hari, setara dengan 4.200 seminggu. Namun Israel tidak mengizinkan bahwa volume persediaan ke dalam kantong dalam setiap minggu tertutup oleh angka antara Mei dan akhir November, The Guardian melaporkan pada Kamis. Untuk sebagian besar periode itu, Israel mengizinkan kurang dari 400 truk sehari rata-rata, kurang dari dua-pertiga dari minimum yang disepakati. Bahkan selama seminggu dengan volume tertinggi pengiriman, rata-rata harian jatuh kurang dari 500 truk, sementara pada terendah itu berdiri di sekitar 240, menurut gangguan yang diterbitkan oleh koran. Minggu lalu, Eisenkot menceritakan pertemuan walikota masyarakat Israel yang berbatasan dengan Gaza bahwa 600 truk memasuki wilayah tersebut setiap hari. Video Op- Ed: prosedur Cogat Israel mengkode sistem pengecualian dan penindasan Baca Lebih \"Angk",
-      "originalTitle": "Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows",
-      "originalDescription": "Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows Submitted by MEE staff on Fri, 12/25/2026 - 09:26 Israeli authorities imposed restrictions on essential supplies, including tents, medicines and sanitation equipment, as deliveries fell far below agreed levels A woman and a child sit on the rubble of a building targeted by Israel in Gaza City on 22 December (Reuters/Dawoud Abu Alkas) Off Israel has kept humanitarian and commercial deliveries into Gaza below agreed minimum levels every week for more than six months, according to internal Israeli military figures seen by The Guardian . The figures contradict recent claims by Prime Minister Gadi Eisenkot and reveal the extent of Israel’s restrictions on life-saving supplies, as the UN warns that freezing temperatures, flooding and inadequate shelter are already killing Palestinian children in Gaza. Under the 20-point ceasefire plan brokered by US President Donald Trump in October 2025, Israel is required to allow at least 600 truckloads of humanitarian aid and commercial goods into Gaza each day, equivalent to 4,200 a week. Yet Israel did not allow that volume of supplies into the enclave in any of the weeks covered by the figures between May and the end of November, The Guardian reported on Thursday. For most of that period, Israel allowed fewer than 400 trucks a day on average, less than two-thirds of the agreed minimum. Even during the week with the highest volume of deliveries, the daily average fell short of 500 trucks, while at its lowest it stood at around 240, according to a breakdown published by the newspaper. Last week, Eisenkot told a meeting of mayors of Israeli communities bordering Gaza that 600 trucks were entering the territory daily. Op-Ed video: Israel's Cogat procedure codifies a system of exclusion and oppression Read More » The figures were compiled by the Coordinator of Government Activities in the Territories (Cogat), the Israeli defence ministry body th",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/gaza-mother-rubble-house-targetted-israel-22-dec-2026-reuters.jpg.jpg?itok=qlwMoMdp",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T11:15:38+00:00",
-      "originalUrl": "https://www.middleeasteye.net/news/israel-restricted-gaza-aid-months-breach-trump-ceasefire-deal-military-data-shows"
-    },
-    {
-      "id": "60b45dba3c288efd",
-      "title": "Masjid As-Salam Beroperasi 24 Jam demi Pelintas Nataru, Siapkan Tempat Rehat hingga Kopi Hangat",
-      "description": "SUKABUMI — Masjid Besar As Salam, Sukabumi, menyediakan tempat istirahat bagi masyarakat yang melintas selama libur Natal dan Tahun Baru (Nataru). Pelintas dapat beristirahat, menikmati kopi atau teh hangat,...",
-      "originalTitle": "Masjid As-Salam Beroperasi 24 Jam demi Pelintas Nataru, Siapkan Tempat Rehat hingga Kopi Hangat",
-      "originalDescription": "SUKABUMI — Masjid Besar As Salam, Sukabumi, menyediakan tempat istirahat bagi masyarakat yang melintas selama libur Natal dan Tahun Baru (Nataru). Pelintas dapat beristirahat, menikmati kopi atau teh hangat,...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.republika.co.id/uploads/images/detailnews/pelayanan-untuk-pelintas-nataru-di-masjid-besar-as-salam_261225181127-130.jpeg",
-      "category": "Masjid dan Peradaban",
-      "tags": [
-        "Masjid dan Peradaban"
-      ],
-      "source": "Republika",
-      "sources": [
-        "Republika",
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T11:12:32+00:00",
-      "originalUrl": "https://khazanah.republika.co.id/berita/tqllsw483/masjid-assalam-beroperasi-24-jam-demi-pelintas-nataru-siapkan-tempat-rehat-hingga-kopi-hangat"
-    },
-    {
-      "id": "143f653d4c5b3a63",
-      "title": "Ragunan catat 72 ribu pengunjung, situasi tetap kondusif",
-      "description": "Taman Margasatwa Ragunan, Jakarta Selatan, mencatat sekitar 72 ribu pengunjung pada libur Natal, Jumat (25/12), dengan ...",
-      "originalTitle": "Ragunan catat 72 ribu pengunjung, situasi tetap kondusif",
-      "originalDescription": "Taman Margasatwa Ragunan, Jakarta Selatan, mencatat sekitar 72 ribu pengunjung pada libur Natal, Jumat (25/12), dengan ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/wisata-taman-margasatwa-ragunan-saat-libur-natal-2936996.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T11:09:38+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937305/ragunan-catat-72-ribu-pengunjung-situasi-tetap-kondusif"
-    },
-    {
-      "id": "b1a4f90c4ef28bb8",
-      "title": "Boneka Mirip Orang Nyangkut di Billboard Bogor Diturunkan, Polisi: Meresahkan",
-      "description": "Sosok menyerupai pilot paralayang tersangkut di salah satu billboard di Bogor menghebohkan warga hingga dilaporkan ke polisi dan Damkar.",
-      "originalTitle": "Boneka Mirip Orang Nyangkut di Billboard Bogor Diturunkan, Polisi: Meresahkan",
-      "originalDescription": "Sosok menyerupai pilot paralayang tersangkut di salah satu billboard di Bogor menghebohkan warga hingga dilaporkan ke polisi dan Damkar.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/25/boneka-mirip-pilot-paralayang-nyangkut-di-billboard-di-bogor-diturunkan-dok-istimewa-1798196514253_43.jpeg?w=360&q=90",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Detik",
-      "sources": [
-        "Detik"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T11:03:01+00:00",
-      "originalUrl": "https://news.detik.com/berita/d-8813768/boneka-mirip-orang-nyangkut-di-billboard-bogor-diturunkan-polisi-meresahkan"
-    },
-    {
-      "id": "0aaab856e4807c8b",
-      "title": "Libur Natal dan tahun baru, Semarang targetkan dua juta wisatawan",
-      "description": "Wisatawan berkunjung di kawasan Cagar Budaya Nasional Kota Lama, Semarang, Jawa Tengah, Jumat (25/12/2026). Pemerintah ...",
-      "originalTitle": "Libur Natal dan tahun baru, Semarang targetkan dua juta wisatawan",
-      "originalDescription": "Wisatawan berkunjung di kawasan Cagar Budaya Nasional Kota Lama, Semarang, Jawa Tengah, Jumat (25/12/2026). Pemerintah ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/liburan-nataru-kota-lama-semarang-251226-aaa-1-1.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T10:25:01+00:00",
-      "originalUrl": "https://www.antaranews.com/foto/5937260/libur-natal-dan-tahun-baru-semarang-targetkan-dua-juta-wisatawan"
-    },
-    {
-      "id": "0b1a47e260e507af",
-      "title": "China desak AS hentikan ancaman penggunaan kekuatan terhadap Kuba",
-      "description": "Pemerintah China, Jumat, mendesak Amerika Serikat (AS) untuk segera menghentikan ancaman penggunaan kekuatan, blokade, ...",
-      "originalTitle": "China desak AS hentikan ancaman penggunaan kekuatan terhadap Kuba",
-      "originalDescription": "Pemerintah China, Jumat, mendesak Amerika Serikat (AS) untuk segera menghentikan ancaman penggunaan kekuatan, blokade, ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/12/25/Kuba-masih-diembargo-AS-ekonomi.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T10:18:27+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937254/china-desak-as-hentikan-ancaman-penggunaan-kekuatan-terhadap-kuba"
-    },
-    {
-      "id": "c51c052e03ba38f0",
-      "title": "Mengapa Mesir tidak mampu untuk berjudi pada janji Siri untuk meninggalkan pada tahun 2030",
-      "description": "Mengapa Mesir tidak mampu berjudi pada janji Siri 's untuk meninggalkan pada tahun 2030 Dipersembahkan oleh Islam Lotfy pada Mon, 12 / 21 / 2026 - 17: 47 Dengan 16bn $utang asing dan perang di setiap sisi, tentara yang terus presiden dalam kekuasaan harus menunjuk seorang wakil presiden dan mulai transisi sekarang Presiden Mesir Abdel Fatall-Siri bertemu Presiden AS Donald Trump pada pinggir dari KTT G7 di Evan- Bains, Perancis, pada 17 Juni 2026 (Evelyn Hockstein / Reuters) Off Pada 17 Oktober, Presiden Mesir Abdel Fatel- I mengatakan kepada lulusan Barrid30nya di Akademi Militer. Konstitusi, katanya, \"tidak akan tersentuh\", dan masalah itu \"diselesaikan dan tidak untuk diskusi\". Hampir tidak ada yang percaya padanya, tidak oposisi di rumah atau di pengasingan, tidak masyarakat sipil, tidak ibukota barat dan bahkan tidak Kairo apos; s sekutu regional, yang tahu orang itu dengan baik. Presiden yang memerintah di bawah konstitusi 2014, yang membatasi presiden untuk dua jangka empat tahun, adalah presiden yang sama yang mendorong melalui amandemen 2019 yang membentang istilah sampai enam tahun dan disesuaikan klausul transisi untuk memberinya sepertiga. Ketidakpercayaan kita tidak pesimis, karena orang berjanji untuk tidak menyentuh konstitusi sudah menyentuhnya. Semua orang bisa menebak apakah Siri akan menepati janjinya. Pertanyaan sebenarnya adalah apakah Mesir mampu menunggu lebih dari tiga tahun untuk mencari tahu. Mesir sekarang dikelilingi oleh sabuk api. Di selatan, perang menghancurkan di Sudan mengamuk di perbatasan kita dan sepanjang Sungai Nil. Di bagian barat, Libya, sudah lama terpecah, telah mengambil langkah-langkah menuju penyatuan kembali dan telah melayang keluar dari orbit di mana pemerintah Siri mencoba untuk mempertahankannya. Di timur terdapat perang genosida di Gaza, sementara Israel semakin ekstrim dari hari ke hari. UAE memperluas melalui intervensi yang bahkan sekutu-sekutunya berjuang untuk memahami, dan Teluk itu sendiri telah menjadi meda",
-      "originalTitle": "Why Egypt cannot afford to gamble on Sisi's promise to leave in 2030",
-      "originalDescription": "Why Egypt cannot afford to gamble on Sisi's promise to leave in 2030 Submitted by Islam Lotfy on Mon, 12/21/2026 - 17:47 With $166bn of foreign debt and wars on every side, the army that kept the president in power should press him to appoint a vice president and begin the transition now Egyptian President Abdel Fattah el-Sisi meets US President Donald Trump on the sidelines of the G7 summit in Evian-les-Bains, France, on 17 June 2026 (Evelyn Hockstein/Reuters) Off On 17 October, Egyptian President Abdel Fattah el-Sisi told graduating cadets at the Military Academy in the New Administrative Capital that 2030 would mark the end of his presidency, \"if I am still alive\". The constitution, he said, \"will not be touched\", and the matter was \"settled and not up for discussion\". Almost no one believed him, not the opposition at home or in exile, not civil society, not western capitals and not even Cairo's regional allies, who know the man well. The president who governed under the 2014 constitution, which limited presidents to two four-year terms, is the same president who pushed through the 2019 amendments that stretched the term to six years and tailored a transitional clause to give him a third. Our disbelief is not pessimism, since the man promising not to touch the constitution has already touched it. Everyone can guess whether Sisi will keep his word. The real question is whether Egypt can afford to wait more than three years to find out. Egypt is now encircled by a belt of fire. To the south, a devastating war in Sudan rages on our border and along the Nile. To the west, Libya , long divided , has taken steps towards reunification and has drifted out of the orbit in which Sisi's government tried to keep it. To the east lies the genocidal war in Gaza , while Israel grows more extreme by the day. The UAE is expanding through interventions that even its allies struggle to understand, and the Gulf itself has become a battleground between Iran on one side and the US , Is",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/France-Egyptian-President-Abdel-Fattah-el-Sisi-US-President-Donald-Trump-G7-summit-Evian-les-Bains-17-June-2026-Reuters.jpg.jpg?itok=eiHP8RDm",
-      "category": "Palestina",
-      "tags": [
-        "Palestina"
-      ],
-      "source": "Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T09:51:34+00:00",
-      "originalUrl": "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy"
-    },
-    {
-      "id": "6e5aa4e7fcf1404a",
-      "title": "Penulis: Pembukaan pendaftaran data sejak bulan Rajab memberi instansi terkait cukup waktu untuk menampung jemaah haji",
-      "description": "Penulis dan jurnalis Khalid Al-Husaini mengatakan pembukaan pendaftaran data calon jemaah haji sejak Rajab memberi instansi terkait cukup waktu menampung jemaah, menunjukkan kesiapan dalam aspek akomodasi dan lainnya.",
-      "originalTitle": "Penulis: Pembukaan pendaftaran data sejak bulan Rajab memberi instansi terkait cukup waktu untuk menampung jemaah haji",
-      "originalDescription": "Penulis dan jurnalis Khalid Al-Husaini mengatakan pembukaan pendaftaran data calon jemaah haji sejak Rajab memberi instansi terkait cukup waktu menampung jemaah, menunjukkan kesiapan dalam aspek akomodasi dan lainnya.",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1798188062940-3EuZr1oF.jpg",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah"
-      ],
-      "source": "Ajel Indonesia",
-      "sources": [
-        "Ajel Indonesia"
-      ],
-      "country": "Saudi Arabia",
-      "sourceCountry": "Saudi Arabia",
-      "region": "",
-      "publishedAt": "2026-12-25T09:29:07+00:00",
-      "originalUrl": "https://indonesian.ajel.sa/arab-saudi/5vtjgmjbg"
-    },
-    {
-      "id": "9d5e5b1e035b73db",
-      "title": "Bahasa Yesus, di bibir anak‑anak Suriah",
-      "description": "Di pegunungan Suriah, umat Kristen dan Muslim berusaha menjaga bahasa bersama mereka tetap hidup.",
-      "originalTitle": "The language of Jesus, on the lips of Syria’s children",
-      "originalDescription": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Aramaic-scripts-Jubaadin-museum-1797854047.jpg?resize=1920%2C1440",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T09:28:42+00:00",
-      "originalUrl": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children"
-    },
-    {
-      "id": "480ea1b16cb2c414",
-      "title": "Penyimpanan Lullawi-Nabawi antara gerbang 365 dan 366",
-      "description": "Masjid Informasi Islam - Nabawi Penyimpanan Lullaby adalah antara gerbang 365 dan 366 Gates adalah 365 dan 366. Masjid-Nabawi Penyimpanan Lullawi adalah antara gerbang 365 dan 366 Rukhsar Rehman.",
-      "originalTitle": "Masjid an-Nabawi Luggage Storage Is Between Gates 365 and 366",
-      "originalDescription": "The Islamic Information Masjid an-Nabawi Luggage Storage Is Between Gates 365 and 366 Gates are 365 and 366. Masjid an-Nabawi Luggage Storage Is Between Gates 365 and 366 Rukhsar Rehman .",
-      "translated": true,
-      "translationStatus": "success",
-      "originalLanguage": "en",
-      "language": "id",
-      "image": "https://theislamicinformation.com/wp-content/uploads/2026/12/Masjid-an-Nabawi-Luggage-Storage-Is-Between-Gates-365-and-366.webp",
-      "category": "Haji dan Umrah",
-      "tags": [
-        "Haji dan Umrah",
-        "Masjid dan Peradaban"
-      ],
-      "source": "The Islamic Information",
-      "sources": [
-        "The Islamic Information"
-      ],
-      "country": "International",
-      "sourceCountry": "International",
-      "region": "",
-      "publishedAt": "2026-12-25T09:23:41+00:00",
-      "originalUrl": "https://theislamicinformation.com/blogs/masjid-an-nabawi-luggage-storage-is-between-gates-365-and-366"
-    },
-    {
-      "id": "67511cd38dfc6440",
-      "title": "Sejak Kapan Kita Menjadi Orang NU?",
-      "description": "Harlah ke-104 NU mengingatkan bahwa sanad ilmu harus berbuah kepedulian nyata. Kemandirian jamiyyah diukur dari kesediaan kita merangkul sesama",
-      "originalTitle": "Sejak Kapan Kita Menjadi Orang NU?",
-      "originalDescription": "Harlah ke-104 NU mengingatkan bahwa sanad ilmu harus berbuah kepedulian nyata. Kemandirian jamiyyah diukur dari kesediaan kita merangkul sesama",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://storage.nu.or.id/storage/post/4_3/thumb/sejak-kapan-kita-nu-1_1798189373.webp",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "NU Online",
-      "sources": [
-        "NU Online"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T09:15:10+00:00",
-      "originalUrl": "https://www.nu.or.id/opini/sejak-kapan-kita-menjadi-orang-nu-rH6dh"
-    },
-    {
-      "id": "2b567480fb130caa",
-      "title": "Jepang tingkatkan pembayaran untuk menampung pasukan AS",
-      "description": "Jepang, Jumat, mengumumkan akan mengalokasikan dana sebesar 1,66 triliun yen (sekitar Rp188,9 triliun) untuk ...",
-      "originalTitle": "Jepang tingkatkan pembayaran untuk menampung pasukan AS",
-      "originalDescription": "Jepang, Jumat, mengumumkan akan mengalokasikan dana sebesar 1,66 triliun yen (sekitar Rp188,9 triliun) untuk ...",
-      "translated": false,
-      "translationStatus": "not_required",
-      "originalLanguage": "id",
-      "language": "id",
-      "image": "https://img.antaranews.com/cache/800x533/2026/11/02/CjkinzN000032_20261102_CBMFN0A001a.jpg",
-      "category": "Internasional Islam",
-      "tags": [
-        "Internasional Islam"
-      ],
-      "source": "ANTARA Terkini",
-      "sources": [
-        "ANTARA Terkini"
-      ],
-      "country": "Indonesia",
-      "sourceCountry": "Indonesia",
-      "region": "",
-      "publishedAt": "2026-12-25T08:59:03+00:00",
-      "originalUrl": "https://www.antaranews.com/berita/5937164/jepang-tingkatkan-pembayaran-untuk-menampung-pasukan-as"
     }
   ]
 }
